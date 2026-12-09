@@ -1,0 +1,51 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "31",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "appraisal_practice/31/01",
+      "printed": 1,
+      "primary": "appraisal-practice-enterprise",
+      "secondary": [
+        "appraisal-practice-comparison",
+        "appraisal-practice-land-standard",
+        "appraisal-practice-cost",
+        "appraisal-practice-income",
+        "appraisal-practice-reconcile"
+      ],
+      "confidence": "medium",
+      "reason": "부동산 공정가치의 세 방식 적용과 조정 합계 30점은 나누지 않고, 별도 10점인 인수합병 영업권 산정을 대표로 둔다."
+    },
+    {
+      "id": "appraisal_practice/31/02",
+      "printed": 2,
+      "primary": "appraisal-practice-income",
+      "secondary": [
+        "appraisal-practice-reconcile"
+      ],
+      "confidence": "high",
+      "reason": "점포별 할인율·재매도환원율 결정 15점이 명시되며 나머지 15점은 수익 시산가액·원가 대비 균형검토의 혼합 배점이다."
+    },
+    {
+      "id": "appraisal_practice/31/03",
+      "printed": 3,
+      "primary": "appraisal-practice-comp-land",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "수용대상 도로의 이용상황을 사업시행자와 피수용자의 서로 다른 전제로 판단해 보상토지가액을 각각 산정한다."
+    },
+    {
+      "id": "appraisal_practice/31/04",
+      "printed": 4,
+      "primary": "appraisal-practice-comp-business",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "발전기실 재설치로 인한 공장 휴업기간의 영업이익 손실과 복구 관련 비용을 휴업보상 기준으로 평가한다."
+    }
+  ],
+  "gaps": []
+}

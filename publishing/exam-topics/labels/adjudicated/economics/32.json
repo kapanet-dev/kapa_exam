@@ -1,0 +1,24 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "economics/32/08",
+      "decision": "blind",
+      "primary": "economics-production",
+      "secondary_accepted": [
+        "economics-profit"
+      ],
+      "reason": "생산요소·등량곡선 성질 외에 ㄹ은 주어진 생산량의 비용최소화만으로 이윤극대 산출량까지 보장되는지 묻는다."
+    },
+    {
+      "id": "economics/32/17",
+      "decision": "proposed",
+      "primary": "economics-externality",
+      "secondary_accepted": [],
+      "reason": "정부의 총감축 목표를 기업별 한계저감비용이 같게 배분하는 환경규제 문제이며 한 기업의 생산요소 조합 선택이 아니다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

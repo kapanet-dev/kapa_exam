@@ -1,0 +1,337 @@
+{
+  "taxonomy_version": "0.1.0-draft.7",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "accounting",
+  "round": "25",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "accounting/25/01",
+      "printed": 41,
+      "primary": "accounting-framework",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "비교가능성은 유사한 것을 유사하게, 다른 것을 다르게 보여야 높아진다."
+    },
+    {
+      "id": "accounting/25/02",
+      "printed": 42,
+      "primary": "accounting-cash-flow",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "선급비용과 선수수익 변동을 조정하여 발생주의 수익·비용을 순현금흐름으로 바꾼다."
+    },
+    {
+      "id": "accounting/25/03",
+      "printed": 43,
+      "primary": "accounting-bonds",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "어음할인이 매각 아닌 담보차입이므로 현금수취액과 당기 귀속 금융비용을 산정한다."
+    },
+    {
+      "id": "accounting/25/04",
+      "printed": 44,
+      "primary": "accounting-investment-property",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "미래에 개발 후 자가사용할 부동산과 임대·시세차익 목적 보유분을 구분한다."
+    },
+    {
+      "id": "accounting/25/05",
+      "printed": 45,
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "당시 유형자산 기준에서 가동 준비 직접원가와 시험생산물 순매각대가의 취득원가 처리를 판별한다."
+    },
+    {
+      "id": "accounting/25/06",
+      "printed": 46,
+      "primary": "accounting-statements",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "유사 거래 차익·차손의 순액 표시와 중요할 때의 구분 표시를 판별한다."
+    },
+    {
+      "id": "accounting/25/07",
+      "printed": 47,
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "재평가감소를 동일 자산의 기존 재평가잉여금 한도 내에서 기타포괄손익으로 인식한다."
+    },
+    {
+      "id": "accounting/25/08",
+      "printed": 48,
+      "primary": "accounting-financial-instruments",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "단기매매증권의 거래수수료를 원가에서 제외하고 잔량의 이동평균원가를 공정가치와 비교한다."
+    },
+    {
+      "id": "accounting/25/09",
+      "printed": 49,
+      "primary": "accounting-errors",
+      "secondary": [
+        "accounting-ppe"
+      ],
+      "confidence": "medium",
+      "reason": "내용연수·잔존가치 변경을 전진 적용하고 연수합계법으로 변경 전 장부금액과 변경 후 상각액을 구한다."
+    },
+    {
+      "id": "accounting/25/10",
+      "printed": 50,
+      "primary": "accounting-revenue",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "갱신한 총예상원가로 건설계약 진행률을 계산하고 누적손익에서 직전 인식분을 차감한다."
+    },
+    {
+      "id": "accounting/25/11",
+      "printed": 51,
+      "primary": "accounting-inventory",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "확정판매계약 이행분의 순실현가능가치는 계약가격, 초과 수량에는 일반가격을 적용한다."
+    },
+    {
+      "id": "accounting/25/12",
+      "printed": 52,
+      "primary": "accounting-inventory",
+      "secondary": [
+        "accounting-revenue"
+      ],
+      "confidence": "medium",
+      "reason": "미착·위탁 상품의 재고 귀속과 재구매·반품 조건의 당시 판매인식을 각각 판단한다."
+    },
+    {
+      "id": "accounting/25/13",
+      "printed": 53,
+      "primary": "accounting-cycle",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "미기록 입출금과 은행·회사 기록오류를 나누어 수정 후 당좌예금 잔액을 구한다."
+    },
+    {
+      "id": "accounting/25/14",
+      "printed": 54,
+      "primary": "accounting-revenue",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "이연한 보증용역대가를 예상 보증원가 대비 실제 발생비율에 따라 수익으로 인식한다."
+    },
+    {
+      "id": "accounting/25/15",
+      "printed": 55,
+      "primary": "accounting-agriculture",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "젖소 공정가치 변동과 수확 원유의 순판매효과 및 사육비를 종합한다."
+    },
+    {
+      "id": "accounting/25/16",
+      "printed": 56,
+      "primary": "accounting-revenue",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "위험·보상 이전을 판별하고 과세당국 대신 회수한 금액을 수익에서 제외한다."
+    },
+    {
+      "id": "accounting/25/17",
+      "printed": 57,
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "구건물 철거 순지출과 토지 정지비를 토지에, 공사 관련 지출·자본화이자를 건물에 귀속한다."
+    },
+    {
+      "id": "accounting/25/18",
+      "printed": 58,
+      "primary": "accounting-benefits",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "사외적립자산의 기초·기말 차이에서 기여금과 급여지출을 조정해 실제수익을 구한다."
+    },
+    {
+      "id": "accounting/25/19",
+      "printed": 59,
+      "primary": "accounting-cash-flow",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "전환·무상증자·환산이익과 같은 비현금 항목을 제외해 재무현금흐름을 구한다."
+    },
+    {
+      "id": "accounting/25/20",
+      "printed": 60,
+      "primary": "accounting-equity",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "누적적 완전참가적 우선주의 미지급 배당과 추가 참가분을 반영한다."
+    },
+    {
+      "id": "accounting/25/21",
+      "printed": 61,
+      "primary": "accounting-impairment",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "각 연도 회수가능액과 손상 조정 장부금액을 비교하고 손상환입 한도를 적용한다."
+    },
+    {
+      "id": "accounting/25/22",
+      "printed": 62,
+      "primary": "accounting-intangible",
+      "secondary": [
+        "accounting-business-combination"
+      ],
+      "confidence": "medium",
+      "reason": "기술·소프트웨어·권리·내부지출의 무형자산 분류와 기업 인수 영업권 인식을 각각 판단한다."
+    },
+    {
+      "id": "accounting/25/23",
+      "printed": 63,
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "상업적 실질이 있는 교환에 더 명백한 공정가치와 현금을 반영하여 취득·처분을 측정한다."
+    },
+    {
+      "id": "accounting/25/24",
+      "printed": 64,
+      "primary": "accounting-bonds",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "일반사채 수익률로 부채요소를 평가하고 발행대가 차액을 전환권대가로 분리한다."
+    },
+    {
+      "id": "accounting/25/25",
+      "printed": 65,
+      "primary": "accounting-financial-instruments",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "당시 매도가능지분의 처분수수료와 평가누계액 재분류를 반영한 처분손익을 구한다."
+    },
+    {
+      "id": "accounting/25/26",
+      "printed": 66,
+      "primary": "accounting-ratios",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "유동·당좌비율로 재고를, 회전율로 매출원가를, 부채비율로 자본을 역산한다."
+    },
+    {
+      "id": "accounting/25/27",
+      "printed": 67,
+      "primary": "accounting-fx",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "기말 환산 후 외화매출채권의 결제일 환율 차이만 차기 외환차손으로 인식한다."
+    },
+    {
+      "id": "accounting/25/28",
+      "printed": 68,
+      "primary": "accounting-business-combination",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "비지배지분 비례법을 전제로 매수가와 지배지분 귀속 순자산 공정가치의 차이를 구한다."
+    },
+    {
+      "id": "accounting/25/29",
+      "printed": 69,
+      "primary": "accounting-bonds",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "권면일보다 늦게 발행한 사채의 가격과 발행일 경과이자 포함 수취액을 산정한다."
+    },
+    {
+      "id": "accounting/25/30",
+      "printed": 70,
+      "primary": "accounting-income-tax",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "차감할 일시적 차이의 소멸연도별 세율을 적용해 이연법인세자산을 측정한다."
+    },
+    {
+      "id": "accounting/25/31",
+      "printed": 71,
+      "primary": "accounting-cost-flow",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "기본원가와 가공원가의 중복을 제거하고 완성품원가를 차감해 기말재공품을 구한다."
+    },
+    {
+      "id": "accounting/25/32",
+      "printed": 72,
+      "primary": "accounting-cvp",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "매출배합 가중평균 공헌이익률로 전체 손익분기점과 제품 A의 해당 매출을 구한다."
+    },
+    {
+      "id": "accounting/25/33",
+      "printed": 73,
+      "primary": "accounting-process",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "선입선출법상 당기 가공 환산량과 단위당원가로 기말재공품을 평가한다."
+    },
+    {
+      "id": "accounting/25/34",
+      "printed": 74,
+      "primary": "accounting-standard",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "고정제조간접원가 조업도차이로 기준조업시간과 허용표준시간의 차이를 역산한다."
+    },
+    {
+      "id": "accounting/25/35",
+      "printed": 75,
+      "primary": "accounting-relevant",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "특별주문 전용 증분원가와 목표 증분이익만 회수할 단가를 구한다."
+    },
+    {
+      "id": "accounting/25/36",
+      "printed": 76,
+      "primary": "accounting-budget",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "제품 생산예산을 수립한 후 직접재료 필요량과 목표재고를 반영해 구입예산을 구한다."
+    },
+    {
+      "id": "accounting/25/37",
+      "printed": 77,
+      "primary": "accounting-budget",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "예정 매출원가와 다음 달 수요 기준 재고정책으로 상품구입예산을 산정한다."
+    },
+    {
+      "id": "accounting/25/38",
+      "printed": 78,
+      "primary": "accounting-cvp",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "누적평균 학습률로 노무시간을 추정하고 시간비례 간접원가와 재료를 반영한다."
+    },
+    {
+      "id": "accounting/25/39",
+      "printed": 79,
+      "primary": "accounting-relevant",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "사업 중단의 상실 공헌이익과 대체 판매의 추가 공헌이익을 비교한다."
+    },
+    {
+      "id": "accounting/25/40",
+      "printed": 80,
+      "primary": "accounting-relevant",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "외주 전환의 회피가능원가 및 증분이익 조건을 만족할 여유설비 임대료를 구한다."
+    }
+  ],
+  "gaps": []
+}

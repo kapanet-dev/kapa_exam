@@ -1,0 +1,344 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "civil_law",
+  "round": "33",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "civil_law/33/01",
+      "printed": 1,
+      "primary": "civil-law-sources",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "민사조약의 법원성과 관습법의 성립에 필요한 법적 확신·효력 범위를 가린다."
+    },
+    {
+      "id": "civil_law/33/02",
+      "printed": 2,
+      "primary": "civil-law-good-faith",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "신의칙 위반의 직권판단과 무권대리인 단독상속 후 추인 거절 및 고지의무를 가린다."
+    },
+    {
+      "id": "civil_law/33/03",
+      "printed": 3,
+      "primary": "civil-law-protected",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "미성년자에게 허락한 재산 처분을 행위 전에 철회할 수 있는지와 단독행위 범위를 묻는다."
+    },
+    {
+      "id": "civil_law/33/04",
+      "printed": 4,
+      "primary": "civil-law-domicile",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "재산관리인의 보수를 부재자 재산에서 지급할 수 있는지와 실종선고 효력을 가린다."
+    },
+    {
+      "id": "civil_law/33/05",
+      "printed": 5,
+      "primary": "civil-law-liquidation",
+      "secondary": [
+        "civil-law-corporation"
+      ],
+      "confidence": "high",
+      "reason": "청산 중 채권신고기간의 지연배상책임이 판별점이고 정관변경·사원결의도 별도로 판단한다."
+    },
+    {
+      "id": "civil_law/33/06",
+      "printed": 6,
+      "primary": "civil-law-corporation",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "대표이사의 고의 불법행위에 따른 법인책임에서 피해자 과실을 참작할 수 있는지 가린다."
+    },
+    {
+      "id": "civil_law/33/07",
+      "printed": 7,
+      "primary": "civil-law-corporation",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "이사와 사단법인의 이해상반에 필요한 특별대리인과 임시이사를 구별한다."
+    },
+    {
+      "id": "civil_law/33/08",
+      "printed": 8,
+      "primary": "civil-law-social",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "양도소득세 면탈 목적의 등기 유보 약정을 반사회적 동기·조건이 있는 거래와 구별한다."
+    },
+    {
+      "id": "civil_law/33/09",
+      "printed": 9,
+      "primary": "civil-law-social",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "현저히 낮은 매각대금으로 진행된 경매에 불공정한 법률행위 법리가 적용되는지 묻는다."
+    },
+    {
+      "id": "civil_law/33/10",
+      "printed": 10,
+      "primary": "civil-law-objects",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "주물의 압류가 종물에 미치는지와 주물·종물의 별도 처분 특약을 가린다."
+    },
+    {
+      "id": "civil_law/33/11",
+      "printed": 11,
+      "primary": "civil-law-mistake",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "대리인이 표시한 경우 착오 판단대상이 대리인인지 본인인지와 중요부분·중과실을 가린다."
+    },
+    {
+      "id": "civil_law/33/12",
+      "printed": 12,
+      "primary": "civil-law-mistake",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "제3자 사기를 이유로 배상받으려면 계약을 먼저 취소해야 하는지 가린다."
+    },
+    {
+      "id": "civil_law/33/13",
+      "printed": 13,
+      "primary": "civil-law-notice",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "제한능력자의 원칙적 수령무능력과 도달·발송 후 사망·공시송달의 효력을 가린다."
+    },
+    {
+      "id": "civil_law/33/14",
+      "printed": 14,
+      "primary": "civil-law-unauthorized",
+      "secondary": [
+        "civil-law-agency"
+      ],
+      "confidence": "medium",
+      "reason": "복대리행위에도 표현대리가 성립하는지가 판별점이며 복대리권의 범위·선임을 별도로 판단한다."
+    },
+    {
+      "id": "civil_law/33/15",
+      "printed": 15,
+      "primary": "civil-law-unauthorized",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "무권대리 보증계약의 일부만 추인하려면 상대방의 동의가 필요한지 가린다."
+    },
+    {
+      "id": "civil_law/33/16",
+      "printed": 16,
+      "primary": "civil-law-invalid",
+      "secondary": [
+        "civil-law-registration"
+      ],
+      "confidence": "high",
+      "reason": "무효인 집합채권 양도에서 일부 개별채권의 추인과 무효 가등기 유용의 효력 시점을 각각 묻는다."
+    },
+    {
+      "id": "civil_law/33/17",
+      "printed": 17,
+      "primary": "civil-law-invalid",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "친권자의 추인에 취소원인의 소멸이 선행해야 하는지와 취소권 행사 방법·기간을 판단한다."
+    },
+    {
+      "id": "civil_law/33/18",
+      "printed": 18,
+      "primary": "civil-law-conditions",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "이미 성취한 해제조건이 붙은 행위가 조건 없는 유효행위인지 무효인지 가린다."
+    },
+    {
+      "id": "civil_law/33/19",
+      "printed": 19,
+      "primary": "civil-law-limitation",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "매도 이익분배청구권의 소멸시효가 분배약정 시부터 진행하는지 판별한다."
+    },
+    {
+      "id": "civil_law/33/20",
+      "printed": 20,
+      "primary": "civil-law-tolling",
+      "secondary": [
+        "civil-law-domicile"
+      ],
+      "confidence": "medium",
+      "reason": "채무승인에 의한 시효중단에서 부재자 재산관리인의 허가 필요성과 시효정지의 경우를 가린다."
+    },
+    {
+      "id": "civil_law/33/21",
+      "printed": 21,
+      "primary": "civil-law-registration",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "가등기에 따른 본등기의 물권변동과 순위보전의 소급 여부를 구별한다."
+    },
+    {
+      "id": "civil_law/33/22",
+      "printed": 22,
+      "primary": "civil-law-real-right",
+      "secondary": [
+        "civil-law-possessory-return",
+        "civil-law-possessory-interference"
+      ],
+      "confidence": "high",
+      "reason": "여러 물권에 기한 청구를 가리며 양도담보 설정자의 말소청구 시효, 간접점유 침탈 및 방해제거 출소기간을 판단한다."
+    },
+    {
+      "id": "civil_law/33/23",
+      "printed": 23,
+      "primary": "civil-law-prescription",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "20년 점유 후 등기 필요성과 유효한 명의수탁자의 소유권 행사에 대항할 수 있는지 판단한다."
+    },
+    {
+      "id": "civil_law/33/24",
+      "printed": 24,
+      "primary": "civil-law-accession",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "동산 부합으로 소유권을 상실한 자가 양도담보권자에게 보상을 청구할 수 있는지 가린다."
+    },
+    {
+      "id": "civil_law/33/25",
+      "printed": 25,
+      "primary": "civil-law-delivery",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "경매가 동산 선의취득의 거래에 해당하는지와 인도·도품의 범위를 판단한다."
+    },
+    {
+      "id": "civil_law/33/26",
+      "printed": 26,
+      "primary": "civil-law-ownership",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "토지 분할로 생긴 상린관계상 통행권에서 분할 상대방에 대한 손해보상 여부를 가린다."
+    },
+    {
+      "id": "civil_law/33/27",
+      "printed": 27,
+      "primary": "civil-law-possession",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "건물 공유자 일부만 건물을 점유할 때 부지는 공유자 전원이 공동점유하는지 가린다."
+    },
+    {
+      "id": "civil_law/33/28",
+      "printed": 28,
+      "primary": "civil-law-coownership",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "과반수 지분권자의 임차인에게 소수지분권자가 지분 상당 차임 반환을 청구할 수 있는지 묻는다."
+    },
+    {
+      "id": "civil_law/33/29",
+      "printed": 29,
+      "primary": "civil-law-coownership",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "현물분할 후 기존 공유지분의 저당권이 그 공유자에게 분할된 부분에 집중하는지 가린다."
+    },
+    {
+      "id": "civil_law/33/30",
+      "printed": 30,
+      "primary": "civil-law-superficies",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "강제경매에서 관습상 법정지상권의 토지·건물 동일 소유 기준시점을 가린다."
+    },
+    {
+      "id": "civil_law/33/31",
+      "printed": 31,
+      "primary": "civil-law-servitude",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "요역지 공유자 한 사람의 지역권 소멸시효 중단이 다른 공유자에게도 효력이 있는지 가린다."
+    },
+    {
+      "id": "civil_law/33/32",
+      "printed": 32,
+      "primary": "civil-law-jeonse",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "농경지의 전세권 설정 가능성과 전세금 지급·증감·손해 충당을 판단한다."
+    },
+    {
+      "id": "civil_law/33/33",
+      "printed": 33,
+      "primary": "civil-law-jeonse",
+      "secondary": [
+        "civil-law-superficies"
+      ],
+      "confidence": "medium",
+      "reason": "지료 연체로 인한 지상권 소멸에 건물 전세권자의 동의가 필요한지와 전세권의 효력 범위를 가린다."
+    },
+    {
+      "id": "civil_law/33/34",
+      "printed": 34,
+      "primary": "civil-law-lien",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "유치물의 과실을 원본과 이자 중 어디에 먼저 충당하는지 묻는다."
+    },
+    {
+      "id": "civil_law/33/35",
+      "printed": 35,
+      "primary": "civil-law-lien",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "채무자의 상당한 담보 제공에 의한 유치권 소멸청구와 성립 제한을 가린다."
+    },
+    {
+      "id": "civil_law/33/36",
+      "printed": 36,
+      "primary": "civil-law-pledge",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "질권 실행 시 일반채권자에 대한 우선변제권과 동산질권의 효력을 가린다."
+    },
+    {
+      "id": "civil_law/33/37",
+      "printed": 37,
+      "primary": "civil-law-mortgage",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "토지·건물 일괄경매의 건물 소유자 요건과 건물매각대금에 대한 우선변제권을 판단한다."
+    },
+    {
+      "id": "civil_law/33/38",
+      "printed": 38,
+      "primary": "civil-law-superficies",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "미등기 건물의 법정지상권 성립, 지료 지체 및 경매매수인의 승계를 각각 묻는다."
+    },
+    {
+      "id": "civil_law/33/39",
+      "printed": 39,
+      "primary": "civil-law-joint-mortgage",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "제3자 경매에서 소극 배당받은 공동근저당의 나머지 목적물까지 피담보채권이 확정되는지 가린다."
+    },
+    {
+      "id": "civil_law/33/40",
+      "printed": 40,
+      "primary": "civil-law-mortgage",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "제3자가 변형물을 이미 압류한 경우 물상대위를 위해 저당권자의 중복 압류가 필요한지 가린다."
+    }
+  ],
+  "gaps": []
+}

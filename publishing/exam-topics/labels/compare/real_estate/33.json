@@ -1,0 +1,941 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "real_estate",
+  "round": "33",
+  "rows": [
+    {
+      "id": "real_estate/33/01",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/01",
+        "printed": 81,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-concept",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "공간·자연·생산요소 등 토지를 보는 관점별 설명을 대조한다."
+      },
+      "blind": {
+        "id": "real_estate/33/01",
+        "printed": 81,
+        "primary": "real-estate-concept",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "공간·자연·소비재·생산요소·재산으로서 토지의 개념을 구별한다."
+      }
+    },
+    {
+      "id": "real_estate/33/02",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "real_estate/33/02",
+        "printed": 82,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-asset-method",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "공유지·일단지·선하지·환지예정지 등에서 무엇을 단위·기준으로 평가하는지 가린다."
+      },
+      "blind": {
+        "id": "real_estate/33/02",
+        "printed": 82,
+        "primary": "real-estate-asset-method",
+        "secondary": [
+          "real-estate-valuation-premises"
+        ],
+        "confidence": "medium",
+        "reason": "환지예정지 등의 물건별 평가 기준과 일단지의 일괄평가 단위를 각각 판단한다."
+      }
+    },
+    {
+      "id": "real_estate/33/03",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/03",
+        "printed": 83,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-attributes",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "집약적 이용, 임장활동, 대체 제약을 각각 부증성·부동성·개별성과 연결한다."
+      },
+      "blind": {
+        "id": "real_estate/33/03",
+        "printed": 83,
+        "primary": "real-estate-attributes",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "집약적 이용·임장활동·대체 한계를 부증성·부동성·개별성과 연결한다."
+      }
+    },
+    {
+      "id": "real_estate/33/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/04",
+        "printed": 84,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-attributes",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "용도 다양성·인접성·분할가능성 등 각 특성이 부동산 이용에 미치는 효과를 판단한다."
+      },
+      "blind": {
+        "id": "real_estate/33/04",
+        "printed": 84,
+        "primary": "real-estate-attributes",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "용도의 다양성·인접성·분할합병·부동성·영속성의 효과를 판별한다."
+      }
+    },
+    {
+      "id": "real_estate/33/05",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/05",
+        "printed": 85,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-four-quadrant",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "공간재고·임대료·자산가격·신축량 중 모형의 내생변수를 가린다."
+      },
+      "blind": {
+        "id": "real_estate/33/05",
+        "printed": 85,
+        "primary": "real-estate-four-quadrant",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "사분면 장기균형에서 자산가격은 내생변수이고 자본환원율은 외생변수다."
+      }
+    },
+    {
+      "id": "real_estate/33/06",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/06",
+        "printed": 86,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-supply",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "주어진 두 함수의 균형점에서 수요와 공급의 점탄력성을 구한다."
+      },
+      "blind": {
+        "id": "real_estate/33/06",
+        "printed": 86,
+        "primary": "real-estate-supply",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "수요·공급의 균형가격과 균형량에서 두 점탄력성의 합을 구한다."
+      }
+    },
+    {
+      "id": "real_estate/33/07",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/07",
+        "printed": 87,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-intervention",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "조세·부담금·가격공시 등 정책수단이 직접개입인지 간접개입인지 가른다."
+      },
+      "blind": {
+        "id": "real_estate/33/07",
+        "printed": 87,
+        "primary": "real-estate-intervention",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "개발부담금·거래세·가격공시를 정부의 간접개입 수단으로 분류한다."
+      }
+    },
+    {
+      "id": "real_estate/33/08",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/08",
+        "printed": 88,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-spatial",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "뢰쉬의 최대수요이론이 전제하는 공간조건을 다른 산업입지이론과 구분한다."
+      },
+      "blind": {
+        "id": "real_estate/33/08",
+        "printed": 88,
+        "primary": "real-estate-spatial",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "뢰쉬의 최대수요 입지이론에서 가정하는 원자재 분포를 판별한다."
+      }
+    },
+    {
+      "id": "real_estate/33/09",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/09",
+        "printed": 89,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-market",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "정보취득비용과 초과이윤을 비교하여 배분효율성 성립 여부를 판단한다."
+      },
+      "blind": {
+        "id": "real_estate/33/09",
+        "printed": 89,
+        "primary": "real-estate-market",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "정보획득 비용을 초과하는 초과이윤이 배분 효율성과 양립하는지 판단한다."
+      }
+    },
+    {
+      "id": "real_estate/33/10",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/10",
+        "printed": 90,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-spatial",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "주택여과가 신규주택 지원의 편익을 다른 소득계층으로 전달하는지를 묻는다."
+      },
+      "blind": {
+        "id": "real_estate/33/10",
+        "printed": 90,
+        "primary": "real-estate-spatial",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "주택의 여과가 소득계층에 미치는 효과와 주거분리 현상을 판별한다."
+      }
+    },
+    {
+      "id": "real_estate/33/11",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/11",
+        "printed": 91,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-housing",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "분양가상한제에 따른 프리미엄을 전매제한 완화로 해소할 수 있는지 판단한다."
+      },
+      "blind": {
+        "id": "real_estate/33/11",
+        "printed": 91,
+        "primary": "real-estate-housing",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "분양가상한제가 유발하는 분양 프리미엄에 전매제한 완화가 적절한지 판단한다."
+      }
+    },
+    {
+      "id": "real_estate/33/12",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/12",
+        "printed": 92,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-housing",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "저소득층 임대주택 공급의 분배효과를 주택정책의 다른 효과와 구별한다."
+      },
+      "blind": {
+        "id": "real_estate/33/12",
+        "printed": 92,
+        "primary": "real-estate-housing",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "저소득층 임대주택 공급의 소득분배 효과 등 주택정책의 효과를 판별한다."
+      }
+    },
+    {
+      "id": "real_estate/33/13",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/13",
+        "printed": 93,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-discount",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "원안의 현금흐름과 추가투자의 증분현금흐름을 각각 현재가치화한다."
+      },
+      "blind": {
+        "id": "real_estate/33/13",
+        "printed": 93,
+        "primary": "real-estate-discount",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "기본 현금흐름의 NPV와 추가투자의 증분 NPV를 각각 할인한다."
+      }
+    },
+    {
+      "id": "real_estate/33/14",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/14",
+        "printed": 94,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-reits",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "위탁관리 부동산투자회사의 초과배당 가능 여부를 판단한다."
+      },
+      "blind": {
+        "id": "real_estate/33/14",
+        "printed": 94,
+        "primary": "real-estate-reits",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "위탁관리 부동산투자회사의 이익 초과배당 가능 여부를 판별한다."
+      }
+    },
+    {
+      "id": "real_estate/33/15",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/15",
+        "printed": 95,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-portfolio",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "자산 간 상관계수의 부호와 위험분산 효과의 관계가 판별점이다."
+      },
+      "blind": {
+        "id": "real_estate/33/15",
+        "printed": 95,
+        "primary": "real-estate-portfolio",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "자산 간 상관계수의 부호가 분산투자의 위험절감 효과에 미치는 영향을 판단한다."
+      }
+    },
+    {
+      "id": "real_estate/33/16",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/16",
+        "printed": 96,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-discount",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "수익성지수가 1을 넘는 조건을 순현재가치의 부호와 연결한다."
+      },
+      "blind": {
+        "id": "real_estate/33/16",
+        "printed": 96,
+        "primary": "real-estate-discount",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "수익성지수가 1을 초과하면 순현재가치가 양수임을 구별한다."
+      }
+    },
+    {
+      "id": "real_estate/33/17",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/17",
+        "printed": 97,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-mortgage-repayment",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "원금균등과 원리금균등 방식의 총상환액을 비교한다."
+      },
+      "blind": {
+        "id": "real_estate/33/17",
+        "printed": 97,
+        "primary": "real-estate-mortgage-repayment",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "원금균등과 원리금균등 분할상환의 기간 전체 상환액을 비교한다."
+      }
+    },
+    {
+      "id": "real_estate/33/18",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/18",
+        "printed": 98,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-mortgage-repayment",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "월 상환액과 잔여 회차의 연금현가계수로 5년 후 대출잔액을 산출한다."
+      },
+      "blind": {
+        "id": "real_estate/33/18",
+        "printed": 98,
+        "primary": "real-estate-mortgage-repayment",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "월 상환액과 잔여 상환기간을 적용해 5년 후 대출잔액을 계산한다."
+      }
+    },
+    {
+      "id": "real_estate/33/19",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/19",
+        "printed": 99,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-discount",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "거치연금과 성장형 영구연금의 현가 및 기말 미래가치를 비교한다."
+      },
+      "blind": {
+        "id": "real_estate/33/19",
+        "printed": 99,
+        "primary": "real-estate-discount",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "거치 연금의 현가·종가와 성장형 영구연금 현가를 산출해 비교한다."
+      }
+    },
+    {
+      "id": "real_estate/33/20",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/20",
+        "printed": 100,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-securities",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "저당담보부채권 등 유동화증권에서 누가 채무불이행위험을 지는지 가린다."
+      },
+      "blind": {
+        "id": "real_estate/33/20",
+        "printed": 100,
+        "primary": "real-estate-securities",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "저당담보부채권과 지분형·이체형 증권의 위험부담 구조를 구별한다."
+      }
+    },
+    {
+      "id": "real_estate/33/21",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/21",
+        "printed": 101,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-underwriting",
+        "secondary": [
+          "real-estate-mortgage-repayment"
+        ],
+        "confidence": "low",
+        "reason": "DSR의 소득 기준과 LTV의 담보 기준을 구별하며 상환방식별 듀레이션·조기상환위험도 따로 비교한다."
+      },
+      "blind": {
+        "id": "real_estate/33/21",
+        "printed": 101,
+        "primary": "real-estate-underwriting",
+        "secondary": [
+          "real-estate-mortgage-repayment"
+        ],
+        "confidence": "high",
+        "reason": "DSR의 소득 기준과 LTV의 담보 기준을 구별하고 상환·금리방식별 대출 위험도 비교한다."
+      }
+    },
+    {
+      "id": "real_estate/33/22",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/22",
+        "printed": 102,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-discount",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "월말 지급 연금의 현가식에서 기간과 이율을 월 단위로 맞춘다."
+      },
+      "blind": {
+        "id": "real_estate/33/22",
+        "printed": 102,
+        "primary": "real-estate-discount",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "월이율과 360회 납입기간으로 월말 연금의 현가식을 고른다."
+      }
+    },
+    {
+      "id": "real_estate/33/23",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/23",
+        "printed": 103,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-management",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "재산관리의 일상 운영과 자산관리의 투자위험관리 업무를 구별한다."
+      },
+      "blind": {
+        "id": "real_estate/33/23",
+        "printed": 103,
+        "primary": "real-estate-management",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "일상적 재산관리와 투자위험을 다루는 자산관리의 업무 범위를 구별한다."
+      }
+    },
+    {
+      "id": "real_estate/33/24",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/24",
+        "printed": 104,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-management",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "건물 위탁관리의 전문성·대형 건물 적합성을 자기·혼합관리와 대조한다."
+      },
+      "blind": {
+        "id": "real_estate/33/24",
+        "printed": 104,
+        "primary": "real-estate-management",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "자기·위탁·혼합 건물관리의 장단점을 비교한다."
+      }
+    },
+    {
+      "id": "real_estate/33/25",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "real_estate/33/25",
+        "printed": 105,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-development-process",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "법상 개발행위에 시공이 포함되는지와 환지·혼합방식의 차이가 보기 조합을 가른다."
+      },
+      "blind": {
+        "id": "real_estate/33/25",
+        "printed": 105,
+        "primary": "real-estate-development-process",
+        "secondary": [
+          "real-estate-development-risk",
+          "real-estate-land"
+        ],
+        "confidence": "medium",
+        "reason": "개발의 법적 범위와 환지·혼합방식을 가르고 흡수율과 개발권양도제도 별도로 판단한다."
+      }
+    },
+    {
+      "id": "real_estate/33/26",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/26",
+        "printed": 106,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-marketing",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "AIDA 모형의 주의·관심·욕망·행동 순서를 확인한다."
+      },
+      "blind": {
+        "id": "real_estate/33/26",
+        "printed": 106,
+        "primary": "real-estate-marketing",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "AIDA 구매의사결정 단계의 순서를 판별한다."
+      }
+    },
+    {
+      "id": "real_estate/33/27",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/27",
+        "printed": 107,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-development-risk",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "개발안의 시장성·투자·민감도분석을 각각의 분석목적으로 식별한다."
+      },
+      "blind": {
+        "id": "real_estate/33/27",
+        "printed": 107,
+        "primary": "real-estate-development-risk",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "개발 타당성 검토에서 시장성·투자·민감도 분석의 역할을 연결한다."
+      }
+    },
+    {
+      "id": "real_estate/33/28",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/28",
+        "printed": 108,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-escrow",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "금전·권원서류의 조건부 예치업무를 은행 등도 수행할 수 있는지 판단한다."
+      },
+      "blind": {
+        "id": "real_estate/33/28",
+        "printed": 108,
+        "primary": "real-estate-escrow",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "계약조건 성취 때까지 대금·서류를 점유하는 에스크로 취급 주체를 판별한다."
+      }
+    },
+    {
+      "id": "real_estate/33/29",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/29",
+        "printed": 109,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-brokerage",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "순가중개계약에서 약정금액 초과분을 어떻게 취급하는지 가린다."
+      },
+      "blind": {
+        "id": "real_estate/33/29",
+        "printed": 109,
+        "primary": "real-estate-brokerage",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "순가중개계약에서 의뢰가를 초과한 금액의 귀속을 판별한다."
+      }
+    },
+    {
+      "id": "real_estate/33/30",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/30",
+        "printed": 110,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-brokerage",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "전원정답 처리됐지만 물음은 주택 중개 시 확인·설명의무의 범위다."
+      },
+      "blind": {
+        "id": "real_estate/33/30",
+        "printed": 110,
+        "primary": "real-estate-brokerage",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "주택 중개 시 중개업자의 확인·설명 의무 범위를 묻는다."
+      }
+    },
+    {
+      "id": "real_estate/33/31",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/31",
+        "printed": 111,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-tax-shift",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "거래세로 감소한 균형 거래량과 단위세액으로 경제적 순손실을 구한다."
+      },
+      "blind": {
+        "id": "real_estate/33/31",
+        "printed": 111,
+        "primary": "real-estate-tax-shift",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "종량 거래세로 감소한 거래량과 단위 세액으로 사중손실을 계산한다."
+      }
+    },
+    {
+      "id": "real_estate/33/32",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/32",
+        "printed": 112,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-tax-type",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "과세권자·세율·징수방식을 조합하여 재산세를 식별한다."
+      },
+      "blind": {
+        "id": "real_estate/33/32",
+        "printed": 112,
+        "primary": "real-estate-tax-type",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "지방세·세율 구조·보통징수 요건을 충족하는 재산세를 식별한다."
+      }
+    },
+    {
+      "id": "real_estate/33/33",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/33",
+        "printed": 113,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-due-diligence",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "서면으로 권리 하자를 조사하는 예비 단계와 권리보증을 구별한다."
+      },
+      "blind": {
+        "id": "real_estate/33/33",
+        "printed": 113,
+        "primary": "real-estate-due-diligence",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "공부조사·탁상조사로 하자를 확인하는 권리분석과 권리보증을 구별한다."
+      }
+    },
+    {
+      "id": "real_estate/33/34",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/34",
+        "printed": 114,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-due-diligence",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "유치권·점유권 등 권리의 등기능력을 구별한다."
+      },
+      "blind": {
+        "id": "real_estate/33/34",
+        "printed": 114,
+        "primary": "real-estate-due-diligence",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "유치권과 점유권의 등기능력 부재를 판별한다."
+      }
+    },
+    {
+      "id": "real_estate/33/35",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/35",
+        "printed": 115,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-rent-valuation",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "틀린 ②를 가르는 것은 적산임료의 기대수익을 재조달원가가 아니라 기초가액에서 산정한다는 점이다."
+      },
+      "blind": {
+        "id": "real_estate/33/35",
+        "printed": 115,
+        "primary": "real-estate-rent-valuation",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "적산임료의 기대수익은 재조달원가가 아니라 기초가액에 기대이율을 곱한다."
+      }
+    },
+    {
+      "id": "real_estate/33/36",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/36",
+        "printed": 116,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-income",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "보유기간 순영업소득과 기출환원율로 구한 순매각대금을 할인해 수익가액을 산정한다."
+      },
+      "blind": {
+        "id": "real_estate/33/36",
+        "printed": 116,
+        "primary": "real-estate-income",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "기출환원율로 구한 말기 처분가와 보유기간 순영업소득을 할인해 수익가액을 구한다."
+      }
+    },
+    {
+      "id": "real_estate/33/37",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/37",
+        "printed": 117,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-income",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "감가상각비의 경비 산입 여부에 맞는 환원율을 고른다."
+      },
+      "blind": {
+        "id": "real_estate/33/37",
+        "printed": 117,
+        "primary": "real-estate-income",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "운영경비에 감가상각비를 반영했는지에 따라 적용할 환원율을 가른다."
+      }
+    },
+    {
+      "id": "real_estate/33/38",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/38",
+        "printed": 118,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-comparison",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "거래단가를 시점·개별요인으로 보정한 결과에서 사례의 사정보정률을 역산한다."
+      },
+      "blind": {
+        "id": "real_estate/33/38",
+        "printed": 118,
+        "primary": "real-estate-comparison",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "거래사례의 시점·개별요인 보정을 역산하여 고가 거래의 사정보정 정도를 구한다."
+      }
+    },
+    {
+      "id": "real_estate/33/39",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/39",
+        "printed": 119,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "overlay_proposer": "model:gpt-6.2-astra",
+        "decision_id": "real-estate-qualifying-land-sale--add",
+        "original_sha256": "7823416684f8d93528b51ee9ac91edbaed7555a6bc800c4325b12c851d92de84",
+        "primary": "real-estate-qualifying-land-sale",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "공시지가 대신 거래가격을 평가기준으로 인정하기 위한 신고·거래시점·가격수준 요건을 판단한다. 사례가격을 보정하는 계산이나 물건별 주된 평가방법 선택이 아니다."
+      },
+      "blind": {
+        "id": "real_estate/33/39",
+        "printed": 119,
+        "primary": "real-estate-qualifying-land-sale",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "평가기준이 되는 적정한 실거래가의 지역별 거래시점 요건을 판별한다."
+      }
+    },
+    {
+      "id": "real_estate/33/40",
+      "classification": "agree",
+      "proposed": {
+        "id": "real_estate/33/40",
+        "printed": 120,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "real-estate-income",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "직접환원으로 얻은 종합환원율과 토지·건물 구성비에서 건물의 회수율을 역산한다."
+      },
+      "blind": {
+        "id": "real_estate/33/40",
+        "printed": 120,
+        "primary": "real-estate-income",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "순수익과 토지·건물의 가중환원율로 건물의 연간 회수율을 역산한다."
+      }
+    }
+  ]
+}

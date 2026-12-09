@@ -1,0 +1,27 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "real_estate/33/02",
+      "decision": "blind",
+      "primary": "real-estate-asset-method",
+      "secondary_accepted": [
+        "real-estate-valuation-premises"
+      ],
+      "reason": "선하지·환지예정지 등 토지별 평가 기준 외에 ㄴ의 용도상 불가분인 두 필지를 따로 평가할 수 있는지도 판단해 조합을 고른다."
+    },
+    {
+      "id": "real_estate/33/25",
+      "decision": "blind",
+      "primary": "real-estate-development-process",
+      "secondary_accepted": [
+        "real-estate-development-risk",
+        "real-estate-land"
+      ],
+      "reason": "개발의 범위와 환지방식 외에 ㄷ의 흡수율이 매각·임대 시기와 물량을 분석하는지, ㄹ의 미사용 개발권을 이전할 수 있는지가 각각 조합을 바꾼다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

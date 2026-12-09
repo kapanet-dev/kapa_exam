@@ -9,7 +9,13 @@ differences. Standard library only; run with ``python -I -B``.
       recorded blob OID and SHA-256, every other tracked file is a declared new file,
       and shared/manifest.json hashes match the tree. It cannot detect a mapped file
       edited together with its map row; the full check below must be run and recorded
-      (shared/provenance/) at the final branch head before merge.
+      (shared/provenance/) at the final branch head before merge. Files moved from
+      _orchestrator into publishing/ are checked against shared/provenance/publishing-origin.json
+      the same way (byte-identical to the recorded origin SHA-256 unless the row carries an
+      allowed ``intentional_change``); add --orchestrator PATH to re-hash the origin files.
+      Per-question labels for 2nd-exam rounds 19-24 must not be tracked: they are pinned in
+      shared/manifest.json publishing.private_inputs and listed as withheld_private in the
+      origin record (--orchestrator also re-hashes them at their private origin).
 
   python -I -B shared/tools/verify_legacy_map.py --old kapa_edu_1=PATH --old kapa_edu_2=PATH
       Full check: additionally reads each old repo at the recorded commit and checks that
@@ -34,6 +40,8 @@ import sys
 
 MAP_PATH = 'shared/provenance/legacy-map.json'
 MANIFEST_PATH = 'shared/manifest.json'
+ORIGIN_PATH = 'shared/provenance/publishing-origin.json'
+ORIGIN_FIELDS = ('origin_path', 'origin_bytes_sha256', 'new_path', 'new_blob_oid', 'new_bytes_sha256')
 HEX40 = re.compile(r'[0-9a-f]{40}\Z')
 HEX64 = re.compile(r'[0-9a-f]{64}\Z')
 ROW_FIELDS = ('old_repo', 'old_commit', 'old_path', 'old_blob_oid', 'old_bytes_sha256',
@@ -51,7 +59,18 @@ NEW_RULES = {
     'adapter': lambda p: re.fullmatch(
         r'(?:(?:first|second)/tools/(?:build|optimize_figures|ci_layout_check|ci_tests_supervise)'
         r'|shared/tools/(?:exam_layout|build_exam|test_exam_layout))\.py', p) is not None,
+    # Producer tools and their inputs moved from _orchestrator (one row each in ORIGIN_PATH).
+    'publishing': lambda p: p.startswith('publishing/'),
+    # Files written for kapa_exam under publishing/ (no _orchestrator origin).
+    'publishing-new': lambda p: p.startswith('publishing/'),
 }
+
+
+def publishing_change_allowed(path):
+    """Producer code, tests and docs only; never taxonomy, labels, segmenter pins or reviewed outputs."""
+    if path.startswith('publishing/exam-topics/subq/') or '/out/' in path:
+        return False
+    return PurePosixPath(path).suffix in ('.py', '.md', '.txt')
 
 
 def intentional_change_allowed(path):
@@ -135,7 +154,88 @@ def check_fields(row, fields, label, errors):
     return True
 
 
-def verify(root, rev, olds, new_only):
+def verify_origin(new, rev, tree, new_paths, orchestrator, errors, manifest):
+    """publishing/ rows: tree bytes == recorded bytes == origin bytes (unless intentional)."""
+    declared = {p for p, c in new_paths.items() if c == 'publishing'}
+    if ORIGIN_PATH not in tree:
+        for path in sorted(declared):
+            errors.append(f'declared_new {path}: category publishing but {ORIGIN_PATH} is missing')
+        return 0
+    rows = json.loads(new.blob(f'{rev}:{ORIGIN_PATH}'))['files']
+    hashes = new.sha256(tree[r['new_path']][2] for r in rows
+                        if isinstance(r.get('new_path'), str) and r['new_path'] in tree)
+    seen, changed = set(), 0
+    for i, row in enumerate(rows):
+        label = f'publishing-origin[{i}] {row.get("origin_path")}'
+        if not check_fields(row, ORIGIN_FIELDS, label, errors):
+            continue
+        if not HEX64.match(row['origin_bytes_sha256']):
+            errors.append(f'{label}: origin_bytes_sha256 is not a SHA-256 hex digest')
+            continue
+        path = row['new_path']
+        if path in seen or path not in declared:
+            errors.append(f'{label}: {path} duplicated or not declared_new with category publishing')
+        seen.add(path)
+        change = row.get('intentional_change')
+        identical = row['origin_bytes_sha256'] == row['new_bytes_sha256']
+        if change is not None:
+            if not isinstance(change, str) or not change.strip():
+                errors.append(f'{label}: intentional_change needs a reason')
+            elif identical:
+                errors.append(f'{label}: intentional_change recorded but bytes are identical')
+            elif not publishing_change_allowed(path):
+                errors.append(f'{label}: intentional change not allowed for {path}')
+            changed += 1
+        elif not identical:
+            errors.append(f'{label}: origin and new SHA-256 differ (bytes not identical)')
+        if path not in tree:
+            continue
+        oid = tree[path][2]
+        if oid != row['new_blob_oid']:
+            errors.append(f'{path}: blob {oid} != recorded {row["new_blob_oid"]}')
+        elif hashes[oid] != row['new_bytes_sha256']:
+            errors.append(f'{path}: SHA-256 differs from recorded value')
+        if orchestrator is not None:
+            origin = orchestrator.parent / row['origin_path']
+            if not origin.is_file():
+                errors.append(f'{label}: origin file missing under {orchestrator}')
+            elif hashlib.sha256(origin.read_bytes()).hexdigest() != row['origin_bytes_sha256']:
+                errors.append(f'{label}: origin file changed since the move (SHA-256 differs)')
+    for path in sorted(declared - seen):
+        errors.append(f'declared_new {path}: category publishing without a {ORIGIN_PATH} row')
+    verify_private(json.loads(new.blob(f'{rev}:{ORIGIN_PATH}')), manifest, tree, orchestrator, errors)
+    return changed
+
+
+PRIVATE_ROUND_FILE = re.compile(
+    r'publishing/.*(?:^|/)(?:appraisal_practice|appraisal_theory|compensation_law)/(?:19|2[0-4])(?:\.[^/]*)?$')
+
+
+def verify_private(origin, manifest, tree, orchestrator, errors):
+    """2nd-exam round 19-24 per-question labels stay out of the tree, pinned as private inputs."""
+    withheld = origin.get('withheld_private', [])
+    files = manifest.get('publishing', {}).get('private_inputs', {}).get('files', [])
+    pinned = {f'publishing/exam-topics/{f["path"]}': f['sha256'] for f in files}
+    recorded = {w['former_path']: w['origin_bytes_sha256'] for w in withheld}
+    if pinned != recorded:
+        errors.append(f'manifest publishing.private_inputs and {ORIGIN_PATH} withheld_private differ '
+                      f'({len(pinned)} vs {len(recorded)} files or different SHA-256)')
+    for path in sorted(set(pinned) | set(recorded)):
+        if path in tree:
+            errors.append(f'{path}: private input is tracked (must stay outside the repository)')
+    for path in sorted(tree):
+        if PRIVATE_ROUND_FILE.search(path):
+            errors.append(f'{path}: 2nd-exam round 19-24 per-round file under publishing/')
+    if orchestrator is not None:
+        for w in withheld:
+            origin_file = orchestrator.parent / w['origin_path']
+            if not origin_file.is_file():
+                errors.append(f'private input {w["origin_path"]}: missing at origin')
+            elif hashlib.sha256(origin_file.read_bytes()).hexdigest() != w['origin_bytes_sha256']:
+                errors.append(f'private input {w["origin_path"]}: origin changed (SHA-256 differs)')
+
+
+def verify(root, rev, olds, new_only, orchestrator=None):
     errors, notes = [], []
     new = Repo(root)
     data = json.loads(new.blob(f'{rev}:{MAP_PATH}'))
@@ -208,7 +308,9 @@ def verify(root, rev, olds, new_only):
             errors.append(f'{path}: SHA-256 differs from recorded value')
 
     # --- shared manifest ------------------------------------------------------------
-    entries = [manifest['builder'], manifest['style'], *manifest['tools']]
+    origin_changes = verify_origin(new, rev, tree, new_paths, orchestrator, errors, manifest)
+    entries = [manifest['builder'], manifest['style'], *manifest['tools'],
+               *manifest.get('publishing', {}).get('producers', [])]
     m_hashes = new.sha256(tree[e['path']][2] for e in entries if e['path'] in tree)
     for entry in entries:
         path = entry['path']
@@ -270,6 +372,9 @@ def verify(root, rev, olds, new_only):
         'dropped': len(dropped),
         'declared_new': len(new_paths), 'tracked': len(tracked), 'manifest_entries': len(entries),
         'old_paths_checked': old_checked, 'mode': 'new-only' if new_only else 'full',
+        'publishing_moved': sum(c == 'publishing' for c in new_paths.values()),
+        'publishing_intentional_changes': origin_changes,
+        'orchestrator_checked': orchestrator is not None,
     }
     return errors, notes, summary
 
@@ -280,6 +385,8 @@ def main():
     parser.add_argument('--new-only', action='store_true', help='skip old repositories (offline CI)')
     parser.add_argument('--old', action='append', default=[], metavar='NAME=PATH',
                         help='old repository checkout, e.g. kapa_edu_1=../kapa_edu_1')
+    parser.add_argument('--orchestrator', type=Path, metavar='PATH',
+                        help='_orchestrator directory: re-hash the publishing/ origin files')
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[2]
     olds = {}
@@ -289,7 +396,8 @@ def main():
             parser.error(f'--old expects NAME=PATH, got {item!r}')
         olds[name] = Path(path)
     try:
-        errors, notes, summary = verify(root, args.rev, olds, args.new_only)
+        orchestrator = args.orchestrator.resolve() if args.orchestrator else None
+        errors, notes, summary = verify(root, args.rev, olds, args.new_only, orchestrator)
     except (OSError, ValueError, KeyError, TypeError, RuntimeError) as exc:
         print(f'legacy map error: {exc}', file=sys.stderr)
         return 1

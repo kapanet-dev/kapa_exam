@@ -1,0 +1,43 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "civil_law/19/13",
+      "decision": "blind",
+      "primary": "civil-law-mortgage",
+      "secondary_accepted": [],
+      "reason": "④는 과실의 종류가 아니라 압류 전 저당권의 효력이 과실에 미치는지를 묻는다."
+    },
+    {
+      "id": "civil_law/19/22",
+      "decision": "proposed",
+      "primary": "civil-law-vindication",
+      "secondary_accepted": [
+        "civil-law-possessory-interference",
+        "civil-law-possessory-return"
+      ],
+      "reason": "③은 소유권 양도 후 방해배제의 가부, ②와 ④는 별도로 침탈 여부와 점유방해의 제소기간을 묻는다."
+    },
+    {
+      "id": "civil_law/19/24",
+      "decision": "proposed",
+      "primary": "civil-law-registration",
+      "secondary_accepted": [
+        "civil-law-limitation"
+      ],
+      "reason": "합의해제 후 말소청구의 물권적 성질 외에도 ①·⑤는 각 등기청구권의 시효 진행을 따로 판별한다."
+    },
+    {
+      "id": "civil_law/19/39",
+      "decision": "proposed",
+      "primary": "civil-law-mortgage",
+      "secondary_accepted": [
+        "civil-law-superficies"
+      ],
+      "reason": "ㄱ·ㄴ의 경매 및 부종성 외에 ㄹ의 미등기 건물을 위한 법정지상권 성립 여부를 별도로 판별한다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

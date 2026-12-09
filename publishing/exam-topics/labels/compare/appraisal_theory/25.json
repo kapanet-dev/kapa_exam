@@ -1,0 +1,112 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "25",
+  "rows": [
+    {
+      "id": "appraisal_theory/25/01",
+      "classification": "disagree",
+      "proposed": {
+        "id": "appraisal_theory/25/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-asset",
+        "secondary": [
+          "appraisal-theory-damages"
+        ],
+        "confidence": "low",
+        "reason": "독립 요구 중 토양오염 토지 처리와 공익사업 중단 손실이 각각 15점으로, 먼저 나온 대상물건 평가를 대표로 둔다."
+      },
+      "blind": {
+        "id": "appraisal_theory/25/01",
+        "printed": 1,
+        "primary": "appraisal-theory-standards",
+        "secondary": [
+          "appraisal-theory-asset",
+          "appraisal-theory-damages"
+        ],
+        "confidence": "medium",
+        "reason": "동점 중 먼저 나온 오염 의심 토지의 조사·조건 설정 등 안건 처리를 우선하고 리모델링 평가와 지구해제 손실은 별도다."
+      }
+    },
+    {
+      "id": "appraisal_theory/25/02",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "appraisal_theory/25/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-reconcile",
+        "secondary": [
+          "appraisal-theory-comparison"
+        ],
+        "confidence": "low",
+        "reason": "여러 평가방법이 혼합된 25점을 나누지 않으며 단일 논점인 시산가액 조정의 명시 10점을 대표로 둔다."
+      },
+      "blind": {
+        "id": "appraisal_theory/25/02",
+        "printed": 2,
+        "primary": "appraisal-theory-reconcile",
+        "secondary": [
+          "appraisal-theory-comparison",
+          "appraisal-theory-income",
+          "appraisal-theory-cost"
+        ],
+        "confidence": "medium",
+        "reason": "단일 배점이 있는 시산가액 조정 10점을 대표로 두며 거래사례비교와 다른 방식에 걸친 25점은 나누지 않는다."
+      }
+    },
+    {
+      "id": "appraisal_theory/25/03",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/25/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-report",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "독립적인 평가검토를 묻는다."
+      },
+      "blind": {
+        "id": "appraisal_theory/25/03",
+        "printed": 3,
+        "primary": "appraisal-theory-report",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "다른 감정평가의 정확성과 부실 여부를 점검하는 평가검토를 직접 묻는다."
+      }
+    },
+    {
+      "id": "appraisal_theory/25/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/25/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-intangible",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "상가권리금의 평가이론을 묻는다."
+      },
+      "blind": {
+        "id": "appraisal_theory/25/04",
+        "printed": 4,
+        "primary": "appraisal-theory-intangible",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "상가권리금의 경제적 실체와 감정평가 대상이 되는 무형 이익을 묻는다."
+      }
+    }
+  ]
+}

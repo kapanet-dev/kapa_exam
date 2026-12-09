@@ -1,0 +1,60 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "28",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "appraisal_practice/28/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-comp-land",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "미지급용지·사실상 사도·예정공도라는 독립 가정에서 같은 편입 토지 보상액을 평가한다(15+15+10점)."
+    },
+    {
+      "id": "appraisal_practice/28/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-damage",
+      "secondary": [
+        "appraisal-practice-comparison"
+      ],
+      "confidence": "low",
+      "reason": "오염 후 가치와 스티그마 방법이 15+5점이다. 별도 10점의 오염 전 토지가액은 자료 6에서 거래사례 비교로 구하도록 명시한다."
+    },
+    {
+      "id": "appraisal_practice/28/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-cost",
+      "secondary": [
+        "appraisal-practice-land-standard"
+      ],
+      "confidence": "low",
+      "reason": "두 시점 적산임료가 공통 산출물이다. 기초가액 10점에서 연도별 표준지·요인보정을 독립 산정하고, 기대이율 선정과 임료 산정에 10점이 주어진다."
+    },
+    {
+      "id": "appraisal_practice/28/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-comparison",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "아파트 자체의 유형이 아니라 동·층·향·관리상태와 확장 여부가 다른 거래사례를 보정해 대상가액을 구하는 문제다."
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

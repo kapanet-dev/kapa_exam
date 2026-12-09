@@ -1,0 +1,58 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "27",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "compensation_law/27/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-procedure",
+      "secondary": [
+        "compensation-law-litigation"
+      ],
+      "confidence": "low",
+      "reason": "동점인 두 물음 중 선행하는 거부처분의 사전통지·이유제시가 대표이고 소송 중 처분사유 추가가 보조다."
+    },
+    {
+      "id": "compensation_law/27/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-appeal",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "사용토지 수용청구 각하재결에 대한 불복수단(10점), 소송형태와 피고(20점)를 묻는다."
+    },
+    {
+      "id": "compensation_law/27/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-acts",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "사업인정의 의견청취 누락이 후행 수용재결에 승계되는지를 판단한다."
+    },
+    {
+      "id": "compensation_law/27/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-litigation",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "가중제재 규정 때문에 업무정지 기간이 끝나도 소의 이익이 있는지가 유일한 결론이다."
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

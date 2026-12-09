@@ -1,0 +1,99 @@
+{
+  "taxonomy_version": "0.1.1-draft.1",
+  "taxonomy_sha256": "8915efe41126ac662a694c117b0e2d1eb92176674d785da2234f5f655b7c1e1f",
+  "base_release": "0.1.0",
+  "previous_version": "0.1.0-draft.7",
+  "previous_taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_revisions": {
+    "1": "b82ed982e5dc6f01a3bd65553846e4bd5516e329"
+  },
+  "edition": "original",
+  "author": "model:gpt-6.2-astra",
+  "review_state": "proposed",
+  "independent_reviewer": null,
+  "scope": "보류된 원문 6건의 분류표 개정 제안. 라벨 수락·재배정 또는 법령 판본 검증이 아니다.",
+  "issues": {
+    "edu/1/accounting/22/38": {
+      "printed_number": 38,
+      "original_sha256": "6e5a70b663ae3f39f8d824cff128bd7960b887276d4e79e4fa0a5297804ad2f4",
+      "source_hold": "labels/adjudicated/accounting/22.json#/rows/3",
+      "action": "add",
+      "target_leaf": "accounting-decision-uncertainty",
+      "rationale": "히트·보통 상태별 최선의 이익과 선택 이익의 차를 확률로 가중해 기계를 비교하고, 예측 보고서의 정확도에 따른 정보가치를 판단한다. 기계 구입은 상황 설정이며 투자기간이나 할인율은 없다."
+    },
+    "edu/1/appraisal_law/23/07": {
+      "printed_number": 47,
+      "original_sha256": "c6a33368d336715dae6cddb9dbc1f0d43381041c894593923d7f6100c913a287",
+      "source_hold": "labels/adjudicated/appraisal_law/23.json#/rows/0",
+      "action": "add",
+      "target_leaf": "appraisal-law-old-aesthetic-districts",
+      "rationale": "⑤의 일반미관지구는 중심지·역사문화미관지구를 제외한 범주로 정의된다. 이 구분 자체가 정답을 가르므로 같은 법률명의 현행 zoning이나 토지거래허가의 old-planning으로 보내지 않는다."
+    },
+    "edu/1/appraisal_law/23/40": {
+      "printed_number": 80,
+      "original_sha256": "1a97f0ef406d1705024c6c5eb8fc42622cc1580abd01468771ccdcef5271f21e",
+      "source_hold": "labels/adjudicated/appraisal_law/23.json#/rows/1",
+      "action": "add",
+      "target_leaf": "appraisal-law-trust-registration",
+      "rationale": "②는 수탁자가 여럿일 때 공유가 아니라 합유임을 표시하는가를 묻는다. 동시신청·말소 등도 신탁재산 공시 절차의 일부이지 소유권이전 일반의 문제가 아니다."
+    },
+    "edu/1/appraisal_law/32/34": {
+      "printed_number": 34,
+      "original_sha256": "714737745ad9f720c365cecf20b0dc26a065f06bae9fb9cc51f5701062894713",
+      "source_hold": "labels/adjudicated/appraisal_law/32.json#/rows/1",
+      "action": "add",
+      "target_leaf": "appraisal-law-trust-registration",
+      "rationale": "ㄱ의 합유 표시와 ㄹ의 수탁자 해임 후 신탁원부 기록 변경 촉탁을 함께 판별해야 한다. draft.5 심사의 application 예시로는 신청 외의 기록 내용까지 설명되지 않는다."
+    },
+    "edu/1/appraisal_law/36/34": {
+      "printed_number": 34,
+      "original_sha256": "22e3ee6e6ebd271ac6c445451bb50c7fe216254864b6b115470f1baa402df670",
+      "source_hold": "labels/adjudicated/appraisal_law/36.json#/rows/1",
+      "action": "add",
+      "target_leaf": "appraisal-law-trust-registration",
+      "rationale": "①의 공유 또는 합유 중 선택할 수 있다는 설명이 판별점이다. 다른 보기의 해임·사망에 따른 권리변경·이전과 말소도 수탁자에게 특유한 절차다."
+    },
+    "edu/1/real_estate/34/23": {
+      "printed_number": 103,
+      "original_sha256": "8cfd087befe10f535b5a3c768eb8f89bfd0f4bd329ca0550e5bd8e16974ab601",
+      "source_hold": "labels/adjudicated/real_estate/34.json#/rows/1",
+      "action": "add",
+      "target_leaf": "real-estate-finance-functions",
+      "rationale": "②는 분할거래가 쉽다는 전제로 거래·개발 금융의 필요성을 설명한다. 분할거래의 곤란과 장기 생산이 자금조달을 필요로 하는 관계가 쟁점이며 주택상품이나 증권화의 구조를 묻지 않는다."
+    }
+  },
+  "compatibility": {
+    "widened_leaves": [],
+    "existing_leaf_changes": 0,
+    "old_leaf_check": "기존 모든 말단의 ID·부모·이름·범위·별칭을 그대로 두었다. 아래는 새 말단에 인접한 기존 최종 라벨을 원문과 대조한 사례다.",
+    "examples": [
+      {
+        "question_id": "edu/1/real_estate/28/05",
+        "base_leaf": "real-estate-housing-finance",
+        "rationale": "주택 구매력·소비금융/개발금융·장기 주택융자의 유동성 제약을 묻는다. 일반 금융 기능 말단으로 옮기지 않는다."
+      },
+      {
+        "question_id": "edu/1/appraisal_law/26/08",
+        "base_leaf": "appraisal-law-district",
+        "rationale": "미관지구 세분은 ③의 보기이고 판별점은 ②의 지구단위계획구역 지정 가능 여부다."
+      },
+      {
+        "question_id": "edu/1/appraisal_law/31/34",
+        "base_leaf": "appraisal-law-application",
+        "rationale": "신탁은 보기 하나일 뿐 ⑤의 종중 등기신청 명의가 정오를 가른다."
+      },
+      {
+        "question_id": "edu/1/appraisal_law/29/32",
+        "base_leaf": "appraisal-law-application",
+        "candidate_after_review": "appraisal-law-trust-registration",
+        "rationale": "여러 단독신청인을 비교하지만 ④의 위탁자/수탁자 구별이 판별점이다. 새 말단이 승인되면 이 기존 라벨도 별도 재판독한다. 이 제안에서 변경하지 않는다."
+      }
+    ]
+  },
+  "non_hold_candidate": {
+    "question_id": "edu/1/real_estate/36/26",
+    "base_leaf": "real-estate-land",
+    "disposition": "no_change",
+    "rationale": "용도구역을 관리하기 위한 토지이용계획을 정의에서 식별하는 물음이다. 토지정책 말단으로 최종 합의된 원문이며 보류 6건에 포함시키지 않는다."
+  }
+}

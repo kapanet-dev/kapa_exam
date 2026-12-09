@@ -1,0 +1,331 @@
+{
+  "taxonomy_version": "0.1.0-draft.7",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "accounting",
+  "round": "20",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "accounting/20/01",
+      "printed": 1,
+      "primary": "accounting-revenue",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "당시 수익인식 기준에서 상품권 발행 자체와 재화·용역 제공시점을 구분한다."
+    },
+    {
+      "id": "accounting/20/02",
+      "printed": 2,
+      "primary": "accounting-provision",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "관련 자산에서 예상되는 처분차익을 충당부채와 상계할 수 있는지 판별한다."
+    },
+    {
+      "id": "accounting/20/03",
+      "printed": 3,
+      "primary": "accounting-cycle",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "매출원가와 매출액을 복원하고 외상매출·회수액으로 매출채권 계정잔액을 구한다."
+    },
+    {
+      "id": "accounting/20/04",
+      "printed": 4,
+      "primary": "accounting-financial-instruments",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "이자부어음의 할인대금과 양도시점 장부금액을 비교해 제거손실을 구한다."
+    },
+    {
+      "id": "accounting/20/05",
+      "printed": 5,
+      "primary": "accounting-equity",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "유상증자·현금배당과 달리 액면분할·주식배당·준비금 적립이 자본총계를 바꾸지 않음을 적용한다."
+    },
+    {
+      "id": "accounting/20/06",
+      "printed": 6,
+      "primary": "accounting-revenue",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "누적원가와 예상총원가로 도급공사 진행률을 구하고 직전 인식액을 차감한다."
+    },
+    {
+      "id": "accounting/20/07",
+      "printed": 7,
+      "primary": "accounting-inventory",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "선입선출·후입선출 간 기초와 기말 재고원가 차이로 매출총이익을 조정한다."
+    },
+    {
+      "id": "accounting/20/08",
+      "printed": 8,
+      "primary": "accounting-cash-flow",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "순이익에 비현금손익과 영업 운전자본 변동을 조정해 영업현금흐름을 산출한다."
+    },
+    {
+      "id": "accounting/20/09",
+      "printed": 9,
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "자가건설 취득원가에서 내부이익과 비정상 낭비를 제외한다."
+    },
+    {
+      "id": "accounting/20/10",
+      "printed": 10,
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "사용가능하게 하는 설치비를 자본화하고 실제 적용되지 않은 현금할인을 제외한다."
+    },
+    {
+      "id": "accounting/20/11",
+      "printed": 11,
+      "primary": "accounting-errors",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "당시 회계변경 기준에서 중요성이 달라져 기준을 적용하는 경우의 분류를 판별한다."
+    },
+    {
+      "id": "accounting/20/12",
+      "printed": 12,
+      "primary": "accounting-equity",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "기초·기말 순자산 변동에서 소유주거래와 기타포괄손익을 분리해 당기순이익을 역산한다."
+    },
+    {
+      "id": "accounting/20/13",
+      "printed": 13,
+      "primary": "accounting-inventory",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "정상감모와 저가평가액을 매출원가에 포함하고 비정상감모를 구분한다."
+    },
+    {
+      "id": "accounting/20/14",
+      "printed": 14,
+      "primary": "accounting-intangible",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "인식조건을 충족한 개발비를 누적하고 사용가능일 이후 월할 상각한다."
+    },
+    {
+      "id": "accounting/20/15",
+      "printed": 15,
+      "primary": "accounting-leases",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "당시 금융리스의 최초 측정액에서 보증잔존가치를 반영해 리스기간 상각비를 구한다."
+    },
+    {
+      "id": "accounting/20/16",
+      "printed": 16,
+      "primary": "accounting-eps",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "유상증자는 기간가중하고 무상증자는 소급 반영하여 가중평균주식수를 구한다."
+    },
+    {
+      "id": "accounting/20/17",
+      "printed": 17,
+      "primary": "accounting-inventory",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "물가상승 시 원가흐름 가정에 따라 보고되는 매출총이익의 순서를 판별한다."
+    },
+    {
+      "id": "accounting/20/18",
+      "printed": 18,
+      "primary": "accounting-inventory",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "실지재고조사에서 선입선출법과 총평균법의 매출원가를 비교한다."
+    },
+    {
+      "id": "accounting/20/19",
+      "printed": 19,
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "이중체감잔액법에 의한 장부금액과 처분대가를 비교한다."
+    },
+    {
+      "id": "accounting/20/20",
+      "printed": 20,
+      "primary": "accounting-business-combination",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "교부주식 공정가치와 피합병기업 식별가능 순자산 공정가치의 차이를 구한다."
+    },
+    {
+      "id": "accounting/20/21",
+      "printed": 21,
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "두 감가상각 방법의 월할 감가상각누계액을 비교한다."
+    },
+    {
+      "id": "accounting/20/22",
+      "printed": 22,
+      "primary": "accounting-errors",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "채굴 후 바뀐 매장량 추정을 전진 적용해 생산량비례 상각액을 구한다."
+    },
+    {
+      "id": "accounting/20/23",
+      "printed": 23,
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "중요한 현금 지급을 수반한 유형자산 교환의 취득원가를 결정한다."
+    },
+    {
+      "id": "accounting/20/24",
+      "printed": 24,
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "전소된 창고의 상각 후 장부금액을 제거하고 보험보상과 소실재고를 순손익에 반영한다."
+    },
+    {
+      "id": "accounting/20/25",
+      "printed": 25,
+      "primary": "accounting-financial-instruments",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "경과이자를 분리한 단기매매채권의 기말 평가손익과 이후 처분손익을 측정한다."
+    },
+    {
+      "id": "accounting/20/26",
+      "printed": 26,
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "철거·수목 처분의 순액과 설계·공사대금을 토지와 사옥 원가로 구분한다."
+    },
+    {
+      "id": "accounting/20/27",
+      "printed": 27,
+      "primary": "accounting-bonds",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "할증 발행한 회사채의 기초 장부금액으로 차기 유효이자비용을 구한다."
+    },
+    {
+      "id": "accounting/20/28",
+      "printed": 28,
+      "primary": "accounting-bonds",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "전환사채의 부채 장부금액과 자본요소를 반영해 전환분의 자기자본 증가를 구한다."
+    },
+    {
+      "id": "accounting/20/29",
+      "printed": 29,
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "생산능력을 높인 부속장치는 자본화하고 유지비는 제외하여 상각 후 장부금액을 구한다."
+    },
+    {
+      "id": "accounting/20/30",
+      "printed": 30,
+      "primary": "accounting-grants",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "보조금 차감 및 상각을 반영한 순장부금액이 설비 처분손익을 좌우한다."
+    },
+    {
+      "id": "accounting/20/31",
+      "printed": 31,
+      "primary": "accounting-cost-flow",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "직접재료·재공품·제품계정 원가흐름으로 재료매입과 매출원가를 구한다."
+    },
+    {
+      "id": "accounting/20/32",
+      "printed": 32,
+      "primary": "accounting-job",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "실제 간접원가와 과소배부액으로 예정배부액을 복원해 예산 간접원가로 환산한다."
+    },
+    {
+      "id": "accounting/20/33",
+      "printed": 33,
+      "primary": "accounting-process",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "평균법상 재료·가공의 완성품환산량을 각각 사용해 완성품 제조원가를 구한다."
+    },
+    {
+      "id": "accounting/20/34",
+      "printed": 34,
+      "primary": "accounting-allocation",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "주문·검사·기계시간별 원가동인으로 활동원가를 두 제품에 배부한다."
+    },
+    {
+      "id": "accounting/20/35",
+      "printed": 35,
+      "primary": "accounting-relevant",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "결합원가는 매몰원가로 제외하고 추가가공에 따른 증분수익과 증분원가를 비교한다."
+    },
+    {
+      "id": "accounting/20/36",
+      "printed": 36,
+      "primary": "accounting-absorption",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "선입선출 재고에 포함된 고정제조간접원가 변동으로 변동원가 이익을 구한다."
+    },
+    {
+      "id": "accounting/20/37",
+      "printed": 37,
+      "primary": "accounting-performance",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "유휴능력을 초과한 대체량의 외부판매 포기이익을 최소대체가격에 반영한다."
+    },
+    {
+      "id": "accounting/20/38",
+      "printed": 38,
+      "primary": "accounting-cvp",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "현재 판매량과 손익분기 판매량의 차이로 허용 판매감소량을 구한다."
+    },
+    {
+      "id": "accounting/20/39",
+      "printed": 39,
+      "primary": "accounting-relevant",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "제약 기계시간당 공헌이익 순으로 두 제품의 최적 생산량을 배정한다."
+    },
+    {
+      "id": "accounting/20/40",
+      "printed": 40,
+      "primary": "accounting-standard",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "표준재료 수량차이에서 실제 사용량을 역산하여 기말 원재료량을 구한다."
+    }
+  ],
+  "gaps": []
+}

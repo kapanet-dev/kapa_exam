@@ -1,0 +1,56 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "33",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "appraisal_theory/33/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-intangible",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "지식재산권 자료와 3방식 적용 30점, 방식 성립근거는 관련 독립 요구"
+    },
+    {
+      "id": "appraisal_theory/33/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-income",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "투자결합법과 환원율 조정"
+    },
+    {
+      "id": "appraisal_theory/33/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-damages",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "시장자료 유무에 따른 손해액 평가방법과 상한"
+    },
+    {
+      "id": "appraisal_theory/33/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-asset",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "초과토지와 잉여토지 구분"
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

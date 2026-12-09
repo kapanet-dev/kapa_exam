@@ -1,0 +1,114 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "36",
+  "rows": [
+    {
+      "id": "compensation_law/36/01",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "compensation_law/36/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "compensation-law-taking",
+        "secondary": [
+          "compensation-law-business"
+        ],
+        "confidence": "low",
+        "reason": "문화유산 복원의 사업인정·고시 성질 및 공공필요·시행자 적격(30점)이 중심이고 영업손실 요건(10점)이 별도다."
+      },
+      "blind": {
+        "id": "compensation_law/36/01",
+        "printed": 1,
+        "primary": "compensation-law-taking",
+        "secondary": [
+          "compensation-law-entry",
+          "compensation-law-business"
+        ],
+        "confidence": "high",
+        "reason": "문화유산 보호의 수용 필요성과 시행자의 권한(20점)이 협의 법적 성격 및 영업손실 요건(각 10점)에 앞선다."
+      }
+    },
+    {
+      "id": "compensation_law/36/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "compensation_law/36/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "compensation-law-remedies",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "보상소송에서 표준지가 하자 원용(20점)과 이의·심판 거친 개별지가 취소소송 기간(10점)을 판단한다."
+      },
+      "blind": {
+        "id": "compensation_law/36/02",
+        "printed": 2,
+        "primary": "compensation-law-remedies",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "증액소송에서 표준지공시지가의 위법을 원용할 수 있는지와 개별공시지가 불복의 제소기간을 묻는다."
+      }
+    },
+    {
+      "id": "compensation_law/36/03",
+      "classification": "agree",
+      "proposed": {
+        "id": "compensation_law/36/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "compensation-law-litigation",
+        "secondary": [
+          "compensation-law-sanctions"
+        ],
+        "confidence": "low",
+        "reason": "동점 중 선행하는 변경재결 후 소송대상이 대표이고 과징금 대체와 미납조치가 보조다."
+      },
+      "blind": {
+        "id": "compensation_law/36/03",
+        "printed": 3,
+        "primary": "compensation-law-litigation",
+        "secondary": [
+          "compensation-law-sanctions"
+        ],
+        "confidence": "medium",
+        "reason": "동점 중 변경명령 재결과 후속 변경처분 뒤 소송 대상을 먼저 묻고 대체 과징금·미납조치를 별도로 묻는다."
+      }
+    },
+    {
+      "id": "compensation_law/36/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "compensation_law/36/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "compensation-law-acts",
+        "secondary": [
+          "compensation-law-litigation"
+        ],
+        "confidence": "low",
+        "reason": "기본행위와 인가의 하자를 구분하고 경쟁업자가 제기할 소송의 형태를 판단한다."
+      },
+      "blind": {
+        "id": "compensation_law/36/04",
+        "printed": 4,
+        "primary": "compensation-law-acts",
+        "secondary": [
+          "compensation-law-litigation"
+        ],
+        "confidence": "high",
+        "reason": "평가법인 설립행위의 하자가 그 인가에 미치는 효력과 독립해 다툴 소송의 형태를 묻는다."
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "accounting/36/11",
+      "decision": "blind",
+      "primary": "accounting-ppe",
+      "secondary_accepted": [
+        "accounting-errors"
+      ],
+      "reason": "일상 유지비와 성능개선 자본적 지출을 구별한 뒤 변경된 잔여연수·잔존가치를 전진 적용한 상각비를 따로 산출해 합산한다."
+    },
+    {
+      "id": "accounting/36/38",
+      "decision": "blind",
+      "primary": "accounting-absorption",
+      "secondary_accepted": [],
+      "reason": "같은 생산량에서 전부원가로 단위당 고정제조원가를 제품에 배부해야 손익분기 판매량이 결정되며 별도의 변동원가 손익분기는 묻지 않는다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

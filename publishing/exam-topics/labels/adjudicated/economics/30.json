@@ -1,0 +1,49 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "economics/30/05",
+      "decision": "blind",
+      "primary": "economics-production",
+      "secondary_accepted": [
+        "economics-cost"
+      ],
+      "reason": "기술진보 유형에 따른 등량곡선과 상대 한계생산 변화 외에 ㄱ·ㄷ은 평균·한계비용곡선 이동을 따로 묻는다."
+    },
+    {
+      "id": "economics/30/13",
+      "decision": "blind",
+      "primary": "economics-competition",
+      "secondary_accepted": [
+        "economics-cost"
+      ],
+      "reason": "손실과 단기 조업 여부를 결정해도 ㄱ·ㄴ의 AC·AVC 기울기는 MC와 각 평균을 별도 비교해야 한다."
+    },
+    {
+      "id": "economics/30/27",
+      "decision": "blind",
+      "primary": "economics-production",
+      "secondary_accepted": [
+        "economics-growth"
+      ],
+      "reason": "생산탄력성·한계생산 판단 외에 ㄹ은 생산성 증가와 인구 감소의 기여를 합해 1인당 산출 증가율을 구한다."
+    },
+    {
+      "id": "economics/30/36",
+      "decision": "proposed",
+      "primary": "economics-gdp",
+      "secondary_accepted": [],
+      "reason": "물가상승률은 주어진 보정값이며 요구량은 인구 증가까지 차감한 1인당 실질GDP 성장률이다."
+    },
+    {
+      "id": "economics/30/40",
+      "decision": "blind",
+      "primary": "economics-profit",
+      "secondary_accepted": [],
+      "reason": "임금과 요소 한계생산 비교는 중간 단계이고, 가격과 한계비용을 일치시킨 이윤극대 산출량이 물음이다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

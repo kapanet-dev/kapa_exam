@@ -1,0 +1,149 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "civil_law/36/02",
+      "decision": "blind",
+      "primary": "civil-law-protected",
+      "secondary_accepted": [],
+      "reason": "⑤는 성년후견 개시에서 본인 의사의 고려와 본인 반대 시 개시 금지를 구별한다."
+    },
+    {
+      "id": "civil_law/36/06",
+      "decision": "blind",
+      "primary": "civil-law-corporation",
+      "secondary_accepted": [
+        "civil-law-liquidation"
+      ],
+      "reason": "②의 설립등기 사항과 달리 ③은 청산인의 청산종결등기 의무와 기한을 묻는다."
+    },
+    {
+      "id": "civil_law/36/07",
+      "decision": "blind",
+      "primary": "civil-law-corporation",
+      "secondary_accepted": [
+        "civil-law-unincorporated-association"
+      ],
+      "reason": "ㄱ의 법인·이사 책임과 달리 ㄴ은 비법인사단 대표자의 직무 외 행위와 피해자의 중과실을 묻는다."
+    },
+    {
+      "id": "civil_law/36/08",
+      "decision": "blind",
+      "primary": "civil-law-liquidation",
+      "secondary_accepted": [
+        "civil-law-corporation",
+        "civil-law-unincorporated-association"
+      ],
+      "reason": "③의 해산결의 정족수 외에 ①·②·④는 정관과 총회, ⑤는 비법인사단 사원 지위의 상속을 묻는다."
+    },
+    {
+      "id": "civil_law/36/09",
+      "decision": "blind",
+      "primary": "civil-law-sectional-ownership",
+      "secondary_accepted": [
+        "civil-law-objects"
+      ],
+      "reason": "①은 증축부에 대한 구분행위를, ②~⑤는 물건의 개수·종물·과실 귀속을 따로 묻는다."
+    },
+    {
+      "id": "civil_law/36/13",
+      "decision": "blind",
+      "primary": "civil-law-agency",
+      "secondary_accepted": [
+        "civil-law-unauthorized"
+      ],
+      "reason": "②는 복대리인 선임 후 원대리권 존속, ⑤는 복임권 흠결과 표현대리의 기본대리권을 묻는다."
+    },
+    {
+      "id": "civil_law/36/15",
+      "decision": "blind",
+      "primary": "civil-law-invalid",
+      "secondary_accepted": [
+        "civil-law-registration"
+      ],
+      "reason": "④의 허가 소급효와 별도로 ⑤는 전매에서 중간자를 생략한 허가와 등기의 유효성을 묻는다."
+    },
+    {
+      "id": "civil_law/36/16",
+      "decision": "blind",
+      "primary": "civil-law-tolling",
+      "secondary_accepted": [
+        "civil-law-servitude"
+      ],
+      "reason": "③은 가압류와 재판상 청구의 중단효, ④는 요역지 공유자 1인의 중단이 다른 공유자에게 미치는 지역권 특칙을 묻는다."
+    },
+    {
+      "id": "civil_law/36/21",
+      "decision": "blind",
+      "primary": "civil-law-real-right",
+      "secondary_accepted": [
+        "civil-law-registration"
+      ],
+      "reason": "③은 미등기 양수인의 사실상 소유권 인정 여부, ⑤는 미분필 토지 일부에 대한 보존등기 가능성을 묻는다."
+    },
+    {
+      "id": "civil_law/36/22",
+      "decision": "proposed",
+      "primary": "civil-law-registration",
+      "secondary_accepted": [],
+      "reason": "ㄱ~ㄷ 모두 해제·화해·현물분할 조정 때 등기가 필요한지를 비교하며 공유물 분할 자체의 요건은 묻지 않는다."
+    },
+    {
+      "id": "civil_law/36/23",
+      "decision": "blind",
+      "primary": "civil-law-limitation",
+      "secondary_accepted": [
+        "civil-law-registration"
+      ],
+      "reason": "④는 재매도·인도 뒤 시효 진행, ①·③은 등기청구권의 채권적 성질과 양도 제한을 묻는다."
+    },
+    {
+      "id": "civil_law/36/31",
+      "decision": "blind",
+      "primary": "civil-law-superficies",
+      "secondary_accepted": [
+        "civil-law-extinction"
+      ],
+      "reason": "③의 구분지상권 설정 주체 외에 ①은 제3자 저당권이 있는 지상권에 혼동 예외가 적용되는지 판단한다."
+    },
+    {
+      "id": "civil_law/36/34",
+      "decision": "blind",
+      "primary": "civil-law-jeonse",
+      "secondary_accepted": [
+        "civil-law-mortgage"
+      ],
+      "reason": "④는 연체차임 공제 후 당사자 사이 정산을, ⑤는 이를 전세권저당권자에게도 대항할 수 있는지 묻는다."
+    },
+    {
+      "id": "civil_law/36/37",
+      "decision": "blind",
+      "primary": "civil-law-pledge",
+      "secondary_accepted": [
+        "civil-law-delivery"
+      ],
+      "reason": "⑤는 근질권의 피담보채권 확정 시점, ④는 동산질권 선의취득의 증명책임을 묻는다."
+    },
+    {
+      "id": "civil_law/36/39",
+      "decision": "blind",
+      "primary": "civil-law-mortgage",
+      "secondary_accepted": [
+        "civil-law-superficies"
+      ],
+      "reason": "ㄱ·ㄷ은 건물 저당권의 효력 범위, ㄴ은 후순위 지상권자가 경매 매수인에게 수목 매수를 청구할 수 있는지 묻는다."
+    },
+    {
+      "id": "civil_law/36/40",
+      "decision": "blind",
+      "primary": "civil-law-joint-mortgage",
+      "secondary_accepted": [
+        "civil-law-mortgage"
+      ],
+      "reason": "④의 공동저당 동시배당 순서 외에 ⑤는 제3취득자가 지출한 유익비의 우선상환 여부를 묻는다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

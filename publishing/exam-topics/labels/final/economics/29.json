@@ -1,0 +1,1042 @@
+{
+  "subject": "economics",
+  "round": "29",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "rows": [
+    {
+      "id": "economics/29/01",
+      "printed": 41,
+      "primary": "economics-equilibrium",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/02",
+      "printed": 42,
+      "primary": "economics-price-controls",
+      "secondary": [
+        "economics-equilibrium"
+      ],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "adjudicator",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "decision_path": [
+        "disagree",
+        "proposed"
+      ]
+    },
+    {
+      "id": "economics/29/03",
+      "printed": 43,
+      "primary": "economics-equilibrium",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/04",
+      "printed": 44,
+      "primary": "economics-equilibrium",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/05",
+      "printed": 45,
+      "primary": "economics-cost",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/06",
+      "printed": 46,
+      "primary": "economics-labor-supply",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/07",
+      "printed": 47,
+      "primary": "economics-price-discrimination",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/08",
+      "printed": 48,
+      "primary": "economics-monopoly-regulation",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/09",
+      "printed": 49,
+      "primary": "economics-competition",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/10",
+      "printed": 50,
+      "primary": "economics-competition",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/11",
+      "printed": 51,
+      "primary": "economics-game",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/12",
+      "printed": 52,
+      "primary": "economics-consumer-opt",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/13",
+      "printed": 53,
+      "primary": "economics-indifference",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/14",
+      "printed": 54,
+      "primary": "economics-production",
+      "secondary": [
+        "economics-cost"
+      ],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "adjudicator",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "decision_path": [
+        "agree_primary_secondary_diff",
+        "secondary_adjudicated"
+      ]
+    },
+    {
+      "id": "economics/29/15",
+      "printed": 55,
+      "primary": "economics-intertemporal",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/16",
+      "printed": 56,
+      "primary": "economics-monopoly",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/17",
+      "printed": 57,
+      "primary": "economics-cost",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/18",
+      "printed": 58,
+      "primary": "economics-pareto",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/19",
+      "printed": 59,
+      "primary": "economics-production",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/20",
+      "printed": 60,
+      "primary": "economics-externality",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/21",
+      "printed": 61,
+      "primary": "economics-gdp",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/22",
+      "printed": 62,
+      "primary": "economics-price-index",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/23",
+      "printed": 63,
+      "primary": "economics-unemployment",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/24",
+      "printed": 64,
+      "primary": "economics-unemployment",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/25",
+      "printed": 65,
+      "primary": "economics-consumption",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/26",
+      "printed": 66,
+      "primary": "economics-investment",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/27",
+      "printed": 67,
+      "primary": "economics-policy-lags",
+      "secondary": [
+        "economics-rules"
+      ],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/28",
+      "printed": 68,
+      "primary": "economics-open-income",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/29",
+      "printed": 69,
+      "primary": "economics-money-demand",
+      "secondary": [
+        "economics-interest"
+      ],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/30",
+      "printed": 70,
+      "primary": "economics-solow",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/31",
+      "printed": 71,
+      "primary": "economics-gdp",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/32",
+      "printed": 72,
+      "primary": "economics-rules",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/33",
+      "printed": 73,
+      "primary": "economics-portfolio",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        },
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/34",
+      "printed": 74,
+      "primary": "economics-mundell",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/35",
+      "printed": 75,
+      "primary": "economics-growth",
+      "secondary": [
+        "economics-factor",
+        "economics-production"
+      ],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "adjudicator",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "decision_path": [
+        "agree_primary_secondary_diff",
+        "secondary_adjudicated"
+      ]
+    },
+    {
+      "id": "economics/29/36",
+      "printed": 76,
+      "primary": "economics-risk-choice",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/37",
+      "printed": 77,
+      "primary": "economics-payments",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/38",
+      "printed": 78,
+      "primary": "economics-ad-as",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/39",
+      "printed": 79,
+      "primary": "economics-ad-as",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "economics/29/40",
+      "printed": 80,
+      "primary": "economics-multiplier",
+      "secondary": [
+        "economics-is-lm"
+      ],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "adjudicator",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "decision_path": [
+        "agree_primary_secondary_diff",
+        "secondary_adjudicated"
+      ]
+    }
+  ]
+}

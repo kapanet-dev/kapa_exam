@@ -1,0 +1,38 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "economics/22/06",
+      "decision": "blind",
+      "primary": "economics-consumer-opt",
+      "secondary_accepted": [
+        "economics-indifference"
+      ],
+      "reason": "완전대체재의 모서리해와 별도로 선호의 이행성과 무차별곡선 비교차의 관계를 판단한다."
+    },
+    {
+      "id": "economics/22/12",
+      "decision": "blind",
+      "primary": "economics-production",
+      "secondary_accepted": [],
+      "reason": "MPK와 투입별 산출 변화, 증가율의 일치는 모두 주어진 선형 생산식에서 바로 나오며 자본축적 동학은 필요 없다."
+    },
+    {
+      "id": "economics/22/15",
+      "decision": "proposed",
+      "primary": "economics-ad-as",
+      "secondary_accepted": [],
+      "reason": "정부지출은 총수요를 늘리는 충격이라는 점으로 공급측 물가충격과 구별하며 인플레이션의 비용은 묻지 않는다."
+    },
+    {
+      "id": "economics/22/23",
+      "decision": "proposed",
+      "primary": "economics-externality",
+      "secondary_accepted": [],
+      "reason": "코즈 협상으로 외부효과를 내부화할 수 없다는 진술이 오류이며 시장실패는 그 상위 개념이다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

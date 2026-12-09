@@ -1,0 +1,2531 @@
+{
+  "schema_version": 2,
+  "taxonomy_version": "0.1.0-draft.7",
+  "review_state": "proposed",
+  "author": "model:gpt-6.2-astra",
+  "independent_reviewer": null,
+  "skills_revision": "4d1412d9d9d29d06a034277097264b2c65193de5",
+  "scope": "1차 5과목·2차 3과목. 모든 영역에 말단 후보가 있으나 공식 세목표도 독립 승인본도 아님.",
+  "subjects": [
+    {
+      "id": "economics",
+      "name_ko": "경제학원론",
+      "exam": 1,
+      "aliases": [
+        "경제원론"
+      ],
+      "areas": [
+        {
+          "id": "economics-micro",
+          "name_ko": "미시경제학",
+          "topics": [
+            {
+              "id": "economics-scarcity",
+              "name_ko": "희소성·기회비용·생산가능곡선"
+            },
+            {
+              "id": "economics-equilibrium",
+              "name_ko": "수요·공급과 균형 이동"
+            },
+            {
+              "id": "economics-elasticity",
+              "name_ko": "수요·공급의 탄력성"
+            },
+            {
+              "id": "economics-price-controls",
+              "name_ko": "가격규제·수량규제"
+            },
+            {
+              "id": "economics-tax-incidence",
+              "name_ko": "조세·보조금의 귀착"
+            },
+            {
+              "id": "economics-surplus",
+              "name_ko": "소비자·생산자잉여와 사중손실"
+            },
+            {
+              "id": "economics-indifference",
+              "name_ko": "무차별곡선",
+              "aliases": [
+                "한계대체율",
+                "MRS"
+              ]
+            },
+            {
+              "id": "economics-consumer-opt",
+              "name_ko": "소비자균형과 예산제약"
+            },
+            {
+              "id": "economics-demand-effects",
+              "name_ko": "소득·대체효과와 보상수요",
+              "aliases": [
+                "슬러츠키 분해"
+              ]
+            },
+            {
+              "id": "economics-revealed",
+              "name_ko": "현시선호·수요의 도출"
+            },
+            {
+              "id": "economics-risk-choice",
+              "name_ko": "불확실성과 기대효용"
+            },
+            {
+              "id": "economics-intertemporal",
+              "name_ko": "기간 간 선택"
+            },
+            {
+              "id": "economics-labor-supply",
+              "name_ko": "소득·여가와 노동공급",
+              "description": "37/53: 임금 변화의 소득·대체효과는 노동공급 방향을 판정하는 과정이다. 별도 보상수요 등 독립 요구가 없으면 demand-effects 보조를 붙이지 않는다."
+            },
+            {
+              "id": "economics-production",
+              "name_ko": "생산함수·등량곡선·규모수익",
+              "description": "27/68–69: 국민경제의 총생산함수라도 주어진 투입의 한계생산·규모수익을 묻는 정태 비교는 여기. 성장률 기여 분해는 growth."
+            },
+            {
+              "id": "economics-cost",
+              "name_ko": "비용최소화와 비용곡선"
+            },
+            {
+              "id": "economics-profit",
+              "name_ko": "이윤극대화와 공급"
+            },
+            {
+              "id": "economics-competition",
+              "name_ko": "완전경쟁의 단기·장기균형"
+            },
+            {
+              "id": "economics-monopoly",
+              "name_ko": "독점의 가격·수량 결정"
+            },
+            {
+              "id": "economics-monopolistic",
+              "name_ko": "독점적 경쟁"
+            },
+            {
+              "id": "economics-oligopoly",
+              "name_ko": "과점·담합"
+            },
+            {
+              "id": "economics-game",
+              "name_ko": "게임이론·전략균형"
+            },
+            {
+              "id": "economics-factor",
+              "name_ko": "요소수요·분배와 경제적 지대",
+              "description": "요소수요·임금결정 및 보상적 임금격차(30/54)."
+            },
+            {
+              "id": "economics-monopsony",
+              "name_ko": "요소시장의 수요독점"
+            },
+            {
+              "id": "economics-inequality",
+              "name_ko": "소득분배지표",
+              "aliases": [
+                "지니계수",
+                "로렌츠곡선"
+              ]
+            },
+            {
+              "id": "economics-pareto",
+              "name_ko": "일반균형과 파레토 효율성"
+            },
+            {
+              "id": "economics-welfare",
+              "name_ko": "사회후생함수와 사회선택"
+            },
+            {
+              "id": "economics-externality",
+              "name_ko": "외부효과와 내부화",
+              "description": "소비자가 다른 소비자의 참여에 따라 수요를 바꾸는 네트워크 외부효과(편승·속물효과)와 시장수요 합산도 포함한다. 정보재의 생산·복제비용과 잠김을 함께 묻는 문제는 information-goods."
+            },
+            {
+              "id": "economics-commons",
+              "name_ko": "공유자원의 과다 이용"
+            },
+            {
+              "id": "economics-public-goods",
+              "name_ko": "공공재·재화의 경합성과 배제성"
+            },
+            {
+              "id": "economics-public-choice",
+              "name_ko": "공공선택·정부실패"
+            },
+            {
+              "id": "economics-asymmetry",
+              "name_ko": "정보비대칭·역선택·도덕적 해이"
+            },
+            {
+              "id": "economics-behavioral",
+              "name_ko": "행동경제학·프레이밍",
+              "description": "30/51: 질문의 표현에 따라 선택이 달라지는 프레이밍. 위험선호 자체와 구분한다."
+            },
+            {
+              "id": "economics-market-failure",
+              "name_ko": "시장실패의 원인과 유형",
+              "description": "35/48처럼 여러 실패 요인을 식별·비교할 때. 개별 외부성의 해법이면 externality를 쓴다."
+            },
+            {
+              "id": "economics-price-discrimination",
+              "name_ko": "가격차별",
+              "description": "30/58: 시장 분할·가격차별의 요건과 효과."
+            },
+            {
+              "id": "economics-monopoly-regulation",
+              "name_ko": "독점가격·독점력 규제",
+              "description": "35/50·56: 한계비용가격 등 규제 결과. 단순 독점가격 결정이나 가격차별과 구별한다."
+            },
+            {
+              "id": "economics-portfolio",
+              "name_ko": "위험자산의 결합과 분산투자",
+              "description": "상태별 수익을 결합해 위험을 분산하거나 헤지하는 자산 비중을 구한다. 기대효용함수로 선호를 비교하는 문제가 아니다."
+            },
+            {
+              "id": "economics-information-goods",
+              "name_ko": "정보재의 비용구조·네트워크효과·잠김",
+              "description": "초기 개발비와 복제 한계비용, 네트워크 쏠림과 전환비용에 의한 잠김을 정보재 시장의 특성으로 함께 다룬다. 정보비대칭 문제와 구별한다."
+            }
+          ],
+          "scope_kind": "current",
+          "scope_note": "시장구조 비교에서는 정답과 오답을 가르는 명제의 구조를 대표로 삼는다. 33/48은 독점적 경쟁의 균형가격을 P=MC로 쓴 칸이 판별점이다. 같은 비교의 다른 열은 보조가 아니다. 양쪽 모두 동등하게 판별되고 중심 요구도 없을 때만 첫 언급을 쓴다(27/54는 두 한계수입곡선의 기울기를 대칭 비교)."
+        },
+        {
+          "id": "economics-macro",
+          "name_ko": "거시경제학",
+          "topics": [
+            {
+              "id": "economics-gdp",
+              "name_ko": "GDP의 측정",
+              "aliases": [
+                "국민소득계정",
+                "국내총생산"
+              ],
+              "description": "개방경제에서도 소득·지출 항등식만으로 순수출·경상수지를 역산하면 대표(27/70, 30/64, 33/61, 35/63). 35/61은 실질GDP 성장률이 대표, 고정 바스켓 CPI 상승률을 별도로 요구하므로 price-index가 보조다."
+            },
+            {
+              "id": "economics-price-index",
+              "name_ko": "물가지수와 실질·명목 변수"
+            },
+            {
+              "id": "economics-multiplier",
+              "name_ko": "국민소득결정과 승수"
+            },
+            {
+              "id": "economics-consumption",
+              "name_ko": "소비·저축 이론"
+            },
+            {
+              "id": "economics-investment",
+              "name_ko": "투자이론과 자본의 사용자비용"
+            },
+            {
+              "id": "economics-loanable",
+              "name_ko": "저축·투자와 대부자금시장",
+              "description": "35/67·70: 저축과 투자의 일치(S=I)를 이용한 자금시장 균형. 국민계정 정의만 묻는 경우와 구분한다."
+            },
+            {
+              "id": "economics-money-demand",
+              "name_ko": "화폐수요와 화폐수량설",
+              "description": "화폐수량설은 통화량·유통속도·물가·실질산출의 관계를 다룬다. 32/65는 수량방정식 계산이 아니라 화폐중립성의 귀결(통화정책이 장기 실업률을 바꾸지 못함)을 묻는 이 말단의 개념 예시다. 정책수단·전달경로 자체는 monetary, 학파 간 가정 비교는 macro-schools다."
+            },
+            {
+              "id": "economics-money-supply",
+              "name_ko": "통화공급과 화폐승수"
+            },
+            {
+              "id": "economics-monetary",
+              "name_ko": "통화정책 수단과 전달경로"
+            },
+            {
+              "id": "economics-interest",
+              "name_ko": "이자율·채권가격과 기간구조",
+              "description": "명목·실질이자율, 피셔효과 및 세후 실질금리(30/69)."
+            },
+            {
+              "id": "economics-is-lm",
+              "name_ko": "IS–LM 균형과 구축효과"
+            },
+            {
+              "id": "economics-liquidity-trap",
+              "name_ko": "유동성함정",
+              "description": "유동성함정 자체가 풀이의 핵심이면 이 말단. 같은 LM의 수평구간을 설명하는 것만으로 is-lm을 더하지 않는다."
+            },
+            {
+              "id": "economics-ad-as",
+              "name_ko": "총수요·총공급과 경제충격",
+              "description": "27/65·33/76: IS–LM을 사용해도 최종 요구가 물가별 산출(총수요곡선) 도출이면 대표이며 같은 도출의 IS–LM은 보조가 아니다."
+            },
+            {
+              "id": "economics-inflation",
+              "name_ko": "인플레이션의 비용과 효과"
+            },
+            {
+              "id": "economics-phillips",
+              "name_ko": "필립스곡선과 기대"
+            },
+            {
+              "id": "economics-unemployment",
+              "name_ko": "실업의 측정·유형과 균형실업률"
+            },
+            {
+              "id": "economics-fiscal",
+              "name_ko": "재정정책·조세와 정부부채"
+            },
+            {
+              "id": "economics-rules",
+              "name_ko": "규칙과 재량·시간불일치"
+            },
+            {
+              "id": "economics-policy-lags",
+              "name_ko": "정책시차와 자동안정화장치"
+            },
+            {
+              "id": "economics-cycles",
+              "name_ko": "경기변동과 경기지표"
+            },
+            {
+              "id": "economics-solow",
+              "name_ko": "솔로우 성장모형과 균제상태"
+            },
+            {
+              "id": "economics-golden-rule",
+              "name_ko": "황금률 자본축적",
+              "description": "균제상태 자체가 아니라 소비 극대 황금률 조건을 시험하면 이 말단. 동일 조건 재진술만으로 solow를 중복 부여하지 않는다."
+            },
+            {
+              "id": "economics-growth",
+              "name_ko": "장기성장·성장회계와 내생적 성장"
+            },
+            {
+              "id": "economics-development",
+              "name_ko": "경제발전·성장격차"
+            },
+            {
+              "id": "economics-macro-schools",
+              "name_ko": "거시학파의 가정과 정책 견해",
+              "description": "35/78: 학파 간 가정·정책 효과의 비교가 요구될 때."
+            },
+            {
+              "id": "economics-okun",
+              "name_ko": "산출과 실업의 관계(오쿤 법칙)",
+              "description": "실질산출의 성장·갭과 실업률 변동의 정량적 관계를 묻는다. 물가상승률과 실업의 관계인 필립스곡선과 구별한다."
+            },
+            {
+              "id": "economics-money-functions",
+              "name_ko": "화폐의 유형과 기능",
+              "description": "상품화폐·명령화폐의 내재가치와 교환매개·가치저장·가치척도 기능을 구분한다. 통화량·승수·화폐수요의 결정이 아니다."
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "economics-international",
+          "name_ko": "국제경제학",
+          "scope_note": "Q-Net 거시경제학 세부 8 국제경제학을 교차회차 검색용 독립 영역으로 승격. 비교우위·교환이익은 두 개인의 예로 제시된 경우도 포함한다. 생산가능곡선 자체나 일반 기회비용은 미시경제학이다.",
+          "topics": [
+            {
+              "id": "economics-specialization",
+              "name_ko": "기회비용과 비교우위에 의한 교환"
+            },
+            {
+              "id": "economics-trade",
+              "name_ko": "무역이론·교역조건(헥셔–올린·신무역이론)",
+              "aliases": [
+                "국제무역이론과 교역조건"
+              ],
+              "description": "33/58: 정책 없는 자유무역 개시 전후 수입과 잉여 변화도 포함. 관세·쿼터 도입 효과는 tariff."
+            },
+            {
+              "id": "economics-tariff",
+              "name_ko": "무역정책의 후생효과(관세·쿼터·수출보조금)",
+              "aliases": [
+                "관세·수입할당과 무역정책"
+              ]
+            },
+            {
+              "id": "economics-payments",
+              "name_ko": "국제수지·자본이동",
+              "description": "국제수지 계정·자본이동뿐 아니라 환율 변화 뒤 무역·경상수지가 조정되는 방향과 시차(J커브, 마셜–러너 조건)를 포함한다. 환율 자체의 결정·평가와 구별한다."
+            },
+            {
+              "id": "economics-open-income",
+              "name_ko": "개방경제 국민소득과 대외승수",
+              "description": "30/65 및 37/78: 수입누출이 있는 개방경제 균형·승수. 동일 승수 식을 일반 multiplier로 다시 붙이지 않는다. 33/66: 수출 증가가 균형소득·수입에 미치는 승수효과. 항등식 잔액 역산은 gdp."
+            },
+            {
+              "id": "economics-fx",
+              "name_ko": "외환시장·명목환율과 실질환율"
+            },
+            {
+              "id": "economics-fx-parity",
+              "name_ko": "구매력평가·이자율평가"
+            },
+            {
+              "id": "economics-mundell",
+              "name_ko": "먼델–플레밍 모형과 환율제도"
+            },
+            {
+              "id": "economics-integration",
+              "name_ko": "무역협정·경제통합의 후생효과"
+            },
+            {
+              "id": "economics-global-finance",
+              "name_ko": "국제금융·국제통화제도"
+            },
+            {
+              "id": "economics-exchange-regimes",
+              "name_ko": "환율제도의 구분과 정책제약",
+              "description": "35/74: 환율제도의 일반 성질. 먼델–플레밍 모형이 명시돼 효과를 계산하면 mundell."
+            }
+          ],
+          "scope_kind": "current"
+        }
+      ]
+    },
+    {
+      "id": "civil_law",
+      "name_ko": "민법",
+      "exam": 1,
+      "aliases": [],
+      "areas": [
+        {
+          "id": "civil-law-general",
+          "name_ko": "민법총칙",
+          "topics": [
+            {
+              "id": "civil-law-sources",
+              "name_ko": "법원·관습법·조리"
+            },
+            {
+              "id": "civil-law-good-faith",
+              "name_ko": "신의성실·권리남용"
+            },
+            {
+              "id": "civil-law-capacity",
+              "name_ko": "권리능력·의사능력·행위능력"
+            },
+            {
+              "id": "civil-law-protected",
+              "name_ko": "제한능력자와 상대방 보호"
+            },
+            {
+              "id": "civil-law-domicile",
+              "name_ko": "주소·부재·실종선고"
+            },
+            {
+              "id": "civil-law-corporation",
+              "name_ko": "법인의 설립·능력·기관"
+            },
+            {
+              "id": "civil-law-objects",
+              "name_ko": "물건·주물과 종물·원물과 과실"
+            },
+            {
+              "id": "civil-law-juristic",
+              "name_ko": "법률행위의 성립·해석·목적"
+            },
+            {
+              "id": "civil-law-social",
+              "name_ko": "반사회질서·불공정한 법률행위"
+            },
+            {
+              "id": "civil-law-declaration",
+              "name_ko": "진의 아닌 의사표시·통정허위표시",
+              "description": "비진의·통정허위표시의 효력 또는 그 증명책임이 정오를 가를 때 사용한다. 27/09는 ⑤ 착오의 중과실 입증책임이 판별점이므로 mistake이며, 문두의 포괄적 표현이 우선하지 않는다."
+            },
+            {
+              "id": "civil-law-mistake",
+              "name_ko": "착오·사기·강박",
+              "description": "35/10: 착오 요건이 대표, 통정허위표시도 독립적으로 판단해야 하면 declaration을 보조로."
+            },
+            {
+              "id": "civil-law-notice",
+              "name_ko": "의사표시의 효력발생·수령능력"
+            },
+            {
+              "id": "civil-law-agency",
+              "name_ko": "대리권·대리행위와 복대리"
+            },
+            {
+              "id": "civil-law-unauthorized",
+              "name_ko": "무권대리·표현대리"
+            },
+            {
+              "id": "civil-law-invalid",
+              "name_ko": "무효·취소·추인",
+              "description": "35/15: 무효·취소뿐 아니라 허가 전 유동적 무효도 포함한다."
+            },
+            {
+              "id": "civil-law-conditions",
+              "name_ko": "조건과 기한"
+            },
+            {
+              "id": "civil-law-period",
+              "name_ko": "기간의 기산·만료",
+              "description": "27/17: 권리를 행사할 수 있는 최종 일시의 산정이 대표. 추인 가능 시점과 취소권 행사기간이라는 별도 법리가 필요하면 invalid 보조."
+            },
+            {
+              "id": "civil-law-limitation",
+              "name_ko": "소멸시효의 대상·기산점·기간"
+            },
+            {
+              "id": "civil-law-tolling",
+              "name_ko": "소멸시효의 중단·정지·완성 효과",
+              "description": "30/19: 소멸시효 완성의 효과·중단·정지와 제척기간의 차이. 단순 기산점은 limitation."
+            },
+            {
+              "id": "civil-law-rights-types",
+              "name_ko": "권리의 종류·분류",
+              "description": "30/2: 형성권 등 권리 유형의 구별. 물권의 종류·효력 문제와 구별한다."
+            },
+            {
+              "id": "civil-law-liquidation",
+              "name_ko": "법인의 해산·청산",
+              "description": "법인의 해산 후 청산 목적·청산기관의 권한."
+            },
+            {
+              "id": "civil-law-unincorporated-association",
+              "name_ko": "법인 아닌 사단",
+              "description": "30/8·35/5: 비법인사단의 성립·재산관계와 대표. 청산과 구분한다."
+            }
+          ],
+          "anchor": {
+            "law_id": "law/001706",
+            "source_path": "sources/laws/related-provisions/civil-act.json",
+            "coverage": "related_articles"
+          },
+          "aliases": [
+            "총칙"
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "civil-law-property",
+          "name_ko": "물권법",
+          "topics": [
+            {
+              "id": "civil-law-real-right",
+              "name_ko": "물권법정주의·물권의 효력",
+              "description": "35/21: 물권의 종류·법정주의·대세효. 민법 일반의 권리분류(30/2)와 구별. 33/22: 여러 물권에 공통되는 물권적 청구권은 여기. 소유권에 기한 청구만을 물으면 vindication."
+            },
+            {
+              "id": "civil-law-real-change",
+              "name_ko": "물권변동과 공시·공신"
+            },
+            {
+              "id": "civil-law-registration",
+              "name_ko": "부동산물권변동과 등기",
+              "description": "부동산물권변동의 등기 요건·추정력 및 그 등기를 누가 공동 또는 단독으로 신청하는지를 포함한다(25/09). 민법 물권편에 부수된 실제 기출 경계다. 등기법 절차 전체를 민법의 독립 영역으로 편입하지 않는다."
+            },
+            {
+              "id": "civil-law-delivery",
+              "name_ko": "동산의 인도·선의취득",
+              "description": "35/24: 동산 선의취득 요건이 결론이면 대표. 질권이 배경일 뿐이면 pledge를 덧붙이지 않는다."
+            },
+            {
+              "id": "civil-law-extinction",
+              "name_ko": "물권의 소멸·혼동"
+            },
+            {
+              "id": "civil-law-possession",
+              "name_ko": "점유의 취득·승계·추정"
+            },
+            {
+              "id": "civil-law-possessor",
+              "name_ko": "점유자와 회복자의 관계·준점유"
+            },
+            {
+              "id": "civil-law-ownership",
+              "name_ko": "소유권의 내용·상린관계"
+            },
+            {
+              "id": "civil-law-vindication",
+              "name_ko": "소유물반환·방해제거·방해예방청구",
+              "description": "30/22·35/22: 청구의 근거가 소유권이면 여기에 둔다. 점유 자체에 기한 반환·예방과 분리."
+            },
+            {
+              "id": "civil-law-prescription",
+              "name_ko": "취득시효"
+            },
+            {
+              "id": "civil-law-accession",
+              "name_ko": "선점·습득·첨부"
+            },
+            {
+              "id": "civil-law-coownership",
+              "name_ko": "공유·합유·총유"
+            },
+            {
+              "id": "civil-law-title-trust",
+              "name_ko": "명의신탁과 부동산실명"
+            },
+            {
+              "id": "civil-law-superficies",
+              "name_ko": "지상권·법정지상권"
+            },
+            {
+              "id": "civil-law-servitude",
+              "name_ko": "지역권"
+            },
+            {
+              "id": "civil-law-jeonse",
+              "name_ko": "전세권"
+            },
+            {
+              "id": "civil-law-lien",
+              "name_ko": "유치권"
+            },
+            {
+              "id": "civil-law-pledge",
+              "name_ko": "질권·권리질권"
+            },
+            {
+              "id": "civil-law-mortgage",
+              "name_ko": "저당권의 성립·효력·실행"
+            },
+            {
+              "id": "civil-law-joint-mortgage",
+              "name_ko": "공동저당·근저당"
+            },
+            {
+              "id": "civil-law-atypical",
+              "name_ko": "비전형담보·양도담보·가등기담보"
+            },
+            {
+              "id": "civil-law-grave-site-right",
+              "name_ko": "분묘기지권",
+              "description": "23/33·24/37·32/33: 성립·효력 등 관습법상 물권이 직접 쟁점일 때."
+            },
+            {
+              "id": "civil-law-possessory-return",
+              "name_ko": "점유물반환청구권",
+              "description": "점유 침탈로 점유를 잃고 반환을 요구하는 경우. 30/29·29/33에서 침탈 및 방해 명제를 나누어 읽는다."
+            },
+            {
+              "id": "civil-law-possessory-interference",
+              "name_ko": "점유방해제거·방해예방청구권",
+              "description": "점유를 유지한 채 방해의 제거·예방을 청구한다(30/29·29/33). 소유권에 기한 청구는 vindication.",
+              "aliases": [
+                "점유방해배제청구권",
+                "점유방해제거청구권",
+                "점유방해예방청구권"
+              ]
+            },
+            {
+              "id": "civil-law-sectional-ownership",
+              "name_ko": "구분소유와 집합건물",
+              "description": "27/33: 전유·공용부분, 대지사용권, 관리단의 실체법 관계. 구분건물 등기기록·등기신청 절차는 1차 관계법규에서 찾는다."
+            }
+          ],
+          "anchor": {
+            "law_id": "law/001706",
+            "source_path": "sources/laws/related-provisions/civil-act.json",
+            "coverage": "related_articles"
+          },
+          "aliases": [
+            "물권"
+          ],
+          "scope_kind": "current"
+        }
+      ],
+      "scope_note": "민법 제1편 총칙·제2편 물권만. 제3편 채권·제4편 친족·제5편 상속은 독립 분류하지 않는다. 사례의 계약·가족관계는 문맥일 수 있다."
+    },
+    {
+      "id": "real_estate",
+      "name_ko": "부동산학원론",
+      "exam": 1,
+      "aliases": [],
+      "areas": [
+        {
+          "id": "real-estate-general",
+          "name_ko": "부동산학 총론",
+          "topics": [
+            {
+              "id": "real-estate-concept",
+              "name_ko": "부동산의 개념·분류와 권리"
+            },
+            {
+              "id": "real-estate-attributes",
+              "name_ko": "토지·건물의 특성과 부동산활동"
+            },
+            {
+              "id": "real-estate-industry-classification",
+              "name_ko": "부동산업의 산업분류",
+              "description": "한국표준산업분류에서 부동산업에 속하는 업종과 세분류를 구분한다. 부동산 자체의 물리·법적 분류와 다르다."
+            },
+            {
+              "id": "real-estate-building-area",
+              "name_ko": "건축물 면적의 구분과 산정",
+              "description": "전용·공용면적 등의 산정 경계와 포함·제외 부분을 구분한다. 오피스텔 전용면적의 외벽 기준선이 예이며, 대지에 대한 밀도비율 산정은 development-density."
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "real-estate-market-studies",
+          "name_ko": "부동산시장",
+          "topics": [
+            {
+              "id": "real-estate-market",
+              "name_ko": "부동산시장의 특성과 효율성"
+            },
+            {
+              "id": "real-estate-spatial",
+              "name_ko": "지대·입지 및 도시공간구조",
+              "description": "30/106: 주거 분리·여과를 포함한 입지·도시공간 현상."
+            },
+            {
+              "id": "real-estate-four-quadrant",
+              "name_ko": "자산시장·공간시장과 4사분면"
+            },
+            {
+              "id": "real-estate-transaction-information",
+              "name_ko": "부동산 거래정보·정보관리제도",
+              "description": "30/109: 거래정보체계와 공적 정보관리정책; 등기상 권리 순위와 다르다."
+            },
+            {
+              "id": "real-estate-transaction-reporting",
+              "name_ko": "부동산 거래신고",
+              "description": "거래계약의 체결·해제 등 신고의무자, 기한 및 예외를 판별한다. 거래정보체계의 기능이나 중개계약의 성립과 구별한다."
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "real-estate-policy",
+          "name_ko": "부동산정책",
+          "topics": [
+            {
+              "id": "real-estate-housing",
+              "name_ko": "주택정책·임대료 규제"
+            },
+            {
+              "id": "real-estate-land",
+              "name_ko": "토지정책과 개발이익 환수"
+            },
+            {
+              "id": "real-estate-intervention",
+              "name_ko": "시장실패와 정부개입"
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "real-estate-investment",
+          "name_ko": "부동산투자",
+          "topics": [
+            {
+              "id": "real-estate-returns",
+              "name_ko": "투자수익·레버리지",
+              "description": "30/90·35/114: 투자 성과나 지분수익을 구하면 대표. ROI 등 투자비율이 먼저 나와도 상환능력을 오판한 보기가 판별점이면 underwriting(27/102). ROI와 DCR을 각각 요구하면 별개다(29/92)."
+            },
+            {
+              "id": "real-estate-discount",
+              "name_ko": "할인현금흐름·NPV·IRR",
+              "description": "27/108·33/99·102: 투자채택 판단 없이 순수 화폐의 시간가치(단일액·연금의 현가·종가, 등가비교)만 물어도 포함. 대출잔액·상환표 자체는 mortgage-repayment."
+            },
+            {
+              "id": "real-estate-portfolio",
+              "name_ko": "위험과 포트폴리오"
+            },
+            {
+              "id": "real-estate-non-discounted",
+              "name_ko": "비할인 투자분석",
+              "description": "시간가치를 반영하지 않는 회계적수익률법·단순회수기간법·승수법의 구분과 투자 판단을 다룬다. 할인현금흐름 계산이나 레버리지 효과가 아니다."
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "real-estate-finance",
+          "name_ko": "부동산금융",
+          "topics": [
+            {
+              "id": "real-estate-securities",
+              "name_ko": "저당유동화와 MBS"
+            },
+            {
+              "id": "real-estate-reits",
+              "name_ko": "부동산투자회사·펀드"
+            },
+            {
+              "id": "real-estate-project",
+              "name_ko": "프로젝트금융·신탁"
+            },
+            {
+              "id": "real-estate-reverse",
+              "name_ko": "역저당·주택연금"
+            },
+            {
+              "id": "real-estate-mortgage-repayment",
+              "name_ko": "주택저당대출·상환방식",
+              "description": "저당대출의 구조·원리금 상환액. 심사 지표와 구분."
+            },
+            {
+              "id": "real-estate-underwriting",
+              "name_ko": "대출심사·담보·상환능력 지표",
+              "description": "35/106: LTV 등 대출한도·상환능력 판단. 일반 투자수익률과 다르다. 33/101: 대출위험 혼합문항에서 소득 기준 상환능력(DSR)과 담보 기준 LTV의 구별이 판별점이면 대표. 상환방식별 듀레이션·조기상환 위험을 따로 비교하면 mortgage-repayment 보조. 27/102: DCR<1이면 NOI만으로 원리금을 충당하지 못한다는 판단이 정오를 가른다. 먼저 언급된 ROI가 대표나 보조가 되지 않는다."
+            },
+            {
+              "id": "real-estate-capital-cost",
+              "name_ko": "자본조달 방식·자본비용",
+              "description": "27/98·111: 지분·메자닌·부채 조달형태의 식별 및 WACC 자체의 계산. 주어진 WACC로 투자안을 할인만 하면 discount."
+            },
+            {
+              "id": "real-estate-housing-finance",
+              "name_ko": "주택금융의 기능과 유형",
+              "description": "주택 구매력 지원, 소비금융과 공급자 개발금융의 차이, 장기 융자의 유동성 제약을 구분한다. 저당채권 유동화의 구조 자체는 securities."
+            },
+            {
+              "id": "real-estate-housing-credit-guarantee",
+              "name_ko": "주택금융 신용보증과 보증기금",
+              "description": "보증 대상·기금의 법정 용도와 여유자금의 운용을 구분한다. 개별 대출의 담보·상환능력 심사나 주택연금과 구별한다."
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "real-estate-development",
+          "name_ko": "부동산개발·관리",
+          "topics": [
+            {
+              "id": "real-estate-management",
+              "name_ko": "자산·시설·임대관리",
+              "description": "35/119: 비율임대차 등 임대관리 계약. 가격으로서 임대료를 평가하는 것이 아니다."
+            },
+            {
+              "id": "real-estate-marketing",
+              "name_ko": "마케팅과 상권분석"
+            },
+            {
+              "id": "real-estate-development-process",
+              "name_ko": "개발사업의 방식·절차",
+              "description": "30/111·114–115, 35/90·112·120: 사업방식 선택·진행 절차."
+            },
+            {
+              "id": "real-estate-development-risk",
+              "name_ko": "개발 타당성·위험분석",
+              "description": "30/113: 개발안의 타당성·위험 분석. 절차 이름만 묻는 경우와 다르다."
+            },
+            {
+              "id": "real-estate-development-density",
+              "name_ko": "대지의 건폐율·용적률 산정",
+              "description": "계획시설 저촉·지정 건축선·지하 주차장 등의 면적 산입 여부를 가려 대지면적 대비 건축면적·용적률 산정용 연면적의 비율을 구한다. 지적 사정면적과 다르다."
+            },
+            {
+              "id": "real-estate-planning-infrastructure",
+              "name_ko": "도시 기반시설의 종류와 기능",
+              "description": "국토계획법상 교통·공간·유통공급시설 등 기반시설의 기능별 분류를 묻는다. 도시정비법의 정비기반시설 해당 여부는 renewal-infrastructure."
+            },
+            {
+              "id": "real-estate-renewal-infrastructure",
+              "name_ko": "정비기반시설의 범위",
+              "description": "도시정비법상 정비기반시설의 정의와 시설별 해당 여부를 판별한다. 국토계획법의 기능별 분류와 구분한다."
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "real-estate-broker-services",
+          "name_ko": "부동산중개",
+          "topics": [
+            {
+              "id": "real-estate-brokerage",
+              "name_ko": "중개활동·계약"
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "real-estate-taxation",
+          "name_ko": "부동산조세",
+          "topics": [
+            {
+              "id": "real-estate-tax-type",
+              "name_ko": "취득·보유·이전 과세"
+            },
+            {
+              "id": "real-estate-tax-shift",
+              "name_ko": "조세의 귀착과 자본화",
+              "description": "33/111: 조세귀착뿐 아니라 부동산 거래세로 거래량이 감소하여 발생하는 사중손실 계산도 포함. 세목 식별은 tax-type."
+            },
+            {
+              "id": "real-estate-rental-income-tax",
+              "name_ko": "임대사업의 과세소득과 세액",
+              "description": "임대사업 세전현금수지에서 원금상환·감가상각·대체충당금 등을 조정하여 과세소득과 세액을 구한다. 세후 투자수익률 산정과 구분한다."
+            },
+            {
+              "id": "real-estate-tax-classification",
+              "name_ko": "조세의 일반 분류기준",
+              "description": "담세능력 고려 여부 등 기준에 따라 인세·물세, 직접세·간접세 등을 구분한다. 취득·보유·이전 단계별 개별 세목이나 전가의 경제적 효과가 아니다."
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "real-estate-valuation",
+          "name_ko": "부동산감정평가",
+          "topics": [
+            {
+              "id": "real-estate-value",
+              "name_ko": "가치이론·가격원칙"
+            },
+            {
+              "id": "real-estate-comparison",
+              "name_ko": "비교방식·거래사례비교법",
+              "description": "매매사례 비교로 가격을 산정하는 경우. 비준임료(30/101)는 rent-valuation."
+            },
+            {
+              "id": "real-estate-cost",
+              "name_ko": "원가방식·원가법",
+              "description": "35/92·93: 재조달원가와 감가수정으로 가치를 산정한다. 27/104: 복합부동산 사례에서 원가법으로 건물값을 산정·공제해 토지단가를 추출하면 여기. 단순 거래사례 보정과 구분한다."
+            },
+            {
+              "id": "real-estate-income",
+              "name_ko": "수익방식·수익환원법",
+              "description": "30/103·105, 35/94·98·113 및 27/99·100: 대상의 순수익·환원율·수익가액을 구할 때 쓴다. NOI가 주어져도 묻는 것이 투자성과이면 returns, 부채감당능력이면 underwriting(27/102)."
+            },
+            {
+              "id": "real-estate-rent-valuation",
+              "name_ko": "임대료 감정평가",
+              "description": "30/101: 비준임료 등 임대료를 구하는 평가. 임대차 관리와 다르다."
+            },
+            {
+              "id": "real-estate-asset-method",
+              "name_ko": "물건·권리별 평가방법과 가액 산정 특칙",
+              "description": "대상물건·권리의 종류에 따라 주된 평가방법을 선택하거나(35/96), 그 대상에만 적용되는 평가 규정이나 가액 산정 특칙을 판별할 때 쓴다. 35/100은 구분소유 여부에 따른 토지·건물 일괄평가 규정, 37/118은 광업권 평가에서 광업재단가액에서 뺄 현존시설 가액에 과잉유휴시설을 포함하는지가 판별점이다. 평가단위의 일반 원칙은 valuation-premises, 원가·비교·수익방식 자체의 계산은 해당 방식 말단이다. 33/119는 기업·항공기가 보기에 있어도 적정한 실거래가의 거래시점 요건을 묻는 qualifying-land-sale이다."
+            },
+            {
+              "id": "real-estate-reconciliation",
+              "name_ko": "시산가액 검토·조정",
+              "description": "30/104: 여러 방법이 낸 시산가액의 검토·조정. 35/95와 같은 가격원칙은 value."
+            },
+            {
+              "id": "real-estate-public-pricing",
+              "name_ko": "부동산 가격공시",
+              "description": "표준지·주택 등의 가격공시제도와 그 공시를 위한 조사·기재를 다룬다. 32/91·37/86은 현장에서 확인한 경사도·도로 폭·접면 수를 표준지조사평가보고서의 지형지세·도로접면 항목에 어떻게 기재할지 묻는다. 비교표준지로 대상토지 가격을 보정·산출하는 문제는 land-standard다."
+            },
+            {
+              "id": "real-estate-valuation-process",
+              "name_ko": "감정평가 절차",
+              "description": "평가 업무의 단계와 순서. 30/99의 지역분석 자체는 valuation-analysis."
+            },
+            {
+              "id": "real-estate-valuation-analysis",
+              "name_ko": "지역·개별분석과 최유효이용",
+              "description": "30/99·102, 35/97: 가치형성요인의 분석과 최유효이용 판단."
+            },
+            {
+              "id": "real-estate-assessed-area",
+              "name_ko": "사정면적과 지적 면적단위 환산",
+              "description": "29/84: 임야대장의 옛 면적단위(정·단·무·보)를 환산하고 공부의 등록 단위·끝수 처리에 따라 평가서에 기재할 사정면적을 정한다. 평가업무 단계나 가격 산정이 아니다."
+            },
+            {
+              "id": "real-estate-valuation-premises",
+              "name_ko": "현황·조건부 평가와 평가단위",
+              "description": "현황기준의 예외인 감정평가조건의 허용·검토와 평가 대상의 단위(개별·일괄·구분·부분)를 구별한다. 28/106은 조건부평가를 부분평가로 잘못 정의한 보기가 판별점이다."
+            },
+            {
+              "id": "real-estate-land-standard",
+              "name_ko": "공시지가기준법과 비교표준지 보정",
+              "description": "비교표준지 선정, 시점수정, 지역·개별요인 및 그 밖의 요인 보정으로 대상토지 단가나 비교치를 산출한다. 가격공시 절차나 거래사례비교법과 구별한다."
+            },
+            {
+              "id": "real-estate-qualifying-land-sale",
+              "name_ko": "토지평가의 기준이 되는 적정한 실거래가",
+              "description": "공시지가 대신 거래가격을 평가기준으로 인정하기 위한 신고·거래시점·가격수준 요건을 판단한다. 사례가격을 보정하는 계산이나 물건별 주된 평가방법 선택이 아니다."
+            },
+            {
+              "id": "real-estate-valuation-data",
+              "name_ko": "감정평가 자료의 분류와 확인",
+              "description": "확인자료·사례자료·요인자료의 기능과 종류를 구별한다. 평가절차의 순서나 사례가격의 보정과 구분한다."
+            },
+            {
+              "id": "real-estate-engagement",
+              "name_ko": "감정평가 의뢰의 수임과 제한",
+              "description": "의뢰 목적의 위법·부당성, 공정성, 인력·전문성 등 수임 제한 사유를 구분한다. 감정평가조건의 부가 요청 자체와 수임 거절 사유의 차이가 판별점이다."
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "real-estate-economy",
+          "name_ko": "부동산경제",
+          "scope_note": "공식 각론의 부동산경제: 수요·공급 및 경기변동. 시장 영역은 시장구조·입지·효율성 해석을 다룬다.",
+          "topics": [
+            {
+              "id": "real-estate-supply",
+              "name_ko": "수요·공급과 탄력성"
+            },
+            {
+              "id": "real-estate-cycle",
+              "name_ko": "경기변동·거미집 모형"
+            },
+            {
+              "id": "real-estate-economic-measures",
+              "name_ko": "부동산 경제변수·측정",
+              "description": "35/103: 유량·저량 구분 등 경제변수의 측정단위."
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "real-estate-rights",
+          "name_ko": "부동산권리분석",
+          "scope_note": "공식 각론의 권리분석: 거래·경매 대상 물건의 공시·권리관계와 순위를 판독한다.",
+          "topics": [
+            {
+              "id": "real-estate-due-diligence",
+              "name_ko": "공시제도·등기와 권리분석"
+            },
+            {
+              "id": "real-estate-auction",
+              "name_ko": "경매절차·권리순위"
+            },
+            {
+              "id": "real-estate-escrow",
+              "name_ko": "거래안전·에스크로",
+              "description": "27/85·33/108: 권원·대금·서류의 조건부 예치와 거래종결 위험 통제. 권리분석 영역 단독 소유; 중개계약 유형이나 금융상품은 제외.",
+              "aliases": [
+                "에스크로우",
+                "Escrow"
+              ]
+            }
+          ],
+          "scope_kind": "current"
+        }
+      ]
+    },
+    {
+      "id": "appraisal_law",
+      "name_ko": "감정평가관계법규",
+      "exam": 1,
+      "aliases": [
+        "부동산관계법규"
+      ],
+      "areas": [
+        {
+          "id": "appraisal-law-planning",
+          "name_ko": "국토의 계획 및 이용에 관한 법률",
+          "topics": [
+            {
+              "id": "appraisal-law-plans",
+              "name_ko": "광역도시계획·도시군기본계획"
+            },
+            {
+              "id": "appraisal-law-management",
+              "name_ko": "도시·군관리계획의 입안·결정"
+            },
+            {
+              "id": "appraisal-law-zoning",
+              "name_ko": "용도지역·용도지구·용도구역과 지정의제",
+              "aliases": [
+                "용도지역·지구·구역",
+                "용도지역·용도지구"
+              ],
+              "skill_path": "laws/national-land-planning-act/nlp-zoning-designation/SKILL.md",
+              "description": "30/11, 35/12: 용도지역·지구·구역과 지정의제. 옛 입지규제최소구역 고유 문제는 역사 말단. 27/04: 여러 용도구역의 지정권자 비교는 zoning 단독. 선지에 역사 제도가 있다는 이유만으로 연혁 보조를 붙이지 않는다."
+            },
+            {
+              "id": "appraisal-law-density",
+              "name_ko": "건축 제한·건폐율·용적률"
+            },
+            {
+              "id": "appraisal-law-district",
+              "name_ko": "지구단위계획·공간재구조화계획"
+            },
+            {
+              "id": "appraisal-law-facilities",
+              "name_ko": "도시·군계획시설과 시설사업"
+            },
+            {
+              "id": "appraisal-law-permits",
+              "name_ko": "개발행위허가·성장관리계획",
+              "description": "30/13, 35/8: 개발행위허가와 이에 따른 공공시설 귀속도 포함."
+            },
+            {
+              "id": "appraisal-law-supervision",
+              "name_ko": "위원회·감독·벌칙과 권리구제"
+            },
+            {
+              "id": "appraisal-law-infrastructure-types",
+              "name_ko": "기반시설의 종류·공동구",
+              "description": "국토계획법의 기반시설 분류와 공동구 설치·관리(29/3·6, 31/11). 도시정비법의 정비기반시설은 renewal-infrastructure, 도시계획시설사업의 시행절차는 facilities."
+            },
+            {
+              "id": "appraisal-law-infrastructure-burden",
+              "name_ko": "기반시설 부담·개발밀도 관리",
+              "description": "35/9: 부담구역·비용·개발밀도관리구역 등 기반시설 연계 부담."
+            },
+            {
+              "id": "appraisal-law-planning-entry",
+              "name_ko": "계획 조사·집행을 위한 출입·사용과 손실보상",
+              "description": "27/13: 국토계획법상 조사·집행을 위한 타인 토지 출입·일시사용·손실보상. 개발행위허가나 2차 토지보상법 협의가 아니다."
+            },
+            {
+              "id": "appraisal-law-pilot-city",
+              "name_ko": "시범도시 지정과 시범도시사업",
+              "description": "29/12: 국토계획법상 시범도시의 지정·공모, 사업 시행·지원과 예산집행을 다룬다. 일반 도시·군계획 수립이나 시설사업 시행자 지정과 구별한다."
+            },
+            {
+              "id": "appraisal-law-land-use-principles",
+              "name_ko": "국토 이용·관리의 기본원칙",
+              "description": "국토계획법이 명시한 국토 이용·관리의 목적과 기본원칙을 판별한다. 개별 계획의 수립·결정 절차가 아니다."
+            },
+            {
+              "id": "appraisal-law-urban-sustainability",
+              "name_ko": "도시 지속가능성·생활인프라 수준평가",
+              "description": "국토계획법 제3조의2 평가의 주체, 기준, 절차와 결과 활용을 구별한다. 개별 도시계획 수립이나 시범도시 지정 자체와 다르다."
+            }
+          ],
+          "aliases": [
+            "국토계획법"
+          ],
+          "anchor": {
+            "law_id": "law/009294",
+            "source_path": "sources/laws/national-land-planning-act/act.json",
+            "coverage": "full"
+          },
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-law-building",
+          "name_ko": "건축법",
+          "topics": [
+            {
+              "id": "appraisal-law-building-def",
+              "name_ko": "건축물의 용도·적용 범위"
+            },
+            {
+              "id": "appraisal-law-building-permit",
+              "name_ko": "건축허가·신고와 사용승인"
+            },
+            {
+              "id": "appraisal-law-lot",
+              "name_ko": "대지와 도로·건축선",
+              "description": "33/27: 대지의 공개공지 등 설치·이용 기준을 포함. 건물 높이·용적 산식만 묻는 경우와 구별한다."
+            },
+            {
+              "id": "appraisal-law-structure",
+              "name_ko": "구조·피난·설비와 안전"
+            },
+            {
+              "id": "appraisal-law-height",
+              "name_ko": "면적·높이·일조 제한"
+            },
+            {
+              "id": "appraisal-law-districts",
+              "name_ko": "특별건축구역·건축협정·결합건축",
+              "description": "35/26: 특별가로구역을 포함한 건축법상 특별구역."
+            },
+            {
+              "id": "appraisal-law-building-enforce",
+              "name_ko": "위반건축물·이행강제금"
+            },
+            {
+              "id": "appraisal-law-construction-supervision",
+              "name_ko": "건축관계자와 공사감리자의 업무",
+              "description": "설계·시공·감리 관계자의 직무를 구별하고 감리자의 위법공사 시정 요청과 보고 상대를 판단한다. 허가권자의 승인 절차와 구별한다."
+            },
+            {
+              "id": "appraisal-law-building-disputes",
+              "name_ko": "건축분쟁의 조정·재정",
+              "description": "건축분쟁전문위원회에 의한 조정·재정의 관할·신청·절차·효력을 다룬다. 일반 건축위원회의 심의 또는 위반건축물 시정과 다르다."
+            },
+            {
+              "id": "appraisal-law-building-committee",
+              "name_ko": "건축위원회 구성·운영과 심의",
+              "description": "중앙·지방 건축위원회의 설치·조직·의결·심의와 회의 운영을 다룬다. 개별 허가 및 건축분쟁 조정·재정과 구분한다."
+            },
+            {
+              "id": "appraisal-law-building-register",
+              "name_ko": "건축물대장의 작성·변경과 등기 연계",
+              "description": "건축법상 건축물대장의 기재·변경과 등기촉탁 대상·예외를 판단한다. 부동산등기법상 등기관의 심사와 구별한다."
+            }
+          ],
+          "anchor": {
+            "law_id": "law/001823",
+            "source_path": "sources/laws/related-provisions/building-act.json",
+            "coverage": "related_articles"
+          },
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-law-cadastre",
+          "name_ko": "공간정보의 구축 및 관리 등에 관한 법률",
+          "topics": [
+            {
+              "id": "appraisal-law-parcel",
+              "name_ko": "필지·지목·경계·면적"
+            },
+            {
+              "id": "appraisal-law-map",
+              "name_ko": "지적공부의 작성·관리"
+            },
+            {
+              "id": "appraisal-law-mutation",
+              "name_ko": "토지이동과 등록사항 정정"
+            },
+            {
+              "id": "appraisal-law-survey",
+              "name_ko": "지적측량·경계복원·적부심사"
+            },
+            {
+              "id": "appraisal-law-rescale",
+              "name_ko": "축척변경·청산"
+            }
+          ],
+          "aliases": [
+            "공간정보관리법"
+          ],
+          "anchor": {
+            "law_id": "law/011023",
+            "source_path": "sources/laws/public-works-acts/pw001.json",
+            "coverage": "related_articles"
+          },
+          "scope_note": "지적에 관한 규정 한정. C층 자료는 지적 전반의 근거가 아니다.",
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-law-state",
+          "name_ko": "국유재산법",
+          "topics": [
+            {
+              "id": "appraisal-law-classification",
+              "name_ko": "총칙·재산 구분·관리계획"
+            },
+            {
+              "id": "appraisal-law-administrative",
+              "name_ko": "행정재산의 사용허가·사용료"
+            },
+            {
+              "id": "appraisal-law-general-assets",
+              "name_ko": "일반재산의 대부·처분·교환"
+            },
+            {
+              "id": "appraisal-law-recovery",
+              "name_ko": "변상금·원상복구·특례"
+            },
+            {
+              "id": "appraisal-law-state-ip",
+              "name_ko": "국유 지식재산의 관리·활용 특례",
+              "description": "27/21·33/23: 국유 지식재산의 사용허가·대부·사용료·개작 특례. 담보설정·등록은 동산채권담보법 ip."
+            },
+            {
+              "id": "appraisal-law-state-property-fund",
+              "name_ko": "국유재산관리기금",
+              "description": "국유재산관리기금의 조성·용도·운용주체 및 회계처리를 판단한다. 개별 재산의 사용허가·대부와 구별한다."
+            },
+            {
+              "id": "appraisal-law-administrative-disposal",
+              "name_ko": "행정재산의 처분 제한과 예외",
+              "description": "행정재산 처분 제한 및 교환·양여 예외를 다룬다. ① 교환의 허용 여부가 판별점이며 사용허가 절차나 일반재산의 처분 문제가 아니다."
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-law-renewal",
+          "name_ko": "도시 및 주거환경정비법",
+          "topics": [
+            {
+              "id": "appraisal-law-renewal-plan",
+              "name_ko": "기본계획·정비계획·구역 지정",
+              "description": "정비사업의 일반 유형과 구역 지정의 효과인 행위허가·제한(27/38·33/37)을 포함. 구법 고유의 사업정의 식별(27/37)은 old-renewal-types."
+            },
+            {
+              "id": "appraisal-law-association",
+              "name_ko": "추진위원회·조합 설립"
+            },
+            {
+              "id": "appraisal-law-implementation",
+              "name_ko": "사업시행계획·사업시행자"
+            },
+            {
+              "id": "appraisal-law-allocation",
+              "name_ko": "관리처분계획·분양신청"
+            },
+            {
+              "id": "appraisal-law-completion",
+              "name_ko": "준공·이전고시·청산"
+            },
+            {
+              "id": "appraisal-law-renewal-control",
+              "name_ko": "비용·감독·벌칙"
+            },
+            {
+              "id": "appraisal-law-renewal-infrastructure",
+              "name_ko": "정비기반시설의 법정 종류",
+              "description": "31/37: 도시정비법상 정비기반시설에 해당하는지를 묻는다. 정비계획 수립이나 국토계획법의 기반시설 유형 판정과 구분한다."
+            }
+          ],
+          "aliases": [
+            "도시정비법"
+          ],
+          "anchor": {
+            "law_id": "law/009410",
+            "source_path": "sources/laws/urban-redevelopment-act/act.json",
+            "coverage": "full"
+          },
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-law-registration",
+          "name_ko": "부동산등기법",
+          "topics": [
+            {
+              "id": "appraisal-law-register",
+              "name_ko": "등기부·등기기관과 순위",
+              "description": "27/34·33/34: 등기기록·부속기록의 보존기간과 주등기/부기등기의 기록 형식. 특정 권리의 실체적 등기요건·등기신청과 구분한다."
+            },
+            {
+              "id": "appraisal-law-application",
+              "name_ko": "등기신청·촉탁·심사"
+            },
+            {
+              "id": "appraisal-law-ownership",
+              "name_ko": "소유권보존·이전·표시등기",
+              "description": "30/33·35/35: 수용등기·구분건물 등기 등 소유권 관련 신청."
+            },
+            {
+              "id": "appraisal-law-encumbrance",
+              "name_ko": "소유권 외 권리의 등기"
+            },
+            {
+              "id": "appraisal-law-provisional",
+              "name_ko": "가등기·가처분 등기"
+            },
+            {
+              "id": "appraisal-law-rectification",
+              "name_ko": "변경·경정·말소·회복·이의"
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-law-appraisers",
+          "name_ko": "감정평가 및 감정평가사에 관한 법률",
+          "topics": [
+            {
+              "id": "appraisal-law-method",
+              "name_ko": "감정평가의 대상·기준·방법"
+            },
+            {
+              "id": "appraisal-law-profession",
+              "name_ko": "자격·시험·등록과 업무"
+            },
+            {
+              "id": "appraisal-law-firm",
+              "name_ko": "사무소·법인·협회"
+            },
+            {
+              "id": "appraisal-law-duties",
+              "name_ko": "성실의무·손해배상·수수료"
+            },
+            {
+              "id": "appraisal-law-discipline",
+              "name_ko": "감독·타당성조사·징계·벌칙"
+            },
+            {
+              "id": "appraisal-law-appraisal-report",
+              "name_ko": "감정평가서 작성·발급·보존",
+              "description": "30/16 및 31·36회: 평가서 요건·작성 및 교부. 일반 업무범위와 분리."
+            },
+            {
+              "id": "appraisal-law-delegated-administration",
+              "name_ko": "감정평가 행정업무의 위탁",
+              "description": "감정평가법령상 장관이 위탁하는 사무와 수탁기관의 업무 배분을 판단한다. 협회 설립, 법인 고유 업무 및 타당성조사 요건과 구별한다."
+            },
+            {
+              "id": "appraisal-law-report-review",
+              "name_ko": "감정평가서 적정성 검토",
+              "description": "감정평가서 적정성 검토의 의뢰·검토자 자격요건·범위를 묻는다. 원 평가서 발급·보관, 장관의 표본조사·타당성조사와 구별한다."
+            }
+          ],
+          "aliases": [
+            "감정평가법"
+          ],
+          "anchor": {
+            "law_id": "law/012481",
+            "source_path": "sources/laws/appraisal-act/act.json",
+            "coverage": "full"
+          },
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-law-disclosure",
+          "name_ko": "부동산 가격공시에 관한 법률",
+          "topics": [
+            {
+              "id": "appraisal-law-standard-land",
+              "name_ko": "표준지공시지가",
+              "description": "30/19·35/16 표준지와 개별지가를 함께 다루면 주된 결론을 기준으로 한다. 독립 판단을 요구할 때만 individual-land 보조."
+            },
+            {
+              "id": "appraisal-law-individual-land",
+              "name_ko": "개별공시지가",
+              "description": "개별지가 결정·검증이 주된 경우. 30/19·35/16에서 단순한 표준지 언급은 추가 태그 사유가 아니다."
+            },
+            {
+              "id": "appraisal-law-housing",
+              "name_ko": "단독주택·공동주택 가격공시"
+            },
+            {
+              "id": "appraisal-law-nonhousing",
+              "name_ko": "비주거용 부동산 가격공시"
+            },
+            {
+              "id": "appraisal-law-objections",
+              "name_ko": "공시절차·이의신청·위원회"
+            }
+          ],
+          "aliases": [
+            "부동산공시법"
+          ],
+          "anchor": {
+            "law_id": "law/001827",
+            "source_path": "sources/laws/price-disclosure-act/act.json",
+            "coverage": "full"
+          },
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-law-security",
+          "name_ko": "동산·채권 등의 담보에 관한 법률",
+          "topics": [
+            {
+              "id": "appraisal-law-movables",
+              "name_ko": "동산담보권의 설정·효력"
+            },
+            {
+              "id": "appraisal-law-receivables",
+              "name_ko": "채권담보권과 대항요건"
+            },
+            {
+              "id": "appraisal-law-filing",
+              "name_ko": "담보등기·실행·청산"
+            },
+            {
+              "id": "appraisal-law-ip",
+              "name_ko": "지식재산권 담보 특례"
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-law-historical",
+          "name_ko": "구법(출제 당시)",
+          "topics": [
+            {
+              "id": "appraisal-law-old-cadastre",
+              "name_ko": "구 지적법·측량수로지적법의 지적 규정",
+              "description": "구 지적법·측량수로지적법에서 출제한 지목·지적공부·토지이동뿐 아니라 당시 측량업 등록·감독·벌칙, 배상책임 보증보험 및 지적기관의 업무·성과검사도 당시 판본에서 찾는다. 현행 공간정보관리법의 과목 범위를 측량 전반으로 확대하지 않는다.",
+              "historical_terms": [
+                {
+                  "term": "지적법",
+                  "relation": "transferred"
+                },
+                {
+                  "term": "측량·수로조사 및 지적에 관한 법률",
+                  "relation": "former_name"
+                },
+                {
+                  "term": "측량수로지적법",
+                  "relation": "former_name"
+                }
+              ]
+            },
+            {
+              "id": "appraisal-law-old-planning",
+              "name_ko": "구 국토계획법의 토지거래허가",
+              "historical_terms": [
+                {
+                  "term": "토지거래허가",
+                  "relation": "transferred"
+                }
+              ]
+            },
+            {
+              "id": "appraisal-law-old-minimum-regulation-zone",
+              "name_ko": "구 입지규제최소구역",
+              "description": "35/13: 출제 당시 구 국토계획법 제40조의2 제도. 공간혁신구역의 단순 별칭으로 취급하지 않는다.",
+              "historical_terms": [
+                {
+                  "term": "입지규제최소구역",
+                  "relation": "abolished"
+                }
+              ]
+            },
+            {
+              "id": "appraisal-law-old-price-disclosure",
+              "name_ko": "구 통합법의 가격공시",
+              "description": "25/17–24 중 표준지·개별지가 등 공시 쟁점.",
+              "historical_terms": [
+                {
+                  "term": "부동산 가격공시 및 감정평가에 관한 법률",
+                  "relation": "transferred"
+                }
+              ]
+            },
+            {
+              "id": "appraisal-law-old-price-profession",
+              "name_ko": "구 통합법의 감정평가업무·법인",
+              "description": "25/17–24 중 평가업자·법인 업무 쟁점.",
+              "historical_terms": [
+                {
+                  "term": "부동산 가격공시 및 감정평가에 관한 법률",
+                  "relation": "transferred"
+                }
+              ]
+            },
+            {
+              "id": "appraisal-law-old-price-sanctions",
+              "name_ko": "구 통합법의 징계·제재",
+              "description": "25/17–24 중 징계·과징금 등 제재. 현행 법률과 자동 대응시키지 않는다.",
+              "historical_terms": [
+                {
+                  "term": "부동산 가격공시 및 감정평가에 관한 법률",
+                  "relation": "transferred"
+                }
+              ]
+            },
+            {
+              "id": "appraisal-law-old-renewal-types",
+              "name_ko": "구 도시정비법의 정비사업 유형",
+              "description": "구 도시정비법 고유의 정의·적용관계를 묻는 27/37 주거환경관리사업 및 29/38 당시 법의 가로주택정비사업 적용범위를 출제 당시 제도로 찾는다. 현행 제도와 자동 대응시키지 않는다.",
+              "scope_kind": "historical",
+              "historical_terms": [
+                {
+                  "term": "주거환경관리사업",
+                  "relation": "substantively_changed"
+                }
+              ]
+            },
+            {
+              "id": "appraisal-law-old-notice-registration",
+              "name_ko": "구 부동산등기법의 예고등기",
+              "description": "폐지된 예고등기의 촉탁·대상 및 예비등기와의 포함 관계를 당시 판본으로 찾는다. 현행 가등기·가처분의 별칭이 아니다.",
+              "historical_terms": [
+                {
+                  "term": "예고등기",
+                  "relation": "abolished"
+                }
+              ]
+            },
+            {
+              "id": "appraisal-law-old-price-appraisal-evidence",
+              "name_ko": "구 통합법 기출의 감정결과와 보상금 증감소송",
+              "description": "구 가격공시·감정평가 통합법을 출제 법원으로 삼은 판례 비교 문항에서 법원이 복수 감정결과 중 하나를 채택할 수 있는지가 판별점이다. 분리 전 법원으로 색인하는 것이지 증거평가 법리가 폐지되었다는 뜻은 아니다. 현행 1차 과목에 보상소송 일반을 더하지 않는다.",
+              "historical_terms": [
+                {
+                  "term": "부동산 가격공시 및 감정평가에 관한 법률",
+                  "relation": "transferred"
+                }
+              ]
+            }
+          ],
+          "scope_note": "다음 중 하나면 사용한다: ① 출제 당시의 법원이 분리·이관되었거나, ② 당시 물음의 판별점이 폐지·실질 변경된 구법 고유 제도다. 두 조건을 함께 충족할 필요는 없다. 신법과 법적 동일성을 전제하지 않는다. 구 통합법명만 검색하면 old-price-disclosure, old-price-profession, old-price-sanctions, old-price-appraisal-evidence 네 후보를 반환한다. 공시/업무/제재/감정결과의 소송상 채택 중 원문 판별점으로 선택하고 단일 ID·현행법으로 치환하지 않는다.",
+          "scope_kind": "historical"
+        }
+      ]
+    },
+    {
+      "id": "accounting",
+      "name_ko": "회계학",
+      "exam": 1,
+      "aliases": [],
+      "areas": [
+        {
+          "id": "accounting-financial",
+          "name_ko": "재무회계",
+          "topics": [
+            {
+              "id": "accounting-framework",
+              "name_ko": "재무보고 개념체계",
+              "standard_numbers": [
+                "CF"
+              ]
+            },
+            {
+              "id": "accounting-cycle",
+              "name_ko": "회계순환과 결산·현금 및 은행계정조정"
+            },
+            {
+              "id": "accounting-statements",
+              "name_ko": "재무제표의 표시·공시",
+              "standard_numbers": [
+                "1001"
+              ]
+            },
+            {
+              "id": "accounting-cash-flow",
+              "name_ko": "현금흐름표",
+              "standard_numbers": [
+                "1007"
+              ],
+              "description": "27/68·33/51: 채권·비용 잔액에서 고객 현금유입이나 영업비용 현금유출을 복원하는 직접법도 포함. 채권의 후속측정이 아니다."
+            },
+            {
+              "id": "accounting-inventory",
+              "name_ko": "재고자산",
+              "standard_numbers": [
+                "1002"
+              ]
+            },
+            {
+              "id": "accounting-ppe",
+              "name_ko": "유형자산·재평가",
+              "standard_numbers": [
+                "1016"
+              ],
+              "description": "35/63은 유형자산 재평가와 투자부동산 공정가치모형에서의 순이익을 각각 구해야 한다. 두 결과가 독립적이고 대등하여 첫 명시인 ppe 대표, investment-property 보조. 특정 처리만으로 정오가 갈리면 순서가 아니라 그 처리를 우선한다."
+            },
+            {
+              "id": "accounting-borrowing",
+              "name_ko": "차입원가",
+              "standard_numbers": [
+                "1023"
+              ]
+            },
+            {
+              "id": "accounting-grants",
+              "name_ko": "정부보조금",
+              "standard_numbers": [
+                "1020"
+              ]
+            },
+            {
+              "id": "accounting-investment-property",
+              "name_ko": "투자부동산",
+              "standard_numbers": [
+                "1040"
+              ],
+              "description": "35/63: 유형자산 재평가와 투자부동산 공정가치를 직접 비교할 때 ppe 대표, 이 주제 보조. 투자부동산 단독 처리는 이 주제가 대표."
+            },
+            {
+              "id": "accounting-intangible",
+              "name_ko": "무형자산·연구개발",
+              "standard_numbers": [
+                "1038"
+              ]
+            },
+            {
+              "id": "accounting-impairment",
+              "name_ko": "자산손상",
+              "standard_numbers": [
+                "1036"
+              ],
+              "description": "33/68: 재평가모형이어도 요구액이 회수가능액 기준 손상차손·환입이면 여기. 재평가잉여금 자체는 ppe."
+            },
+            {
+              "id": "accounting-disposal",
+              "name_ko": "매각예정·중단영업",
+              "standard_numbers": [
+                "1105"
+              ]
+            },
+            {
+              "id": "accounting-financial-instruments",
+              "name_ko": "금융상품의 분류·측정·손상",
+              "standard_numbers": [
+                "1109",
+                "1032",
+                "1107"
+              ],
+              "description": "보유자의 금융자산 분류·측정·손상 및 양도·권리소멸에 따른 제거를 포함한다. 19/98은 당시 기준에서 유가증권 이전 후 제거 여부, 30/46은 받을어음 할인, 35/58은 취득 사채의 신용손상이 당기손익에 미치는 영향이다. 발행자의 사채 부채 측정은 bonds. 기준서 색인은 과거 적용판본의 증명이 아니다."
+            },
+            {
+              "id": "accounting-bonds",
+              "name_ko": "금융부채·사채·복합금융상품",
+              "standard_numbers": [
+                "1032",
+                "1109"
+              ],
+              "description": "발행자의 사채 발행·상환 및 금융부채 측정을 다룬다. 35/58은 보유자의 금융자산 손상으로 financial-instruments. 35/61은 달러표시 사채의 외화환산이 대표이고 유효이자 계산도 요구돼 bonds 보조."
+            },
+            {
+              "id": "accounting-fair-value",
+              "name_ko": "공정가치 측정",
+              "standard_numbers": [
+                "1113"
+              ]
+            },
+            {
+              "id": "accounting-leases",
+              "name_ko": "리스",
+              "standard_numbers": [
+                "1116"
+              ]
+            },
+            {
+              "id": "accounting-revenue",
+              "name_ko": "고객과의 계약에서 생기는 수익",
+              "standard_numbers": [
+                "1115"
+              ]
+            },
+            {
+              "id": "accounting-provision",
+              "name_ko": "충당부채·우발항목",
+              "standard_numbers": [
+                "1037"
+              ],
+              "description": "35/64: 복구충당부채와 할인 상각이 핵심이므로 provision 대표, 복구원가 감가계산은 ppe 보조. 27/65: 원상복구의무 현재가치와 이자비용이 대표, 자산원가에 포함해 상각비까지 별도 계산하면 ppe 보조."
+            },
+            {
+              "id": "accounting-benefits",
+              "name_ko": "종업원급여",
+              "standard_numbers": [
+                "1019"
+              ]
+            },
+            {
+              "id": "accounting-income-tax",
+              "name_ko": "법인세·이연법인세",
+              "standard_numbers": [
+                "1012"
+              ],
+              "description": "33/59: 미수이자 누락 사례라도 수취 시 과세에 따른 일시적 차이·이연법인세의 효과가 요구되면 여기. 단순 오류정정은 errors."
+            },
+            {
+              "id": "accounting-equity",
+              "name_ko": "자본·자기주식·배당",
+              "standard_numbers": [
+                "1032"
+              ]
+            },
+            {
+              "id": "accounting-share-pay",
+              "name_ko": "주식기준보상",
+              "standard_numbers": [
+                "1102"
+              ]
+            },
+            {
+              "id": "accounting-eps",
+              "name_ko": "주당이익",
+              "standard_numbers": [
+                "1033"
+              ]
+            },
+            {
+              "id": "accounting-errors",
+              "name_ko": "회계정책·추정변경·오류",
+              "standard_numbers": [
+                "1008"
+              ],
+              "description": "35/69: 상각방법·내용연수 변경의 전진 적용은 errors 대표, 월할 감가계산은 ppe 보조."
+            },
+            {
+              "id": "accounting-events",
+              "name_ko": "보고기간후사건",
+              "standard_numbers": [
+                "1010"
+              ]
+            },
+            {
+              "id": "accounting-business-combination",
+              "name_ko": "사업결합과 영업권",
+              "standard_numbers": [
+                "1103"
+              ]
+            },
+            {
+              "id": "accounting-consolidation",
+              "name_ko": "연결·관계기업·공동약정",
+              "standard_numbers": [
+                "1110",
+                "1028",
+                "1111"
+              ]
+            },
+            {
+              "id": "accounting-fx",
+              "name_ko": "외화환산",
+              "standard_numbers": [
+                "1021"
+              ],
+              "description": "35/61: 기능통화 환산·환차가 결론에 필수이면 fx 대표, 사채 상각을 별도로 구하면 bonds 보조."
+            },
+            {
+              "id": "accounting-agriculture",
+              "name_ko": "농림어업",
+              "standard_numbers": [
+                "1041"
+              ]
+            },
+            {
+              "id": "accounting-interim",
+              "name_ko": "중간·부문보고와 특수관계자 공시",
+              "standard_numbers": [
+                "1034",
+                "1108",
+                "1024"
+              ]
+            },
+            {
+              "id": "accounting-ratios",
+              "name_ko": "재무비율·재무제표 분석",
+              "description": "30/66, 35/46: 비율·회전율 등 분석지표. 항목의 인식·측정 자체와 구분한다. 27/52: 회수기간·재고회전율을 역산해 매출총이익을 구하는 문제도 비율 분석. 재고 자체 측정과 구분한다."
+            },
+            {
+              "id": "accounting-first-adoption",
+              "name_ko": "한국채택국제회계기준 최초채택",
+              "description": "최초채택 규정 적용만. 옛 판본 적용은 각 해당 주제 및 별도 기준판본 메타데이터로 검색한다.",
+              "standard_numbers": [
+                "1101"
+              ]
+            }
+          ],
+          "scope_note": "공식 세부 중급·고급회계 모두 포함. 연결·사업결합·관계기업·외화환산 등 고급 주제를 별도 말단으로 식별한다.",
+          "scope_kind": "current"
+        },
+        {
+          "id": "accounting-managerial",
+          "name_ko": "원가관리회계",
+          "topics": [
+            {
+              "id": "accounting-cost-flow",
+              "name_ko": "원가개념·분류와 흐름"
+            },
+            {
+              "id": "accounting-job",
+              "name_ko": "개별원가계산·제조간접원가"
+            },
+            {
+              "id": "accounting-process",
+              "name_ko": "종합원가계산·공손"
+            },
+            {
+              "id": "accounting-allocation",
+              "name_ko": "부문별 원가배분·활동기준원가"
+            },
+            {
+              "id": "accounting-joint",
+              "name_ko": "결합원가·부산물"
+            },
+            {
+              "id": "accounting-standard",
+              "name_ko": "표준원가와 차이분석"
+            },
+            {
+              "id": "accounting-absorption",
+              "name_ko": "전부·변동·초변동원가계산"
+            },
+            {
+              "id": "accounting-cvp",
+              "name_ko": "원가행태·원가추정·CVP"
+            },
+            {
+              "id": "accounting-relevant",
+              "name_ko": "관련원가·단기의사결정"
+            },
+            {
+              "id": "accounting-capital",
+              "name_ko": "장기의사결정·자본예산"
+            },
+            {
+              "id": "accounting-budget",
+              "name_ko": "예산·통제와 책임회계"
+            },
+            {
+              "id": "accounting-performance",
+              "name_ko": "성과평가·대체가격"
+            },
+            {
+              "id": "accounting-strategic",
+              "name_ko": "전략적 원가관리·목표원가"
+            }
+          ],
+          "scope_note": "공식 세부 원가회계(원가집계·배분 등)와 관리회계(예산·의사결정·성과평가 등) 모두 포함.",
+          "scope_kind": "current"
+        }
+      ]
+    },
+    {
+      "id": "appraisal_practice",
+      "name_ko": "감정평가실무",
+      "exam": 2,
+      "aliases": [],
+      "areas": [
+        {
+          "id": "appraisal-practice-foundations",
+          "name_ko": "감정평가실무의 기초",
+          "topics": [
+            {
+              "id": "appraisal-practice-engagement",
+              "name_ko": "기본적 사항·조건·윤리"
+            },
+            {
+              "id": "appraisal-practice-investigation",
+              "name_ko": "자료 수집·실지조사·분석"
+            },
+            {
+              "id": "appraisal-practice-land-standard",
+              "name_ko": "공시지가기준법과 비교표준지 보정"
+            },
+            {
+              "id": "appraisal-practice-comparison",
+              "name_ko": "거래사례비교법·임대사례비교법",
+              "description": "33/2: 거래사례의 비교·보정으로 대상 가액을 구하는 풀이. 30/4: 사정보정률과 환원율 차이가 각 5점이고 공통 평가방법이 없으므로 첫 물음인 비교 대표·income 보조."
+            },
+            {
+              "id": "appraisal-practice-cost",
+              "name_ko": "원가법·적산법과 감가수정"
+            },
+            {
+              "id": "appraisal-practice-income",
+              "name_ko": "수익환원법·수익분석법과 DCF",
+              "description": "35/2: 물음1 조정 10점, 물음2 환원율 진단 10점, 물음3 환원율 산출·건물 유효잔존내용연수 역산 합계 10점(분할 배점 없음). 물음2·3에 공통인 환원율 판단을 대표로, 조정(reconcile)과 건물 감가 역산(cost)을 보조로 둔다."
+            },
+            {
+              "id": "appraisal-practice-development",
+              "name_ko": "개발법·잔여법"
+            },
+            {
+              "id": "appraisal-practice-reconcile",
+              "name_ko": "시산가액 조정·평가서"
+            },
+            {
+              "id": "appraisal-practice-multiple-appraisals",
+              "name_ko": "복수 감정평가 의뢰와 운영",
+              "description": "여러 평가주체를 두는 실무상 의의·장단점과 운영을 묻는다. 33/3 물음 4(4점)는 임차권 가액 및 한 평가자의 시산가액 조정과 별개이므로 보조다."
+            },
+            {
+              "id": "appraisal-practice-encumbrance-analysis",
+              "name_ko": "평가대상 토지의 권리제한 성립·효력 판별",
+              "description": "토지가액에 영향을 미치는 권리제한의 성립요건·효력 자체를 별도로 설명할 때 쓴다. 36/4 물음 1은 분묘기지권 성립요건 세 가지(5점)이며 토지 평가방법을 묻는 물음 2와 독립이다. 권리 자체의 가액 산정이나 민법 과목 라벨이 아니다."
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-practice-assets",
+          "name_ko": "물건별 감정평가",
+          "topics": [
+            {
+              "id": "appraisal-practice-land",
+              "name_ko": "토지·특수토지",
+              "description": "36/4 물음 2: 분묘기지권이 성립한 토지의 평가방법(5점)이 의뢰의 중심이다. 물음 1의 독립된 성립요건(5점)은 encumbrance-analysis 보조다. 법원 경매 의뢰라는 배경만으로 auction을 붙이지 않는다."
+            },
+            {
+              "id": "appraisal-practice-buildings",
+              "name_ko": "건물·토지건물 일체·구분소유",
+              "description": "36/1: 공사중단 물건 현상가치·완성가치는 건물 상태 평가. 수익가격·투자자문은 해당 소문항이 요구할 때만."
+            },
+            {
+              "id": "appraisal-practice-forest",
+              "name_ko": "임야·과수원·염전"
+            },
+            {
+              "id": "appraisal-practice-factory",
+              "name_ko": "공장재단·광업재단·기계기구"
+            },
+            {
+              "id": "appraisal-practice-movables",
+              "name_ko": "동산·차량·선박·항공기"
+            },
+            {
+              "id": "appraisal-practice-rights",
+              "name_ko": "광업권·어업권·지식재산권"
+            },
+            {
+              "id": "appraisal-practice-enterprise",
+              "name_ko": "기업가치·영업권·증권"
+            },
+            {
+              "id": "appraisal-practice-rent-and-premium",
+              "name_ko": "임대료·권리금의 평가",
+              "description": "33/4: 권리금 회수기회 감정, 소송은 목적일 뿐. 장기임차권 자체 가치는 분리."
+            },
+            {
+              "id": "appraisal-practice-leasehold-rights",
+              "name_ko": "임차권·구분지상권 등 사용권리 평가",
+              "description": "33/3: 장기임차권의 매입가·거래사례에 의한 권리가치. 임대료 평가와 구분."
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-practice-purpose",
+          "name_ko": "목적별 감정평가",
+          "topics": [
+            {
+              "id": "appraisal-practice-security",
+              "name_ko": "담보평가"
+            },
+            {
+              "id": "appraisal-practice-auction",
+              "name_ko": "경매·소송평가"
+            },
+            {
+              "id": "appraisal-practice-comp-land",
+              "name_ko": "토지의 취득·사용과 잔여지 보상평가"
+            },
+            {
+              "id": "appraisal-practice-disclosure",
+              "name_ko": "가격공시평가"
+            },
+            {
+              "id": "appraisal-practice-renewal",
+              "name_ko": "정비사업·환지와 청산금"
+            },
+            {
+              "id": "appraisal-practice-reporting",
+              "name_ko": "재무보고·자산재평가"
+            },
+            {
+              "id": "appraisal-practice-comp-objects",
+              "name_ko": "지장물·이전비 보상평가",
+              "description": "지장물 가치·이전비 산정. 가계 이주대책·주거이전비와 구별."
+            },
+            {
+              "id": "appraisal-practice-comp-business",
+              "name_ko": "영업·농축어업 손실 보상평가",
+              "description": "33/1: 영업손실·농축어업 손실 등 소득활동 손실 산정."
+            },
+            {
+              "id": "appraisal-practice-comp-livelihood",
+              "name_ko": "이주·생활보상평가",
+              "description": "33/1 등 복합 보상에서 이주·생활보상은 물건이전비·영업손실과 구별."
+            },
+            {
+              "id": "appraisal-practice-development-charge",
+              "name_ko": "개발부담금 부과기준지가 평가",
+              "description": "개발부담금 부과를 위한 필지별 개시·종료시점지가와 매입가액 인정·기부채납 등 계산조건을 적용한다. 개발법에 의한 잔여가치나 일반 공시지가 조사와 구별한다."
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-practice-application",
+          "name_ko": "감정평가의 응용",
+          "topics": [
+            {
+              "id": "appraisal-practice-feasibility",
+              "name_ko": "개발 타당성·최유효이용 분석"
+            },
+            {
+              "id": "appraisal-practice-investment",
+              "name_ko": "투자안 분석과 컨설팅"
+            },
+            {
+              "id": "appraisal-practice-damage",
+              "name_ko": "환경오염·손해·가치하락액",
+              "description": "36/3: 환매권 상실의 손해액 등 피해액 산정. 법규의 권리구제 요건과 다르다."
+            },
+            {
+              "id": "appraisal-practice-mass",
+              "name_ko": "대량평가·통계기법"
+            },
+            {
+              "id": "appraisal-practice-review",
+              "name_ko": "평가검토·평가서 검토"
+            }
+          ],
+          "scope_kind": "current"
+        }
+      ],
+      "scope_note": "2차는 물음별 명시 배점을 따른다. 단일 논점 물음만 해당 논점에 합산한다. 복수 논점을 함께 묻고 세부 배점이 없는 혼합 물음은 총점과 독립 요구를 함께 기록하되 분할 추정·중복 합산·한 논점 전액 귀속을 하지 않는다. 명시 배점만으로 우선순위가 결정되지 않으면 공통 요구 또는 중심 산출물, 그것도 동등할 때만 첫 물음·첫 언급 순으로 대표를 정한다. 나머지 독립 요구는 보조로 남긴다."
+    },
+    {
+      "id": "appraisal_theory",
+      "name_ko": "감정평가이론",
+      "exam": 2,
+      "aliases": [],
+      "areas": [
+        {
+          "id": "appraisal-theory-basics",
+          "name_ko": "감정평가의 기초·기능",
+          "topics": [
+            {
+              "id": "appraisal-theory-purpose",
+              "name_ko": "평가의 의의·기능과 제도"
+            },
+            {
+              "id": "appraisal-theory-ethics",
+              "name_ko": "직업윤리·독립성·전문가 판단"
+            },
+            {
+              "id": "appraisal-theory-standards",
+              "name_ko": "평가기준·국제기준과 평가조건"
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-theory-value",
+          "name_ko": "가치이론",
+          "topics": [
+            {
+              "id": "appraisal-theory-types",
+              "name_ko": "시장가치·시장가치 외 가치"
+            },
+            {
+              "id": "appraisal-theory-formation",
+              "name_ko": "가치발생·형성요인과 가격원칙",
+              "description": "35/4: ESG 구성요인과 친환경 인증이 건축물 가치형성에 미치는 영향·평가 고려사항. 인증을 받은 물건이라는 이유만으로 asset에 두지 않는다."
+            },
+            {
+              "id": "appraisal-theory-highest",
+              "name_ko": "최유효이용과 용도전환"
+            },
+            {
+              "id": "appraisal-theory-rights",
+              "name_ko": "부동산 권리와 가치의 배분"
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-theory-market",
+          "name_ko": "시장·지역·개별분석",
+          "topics": [
+            {
+              "id": "appraisal-theory-market-analysis",
+              "name_ko": "시장분석·수급 및 시장성"
+            },
+            {
+              "id": "appraisal-theory-region",
+              "name_ko": "지역분석·인근지역과 동일수급권"
+            },
+            {
+              "id": "appraisal-theory-individual",
+              "name_ko": "개별분석·비교요인"
+            },
+            {
+              "id": "appraisal-theory-cycles",
+              "name_ko": "시장변동·평가시차와 신뢰성"
+            },
+            {
+              "id": "appraisal-theory-market-finance",
+              "name_ko": "부동산금융과 평가시장",
+              "description": "36/3: PF 구조·시장침체가 평가에 미치는 영향."
+            },
+            {
+              "id": "appraisal-theory-market-regulation",
+              "name_ko": "시장규제와 부동산시장의 반응",
+              "description": "36/4: 토지거래허가제의 시장 효과. 개별 인허가 요건을 묻는 법규와 다르다."
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-theory-methods",
+          "name_ko": "감정평가방식",
+          "topics": [
+            {
+              "id": "appraisal-theory-comparison",
+              "name_ko": "비교방식·공시지가기준법"
+            },
+            {
+              "id": "appraisal-theory-cost",
+              "name_ko": "원가방식과 감가이론"
+            },
+            {
+              "id": "appraisal-theory-income",
+              "name_ko": "수익방식과 환원율"
+            },
+            {
+              "id": "appraisal-theory-rent",
+              "name_ko": "임대료 평가이론"
+            },
+            {
+              "id": "appraisal-theory-reconcile",
+              "name_ko": "시산가액 조정·검증"
+            },
+            {
+              "id": "appraisal-theory-other-methods",
+              "name_ko": "기타 방식(개발법·잔여법 등)"
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-theory-process",
+          "name_ko": "감정평가절차·보고",
+          "topics": [
+            {
+              "id": "appraisal-theory-terms",
+              "name_ko": "기본사항 확정·처리계획"
+            },
+            {
+              "id": "appraisal-theory-data",
+              "name_ko": "자료수집·확인과 자료의 적격성"
+            },
+            {
+              "id": "appraisal-theory-report",
+              "name_ko": "평가액 결정·보고서·심사"
+            },
+            {
+              "id": "appraisal-theory-multiple-appraisals",
+              "name_ko": "복수 감정평가의 제도·기능",
+              "description": "여러 평가 주체를 두는 의의·장단점 또는 평가자 사이 결과 처리 자체가 독립 요구인 경우(31/1). 36/2는 복수 평가 대상이라는 공통 배경만 제시하고 목적별 가치판정을 묻는다. 한 평가자의 시산가액 조정과도 구별한다."
+            }
+          ],
+          "scope_kind": "current"
+        },
+        {
+          "id": "appraisal-theory-application",
+          "name_ko": "대상·목적별 평가와 응용",
+          "topics": [
+            {
+              "id": "appraisal-theory-asset",
+              "name_ko": "토지·건물·복합부동산 평가논리",
+              "description": "33/4·36/1: 일단지·초과토지·잉여토지 등 대상의 묶음·분리 판단 포함. 35/2: 동일 물건을 개별·일괄 평가할 이유와 적합한 방법은 물건의 평가단위 선택이 공통 요구다."
+            },
+            {
+              "id": "appraisal-theory-intangible",
+              "name_ko": "무형자산·기업가치 평가논리",
+              "description": "33/1: 지식재산권의 가격자료·평가 전제가 대표. 평가방식 자체의 독립 물음만 보조."
+            },
+            {
+              "id": "appraisal-theory-purpose-app",
+              "name_ko": "담보·보상·경매·정비·재무보고의 평가목적",
+              "description": "담보·보상·경매·정비·재무보고 등 목적을 비교하거나 단일 목적에 적용할 기준·절차·유의사항을 직접 묻는 경우에 쓴다. 36/2 물음 2는 세 목적의 가치판정에 관한 20점으로 복수평가 실시 자체는 전제다. 목적이 배경이면 대상·방식 등 실제 요구로 배정한다."
+            },
+            {
+              "id": "appraisal-theory-disclosure",
+              "name_ko": "가격공시제도·표준지 평가기준"
+            },
+            {
+              "id": "appraisal-theory-statistics",
+              "name_ko": "대량평가·회귀분석과 자동산정"
+            },
+            {
+              "id": "appraisal-theory-advisory",
+              "name_ko": "상담·자문 및 투자분석"
+            },
+            {
+              "id": "appraisal-theory-damages",
+              "name_ko": "손해액 평가이론",
+              "description": "33/3: 시장자료가 있거나 없을 때 손해 측정 논리를 비교한다."
+            },
+            {
+              "id": "appraisal-theory-presale-price-cap",
+              "name_ko": "분양가상한제와 평가사의 역할",
+              "description": "공동주택 분양가격 규제제도의 구조와 그 안에서 감정평가사가 수행하는 역할을 함께 설명한다. 가격규제의 시장효과만을 묻는 문항과 구분한다."
+            },
+            {
+              "id": "appraisal-theory-securities",
+              "name_ko": "주식·유가증권 평가이론",
+              "description": "상장·비상장 주식 등 증권의 평가방법, 법정 방법과 대안의 비교 및 타당성을 다룬다. 발행 법인이 가진 개별 자산 또는 영업권의 평가가 아니다."
+            }
+          ],
+          "scope_kind": "current"
+        }
+      ],
+      "scope_note": "2차는 물음별 명시 배점을 따른다. 단일 논점 물음만 해당 논점에 합산한다. 복수 논점을 함께 묻고 세부 배점이 없는 혼합 물음은 총점과 독립 요구를 함께 기록하되 분할 추정·중복 합산·한 논점 전액 귀속을 하지 않는다. 명시 배점만으로 우선순위가 결정되지 않으면 공통 요구 또는 중심 산출물, 그것도 동등할 때만 첫 물음·첫 언급 순으로 대표를 정한다. 나머지 독립 요구는 보조로 남긴다."
+    },
+    {
+      "id": "compensation_law",
+      "name_ko": "감정평가 및 보상법규",
+      "exam": 2,
+      "aliases": [
+        "보상법규"
+      ],
+      "areas": [
+        {
+          "id": "compensation-law-compensation",
+          "name_ko": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+          "topics": [
+            {
+              "id": "compensation-law-taking",
+              "name_ko": "공용수용·사업인정·공공필요"
+            },
+            {
+              "id": "compensation-law-entry",
+              "name_ko": "사업 준비·출입과 협의취득"
+            },
+            {
+              "id": "compensation-law-adjudication",
+              "name_ko": "수용·사용재결과 재결신청청구"
+            },
+            {
+              "id": "compensation-law-payment",
+              "name_ko": "보상금 지급·공탁과 수용의 효과"
+            },
+            {
+              "id": "compensation-law-repurchase",
+              "name_ko": "환매권과 사업변경"
+            },
+            {
+              "id": "compensation-law-principle",
+              "name_ko": "정당보상·보상의 원칙 및 시점"
+            },
+            {
+              "id": "compensation-law-land",
+              "name_ko": "토지보상·공법상 제한·개발이익 배제"
+            },
+            {
+              "id": "compensation-law-remnant",
+              "name_ko": "잔여지·잔여건축물·공사비 보상"
+            },
+            {
+              "id": "compensation-law-objects",
+              "name_ko": "지장물·권리·이전비 보상"
+            },
+            {
+              "id": "compensation-law-business",
+              "name_ko": "휴폐업·농어업·근로자 보상"
+            },
+            {
+              "id": "compensation-law-livelihood",
+              "name_ko": "이주대책·생활보상"
+            },
+            {
+              "id": "compensation-law-indirect",
+              "name_ko": "사업구역 밖 손실과 간접보상"
+            },
+            {
+              "id": "compensation-law-appeal",
+              "name_ko": "이의신청·취소소송·보상금 증감소송",
+              "description": "33/1 물음3: 재결 유무에 따른 보상금 증감소송 등 구제의 선택이 대표. 도시정비사업은 사실관계일 수 있다. 30/2: 잔여시설 가치하락 보상소송(20점)이 대표, 대체시설비 보상요건(10점)은 remnant 보조."
+            }
+          ],
+          "aliases": [
+            "토지보상법"
+          ],
+          "anchor": {
+            "law_id": "law/009295",
+            "source_path": "sources/laws/land-compensation-act/act.json",
+            "coverage": "full"
+          },
+          "scope_kind": "current"
+        },
+        {
+          "id": "compensation-law-appraisers",
+          "name_ko": "감정평가 및 감정평가사에 관한 법률",
+          "topics": [
+            {
+              "id": "compensation-law-criteria",
+              "name_ko": "평가원칙·방법과 기준"
+            },
+            {
+              "id": "compensation-law-qualification",
+              "name_ko": "자격·등록·사무소·법인"
+            },
+            {
+              "id": "compensation-law-duty",
+              "name_ko": "업무상 의무와 손해배상"
+            },
+            {
+              "id": "compensation-law-sanctions",
+              "name_ko": "지도·감독·징계·벌칙과 구제",
+              "description": "35/3: 징계 감경판결과 법인 성실의무 각 10점. 제재 불복의 공통 요구와 선행 물음에 따라 sanctions 대표, duty 보조."
+            }
+          ],
+          "aliases": [
+            "감정평가법"
+          ],
+          "anchor": {
+            "law_id": "law/012481",
+            "source_path": "sources/laws/appraisal-act/act.json",
+            "coverage": "full"
+          },
+          "scope_kind": "current"
+        },
+        {
+          "id": "compensation-law-disclosure",
+          "name_ko": "부동산 가격공시에 관한 법률",
+          "topics": [
+            {
+              "id": "compensation-law-standard",
+              "name_ko": "표준지공시지가의 결정과 처분성"
+            },
+            {
+              "id": "compensation-law-individual",
+              "name_ko": "개별공시지가의 결정·검증"
+            },
+            {
+              "id": "compensation-law-houses",
+              "name_ko": "주택·비주거용 가격공시"
+            },
+            {
+              "id": "compensation-law-remedies",
+              "name_ko": "공시가격의 불복과 하자승계",
+              "description": "30/1·35/2: 공시지가 정정과 후행 처분을 다툴 때 배점 동점이면 공시가격 불복의 공통 요구, 이어 선행 물음을 우선한다. 독립된 정정 요건 등은 보조."
+            },
+            {
+              "id": "compensation-law-disclosure-committee",
+              "name_ko": "부동산가격공시위원회의 구성·권한·운영",
+              "description": "중앙·시군구 공시위원회의 설치, 구성, 심의사항과 운영을 직접 설명하는 경우다. 특정 공시가격의 결정 또는 불복 절차가 아니다."
+            }
+          ],
+          "aliases": [
+            "부동산공시법"
+          ],
+          "anchor": {
+            "law_id": "law/001827",
+            "source_path": "sources/laws/price-disclosure-act/act.json",
+            "coverage": "full"
+          },
+          "scope_kind": "current"
+        },
+        {
+          "id": "compensation-law-remedy",
+          "name_ko": "세 법률의 적용·행정구제",
+          "topics": [
+            {
+              "id": "compensation-law-acts",
+              "name_ko": "행정행위의 효력·하자·부관",
+              "description": "36/4: 기본행위와 인가·하자 관계 및 처분 효력."
+            },
+            {
+              "id": "compensation-law-procedure",
+              "name_ko": "행정절차·신뢰보호·재량통제",
+              "description": "33/3: 처분 전 청문 등 절차적 통제 요건."
+            },
+            {
+              "id": "compensation-law-litigation",
+              "name_ko": "항고·당사자소송의 선택 및 요건",
+              "description": "36/3: 변경재결 후 소송의 대상. 토지보상법의 보상금증감소송 선택(33/1 물음3)과 구별."
+            },
+            {
+              "id": "compensation-law-damages",
+              "name_ko": "손해배상과 손실보상의 경계"
+            },
+            {
+              "id": "compensation-law-rulemaking",
+              "name_ko": "행정입법·행정규칙과 보상·평가 기준",
+              "description": "33/2: 훈령 등 보충규범의 법적 성질·대외효. 세 시험법률을 적용하는 범위만."
+            },
+            {
+              "id": "compensation-law-compulsory-enforcement",
+              "name_ko": "인도·철거의 행정상 강제집행",
+              "description": "공익사업에서 철거·인도 의무의 근거를 확인하고 대집행·직접강제 또는 민사집행을 구별한다. 협의취득 후 자진철거 약정을 행정상 집행할 수 있는지가 판별점이다."
+            }
+          ],
+          "scope_note": "세 법률을 적용하는 사례에 한정. 독립 시험 법령 추가가 아니다.",
+          "scope_kind": "applied"
+        },
+        {
+          "id": "compensation-law-historical",
+          "name_ko": "구법(출제 당시)",
+          "topics": [
+            {
+              "id": "compensation-law-old-price",
+              "name_ko": "구 부동산 가격공시 및 감정평가에 관한 법률의 공시·평가쟁송",
+              "description": "25/2: 구 부동산 가격공시 및 감정평가에 관한 법률을 근거로 한 공시·평가 쟁송. 현행 세 법률과 합치지 않는다.",
+              "historical_terms": [
+                {
+                  "term": "부동산 가격공시 및 감정평가에 관한 법률",
+                  "relation": "transferred"
+                }
+              ]
+            }
+          ],
+          "scope_kind": "historical"
+        },
+        {
+          "id": "compensation-law-renewal",
+          "name_ko": "도시 및 주거환경정비법",
+          "scope_note": "정비사업의 감정평가·손실보상 응용 사례에 한정. 시행령 별표 1·37회 공고·Q-Net 출제영역에 열거된 2차 세 법률에 제4의 법을 추가하는 것이 아니다. 구역 지정·조합 설립 일반은 1차 법규.",
+          "topics": [
+            {
+              "id": "compensation-law-renewal-cash-settlement",
+              "name_ko": "분양미신청자 등의 손실보상 협의·현금청산",
+              "skill_path": "laws/urban-redevelopment-act/ura-management-disposal-plan/SKILL.md",
+              "description": "33/1: 제72·73조 분양신청 통지와 보상협의. 제86조 이전고시 전후의 구제는 별도 논점. 세 법률 적용 사례 한정."
+            },
+            {
+              "id": "compensation-law-renewal-sale-claim",
+              "name_ko": "재건축 매도청구와 가액",
+              "skill_path": "laws/urban-redevelopment-act/ura-implementation-measures/SKILL.md",
+              "description": "28/3: 재건축 매도청구와 가액. 정비법 전체가 독립 법정 범위라는 뜻이 아니다."
+            },
+            {
+              "id": "compensation-law-renewal-allocation",
+              "name_ko": "관리처분계획의 종전·종후자산 평가와 손실보상",
+              "skill_path": "laws/urban-redevelopment-act/ura-management-disposal-plan/SKILL.md",
+              "description": "제74조 종전·종후자산 평가·관리처분과 제86조 이전고시. 일반 행정절차나 토지가액 자체와 구분."
+            },
+            {
+              "id": "compensation-law-renewal-taking",
+              "name_ko": "정비구역 내 수용·사용 및 토지보상법 준용",
+              "description": "제63·65조: 정비사업 특례와 토지보상법상 보상기준·절차를 함께 판독한다. 33/1의 분양통지(제72조)·이전고시(제86조)와 재결 연계를 구분한다.",
+              "skill_path": "laws/urban-redevelopment-act/ura-implementation-measures/SKILL.md"
+            }
+          ],
+          "anchor": {
+            "law_id": "law/009410",
+            "source_path": "sources/laws/urban-redevelopment-act/act.json",
+            "coverage": "full"
+          },
+          "aliases": [
+            "도시정비법"
+          ],
+          "scope_kind": "applied"
+        }
+      ],
+      "scope_note": "2차는 물음별 명시 배점을 따른다. 단일 논점 물음만 해당 논점에 합산한다. 복수 논점을 함께 묻고 세부 배점이 없는 혼합 물음은 총점과 독립 요구를 함께 기록하되 분할 추정·중복 합산·한 논점 전액 귀속을 하지 않는다. 명시 배점만으로 우선순위가 결정되지 않으면 공통 요구 또는 중심 산출물, 그것도 동등할 때만 첫 물음·첫 언급 순으로 대표를 정한다. 나머지 독립 요구는 보조로 남긴다."
+    }
+  ],
+  "retired_ids": [
+    "accounting-transition",
+    "appraisal-law-infrastructure",
+    "appraisal-law-old-price",
+    "appraisal-practice-comp-other",
+    "appraisal-practice-rent",
+    "civil-law-corporate-end",
+    "civil-law-possessory",
+    "compensation-law-renewal-compensation-rules",
+    "compensation-law-renewal-expropriation",
+    "economics-discrimination",
+    "real-estate-approaches",
+    "real-estate-broker",
+    "real-estate-disclosure",
+    "real-estate-feasibility",
+    "real-estate-markets",
+    "real-estate-mortgages"
+  ],
+  "changes": [
+    {
+      "op": "rename",
+      "from": [
+        "real-estate-asset-method"
+      ],
+      "to": [
+        "real-estate-asset-method"
+      ],
+      "reason": "주된 방법 선택에 한정된 이름을 실제 적용 범위에 맞춘다. 말단 ID와 상위 영역은 유지한다.",
+      "old_name_ko": "물건별 평가방법 선택",
+      "new_name_ko": "물건·권리별 평가방법과 가액 산정 특칙"
+    },
+    {
+      "op": "annotate",
+      "from": [
+        "real-estate-asset-method"
+      ],
+      "to": [
+        "real-estate-asset-method"
+      ],
+      "reason": "광업권 전용 말단을 만들지 않고 대상에 따라 달라지는 방법의 선택·적용과 가액 산정 규정을 함께 찾게 한다. 일반 평가원칙과 방식별 계산은 포함하지 않는다."
+    },
+    {
+      "op": "annotate",
+      "from": [
+        "economics-money-demand"
+      ],
+      "to": [
+        "economics-money-demand"
+      ],
+      "reason": "32/65의 장기 명목·실질 구분을 수량방정식 계산이나 정책 전달경로와 구별한다."
+    },
+    {
+      "op": "annotate",
+      "from": [
+        "real-estate-public-pricing"
+      ],
+      "to": [
+        "real-estate-public-pricing"
+      ],
+      "reason": "공시 조사에서 토지특성을 기재하는 일과 그 특성 차이를 대상토지 가격에 반영하는 일을 구별한다."
+    }
+  ],
+  "previous_version": "0.1.0-draft.6",
+  "previous_taxonomy_sha256": "258d39a552257a2ab549bcf7056d040e3f9774f2db09941b423ab1b726f54b66"
+}

@@ -1,0 +1,64 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "35",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "compensation_law/35/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-repurchase",
+      "secondary": [
+        "compensation-law-acts"
+      ],
+      "confidence": "low",
+      "reason": "환매권·대금 증액 및 이행관계 25점이 대표이고 재결 하자와 불가쟁력 15점은 독립이다."
+    },
+    {
+      "id": "compensation_law/35/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-remedies",
+      "secondary": [
+        "compensation-law-individual"
+      ],
+      "confidence": "low",
+      "reason": "정정거부 불복과 정정·과세처분 효력이 각 15점으로 공통 불복쟁점을 대표, 정정의 실체요건을 보조로 둔다."
+    },
+    {
+      "id": "compensation_law/35/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-sanctions",
+      "secondary": [
+        "compensation-law-duty"
+      ],
+      "confidence": "low",
+      "reason": "각 10점인 징계 감경판결과 법인 성실의무에서 공통 제재 불복 및 첫 물음을 대표로 둔다."
+    },
+    {
+      "id": "compensation_law/35/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-duty",
+      "secondary": [
+        "compensation-law-sanctions"
+      ],
+      "confidence": "low",
+      "reason": "손해배상 보장조치 의무의 내용이 선행·공통 전제이고, 미이행 제재도 별도 요구한다."
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

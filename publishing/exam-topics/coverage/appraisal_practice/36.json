@@ -1,0 +1,49 @@
+{
+  "taxonomy_sha256": "8c232e94996ae002998567e9cd2f87203d62499fb18622bafd61e15915a17b03",
+  "source_commit": "1cdd53d0",
+  "subject": "appraisal_practice",
+  "round": 36,
+  "verified_full_source": true,
+  "rows": [
+    {
+      "id": "appraisal_practice/36/01",
+      "printed": 1,
+      "leaf": "appraisal-practice-buildings",
+      "secondary": [
+        "appraisal-practice-income",
+        "appraisal-practice-investment"
+      ],
+      "reason": "중단 건물의 현상·완성 상태별 적정 매수가격 20점, 완성 후 수익가격 10점, 시장동향에 따른 PI·IRR·NPV 변화 10점이다."
+    },
+    {
+      "id": "appraisal_practice/36/02",
+      "printed": 2,
+      "leaf": "appraisal-practice-enterprise",
+      "secondary": [],
+      "reason": "법인전환을 위한 영업관련 기업가치 20점과 영업투하자본을 뺀 영업권 가치 10점은 같은 말단이다."
+    },
+    {
+      "id": "appraisal_practice/36/03",
+      "printed": 3,
+      "leaf": "appraisal-practice-damage",
+      "secondary": [],
+      "reason": "환매권 상실 손해를 입증할 상실 당시 가액과 인근 유사토지 지가변동률을 각 10점으로 산정한다. 법원 의뢰 자체가 아니라 손해 산정에 맞는 시점·비교대상이 핵심이다."
+    },
+    {
+      "id": "appraisal_practice/36/04",
+      "printed": 4,
+      "leaf": "appraisal-practice-land",
+      "secondary": [],
+      "reason": "성립요건 세 가지(5점)와 권리 성립 시 토지가액 평가방법(5점)은 독립 요구다. 동점에서 의뢰의 중심인 분묘 소재 토지 평가를 대표로 두고, 누락된 법리 보조는 충돌로 남긴다."
+    }
+  ],
+  "gaps": [],
+  "conflicts": [
+    {
+      "id": "appraisal_practice/36/04",
+      "rule": "land 범위 설명과 독립 보조 요구",
+      "issue": "‘민법상 성립요건 시험이 아니다’라는 36/4 예시는 물음 2에는 맞지만 물음 1이 명시적으로 성립요건 세 가지(5점)를 묻는다. 권리 자체의 가액을 묻는 것도 아니다.",
+      "proposal": "land 예시를 물음 2로 한정한다. 실무 과목에 권리제한의 성립·효력 판별 범위를 마련해 물음 1 보조로 연결한다. 민법 ID를 대신 쓰지 않는다."
+    }
+  ]
+}

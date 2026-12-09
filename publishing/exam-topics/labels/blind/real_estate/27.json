@@ -1,0 +1,331 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "real_estate",
+  "round": "27",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "real_estate/27/01",
+      "printed": 81,
+      "primary": "real-estate-concept",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "광의의 부동산에 준부동산이 포함되며 자본·자산은 경제적 개념이다."
+    },
+    {
+      "id": "real_estate/27/02",
+      "printed": 82,
+      "primary": "real-estate-land",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "용도지구의 지정 목적과 시설보호지구의 적용 범위를 구별한다."
+    },
+    {
+      "id": "real_estate/27/03",
+      "printed": 83,
+      "primary": "real-estate-concept",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "세분 용도지역 내부의 이행지와 지역 상호 간 후보지를 구별한다."
+    },
+    {
+      "id": "real_estate/27/04",
+      "printed": 84,
+      "primary": "real-estate-attributes",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "토지의 부동성이 임장활동을 배제하지 않고 오히려 요구한다."
+    },
+    {
+      "id": "real_estate/27/05",
+      "printed": 85,
+      "primary": "real-estate-escrow",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "중립적 예치기관의 거래종결 업무와 당사자 간 협상 개입을 구별한다."
+    },
+    {
+      "id": "real_estate/27/06",
+      "printed": 86,
+      "primary": "real-estate-brokerage",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "독점·일반·공동 등 중개계약에서 의뢰와 보수의 조건을 구별한다."
+    },
+    {
+      "id": "real_estate/27/07",
+      "printed": 87,
+      "primary": "real-estate-due-diligence",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "환매특약·소유권 신탁의 등기 기재란이 갑구인지 판별한다."
+    },
+    {
+      "id": "real_estate/27/08",
+      "printed": 88,
+      "primary": "real-estate-due-diligence",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "토지대장에서 소유자 변경일과 그 원인을 확인할 수 있는지 가린다."
+    },
+    {
+      "id": "real_estate/27/09",
+      "printed": 89,
+      "primary": "real-estate-cycle",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "계절적 변동과 예기치 못한 사태에 의한 불규칙 변동을 구별한다."
+    },
+    {
+      "id": "real_estate/27/10",
+      "printed": 90,
+      "primary": "real-estate-four-quadrant",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "공간시장의 제1사분면은 가격이 아닌 임대료와 공간재고의 관계다."
+    },
+    {
+      "id": "real_estate/27/11",
+      "printed": 91,
+      "primary": "real-estate-project",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "부동산신탁 계약 당사자와 수익자의 지위를 구별한다."
+    },
+    {
+      "id": "real_estate/27/12",
+      "printed": 92,
+      "primary": "real-estate-development-process",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "준공 즉시 공공에 소유권을 넘기고 민간이 직접 운영하는 BTO를 식별한다."
+    },
+    {
+      "id": "real_estate/27/13",
+      "printed": 93,
+      "primary": "real-estate-mortgage-repayment",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "원리금균등상환액에는 감채기금계수가 아닌 저당상수를 적용한다."
+    },
+    {
+      "id": "real_estate/27/14",
+      "printed": 94,
+      "primary": "real-estate-intervention",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "외부효과는 제3자에게 보상 없이 미치는 효과이며 보상의 인지 여부와 다르다."
+    },
+    {
+      "id": "real_estate/27/15",
+      "printed": 95,
+      "primary": "real-estate-tax-type",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "취득·이전 과세와 달리 재산세·종부세는 보유 단계 과세다."
+    },
+    {
+      "id": "real_estate/27/16",
+      "printed": 96,
+      "primary": "real-estate-development-process",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "개발·시공·공급의 역할을 구분하여 법령상 부동산개발의 범위를 가린다."
+    },
+    {
+      "id": "real_estate/27/17",
+      "printed": 97,
+      "primary": "real-estate-securities",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "저당채권 풀을 여러 위험·수익 트랜치로 가공한 CMO를 식별한다."
+    },
+    {
+      "id": "real_estate/27/18",
+      "printed": 98,
+      "primary": "real-estate-capital-cost",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "신디케이트 방식의 지분 조달을 저당·유동화·메자닌 조달과 구별한다."
+    },
+    {
+      "id": "real_estate/27/19",
+      "printed": 99,
+      "primary": "real-estate-income",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "유효총소득에서 감가상각비를 뺀 현금성 영업비용만 차감해 NOI를 구한다."
+    },
+    {
+      "id": "real_estate/27/20",
+      "printed": 100,
+      "primary": "real-estate-income",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "기타소득을 포함한 순영업소득을 부동산 가치로 나누어 종합환원율을 구한다."
+    },
+    {
+      "id": "real_estate/27/21",
+      "printed": 101,
+      "primary": "real-estate-rent-valuation",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "지불임대료에 일시금의 운용수익과 상각액을 더해 연 실질임대료를 구한다."
+    },
+    {
+      "id": "real_estate/27/22",
+      "printed": 102,
+      "primary": "real-estate-underwriting",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "DCR이 1 미만이면 NOI만으로 원리금을 모두 갚지 못한다."
+    },
+    {
+      "id": "real_estate/27/23",
+      "printed": 103,
+      "primary": "real-estate-valuation-process",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "의뢰 단계에서 협의할 기본적 사항과 공시지가 자료를 구별한다."
+    },
+    {
+      "id": "real_estate/27/24",
+      "printed": 104,
+      "primary": "real-estate-cost",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "재조달원가를 만년 정액감가한 건물가액을 일체 거래가액에서 뺀다."
+    },
+    {
+      "id": "real_estate/27/25",
+      "printed": 105,
+      "primary": "real-estate-asset-method",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "과수원에 우선 적용할 방법을 다른 대상물건별 평가방법과 구별한다."
+    },
+    {
+      "id": "real_estate/27/26",
+      "printed": 106,
+      "primary": "real-estate-discount",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "순현재가치·내부수익률·현가회수기간은 현금흐름을 할인한다."
+    },
+    {
+      "id": "real_estate/27/27",
+      "printed": 107,
+      "primary": "real-estate-discount",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "할인한 현금유입의 합을 시점 0의 투자액으로 나누어 PI를 구한다."
+    },
+    {
+      "id": "real_estate/27/28",
+      "printed": 108,
+      "primary": "real-estate-discount",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "매년 말 불입액을 복리로 누적하여 연금종가를 구한다."
+    },
+    {
+      "id": "real_estate/27/29",
+      "printed": 109,
+      "primary": "real-estate-reits",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "자기관리 리츠 등 유형별 설립자본금과 인가 후 최저자본금을 구별한다."
+    },
+    {
+      "id": "real_estate/27/30",
+      "printed": 110,
+      "primary": "real-estate-portfolio",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "상태별 수익률의 평균 편차 제곱을 확률로 가중하여 분산을 구한다."
+    },
+    {
+      "id": "real_estate/27/31",
+      "printed": 111,
+      "primary": "real-estate-capital-cost",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "부채와 자기자본의 비용을 각 가치비중으로 가중한다."
+    },
+    {
+      "id": "real_estate/27/32",
+      "printed": 112,
+      "primary": "real-estate-concept",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "세대구분형 공동주택의 정의를 도시형 생활주택의 분류와 구별한다."
+    },
+    {
+      "id": "real_estate/27/33",
+      "printed": 113,
+      "primary": "real-estate-attributes",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "물리적 공급 불변성과 이용 집약화를 유발하는 토지의 부증성을 식별한다."
+    },
+    {
+      "id": "real_estate/27/34",
+      "printed": 114,
+      "primary": "real-estate-transaction-reporting",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "거래가격 신고기한의 기산점을 계약 체결일과 잔금일 중에서 가린다."
+    },
+    {
+      "id": "real_estate/27/35",
+      "printed": 115,
+      "primary": "real-estate-housing",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "분양가상한제의 적용 범위에서 도시형 생활주택의 예외를 판별한다."
+    },
+    {
+      "id": "real_estate/27/36",
+      "printed": 116,
+      "primary": "real-estate-tax-classification",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "화폐금액으로 표시한 과표는 수량 기준 종량세가 아닌 종가세에 해당한다."
+    },
+    {
+      "id": "real_estate/27/37",
+      "printed": 117,
+      "primary": "real-estate-marketing",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "STP·4P의 구성과 AIDA를 적용한 고객점유 전략을 구별한다."
+    },
+    {
+      "id": "real_estate/27/38",
+      "printed": 118,
+      "primary": "real-estate-management",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "소극적 기술관리인 시설관리와 운영 중심 재산관리를 구별한다."
+    },
+    {
+      "id": "real_estate/27/39",
+      "printed": 119,
+      "primary": "real-estate-spatial",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "동심원 도시구조의 점이지대 위치와 선형·다핵심 모형을 구별한다."
+    },
+    {
+      "id": "real_estate/27/40",
+      "printed": 120,
+      "primary": "real-estate-marketing",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "허프 모형에서 면적과 거리마찰로 점포 선택확률을 구한다."
+    }
+  ],
+  "gaps": []
+}

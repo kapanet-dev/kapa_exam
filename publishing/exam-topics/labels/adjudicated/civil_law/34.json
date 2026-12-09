@@ -1,0 +1,72 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "civil_law/34/01",
+      "decision": "blind",
+      "primary": "civil-law-real-right",
+      "secondary_accepted": [
+        "civil-law-sources"
+      ],
+      "reason": "⑤는 미등기 양수인에게 관습물권이 인정되는지, ①~④는 무엇이 민법의 법원인지를 각각 묻는다."
+    },
+    {
+      "id": "civil_law/34/08",
+      "decision": "blind",
+      "primary": "civil-law-objects",
+      "secondary_accepted": [
+        "civil-law-mortgage"
+      ],
+      "reason": "②는 분필 전 토지 일부의 객체성, ⑤는 저당권 효력 배제 특약을 제3자에게 대항하기 위한 등기를 묻는다."
+    },
+    {
+      "id": "civil_law/34/15",
+      "decision": "blind",
+      "primary": "civil-law-unauthorized",
+      "secondary_accepted": [
+        "civil-law-agency"
+      ],
+      "reason": "⑤는 복임권 흠결에도 표현대리가 가능한지, ①~④는 복대리인의 지위와 권한의 존속을 묻는다."
+    },
+    {
+      "id": "civil_law/34/16",
+      "decision": "blind",
+      "primary": "civil-law-invalid",
+      "secondary_accepted": [
+        "civil-law-unauthorized"
+      ],
+      "reason": "③은 허가 잠탈 계약의 확정무효, ①은 무권대리에 대한 본인 추인의 소급효를 묻는다."
+    },
+    {
+      "id": "civil_law/34/21",
+      "decision": "blind",
+      "primary": "civil-law-atypical",
+      "secondary_accepted": [
+        "civil-law-ownership",
+        "civil-law-real-right",
+        "civil-law-superficies"
+      ],
+      "reason": "②의 집합물 양도담보 외에 ①·③은 담보물권별 객체, ④·⑤는 구분지상권 허용 여부와 토지 경계 기준을 묻는다."
+    },
+    {
+      "id": "civil_law/34/24",
+      "decision": "proposed",
+      "primary": "civil-law-real-change",
+      "secondary_accepted": [],
+      "reason": "④에서 조정에 의한 분할은 무등기 물권변동인지 비교하는 사례일 뿐 분할 방법이나 지분에 관한 독립 요구는 없다."
+    },
+    {
+      "id": "civil_law/34/38",
+      "decision": "blind",
+      "primary": "civil-law-mortgage",
+      "secondary_accepted": [
+        "civil-law-joint-mortgage",
+        "civil-law-registration"
+      ],
+      "reason": "④의 제3취득자 유익비 우선변제와 달리 ②·③은 근저당 확정 및 무효등기 유용 요건을 묻는다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

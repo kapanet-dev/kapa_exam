@@ -1,0 +1,60 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "economics/25/02",
+      "decision": "proposed",
+      "primary": "economics-elasticity",
+      "secondary_accepted": [
+        "economics-monopoly",
+        "economics-equilibrium"
+      ],
+      "reason": "직선수요의 점탄력성 변화와 별개로 ㄷ은 독점자의 비탄력 구간 배제, ㄹ은 정상재 소득 증가의 수요 이동을 묻는다."
+    },
+    {
+      "id": "economics/25/03",
+      "decision": "blind",
+      "primary": "economics-demand-effects",
+      "secondary_accepted": [],
+      "reason": "전원정답 처리와 무관하게 물음은 원가격에서 새 효용수준을 달성하는 소득 보상액이지 수요곡선 아래 소비자잉여가 아니다."
+    },
+    {
+      "id": "economics/25/04",
+      "decision": "blind",
+      "primary": "economics-demand-effects",
+      "secondary_accepted": [
+        "economics-elasticity"
+      ],
+      "reason": "가격 하락의 소득·대체효과 외에 ㄴ은 필수재라는 소득탄력성 정보가 가격 변화에 따른 지출 반응을 결정하는지 묻는다."
+    },
+    {
+      "id": "economics/25/10",
+      "decision": "proposed",
+      "primary": "economics-competition",
+      "secondary_accepted": [],
+      "reason": "경쟁기업의 단기 손익분기 가격은 주어진 고정자본에서 P=MC=min ATC가 되는 가격이다."
+    },
+    {
+      "id": "economics/25/31",
+      "decision": "proposed",
+      "primary": "economics-fx-parity",
+      "secondary_accepted": [
+        "economics-money-demand",
+        "economics-interest"
+      ],
+      "reason": "상대물가로 환율 방향을 판정하는 외에 통화량·실질산출로 물가상승률을, 피셔 관계로 명목금리 순위를 판단한다."
+    },
+    {
+      "id": "economics/25/37",
+      "decision": "blind",
+      "primary": "economics-gdp",
+      "secondary_accepted": [
+        "economics-price-index"
+      ],
+      "reason": "미지수 둘에는 기준가격 GDP 증가율 식과 당년 명목/실질 GDP 비율인 디플레이터 식이 각각 필요하다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

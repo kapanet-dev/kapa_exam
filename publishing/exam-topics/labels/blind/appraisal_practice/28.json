@@ -1,0 +1,47 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "28",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "appraisal_practice/28/01",
+      "printed": 1,
+      "primary": "appraisal-practice-comp-land",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "미지급용지·사실상 사도·예정공도별 보상평가의 기준 이용상황과 개발이익 배제를 구별한다."
+    },
+    {
+      "id": "appraisal_practice/28/02",
+      "printed": 2,
+      "primary": "appraisal-practice-damage",
+      "secondary": [
+        "appraisal-practice-comparison"
+      ],
+      "confidence": "high",
+      "reason": "오염 후 정화비·임대료 손실·스티그마 산정과 설명이 20점이며, 정상 사례로 오염 전 토지가를 구하는 물음은 10점이다."
+    },
+    {
+      "id": "appraisal_practice/28/03",
+      "printed": 3,
+      "primary": "appraisal-practice-rent-and-premium",
+      "secondary": [
+        "appraisal-practice-land-standard"
+      ],
+      "confidence": "medium",
+      "reason": "동점에서 두 기준시점의 기대이율을 판단하여 적산 임대료를 산정하는 것이 중심이며 공시지가 기준 기초가액은 별도 10점이다."
+    },
+    {
+      "id": "appraisal_practice/28/04",
+      "printed": 4,
+      "primary": "appraisal-practice-comparison",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "동일 단지 거래사례를 선정하고 발코니·층·향·관리상태·시점의 격차를 보정한다."
+    }
+  ],
+  "gaps": []
+}

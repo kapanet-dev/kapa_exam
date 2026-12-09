@@ -1,0 +1,45 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "economics/29/02",
+      "decision": "proposed",
+      "primary": "economics-price-controls",
+      "secondary_accepted": [
+        "economics-equilibrium"
+      ],
+      "reason": "을국은 구속력 있는 임금하한에서 초과공급이 생기는지, 갑국은 인구감소로 노동공급곡선이 이동하는지를 따로 묻는다."
+    },
+    {
+      "id": "economics/29/14",
+      "decision": "blind",
+      "primary": "economics-production",
+      "secondary_accepted": [
+        "economics-cost"
+      ],
+      "reason": "대체탄력성과 동차차수 외에 ㄷ은 주어진 산출량에서 최소비용이 (w+r)Q인지 구해야 한다."
+    },
+    {
+      "id": "economics/29/35",
+      "decision": "blind",
+      "primary": "economics-growth",
+      "secondary_accepted": [
+        "economics-production",
+        "economics-factor"
+      ],
+      "reason": "성장회계로 산출증가율을 구하는 ㄷ과 독립적으로 ㄱ은 규모수익, ㄴ은 노동의 소득분배율을 묻는다."
+    },
+    {
+      "id": "economics/29/40",
+      "decision": "blind",
+      "primary": "economics-multiplier",
+      "secondary_accepted": [
+        "economics-is-lm"
+      ],
+      "reason": "판별점은 과세방식별 지출승수이며 ①·②는 금리 상승과 투자 민감도가 구축효과를 일으키는 별도 경로를 묻는다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

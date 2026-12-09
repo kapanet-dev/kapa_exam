@@ -1,0 +1,50 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "36",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "compensation_law/36/01",
+      "printed": 1,
+      "primary": "compensation-law-taking",
+      "secondary": [
+        "compensation-law-entry",
+        "compensation-law-business"
+      ],
+      "confidence": "high",
+      "reason": "문화유산 보호의 수용 필요성과 시행자의 권한(20점)이 협의 법적 성격 및 영업손실 요건(각 10점)에 앞선다."
+    },
+    {
+      "id": "compensation_law/36/02",
+      "printed": 2,
+      "primary": "compensation-law-remedies",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "증액소송에서 표준지공시지가의 위법을 원용할 수 있는지와 개별공시지가 불복의 제소기간을 묻는다."
+    },
+    {
+      "id": "compensation_law/36/03",
+      "printed": 3,
+      "primary": "compensation-law-litigation",
+      "secondary": [
+        "compensation-law-sanctions"
+      ],
+      "confidence": "medium",
+      "reason": "동점 중 변경명령 재결과 후속 변경처분 뒤 소송 대상을 먼저 묻고 대체 과징금·미납조치를 별도로 묻는다."
+    },
+    {
+      "id": "compensation_law/36/04",
+      "printed": 4,
+      "primary": "compensation-law-acts",
+      "secondary": [
+        "compensation-law-litigation"
+      ],
+      "confidence": "high",
+      "reason": "평가법인 설립행위의 하자가 그 인가에 미치는 효력과 독립해 다툴 소송의 형태를 묻는다."
+    }
+  ],
+  "gaps": []
+}

@@ -1,0 +1,63 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "32",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "appraisal_theory/32/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-market-analysis",
+      "secondary": [
+        "appraisal-theory-market-regulation",
+        "appraisal-theory-cycles"
+      ],
+      "confidence": "low",
+      "reason": "공간시장과 자산시장 관계 및 금리영향 20점의 중심 요구; 조세영향과 경기변동 유의사항 별도"
+    },
+    {
+      "id": "appraisal_theory/32/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-ethics",
+      "secondary": [
+        "appraisal-theory-terms"
+      ],
+      "confidence": "low",
+      "reason": "윤리 20점 우선, 감정평가 절차 10점 별도"
+    },
+    {
+      "id": "appraisal_theory/32/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-individual",
+      "secondary": [
+        "appraisal-theory-asset"
+      ],
+      "confidence": "low",
+      "reason": "광평수 면적의 가치영향과 단독이용 평가방법 각 10점, 앞선 개별요인 대표"
+    },
+    {
+      "id": "appraisal_theory/32/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-report",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "감정평가심사와 감정평가검토 비교"
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

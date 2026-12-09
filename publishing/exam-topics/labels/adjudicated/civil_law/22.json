@@ -1,0 +1,40 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "civil_law/22/11",
+      "decision": "blind",
+      "primary": "civil-law-real-right",
+      "secondary_accepted": [],
+      "reason": "⑤는 법원으로서 관습의 순위가 아니라 장기 통행 사실만으로 관습법상 통행물권을 인정하는지를 묻는다."
+    },
+    {
+      "id": "civil_law/22/12",
+      "decision": "proposed",
+      "primary": "civil-law-registration",
+      "secondary_accepted": [
+        "civil-law-declaration"
+      ],
+      "reason": "⑤의 본등기 효력 발생 시점과 달리 ①·④는 가장매매의 무효와 악의의 전득자에 대한 대항을 묻는다."
+    },
+    {
+      "id": "civil_law/22/30",
+      "decision": "blind",
+      "primary": "civil-law-invalid",
+      "secondary_accepted": [],
+      "reason": "①은 행위의 반사회성을 전제하고 추인으로 하자가 치유되는지만 묻는다."
+    },
+    {
+      "id": "civil_law/22/34",
+      "decision": "proposed",
+      "primary": "civil-law-limitation",
+      "secondary_accepted": [
+        "civil-law-registration"
+      ],
+      "reason": "③의 채권적 등기청구권 시효와 별개로 중복보존등기·등기멸실·경정등기의 효력을 판단한다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

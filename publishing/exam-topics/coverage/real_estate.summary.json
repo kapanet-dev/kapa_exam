@@ -1,0 +1,428 @@
+{
+    "taxonomy_sha256":  "8c232e94996ae002998567e9cd2f87203d62499fb18622bafd61e15915a17b03",
+    "source_commit":  "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+    "subject":  "real_estate",
+    "rounds":  [
+                   {
+                       "round":  27,
+                       "questions":  40,
+                       "assigned":  40,
+                       "gaps":  0,
+                       "conflicts":  0
+                   },
+                   {
+                       "round":  28,
+                       "questions":  40,
+                       "assigned":  37,
+                       "gaps":  3,
+                       "conflicts":  0
+                   },
+                   {
+                       "round":  29,
+                       "questions":  40,
+                       "assigned":  39,
+                       "gaps":  1,
+                       "conflicts":  0
+                   },
+                   {
+                       "round":  30,
+                       "questions":  40,
+                       "assigned":  40,
+                       "gaps":  0,
+                       "conflicts":  0
+                   },
+                   {
+                       "round":  31,
+                       "questions":  40,
+                       "assigned":  36,
+                       "gaps":  4,
+                       "conflicts":  0
+                   },
+                   {
+                       "round":  32,
+                       "questions":  40,
+                       "assigned":  37,
+                       "gaps":  3,
+                       "conflicts":  0
+                   },
+                   {
+                       "round":  33,
+                       "questions":  40,
+                       "assigned":  39,
+                       "gaps":  1,
+                       "conflicts":  1
+                   },
+                   {
+                       "round":  34,
+                       "questions":  40,
+                       "assigned":  39,
+                       "gaps":  1,
+                       "conflicts":  0
+                   },
+                   {
+                       "round":  35,
+                       "questions":  40,
+                       "assigned":  40,
+                       "gaps":  0,
+                       "conflicts":  0
+                   },
+                   {
+                       "round":  36,
+                       "questions":  40,
+                       "assigned":  35,
+                       "gaps":  5,
+                       "conflicts":  0
+                   },
+                   {
+                       "round":  37,
+                       "questions":  40,
+                       "assigned":  35,
+                       "gaps":  5,
+                       "conflicts":  0
+                   }
+               ],
+    "questions":  440,
+    "assigned":  417,
+    "gaps":  23,
+    "conflicts":  1,
+    "gap_list":  [
+                     {
+                         "id":  "real_estate/28/05",
+                         "printed":  85,
+                         "tested_point":  "주택금융의 구매력 지원 기능, 소비금융과 개발금융의 구별, 장기융자의 유동성 제약",
+                         "why_no_leaf":  "mortgage-repayment는 저당 구조와 상환, securities는 저당유동화 자체, project는 개별 사업의 금융구조에 집중한다. 주택금융에서 수요자와 공급자에 대한 자금공급의 기능 구별이 판별점이다.",
+                         "proposal":  {
+                                          "parent":  "real-estate-finance",
+                                          "label":  "주택금융의 기능과 유형",
+                                          "scope_note":  "주택 소비·개발금융의 수요자·공급자 구분과 장기 주택금융의 기능·자금조달 제약. 개별 저당 상환이나 유동화증권 구조는 해당 말단으로 분리한다.",
+                                          "aliases":  [
+                                                          "주택소비금융",
+                                                          "주택개발금융"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/28/08",
+                         "printed":  88,
+                         "tested_point":  "세전현금수지에 원금상환·감가상각·대체충당금을 조정한 임대영업소득세",
+                         "why_no_leaf":  "tax-type은 취득·보유·이전 단계의 세목이고, returns는 수익률과 레버리지, income은 자산의 순수익·환원가액 산정이다. 문항은 영업소득의 과세 현금흐름 조정만 요구한다.",
+                         "proposal":  {
+                                          "parent":  "real-estate-taxation",
+                                          "label":  "임대영업소득 과세와 현금흐름 조정",
+                                          "scope_note":  "세전현금수지에서 원금상환·감가상각·대체충당금 등 항목을 구별하여 임대사업의 과세소득과 세액을 구한다. 거래·보유 단계의 세목 식별 및 세후 투자수익률 산정과 구분한다.",
+                                          "aliases":  [
+                                                          "영업소득세"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/28/26",
+                         "printed":  106,
+                         "tested_point":  "조건부평가·현황평가 및 일괄·구분·부분평가의 구별",
+                         "why_no_leaf":  "asset-method는 물건별 원가법 등 평가방법 선택이고 valuation-process는 업무 단계, value는 가치기준과 가격원칙이다. 가정할 현황 및 평가 대상의 단위를 정하는 원칙은 별개다.",
+                         "proposal":  {
+                                          "parent":  "real-estate-valuation",
+                                          "label":  "현황·조건부 평가와 평가단위의 원칙",
+                                          "scope_note":  "현황기준과 조건 설정, 개별·일괄·구분·부분평가의 적용 및 개념을 포함한다. 금액 산정방식·기준가치·업무 순서와 구별한다.",
+                                          "aliases":  [
+                                                          "조건부평가",
+                                                          "평가단위"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/29/30",
+                         "printed":  110,
+                         "tested_point":  "공시지가기준법에서 세항목별 우열을 적용한 개별요인 비교치(격차율) 계산",
+                         "why_no_leaf":  "valuation-analysis는 가치형성요인 분석이고 comparison은 매매사례 가격 보정이다. 여기서는 비교요인의 식별이 아니라 공시지가기준법의 수치 보정을 수행하며, asset-method는 특정 물건의 방식 선택만 수용한다.",
+                         "proposal":  {
+                                          "parent":  "real-estate-valuation",
+                                          "label":  "공시지가기준법과 비교표준지 보정",
+                                          "scope_note":  "공시지가기준법의 비교표준지 선정, 시점수정, 지역·개별요인 비교치 산정과 그 밖의 요인 보정. 공시제도 자체와 거래사례비교법, 정성적 가치형성요인 분석은 제외한다.",
+                                          "aliases":  [
+                                                          "비교표준지 보정"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/31/17",
+                         "printed":  97,
+                         "tested_point":  "회계적수익률법 등 비할인 투자타당성 기법 식별",
+                         "why_no_leaf":  "discount는 할인현금흐름·시간가치이고 returns는 수익 및 레버리지여서 비할인 기법 분류를 명시적으로 담지 못함",
+                         "proposal":  {
+                                          "parent":  "real-estate-investment",
+                                          "label":  "비할인 투자분석 기법",
+                                          "scope_note":  "회계적 수익률·회수기간·승수 등 비할인 투자안 평가",
+                                          "aliases":  [
+
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/31/28",
+                         "printed":  108,
+                         "tested_point":  "승수법의 투자판단",
+                         "why_no_leaf":  "discount는 할인 기법이고 returns는 수익률·레버리지로 승수법의 투자안 비교를 명시하지 않음",
+                         "proposal":  {
+                                          "parent":  "real-estate-investment",
+                                          "label":  "비할인 투자분석 기법",
+                                          "scope_note":  "회계적 수익률·회수기간·승수 등 비할인 투자안 평가",
+                                          "aliases":  [
+
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/31/34",
+                         "printed":  114,
+                         "tested_point":  "한국표준산업분류상 부동산업 세분류",
+                         "why_no_leaf":  "concept는 부동산 자체의 개념·분류이고 brokerage·management는 개별 활동으로 산업분류 전반을 포괄하지 않음",
+                         "proposal":  {
+                                          "parent":  "real-estate-general",
+                                          "label":  "부동산업의 산업분류",
+                                          "scope_note":  "한국표준산업분류상 부동산업 범위 및 세부 업종",
+                                          "aliases":  [
+                                                          "KSIC"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/31/38",
+                         "printed":  118,
+                         "tested_point":  "부동산 거래신고 의무·기한",
+                         "why_no_leaf":  "transaction-information은 거래정보체계·관리정책이고 brokerage는 중개활동·계약으로 거래당사자 신고의무 전반이 아님",
+                         "proposal":  {
+                                          "parent":  "real-estate-market-studies",
+                                          "label":  "부동산 거래신고",
+                                          "scope_note":  "거래계약·해제 등의 신고의무자와 기한",
+                                          "aliases":  [
+
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/32/26",
+                         "printed":  106,
+                         "tested_point":  "건폐율과 용적률 산정",
+                         "why_no_leaf":  "land는 토지정책·개발이익 환수, valuation-analysis는 가치형성요인 분석으로 건축밀도 지표의 법정 산정은 포괄하지 않음",
+                         "proposal":  {
+                                          "parent":  "real-estate-general",
+                                          "label":  "건폐율·용적률 산정",
+                                          "scope_note":  "대지면적 및 건축면적·연면적을 이용한 건폐율과 용적률 계산",
+                                          "aliases":  [
+
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/32/36",
+                         "printed":  116,
+                         "tested_point":  "현황기준 원칙과 감정평가조건의 합리성·적법성 검토",
+                         "why_no_leaf":  "valuation-process는 업무 단계와 순서, value는 가치이론·가격원칙으로 조건부 평가의 허용과 검토 요건을 다루지 않음",
+                         "proposal":  {
+                                          "parent":  "real-estate-valuation",
+                                          "label":  "감정평가조건과 현황기준",
+                                          "scope_note":  "실제 현황 기준과 가정·조건부 평가의 허용 및 검토",
+                                          "aliases":  [
+
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/32/38",
+                         "printed":  118,
+                         "tested_point":  "공시지가기준법에 따른 표준지 보정과 토지가액 산정",
+                         "why_no_leaf":  "comparison은 매매사례 비교로 한정되고 public-pricing은 공시제도 자체로 평가대상 토지의 공시지가기준법 산정이 아님",
+                         "proposal":  {
+                                          "parent":  "real-estate-valuation",
+                                          "label":  "공시지가기준법",
+                                          "scope_note":  "비교표준지의 공시지가를 시점·개별요인 등으로 보정하여 토지를 평가",
+                                          "aliases":  [
+                                                          "표준지 비교"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/33/39",
+                         "printed":  119,
+                         "tested_point":  "토지평가의 기준으로 인정할 적정한 실거래가의 거래시점 요건",
+                         "why_no_leaf":  "asset-method는 물건별 주된 방법, comparison은 매매사례의 가격 보정이다. 어느 쪽도 실거래가를 평가기준으로 인정하는 법정 요건은 다루지 않는다.",
+                         "proposal":  {
+                                          "parent":  "real-estate-valuation",
+                                          "label":  "토지평가 기준과 적정한 실거래가",
+                                          "scope_note":  "공시지가 대신 실거래가를 토지평가 기준으로 삼을 수 있는 요건과 거래시점·가격의 적정성을 판별한다. 사례비교의 보정·계산은 제외한다.",
+                                          "aliases":  [
+                                                          "실거래가 기준"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/34/39",
+                         "printed":  119,
+                         "tested_point":  "비교표준지 공시지가를 시점·지역·개별·그 밖의 요인으로 보정하여 공시지가기준법상 단가 산정",
+                         "why_no_leaf":  "public-pricing은 가격공시제도 자체, comparison은 거래사례의 매매가격을 보정하는 경우다. asset-method는 방법 선택이며 주어진 공시지가기준법의 계산이 아니다.",
+                         "proposal":  {
+                                          "parent":  "real-estate-valuation",
+                                          "label":  "공시지가기준법",
+                                          "scope_note":  "비교표준지 선정, 공시지가의 시점수정 및 지역·개별·그 밖의 요인 보정으로 대상토지 가액을 산정한다. 표준지공시지가 자체의 공시절차와 구별한다.",
+                                          "aliases":  [
+                                                          "공시지가기준 토지평가"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/36/22",
+                         "printed":  102,
+                         "tested_point":  "주택금융신용보증기금의 법정 용도와 여유자금의 예치 구별",
+                         "why_no_leaf":  "underwriting은 개별 대출 심사지표, reverse는 주택연금, securities는 유동화다. 어느 것도 주택금융신용보증기금의 용도·운용을 다루지 않는다.",
+                         "proposal":  {
+                                          "parent":  "real-estate-finance",
+                                          "label":  "주택금융 신용보증·보증기금",
+                                          "scope_note":  "주택금융신용보증기금의 보증대상·재원·법정 용도·운용을 구분한다. 개별 대출의 상환능력 심사 및 주택연금과 구별한다.",
+                                          "aliases":  [
+                                                          "주택금융신용보증기금"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/36/25",
+                         "printed":  105,
+                         "tested_point":  "국토계획법상 기반시설 용도별 분류에서 광장·공원 등 공간시설 식별",
+                         "why_no_leaf":  "development-process는 사업 방식·절차, land는 토지정책 수단으로서 어느 쪽도 기반시설의 법정 기능별 종류를 판별하지 않는다. 다른 과목의 국토계획법 말단은 사용할 수 없다.",
+                         "proposal":  {
+                                          "parent":  "real-estate-development",
+                                          "label":  "도시기반시설의 종류와 기능",
+                                          "scope_note":  "국토계획법상 교통·공간·유통공급·공공문화체육 등 기반시설의 분류와 개별 시설의 소속을 판별한다.",
+                                          "aliases":  [
+                                                          "공간시설",
+                                                          "도시기반시설"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/36/31",
+                         "printed":  111,
+                         "tested_point":  "납세자의 담세능력 고려 여부 등 조세 일반의 분류기준과 분류명 연결",
+                         "why_no_leaf":  "tax-type의 취득·보유·이전 단계별 개별 세목 식별이 아니며, tax-shift의 경제적 귀착도 아니다. 정답은 인세·물세라는 조세 일반의 분류축이다.",
+                         "proposal":  {
+                                          "parent":  "real-estate-taxation",
+                                          "label":  "조세의 일반 분류기준",
+                                          "scope_note":  "인세·물세, 직접세·간접세, 보통세·목적세 등 조세 일반의 구분과 각 분류의 기준을 판별한다.",
+                                          "aliases":  [
+                                                          "인세·물세"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/36/37",
+                         "printed":  117,
+                         "tested_point":  "평가자료를 확인자료·사례자료·요인자료로 나누어 같은 성격의 자료 선별",
+                         "why_no_leaf":  "valuation-process는 평가 업무의 단계·순서, valuation-analysis는 지역·개별요인 분석이다. 이 문항은 단계나 분석결과가 아니라 수집 자료의 성격별 분류를 묻는다.",
+                         "proposal":  {
+                                          "parent":  "real-estate-valuation",
+                                          "label":  "감정평가 자료의 수집과 분류",
+                                          "scope_note":  "확인자료·사례자료·요인자료의 기능과 종류를 구분하고 자료의 적합성을 판단한다. 절차 순서나 특정 방법의 사례 보정과 구별한다.",
+                                          "aliases":  [
+                                                          "사례자료",
+                                                          "확인자료",
+                                                          "요인자료"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/36/40",
+                         "printed":  120,
+                         "tested_point":  "토지평가의 기준이 될 적정한 실거래가의 신고·거래시점·가격수준 요건",
+                         "why_no_leaf":  "comparison은 매매사례 보정, public-pricing은 공시제도다. 실제 거래가격의 신고·시점 등 법정 기준 충족 여부 자체를 수용하지 않는다.",
+                         "proposal":  {
+                                          "parent":  "real-estate-valuation",
+                                          "label":  "토지평가 기준과 적정한 실거래가",
+                                          "scope_note":  "공시지가 대신 실거래가를 토지평가 기준으로 삼을 수 있는 요건과 거래시점·가격의 적정성을 판별한다. 사례비교의 보정·계산은 제외한다.",
+                                          "aliases":  [
+                                                          "실거래가 기준"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/37/03",
+                         "printed":  83,
+                         "tested_point":  "오피스텔 전용면적 산정 시 외벽 중심선과 안쪽 선의 구별",
+                         "why_no_leaf":  "concept는 준주택·업무시설 분류에는 맞지만 ⑤의 면적 산정선을 다루지 않는다. assessed-area도 지적공부상 토지면적 환산에 한정된다.",
+                         "proposal":  {
+                                          "parent":  "real-estate-general",
+                                          "label":  "건축물 면적의 산정기준",
+                                          "scope_note":  "건축물 용도별 전용·공용면적과 바닥면적을 산정할 때 적용하는 경계선과 포함·제외 부분을 판별한다.",
+                                          "aliases":  [
+                                                          "전용면적",
+                                                          "안목치수"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/37/09",
+                         "printed":  89,
+                         "tested_point":  "학교시설 저촉면적·지정 건축선 부분·지하 주차장의 산입 여부를 구별해 건폐율과 용적률 산정",
+                         "why_no_leaf":  "assessed-area는 공부의 면적단위 환산이고 land는 정책수단이다. 어느 쪽도 대지면적·연면적 제외규정을 적용하는 두 밀도 산식을 다루지 않는다.",
+                         "proposal":  {
+                                          "parent":  "real-estate-development",
+                                          "label":  "건폐율·용적률 산정",
+                                          "scope_note":  "계획시설 저촉, 건축선, 지하층·주차장 등 면적의 산입 여부를 반영해 건폐율과 용적률을 계산한다.",
+                                          "aliases":  [
+                                                          "건축밀도",
+                                                          "대지면적"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/37/33",
+                         "printed":  113,
+                         "tested_point":  "도시정비법상 정비기반시설에 포함되는 구거·녹지·난방·가스시설 등의 범위",
+                         "why_no_leaf":  "development-process는 정비사업의 방식·단계이지 법정 정비기반시설 목록이 아니다. 국토계획법상 기반시설 기능별 분류 및 다른 과목의 도시정비법 말단과도 다르다.",
+                         "proposal":  {
+                                          "parent":  "real-estate-development",
+                                          "label":  "정비기반시설의 법정 범위",
+                                          "scope_note":  "도시정비법상 정비기반시설의 정의와 시설별 해당 여부를 판별한다. 국토계획법의 기반시설 기능별 분류와 구별한다.",
+                                          "aliases":  [
+                                                          "정비기반시설"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/37/34",
+                         "printed":  114,
+                         "tested_point":  "공시지가기준법의 보정식에서 표준지와 대상토지 간 접근조건 비교치 역산",
+                         "why_no_leaf":  "comparison은 매매사례가 출발점이며 public-pricing은 공시제도, valuation-analysis는 요인 분석이다. 공시지가기준법 산식의 미지수를 구하는 말단이 없다.",
+                         "proposal":  {
+                                          "parent":  "real-estate-valuation",
+                                          "label":  "공시지가기준법",
+                                          "scope_note":  "비교표준지 선정, 공시지가의 시점수정 및 지역·개별·그 밖의 요인 보정으로 대상토지 가액을 산정한다. 표준지공시지가 자체의 공시절차와 구별한다.",
+                                          "aliases":  [
+                                                          "공시지가기준 토지평가"
+                                                      ]
+                                      }
+                     },
+                     {
+                         "id":  "real_estate/37/36",
+                         "printed":  116,
+                         "tested_point":  "감정평가조건 부가 요청이 불공정·위법 의뢰 또는 전문성 부족과 같은 수임제한 사유인지 구별",
+                         "why_no_leaf":  "valuation-process는 업무 단계와 순서이고 value는 가치이론이다. 의뢰 수임을 제한해야 하는 윤리·전문성 요건을 구분하지 않는다.",
+                         "proposal":  {
+                                          "parent":  "real-estate-valuation",
+                                          "label":  "감정평가 의뢰의 수임과 제한",
+                                          "scope_note":  "의뢰 목적의 위법·부당성, 공정성·전문성, 의뢰조건 등을 근거로 감정평가 의뢰를 수임할 수 있는지 판별한다.",
+                                          "aliases":  [
+                                                          "수임제한",
+                                                          "수임판단"
+                                                      ]
+                                      }
+                     }
+                 ],
+    "conflict_list":  [
+                          {
+                              "id":  "real_estate/33/39",
+                              "rule":  "DESIGN §부여 기준 판별점 우선 / real-estate-asset-method의 33/119 예시",
+                              "issue":  "오답 ②는 적정한 실거래가의 적용요건이고 기업·항공기의 주된 방법을 고르는 보기는 정답을 가르지 않는다.",
+                              "proposal":  "asset-method의 해당 예시를 삭제하고 토지평가 기준의 실거래가 요건을 수용한 말단에 배정한다."
+                          }
+                      ]
+}

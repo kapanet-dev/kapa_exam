@@ -1,0 +1,113 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "37",
+  "rows": [
+    {
+      "id": "appraisal_practice/37/01",
+      "classification": "disagree",
+      "proposed": {
+        "id": "appraisal_practice/37/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-reconcile",
+        "secondary": [
+          "appraisal-practice-development",
+          "appraisal-practice-land-standard"
+        ],
+        "confidence": "low",
+        "reason": "공시지가·개발법 시산액과 최종 조정이 각 10점이고 두 방법 장단점 비교의 10점은 어느 한쪽에 몰지 않는다. 개발이익을 포함한 하나의 매매대금 결정이 중심이라 조정을 대표로 둔다."
+      },
+      "blind": {
+        "id": "appraisal_practice/37/01",
+        "printed": 1,
+        "primary": "appraisal-practice-development",
+        "secondary": [
+          "appraisal-practice-land-standard",
+          "appraisal-practice-reconcile"
+        ],
+        "confidence": "medium",
+        "reason": "방법별 산정과 조정이 각 10점이고 두 방법 장단점의 혼합 10점은 나누지 않으며, 개발이익 포함 시가를 포착하는 수입·비용 현가 차감이 변별점이다."
+      }
+    },
+    {
+      "id": "appraisal_practice/37/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/37/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-damage",
+        "secondary": [
+          "appraisal-practice-engagement"
+        ],
+        "confidence": "low",
+        "reason": "토양정화비 15점과 정화 중 민사상 휴업 피해액 10점은 같은 오염 손해다. 특정 금액 이상을 요구한 의뢰인에 대한 성실의무 5점은 독립 요구다."
+      },
+      "blind": {
+        "id": "appraisal_practice/37/02",
+        "printed": 2,
+        "primary": "appraisal-practice-damage",
+        "secondary": [
+          "appraisal-practice-engagement"
+        ],
+        "confidence": "high",
+        "reason": "오염 정화비와 정화기간 휴업 피해액이 25점이며 의뢰인의 하한액 요구에 대한 성실의무는 독립 5점이다."
+      }
+    },
+    {
+      "id": "appraisal_practice/37/03",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "appraisal_practice/37/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-forest",
+        "secondary": [
+          "appraisal-practice-land-standard"
+        ],
+        "confidence": "low",
+        "reason": "수익수·유령수를 나눠 과수목 가액을 산정하는 15점이 대표다. 부지·과수목 평가방침과 별도로 부지만의 가액(물음 1 합계 5점)도 요구하며 공시지가 기준 자료를 준다."
+      },
+      "blind": {
+        "id": "appraisal_practice/37/03",
+        "printed": 3,
+        "primary": "appraisal-practice-forest",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "과수원 일체 거래가 없을 때 토지와 과수목을 나누고 수익수·유령수를 생육단계에 맞게 평가한다."
+      }
+    },
+    {
+      "id": "appraisal_practice/37/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/37/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-renewal",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "환지예정지 지정 전과 지정 후 청산금 미납 상태에서 사정면적과 평가방침을 각각 확정한다(각 5점)."
+      },
+      "blind": {
+        "id": "appraisal_practice/37/04",
+        "printed": 4,
+        "primary": "appraisal-practice-renewal",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "환지예정지 지정 여부와 청산금 미납을 반영해 종전·권리·환지 면적 중 평가 사정면적을 확정한다."
+      }
+    }
+  ]
+}

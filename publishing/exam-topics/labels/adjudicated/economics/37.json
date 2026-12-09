@@ -1,0 +1,49 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "economics/37/03",
+      "decision": "blind",
+      "primary": "economics-consumer-opt",
+      "secondary_accepted": [
+        "economics-indifference"
+      ],
+      "reason": "ㄱ·ㄹ은 예산 내 최적 조정이지만 ㄴ은 시장가격과 무관하게 동일효용에서 포기할 Y의 양이라는 MRS 해석을 따로 판단한다."
+    },
+    {
+      "id": "economics/37/05",
+      "decision": "blind",
+      "primary": "economics-production",
+      "secondary_accepted": [
+        "economics-factor"
+      ],
+      "reason": "MRTS 오류는 한계생산 비로 가려지며 ③의 노동소득분배율은 경쟁적 요소보수 조건을 별도로 적용한다."
+    },
+    {
+      "id": "economics/37/15",
+      "decision": "proposed",
+      "primary": "economics-pareto",
+      "secondary_accepted": [],
+      "reason": "효용과 생산가능경계를 접하게 하는 하나의 자원배분을 구할 뿐 별도의 예산제약에서 소비자균형을 묻지 않는다."
+    },
+    {
+      "id": "economics/37/27",
+      "decision": "blind",
+      "primary": "economics-monetary",
+      "secondary_accepted": [
+        "economics-money-supply"
+      ],
+      "reason": "국채매입·재할인율의 통화정책 방향과 별도로 시중은행 초과지급준비율이 신용창조를 줄이는지를 판단한다."
+    },
+    {
+      "id": "economics/37/40",
+      "decision": "proposed",
+      "primary": "economics-fx-parity",
+      "secondary_accepted": [],
+      "reason": "명목환율 변화와 실질환율 불변은 상대적 구매력평가의 직접적인 결과이지 독립된 외환시장 균형 판단이 아니다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

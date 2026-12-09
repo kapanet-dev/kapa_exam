@@ -1,0 +1,38 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "accounting/20/03",
+      "decision": "blind",
+      "primary": "accounting-cycle",
+      "secondary_accepted": [],
+      "reason": "재고와 매출총이익으로 외상매출을 역산해 채권 기초잔액에 더하고 회수액을 빼는 계정 대사이며 금융상품 평가·손상은 없다."
+    },
+    {
+      "id": "accounting/20/22",
+      "decision": "proposed",
+      "primary": "accounting-errors",
+      "secondary_accepted": [],
+      "reason": "개정 매장량 추정의 전진 적용으로 당기 생산량비례 상각률을 정하는 문제이며 광산 자체의 별도 측정은 요구하지 않는다."
+    },
+    {
+      "id": "accounting/20/24",
+      "decision": "blind",
+      "primary": "accounting-ppe",
+      "secondary_accepted": [
+        "accounting-inventory"
+      ],
+      "reason": "소실 건물의 장부금액과 보상액 차이 외에 재고 소실·보험금의 순손익 2,000원을 독립적으로 계산해 합산한다."
+    },
+    {
+      "id": "accounting/20/30",
+      "decision": "proposed",
+      "primary": "accounting-grants",
+      "secondary_accepted": [],
+      "reason": "보조금 잔액을 반영한 처분손익 하나를 구하므로 설비 상각과 장부금액은 처분 계산의 입력이다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

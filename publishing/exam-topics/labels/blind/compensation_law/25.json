@@ -1,0 +1,47 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "25",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "compensation_law/25/01",
+      "printed": 1,
+      "primary": "compensation-law-litigation",
+      "secondary": [
+        "compensation-law-acts"
+      ],
+      "confidence": "medium",
+      "reason": "조합설립인가 쟁송의 형태와 변경 이의재결 뒤 소송 대상이 공통 요구이며 인가의 법적 성질은 별도다."
+    },
+    {
+      "id": "compensation_law/25/02",
+      "printed": 2,
+      "primary": "compensation-law-old-price",
+      "secondary": [
+        "compensation-law-litigation"
+      ],
+      "confidence": "medium",
+      "reason": "구 통합법상 표준지공시지가 취소소송의 법률상 이익과 별도로 제3자 참가 및 판결 효력을 묻는다."
+    },
+    {
+      "id": "compensation_law/25/03",
+      "printed": 3,
+      "primary": "compensation-law-damages",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "저가 경매 자체가 아니라 법관의 최저입찰가격 결정에 대한 국가배상 요건이 판별점이다."
+    },
+    {
+      "id": "compensation_law/25/04",
+      "printed": 4,
+      "primary": "compensation-law-entry",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "사업인정 전후 협의의 법적 성질과 효과를 비교한다."
+    }
+  ],
+  "gaps": []
+}

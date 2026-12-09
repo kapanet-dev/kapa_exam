@@ -1,0 +1,45 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "27",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "compensation_law/27/01",
+      "printed": 1,
+      "primary": "compensation-law-procedure",
+      "secondary": [
+        "compensation-law-litigation"
+      ],
+      "confidence": "medium",
+      "reason": "동점 중 거부처분 사전통지·이유제시를 먼저 묻고 소송 중 처분사유의 추가·변경을 별도로 묻는다."
+    },
+    {
+      "id": "compensation_law/27/02",
+      "printed": 2,
+      "primary": "compensation-law-appeal",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "사용토지 수용청구 각하재결에 대한 전심구제와 이후 소송형태·피고를 묻는다."
+    },
+    {
+      "id": "compensation_law/27/03",
+      "printed": 3,
+      "primary": "compensation-law-acts",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "의견청취 누락으로 하자 있는 사업인정과 후행 수용재결 사이에 하자가 승계되는지가 판별점이다."
+    },
+    {
+      "id": "compensation_law/27/04",
+      "printed": 4,
+      "primary": "compensation-law-litigation",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "가중처분 기준이 있는 업무정지의 기간 만료 후 취소를 구할 법률상 이익을 묻는다."
+    }
+  ],
+  "gaps": []
+}

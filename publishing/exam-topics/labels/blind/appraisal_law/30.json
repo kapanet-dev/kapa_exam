@@ -1,0 +1,331 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "appraisal_law",
+  "round": "30",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "appraisal_law/30/01",
+      "printed": 1,
+      "primary": "appraisal-law-management",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "도시·군관리계획 결정의 효력 발생 시점을 판별한다."
+    },
+    {
+      "id": "appraisal_law/30/02",
+      "printed": 2,
+      "primary": "appraisal-law-plans",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "공동 수립 광역도시계획의 협의 불성립 시 조정 신청 방식을 구별한다."
+    },
+    {
+      "id": "appraisal_law/30/03",
+      "printed": 3,
+      "primary": "appraisal-law-infrastructure-types",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "녹지 등이 속하는 기반시설 분류를 판별한다."
+    },
+    {
+      "id": "appraisal_law/30/04",
+      "printed": 4,
+      "primary": "appraisal-law-density",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "용도지역별 건폐율 상한을 비교한다."
+    },
+    {
+      "id": "appraisal_law/30/05",
+      "printed": 5,
+      "primary": "appraisal-law-facilities",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "장기 미집행 계획시설 부지의 매수청구 가능 기간과 대상 지목을 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/06",
+      "printed": 6,
+      "primary": "appraisal-law-district",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "지구단위계획이 미결정·미고시될 때 구역 지정이 실효되는 시점을 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/07",
+      "printed": 7,
+      "primary": "appraisal-law-density",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "용도지역 미지정 지역의 용적률 상한을 판별한다."
+    },
+    {
+      "id": "appraisal_law/30/08",
+      "printed": 8,
+      "primary": "appraisal-law-zoning",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "특정 유해시설 입지 제한을 목적으로 하는 용도지구를 식별한다."
+    },
+    {
+      "id": "appraisal_law/30/09",
+      "printed": 9,
+      "primary": "appraisal-law-zoning",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "주거·공업·녹지 용도지역별 지정 목적을 대조한다."
+    },
+    {
+      "id": "appraisal_law/30/10",
+      "printed": 10,
+      "primary": "appraisal-law-infrastructure-types",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "공동구 설치 의무가 발생하는 개발지구 규모를 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/11",
+      "printed": 11,
+      "primary": "appraisal-law-zoning",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "다른 법률의 지정·고시로 도시지역 결정이 의제되는 대상을 판별한다."
+    },
+    {
+      "id": "appraisal_law/30/12",
+      "printed": 12,
+      "primary": "appraisal-law-density",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "제1종일반주거지역에서 조례 없이 건축할 수 있는 용도를 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/13",
+      "printed": 13,
+      "primary": "appraisal-law-permits",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "개발행위허가를 받은 자에 대한 용도폐지 공공시설의 무상 양도 요건을 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/14",
+      "printed": 14,
+      "primary": "appraisal-law-firm",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "감정평가법인 간 합병의 의결과 장관 인가 요건을 판별한다."
+    },
+    {
+      "id": "appraisal_law/30/15",
+      "printed": 15,
+      "primary": "appraisal-law-profession",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "감정평가사 등록에 필요한 실무수습 기간을 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/16",
+      "printed": 16,
+      "primary": "appraisal-law-appraisal-report",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "감정평가업자와 폐업 후 장관의 평가서 관련 서류 보존기간을 비교한다."
+    },
+    {
+      "id": "appraisal_law/30/17",
+      "printed": 17,
+      "primary": "appraisal-law-standard-land",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "표준지 가격 조사·평가를 위한 택지 출입에 별도 허가가 필요한지 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/18",
+      "printed": 18,
+      "primary": "appraisal-law-housing",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "대지가 합병된 공동주택의 공시기준일과 산정·공시 시기를 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/19",
+      "printed": 19,
+      "primary": "appraisal-law-standard-land",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "지상권이 설정된 표준지의 공시지가를 평가할 때 권리의 취급을 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/20",
+      "printed": 20,
+      "primary": "appraisal-law-classification",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "사권이 설정된 재산을 국유재산으로 취득할 수 있는 예외를 판별한다."
+    },
+    {
+      "id": "appraisal_law/30/21",
+      "printed": 21,
+      "primary": "appraisal-law-recovery",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "무단점유에 부과하는 변상금 비율과 연체·징수 예외를 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/22",
+      "printed": 22,
+      "primary": "appraisal-law-classification",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "총괄청의 국유재산 관리·감독 권한과 책임관 임명 주체를 판별한다."
+    },
+    {
+      "id": "appraisal_law/30/23",
+      "printed": 23,
+      "primary": "appraisal-law-general-assets",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "일반재산의 민간 공동개발·매각·출자·교환 요건을 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/24",
+      "printed": 24,
+      "primary": "appraisal-law-districts",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "시·도지사가 특별건축구역으로 지정할 수 있는 구역을 판별한다."
+    },
+    {
+      "id": "appraisal_law/30/25",
+      "printed": 25,
+      "primary": "appraisal-law-structure",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "건축허가에 앞선 안전영향평가의 면적·층수 기준을 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/26",
+      "printed": 26,
+      "primary": "appraisal-law-height",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "가로구역별 건축물 높이 지정 시 법정 고려사항을 판별한다."
+    },
+    {
+      "id": "appraisal_law/30/27",
+      "printed": 27,
+      "primary": "appraisal-law-building-def",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "건축법의 적용에서 제외되는 건축물을 판별한다."
+    },
+    {
+      "id": "appraisal_law/30/28",
+      "printed": 28,
+      "primary": "appraisal-law-parcel",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "법정 지목과 비법정 명칭을 구별한다."
+    },
+    {
+      "id": "appraisal_law/30/29",
+      "printed": 29,
+      "primary": "appraisal-law-map",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "전산 지적공부 멸실 시 복구 의무 주체를 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/30",
+      "printed": 30,
+      "primary": "appraisal-law-map",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "대지권등록부에 기재할 사항을 판별한다."
+    },
+    {
+      "id": "appraisal_law/30/31",
+      "printed": 31,
+      "primary": "appraisal-law-map",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "지상경계점등록부에 기재하는 경계 표시 자료와 소유자 정보를 구별한다."
+    },
+    {
+      "id": "appraisal_law/30/32",
+      "printed": 32,
+      "primary": "appraisal-law-rectification",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "등기관 처분에 대한 이의와 법원의 가등기·부기등기 명령을 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/33",
+      "printed": 33,
+      "primary": "appraisal-law-ownership",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "수용으로 인한 소유권이전등기에서 직권 말소하지 않는 지역권을 식별한다."
+    },
+    {
+      "id": "appraisal_law/30/34",
+      "printed": 34,
+      "primary": "appraisal-law-register",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "등기부와 폐쇄 등기기록의 영구 보존 여부를 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/35",
+      "printed": 35,
+      "primary": "appraisal-law-encumbrance",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "유치권 등 부동산등기 대상이 아닌 권리를 식별한다."
+    },
+    {
+      "id": "appraisal_law/30/36",
+      "printed": 36,
+      "primary": "appraisal-law-movables",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "동산담보권 목적물에서 제외되는 증서·등기 동산을 구별한다."
+    },
+    {
+      "id": "appraisal_law/30/37",
+      "printed": 37,
+      "primary": "appraisal-law-association",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "조합임원 해임을 위한 총회 소집·의결 요건을 판별한다."
+    },
+    {
+      "id": "appraisal_law/30/38",
+      "printed": 38,
+      "primary": "appraisal-law-renewal-plan",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "정비기본계획의 계획기간 단축 시 주민공람·의견청취 예외를 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/39",
+      "printed": 39,
+      "primary": "appraisal-law-renewal-plan",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "정비구역의 해제 시 지방도시계획위원회 심의가 필요한지 판단한다."
+    },
+    {
+      "id": "appraisal_law/30/40",
+      "printed": 40,
+      "primary": "appraisal-law-implementation",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "토지등소유자가 재개발사업을 직접 시행할 수 있는 인원 요건을 판단한다."
+    }
+  ],
+  "gaps": []
+}

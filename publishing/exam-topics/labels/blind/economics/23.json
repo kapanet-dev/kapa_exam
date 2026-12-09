@@ -1,0 +1,338 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "economics",
+  "round": "23",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "economics/23/01",
+      "printed": 41,
+      "primary": "economics-competition",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "장기경쟁가격의 시장수요를 최소 평균비용 산출량으로 나눠 기업 수를 구한다."
+    },
+    {
+      "id": "economics/23/02",
+      "printed": 42,
+      "primary": "economics-cost",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "투입재 가격당 한계생산을 비교해 동일 산출에서 더 효율적인 노동으로 대체한다."
+    },
+    {
+      "id": "economics/23/03",
+      "printed": 43,
+      "primary": "economics-price-discrimination",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "완전가격차별은 잉여를 이전하되 사중손실을 없앨 수 있다."
+    },
+    {
+      "id": "economics/23/04",
+      "printed": 44,
+      "primary": "economics-monopoly",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "MR=MC로 독점 균형을 구해야 그 점의 수요 가격탄력성을 계산할 수 있다."
+    },
+    {
+      "id": "economics/23/05",
+      "printed": 45,
+      "primary": "economics-cost",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "노동의 한계생산이 일정해도 평균고정비용 때문에 평균총비용은 낮아진다."
+    },
+    {
+      "id": "economics/23/06",
+      "printed": 46,
+      "primary": "economics-profit",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "주어진 산출에서 수입이 총비용과 같아지는 손익분기 가격을 구한다."
+    },
+    {
+      "id": "economics/23/07",
+      "printed": 47,
+      "primary": "economics-production",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "투입·산출표는 한계생산과 규모수익을 보여 주지만 비용상의 규모의 경제는 보여 주지 않는다."
+    },
+    {
+      "id": "economics/23/08",
+      "printed": 48,
+      "primary": "economics-production",
+      "secondary": [
+        "economics-cost"
+      ],
+      "confidence": "high",
+      "reason": "노동 한계생산 체감 여부가 판별점이며 고정자본에서 총·평균·한계비용도 별도 산출한다."
+    },
+    {
+      "id": "economics/23/09",
+      "printed": 49,
+      "primary": "economics-labor-supply",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "근로소득세의 실질임금 효과가 일으키는 소득효과와 대체효과의 방향이 반대다."
+    },
+    {
+      "id": "economics/23/10",
+      "printed": 50,
+      "primary": "economics-tax-incidence",
+      "secondary": [
+        "economics-surplus"
+      ],
+      "confidence": "high",
+      "reason": "법정 납세자와 달리 실질 귀착은 탄력성으로 결정되며 사중손실의 유무와 동일성도 독립 확인한다."
+    },
+    {
+      "id": "economics/23/11",
+      "printed": 51,
+      "primary": "economics-consumer-opt",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "소비자 균형의 가격당 한계효용 일치 조건으로 X의 한계효용을 구한다."
+    },
+    {
+      "id": "economics/23/12",
+      "printed": 52,
+      "primary": "economics-pareto",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "초기부존에서 양측 MRS 사이의 교환비율이라야 상호 이득이 가능하다."
+    },
+    {
+      "id": "economics/23/13",
+      "printed": 53,
+      "primary": "economics-equilibrium",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "대체재의 가격 하락이 선풍기 수요를 줄여 균형가격을 올리지 않는다."
+    },
+    {
+      "id": "economics/23/14",
+      "printed": 54,
+      "primary": "economics-risk-choice",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "공정한 도박도 위험기피자는 거절하며 위험선호 원리와 기대값을 함께 적용한다."
+    },
+    {
+      "id": "economics/23/15",
+      "printed": 55,
+      "primary": "economics-welfare",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "최저소득·총소득·균등성의 서로 다른 사회평가 기준을 각 분포에 적용한다."
+    },
+    {
+      "id": "economics/23/16",
+      "printed": 56,
+      "primary": "economics-externality",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "외부불경제에 따른 과다 생산 및 조세·보조금·코즈 협상에 의한 내부화를 따진다."
+    },
+    {
+      "id": "economics/23/17",
+      "printed": 57,
+      "primary": "economics-game",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "일방 이탈로 보수가 높아지는지를 비교하여 복수의 내시균형을 찾는다."
+    },
+    {
+      "id": "economics/23/18",
+      "printed": 58,
+      "primary": "economics-elasticity",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "완전보완 수요의 소득비례성과 가격·교차 반응을 비교한다."
+    },
+    {
+      "id": "economics/23/19",
+      "printed": 59,
+      "primary": "economics-fx",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "명목환율을 국내외 물가비로 조정해 실질환율 변화율을 구한다."
+    },
+    {
+      "id": "economics/23/20",
+      "printed": 60,
+      "primary": "economics-trade",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "자유무역의 요소가격 균등화와 풍부한 요소의 실질소득 변화가 핵심이다."
+    },
+    {
+      "id": "economics/23/21",
+      "printed": 61,
+      "primary": "economics-gdp",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "순수출을 소득에서 국내 지출을 뺀 잔액 또는 국민저축과 투자의 차이로 판단한다."
+    },
+    {
+      "id": "economics/23/22",
+      "printed": 62,
+      "primary": "economics-payments",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "해외에서 받은 특허료를 경상수지 서비스 수입으로 분류한다."
+    },
+    {
+      "id": "economics/23/23",
+      "printed": 63,
+      "primary": "economics-ad-as",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "주요 원자재 가격 하락을 총수요가 아닌 총공급의 이동으로 식별한다."
+    },
+    {
+      "id": "economics/23/24",
+      "printed": 64,
+      "primary": "economics-is-lm",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "피구효과에서 물가 하락이 실질자산·소비를 키워 IS를 오른쪽으로 이동시킨다."
+    },
+    {
+      "id": "economics/23/25",
+      "printed": 65,
+      "primary": "economics-money-demand",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "고전적 수량설에서 통화량 증가가 산출보다 물가를 올린다."
+    },
+    {
+      "id": "economics/23/26",
+      "printed": 66,
+      "primary": "economics-gdp",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "국내 생산과 거주자 귀속 소득을 구분해 GDP와 GNI를 비교한다."
+    },
+    {
+      "id": "economics/23/27",
+      "printed": 67,
+      "primary": "economics-unemployment",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "생산가능인구 대비 경제활동인구와 취업자의 비율을 각각 구한다."
+    },
+    {
+      "id": "economics/23/28",
+      "printed": 68,
+      "primary": "economics-inflation",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "화폐발행을 통한 재정조달에서 현금 보유자의 실질잔고 손실이 인플레이션세다."
+    },
+    {
+      "id": "economics/23/29",
+      "printed": 69,
+      "primary": "economics-is-lm",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "주어진 산출의 IS 금리를 먼저 구하고 실질잔고를 맞추는 물가를 LM에서 계산한다."
+    },
+    {
+      "id": "economics/23/30",
+      "printed": 70,
+      "primary": "economics-cycles",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "실물 경기변동 모형의 기술 충격과 생산성의 경기순행성을 판별한다."
+    },
+    {
+      "id": "economics/23/31",
+      "printed": 71,
+      "primary": "economics-okun",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "주어진 오쿤식에서 실업률 변화가 0일 때의 실질 산출 성장률을 찾는다."
+    },
+    {
+      "id": "economics/23/32",
+      "printed": 72,
+      "primary": "economics-consumption",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "항상소득 대비 현재소득이 변할 때 평균소비성향이 달라지는지를 판단한다."
+    },
+    {
+      "id": "economics/23/33",
+      "printed": 73,
+      "primary": "economics-solow",
+      "secondary": [
+        "economics-factor",
+        "economics-golden-rule"
+      ],
+      "confidence": "high",
+      "reason": "균제상태 산출이 첫 요구로, 요소소득분배율 비교와 황금률 충족 여부도 각각 별도 판정한다."
+    },
+    {
+      "id": "economics/23/34",
+      "printed": 74,
+      "primary": "economics-phillips",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "단기 필립스곡선에서 실업률을 낮추는 총수요 확대 방향을 판단한다."
+    },
+    {
+      "id": "economics/23/35",
+      "printed": 75,
+      "primary": "economics-price-index",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "명목 수익이 0인 현금의 실질 수익을 인플레이션으로 조정한다."
+    },
+    {
+      "id": "economics/23/36",
+      "printed": 76,
+      "primary": "economics-price-index",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "GDP 디플레이터의 당기 수량 가중과 CPI 등의 품목 구성을 구분한다."
+    },
+    {
+      "id": "economics/23/37",
+      "printed": 77,
+      "primary": "economics-rules",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "테일러 준칙에서 물가상승률 1%p 변화에 명목금리가 1.5%p 반응하는지 판단한다."
+    },
+    {
+      "id": "economics/23/38",
+      "printed": 78,
+      "primary": "economics-monetary",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "국채 매입·매각, 지준율 및 재할인율 조절의 통화량 효과를 비교한다."
+    },
+    {
+      "id": "economics/23/39",
+      "printed": 79,
+      "primary": "economics-unemployment",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "일자리 탐색에 필요한 시간으로 생기는 마찰적 실업을 임금 경직성 요인과 구별한다."
+    },
+    {
+      "id": "economics/23/40",
+      "printed": 80,
+      "primary": "economics-inflation",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "예상보다 낮은 물가상승률이 고정금리 채무의 실질 상환 부담을 높인다."
+    }
+  ],
+  "gaps": []
+}

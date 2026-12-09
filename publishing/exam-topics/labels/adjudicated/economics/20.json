@@ -1,0 +1,58 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "economics/20/09",
+      "decision": "proposed",
+      "primary": "economics-competition",
+      "secondary_accepted": [],
+      "reason": "판별점은 P가 AVC보다 낮은 경쟁기업의 단기 조업중단 조건이며 비용곡선 자체를 별도로 구하지 않는다."
+    },
+    {
+      "id": "economics/20/10",
+      "decision": "blind",
+      "primary": "economics-gdp",
+      "secondary_accepted": [
+        "economics-price-index"
+      ],
+      "reason": "기준년 가격으로 실질GDP를 산출한 뒤 당년 명목GDP와의 비로 디플레이터도 따로 구한다."
+    },
+    {
+      "id": "economics/20/23",
+      "decision": "blind",
+      "primary": "economics-money-demand",
+      "secondary_accepted": [
+        "economics-monetary"
+      ],
+      "reason": "유동성선호로 금리 하락을 도출한 뒤 ④의 총수요가 어느 방향으로 변하는지는 금리의 투자 전달경로로 판단한다."
+    },
+    {
+      "id": "economics/20/30",
+      "decision": "blind",
+      "primary": "economics-consumer-opt",
+      "secondary_accepted": [
+        "economics-indifference"
+      ],
+      "reason": "판별점은 A의 가격당 한계효용 비교이고, A·B의 동일효용과 두 곡선 사이 선호순위는 예산선 없이도 별도로 판독한다."
+    },
+    {
+      "id": "economics/20/32",
+      "decision": "blind",
+      "primary": "economics-growth",
+      "secondary_accepted": [
+        "economics-solow"
+      ],
+      "reason": "인적자본이 성장에 기여하는지 외에 솔로우 모형에서 저축률이 외생인지와 기술진보의 역할도 판별한다."
+    },
+    {
+      "id": "economics/20/36",
+      "decision": "proposed",
+      "primary": "economics-monetary",
+      "secondary_accepted": [],
+      "reason": "인플레이션을 억제하려는 중앙은행이 국공채를 매입한다는 오류가 핵심이며 재분배 효과 자체를 따로 묻지 않는다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

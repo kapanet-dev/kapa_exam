@@ -1,0 +1,53 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "economics/28/03",
+      "decision": "blind",
+      "primary": "economics-profit",
+      "secondary_accepted": [
+        "economics-demand-effects",
+        "economics-competition"
+      ],
+      "reason": "기업의 정상·초과이윤 및 공급곡선 유무가 공통축이며 ㄱ의 기펜재와 ㄷ의 경쟁시장 단기공급 조건도 개별 판단한다."
+    },
+    {
+      "id": "economics/28/08",
+      "decision": "blind",
+      "primary": "economics-elasticity",
+      "secondary_accepted": [],
+      "reason": "비용이나 이윤이 아니라 판매수입 PQ를 극대화하므로 직선수요에서 가격탄력성 절댓값이 1인 가격을 찾는다."
+    },
+    {
+      "id": "economics/28/20",
+      "decision": "blind",
+      "primary": "economics-demand-effects",
+      "secondary_accepted": [],
+      "reason": "가입 전 효용을 유지하면서 할인 후 지불할 수 있는 최대액은 가격하락에 대한 보상변이이며 최적묶음은 중간 계산이다."
+    },
+    {
+      "id": "economics/28/22",
+      "decision": "proposed",
+      "primary": "economics-macro-schools",
+      "secondary_accepted": [],
+      "reason": "정답은 불경기에도 기간 간 최적화가 성립한다는 실물경기변동학파의 가정이며 경기국면이나 지표를 식별하지 않는다."
+    },
+    {
+      "id": "economics/28/26",
+      "decision": "blind",
+      "primary": "economics-monetary",
+      "secondary_accepted": [],
+      "reason": "틀린 ③은 중앙은행의 채권매입이 통화량을 줄인다는 것으로 공개시장 매입의 방향이 판별점이다."
+    },
+    {
+      "id": "economics/28/27",
+      "decision": "proposed",
+      "primary": "economics-unemployment",
+      "secondary_accepted": [],
+      "reason": "균형보다 높은 효율임금이 근무유인·이직에 미치는 효과는 임금경직과 균형실업을 설명하는 기제다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

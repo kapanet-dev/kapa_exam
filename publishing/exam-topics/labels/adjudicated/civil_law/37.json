@@ -1,0 +1,83 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "civil_law/37/04",
+      "decision": "proposed",
+      "primary": "civil-law-corporation",
+      "secondary_accepted": [],
+      "reason": "ㄹ은 착오취소 요건을 이미 충족한다고 전제하고 재단법인 성립 자체가 출연 취소를 막는지만 묻는다."
+    },
+    {
+      "id": "civil_law/37/14",
+      "decision": "blind",
+      "primary": "civil-law-agency",
+      "secondary_accepted": [
+        "civil-law-unauthorized"
+      ],
+      "reason": "③은 쌍방대리 금지의 예외, ④는 복임권 없는 복대리에서 권한초과 표현대리를 적용할 수 있는지 묻는다."
+    },
+    {
+      "id": "civil_law/37/19",
+      "decision": "blind",
+      "primary": "civil-law-tolling",
+      "secondary_accepted": [
+        "civil-law-limitation"
+      ],
+      "reason": "②의 판별점은 시효완성 후 채무승인이 이익 포기인지이며 ①·③·④는 시효기간과 기산점을 묻는다."
+    },
+    {
+      "id": "civil_law/37/21",
+      "decision": "blind",
+      "primary": "civil-law-accession",
+      "secondary_accepted": [
+        "civil-law-atypical",
+        "civil-law-ownership",
+        "civil-law-real-right"
+      ],
+      "reason": "③은 무권원 식재에 따른 부합, ②·④·⑤는 집합물 양도담보의 특정성·물권 객체 일반·토지소유 범위를 묻는다."
+    },
+    {
+      "id": "civil_law/37/22",
+      "decision": "blind",
+      "primary": "civil-law-vindication",
+      "secondary_accepted": [],
+      "reason": "②는 무단건물 임차인이 토지소유자의 소유권에 기한 철거청구 상대방인지 묻는다."
+    },
+    {
+      "id": "civil_law/37/24",
+      "decision": "other:civil-law-registration",
+      "primary": "civil-law-registration",
+      "secondary_accepted": [],
+      "reason": "모든 보기를 가르는 기준은 부동산 등기의 필요 여부다. 일반 물권변동보다 구체적이며 ②도 분할 자체가 아니라 조정 성립만으로 등기를 갈음할 수 있는지를 묻는다."
+    },
+    {
+      "id": "civil_law/37/34",
+      "decision": "blind",
+      "primary": "civil-law-delivery",
+      "secondary_accepted": [
+        "civil-law-lien"
+      ],
+      "reason": "①은 동산유치권이 선의취득 대상인지, 나머지는 유치권의 변제기·목적물·경매·대항을 따로 묻는다."
+    },
+    {
+      "id": "civil_law/37/36",
+      "decision": "blind",
+      "primary": "civil-law-real-right",
+      "secondary_accepted": [],
+      "reason": "채권질권의 설정 방법이 아니라 다섯 물권을 담보 목적과 약정 성립 여부로 분류하는 문제다."
+    },
+    {
+      "id": "civil_law/37/38",
+      "decision": "blind",
+      "primary": "civil-law-pledge",
+      "secondary_accepted": [
+        "civil-law-delivery"
+      ],
+      "reason": "⑤는 질권자의 우선변제 순위, ②는 설정자에게 처분권한이 없을 때 동산질권을 선의취득할 수 있는지 묻는다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

@@ -1,0 +1,28 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "appraisal_theory/36/01",
+      "decision": "blind",
+      "primary": "appraisal-theory-asset",
+      "secondary_accepted": [
+        "appraisal-theory-data"
+      ],
+      "reason": "본건 매매가 인근 지가수준을 보여 주는 자료로 쓰일 때 거래 시점·포함 수목·허가권 등 계약내용을 검토해야 하며 비교법에 의한 평가액 산정은 요구하지 않는다."
+    },
+    {
+      "id": "appraisal_theory/36/03",
+      "decision": "blind",
+      "primary": "appraisal-theory-market-finance",
+      "secondary_accepted": [
+        "appraisal-theory-comparison"
+      ],
+      "reason": "침체는 두 물음의 공통 전제이고, PF 위험과 별개인 두 번째 10점은 거래사례비교법 적용상 문제와 대응책을 요구한다."
+    }
+  ],
+  "conflict_of_interest": [
+    "appraisal_theory/36/02"
+  ],
+  "minor_revision_candidates": []
+}

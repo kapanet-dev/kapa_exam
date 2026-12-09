@@ -1,0 +1,109 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "28",
+  "rows": [
+    {
+      "id": "appraisal_practice/28/01",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/28/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-comp-land",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "미지급용지·사실상 사도·예정공도라는 독립 가정에서 같은 편입 토지 보상액을 평가한다(15+15+10점)."
+      },
+      "blind": {
+        "id": "appraisal_practice/28/01",
+        "printed": 1,
+        "primary": "appraisal-practice-comp-land",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "미지급용지·사실상 사도·예정공도별 보상평가의 기준 이용상황과 개발이익 배제를 구별한다."
+      }
+    },
+    {
+      "id": "appraisal_practice/28/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/28/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-damage",
+        "secondary": [
+          "appraisal-practice-comparison"
+        ],
+        "confidence": "low",
+        "reason": "오염 후 가치와 스티그마 방법이 15+5점이다. 별도 10점의 오염 전 토지가액은 자료 6에서 거래사례 비교로 구하도록 명시한다."
+      },
+      "blind": {
+        "id": "appraisal_practice/28/02",
+        "printed": 2,
+        "primary": "appraisal-practice-damage",
+        "secondary": [
+          "appraisal-practice-comparison"
+        ],
+        "confidence": "high",
+        "reason": "오염 후 정화비·임대료 손실·스티그마 산정과 설명이 20점이며, 정상 사례로 오염 전 토지가를 구하는 물음은 10점이다."
+      }
+    },
+    {
+      "id": "appraisal_practice/28/03",
+      "classification": "disagree",
+      "proposed": {
+        "id": "appraisal_practice/28/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-cost",
+        "secondary": [
+          "appraisal-practice-land-standard"
+        ],
+        "confidence": "low",
+        "reason": "두 시점 적산임료가 공통 산출물이다. 기초가액 10점에서 연도별 표준지·요인보정을 독립 산정하고, 기대이율 선정과 임료 산정에 10점이 주어진다."
+      },
+      "blind": {
+        "id": "appraisal_practice/28/03",
+        "printed": 3,
+        "primary": "appraisal-practice-rent-and-premium",
+        "secondary": [
+          "appraisal-practice-land-standard"
+        ],
+        "confidence": "medium",
+        "reason": "동점에서 두 기준시점의 기대이율을 판단하여 적산 임대료를 산정하는 것이 중심이며 공시지가 기준 기초가액은 별도 10점이다."
+      }
+    },
+    {
+      "id": "appraisal_practice/28/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/28/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-comparison",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "아파트 자체의 유형이 아니라 동·층·향·관리상태와 확장 여부가 다른 거래사례를 보정해 대상가액을 구하는 문제다."
+      },
+      "blind": {
+        "id": "appraisal_practice/28/04",
+        "printed": 4,
+        "primary": "appraisal-practice-comparison",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "동일 단지 거래사례를 선정하고 발코니·층·향·관리상태·시점의 격차를 보정한다."
+      }
+    }
+  ]
+}

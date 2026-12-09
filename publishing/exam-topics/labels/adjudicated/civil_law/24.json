@@ -1,0 +1,56 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "civil_law/24/07",
+      "decision": "blind",
+      "primary": "civil-law-mortgage",
+      "secondary_accepted": [],
+      "reason": "④의 지상권은 물건이 아니며, 건물 저당권의 효력이 건물 소유를 위한 종된 권리에까지 미치는지가 핵심이다."
+    },
+    {
+      "id": "civil_law/24/20",
+      "decision": "proposed",
+      "primary": "civil-law-possessory-return",
+      "secondary_accepted": [
+        "civil-law-vindication"
+      ],
+      "reason": "①의 침탈일부터 1년이라는 기간과 달리 ②·④·⑤는 소유권에 기한 방해배제의 당사자를 묻는다."
+    },
+    {
+      "id": "civil_law/24/23",
+      "decision": "proposed",
+      "primary": "civil-law-superficies",
+      "secondary_accepted": [
+        "civil-law-registration"
+      ],
+      "reason": "④는 건물·대지의 동일 소유를, ①·②·⑤는 이전등기 없이 인도받은 매수인의 지위를 따로 묻는다."
+    },
+    {
+      "id": "civil_law/24/26",
+      "decision": "blind",
+      "primary": "civil-law-real-change",
+      "secondary_accepted": [],
+      "reason": "③은 건축허가 명의가 아닌 신축건물의 원시취득 주체를 묻는 것으로 소유권의 내용이나 상린관계 문제가 아니다."
+    },
+    {
+      "id": "civil_law/24/35",
+      "decision": "proposed",
+      "primary": "civil-law-tolling",
+      "secondary_accepted": [
+        "civil-law-joint-mortgage"
+      ],
+      "reason": "⑤는 채무자 통지와 시효중단을, ④는 물상보증인이 근저당권을 말소시키기 위해 변제할 금액을 묻는다."
+    },
+    {
+      "id": "civil_law/24/36",
+      "decision": "blind",
+      "primary": "civil-law-lien",
+      "secondary_accepted": [],
+      "reason": "②는 점유회수 승소를 전제로 실제 점유 회복 전 유치권이 부활하는지만 묻는다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

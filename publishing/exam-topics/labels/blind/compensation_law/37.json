@@ -1,0 +1,48 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "37",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "compensation_law/37/01",
+      "printed": 1,
+      "primary": "compensation-law-remnant",
+      "secondary": [
+        "compensation-law-appeal",
+        "compensation-law-indirect"
+      ],
+      "confidence": "medium",
+      "reason": "혼합 배점을 나누지 않고 잔여 건축물·토지 손실이라는 공통 산출점을 우선하되 재결 전치와 구역 밖 양계장 손실도 독립적으로 묻는다."
+    },
+    {
+      "id": "compensation_law/37/02",
+      "printed": 2,
+      "primary": "compensation-law-remedies",
+      "secondary": [
+        "compensation-law-sanctions"
+      ],
+      "confidence": "high",
+      "reason": "표준지 가격의 직접 불복과 과세처분에 대한 하자 주장(20점)이 금품수수 관련 벌칙·징계(10점)에 앞선다."
+    },
+    {
+      "id": "compensation_law/37/03",
+      "printed": 3,
+      "primary": "compensation-law-rulemaking",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "미공시 주택의 과세가액 사례에서 비준표와 산정지침의 법적 근거·대외효를 직접 묻는다."
+    },
+    {
+      "id": "compensation_law/37/04",
+      "printed": 4,
+      "primary": "compensation-law-qualification",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "감정평가법인 소속 사무직원의 법정 결격 요건을 묻는다."
+    }
+  ],
+  "gaps": []
+}

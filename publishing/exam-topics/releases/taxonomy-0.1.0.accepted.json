@@ -1,0 +1,35 @@
+{
+  "version": "0.1.0",
+  "review_state": "accepted",
+  "accepted_on": "2026-12-09",
+  "file": "releases/taxonomy-0.1.0.json",
+  "sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_candidate": "0.1.0-draft.7",
+  "authors": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol",
+      "decision": "APPROVE",
+      "record": "focused draft.7 re-review after review-draft6-sol-20261209.md (single blocker closed)"
+    }
+  ],
+  "evidence": [
+    "review-draft3-sol-20261208.md",
+    "review-draft4-sol-20261208.md",
+    "review-draft5-sol-20261209.md",
+    "review-draft6-sol-20261209.md",
+    "coverage/ (full-coverage pass, rounds 19-37)",
+    "draft6-gap-resolution.json"
+  ],
+  "scope": "8 subjects; 1st exam rounds 19-37 (real_estate 27-37 per source), 2nd exam rounds 19-37",
+  "non_blocking_followups": [
+    "post-freeze minor revisions via taxonomy-first process"
+  ],
+  "note": "Bytes identical to the reviewed candidate; immutable. Labels are NOT accepted by this record. The file's internal version field still reads 0.1.0-draft.7 (bytes kept identical to the reviewed candidate); this record is the authority that those exact bytes are release 0.1.0."
+}

@@ -1,0 +1,97 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "31",
+  "rows": [
+    {
+      "id": "compensation_law/31/01",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "compensation-law-appeal",
+      "secondary": [
+        "compensation-law-land",
+        "compensation-law-taking"
+      ],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "compensation_law/31/02",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "compensation-law-damages",
+      "secondary": [
+        "compensation-law-individual",
+        "compensation-law-remedies"
+      ],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "compensation_law/31/03",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "compensation-law-qualification",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "compensation_law/31/04",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "compensation-law-criteria",
+      "secondary": [
+        "compensation-law-sanctions"
+      ],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ]
+}

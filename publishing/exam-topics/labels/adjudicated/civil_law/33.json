@@ -1,0 +1,52 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "civil_law/33/14",
+      "decision": "blind",
+      "primary": "civil-law-unauthorized",
+      "secondary_accepted": [
+        "civil-law-agency"
+      ],
+      "reason": "③은 복대리행위에 표현대리가 적용되는지, 나머지는 복대리권의 범위·소멸과 복임 요건을 묻는다."
+    },
+    {
+      "id": "civil_law/33/16",
+      "decision": "blind",
+      "primary": "civil-law-invalid",
+      "secondary_accepted": [
+        "civil-law-registration"
+      ],
+      "reason": "④는 개별 채권만 추인할 수 있는지, ⑤는 무효 가등기 유용 합의의 효력이 언제 발생하는지 묻는다."
+    },
+    {
+      "id": "civil_law/33/20",
+      "decision": "proposed",
+      "primary": "civil-law-tolling",
+      "secondary_accepted": [],
+      "reason": "③은 시효중단을 위한 승인에 처분 권한이 필요한지 묻는 것으로 부재·관리인 선임에 관한 별도 판단은 없다."
+    },
+    {
+      "id": "civil_law/33/22",
+      "decision": "blind",
+      "primary": "civil-law-real-right",
+      "secondary_accepted": [
+        "civil-law-possessory-interference",
+        "civil-law-possessory-return"
+      ],
+      "reason": "여러 물권의 청구권을 비교하며 ③의 간접점유 침탈 여부와 ⑤의 방해제거 출소기간은 별도 판단이다."
+    },
+    {
+      "id": "civil_law/33/33",
+      "decision": "blind",
+      "primary": "civil-law-jeonse",
+      "secondary_accepted": [
+        "civil-law-superficies"
+      ],
+      "reason": "③은 전세권자의 동의가 필요한 지상권 포기와 지료 연체에 따른 지상권설정자의 소멸청구를 구별한다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

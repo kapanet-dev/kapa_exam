@@ -1,0 +1,48 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "35",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "appraisal_practice/35/01",
+      "printed": 1,
+      "primary": "appraisal-practice-comp-land",
+      "secondary": [
+        "appraisal-practice-comp-objects"
+      ],
+      "confidence": "high",
+      "reason": "재생사업 개발이익을 배제하는 공시지가 연도·지가변동률 판단과 토지 보상액이 30점이고 공장 지장물은 별도 10점이다."
+    },
+    {
+      "id": "appraisal_practice/35/02",
+      "printed": 2,
+      "primary": "appraisal-practice-income",
+      "secondary": [
+        "appraisal-practice-reconcile",
+        "appraisal-practice-cost"
+      ],
+      "confidence": "medium",
+      "reason": "조정과 환원율 진단이 각 10점이며 혼합 10점은 분할하지 않고 물음 2·3의 공통인 환원율 판단을 대표로 둔다."
+    },
+    {
+      "id": "appraisal_practice/35/03",
+      "printed": 3,
+      "primary": "appraisal-practice-renewal",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "과도·부족면적을 구분하고 청산금 정산 여부에 따른 환지의 사정면적과 가격을 산정한다."
+    },
+    {
+      "id": "appraisal_practice/35/04",
+      "printed": 4,
+      "primary": "appraisal-practice-enterprise",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "영업권을 성립시키는 초과수익 요건과 기준이 되는 정상수익의 추정방법을 설명한다."
+    }
+  ],
+  "gaps": []
+}

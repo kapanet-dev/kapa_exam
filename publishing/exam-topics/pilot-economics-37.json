@@ -1,0 +1,871 @@
+{
+  "schema_version": 1,
+  "mode": "taxonomy_dry_run",
+  "edition": "original",
+  "exam": 1,
+  "subject": "economics",
+  "round": 37,
+  "source_repo": "kapa_edu_1",
+  "source_ref": "origin/main",
+  "source_revision": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "taxonomy_version": "0.1.0-draft.5",
+  "taxonomy_sha256": "8c232e94996ae002998567e9cd2f87203d62499fb18622bafd61e15915a17b03",
+  "author": "model:gpt-6.2-astra",
+  "independent_reviewer": null,
+  "questions": [
+    {
+      "question_id": "edu/1/economics/37/01",
+      "seq": 1,
+      "printed_number": 41,
+      "source_path": "economics/37/01.tex",
+      "original_sha256": "ccdb7e9616efb16fa684abe72c85a24f2876935ac3f2bc051faad286d7669375",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-equilibrium",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "대체 발전기술 도입으로 천연가스의 파생수요가 이동할 때 균형가격과 수량의 방향을 묻는다."
+    },
+    {
+      "question_id": "edu/1/economics/37/02",
+      "seq": 2,
+      "printed_number": 42,
+      "source_path": "economics/37/02.tex",
+      "original_sha256": "f75c68a0818c5d7b966b9dc55cba6d7767d0212785808e5dbc06e79a56a389b7",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-tax-incidence",
+          "confidence": "high",
+          "review_state": "proposed"
+        },
+        {
+          "role": "secondary",
+          "topic_id": "economics-surplus",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "공급자에게 매긴 종량세의 실질 부담·균형량·소비자잉여를 수요자 부과 때와 비교한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/03",
+      "seq": 3,
+      "printed_number": 43,
+      "source_path": "economics/37/03.tex",
+      "original_sha256": "cd92ed4f530c87fdb3bdfafaa8ec0025cbcbda8e1c05b6be47708baaf2496011",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-consumer-opt",
+          "confidence": "medium",
+          "review_state": "proposed"
+        },
+        {
+          "role": "secondary",
+          "topic_id": "economics-indifference",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "한계대체율이 상대가격보다 작은 소비점에서 지출 1원당 한계효용과 소비 조정 방향을 판단한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/04",
+      "seq": 4,
+      "printed_number": 44,
+      "source_path": "economics/37/04.tex",
+      "original_sha256": "b6fcaa5bf420a83fc58583b4b12f3e48ffe3bd69377e61ea947ab9e2d275e071",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-demand-effects",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "보상수요에서 대체효과를 분리하고 기펜재의 가격반응과 소득효과를 구별한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/05",
+      "seq": 5,
+      "printed_number": 45,
+      "source_path": "economics/37/05.tex",
+      "original_sha256": "6929a39ce333d5d466256605ed434147929d1e74c042e1c5c1b1548d3ad90e41",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-production",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "콥–더글러스 함수의 동차성·한계생산·한계기술대체율을 같은 식에서 읽는다."
+    },
+    {
+      "question_id": "edu/1/economics/37/06",
+      "seq": 6,
+      "printed_number": 46,
+      "source_path": "economics/37/06.tex",
+      "original_sha256": "93c38d4f9ae0fd47af0571b3e83a55ce465355297d5d0b42ec0ceafc730b85a0",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-game",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "두 기업의 광고 보수행렬에서 우월전략의 존재와 내쉬균형을 구별한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/07",
+      "seq": 7,
+      "printed_number": 47,
+      "source_path": "economics/37/07.tex",
+      "original_sha256": "1d2ec8bc3e9e7e2ec28c9aac0afbb59b53d687d494ac5bb404e2e11923ad13fa",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-specialization",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "두 생산자의 쌀·밀 생산시간으로 각자의 기회비용과 서로 이득인 교환비를 찾는다."
+    },
+    {
+      "question_id": "edu/1/economics/37/08",
+      "seq": 8,
+      "printed_number": 48,
+      "source_path": "economics/37/08.tex",
+      "original_sha256": "65951baae1510b6c871576638b482b9393b3e9ea123b4e04920858a0f88bea8f",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-monopolistic",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "독점적 경쟁에서 이윤극대화와 장기 무이윤 조건을 함께 적용해 생존 기업 수를 구한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/09",
+      "seq": 9,
+      "printed_number": 49,
+      "source_path": "economics/37/09.tex",
+      "original_sha256": "de105b56a77be5543a83df3f0274f6129ce48bb6e3b305208884f7a80cd0ca15",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-monopoly",
+          "confidence": "high",
+          "review_state": "proposed"
+        },
+        {
+          "role": "secondary",
+          "topic_id": "economics-elasticity",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "독점기업 수요의 가격탄력성을 한계수입·총수입 변화 및 이윤극대화와 연결한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/10",
+      "seq": 10,
+      "printed_number": 50,
+      "source_path": "economics/37/10.tex",
+      "original_sha256": "5b501c89789f4f58cf741b12fd9959321e4b6fae6eaf2dd21ee867644351b296",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-monopsony",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "노동 수요독점기업의 한계요소비용·공급곡선에서 고용과 임금 결정을 구별한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/11",
+      "seq": 11,
+      "printed_number": 51,
+      "source_path": "economics/37/11.tex",
+      "original_sha256": "77b23b91077037364361f48d9bc53f99e1328653c432a05a822dc4408c1d836d",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-inequality",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "두 나라의 5인 소득분포를 지니계수와 분위별 분배율로 비교한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/12",
+      "seq": 12,
+      "printed_number": 52,
+      "source_path": "economics/37/12.tex",
+      "original_sha256": "19b3d2bcce08daa6ea09b1452622b706e3acde483802e683f48455c13c6a8a11",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-inequality",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "완전 불균등일 때 로렌츠곡선·지니계수·분위지표의 극한을 묻는 문항으로, 전원정답 처리와 주제는 별개다."
+    },
+    {
+      "question_id": "edu/1/economics/37/13",
+      "seq": 13,
+      "printed_number": 53,
+      "source_path": "economics/37/13.tex",
+      "original_sha256": "a67c41aa1438fd023a83949687b125b484546d36022d9f5a78876f5566b3eaf0",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-labor-supply",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "임금 변화의 소득·대체효과는 노동공급 방향을 판단하는 근거로만 쓰이며 별도 소비자수요 계산은 요구하지 않는다."
+    },
+    {
+      "question_id": "edu/1/economics/37/14",
+      "seq": 14,
+      "printed_number": 54,
+      "source_path": "economics/37/14.tex",
+      "original_sha256": "201652e4a595a8c1abf3d6c26206cb145c2fbd549af098a12ad2a4c7a902d4b4",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-pareto",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "교환·생산 효율의 한계조건과 계약곡선·생산가능곡선의 차이를 판단한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/15",
+      "seq": 15,
+      "printed_number": 55,
+      "source_path": "economics/37/15.tex",
+      "original_sha256": "529987c8a8df208014fac89008b01f39773d0a7915fdf7023e50dc8772b42d31",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-pareto",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "생산가능곡선 위에서 대표 소비자의 효용을 극대화하는 재화 조합을 찾는다."
+    },
+    {
+      "question_id": "edu/1/economics/37/16",
+      "seq": 16,
+      "printed_number": 56,
+      "source_path": "economics/37/16.tex",
+      "original_sha256": "1fa868a48dc95f258d388fecae2fce73a38c42180cc90fc486121653f1c557bc",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-welfare",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "롤즈·공리주의 후생함수와 차선의 이론·애로우 정리의 판단 기준을 비교한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/17",
+      "seq": 17,
+      "printed_number": 57,
+      "source_path": "economics/37/17.tex",
+      "original_sha256": "d5cfbffdb0034512a97a27c06efeb47946c9e6d45715912e9fd25ba4a7f01cf6",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-externality",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "외부성의 과소·과잉 생산과 조세·보조금·협상·규제를 통한 내부화를 비교한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/18",
+      "seq": 18,
+      "printed_number": 58,
+      "source_path": "economics/37/18.tex",
+      "original_sha256": "e808f37686a98cc540192b215c3b2da3c7e842d29a22741f35a7d404f17760de",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-commons",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "공동 목초지의 자유방목 두수와 마을 전체 이윤을 극대화하는 두수를 비교한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/19",
+      "seq": 19,
+      "printed_number": 59,
+      "source_path": "economics/37/19.tex",
+      "original_sha256": "ba7a8becec8a651f6c34a5a126ef8c9af53e58e1e8f9f7b34dad30b87708df19",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-public-goods",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "경합성과 배제성의 조합으로 공유재와 공공재를 식별한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/20",
+      "seq": 20,
+      "printed_number": 60,
+      "source_path": "economics/37/20.tex",
+      "original_sha256": "8d69b57304f9e934a1f16280d484dabb9ddb7f3b26a0c71b3269f4751dd688b2",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-asymmetry",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "보험가입 전 역선택과 가입 후 도덕적 해이를 구분하고 감독·선별의 역할을 판별한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/21",
+      "seq": 21,
+      "printed_number": 61,
+      "source_path": "economics/37/21.tex",
+      "original_sha256": "4e45d908e84cb4600c7bd60330d046f43fbf4497a0140092adcf70a589431229",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-gdp",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "국내 생산·국외 요소소득·이전지출이 GDP·GNP·실질 GDI에 어떻게 반영되는지를 묻는다."
+    },
+    {
+      "question_id": "edu/1/economics/37/22",
+      "seq": 22,
+      "printed_number": 62,
+      "source_path": "economics/37/22.tex",
+      "original_sha256": "9ddc5b148d8997b5715c621ec2ac313e60470d7b02288dc7653d72280a764251",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-multiplier",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "처분가능소득의 소비함수로 투자승수와 조세승수의 부호·크기를 각각 구한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/23",
+      "seq": 23,
+      "printed_number": 63,
+      "source_path": "economics/37/23.tex",
+      "original_sha256": "ed2a78cc7cef636aadad79bf74b5a35c1e1b245ae978ecd1fedcca4d6474ef71",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-consumption",
+          "confidence": "high",
+          "review_state": "proposed"
+        },
+        {
+          "role": "secondary",
+          "topic_id": "economics-intertemporal",
+          "confidence": "medium",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "피셔의 두 기간 선택과 예비적저축·절대소득·생애주기·항상소득 가설의 예측을 대조한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/24",
+      "seq": 24,
+      "printed_number": 64,
+      "source_path": "economics/37/24.tex",
+      "original_sha256": "455df8e370a8f2ea01802796216d4f515d7dd67e8dc81e6683c9f2dbcb36ef9d",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-investment",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "신고전학파 투자모형에서 실질임대가격·자본의 한계생산·사용자비용의 관계를 판별한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/25",
+      "seq": 25,
+      "printed_number": 65,
+      "source_path": "economics/37/25.tex",
+      "original_sha256": "cf978a8a6656d2c1a3b50ccaeac32fb4c2f60dfb34e57761fa6b61d442a6c602",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-money-demand",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "수량설과 유동성선호이론에서 화폐보유의 기회비용 및 화폐수요의 이자율 민감도를 비교한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/26",
+      "seq": 26,
+      "printed_number": 66,
+      "source_path": "economics/37/26.tex",
+      "original_sha256": "4ccc06eb8b12b780f885a5ac04bd0d10fa7d09e756a28d68754fea9ecb917e7a",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-money-supply",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "현금·예금 비율과 법정·초과지준율로 본원통화 증가가 통화량에 미치는 배수를 계산한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/27",
+      "seq": 27,
+      "printed_number": 67,
+      "source_path": "economics/37/27.tex",
+      "original_sha256": "fe9866f9bfb525f51fdd2cca554370e2a44c6abdbc99f9f2a0d37aaf3f1d8087",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-monetary",
+          "confidence": "medium",
+          "review_state": "proposed"
+        },
+        {
+          "role": "secondary",
+          "topic_id": "economics-money-supply",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "국채매입·재할인율 등 중앙은행 수단과 은행 지준 변화가 통화량에 미치는 방향을 묻는다."
+    },
+    {
+      "question_id": "edu/1/economics/37/28",
+      "seq": 28,
+      "printed_number": 68,
+      "source_path": "economics/37/28.tex",
+      "original_sha256": "8672c2be3f3494193aa0d54caa76555586d8ec020916ae16d5c3b6e844325c69",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-liquidity-trap",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "금리가 더 떨어지지 않는 구간에서 통화정책 효과와 재정지출의 구축효과를 구별한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/29",
+      "seq": 29,
+      "printed_number": 69,
+      "source_path": "economics/37/29.tex",
+      "original_sha256": "37cb245b6025dc41d031748ff95280847d6e553c639c6a9b8dade3b6087e8835",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-ad-as",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "수입원가·정부지출·소비심리·통화량 변화가 총수요·총공급 중 어느 곡선을 옮기는지 묻는다."
+    },
+    {
+      "question_id": "edu/1/economics/37/30",
+      "seq": 30,
+      "printed_number": 70,
+      "source_path": "economics/37/30.tex",
+      "original_sha256": "97bebd1bf6634c766963ea3e97357dee5d9794bf86c7e3d5070a7483c33b98b1",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-ad-as",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "일시적 유가 급등이라는 공급충격 뒤 단기 및 장기 물가·산출량 경로를 비교한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/31",
+      "seq": 31,
+      "printed_number": 71,
+      "source_path": "economics/37/31.tex",
+      "original_sha256": "13b279ee309b9069c16141f7de94e158d305c826f6860611b9317ad4184c3df8",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-phillips",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "기대인플레이션과 자연실업률을 포함한 단기 필립스 식에서 실업률·물가상승률의 관계를 읽는다."
+    },
+    {
+      "question_id": "edu/1/economics/37/32",
+      "seq": 32,
+      "printed_number": 72,
+      "source_path": "economics/37/32.tex",
+      "original_sha256": "0461ccb4e75da17ffe24cd116cd7e177fd3235f8b62c08a01afc9d356625a737",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-unemployment",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "실직·구직의 유출입이 같은 안정상태에서 실업률과 취업자 수를 산출한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/33",
+      "seq": 33,
+      "printed_number": 73,
+      "source_path": "economics/37/33.tex",
+      "original_sha256": "bafb03d4f66619b1fd466391cb3430c1a9e46054d9a3464aa57b02aff6eb7f7d",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-rules",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "주어진 필립스곡선과 중앙은행 손실함수로 준칙과 재량의 균형 손실을 비교한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/34",
+      "seq": 34,
+      "printed_number": 74,
+      "source_path": "economics/37/34.tex",
+      "original_sha256": "3ff9f514a1c4495d02a25fc39a74c6373e0e2993cf6dd00557b4d1e982c82aad",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-policy-lags",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "정책의 결정·시행과 효과 발생을 구분하고 자동안정화장치가 줄이는 시차를 찾는다."
+    },
+    {
+      "question_id": "edu/1/economics/37/35",
+      "seq": 35,
+      "printed_number": 75,
+      "source_path": "economics/37/35.tex",
+      "original_sha256": "127eeb84747a7eebdd24c8cbde6fa74e18ab36583eb35784e330de1ae73302fd",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-solow",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "전쟁으로 노동만 감소했을 때 솔로우 경제의 즉시 효과와 새 균제상태의 1인당 산출량을 비교한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/36",
+      "seq": 36,
+      "printed_number": 76,
+      "source_path": "economics/37/36.tex",
+      "original_sha256": "93ba6b472f674e532c6a38e74ee6413be8c3fd49f5a8ea3f35439f620fdea023",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-golden-rule",
+          "confidence": "medium",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "솔로우 균제상태에서 자본소득을 전액 저축한다는 조건을 자본의 한계생산과 황금률 조건에 연결한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/37",
+      "seq": 37,
+      "printed_number": 77,
+      "source_path": "economics/37/37.tex",
+      "original_sha256": "3f573a414b59c63917bbdb20e5d9de799af47afcdb2f2450c01032528541ca5d",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-tariff",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "소국의 자동차 수입관세 수입과 생산자·소비자 잉여 변화를 통해 수혜 집단을 가른다."
+    },
+    {
+      "question_id": "edu/1/economics/37/38",
+      "seq": 38,
+      "printed_number": 78,
+      "source_path": "economics/37/38.tex",
+      "original_sha256": "d005c95f1f164c6af0ffeac4d1e7214d175e856159366316fc0c4e3c14c967d8",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-open-income",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "수입함수가 있는 소득결정식에서 균형재정 확대 후 소득과 경상수지 변화를 함께 구한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/39",
+      "seq": 39,
+      "printed_number": 79,
+      "source_path": "economics/37/39.tex",
+      "original_sha256": "785b6324c0fb3fd71227e261cadc7ed2eb68a1fba5bfdd9ee85089ab3f843d38",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-mundell",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "자본이동이 완전한 소국에서 재정확대의 효과를 고정환율과 변동환율 체제로 나눠 판단한다."
+    },
+    {
+      "question_id": "edu/1/economics/37/40",
+      "seq": 40,
+      "printed_number": 80,
+      "source_path": "economics/37/40.tex",
+      "original_sha256": "b9a05f989d7da2e9e5d816a9391512244efc4cd43f976b54259bd1e44b529242",
+      "labels": [
+        {
+          "role": "primary",
+          "topic_id": "economics-fx-parity",
+          "confidence": "high",
+          "review_state": "proposed"
+        }
+      ],
+      "rationale": "한·미 물가상승률과 이자율을 구매력평가·이자율평가에 대입해 명목·실질환율을 구분한다."
+    }
+  ],
+  "taxonomy_gaps": [],
+  "migration_history": [
+    {
+      "from_version": "0.1.0-draft.1",
+      "from_taxonomy_sha256": "aa3b4518bfe8583402d14f3f8fe2a7556d67215af9e0ae55e9b48351f1003474",
+      "to_version": "0.1.0-draft.2",
+      "rule": "경로가 달라진 라벨만 열거. 모든 ID·역할·판독 근거는 불변이며 미승인 모의 매핑이다.",
+      "affected_questions": [
+        {
+          "question_id": "edu/1/economics/37/07",
+          "printed_number": 47,
+          "label_changes": [
+            {
+              "role": "primary",
+              "old_id": "economics-specialization",
+              "new_id": "economics-specialization",
+              "old_path": "경제학원론 > 미시경제학 > 기회비용과 비교우위에 의한 교환",
+              "new_path": "경제학원론 > 국제경제학 > 기회비용과 비교우위에 의한 교환"
+            }
+          ]
+        },
+        {
+          "question_id": "edu/1/economics/37/37",
+          "printed_number": 77,
+          "label_changes": [
+            {
+              "role": "primary",
+              "old_id": "economics-tariff",
+              "new_id": "economics-tariff",
+              "old_path": "경제학원론 > 거시경제학 > 관세·수입할당과 무역정책",
+              "new_path": "경제학원론 > 국제경제학 > 무역정책의 후생효과(관세·쿼터·수출보조금)"
+            }
+          ]
+        },
+        {
+          "question_id": "edu/1/economics/37/38",
+          "printed_number": 78,
+          "label_changes": [
+            {
+              "role": "primary",
+              "old_id": "economics-open-income",
+              "new_id": "economics-open-income",
+              "old_path": "경제학원론 > 거시경제학 > 개방경제 국민소득과 대외승수",
+              "new_path": "경제학원론 > 국제경제학 > 개방경제 국민소득과 대외승수"
+            }
+          ]
+        },
+        {
+          "question_id": "edu/1/economics/37/39",
+          "printed_number": 79,
+          "label_changes": [
+            {
+              "role": "primary",
+              "old_id": "economics-mundell",
+              "new_id": "economics-mundell",
+              "old_path": "경제학원론 > 거시경제학 > 먼델–플레밍 모형과 환율제도",
+              "new_path": "경제학원론 > 국제경제학 > 먼델–플레밍 모형과 환율제도"
+            }
+          ]
+        },
+        {
+          "question_id": "edu/1/economics/37/40",
+          "printed_number": 80,
+          "label_changes": [
+            {
+              "role": "primary",
+              "old_id": "economics-fx-parity",
+              "new_id": "economics-fx-parity",
+              "old_path": "경제학원론 > 거시경제학 > 구매력평가·이자율평가",
+              "new_path": "경제학원론 > 국제경제학 > 구매력평가·이자율평가"
+            },
+            {
+              "role": "secondary",
+              "old_id": "economics-fx",
+              "new_id": "economics-fx",
+              "old_path": "경제학원론 > 거시경제학 > 외환시장·명목환율과 실질환율",
+              "new_path": "경제학원론 > 국제경제학 > 외환시장·명목환율과 실질환율"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "from_version": "0.1.0-draft.2",
+      "from_taxonomy_sha256": "d94dbf0f89f7f423d69dab803984cc9f067dc40faa2556104243decc0e588980",
+      "to_version": "0.1.0-draft.3",
+      "affected_questions": [
+        {
+          "question_id": "edu/1/economics/37/08",
+          "printed_number": 48,
+          "role": "secondary",
+          "old_id": "economics-profit",
+          "new_id": null,
+          "reason": "독점적 경쟁의 장기균형 도출에 내재한 조건으로 독립 출제점 아님."
+        },
+        {
+          "question_id": "edu/1/economics/37/15",
+          "printed_number": 55,
+          "role": "secondary",
+          "old_id": "economics-consumer-opt",
+          "new_id": null,
+          "reason": "자원배분 최적화의 동일 접점 조건으로 독립 출제점 아님."
+        },
+        {
+          "question_id": "edu/1/economics/37/38",
+          "printed_number": 78,
+          "role": "secondary",
+          "old_id": "economics-multiplier",
+          "new_id": null,
+          "reason": "개방경제 균형소득 풀이의 같은 승수으로 독립 출제점 아님."
+        },
+        {
+          "question_id": "edu/1/economics/37/40",
+          "printed_number": 80,
+          "role": "secondary",
+          "old_id": "economics-fx",
+          "new_id": null,
+          "reason": "평가설 계산에서 곧바로 따라오는 환율 구분으로 독립 출제점 아님."
+        }
+      ]
+    },
+    {
+      "from_version": "0.1.0-draft.3",
+      "from_taxonomy_sha256": "187bc55224908d031585c4e2b4f5fb36de07f0f3bcefde65a750aa687556205c",
+      "to_version": "0.1.0-draft.4",
+      "affected_questions": [
+        {
+          "question_id": "edu/1/economics/37/18",
+          "printed_number": 58,
+          "role": "secondary",
+          "old_id": "economics-externality",
+          "new_id": null,
+          "reason": "외부효과는 공유자원의 과다사용과 같은 비교다."
+        },
+        {
+          "question_id": "edu/1/economics/37/28",
+          "printed_number": 68,
+          "role": "secondary",
+          "old_id": "economics-is-lm",
+          "new_id": null,
+          "reason": "구축효과 판정은 금리 하한에서 정책효과를 묻는 동일 실험이다."
+        },
+        {
+          "question_id": "edu/1/economics/37/33",
+          "printed_number": 73,
+          "role": "secondary",
+          "old_id": "economics-phillips",
+          "new_id": null,
+          "reason": "주어진 필립스식은 정책손실 함수 계산의 입력이다."
+        },
+        {
+          "question_id": "edu/1/economics/37/36",
+          "printed_number": 76,
+          "role": "secondary",
+          "old_id": "economics-solow",
+          "new_id": null,
+          "reason": "균제상태는 황금률 도출의 전제다."
+        },
+        {
+          "question_id": "edu/1/economics/37/37",
+          "printed_number": 77,
+          "role": "secondary",
+          "old_id": "economics-surplus",
+          "new_id": null,
+          "reason": "잉여변화는 관세 후생효과 계산의 구성항목이다."
+        }
+      ]
+    }
+  ],
+  "migration": {
+    "from_version": "0.1.0-draft.4",
+    "from_taxonomy_sha256": "ed8cb5186d89b00d98862598802b1779a3f64e2e8d412a9da7f730d4df94bfce",
+    "to_version": "0.1.0-draft.5",
+    "affected_questions": [
+      {
+        "question_id": "edu/1/economics/37/13",
+        "printed_number": 53,
+        "role": "secondary",
+        "old_id": "economics-demand-effects",
+        "new_id": null,
+        "reason": "임금 변화의 소득·대체효과는 노동공급 방향을 판단하는 근거로만 쓰이며 별도 소비자수요 계산은 요구하지 않는다."
+      }
+    ]
+  }
+}

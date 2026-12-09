@@ -1,0 +1,25 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "appraisal_theory/34/02",
+      "decision": "proposed",
+      "primary": "appraisal-theory-region",
+      "secondary_accepted": [
+        "appraisal-theory-types",
+        "appraisal-theory-purpose-app"
+      ],
+      "reason": "물음 1에서 기준가치를 특정하는 이유와 택지비 목적에 맞는 기준가치를 각각 논하며, 물음 2의 의견은 지역요인 비교의 적정성에 한정되어 심사 절차 자체는 묻지 않는다."
+    },
+    {
+      "id": "appraisal_theory/34/04",
+      "decision": "blind",
+      "primary": "appraisal-theory-data",
+      "secondary_accepted": [],
+      "reason": "요구사항은 사례 후보가 어떤 요건을 갖춰야 수집·사용할 수 있는지이며 적격 사례를 이용한 비교·보정 절차가 아니다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

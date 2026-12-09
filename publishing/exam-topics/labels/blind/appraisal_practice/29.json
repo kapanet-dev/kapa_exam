@@ -1,0 +1,51 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "29",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "appraisal_practice/29/01",
+      "printed": 1,
+      "primary": "appraisal-practice-comp-land",
+      "secondary": [
+        "appraisal-practice-land-standard",
+        "appraisal-practice-investigation"
+      ],
+      "confidence": "medium",
+      "reason": "지하터널 사용보상 산정·기준 비판 15점과 기초 토지가 평가 15점이 동점이며 중심은 심도별 사용보상이다."
+    },
+    {
+      "id": "appraisal_practice/29/02",
+      "printed": 2,
+      "primary": "appraisal-practice-cost",
+      "secondary": [
+        "appraisal-practice-comparison",
+        "appraisal-practice-reconcile"
+      ],
+      "confidence": "high",
+      "reason": "기초가액의 층·호별 배분과 기대이율·필요경비에 의한 적산 임대료가 20점이며 임대사례 비교와 조정은 혼합 10점이다."
+    },
+    {
+      "id": "appraisal_practice/29/03",
+      "printed": 3,
+      "primary": "appraisal-practice-movables",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "비운영 폐선의 경하중량·인도비용에 따른 해체처분가와 재사용 기관·저장품 분리매각가를 견준다."
+    },
+    {
+      "id": "appraisal_practice/29/04",
+      "printed": 4,
+      "primary": "appraisal-practice-review",
+      "secondary": [
+        "appraisal-practice-income"
+      ],
+      "confidence": "high",
+      "reason": "투자자의 룸 단가 평가를 조소득승수로 독립 검산하고 그 평가 논리의 타당성에 대한 검토의견을 쓴다."
+    }
+  ],
+  "gaps": []
+}

@@ -1,0 +1,333 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "real_estate",
+  "round": "30",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "real_estate/30/01",
+      "printed": 81,
+      "primary": "real-estate-attributes",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "토지의 영속성이 관리 필요성은 높이지만 원가방식의 이론적 근거인지는 구별한다."
+    },
+    {
+      "id": "real_estate/30/02",
+      "printed": 82,
+      "primary": "real-estate-concept",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "침식으로 지반이 하천으로 바뀐 토지를 포락지로 분류한다."
+    },
+    {
+      "id": "real_estate/30/03",
+      "printed": 83,
+      "primary": "real-estate-concept",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "택지 또는 농지 내부의 세부 용도 전환 사례를 이행지로 분류한다."
+    },
+    {
+      "id": "real_estate/30/04",
+      "printed": 84,
+      "primary": "real-estate-concept",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "소유권보존등기한 입목은 토지와 분리하여 양도할 수 있다."
+    },
+    {
+      "id": "real_estate/30/05",
+      "printed": 85,
+      "primary": "real-estate-land",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "개발과 보전의 경합을 조정하는 토지적성평가를 개발부담금·개발권양도와 구별한다."
+    },
+    {
+      "id": "real_estate/30/06",
+      "printed": 86,
+      "primary": "real-estate-attributes",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "용도 전환과 최유효이용의 선택을 가능하게 하는 토지의 용도 다양성을 식별한다."
+    },
+    {
+      "id": "real_estate/30/07",
+      "printed": 87,
+      "primary": "real-estate-returns",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "정의 레버리지는 지분수익률이 총투자수익률보다 높아지는 방향이다."
+    },
+    {
+      "id": "real_estate/30/08",
+      "printed": 88,
+      "primary": "real-estate-returns",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "요구수익률은 최소 기준이며 기대수익률 초과에 따른 가격 상승은 기대수익률을 낮춘다."
+    },
+    {
+      "id": "real_estate/30/09",
+      "printed": 89,
+      "primary": "real-estate-portfolio",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "자산 수익률 상관계수 -1의 위험·수익 궤적은 표준편차 0에 도달할 수 있다."
+    },
+    {
+      "id": "real_estate/30/10",
+      "printed": 90,
+      "primary": "real-estate-returns",
+      "secondary": [
+        "real-estate-underwriting"
+      ],
+      "confidence": "medium",
+      "reason": "유효총소득 대비 운영경비율과 부채서비스액 대비 순영업소득인 DCR을 각각 산출한다."
+    },
+    {
+      "id": "real_estate/30/11",
+      "printed": 91,
+      "primary": "real-estate-mortgage-repayment",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "시장금리 하락 시 고정금리 차입자의 조기상환 유인이 커진다."
+    },
+    {
+      "id": "real_estate/30/12",
+      "printed": 92,
+      "primary": "real-estate-discount",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "NPV의 채택 기준은 0이며 IRR이 요구수익률보다 높으면 채택하는 방향이다."
+    },
+    {
+      "id": "real_estate/30/13",
+      "printed": 93,
+      "primary": "real-estate-mortgage-repayment",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "첫 회 균등 원금과 균등 원리금에서 첫 달 이자를 뺀 원금을 비교한다."
+    },
+    {
+      "id": "real_estate/30/14",
+      "printed": 94,
+      "primary": "real-estate-securities",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "저당담보부채권의 발행기관이 저당풀의 위험을 부담하는 구조를 판별한다."
+    },
+    {
+      "id": "real_estate/30/15",
+      "printed": 95,
+      "primary": "real-estate-project",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "독립 사업법인의 부실은 비소구 PF 대주가 채권을 회수하는 데 영향을 준다."
+    },
+    {
+      "id": "real_estate/30/16",
+      "printed": 96,
+      "primary": "real-estate-mortgage-repayment",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "고정금리 주택대출의 네 상환방식에서 첫해 원리금 부담을 비교한다."
+    },
+    {
+      "id": "real_estate/30/17",
+      "printed": 97,
+      "primary": "real-estate-tax-classification",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "증여세·양도소득세·종부세를 국세로, 취득세·재산세 등을 지방세로 분류한다."
+    },
+    {
+      "id": "real_estate/30/18",
+      "printed": 98,
+      "primary": "real-estate-tax-type",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "보유세인 종합부동산세와 재산세의 과세대상 범위가 일치하는지 판별한다."
+    },
+    {
+      "id": "real_estate/30/19",
+      "printed": 99,
+      "primary": "real-estate-valuation-analysis",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "유사지역은 대상이 속하지 않으면서 인근지역과 유사한 특성을 가진다."
+    },
+    {
+      "id": "real_estate/30/20",
+      "printed": 100,
+      "primary": "real-estate-value",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "시장가치는 최고 제시가격이 아니라 정상적 거래에서 성립 가능성이 가장 높은 가액이다."
+    },
+    {
+      "id": "real_estate/30/21",
+      "printed": 101,
+      "primary": "real-estate-rent-valuation",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "유사사례 월임료를 시점·개별요인 보정 후 연간 단위로 환산한다."
+    },
+    {
+      "id": "real_estate/30/22",
+      "printed": 102,
+      "primary": "real-estate-valuation-analysis",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "토지이용흡수율을 최유효이용의 경제적 타당성 판단에 활용한다."
+    },
+    {
+      "id": "real_estate/30/23",
+      "printed": 103,
+      "primary": "real-estate-income",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "상각 전 순영업소득과 자본회수분을 포함한 환원율을 대응시킨다."
+    },
+    {
+      "id": "real_estate/30/24",
+      "printed": 104,
+      "primary": "real-estate-reconciliation",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "시산가액 합리성 검토에서 공시지가기준법과 거래사례비교법을 다른 방식으로 본다."
+    },
+    {
+      "id": "real_estate/30/25",
+      "printed": 105,
+      "primary": "real-estate-income",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "토지·건물 환원율을 40대 60의 가격구성비로 가중한다."
+    },
+    {
+      "id": "real_estate/30/26",
+      "printed": 106,
+      "primary": "real-estate-spatial",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "개량이익이 비용을 웃도는 상황을 하향여과 조건과 구별한다."
+    },
+    {
+      "id": "real_estate/30/27",
+      "printed": 107,
+      "primary": "real-estate-supply",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "공급이 탄력적일수록 수요 증가에 따른 균형가격 상승 폭이 작아진다."
+    },
+    {
+      "id": "real_estate/30/28",
+      "printed": 108,
+      "primary": "real-estate-housing",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "균형보다 낮게 규제한 임대료에서 수요량과 공급량의 차이를 구한다."
+    },
+    {
+      "id": "real_estate/30/29",
+      "printed": 109,
+      "primary": "real-estate-transaction-information",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "거래 정보관리를 위한 자료 요청의 권한 및 요청받은 기관의 응답 의무를 판별한다."
+    },
+    {
+      "id": "real_estate/30/30",
+      "printed": 110,
+      "primary": "real-estate-brokerage",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "경매 취득알선을 직접거래·쌍방대리 등 중개사 금지행위와 구별한다."
+    },
+    {
+      "id": "real_estate/30/31",
+      "printed": 111,
+      "primary": "real-estate-development-process",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "직접 사용료 징수가 곤란한 시설에서 BTO와 BTL 중 적합한 방식을 판단한다."
+    },
+    {
+      "id": "real_estate/30/32",
+      "printed": 112,
+      "primary": "real-estate-management",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "위탁관리의 전문성 장점과 자기관리의 기밀유지 장점을 구별한다."
+    },
+    {
+      "id": "real_estate/30/33",
+      "printed": 113,
+      "primary": "real-estate-development-risk",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "인허가 불확실성을 개발사업의 시장위험과 구분한다."
+    },
+    {
+      "id": "real_estate/30/34",
+      "printed": 114,
+      "primary": "real-estate-development-process",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "워포드 모형에서 예비타당성·부지확보·본 타당성 이후 금융과 건설의 순서를 판별한다."
+    },
+    {
+      "id": "real_estate/30/35",
+      "printed": 115,
+      "primary": "real-estate-development-process",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "부동산개발사업의 법적 개념에서 시공을 담당하는 행위의 제외를 판별한다."
+    },
+    {
+      "id": "real_estate/30/36",
+      "printed": 116,
+      "primary": "real-estate-marketing",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "생산자·소비자 간 지속적 관계를 통한 관계마케팅을 다른 전략과 구별한다."
+    },
+    {
+      "id": "real_estate/30/37",
+      "printed": 117,
+      "primary": "real-estate-brokerage",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "공동중개계약의 다수 중개사 협업을 전속·독점 등 계약 유형과 구별한다."
+    },
+    {
+      "id": "real_estate/30/38",
+      "printed": 118,
+      "primary": "real-estate-marketing",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "컨버스 모형에서 두 도시의 인구 대비 거리 제곱 유인력이 같은 지점을 구한다."
+    },
+    {
+      "id": "real_estate/30/39",
+      "printed": 119,
+      "primary": "real-estate-spatial",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "호이트 선형이론의 주거지 확장 방향을 지대·다핵심 등 다른 공간이론과 구별한다."
+    },
+    {
+      "id": "real_estate/30/40",
+      "printed": 120,
+      "primary": "real-estate-portfolio",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "C는 B보다 기대수익률과 위험이 모두 높아 평균·분산 기준에서 일방적으로 지배하지 않는다."
+    }
+  ],
+  "gaps": []
+}

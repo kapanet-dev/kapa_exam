@@ -1,0 +1,47 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "25",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "appraisal_practice/25/01",
+      "printed": 1,
+      "primary": "appraisal-practice-renewal",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "재개발구역 내 공유 공용주차장의 처분가를 구할 때 인가 당시 이용상황과 사업으로 발생한 개량분을 구별한다."
+    },
+    {
+      "id": "appraisal_practice/25/02",
+      "printed": 2,
+      "primary": "appraisal-practice-damage",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "환매권 미통지에 따른 손해를 구하기 위해 상실 당시 토지가와 반환할 환매금액을 각각 산정한다."
+    },
+    {
+      "id": "appraisal_practice/25/03",
+      "printed": 3,
+      "primary": "appraisal-practice-land",
+      "secondary": [
+        "appraisal-practice-cost"
+      ],
+      "confidence": "medium",
+      "reason": "합병 증분가치의 기여도 배분과 클린룸 설비의 직접법·정률법 평가가 각 10점이므로 먼저 나온 토지 특수평가를 대표로 둔다."
+    },
+    {
+      "id": "appraisal_practice/25/04",
+      "printed": 4,
+      "primary": "appraisal-practice-leasehold-rights",
+      "secondary": [
+        "appraisal-practice-mass"
+      ],
+      "confidence": "medium",
+      "reason": "임차권 수익률과 임대권·임차권 합산의 한계는 각 5점으로 합산되고, 별도 10점과 동점이어도 물음 1의 평균 선택·평가수익률 평활화는 세부 배점 없는 요구다."
+    }
+  ],
+  "gaps": []
+}

@@ -1,0 +1,957 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "civil_law",
+  "round": "31",
+  "rows": [
+    {
+      "id": "civil_law/31/01",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/01",
+        "printed": 1,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-sources",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "법원과 관습법의 효력"
+      },
+      "blind": {
+        "id": "civil_law/31/01",
+        "printed": 1,
+        "primary": "civil-law-sources",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "헌법상 기본권의 사인 간 직접 적용 여부와 관습법의 규범적 효력을 가린다."
+      }
+    },
+    {
+      "id": "civil_law/31/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/02",
+        "printed": 2,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-capacity",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "태아의 권리능력과 의사능력"
+      },
+      "blind": {
+        "id": "civil_law/31/02",
+        "printed": 2,
+        "primary": "civil-law-capacity",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "태아의 권리능력이 개별적으로 보호되는지와 의사능력의 구체적 판단기준을 묻는다."
+      }
+    },
+    {
+      "id": "civil_law/31/03",
+      "classification": "disagree",
+      "proposed": {
+        "id": "civil_law/31/03",
+        "printed": 3,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-capacity",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "미성년자의 행위능력"
+      },
+      "blind": {
+        "id": "civil_law/31/03",
+        "printed": 3,
+        "primary": "civil-law-registration",
+        "secondary": [
+          "civil-law-protected"
+        ],
+        "confidence": "medium",
+        "reason": "미성년자의 친권자 상대 증여등기의 절차 추정이 판별점이고 미성년자의 능력과 취소도 묻는다."
+      }
+    },
+    {
+      "id": "civil_law/31/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/04",
+        "printed": 4,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-domicile",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "부재자의 재산관리"
+      },
+      "blind": {
+        "id": "civil_law/31/04",
+        "printed": 4,
+        "primary": "civil-law-domicile",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "부재자가 직접 처분권을 준 재산관리인에게도 법원 허가가 필요한지 가린다."
+      }
+    },
+    {
+      "id": "civil_law/31/05",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "civil_law/31/05",
+        "printed": 5,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-unincorporated-association",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "법인 아닌 사단 성립과 권리귀속"
+      },
+      "blind": {
+        "id": "civil_law/31/05",
+        "printed": 5,
+        "primary": "civil-law-unincorporated-association",
+        "secondary": [
+          "civil-law-corporation"
+        ],
+        "confidence": "medium",
+        "reason": "성립 전 설립자 개인의 권리·의무가 비법인사단에 자동 귀속되는지와 법인 대표기관의 효과를 묻는다."
+      }
+    },
+    {
+      "id": "civil_law/31/06",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/06",
+        "printed": 6,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-corporation",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "법인 대표기관과 책임"
+      },
+      "blind": {
+        "id": "civil_law/31/06",
+        "printed": 6,
+        "primary": "civil-law-corporation",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "불법행위책임에서 법인의 대표자를 등기된 자로 한정하는지 가린다."
+      }
+    },
+    {
+      "id": "civil_law/31/07",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/07",
+        "printed": 7,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-objects",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "주물과 종물의 관계"
+      },
+      "blind": {
+        "id": "civil_law/31/07",
+        "printed": 7,
+        "primary": "civil-law-objects",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "주물 자체의 상용에 공하는 것과 소유자의 상용에 공하는 것을 종물의 요건에서 구별한다."
+      }
+    },
+    {
+      "id": "civil_law/31/08",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "civil_law/31/08",
+        "printed": 8,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-juristic",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "강행규정 위반의 효력"
+      },
+      "blind": {
+        "id": "civil_law/31/08",
+        "printed": 8,
+        "primary": "civil-law-juristic",
+        "secondary": [
+          "civil-law-corporation"
+        ],
+        "confidence": "medium",
+        "reason": "생명보험과 비변호사 약정의 강행규정 위반을 가리고 사단법인 사원 지위에 대한 규약도 독립적으로 묻는다."
+      }
+    },
+    {
+      "id": "civil_law/31/09",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/09",
+        "printed": 9,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-social",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "불공정 법률행위의 성립과 효과"
+      },
+      "blind": {
+        "id": "civil_law/31/09",
+        "printed": 9,
+        "primary": "civil-law-social",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "불공정 여부의 판단시점과 무효인 행위의 전환·추인 가능성을 판단한다."
+      }
+    },
+    {
+      "id": "civil_law/31/10",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "civil_law/31/10",
+        "printed": 10,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-agency",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "대리권의 범위와 추인"
+      },
+      "blind": {
+        "id": "civil_law/31/10",
+        "printed": 10,
+        "primary": "civil-law-agency",
+        "secondary": [
+          "civil-law-unauthorized"
+        ],
+        "confidence": "high",
+        "reason": "계약체결권에 계약처분권이 포함되는지가 판별점이고 무권대리 추인·책임도 묻는다."
+      }
+    },
+    {
+      "id": "civil_law/31/11",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/11",
+        "printed": 11,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-unauthorized",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "미성년 무권대리인의 책임"
+      },
+      "blind": {
+        "id": "civil_law/31/11",
+        "printed": 11,
+        "primary": "civil-law-unauthorized",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "미성년 무권대리인에게 이행이나 손해배상책임을 지울 수 있는지 가린다."
+      }
+    },
+    {
+      "id": "civil_law/31/12",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/12",
+        "printed": 12,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-mistake",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "법률의 착오와 취소"
+      },
+      "blind": {
+        "id": "civil_law/31/12",
+        "printed": 12,
+        "primary": "civil-law-mistake",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "법률의 착오에도 착오취소 규정이 적용되는지와 오표시를 구별한다."
+      }
+    },
+    {
+      "id": "civil_law/31/13",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/13",
+        "printed": 13,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-mistake",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "제3자의 사기와 선의 제3자 보호"
+      },
+      "blind": {
+        "id": "civil_law/31/13",
+        "printed": 13,
+        "primary": "civil-law-mistake",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "제3자 사기의 취소에 필요한 상대방 악의·과실과 취소에 대항하는 선의 제3자의 보호를 가린다."
+      }
+    },
+    {
+      "id": "civil_law/31/14",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/14",
+        "printed": 14,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-notice",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "의사표시의 도달 시기"
+      },
+      "blind": {
+        "id": "civil_law/31/14",
+        "printed": 14,
+        "primary": "civil-law-notice",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "실제 수령·인식이 아니라 내용을 알 수 있는 상태를 도달로 보는지 가린다."
+      }
+    },
+    {
+      "id": "civil_law/31/15",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/15",
+        "printed": 15,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-social",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "반사회질서 불공정 행위의 효력"
+      },
+      "blind": {
+        "id": "civil_law/31/15",
+        "printed": 15,
+        "primary": "civil-law-social",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "등기 유보의 반사회성과 경매에 대한 불공정 법리 적용 및 도박채권의 담보 효력을 각각 판단한다."
+      }
+    },
+    {
+      "id": "civil_law/31/16",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/16",
+        "printed": 16,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-rights-types",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "형성권의 행사와 제척기간"
+      },
+      "blind": {
+        "id": "civil_law/31/16",
+        "printed": 16,
+        "primary": "civil-law-rights-types",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "형성권의 일방적 행사, 조건·기한 부착과 일부 행사 및 제척기간을 판단한다."
+      }
+    },
+    {
+      "id": "civil_law/31/17",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/17",
+        "printed": 17,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-conditions",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "조건 성취와 기한의 이익"
+      },
+      "blind": {
+        "id": "civil_law/31/17",
+        "printed": 17,
+        "primary": "civil-law-conditions",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "신의칙을 어기고 조건성취를 방해했을 때 조건 없는 행위인지 성취 주장이 가능한지 가린다."
+      }
+    },
+    {
+      "id": "civil_law/31/18",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "civil_law/31/18",
+        "printed": 18,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-limitation",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "소멸시효의 기산점"
+      },
+      "blind": {
+        "id": "civil_law/31/18",
+        "printed": 18,
+        "primary": "civil-law-limitation",
+        "secondary": [
+          "civil-law-tolling"
+        ],
+        "confidence": "high",
+        "reason": "채무불이행 배상청구권의 시효 기산점이 판별점이며 보증인 상대 청구와 주채무 시효 완성도 묻는다."
+      }
+    },
+    {
+      "id": "civil_law/31/19",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "civil_law/31/19",
+        "printed": 19,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-prescription",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "취득시효 중단사유"
+      },
+      "blind": {
+        "id": "civil_law/31/19",
+        "printed": 19,
+        "primary": "civil-law-prescription",
+        "secondary": [
+          "civil-law-tolling"
+        ],
+        "confidence": "high",
+        "reason": "취득시효 중단이 계속 점유를 깨뜨리는지 가리고 소멸시효 완성의 원용자·중단사유도 비교한다."
+      }
+    },
+    {
+      "id": "civil_law/31/20",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/20",
+        "printed": 20,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-tolling",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "소멸시효이익의 포기"
+      },
+      "blind": {
+        "id": "civil_law/31/20",
+        "printed": 20,
+        "primary": "civil-law-tolling",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "완성된 금전채무의 시효이익을 일부에 한해 포기할 수 있는지 묻는다."
+      }
+    },
+    {
+      "id": "civil_law/31/21",
+      "classification": "disagree",
+      "proposed": {
+        "id": "civil_law/31/21",
+        "printed": 21,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-real-right",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "물권의 객체와 소멸시효"
+      },
+      "blind": {
+        "id": "civil_law/31/21",
+        "printed": 21,
+        "primary": "civil-law-limitation",
+        "secondary": [
+          "civil-law-real-right"
+        ],
+        "confidence": "medium",
+        "reason": "소유권 이외 물권의 소멸시효 적용이 판별점이고 독립한 물권의 객체 요건도 별도로 묻는다."
+      }
+    },
+    {
+      "id": "civil_law/31/22",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "civil_law/31/22",
+        "printed": 22,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-registration",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "소유권이전등기의 추정력"
+      },
+      "blind": {
+        "id": "civil_law/31/22",
+        "printed": 22,
+        "primary": "civil-law-registration",
+        "secondary": [
+          "civil-law-superficies",
+          "civil-law-mortgage"
+        ],
+        "confidence": "medium",
+        "reason": "이전등기의 전소유자에 대한 추정력이 판별점이며 법정지상권과 경매에 따른 저당권 소멸도 각각 묻는다."
+      }
+    },
+    {
+      "id": "civil_law/31/23",
+      "classification": "disagree",
+      "proposed": {
+        "id": "civil_law/31/23",
+        "printed": 23,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-vindication",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "소유권에 기한 물권적 청구"
+      },
+      "blind": {
+        "id": "civil_law/31/23",
+        "printed": 23,
+        "primary": "civil-law-real-right",
+        "secondary": [
+          "civil-law-vindication"
+        ],
+        "confidence": "medium",
+        "reason": "일반 물권적 청구권을 가등기로 보전할 수 있는지와 소유권에 기한 인도·철거·말소를 판단한다."
+      }
+    },
+    {
+      "id": "civil_law/31/24",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/24",
+        "printed": 24,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-registration",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "등기의 원인과 실체관계"
+      },
+      "blind": {
+        "id": "civil_law/31/24",
+        "printed": 24,
+        "primary": "civil-law-registration",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "표시된 등기원인이 실제와 달라도 등기가 실체관계에 부합하면 유효한지 가린다."
+      }
+    },
+    {
+      "id": "civil_law/31/25",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/25",
+        "printed": 25,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-registration",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "소유권이전청구권 보전 가등기"
+      },
+      "blind": {
+        "id": "civil_law/31/25",
+        "printed": 25,
+        "primary": "civil-law-registration",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "별개 원인으로 소유권을 취득할 때 가등기로 보전된 청구권의 소멸 여부와 가등기 효력을 묻는다."
+      }
+    },
+    {
+      "id": "civil_law/31/26",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/26",
+        "printed": 26,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-delivery",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "동산 선의취득의 요건"
+      },
+      "blind": {
+        "id": "civil_law/31/26",
+        "printed": 26,
+        "primary": "civil-law-delivery",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "인도 후 물권적 합의가 있는 경우 선의·무과실을 어느 시점에 판단하는지 가린다."
+      }
+    },
+    {
+      "id": "civil_law/31/27",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/27",
+        "printed": 27,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-possession",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "간접점유와 점유매개관계"
+      },
+      "blind": {
+        "id": "civil_law/31/27",
+        "printed": 27,
+        "primary": "civil-law-possession",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "점유매개자의 점유가 자주점유인지와 간접점유의 성립·소멸을 가린다."
+      }
+    },
+    {
+      "id": "civil_law/31/28",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/28",
+        "printed": 28,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-possessor",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "점유자와 회복자의 과실 비용"
+      },
+      "blind": {
+        "id": "civil_law/31/28",
+        "printed": 28,
+        "primary": "civil-law-possessor",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "과실을 취득한 점유자가 통상의 필요비까지 회복자에게 청구할 수 있는지 판단한다."
+      }
+    },
+    {
+      "id": "civil_law/31/29",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "civil_law/31/29",
+        "printed": 29,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-ownership",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "소유권 범위와 미등기 매수인의 점유"
+      },
+      "blind": {
+        "id": "civil_law/31/29",
+        "printed": 29,
+        "primary": "civil-law-ownership",
+        "secondary": [
+          "civil-law-sectional-ownership",
+          "civil-law-vindication"
+        ],
+        "confidence": "medium",
+        "reason": "미등기 매수인의 인도 후 사용이 부당이득인지가 판별점이며 전유부분 귀속과 방해배제 요건도 묻는다."
+      }
+    },
+    {
+      "id": "civil_law/31/30",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/30",
+        "printed": 30,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-prescription",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "점유취득시효 완성 후 권리관계"
+      },
+      "blind": {
+        "id": "civil_law/31/30",
+        "printed": 30,
+        "primary": "civil-law-prescription",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "취득시효 완성 후 토지처분의 책임과 선행 가등기 본등기자에게 시효를 주장할 수 있는지를 가린다."
+      }
+    },
+    {
+      "id": "civil_law/31/31",
+      "classification": "disagree",
+      "proposed": {
+        "id": "civil_law/31/31",
+        "printed": 31,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-sectional-ownership",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "구분건물 공용부분 분할 금지"
+      },
+      "blind": {
+        "id": "civil_law/31/31",
+        "printed": 31,
+        "primary": "civil-law-coownership",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "공유물분할이 명문으로 금지되는 구분소유 건물의 공용부분을 구별한다."
+      }
+    },
+    {
+      "id": "civil_law/31/32",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/32",
+        "printed": 32,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-title-trust",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "부동산 명의신탁의 효력"
+      },
+      "blind": {
+        "id": "civil_law/31/32",
+        "printed": 32,
+        "primary": "civil-law-title-trust",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "유효한 부부 명의신탁이 배우자 사망 후에도 유지되는지와 삼자·제3자 관계를 가린다."
+      }
+    },
+    {
+      "id": "civil_law/31/33",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/33",
+        "printed": 33,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-accession",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "부합과 가공의 효과"
+      },
+      "blind": {
+        "id": "civil_law/31/33",
+        "printed": 33,
+        "primary": "civil-law-accession",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "타인의 동산을 가공한 때 소유권이 원칙적으로 누구에게 있는지 가린다."
+      }
+    },
+    {
+      "id": "civil_law/31/34",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/34",
+        "printed": 34,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-superficies",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "저당권 실행과 법정지상권"
+      },
+      "blind": {
+        "id": "civil_law/31/34",
+        "printed": 34,
+        "primary": "civil-law-superficies",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "건물 공유, 공동저당 뒤 재축, 저당권자 동의 건축에서 법정지상권 성립·승계를 비교한다."
+      }
+    },
+    {
+      "id": "civil_law/31/35",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/35",
+        "printed": 35,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-servitude",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "지역권 시효취득과 보상"
+      },
+      "blind": {
+        "id": "civil_law/31/35",
+        "printed": 35,
+        "primary": "civil-law-servitude",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "통행지역권 시효취득의 요건과 승역지 소유자에 대한 보상의무를 가린다."
+      }
+    },
+    {
+      "id": "civil_law/31/36",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "civil_law/31/36",
+        "printed": 36,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-jeonse",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "전세권과 전세금반환채권"
+      },
+      "blind": {
+        "id": "civil_law/31/36",
+        "printed": 36,
+        "primary": "civil-law-jeonse",
+        "secondary": [
+          "civil-law-mortgage"
+        ],
+        "confidence": "high",
+        "reason": "전세권 존속 중 반환채권 단독 양도가 판별점이며 만료 후 저당권자의 직접 청구도 별도로 판단한다."
+      }
+    },
+    {
+      "id": "civil_law/31/37",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/37",
+        "printed": 37,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-lien",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "유치권의 견련관계와 대항력"
+      },
+      "blind": {
+        "id": "civil_law/31/37",
+        "printed": 37,
+        "primary": "civil-law-lien",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "원채권의 채무불이행으로 발생한 손해배상채권에도 유치물과의 견련성이 인정되는지 묻는다."
+      }
+    },
+    {
+      "id": "civil_law/31/38",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/31/38",
+        "printed": 38,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-pledge",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "질권의 효력과 질물반환"
+      },
+      "blind": {
+        "id": "civil_law/31/38",
+        "printed": 38,
+        "primary": "civil-law-pledge",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "담보권자의 담보물 반환에 채무변제가 선행하는지와 입질채권 직접 추심 등을 판별한다."
+      }
+    },
+    {
+      "id": "civil_law/31/39",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "civil_law/31/39",
+        "printed": 39,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-mortgage",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "저당권 소멸과 말소청구"
+      },
+      "blind": {
+        "id": "civil_law/31/39",
+        "printed": 39,
+        "primary": "civil-law-mortgage",
+        "secondary": [
+          "civil-law-joint-mortgage"
+        ],
+        "confidence": "medium",
+        "reason": "변제 후 종전 저당권설정자의 말소청구권이 판별점이고 일부 변제의 근저당 최고액 효과도 묻는다."
+      }
+    },
+    {
+      "id": "civil_law/31/40",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "civil_law/31/40",
+        "printed": 40,
+        "proposer": "model:gpt-6-luna",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-mortgage",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "저당권 이전과 담보 효력"
+      },
+      "blind": {
+        "id": "civil_law/31/40",
+        "printed": 40,
+        "primary": "civil-law-mortgage",
+        "secondary": [
+          "civil-law-joint-mortgage"
+        ],
+        "confidence": "high",
+        "reason": "저당권 이전에 설정자의 합의가 필요한지가 판별점이며 근저당 확정 시점과 공동저당 등기도 별도로 묻는다."
+      }
+    }
+  ]
+}

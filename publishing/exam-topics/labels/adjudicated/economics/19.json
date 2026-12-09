@@ -1,0 +1,70 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "economics/19/02",
+      "decision": "blind",
+      "primary": "economics-fx-parity",
+      "secondary_accepted": [
+        "economics-interest"
+      ],
+      "reason": "양국 평가식으로 환율·물가를 추론하는 것과 별도로 ㄱ의 국내 실질이자율을 명목금리와 기대인플레이션으로 산출한다."
+    },
+    {
+      "id": "economics/19/14",
+      "decision": "blind",
+      "primary": "economics-tax-incidence",
+      "secondary_accepted": [],
+      "reason": "두 소득계층의 과세품 지출 비중으로 소득 대비 실질 세부담이 누구에게 더 큰지 판단한다."
+    },
+    {
+      "id": "economics/19/15",
+      "decision": "blind",
+      "primary": "economics-rules",
+      "secondary_accepted": [
+        "economics-policy-lags"
+      ],
+      "reason": "준칙이 시간불일치를 완화하는지와 별개로 ㄷ은 긴 시차가 재량정책의 유효성을 낮추는지를 묻는다."
+    },
+    {
+      "id": "economics/19/17",
+      "decision": "blind",
+      "primary": "economics-game",
+      "secondary_accepted": [
+        "economics-pareto"
+      ],
+      "reason": "각국의 최적반응을 구해도 공동 중립을 파레토 개선하는 조합이 있는지는 보수쌍을 별도로 비교해야 한다."
+    },
+    {
+      "id": "economics/19/20",
+      "decision": "proposed",
+      "primary": "economics-production",
+      "secondary_accepted": [],
+      "reason": "틀린 명제는 자본의 한계생산이 체감하지 않는다는 것으로, 등비용 조건은 별도의 요구가 아니다."
+    },
+    {
+      "id": "economics/19/27",
+      "decision": "proposed",
+      "primary": "economics-revealed",
+      "secondary_accepted": [],
+      "reason": "소득별 최적 소비묶음의 궤적에서 엥겔곡선 기울기를 도출하며 가격변화의 소득·대체효과 분해는 없다."
+    },
+    {
+      "id": "economics/19/32",
+      "decision": "proposed",
+      "primary": "economics-macro-schools",
+      "secondary_accepted": [],
+      "reason": "단기 화폐중립성에 대한 고전학파·케인즈학파의 전제를 구별하며 화폐수요함수는 쓰지 않는다."
+    },
+    {
+      "id": "economics/19/35",
+      "decision": "blind",
+      "primary": "economics-surplus",
+      "secondary_accepted": [],
+      "reason": "최저임금은 조건이고 요구량은 미실현 고용구간 수요·공급곡선 사이 삼각형의 사중손실이다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

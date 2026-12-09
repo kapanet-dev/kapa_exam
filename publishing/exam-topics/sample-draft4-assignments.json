@@ -1,0 +1,3442 @@
+{
+  "taxonomy_version": "0.1.0-draft.4",
+  "review_state": "proposed",
+  "author": "model:gpt-6.2-astra",
+  "independent_reviewer": null,
+  "source_revisions": {
+    "1": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+    "2": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd"
+  },
+  "edition": "original",
+  "assignments": [
+    {
+      "question_id": "edu/1/economics/27/01",
+      "printed_number": 41,
+      "leaf_id": "economics-surplus",
+      "secondary": [],
+      "reason": "공급량이 고정된 시장에서 과세로 사라지는 잉여를 계산한다.",
+      "original_sha256": "c11f17f980b488e79b26a35eef1a80e19d3b3c4570aef42402bc9273aeaa2ac5"
+    },
+    {
+      "question_id": "edu/1/economics/27/02",
+      "printed_number": 42,
+      "leaf_id": "economics-elasticity",
+      "secondary": [],
+      "reason": "가격이 변해도 지출액이 일정하다는 조건으로 탄력성을 구한다.",
+      "original_sha256": "4c4a1286045bdadc4a6cfc15d740ef269f005c56b0c21c597d4fb911d2803689"
+    },
+    {
+      "question_id": "edu/1/economics/27/03",
+      "printed_number": 43,
+      "leaf_id": "economics-elasticity",
+      "secondary": [],
+      "reason": "개인 수요를 수평 합산한 뒤 주어진 가격에서 점탄력성을 계산한다.",
+      "original_sha256": "17d0fa9e08cee76749a8d3edbdbc548a49d772aa6061da930e961b25259db0ba"
+    },
+    {
+      "question_id": "edu/1/economics/27/04",
+      "printed_number": 44,
+      "leaf_id": "economics-consumer-opt",
+      "secondary": [],
+      "reason": "원당 한계효용이 다른 두 재화 사이에서 소비를 조정한다.",
+      "original_sha256": "030c68fa0bad9988a9ccf40a273b5de6eb3e5b8fa85631e102aeb650b951ab2f"
+    },
+    {
+      "question_id": "edu/1/economics/27/05",
+      "printed_number": 45,
+      "leaf_id": "economics-consumer-opt",
+      "secondary": [],
+      "reason": "최적 소비점의 한계대체율을 상대가격으로 구한다.",
+      "original_sha256": "08162dcec0c8d96f8e8e720565e574e7f8f63ddad1ab2c36fb01a4b1dc939792"
+    },
+    {
+      "question_id": "edu/1/economics/27/06",
+      "printed_number": 46,
+      "leaf_id": "economics-externality",
+      "secondary": [],
+      "reason": "생산의 외부편익 때문에 사회적 비용과 사적 비용이 달라진다.",
+      "original_sha256": "9681af04d0225c5660833531f5c9c95014655fe3142579652e6d17efbe72a573"
+    },
+    {
+      "question_id": "edu/1/economics/27/07",
+      "printed_number": 47,
+      "leaf_id": "economics-indifference",
+      "secondary": [],
+      "reason": "효용함수에서 한계대체율의 체감 여부를 판별한다.",
+      "original_sha256": "41418795ee9c7d5943694d8b9d2fbbaf5f2d82b6279078e235fd3a96e74aa795"
+    },
+    {
+      "question_id": "edu/1/economics/27/08",
+      "printed_number": 48,
+      "leaf_id": "economics-cost",
+      "secondary": [],
+      "reason": "총비용식에서 평균비용과 한계비용을 분해한다.",
+      "original_sha256": "7bb742d18bbddda132555e8099340f5ec9dc3b3117da8dc76470f3945552d055"
+    },
+    {
+      "question_id": "edu/1/economics/27/09",
+      "printed_number": 49,
+      "leaf_id": "economics-monopolistic",
+      "secondary": [],
+      "reason": "차별화된 상품을 공급하는 기업의 진입과 균형 조건을 판별한다.",
+      "original_sha256": "5115f5e7074d319a5db93ea9ac8d26ea7f330d3c5d993067a4ddda0d6beae462"
+    },
+    {
+      "question_id": "edu/1/economics/27/10",
+      "printed_number": 50,
+      "leaf_id": "economics-price-discrimination",
+      "secondary": [],
+      "reason": "분리된 두 시장에서 각각 선택한 독점가격이 같아질 조건이다.",
+      "original_sha256": "3782fb449e57f158317ecb907e867fd4a189c197c9939eb4504cff1b4fffc76b"
+    },
+    {
+      "question_id": "edu/1/economics/27/11",
+      "printed_number": 51,
+      "leaf_id": "economics-demand-effects",
+      "secondary": [],
+      "reason": "기펜재의 보통수요와 보상수요를 구분한다.",
+      "original_sha256": "8230c58669b80826ce8a84d85ef753fbf14a511354dd9174194e8e557cbc8396"
+    },
+    {
+      "question_id": "edu/1/economics/27/12",
+      "printed_number": 52,
+      "leaf_id": "economics-monopoly",
+      "secondary": [],
+      "reason": "독점자가 직면한 역수요에서 해당 가격의 한계수입을 구한다.",
+      "original_sha256": "44d2eadb8b1d7e8f087d40a24cf2d1d74fad4b0c9c4fa64f09795266401b6ce9"
+    },
+    {
+      "question_id": "edu/1/economics/27/13",
+      "printed_number": 53,
+      "leaf_id": "economics-competition",
+      "secondary": [],
+      "reason": "자유진입 장기균형의 가격과 최소 평균비용 산출량을 구한다.",
+      "original_sha256": "efdf887768869626c98ff1996a5b33524674d5a0720c4a293a98cd807c6a1256"
+    },
+    {
+      "question_id": "edu/1/economics/27/14",
+      "printed_number": 54,
+      "leaf_id": "economics-monopoly",
+      "secondary": [],
+      "reason": "독점과 완전경쟁을 대칭 비교하므로 문두에서 먼저 제시한 독점이 대표다.",
+      "original_sha256": "85c0052f4ba957d58dd74eb23b0a16503318685ab1195a7ba6c3d41d3831328e"
+    },
+    {
+      "question_id": "edu/1/economics/27/15",
+      "printed_number": 55,
+      "leaf_id": "economics-factor",
+      "secondary": [],
+      "reason": "노동의 한계생산에 산출물 가격을 곱해 한계생산물가치를 구한다.",
+      "original_sha256": "e8d1e60c9eb86c1b0e995f12206804aa71f30e56e5750584466e76ccd6e203f9"
+    },
+    {
+      "question_id": "edu/1/economics/27/16",
+      "printed_number": 56,
+      "leaf_id": "economics-game",
+      "secondary": [],
+      "reason": "교역 보수행렬에서 상대의 선택별 최적반응과 균형을 찾는다.",
+      "original_sha256": "80a0f3ead511d1d0288013c1474407c28f23a2dc5f09d399dc8d3819be471aa5"
+    },
+    {
+      "question_id": "edu/1/economics/27/17",
+      "printed_number": 57,
+      "leaf_id": "economics-elasticity",
+      "secondary": [],
+      "reason": "선형 공급식의 기울기와 가격·수량 비율로 탄력성을 판별한다.",
+      "original_sha256": "1a22b5c86cd31add574ff5e18fe76f7b33951656416ddad4e32346425a886463"
+    },
+    {
+      "question_id": "edu/1/economics/27/18",
+      "printed_number": 58,
+      "leaf_id": "economics-consumer-opt",
+      "secondary": [],
+      "reason": "완전보완재의 고정 소비비율을 예산식에 넣어 수요를 구한다.",
+      "original_sha256": "19cdbd9d7746a95f012d10812b1660a5af4c7bb6ef58780cc81dd171c45d16d3"
+    },
+    {
+      "question_id": "edu/1/economics/27/19",
+      "printed_number": 59,
+      "leaf_id": "economics-inequality",
+      "secondary": [],
+      "reason": "완전평등일 때 로렌츠곡선과 분배지표의 값을 판별한다.",
+      "original_sha256": "c66057e1a3613f259f04ad974871f1ed7d802ff9362934a963918a4abc1eb463"
+    },
+    {
+      "question_id": "edu/1/economics/27/20",
+      "printed_number": 60,
+      "leaf_id": "economics-monopoly",
+      "secondary": [],
+      "reason": "시장수요와 독점 비용으로 이윤극대화 가격을 구한다.",
+      "original_sha256": "5aa96cf394eb0baed25d223ca495485fdfba05a3abb7f66eed1ba21dbd29f7f4"
+    },
+    {
+      "question_id": "edu/1/economics/27/21",
+      "printed_number": 61,
+      "leaf_id": "economics-interest",
+      "secondary": [],
+      "reason": "명목금리와 물가상승률 조합의 실질금리를 비교한다.",
+      "original_sha256": "e4c74b731f2d9ac5e278f0898379c77fdb8fdc5978174414f44fc78b3bb5ddac"
+    },
+    {
+      "question_id": "edu/1/economics/27/22",
+      "printed_number": 62,
+      "leaf_id": "economics-payments",
+      "secondary": [],
+      "reason": "국제거래 중 경상계정이 아닌 거래를 가려낸다.",
+      "original_sha256": "65676c4e0b0b32dd2629a6a38421e8ea123102e3ca3bd3065f2337fe75517f8c"
+    },
+    {
+      "question_id": "edu/1/economics/27/23",
+      "printed_number": 63,
+      "leaf_id": "economics-gdp",
+      "secondary": [],
+      "reason": "명목 GDP를 디플레이터로 실질화해 생산 증가율을 계산한다.",
+      "original_sha256": "cb3d12b90702f940d106ba030f028251f551145d5de81d3c5fdbff57f86ac2e4"
+    },
+    {
+      "question_id": "edu/1/economics/27/24",
+      "printed_number": 64,
+      "leaf_id": "economics-growth",
+      "secondary": [],
+      "reason": "성장회계식으로 총요소생산성과 요소별 성장 기여를 분리한다.",
+      "original_sha256": "943dba0acb81087c542d4a7cfeec6ae32f4b77d34474ccbb63cdf9cef85d8ffe"
+    },
+    {
+      "question_id": "edu/1/economics/27/25",
+      "printed_number": 65,
+      "leaf_id": "economics-ad-as",
+      "secondary": [],
+      "reason": "재화·화폐시장 균형에서 물가와 산출의 총수요 관계를 도출한다.",
+      "original_sha256": "90d8843f1554a2d6768b9eb4abe88c28a472dc0dbd820c2ccf715bc2628ab2d1"
+    },
+    {
+      "question_id": "edu/1/economics/27/26",
+      "printed_number": 66,
+      "leaf_id": "economics-unemployment",
+      "secondary": [],
+      "reason": "취업자와 실업률로 경제활동인구를 복원해 참가율을 구한다.",
+      "original_sha256": "b87d5c3ce72a6f5e305a5cfe07bbfe8d7977aa84ea50206eb941d04b1dd0c748"
+    },
+    {
+      "question_id": "edu/1/economics/27/27",
+      "printed_number": 67,
+      "leaf_id": "economics-loanable",
+      "secondary": [],
+      "reason": "폐쇄경제 균형에서 소비·투자와 총저축의 일치를 이용한다.",
+      "original_sha256": "23ff9e74f5b0c6700bd08afa0f84840bad5719a5ceac32d3bdabb0a254ba03a5"
+    },
+    {
+      "question_id": "edu/1/economics/27/28",
+      "printed_number": 68,
+      "leaf_id": "economics-production",
+      "secondary": [],
+      "reason": "노동투입 감소가 총산출과 요소의 한계생산에 미치는 효과다.",
+      "original_sha256": "947af4c242440f0f04b364d40b2d541980c0b55dabb614cb7f44deec9651bd74"
+    },
+    {
+      "question_id": "edu/1/economics/27/29",
+      "printed_number": 69,
+      "leaf_id": "economics-production",
+      "secondary": [],
+      "reason": "규모수익과 노동·자본 변화에 따른 일인당 산출을 생산함수에서 구한다.",
+      "original_sha256": "c4030d0ea7979820427fcb129d65b4dc56b99fe5708e82b8610a9f5c4f1c4c6e"
+    },
+    {
+      "question_id": "edu/1/economics/27/30",
+      "printed_number": 70,
+      "leaf_id": "economics-gdp",
+      "secondary": [],
+      "reason": "지출 항등식에서 순수출 잔액을 역산한다.",
+      "original_sha256": "2c707a751191f6a90cc00a1ac6b0fc925da10234f7d25e9e594fa9943faff940"
+    },
+    {
+      "question_id": "edu/1/economics/27/31",
+      "printed_number": 71,
+      "leaf_id": "economics-macro-schools",
+      "secondary": [],
+      "reason": "실물경기변동학파의 가격신축성·화폐중립성 가정을 판별한다.",
+      "original_sha256": "3f07cba63e6854178b46732dcbff5e9b4dd3c13747ce86e6e4f9188b920bb8e4"
+    },
+    {
+      "question_id": "edu/1/economics/27/32",
+      "printed_number": 72,
+      "leaf_id": "economics-ad-as",
+      "secondary": [],
+      "reason": "예상물가가 주어진 총수요와 총공급 곡선의 교점을 찾는다.",
+      "original_sha256": "4b11335f312d7603a2b201a289fe114e37d495bf1b71f70dbff49de7ef588ffc"
+    },
+    {
+      "question_id": "edu/1/economics/27/33",
+      "printed_number": 73,
+      "leaf_id": "economics-ad-as",
+      "secondary": [],
+      "reason": "재정·통화 수단 중 총수요를 오른쪽으로 이동시키는 것을 고른다.",
+      "original_sha256": "7f2b0b034c842b18f83c3761a6471de2a906c59af75e728a059a336a71138155"
+    },
+    {
+      "question_id": "edu/1/economics/27/34",
+      "printed_number": 74,
+      "leaf_id": "economics-unemployment",
+      "secondary": [],
+      "reason": "조사대상·실업의 측정 및 유형을 구별한다.",
+      "original_sha256": "5bea3133d5149a52f2fa64fcb5bcf731c81f40dc27c4a442e353db257de59686"
+    },
+    {
+      "question_id": "edu/1/economics/27/35",
+      "printed_number": 75,
+      "leaf_id": "economics-price-index",
+      "secondary": [],
+      "reason": "두 재화의 가격과 수량으로 디플레이터 물가상승률을 계산한다.",
+      "original_sha256": "8cb1897d77ec7c947e963b99ffd210bf2883f6fcd5d9a32265a3551517afdd36"
+    },
+    {
+      "question_id": "edu/1/economics/27/36",
+      "printed_number": 76,
+      "leaf_id": "economics-money-supply",
+      "secondary": [],
+      "reason": "통화량과 본원통화의 구성에서 통화승수를 구한다.",
+      "original_sha256": "482fa3d3661691f92068d5caff2fdbc6436567214b4dcc21b8bd2db7ec581774"
+    },
+    {
+      "question_id": "edu/1/economics/27/37",
+      "printed_number": 77,
+      "leaf_id": "economics-loanable",
+      "secondary": [],
+      "reason": "고정된 산출에서 저축과 투자가 같아지는 이자율을 찾는다.",
+      "original_sha256": "1e547c5335903ac6afef3e41fdda119264de6057dab7fd5b537b29e268ba4dc8"
+    },
+    {
+      "question_id": "edu/1/economics/27/38",
+      "printed_number": 78,
+      "leaf_id": "economics-is-lm",
+      "secondary": [],
+      "reason": "재화시장과 화폐시장 균형곡선의 성질을 구별한다.",
+      "original_sha256": "325ec91c7281008df614739feb5334af430cd08ee022a73debcf7e1c854516eb"
+    },
+    {
+      "question_id": "edu/1/economics/27/39",
+      "printed_number": 79,
+      "leaf_id": "economics-phillips",
+      "secondary": [],
+      "reason": "기대와 실제 인플레이션 차이를 실업률 격차와 연결한다.",
+      "original_sha256": "7cc3e19bb9c8ca52627f1fe95058d0a2431a9c4ab419ba556f363436505909fa"
+    },
+    {
+      "question_id": "edu/1/economics/27/40",
+      "printed_number": 80,
+      "leaf_id": "economics-golden-rule",
+      "secondary": [],
+      "reason": "균제상태 소비를 극대화하는 황금률 소비량을 구한다.",
+      "original_sha256": "c47f9f5de7abba29fa7d74ad5b900ac2ff500cfeb524469e9e583c786efcb90a"
+    },
+    {
+      "question_id": "edu/1/economics/33/01",
+      "printed_number": 41,
+      "leaf_id": "economics-equilibrium",
+      "secondary": [],
+      "reason": "수요·공급 그래프의 교점에서 거래량과 가격을 읽는다.",
+      "original_sha256": "ee3823a3d6a5e48c69816930afd06021f920a3cc3f00f8f0b83576203ade9780"
+    },
+    {
+      "question_id": "edu/1/economics/33/02",
+      "printed_number": 42,
+      "leaf_id": "economics-cost",
+      "secondary": [],
+      "reason": "고정비율 생산함수에서 목표 산출의 최소비용 요소조합을 구한다.",
+      "original_sha256": "7f6b03c799fb169b7813bee29556b3a8fc46882379c9f5ccb87afbe58513364c"
+    },
+    {
+      "question_id": "edu/1/economics/33/03",
+      "printed_number": 43,
+      "leaf_id": "economics-externality",
+      "secondary": [],
+      "reason": "소비 외부편익이 사적·사회적 한계편익 사이에 만드는 차이다.",
+      "original_sha256": "0375805450c09734d248fa4f09a81e90d72fe9803c4f19b412c2247b43431b7c"
+    },
+    {
+      "question_id": "edu/1/economics/33/04",
+      "printed_number": 44,
+      "leaf_id": "economics-factor",
+      "secondary": [],
+      "reason": "노동의 한계생산물가치와 임금을 비교해 최적 고용량을 구한다.",
+      "original_sha256": "b680febee49b9b549b55bc1d9768c316272d8e1ea1519e3bdef7c27a3f7d9c9d"
+    },
+    {
+      "question_id": "edu/1/economics/33/05",
+      "printed_number": 45,
+      "leaf_id": "economics-tax-incidence",
+      "secondary": [],
+      "reason": "세금의 법적 납세자와 실질적으로 지불하는 가격을 구분한다.",
+      "original_sha256": "dd4086de3785f22c126a417ff2d91605bbaeb0aa11cd2cb238c1b31caab5ae9e"
+    },
+    {
+      "question_id": "edu/1/economics/33/06",
+      "printed_number": 46,
+      "leaf_id": "economics-competition",
+      "secondary": [],
+      "reason": "시장가격별로 경쟁기업의 조업·손익 조건을 비용곡선에서 읽는다.",
+      "original_sha256": "470bd660abc4efcaf371adbc0be2408d5a4d3dce77bcf9b89918fba2d88fbf1b"
+    },
+    {
+      "question_id": "edu/1/economics/33/07",
+      "printed_number": 47,
+      "leaf_id": "economics-factor",
+      "secondary": [],
+      "reason": "한계생산 증가가 노동수요와 균형고용·임금에 미치는 효과다.",
+      "original_sha256": "1abc09c5c36d4b47a58b48b21a2383f248f4a2401723689831be6502009b0194"
+    },
+    {
+      "question_id": "edu/1/economics/33/08",
+      "printed_number": 48,
+      "leaf_id": "economics-competition",
+      "secondary": [],
+      "reason": "세 시장구조를 같은 표에서 대조하므로 첫 비교 열인 완전경쟁을 대표로 둔다.",
+      "original_sha256": "726681fe016b40fc51c357565df68156510e05bae9e5ab2ccf10c3140b17d3f7"
+    },
+    {
+      "question_id": "edu/1/economics/33/09",
+      "printed_number": 49,
+      "leaf_id": "economics-game",
+      "secondary": [],
+      "reason": "주어진 보수에서 두 과점기업의 전략별 반응을 계산한다.",
+      "original_sha256": "194f2760d7de8b73c2f2c9a21d4f50d1b402c45296f3d05fbacbc1a8c3783391"
+    },
+    {
+      "question_id": "edu/1/economics/33/10",
+      "printed_number": 50,
+      "leaf_id": "economics-price-discrimination",
+      "secondary": [],
+      "reason": "완전가격차별 전환이 이윤·거래량·잉여에 미치는 효과다.",
+      "original_sha256": "e7fa444a77e903bbd1263108b320eaba8081ef404491fceda2f2e1f2175cdb6b"
+    },
+    {
+      "question_id": "edu/1/economics/33/11",
+      "printed_number": 51,
+      "leaf_id": "economics-consumer-opt",
+      "secondary": [],
+      "reason": "예산선의 양 끝점까지 비교해 효용극대화 소비묶음을 찾는다.",
+      "original_sha256": "904f64f29bb96537d19a5f8278637d6ce9c0f3a4472d0675055f007e9d53b628"
+    },
+    {
+      "question_id": "edu/1/economics/33/12",
+      "printed_number": 52,
+      "leaf_id": "economics-elasticity",
+      "secondary": [],
+      "reason": "수요의 가격탄력성으로 총수입을 늘릴 가격조정 방향을 정한다.",
+      "original_sha256": "7fb2201feb4ff71698d76118a3589d8b665a49a6f5ff910ef4ce7e2b112ed7b5"
+    },
+    {
+      "question_id": "edu/1/economics/33/13",
+      "printed_number": 53,
+      "leaf_id": "economics-demand-effects",
+      "secondary": [],
+      "reason": "가격 하락 때 정상재·열등재·기펜재의 보상수요와 보통수요를 비교한다.",
+      "original_sha256": "26f5263122d8438351ac6c85e9304686ff59bf5c48aae086438d564067939fe8"
+    },
+    {
+      "question_id": "edu/1/economics/33/14",
+      "printed_number": 54,
+      "leaf_id": "economics-consumer-opt",
+      "secondary": [
+        "economics-indifference"
+      ],
+      "reason": "가격·소득 변화에 따라 최적소비점이 그리는 경로를 비교한다. 선호 단조성·무차별곡선의 볼록성도 판별한다.",
+      "original_sha256": "e8ed9600203387ddb2a7be38eced14d491a8c1f0afee35ae5fdcb2be546fc202"
+    },
+    {
+      "question_id": "edu/1/economics/33/15",
+      "printed_number": 55,
+      "leaf_id": "economics-revealed",
+      "secondary": [],
+      "reason": "여러 가격에서 실제 선택한 묶음으로 직접현시선호를 비교한다.",
+      "original_sha256": "3599919a550aab859c0ae5f8548856b01a5a6e4bc12d44e088a725911b3deb80"
+    },
+    {
+      "question_id": "edu/1/economics/33/16",
+      "printed_number": 56,
+      "leaf_id": "economics-pareto",
+      "secondary": [],
+      "reason": "두 소비자의 수요가 부존량과 일치하는 교환균형 상대가격을 구한다.",
+      "original_sha256": "07d9a41f5eee83fb0017c091cf7a789f8482f4776c821d49f76620e378b92f84"
+    },
+    {
+      "question_id": "edu/1/economics/33/17",
+      "printed_number": 57,
+      "leaf_id": "economics-oligopoly",
+      "secondary": [],
+      "reason": "두 기업의 수량 최적반응을 결합해 꾸르노 가격과 산출을 구한다.",
+      "original_sha256": "5a45959bba81351e01f855feafcb49a16e05fa91399e9cd6e7286a58c03b43bf"
+    },
+    {
+      "question_id": "edu/1/economics/33/18",
+      "printed_number": 58,
+      "leaf_id": "economics-trade",
+      "secondary": [],
+      "reason": "정책 개입 없이 자유무역 개시 전후 잉여가 누구에게 이전되는지 비교한다.",
+      "original_sha256": "f1eb5ae3c03b6738adac3def964fd3af4026acfeef782c4efa90a81875218870"
+    },
+    {
+      "question_id": "edu/1/economics/33/19",
+      "printed_number": 59,
+      "leaf_id": "economics-monopsony",
+      "secondary": [],
+      "reason": "노동을 단독 구매하는 기업의 고용조건과 임금을 판단한다.",
+      "original_sha256": "3e08a4ae7aed72f1d991bdb716523eb4b9e645239e51c90b186c3fc791bfeb55"
+    },
+    {
+      "question_id": "edu/1/economics/33/20",
+      "printed_number": 60,
+      "leaf_id": "economics-externality",
+      "secondary": [],
+      "reason": "오염비용을 포함한 사회적 한계비용으로 최적산출을 구한다.",
+      "original_sha256": "1b495be3e54c39d544e5f1ba3ad152f4a624ccde40aee9950b427fc2ec0d367f"
+    },
+    {
+      "question_id": "edu/1/economics/33/21",
+      "printed_number": 61,
+      "leaf_id": "economics-gdp",
+      "secondary": [],
+      "reason": "국민소득·저축 항등식에서 대외수지 잔액을 역산한다.",
+      "original_sha256": "96ea9b7b8ba2c6f6d8c1aa717acd41444a9d9e668597c3eabbe6c4e237854a89"
+    },
+    {
+      "question_id": "edu/1/economics/33/22",
+      "printed_number": 62,
+      "leaf_id": "economics-price-index",
+      "secondary": [],
+      "reason": "디플레이터와 소비자물가지수의 바스켓·가중치 차이를 구별한다.",
+      "original_sha256": "34dfd3d474ef7b800fd68e3d5d41fed6fe9aac572796107d68e02295a5ee38fa"
+    },
+    {
+      "question_id": "edu/1/economics/33/23",
+      "printed_number": 63,
+      "leaf_id": "economics-unemployment",
+      "secondary": [],
+      "reason": "구직단념자의 경제활동 참여에 따라 실업률·고용률 분모를 조정한다.",
+      "original_sha256": "58a1520c418a7e7b75318e2e9971ebfc5a9638992624847aa1cb9f7287a6b098"
+    },
+    {
+      "question_id": "edu/1/economics/33/24",
+      "printed_number": 64,
+      "leaf_id": "economics-phillips",
+      "secondary": [],
+      "reason": "단기 필립스곡선의 식에서 예상물가와 실업의 관계를 읽는다.",
+      "original_sha256": "5aacee342268401adb523259d23a61a528d1cae261a84658f43bcbdf4387b089"
+    },
+    {
+      "question_id": "edu/1/economics/33/25",
+      "printed_number": 65,
+      "leaf_id": "economics-rules",
+      "secondary": [],
+      "reason": "테일러 준칙의 목표치와 계수로 정책금리 반응을 판단한다.",
+      "original_sha256": "28072efa264c6ccb7bd2a82458b8f1d98201a552dc68b6068b9166eecf4c7175"
+    },
+    {
+      "question_id": "edu/1/economics/33/26",
+      "printed_number": 66,
+      "leaf_id": "economics-open-income",
+      "secondary": [],
+      "reason": "수출 충격 이후 소득과 수입의 변화를 대외승수로 계산한다.",
+      "original_sha256": "c6d3e4dd70d3afd93ef16883d2e60d41ff6a12f1090b1eb25a365ab34510df6b"
+    },
+    {
+      "question_id": "edu/1/economics/33/27",
+      "printed_number": 67,
+      "leaf_id": "economics-is-lm",
+      "secondary": [
+        "economics-ad-as"
+      ],
+      "reason": "정책조합으로 투자를 늘리는 동시에 물가가 일정한지 총수요·공급에서 확인한다.",
+      "original_sha256": "d55d592cb790eae9501dd8cdb9bd42873e3bf8e65c1ecbf6eecee5a16dc3fa48"
+    },
+    {
+      "question_id": "edu/1/economics/33/28",
+      "printed_number": 68,
+      "leaf_id": "economics-is-lm",
+      "secondary": [],
+      "reason": "기대인플레이션 변화로 실질금리와 IS–LM 균형이 어떻게 바뀌는지 묻는다.",
+      "original_sha256": "e4f64231f0edac718e5329c6d491507e1fc17714844f3e403c0629e0bc31a359"
+    },
+    {
+      "question_id": "edu/1/economics/33/29",
+      "printed_number": 69,
+      "leaf_id": "economics-is-lm",
+      "secondary": [],
+      "reason": "IS·LM 기울기가 재정·통화정책 산출효과를 얼마나 바꾸는지 묻는다.",
+      "original_sha256": "62352039053eb5df89009cc6760d6cb4ad1940e80d275f575e423532ada9f04f"
+    },
+    {
+      "question_id": "edu/1/economics/33/30",
+      "printed_number": 70,
+      "leaf_id": "economics-mundell",
+      "secondary": [],
+      "reason": "자본이동이 자유로운 변동환율 경제의 통화긴축 전달을 추적한다.",
+      "original_sha256": "93c025bc35f321b214ef7f747d56f07fb2925b2c1bc3bf11de60ae4ef6b91a0e"
+    },
+    {
+      "question_id": "edu/1/economics/33/31",
+      "printed_number": 71,
+      "leaf_id": "economics-golden-rule",
+      "secondary": [],
+      "reason": "일인당 소비 극대화 조건으로 황금률 저축률을 구한다.",
+      "original_sha256": "02ae5d8f667d437778304b5ce0577074ca4cdd35eb687a4d1ebdbbb59cbc9142"
+    },
+    {
+      "question_id": "edu/1/economics/33/32",
+      "printed_number": 72,
+      "leaf_id": "economics-macro-schools",
+      "secondary": [],
+      "reason": "경기변동의 원인에 대한 학파별 가정을 비교한다.",
+      "original_sha256": "c523fb615d74aea3cd47cf62bdafa0654f0c725b4f5d556d1b76916ce7adfb62"
+    },
+    {
+      "question_id": "edu/1/economics/33/33",
+      "printed_number": 73,
+      "leaf_id": "economics-growth",
+      "secondary": [],
+      "reason": "AK식의 자본 한계생산과 장기 성장률을 판별한다.",
+      "original_sha256": "1d2b166ec59f804dc5339141b4891478e483f904b9e3e2dcd55d1cafbda44795"
+    },
+    {
+      "question_id": "edu/1/economics/33/34",
+      "printed_number": 74,
+      "leaf_id": "economics-consumption",
+      "secondary": [],
+      "reason": "항상소득 등 소비가설이 소비 반응을 어떻게 설명하는지 묻는다.",
+      "original_sha256": "8ec31d04e7dd2517a4e94c36272e7df2f02263d6f4c51864c2902061d4f0a025"
+    },
+    {
+      "question_id": "edu/1/economics/33/35",
+      "printed_number": 75,
+      "leaf_id": "economics-investment",
+      "secondary": [],
+      "reason": "토빈 q를 이용해 자본가치와 투자 유인을 연결한다.",
+      "original_sha256": "6146dbe08f8863467496555d348b165672b012d61d94cd440e86d3f06caf4a0f"
+    },
+    {
+      "question_id": "edu/1/economics/33/36",
+      "printed_number": 76,
+      "leaf_id": "economics-ad-as",
+      "secondary": [],
+      "reason": "IS–LM에서 물가별 균형산출을 소거해 총수요곡선을 구한다.",
+      "original_sha256": "baf0b8746d5cb9a65a88cae049fc7f44660ae75fbe376623b948f1f112bd924e"
+    },
+    {
+      "question_id": "edu/1/economics/33/37",
+      "printed_number": 77,
+      "leaf_id": "economics-unemployment",
+      "secondary": [],
+      "reason": "실직·취업 전이율이 만드는 균형 실업자 수를 구한다.",
+      "original_sha256": "818a1d53733a369717c67aeddc4f924a97a370cfc3929439c213b8b7d34f7ddf"
+    },
+    {
+      "question_id": "edu/1/economics/33/38",
+      "printed_number": 78,
+      "leaf_id": "economics-ad-as",
+      "secondary": [],
+      "reason": "전염병 충격으로 총수요·공급이 변할 때 산출과 물가의 방향을 판단한다.",
+      "original_sha256": "4f4bf4b1e5544c9fb0ab79aad955f365ac2c7cc4e9941f63447f07273d0443ea"
+    },
+    {
+      "question_id": "edu/1/economics/33/39",
+      "printed_number": 79,
+      "leaf_id": "economics-growth",
+      "secondary": [],
+      "reason": "요소소득분배율로 노동·자본 증가의 총산출 기여를 합산한다.",
+      "original_sha256": "c9237621fe3546f08f148bdb7aec7416b5707a6f753cf6ff9fcaa5ebb4097ea9"
+    },
+    {
+      "question_id": "edu/1/economics/33/40",
+      "printed_number": 80,
+      "leaf_id": "economics-is-lm",
+      "secondary": [],
+      "reason": "동시균형 소득을 먼저 구한 뒤 민간저축을 계산한다.",
+      "original_sha256": "07b20f59b2f600fe4a03b3cf7bfa8a7b793936fbffc08cf062eff48dfc53290e"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/01",
+      "printed_number": 1,
+      "leaf_id": "civil-law-protected",
+      "secondary": [],
+      "reason": "성년후견 개시와 피성년후견인의 행위 제한·취소 가능성을 판단한다.",
+      "original_sha256": "2f1f6e3cb6079c6771c00a615c7ac2471c317d9569f59069efe01e0428125b60"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/02",
+      "printed_number": 2,
+      "leaf_id": "civil-law-domicile",
+      "secondary": [],
+      "reason": "실종선고와 취소의 요건·효력을 구별한다.",
+      "original_sha256": "d8c316f2ec0b46a991540301a91051a33e59f56d914c79f127ca3b8f9d31f4a5"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/03",
+      "printed_number": 3,
+      "leaf_id": "civil-law-corporation",
+      "secondary": [],
+      "reason": "사단법인 사원총회의 권한과 결의 절차를 묻는다.",
+      "original_sha256": "77f687e3df2c31b83c69a81e34a7e6b2effbccfb2cfe13bddca731b801269b9b"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/04",
+      "printed_number": 4,
+      "leaf_id": "civil-law-corporation",
+      "secondary": [],
+      "reason": "법인을 대표하거나 감독하는 기관의 지위를 비교한다.",
+      "original_sha256": "0590efac87e6088bc6521c67cab9009cf9dcfa47907bacddf6570f0233e91d80"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/05",
+      "printed_number": 5,
+      "leaf_id": "civil-law-objects",
+      "secondary": [],
+      "reason": "주물·종물의 독립성과 처분에 따르는 효과를 묻는다.",
+      "original_sha256": "4c914e7b964e7894cfd2e05e28ba58ea01ab66afcaa8c5f453b6c3322f108209"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/06",
+      "printed_number": 6,
+      "leaf_id": "civil-law-social",
+      "secondary": [],
+      "reason": "사회질서에 반해 무효인 법률행위의 사례를 구별한다.",
+      "original_sha256": "167973533db3c351271dd78ec833b60362f466590d4c4a4054904da399827d64"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/07",
+      "printed_number": 7,
+      "leaf_id": "civil-law-declaration",
+      "secondary": [],
+      "reason": "통정허위표시의 무효를 주장할 수 없는 제3자의 범위다.",
+      "original_sha256": "3a297baa7361f62b1e64927a3f856bfcc51f60a4dd83135fda638914bfe7e85d"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/08",
+      "printed_number": 8,
+      "leaf_id": "civil-law-mistake",
+      "secondary": [],
+      "reason": "착오 취소의 요건과 판단주체를 구분한다.",
+      "original_sha256": "cb01990d670b036828b420f6da019c414298fa04fd78cd2427d43161e6988705"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/09",
+      "printed_number": 9,
+      "leaf_id": "civil-law-declaration",
+      "secondary": [],
+      "reason": "통정허위 등 의사표시 유형을 가로질러 증명책임의 주체를 판단한다.",
+      "original_sha256": "0992bd920e489bc6ba7d6dccf67ab34d9fed7f24cfc410940b6a58aa0e989d37"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/10",
+      "printed_number": 10,
+      "leaf_id": "civil-law-unauthorized",
+      "secondary": [],
+      "reason": "권한을 넘은 대리에서 상대방 신뢰가 보호되는지 판단한다.",
+      "original_sha256": "074b73334a6f7e0f0abc165725a5df8129595f75d3f516e0be7589c02c5ec410"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/11",
+      "printed_number": 11,
+      "leaf_id": "civil-law-agency",
+      "secondary": [],
+      "reason": "수권에 의한 대리권의 소멸원인을 고른다.",
+      "original_sha256": "e5a2e4a802bde4767285e1766b86f238c9391f055e3c0672e7d556be6ec02025"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/12",
+      "printed_number": 12,
+      "leaf_id": "civil-law-unauthorized",
+      "secondary": [],
+      "reason": "무권대리인이 체결한 매매의 본인·상대방에 대한 효과다.",
+      "original_sha256": "d7a57801fc5b1e25baa6672b50737fd472447c1d519eea0f4ee607d84a5644a0"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/13",
+      "printed_number": 13,
+      "leaf_id": "civil-law-agency",
+      "secondary": [],
+      "reason": "복대리인의 선임 요건과 권한을 판별한다.",
+      "original_sha256": "618f35718ff36d6a93974804ceafa3e73501a33952d6bbe4d1c02e6335e40e2d"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/14",
+      "printed_number": 14,
+      "leaf_id": "civil-law-conditions",
+      "secondary": [],
+      "reason": "조건의 성취가 미정인 권리의 효력을 묻는다.",
+      "original_sha256": "45d472087b1006b6c2604f90c7b87d29df394c8d0c7b7e2e685ce9693b31a303"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/15",
+      "printed_number": 15,
+      "leaf_id": "civil-law-invalid",
+      "secondary": [],
+      "reason": "토지거래허가 전 계약의 유동적 무효와 확정의 관계다.",
+      "original_sha256": "3eac2aaac89e956cfa692f586e441428ad23141157c1171d5a6033d4e2b2d352"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/16",
+      "printed_number": 16,
+      "leaf_id": "civil-law-limitation",
+      "secondary": [],
+      "reason": "채권별로 소멸시효가 진행하기 시작하는 때를 묻는다.",
+      "original_sha256": "ed587941fe9203b3fae06222429fd3e99c62e6333617485bc23ea9d9a757db8c"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/17",
+      "printed_number": 17,
+      "leaf_id": "civil-law-period",
+      "secondary": [
+        "civil-law-invalid"
+      ],
+      "reason": "미성년자 취소권의 행사기간을 정한 뒤 생일과 말일을 계산해야 한다.",
+      "original_sha256": "302c59d5ca9287f074d0ac1b85313dd13e2292a52cfb6d6b8b2f23aee022869e"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/18",
+      "printed_number": 18,
+      "leaf_id": "civil-law-invalid",
+      "secondary": [],
+      "reason": "일부무효를 비롯한 무효행위의 효과를 비교한다.",
+      "original_sha256": "c169fb01cc3fcf0d8b2b8aadaf13cd71ef9ef511a44a40f6eb9da9fe9d61ba60"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/19",
+      "printed_number": 19,
+      "leaf_id": "civil-law-conditions",
+      "secondary": [],
+      "reason": "조건·기한 등 부관의 성립과 효과를 구분한다.",
+      "original_sha256": "c5aae2dc808d3335280311a689d430a4957e9d29b40f53596b353d61787d3f7b"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/20",
+      "printed_number": 20,
+      "leaf_id": "civil-law-limitation",
+      "secondary": [],
+      "reason": "권리 종류별로 소멸시효의 대상이 되는지 가린다.",
+      "original_sha256": "c3f52e80a1a79ae74b51be11b824935e728f81edb5115a06d0e79107ef05b5e8"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/21",
+      "printed_number": 21,
+      "leaf_id": "civil-law-registration",
+      "secondary": [],
+      "reason": "가등기가 권리보전 및 후속 등기에 미치는 효과를 묻는다.",
+      "original_sha256": "e92fb4f54a8d3d3391aaa1dd00758b5900eab91c3661d58a4941c4df30dfef89"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/22",
+      "printed_number": 22,
+      "leaf_id": "civil-law-real-change",
+      "secondary": [],
+      "reason": "명인방법으로 수목 등 물권의 변동을 공시하는 방법이다.",
+      "original_sha256": "8f9831a04e0e7da58685977e7080ce70eaf79e6eb6f8814923281f0471791e7e"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/23",
+      "printed_number": 23,
+      "leaf_id": "civil-law-delivery",
+      "secondary": [],
+      "reason": "무권리자로부터 동산을 선의취득하기 위한 요건을 묻는다.",
+      "original_sha256": "550a97d219449f9565c21a19c2f9b12f7904e23274ef4a8e90e4c4a5ba053354"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/24",
+      "printed_number": 24,
+      "leaf_id": "civil-law-registration",
+      "secondary": [],
+      "reason": "부동산등기와 가등기의 순위·효력을 판별한다.",
+      "original_sha256": "7658061cae32077474890ba218eff9aedf73290dc6c17e641c144cb88023cd6a"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/25",
+      "printed_number": 25,
+      "leaf_id": "civil-law-registration",
+      "secondary": [],
+      "reason": "중간생략등기에서 등기청구 및 효력의 요건이다.",
+      "original_sha256": "5d3fa561510cb4ce341e7f78ac4b7c5b143d8d0e8c20e8981a8cea53ab075f40"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/26",
+      "printed_number": 26,
+      "leaf_id": "civil-law-title-trust",
+      "secondary": [],
+      "reason": "매수인 명의신탁약정 아래 소유권의 귀속을 따진다.",
+      "original_sha256": "d3eaf5da7e2bc1bee607116d27c91c611712c74c8a086de786d647da8cd1dd06"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/27",
+      "printed_number": 27,
+      "leaf_id": "civil-law-registration",
+      "secondary": [],
+      "reason": "미등기 등 원시취득과 등기 필요 여부를 구별한다.",
+      "original_sha256": "440f627a533c74aa7af94ba149beb328756c782c1cbdaa7d4652b7a67d25d39b"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/28",
+      "printed_number": 28,
+      "leaf_id": "civil-law-coownership",
+      "secondary": [],
+      "reason": "공유자의 지분·사용과 관리 권한을 구별한다.",
+      "original_sha256": "8d956b0f34c1ff34ab618f6bbff08da9b02925fa56a75f1843d18b43cc5973c9"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/29",
+      "printed_number": 29,
+      "leaf_id": "civil-law-accession",
+      "secondary": [],
+      "reason": "부동산에 부합한 동산의 소유권 귀속을 판단한다.",
+      "original_sha256": "2d3001181a557872dadba90440516c8469cf4c879f77f5cd76c4bea81f380aaa"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/30",
+      "printed_number": 30,
+      "leaf_id": "civil-law-prescription",
+      "secondary": [],
+      "reason": "점유취득시효 완성 뒤 미등기 상태에서 제3자와의 관계다.",
+      "original_sha256": "3bd846de93080aa83f4193d1970c4ad41a59d691c8209b23ba8e31eb21c90ba4"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/31",
+      "printed_number": 31,
+      "leaf_id": "civil-law-possessor",
+      "secondary": [],
+      "reason": "점유자의 선악과 과실·비용·반환책임의 관계를 묻는다.",
+      "original_sha256": "9aff797f063c65be7de8801931f178dbb57c3907cfe6a1f1625ee3cb6eaddcaf"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/32",
+      "printed_number": 32,
+      "leaf_id": "civil-law-ownership",
+      "secondary": [],
+      "reason": "인접 토지에 대한 주위토지통행권의 요건과 범위를 묻는다.",
+      "original_sha256": "19f7aed37cc5977fc804dcf394c16707389782de24e9e856e768e393d70b4c16"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/33",
+      "printed_number": 33,
+      "leaf_id": "civil-law-sectional-ownership",
+      "secondary": [],
+      "reason": "전유·공용부분, 대지사용권과 관리단에 관한 실체법 문제다.",
+      "original_sha256": "83bd02f4b93096b2ef52d00afd9c865ed272d615a1d1ae2e1254240d5cc9333f"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/34",
+      "printed_number": 34,
+      "leaf_id": "civil-law-joint-mortgage",
+      "secondary": [],
+      "reason": "피담보채무 확정 전후의 근저당 효력을 비교한다.",
+      "original_sha256": "b9d64d75a26e74e220727b48e0002945c5fe73b8497abcdc0f921253a78c6c1e"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/35",
+      "printed_number": 35,
+      "leaf_id": "civil-law-lien",
+      "secondary": [],
+      "reason": "채권과 목적물의 견련성 등 유치권 성립요건을 판단한다.",
+      "original_sha256": "28d018b53611310f1305b87eb95eb2fe91a46398ff38f31ca2b132ebdbf7c65e"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/36",
+      "printed_number": 36,
+      "leaf_id": "civil-law-jeonse",
+      "secondary": [
+        "civil-law-mortgage"
+      ],
+      "reason": "전세기간 만료·갱신뿐 아니라 전세권을 목적으로 한 저당권 실행을 묻는다.",
+      "original_sha256": "bf7a7ac530856b4f64ff40950eb6e2ab58774e61faaeda22df34e1cae6ee0e47"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/37",
+      "printed_number": 37,
+      "leaf_id": "civil-law-atypical",
+      "secondary": [],
+      "reason": "유동집합물의 점유개정에 의한 양도담보 범위다.",
+      "original_sha256": "ad6c5cd27f5f999ecfa2bb004829d163356f6fee11a18b9163fe72fac8191dc9"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/38",
+      "printed_number": 38,
+      "leaf_id": "civil-law-servitude",
+      "secondary": [],
+      "reason": "승역지에 설정되는 지역권의 내용과 존속을 묻는다.",
+      "original_sha256": "f12353d366893a2237f761a3ef120c33cd7f48fea6060fc0b09f633b9db34e58"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/39",
+      "printed_number": 39,
+      "leaf_id": "civil-law-superficies",
+      "secondary": [],
+      "reason": "법정지상권 성립 뒤 건물 변경 등의 효력을 판단한다.",
+      "original_sha256": "5b3691d3b5ef9b203c4a5ed3ae5486d785f7334f1da74b01b60eeb63689ae5e1"
+    },
+    {
+      "question_id": "edu/1/civil_law/27/40",
+      "printed_number": 40,
+      "leaf_id": "civil-law-jeonse",
+      "secondary": [],
+      "reason": "전세권 양도 등 전세권자의 권한을 구별한다.",
+      "original_sha256": "188ce085f4df1450af123ce9c90acf90e1ef7a394e0cd899075e5806ebf00b3d"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/01",
+      "printed_number": 1,
+      "leaf_id": "civil-law-sources",
+      "secondary": [],
+      "reason": "민법의 법원과 관습법 등의 적용 순서를 판별한다.",
+      "original_sha256": "6efeeae85ea756824e58dc6b5e6e0540ca7d14c90591a2a8b6a2d43010189c51"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/02",
+      "printed_number": 2,
+      "leaf_id": "civil-law-good-faith",
+      "secondary": [],
+      "reason": "신의칙이 권리행사를 제한하는 경우를 가린다.",
+      "original_sha256": "39031f49dfc8be006a04341451dc3c00f93d41f56aad8db97e5178e0757ba4a4"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/03",
+      "printed_number": 3,
+      "leaf_id": "civil-law-protected",
+      "secondary": [],
+      "reason": "미성년자의 거래와 법정대리인 동의·취소의 관계다.",
+      "original_sha256": "2f7b715cc0640efdb91800149b3ee5acc4951d3862fde0ef0b2c53f3d388f1f2"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/04",
+      "printed_number": 4,
+      "leaf_id": "civil-law-domicile",
+      "secondary": [],
+      "reason": "부재자재산관리와 실종선고의 효과를 대조한다.",
+      "original_sha256": "20e1246281ca5a5a2e15f66fab1acc6b045ffffb14571fc45348f99a999082c9"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/05",
+      "printed_number": 5,
+      "leaf_id": "civil-law-corporation",
+      "secondary": [],
+      "reason": "법인 정관변경과 조직·능력에 관한 요건을 묻는다.",
+      "original_sha256": "a2db0e8f76217de15554d5bc40dadcca967216014a1e9b45b7ad6de5b7eab347"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/06",
+      "printed_number": 6,
+      "leaf_id": "civil-law-corporation",
+      "secondary": [],
+      "reason": "대표기관의 직무상 불법행위가 법인 책임이 되는지 판단한다.",
+      "original_sha256": "8285b38e4be939a8646014ba1a6de8eac021664ef92a8449d090ccff3fd5ffac"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/07",
+      "printed_number": 7,
+      "leaf_id": "civil-law-corporation",
+      "secondary": [],
+      "reason": "이사가 여럿인 법인의 대표 및 업무집행을 묻는다.",
+      "original_sha256": "d8489ae36ad7c828ae6368d54d6148d36178e8061e16b6a24c8a939349d4f036"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/08",
+      "printed_number": 8,
+      "leaf_id": "civil-law-social",
+      "secondary": [],
+      "reason": "사회질서 위반으로 무효가 되는 경우를 가려낸다.",
+      "original_sha256": "1a02152a5b7b642445652dcc7f4f5bbbe4aa741854be53b9423a9a2c3ad68dae"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/09",
+      "printed_number": 9,
+      "leaf_id": "civil-law-social",
+      "secondary": [],
+      "reason": "급부 불균형과 당사자 사정으로 불공정행위 성립을 판단한다.",
+      "original_sha256": "3af9c7ce7dd463e20e8215c659e5b171679db97caba703beb25d4a8828a5e3ee"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/10",
+      "printed_number": 10,
+      "leaf_id": "civil-law-objects",
+      "secondary": [],
+      "reason": "주물·종물 등 물건의 법적 분류와 효과다.",
+      "original_sha256": "749fd394331d2df02eb19d3f7c3b0d5421677367819178c4b2c4a242c05ba048"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/11",
+      "printed_number": 11,
+      "leaf_id": "civil-law-mistake",
+      "secondary": [],
+      "reason": "착오 취소의 판단대상과 기준을 묻는다.",
+      "original_sha256": "c5c48403dc9a7c52ac57a34c711088f6f4cace4ae4ac778449f91386fb2aec9c"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/12",
+      "printed_number": 12,
+      "leaf_id": "civil-law-mistake",
+      "secondary": [],
+      "reason": "기망·강박에 의한 의사표시의 취소요건을 가린다.",
+      "original_sha256": "77b10ae93b03ecfa830e6a283f34afaafbbbf08aa100ca11062b3acdfad5c76a"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/13",
+      "printed_number": 13,
+      "leaf_id": "civil-law-notice",
+      "secondary": [],
+      "reason": "상대방에게 도달해야 의사표시가 효력을 내는 시점이다.",
+      "original_sha256": "7fcf49d8153c0afb8f76a6d79daf019bf73fcc64f4134548555bebb058ac1b94"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/14",
+      "printed_number": 14,
+      "leaf_id": "civil-law-agency",
+      "secondary": [],
+      "reason": "복대리의 선임 및 대리권 소멸의 효과를 묻는다.",
+      "original_sha256": "cd1de3bee19e955583ca2d1360ce357616d5ad358ce7a9c729e6a30df94d8037"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/15",
+      "printed_number": 15,
+      "leaf_id": "civil-law-unauthorized",
+      "secondary": [],
+      "reason": "수권 없이 배우자를 대리한 보증행위의 추인과 책임을 따진다.",
+      "original_sha256": "1915435c3375c073cab2e38f8ffddeaf33378fc3512178df2b093eb86a9b4c27"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/16",
+      "printed_number": 16,
+      "leaf_id": "civil-law-invalid",
+      "secondary": [],
+      "reason": "무효의 효과와 무효행위의 처리 기준을 묻는다.",
+      "original_sha256": "ff7608ef2de5e52f55f8a7bcc9038335b4b8b71e439520974cd5f57c6505958c"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/17",
+      "printed_number": 17,
+      "leaf_id": "civil-law-invalid",
+      "secondary": [],
+      "reason": "취소할 수 있는 행위의 취소권자·추인 요건이다.",
+      "original_sha256": "f3a77dd19f837a5d6bc2dd6d486829b66eac3819e0d035633349071c0f014285"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/18",
+      "printed_number": 18,
+      "leaf_id": "civil-law-conditions",
+      "secondary": [],
+      "reason": "조건 성취·불성취가 법률행위에 미치는 효과다.",
+      "original_sha256": "014cce584900359b3cbc4015b6e9d0a395dd9c0e30c98cfb9b101fd63851d552"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/19",
+      "printed_number": 19,
+      "leaf_id": "civil-law-limitation",
+      "secondary": [],
+      "reason": "여러 채권별 소멸시효의 기산점을 대조한다.",
+      "original_sha256": "bf0a8b63aee54e3037c0bad7096300ef6d0eb26299d5e9d5ffcc853b03edc29b"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/20",
+      "printed_number": 20,
+      "leaf_id": "civil-law-tolling",
+      "secondary": [],
+      "reason": "중단과 정지 사유 및 그 인적 효력 범위다.",
+      "original_sha256": "3cb35f1a1c459e66615eb0f34a62e6a31e69a945bd05621695b984056eb13724"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/21",
+      "printed_number": 21,
+      "leaf_id": "civil-law-registration",
+      "secondary": [],
+      "reason": "가등기를 비롯한 부동산등기의 실체적 효력을 묻는다.",
+      "original_sha256": "2131a92754f9e7b7e5dcf84f182fe45da4706f98fbf5c6aeb74c73e39ef3483e"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/22",
+      "printed_number": 22,
+      "leaf_id": "civil-law-real-right",
+      "secondary": [],
+      "reason": "소유권 외 제한물권까지 아우르는 물권적 청구권 일반을 묻는다.",
+      "original_sha256": "986d71d8a1bb33c6393ab2c6dca540a1774bfd1e86b6c1f71a083e7b0ce2dfbf"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/23",
+      "printed_number": 23,
+      "leaf_id": "civil-law-prescription",
+      "secondary": [],
+      "reason": "자주·평온·공연한 장기점유에 따른 소유권 취득이다.",
+      "original_sha256": "39d8f0f44ac8e41330c2116d04826b8d0a4ff73245f8b1fda825018ee1d75d6c"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/24",
+      "printed_number": 24,
+      "leaf_id": "civil-law-accession",
+      "secondary": [],
+      "reason": "서로 다른 소유자의 물건이 첨부된 경우 귀속을 묻는다.",
+      "original_sha256": "17b3b5eb15da395a274bd8e111a95da25aacd2e32fc2ce82c0a84f35c0e61d69"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/25",
+      "printed_number": 25,
+      "leaf_id": "civil-law-delivery",
+      "secondary": [],
+      "reason": "동산 경매 등에서 선의취득 성립 여부를 판단한다.",
+      "original_sha256": "38e72e20711fb536472e870c5ddd62a4d22f3368f8cf27d3eb6181df46890d6a"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/26",
+      "printed_number": 26,
+      "leaf_id": "civil-law-ownership",
+      "secondary": [],
+      "reason": "분할 등으로 발생한 주위토지통행권의 관계를 묻는다.",
+      "original_sha256": "7ec1cfd104204c2c05826dc27b07ed3ecbe8504ce0405d3c7ffd805d2042f720"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/27",
+      "printed_number": 27,
+      "leaf_id": "civil-law-possession",
+      "secondary": [],
+      "reason": "점유의 성립과 그 추정·승계를 구분한다.",
+      "original_sha256": "15a786c3ce77c36ef4da914016d9063269e07b092d29b80c9d2f7970418a17f8"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/28",
+      "printed_number": 28,
+      "leaf_id": "civil-law-coownership",
+      "secondary": [],
+      "reason": "지분비율에 따른 공유물 사용·관리·처분의 권한이다.",
+      "original_sha256": "6cdaf9fe051b9a26bfcd52b6105ce74d5f801c9c525607d8ac977bafee30811c"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/29",
+      "printed_number": 29,
+      "leaf_id": "civil-law-coownership",
+      "secondary": [],
+      "reason": "공유물 분할청구 및 분할방법의 효력을 묻는다.",
+      "original_sha256": "037979e647c719ac65f603cca08e22aec42df69454f3c27d1d2ebfc242454c3d"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/30",
+      "printed_number": 30,
+      "leaf_id": "civil-law-superficies",
+      "secondary": [],
+      "reason": "관습법상 법정지상권의 성립 시점을 판별한다.",
+      "original_sha256": "67299db10f647b39dd65323feb048e9c6b0af322f289d8a72346a5f1b6267945"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/31",
+      "printed_number": 31,
+      "leaf_id": "civil-law-servitude",
+      "secondary": [],
+      "reason": "통행지역권 등 지역권의 취득과 효력을 묻는다.",
+      "original_sha256": "3b070afb90a3611691e810577379c6a6d2cb1cc5a728a02be181c2561896a8a3"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/32",
+      "printed_number": 32,
+      "leaf_id": "civil-law-jeonse",
+      "secondary": [],
+      "reason": "전세금 지급 등 전세권 성립요건을 판별한다.",
+      "original_sha256": "af7c79e5d0cb0c17f4f7b038c1edf61937a4dbc7b3c142e36139adb1fede0f4f"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/33",
+      "printed_number": 33,
+      "leaf_id": "civil-law-jeonse",
+      "secondary": [],
+      "reason": "토지와 건물의 전세권 설정 및 효력범위다.",
+      "original_sha256": "aa13c79e74c50d3a671cdd26bd8aeec344aeef252d8788891a9d48f2a98e8baf"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/34",
+      "printed_number": 34,
+      "leaf_id": "civil-law-lien",
+      "secondary": [],
+      "reason": "유치권자의 과실수취와 변제충당 등 권능을 구별한다.",
+      "original_sha256": "778d7f4e4d203540af5fac377f490111dc3b35139ff7151a8da544cac00e29d6"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/35",
+      "printed_number": 35,
+      "leaf_id": "civil-law-lien",
+      "secondary": [],
+      "reason": "배제특약 등 민사유치권 성립의 장애를 가린다.",
+      "original_sha256": "27feb26104d9406a3cdb9e7202095cc95d3a157d8e2d4ff12a0096e3701f115d"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/36",
+      "printed_number": 36,
+      "leaf_id": "civil-law-pledge",
+      "secondary": [],
+      "reason": "동산질권의 권능과 실행 요건을 판별한다.",
+      "original_sha256": "4e5ca13e821ebc7d8688b62462a8b7da71500b5d019965dd4e8276dde32a8cc0"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/37",
+      "printed_number": 37,
+      "leaf_id": "civil-law-mortgage",
+      "secondary": [],
+      "reason": "토지저당권자가 지상건물까지 일괄경매할 요건이다.",
+      "original_sha256": "86f5df60607aff4f3b9b1f2186000a7b813b160e30c0d8da0627ae6e8f25e593"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/38",
+      "printed_number": 38,
+      "leaf_id": "civil-law-superficies",
+      "secondary": [],
+      "reason": "민법 제366조의 법정지상권 성립요건을 적용한다.",
+      "original_sha256": "5bc4ca3cf8bc102812ae3a0d0209777b19cd0cf36ae255fb5c648ce6653f1293"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/39",
+      "printed_number": 39,
+      "leaf_id": "civil-law-joint-mortgage",
+      "secondary": [],
+      "reason": "결산기 등 근저당 채무 확정의 요건이다.",
+      "original_sha256": "c4595795112cf5044d3ad1eb45469656f7b6742caa1ff178cb5fd537594def40"
+    },
+    {
+      "question_id": "edu/1/civil_law/33/40",
+      "printed_number": 40,
+      "leaf_id": "civil-law-mortgage",
+      "secondary": [],
+      "reason": "저당권과 피담보채권의 수반성·처분 관계를 묻는다.",
+      "original_sha256": "b31ba98708ed97c031e0b577ed36e63e7ef249a9d739cbfd7893c371e6321df4"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/01",
+      "printed_number": 81,
+      "leaf_id": "real-estate-concept",
+      "secondary": [],
+      "reason": "법률적·경제적 부동산 개념의 외연을 구별한다.",
+      "original_sha256": "2d9314996b35553a9dbe3c08b8bc1859ff25285590ead4280f82e894b9e1c432"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/02",
+      "printed_number": 82,
+      "leaf_id": "real-estate-land",
+      "secondary": [],
+      "reason": "용도지역지구제로 토지이용을 규제하는 정책효과를 묻는다.",
+      "original_sha256": "8f79a7d88cab5d9c99029dbe72cc3c3fd9b26c01a2491d6e73c44f841955a70f"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/03",
+      "printed_number": 83,
+      "leaf_id": "real-estate-concept",
+      "secondary": [],
+      "reason": "택지 등 토지명칭별 정의가 맞는지 판독한다.",
+      "original_sha256": "fde8b06a77755cb8e41261282337748b19d47c28a20a61fd9bb0ac5da576e363"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/04",
+      "printed_number": 84,
+      "leaf_id": "real-estate-attributes",
+      "secondary": [],
+      "reason": "부동성과 국지성 등 토지 특성의 파생현상을 묻는다.",
+      "original_sha256": "5788da3bf4703d49005d780f4ae98515159ab2870c8b78b056ae9e5e8270cd97"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/05",
+      "printed_number": 85,
+      "leaf_id": "real-estate-escrow",
+      "secondary": [],
+      "reason": "제3자가 권원·대금 인도를 조건부 관리해 거래위험을 줄이는 제도다.",
+      "original_sha256": "4b17b8523f14e3b6e8e16b7435ac7d87b469665180708a7a1613f889e7f23f78"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/06",
+      "printed_number": 86,
+      "leaf_id": "real-estate-brokerage",
+      "secondary": [],
+      "reason": "독점 등 중개의뢰 계약별 권리·보수 차이다.",
+      "original_sha256": "5bcf74273296fa83a98f2c8c5315e8fec86fb59c11f8187a22e5b067a8aacd04"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/07",
+      "printed_number": 87,
+      "leaf_id": "real-estate-due-diligence",
+      "secondary": [],
+      "reason": "공권력 행사와 구별되는 권리분석 활동의 성격이다.",
+      "original_sha256": "19b7f5f47531edf3aa4b0281861c72806000da4809480797d1e9f061b5b7e8a9"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/08",
+      "printed_number": 88,
+      "leaf_id": "real-estate-due-diligence",
+      "secondary": [],
+      "reason": "권리관계 확인에 쓰는 지적도·공부의 증거 범위를 묻는다.",
+      "original_sha256": "42f16d6e31bec1a20cf52bd5ec1322d285ccb877e94d1503203be359d8053c8e"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/09",
+      "printed_number": 89,
+      "leaf_id": "real-estate-cycle",
+      "secondary": [],
+      "reason": "계절·추세·순환 등 부동산경기 변동요인을 구분한다.",
+      "original_sha256": "00dac355d5f78d68f69ee314279aa1a7313a2ba5af3abe8daa6eabd2dcf7778c"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/10",
+      "printed_number": 90,
+      "leaf_id": "real-estate-four-quadrant",
+      "secondary": [],
+      "reason": "공간시장과 자산시장이 4사분면에서 어떻게 연결되는지 묻는다.",
+      "original_sha256": "382a739be1f7feaa9bc52a7a1e26392ef48c258056384007dba453e37d10aad1"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/11",
+      "printed_number": 91,
+      "leaf_id": "real-estate-project",
+      "secondary": [],
+      "reason": "부동산신탁의 위탁자·수탁자 관계와 기능을 묻는다.",
+      "original_sha256": "30747f30fc04761ad1cb895e5654cb9519fe754a68dc2fc6aac5ae54cfd48625"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/12",
+      "printed_number": 92,
+      "leaf_id": "real-estate-development-process",
+      "secondary": [],
+      "reason": "준공 후 소유권 귀속과 운영을 기준으로 민자개발방식을 식별한다.",
+      "original_sha256": "dac27c76508315b5c98ce94ea534d06f8f6739e7f2438cd07e496fc1f2bab26e"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/13",
+      "printed_number": 93,
+      "leaf_id": "real-estate-mortgage-repayment",
+      "secondary": [],
+      "reason": "원금균등 등 저당대출 상환방식별 현금흐름이다.",
+      "original_sha256": "438540c376a1481e95f7fa766e6f60b66a5a91ba3c2bafdca28014d6539b5ffe"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/14",
+      "printed_number": 94,
+      "leaf_id": "real-estate-intervention",
+      "secondary": [],
+      "reason": "부동산활동이 제3자 후생에 주는 외부효과를 판별한다.",
+      "original_sha256": "8236a09622c76d6ae2b088af5d96f789e15f2c9b46d723ed5a118ef512f44004"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/15",
+      "printed_number": 95,
+      "leaf_id": "real-estate-tax-type",
+      "secondary": [],
+      "reason": "세목 중 보유단계에서 부과하는 세금을 가려낸다.",
+      "original_sha256": "5b34c557aa5094e64a5b770db626e727fd100c4ae980171f578f603234e21e6d"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/16",
+      "printed_number": 96,
+      "leaf_id": "real-estate-development-process",
+      "secondary": [],
+      "reason": "도시개발의 방식과 개발사업 범위를 구별한다.",
+      "original_sha256": "c26c3e3cd98c6e1c803683cb25e949d4ae75ea9fad47ec4bfa3d2e607c47d02f"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/17",
+      "printed_number": 97,
+      "leaf_id": "real-estate-securities",
+      "secondary": [],
+      "reason": "저당채권 풀의 가공과 지급방식으로 유동화증권을 식별한다.",
+      "original_sha256": "1325f2775664989ee5f3da004754b254a36cb7623a10a18099d2b4e60ea97922"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/18",
+      "printed_number": 98,
+      "leaf_id": "real-estate-capital-cost",
+      "secondary": [],
+      "reason": "지분·메자닌·부채 중 지분성 자금조달 수단을 고른다.",
+      "original_sha256": "d1a3951188c2a6c90ac748fdb6d83efcf6fbf69f6d6636ef754f886a9a7329fd"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/19",
+      "printed_number": 99,
+      "leaf_id": "real-estate-income",
+      "secondary": [],
+      "reason": "유효총소득에서 운영경비를 공제해 상각전 NOI 자체를 산출한다.",
+      "original_sha256": "08a663f5ee53ea37d97e8aec978d3769101078a008b37bd25888d797d90840e4"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/20",
+      "printed_number": 100,
+      "leaf_id": "real-estate-income",
+      "secondary": [],
+      "reason": "순영업소득과 가치에서 직접환원의 종합환원율을 구한다.",
+      "original_sha256": "75e9440008fe2754335bbd2e1b8a08058bb2fd45cd9bb07876297b2739b91a28"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/21",
+      "printed_number": 101,
+      "leaf_id": "real-estate-rent-valuation",
+      "secondary": [],
+      "reason": "지불임대료에 보증금 등 조건을 반영해 실질임대료를 산출한다.",
+      "original_sha256": "07a86f3b59bf4cd4c71292eebb90a24858042fa532807d706801e6b5afb01bf6"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/22",
+      "printed_number": 102,
+      "leaf_id": "real-estate-returns",
+      "secondary": [],
+      "reason": "NOI 등이 들어간 투자수익·현금흐름 분석비율의 분모와 분자를 대조한다.",
+      "original_sha256": "d6b1d4ba2273a5c5bb9d4e798b8c0ec090ec406dacd9fbc7fcbafe287bd803c6"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/23",
+      "printed_number": 103,
+      "leaf_id": "real-estate-valuation-process",
+      "secondary": [],
+      "reason": "의뢰인과 확정할 감정평가의 기본적 사항을 선별한다.",
+      "original_sha256": "4617dd44ed4404d85d34d60352ae6b7d72515735fa1eaa761a63c2865774222a"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/24",
+      "printed_number": 104,
+      "leaf_id": "real-estate-cost",
+      "secondary": [],
+      "reason": "복합부동산 가격에서 원가법으로 산정한 건물분을 공제해 토지단가를 추출한다.",
+      "original_sha256": "c26bd452ebfd32a4372c664690df3c1da4ec9b873111766ec080bcb626133adb"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/25",
+      "printed_number": 105,
+      "leaf_id": "real-estate-asset-method",
+      "secondary": [],
+      "reason": "토지·과수원·자동차 등 물건마다 적용할 주된 방법을 고른다.",
+      "original_sha256": "89d7ece7ddf73b4376ccdcfe11320c1629a81c20f18cacf6f0a0b550add9425e"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/26",
+      "printed_number": 106,
+      "leaf_id": "real-estate-discount",
+      "secondary": [],
+      "reason": "타당성 지표 중 시간가치를 반영하는 할인기법을 식별한다.",
+      "original_sha256": "36eef85ce274e55e4d4cc6d679280e008ce970874b96c5ad41e8a6c73a2a06b0"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/27",
+      "printed_number": 107,
+      "leaf_id": "real-estate-discount",
+      "secondary": [],
+      "reason": "미래 유입·유출의 현재가치로 수익성지수를 구한다.",
+      "original_sha256": "53a8dd297b416bfa2208efe7432e2afcbdba11bdf7f01fbf2115b9746c27b41a"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/28",
+      "printed_number": 108,
+      "leaf_id": "real-estate-discount",
+      "secondary": [],
+      "reason": "매년 말 적립액을 같은 만기로 복리화한다.",
+      "original_sha256": "30baa1375f91a1c114889544552fe11f6afbdf877a090cc14e7f10f8a479beb9"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/29",
+      "printed_number": 109,
+      "leaf_id": "real-estate-reits",
+      "secondary": [],
+      "reason": "부동산투자회사의 인가·운영 요건을 묻는다.",
+      "original_sha256": "738e58431ae0cad14e01c6876b07fb4fb1f5839dcd31d944e5c6ae54de8c3de5"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/30",
+      "printed_number": 110,
+      "leaf_id": "real-estate-portfolio",
+      "secondary": [],
+      "reason": "상태별 확률로 수익률 분산을 계산해 위험을 잰다.",
+      "original_sha256": "2247c1a14ff25e999cc0d7ebc580959b2738d5a9bd615cdc110a1edec19ea293"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/31",
+      "printed_number": 111,
+      "leaf_id": "real-estate-capital-cost",
+      "secondary": [],
+      "reason": "자본구성 비중으로 조달원별 비용을 가중평균한다.",
+      "original_sha256": "a884cdb9d77d1c8c2a7544e1b4a521455c6823ac63915155c4bde3a5f6808d02"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/32",
+      "printed_number": 112,
+      "leaf_id": "real-estate-concept",
+      "secondary": [],
+      "reason": "주택법상 주택과 하위 유형의 정의를 구별한다.",
+      "original_sha256": "0a26b6b746cda8b5dcf26a1da7dcbe74dbe9cab8077242c9cc61802272bc4699"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/33",
+      "printed_number": 113,
+      "leaf_id": "real-estate-attributes",
+      "secondary": [],
+      "reason": "제시된 현상들의 공통 원인이 되는 토지 특성을 찾는다.",
+      "original_sha256": "e0027248ade5efe6187416b6316303baa61c7d8875ead7fe8ca6c06cee27841b"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/34",
+      "printed_number": 114,
+      "leaf_id": "real-estate-intervention",
+      "secondary": [],
+      "reason": "부동산 정책의 목적과 시장 개입 수단을 구별한다.",
+      "original_sha256": "d45cd3a46c491863691f27668fc9e5749d20699d9792c0bcbf4e13038df0e5b1"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/35",
+      "printed_number": 115,
+      "leaf_id": "real-estate-housing",
+      "secondary": [],
+      "reason": "주택분양가격을 제한하는 정책의 목적과 효과다.",
+      "original_sha256": "dc92e062ce5fbffb489485a261c5081e89146933ce995ca9f1e5b64b3c3229f6"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/36",
+      "printed_number": 116,
+      "leaf_id": "real-estate-tax-type",
+      "secondary": [],
+      "reason": "상속세 등 세목별 과세표준과 세금의 성질을 구분한다.",
+      "original_sha256": "3279561f4fa6756d7a3b412a38f53d84a7eb2a39e9b90798d5779fb50bb3b943"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/37",
+      "printed_number": 117,
+      "leaf_id": "real-estate-marketing",
+      "secondary": [],
+      "reason": "표적시장 선정 등 마케팅전략의 개념을 구별한다.",
+      "original_sha256": "d9e59b19025a6e1766df0cf032f382d866a52d2e0ac6ccc33285fd4831410f4c"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/38",
+      "printed_number": 118,
+      "leaf_id": "real-estate-management",
+      "secondary": [],
+      "reason": "자산관리와 시설관리 등 관리업무 수준의 차이다.",
+      "original_sha256": "a384d632539bcfd6c06210db6643e5c9453260f2d2e7752d1781614adc673a96"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/39",
+      "printed_number": 119,
+      "leaf_id": "real-estate-spatial",
+      "secondary": [],
+      "reason": "동심원 등 도시성장·공간구조 이론을 구별한다.",
+      "original_sha256": "3dce7c67a74b171c33a6c8bc91f824a6435f85658de1f4812b751297ad411f65"
+    },
+    {
+      "question_id": "edu/1/real_estate/27/40",
+      "printed_number": 120,
+      "leaf_id": "real-estate-marketing",
+      "secondary": [],
+      "reason": "허프모형의 상대적 흡인력으로 점포이용확률을 구한다.",
+      "original_sha256": "789b96f443335315c0a52edead21a9a79f5d065740c0e8ad00012772877be2ab"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/01",
+      "printed_number": 81,
+      "leaf_id": "real-estate-concept",
+      "secondary": [],
+      "reason": "입체적 공간과 자산으로서의 토지 개념을 비교한다.",
+      "original_sha256": "39d880b899755c64dbb0045249caf04bea404f980890c582fe94274ffaef6929"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/02",
+      "printed_number": 82,
+      "leaf_id": "real-estate-asset-method",
+      "secondary": [],
+      "reason": "공유지·선하지 등 대상별 평가단위와 권리제한 반영을 판별한다.",
+      "original_sha256": "a0bd56f9b65e9010da0a75858e9368e063078c1a08a50570a10544509497c7ba"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/03",
+      "printed_number": 83,
+      "leaf_id": "real-estate-attributes",
+      "secondary": [],
+      "reason": "용도·보유·위치에 관한 설명을 토지의 각 특성과 연결한다.",
+      "original_sha256": "529ecbfa912eb44bddf0b67673d4e96ebc8b5a10935fada260ddee5033fc4339"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/04",
+      "printed_number": 84,
+      "leaf_id": "real-estate-attributes",
+      "secondary": [],
+      "reason": "용도의 다양성 등 부동산 특성에서 파생되는 효과를 판별한다.",
+      "original_sha256": "b846e6142dbefaa54c70551a71a47d6c4c6310776084c90dc0461f865e105ffa"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/05",
+      "printed_number": 85,
+      "leaf_id": "real-estate-four-quadrant",
+      "secondary": [],
+      "reason": "공간재고·임대료·자산가격·건설의 장기균형 연결을 묻는다.",
+      "original_sha256": "67606e8b9d0115c022e8259a0e9dce93dbe092ca3a9de03b0b6482b9ec39a3fa"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/06",
+      "printed_number": 86,
+      "leaf_id": "real-estate-supply",
+      "secondary": [],
+      "reason": "전원주택의 수요·공급 교점에서 가격탄력성을 구한다.",
+      "original_sha256": "c7589656e170aec228d41c7808a15f27b280eff0ec040e8a6e8990cb27e7b437"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/07",
+      "printed_number": 87,
+      "leaf_id": "real-estate-intervention",
+      "secondary": [],
+      "reason": "정책수단 중 정부의 간접개입에 해당하는 것을 구별한다.",
+      "original_sha256": "0442cbf00da95da7bb758850eecbde7210fe42ef4af5d0cc27c1b50c7447aa88"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/08",
+      "printed_number": 88,
+      "leaf_id": "real-estate-spatial",
+      "secondary": [],
+      "reason": "운송비 등 산업입지이론별 입지선택 기준을 비교한다.",
+      "original_sha256": "fbbedffcf7ed3e8fc59c2f0bcc81714fca6f47bbe759ea2bb559f913f8332937"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/09",
+      "printed_number": 89,
+      "leaf_id": "real-estate-market",
+      "secondary": [],
+      "reason": "시장에 가격정보가 반영되는 정도와 초과이윤을 연결한다.",
+      "original_sha256": "d71d76ad1ebb39d03c714e39c15c0eb8c253d1a54e1df3bd4874e3fe8d04673a"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/10",
+      "printed_number": 90,
+      "leaf_id": "real-estate-spatial",
+      "secondary": [],
+      "reason": "주거분리·주택 여과과정이라는 도시공간 현상이 대표이며 정책은 응용 사례다.",
+      "original_sha256": "76f35f0a41e6ff81e91bd54443e6a97af7d3900cc720cd4c783b05303d0321bd"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/11",
+      "printed_number": 91,
+      "leaf_id": "real-estate-housing",
+      "secondary": [],
+      "reason": "분양가상한제의 부작용과 이에 맞는 보완책을 연결한다.",
+      "original_sha256": "9ea185fdece6e020705cd98f8dc5f945a9d0625dd6575e0d9aec54e62bac3132"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/12",
+      "printed_number": 92,
+      "leaf_id": "real-estate-intervention",
+      "secondary": [],
+      "reason": "주택시장 개입 근거와 직접·간접 수단의 효과를 묻는다.",
+      "original_sha256": "493fa1cf883bfa3b304df40b85b0381913d1797f7f712c57efb7bc42c98b4b87"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/13",
+      "printed_number": 93,
+      "leaf_id": "real-estate-discount",
+      "secondary": [],
+      "reason": "현금흐름 할인으로 NPV 및 추가투자의 증분 NPV를 구한다.",
+      "original_sha256": "6d4c9306eb1c9262d722372a6fe77cebe2b0e498cf0b9af5b373a2b26c80a3e3"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/14",
+      "printed_number": 94,
+      "leaf_id": "real-estate-reits",
+      "secondary": [],
+      "reason": "부동산투자회사 종류별 자본금과 영업 요건을 판단한다.",
+      "original_sha256": "7e034d04a7a8e16d87b3ba441f794507ecf518bac00c59e6afed95e70126e6d1"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/15",
+      "printed_number": 95,
+      "leaf_id": "real-estate-portfolio",
+      "secondary": [],
+      "reason": "변동계수 등 위험 대비 수익의 관계를 비교한다.",
+      "original_sha256": "dda8801be4541edd5c8307ea06ef1e778c22bd6aa5f4e621695f548515402350"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/16",
+      "printed_number": 96,
+      "leaf_id": "real-estate-discount",
+      "secondary": [],
+      "reason": "규모가 다른 투자안에서 PI 등 할인기법의 판단기준이다.",
+      "original_sha256": "d00588bfd358bc1d498823a8cac53ed2f781692361ffc49b933aa6af0cdbdd35"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/17",
+      "printed_number": 97,
+      "leaf_id": "real-estate-mortgage-repayment",
+      "secondary": [],
+      "reason": "원금균등 등 상환방식별 원리금 변화를 구분한다.",
+      "original_sha256": "2a2bf2666fc7491b8e0962f4f5c6e138f87ae3202e5b95da65a02389c11c5926"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/18",
+      "printed_number": 98,
+      "leaf_id": "real-estate-mortgage-repayment",
+      "secondary": [],
+      "reason": "원리금균등 대출의 잔여 납부액으로 5년 후 잔액을 구한다.",
+      "original_sha256": "c576ec461c54db2864fa3bce6e6f0b2c7c431a86d76da0519e223ef3800ea9f3"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/19",
+      "printed_number": 99,
+      "leaf_id": "real-estate-discount",
+      "secondary": [],
+      "reason": "시점이 다른 세 현금흐름을 같은 시점으로 환산해 크기를 비교한다.",
+      "original_sha256": "5fe07deed5648e799e8463e4c28a0a24b4eb69a4eef0ba70f68140891f8e4ccf"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/20",
+      "printed_number": 100,
+      "leaf_id": "real-estate-securities",
+      "secondary": [],
+      "reason": "주택저당채권을 기초로 한 증권화와 자금조달을 묻는다.",
+      "original_sha256": "0c59a020eb0dac43b4e94a2978bdc2a5e83c4fd5cb750ae5c86abd519a2183d1"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/21",
+      "printed_number": 101,
+      "leaf_id": "real-estate-underwriting",
+      "secondary": [
+        "real-estate-mortgage-repayment"
+      ],
+      "reason": "담보가치 대비 LTV와 소득 대비 DSR을 구별하며 별도로 상환방식·조기상환 위험을 비교한다.",
+      "original_sha256": "7aa92469618b0b025f8ec312e6586a7acf69dfd565d2babbe9ff279a0d1e9886"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/22",
+      "printed_number": 102,
+      "leaf_id": "real-estate-discount",
+      "secondary": [],
+      "reason": "매월 말 지급하는 유한연금에 맞는 현재가치 식을 찾는다.",
+      "original_sha256": "cf970d948cc90198b696c9bd33cdebde539aa11f20d10d79c544ed85b44b4d9c"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/23",
+      "printed_number": 103,
+      "leaf_id": "real-estate-management",
+      "secondary": [],
+      "reason": "부동산 생애주기별 관리 및 자산관리 업무의 범위다.",
+      "original_sha256": "8459ff4b81b0df0794999d2fe332e90027bcd466314e0873667d9f3fab355110"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/24",
+      "printed_number": 104,
+      "leaf_id": "real-estate-management",
+      "secondary": [],
+      "reason": "위탁관리와 직접관리 등 건물 관리방식을 비교한다.",
+      "original_sha256": "e125ab13ab3fd0bc7db3ceab3ffcf1761f3bf5b9f061e4f6fa2d92c4155735fe"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/25",
+      "printed_number": 105,
+      "leaf_id": "real-estate-development-process",
+      "secondary": [],
+      "reason": "부동산개발의 법적 개념과 사업수행 방식을 구분한다.",
+      "original_sha256": "a5afb60296ff65278ce92a113539e5d4cfe3a787b017845f6d4b29e37a0bef27"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/26",
+      "printed_number": 106,
+      "leaf_id": "real-estate-marketing",
+      "secondary": [],
+      "reason": "시장세분화·표적선택·포지셔닝 등 마케팅전략을 구분한다.",
+      "original_sha256": "29afa4f5b1eb983426982fd0c1ffd4c7e8b5c30465d535a0e176b59a72b672cf"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/27",
+      "printed_number": 107,
+      "leaf_id": "real-estate-development-risk",
+      "secondary": [],
+      "reason": "개발사업의 시장성·민감도 등 타당성 분석 유형을 식별한다.",
+      "original_sha256": "f4dd2a68880ad2a8d28dc6ab2240c8c579e2c005e9bd1e54e9ccdbcc23d05eda"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/28",
+      "printed_number": 108,
+      "leaf_id": "real-estate-escrow",
+      "secondary": [],
+      "reason": "중립적 수탁자가 매매 종결 조건을 확인해 대금·서류를 인도하는 제도다.",
+      "original_sha256": "0698f6325dba997bc99d375f962bb752eaef5dba160b10fa8b7c7ca75f3895fc"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/29",
+      "printed_number": 109,
+      "leaf_id": "real-estate-brokerage",
+      "secondary": [],
+      "reason": "순가 등 중개계약 유형에 따른 보수·의무 차이다.",
+      "original_sha256": "068d19307c00dc695b359856d5b8169354223c2d1735625f2f1800cdba1f5a02"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/30",
+      "printed_number": 110,
+      "leaf_id": "real-estate-brokerage",
+      "secondary": [],
+      "reason": "중개업자가 거래당사자에게 확인·설명할 사항을 선별한다.",
+      "original_sha256": "d1fc19cc23ea9fb199322a526319f252f14e051e0967bebdc87061af7b337d7b"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/31",
+      "printed_number": 111,
+      "leaf_id": "real-estate-tax-shift",
+      "secondary": [],
+      "reason": "거래세가 만든 균형거래량 감소로 사중손실을 계산한다.",
+      "original_sha256": "daf7c1c03d82f157a2b5df34d9c70d6a49c6b8297027cab58e1d6531d655e9ab"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/32",
+      "printed_number": 112,
+      "leaf_id": "real-estate-tax-type",
+      "secondary": [],
+      "reason": "과세주체와 과세표준·세율로 세목을 식별한다.",
+      "original_sha256": "ad6c6b22b1842d6eccfe1bb5be82f927e6e6d2192446eeef88375a25c05575f4"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/33",
+      "printed_number": 113,
+      "leaf_id": "real-estate-due-diligence",
+      "secondary": [],
+      "reason": "권리분석 시 탐문·증거 등 조사원칙을 구별한다.",
+      "original_sha256": "e1fc0ed46405d50f8e1c0474a45fccf4122ffed453a386624c29fb0d8bf6599d"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/34",
+      "printed_number": 114,
+      "leaf_id": "real-estate-due-diligence",
+      "secondary": [],
+      "reason": "권리분석에서 등기로 공시할 수 없는 권리를 선별한다.",
+      "original_sha256": "ccc3e34a687d6ae43d406318deca1cddb7a29054c93f095d5a7c9690af4c1de1"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/35",
+      "printed_number": 115,
+      "leaf_id": "real-estate-cost",
+      "secondary": [],
+      "reason": "원가방식에 속하는 방법과 비용·감가의 적용을 구별한다.",
+      "original_sha256": "638a9b9fb458fc4f5572e1ef0c05a567bd89d33b88056a7ca63204b10b1b963e"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/36",
+      "printed_number": 116,
+      "leaf_id": "real-estate-income",
+      "secondary": [],
+      "reason": "투자 채택 여부가 아니라 DCF로 대상의 수익가액을 구한다.",
+      "original_sha256": "864db8138638ac2cce8e9356225bd6f4fbd956b8c67cceb810cae80bc74ccb6b"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/37",
+      "printed_number": 117,
+      "leaf_id": "real-estate-income",
+      "secondary": [],
+      "reason": "운영경비와 환원율을 대응시켜 수익가액을 구하는 원리다.",
+      "original_sha256": "156d4111965329b7c3dfda54d09443fc56b82194631e70898123447578fa9212"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/38",
+      "printed_number": 118,
+      "leaf_id": "real-estate-comparison",
+      "secondary": [],
+      "reason": "인근 나지 거래가격에 대한 사정보정 방향을 판단한다.",
+      "original_sha256": "c2c4bf2e3d5a03cd5733dfa5f96eb96006145474982520e2b05fc3f54d9f4dbf"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/39",
+      "printed_number": 119,
+      "leaf_id": "real-estate-asset-method",
+      "secondary": [],
+      "reason": "기업 등 물건의 종류마다 규칙이 정한 주된 평가방법을 판별한다.",
+      "original_sha256": "7823416684f8d93528b51ee9ac91edbaed7555a6bc800c4325b12c851d92de84"
+    },
+    {
+      "question_id": "edu/1/real_estate/33/40",
+      "printed_number": 120,
+      "leaf_id": "real-estate-income",
+      "secondary": [],
+      "reason": "직접환원가액과 토지·건물 환원요소로 건물 회수율을 역산한다.",
+      "original_sha256": "29a11a286c91b959e68a3398f88b089d3ea510897608ae9c1434165d029c15a1"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/01",
+      "printed_number": 1,
+      "leaf_id": "appraisal-law-management",
+      "secondary": [],
+      "reason": "도시·군관리계획의 법정 내용에 해당하는지 가린다.",
+      "original_sha256": "6e07fa8b4593250fd62c840d0e8b5079e1048426666e82d6fe4548f00ad116f8"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/02",
+      "printed_number": 2,
+      "leaf_id": "appraisal-law-infrastructure-types",
+      "secondary": [],
+      "reason": "기반시설 유형과 구체적 시설의 대응을 묻는다.",
+      "original_sha256": "8a89f4a9b66bfa36692d9aabb2d2d0288d290ee771ef665da3a96b5efa9ea12b"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/03",
+      "printed_number": 3,
+      "leaf_id": "appraisal-law-management",
+      "secondary": [],
+      "reason": "도시·군관리계획을 입안할 권한이 있는 주체를 묻는다.",
+      "original_sha256": "7d8191c8f4be4a35743ded1ed13d8cd69514093caa332308d802a759722a6539"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/04",
+      "printed_number": 4,
+      "leaf_id": "appraisal-law-zoning",
+      "secondary": [],
+      "reason": "용도구역별 지정권자 비교이며 구역 하나의 폐지 연혁을 묻지 않는다.",
+      "original_sha256": "28cdb2323cfe1a3c03cdf90f39a23544fdc0bb89529978cb6df547ef38cb1b71"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/05",
+      "printed_number": 5,
+      "leaf_id": "appraisal-law-plans",
+      "secondary": [],
+      "reason": "도시·군기본계획 수립을 생략할 수 있는 지역 요건이다.",
+      "original_sha256": "4934f4d492d9ea5b27ec5047b17f67ccad882dc535065654bd953557d57fca11"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/06",
+      "printed_number": 6,
+      "leaf_id": "appraisal-law-facilities",
+      "secondary": [],
+      "reason": "장기 미집행 도시계획시설 부지의 매수청구 요건이다.",
+      "original_sha256": "b1cf32bf680e6785489b426daf9770250dbd89a2dd5cf0d9c15bef58b8791f52"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/07",
+      "printed_number": 7,
+      "leaf_id": "appraisal-law-district",
+      "secondary": [],
+      "reason": "지구단위계획의 결정 및 내용·절차를 묻는다.",
+      "original_sha256": "c70f7c471501662dc9a6ac21c0837904ea37a50bca91aeb8b621ea8eb2870901"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/08",
+      "printed_number": 8,
+      "leaf_id": "appraisal-law-infrastructure-burden",
+      "secondary": [],
+      "reason": "기반시설 부족을 방지할 개발밀도관리구역의 지정과 제한이다.",
+      "original_sha256": "c7023ef16de697fa2c06d39ab998aeb8d098b42a5a02888b26963a7503fb74d8"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/09",
+      "printed_number": 9,
+      "leaf_id": "appraisal-law-zoning",
+      "secondary": [],
+      "reason": "용도지역 미세분 시 어느 세부지역 기준이 적용되는지 묻는다.",
+      "original_sha256": "a69aba77acd71099edf32323e76f8061c0bd9760ae3403ce6f9ea507a53173bb"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/10",
+      "printed_number": 10,
+      "leaf_id": "appraisal-law-old-planning",
+      "secondary": [],
+      "reason": "당시 국토계획법상 토지거래허가 대상 면적을 묻는다.",
+      "original_sha256": "cd377f639debacbac0f6edd175e30c101bc71f9c264d447f8de342bd55905a9e"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/11",
+      "printed_number": 11,
+      "leaf_id": "appraisal-law-density",
+      "secondary": [],
+      "reason": "각 용도지역별 아파트 건축 허용 여부를 구별한다.",
+      "original_sha256": "a916755d6adf57797f0962cd5237fd2a9c2007ea26ce36e1b00b5bc0817fead7"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/12",
+      "printed_number": 12,
+      "leaf_id": "appraisal-law-old-planning",
+      "secondary": [],
+      "reason": "구 국토계획법의 토지거래허가 신청에 따른 선매·매수청구다.",
+      "original_sha256": "ecad34f64772f4fbda90376760dac3726f73cb5487657d2b4c9875d9b0460415"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/13",
+      "printed_number": 13,
+      "leaf_id": "appraisal-law-planning-entry",
+      "secondary": [],
+      "reason": "계획 기초조사를 위한 타인 토지 출입·일시사용·손실보상 권한이다.",
+      "original_sha256": "47196a1bf73bf293876db45afe2f4a88f0c130b906fe76133380ca83a6b4a461"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/14",
+      "printed_number": 14,
+      "leaf_id": "appraisal-law-old-price-sanctions",
+      "secondary": [],
+      "reason": "구 통합법의 감정평가업 제재 중 과징금 기준이다.",
+      "original_sha256": "ad8c084a9f1dbf47fdd9ad732878cb36b4b7815891565c61d5de79f7a5ab3599"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/15",
+      "printed_number": 15,
+      "leaf_id": "appraisal-law-old-price-profession",
+      "secondary": [],
+      "reason": "구 통합법 당시 감정평가사 자격의 결격사유다.",
+      "original_sha256": "9447e5baf6ec21c6720e56e1f8fa314f2663f303da7c04602983d1b5b196b208"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/16",
+      "printed_number": 16,
+      "leaf_id": "appraisal-law-old-price-disclosure",
+      "secondary": [],
+      "reason": "구 통합법상 표준지공시지가와 함께 공시할 항목이다.",
+      "original_sha256": "5c1f9ca3ee4d6ab489afd42fb74a2371527789bd8fae618c634b6e84d07bf391"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/17",
+      "printed_number": 17,
+      "leaf_id": "appraisal-law-old-price-profession",
+      "secondary": [],
+      "reason": "당시 통합법에 따른 감정평가법인 설립·업무 요건이다.",
+      "original_sha256": "90395fc9fe490997eebb988744dd9ab51f4ba82f585436fb866b417574cf775b"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/18",
+      "printed_number": 18,
+      "leaf_id": "appraisal-law-old-price-disclosure",
+      "secondary": [],
+      "reason": "당시 가격공시 심의기관인 중앙부동산평가위원회의 구성을 묻는다.",
+      "original_sha256": "d9f5bf336804112fba78f872ba25b5db24fc9318235b57d3c5e3191fe23eb4d1"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/19",
+      "printed_number": 19,
+      "leaf_id": "appraisal-law-old-price-disclosure",
+      "secondary": [],
+      "reason": "구법상 개별공시지가 정정사유를 판별한다.",
+      "original_sha256": "e45344a27a591504670c59885473588d3f6e57c30cc1f4c72f6717ce5d0036c0"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/20",
+      "printed_number": 20,
+      "leaf_id": "appraisal-law-general-assets",
+      "secondary": [],
+      "reason": "일반재산의 대부·처분 기준을 묻는다.",
+      "original_sha256": "e518441bd575b910fa34851c2e983f0f3016b9a18afd3f80eb8372bfd750a815"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/21",
+      "printed_number": 21,
+      "leaf_id": "appraisal-law-state-ip",
+      "secondary": [],
+      "reason": "국유 지식재산의 범위와 사용허가·대부 특례를 묻는다.",
+      "original_sha256": "236edc3c342d9708d5b78f1be4854f39fa12d99fca8dcc76ae82f0513229d21a"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/22",
+      "printed_number": 22,
+      "leaf_id": "appraisal-law-administrative",
+      "secondary": [],
+      "reason": "행정재산 사용허가를 받은 자의 사용범위·제한이다.",
+      "original_sha256": "78dd70bbc471b6d85be869ad22d3c9c6592588b27c54311f96b55e40e268d691"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/23",
+      "printed_number": 23,
+      "leaf_id": "appraisal-law-administrative",
+      "secondary": [],
+      "reason": "행정재산 사용료를 산정·징수하는 기준이다.",
+      "original_sha256": "1e0f759227a8c4a04abd63e6e9b1e3630b52f15663f69143a9601c8910dc8fab"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/24",
+      "printed_number": 24,
+      "leaf_id": "appraisal-law-building-permit",
+      "secondary": [],
+      "reason": "건축허가 과정에서 필요한 절차 및 허가권한을 묻는다.",
+      "original_sha256": "a9d59c86a62b025d30bacbccd1ae42a1440203a036520becd2b8761f1bf18f71"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/25",
+      "printed_number": 25,
+      "leaf_id": "appraisal-law-building-def",
+      "secondary": [],
+      "reason": "지하층 등 건축법상 용어의 정의를 구분한다.",
+      "original_sha256": "a95b102ae1b30e69757be33798d7661d3c47192c4841366b1a6f3d131f13a769"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/26",
+      "printed_number": 26,
+      "leaf_id": "appraisal-law-building-enforce",
+      "secondary": [],
+      "reason": "위반건축물에 대한 시정조치의 요건이다.",
+      "original_sha256": "d8f5ba1596268410644e8de8445555442f6c6d2d4b0216f9e2113d59d0a36918"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/27",
+      "printed_number": 27,
+      "leaf_id": "appraisal-law-building-enforce",
+      "secondary": [],
+      "reason": "위반건축물 대집행에 적용하는 특례사유를 묻는다.",
+      "original_sha256": "e6d0a3065877eeb59f7eca0579e2f55eef95d1b42e0ffb0bd13719c41eb6d6ae"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/28",
+      "printed_number": 28,
+      "leaf_id": "appraisal-law-parcel",
+      "secondary": [],
+      "reason": "필지에 지번을 부여하는 구성과 순서다.",
+      "original_sha256": "dbe06c39eb549a43b78ca5216ce867130652fa96b29c0b2307cfb02216368fc4"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/29",
+      "printed_number": 29,
+      "leaf_id": "appraisal-law-map",
+      "secondary": [],
+      "reason": "지적공부와 등기부 간 등록사항·정리 절차를 비교한다.",
+      "original_sha256": "589f9c5747d01486df7deb8282871e388f948a60086ae5c8134fac9300c37423"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/30",
+      "printed_number": 30,
+      "leaf_id": "appraisal-law-parcel",
+      "secondary": [],
+      "reason": "필지 사이 지상경계를 정할 기준을 묻는다.",
+      "original_sha256": "b7e0004e3d1e718dcf04040df9735a78ff8ca2808fbc4663969ce5394279a9d1"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/31",
+      "printed_number": 31,
+      "leaf_id": "appraisal-law-parcel",
+      "secondary": [],
+      "reason": "사용목적에 해당하는 지목을 찾는다.",
+      "original_sha256": "05b5d8b7201fd44bdf36de4683d78b0303cac6c0b5dfdf949cb63090dd5b16f0"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/32",
+      "printed_number": 32,
+      "leaf_id": "appraisal-law-ownership",
+      "secondary": [],
+      "reason": "소유권보존·이전등기의 기록 내용과 요건을 묻는다.",
+      "original_sha256": "5f229abc48636ed58bef5de575034afdf2d4b6ff4a3be5167bf7ab5ce9363e07"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/33",
+      "printed_number": 33,
+      "leaf_id": "appraisal-law-application",
+      "secondary": [],
+      "reason": "신탁등기 등 신청 당사자와 등기절차를 구별한다.",
+      "original_sha256": "bcf6ea23bcabdf88a00ac6bf122c745b0167697bae26d57e1e11d07968db9977"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/34",
+      "printed_number": 34,
+      "leaf_id": "appraisal-law-register",
+      "secondary": [],
+      "reason": "등기기관이 전자매체에 보존하는 기록별 보존기간이다.",
+      "original_sha256": "1671fdce28de30ae7d86607b5b3ac9b96d554e174990980b1575a3fb8dc767c9"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/35",
+      "printed_number": 35,
+      "leaf_id": "appraisal-law-rectification",
+      "secondary": [],
+      "reason": "등기관 처분에 대한 이의신청 절차다.",
+      "original_sha256": "47a8d2eb5f00e8a4f804ee2c6f92f9b314233bded5eebdea4720385257ec2793"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/36",
+      "printed_number": 36,
+      "leaf_id": "appraisal-law-movables",
+      "secondary": [],
+      "reason": "동산담보권의 목적물과 효력을 판별한다.",
+      "original_sha256": "46325e081982653c348800ad5efee3669d48b9ede3efd171abc5e24112d7bd87"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/37",
+      "printed_number": 37,
+      "leaf_id": "appraisal-law-old-renewal-types",
+      "secondary": [],
+      "reason": "구법의 주거환경관리사업을 당시 정의에서 식별한다.",
+      "original_sha256": "ca1c99d58f0cdef5dc0e7da294745154ab27ca17bec4df93eb3ce13c4344dfc9"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/38",
+      "printed_number": 38,
+      "leaf_id": "appraisal-law-renewal-plan",
+      "secondary": [],
+      "reason": "정비구역 지정에 따라 별도 허가를 받아야 하는 행위다.",
+      "original_sha256": "b9a986081d05455e68efda7f78d98eca37255589901443a4427404d78e3b93df"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/39",
+      "printed_number": 39,
+      "leaf_id": "appraisal-law-implementation",
+      "secondary": [],
+      "reason": "사업 유형별로 토지등소유자 조합이 시행할 수 있는지를 묻는다.",
+      "original_sha256": "6f97d58ad7458278e57be58c55f1ab7a6b59a35df6678817f77febdff928b731"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/27/40",
+      "printed_number": 40,
+      "leaf_id": "appraisal-law-renewal-control",
+      "secondary": [],
+      "reason": "정비사업 시행비용의 부담자와 부담방식을 판단한다.",
+      "original_sha256": "949d1ddf3068e90c10c4cdf9f3954a43a4124fafc7435425f3dd4ea0a0613794"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/01",
+      "printed_number": 1,
+      "leaf_id": "appraisal-law-management",
+      "secondary": [],
+      "reason": "도시·군관리계획 수립기준이 고려할 내용을 묻는다.",
+      "original_sha256": "401eade2150c5a096bdcaa00b6fed8a1212a69375d48acf0c5cc5dc9d6074db1"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/02",
+      "printed_number": 2,
+      "leaf_id": "appraisal-law-permits",
+      "secondary": [],
+      "reason": "개발행위허가에 따라 설치한 공공시설의 귀속이다.",
+      "original_sha256": "7d9e850be624c32c7abbaf4ace970e54ec4bbf02aacf39fe6998586883a3d8ca"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/03",
+      "printed_number": 3,
+      "leaf_id": "appraisal-law-infrastructure-types",
+      "secondary": [],
+      "reason": "공동구에 수용할 수 있는 시설과 협의회 심의 범위다.",
+      "original_sha256": "493bb1b824c1b545f6cc18c894b2d4ba770cad392ca303c17d5eabf245aed55b"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/04",
+      "printed_number": 4,
+      "leaf_id": "appraisal-law-permits",
+      "secondary": [],
+      "reason": "개발행위허가에서 계획위원회 심의를 생략하는 경우다.",
+      "original_sha256": "003555856bf7c93165fc68caef970f46f5b2e28a73405340dce323fd5ed7e773"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/05",
+      "printed_number": 5,
+      "leaf_id": "appraisal-law-permits",
+      "secondary": [],
+      "reason": "성장관리계획구역을 지정할 수 있는 지역 요건이다.",
+      "original_sha256": "7790f012a056773b9d72df3324c4ca6182a21b080aa9da7bbb59937c329bae80"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/06",
+      "printed_number": 6,
+      "leaf_id": "appraisal-law-density",
+      "secondary": [],
+      "reason": "용도지역별 용적률의 법정 범위를 묻는다.",
+      "original_sha256": "2f764acf71a4e1122ea44c5eba49668497a5ce0457c47e4e76768fba47bfcb96"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/07",
+      "printed_number": 7,
+      "leaf_id": "appraisal-law-density",
+      "secondary": [],
+      "reason": "용도 미지정지역에서 적용할 건폐율 상한을 판단한다.",
+      "original_sha256": "2dff9f222e3d23201564f368270ec5d2fd24aee54fb2ce0d497e11fe392a3e25"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/08",
+      "printed_number": 8,
+      "leaf_id": "appraisal-law-management",
+      "secondary": [],
+      "reason": "여러 계획 중 도시·군관리계획의 법정 내용을 구별한다.",
+      "original_sha256": "764dbc796f6f5118c28698036dc9cc8432a95072ce8ccb22508e72404ea14f11"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/09",
+      "printed_number": 9,
+      "leaf_id": "appraisal-law-permits",
+      "secondary": [],
+      "reason": "개발행위허가에 붙는 오염방지 이행보증 조건이다.",
+      "original_sha256": "63a24840b7c70202e2f67e639455c80d0889e886e48d654a99413fc95c8f207f"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/10",
+      "printed_number": 10,
+      "leaf_id": "appraisal-law-facilities",
+      "secondary": [],
+      "reason": "도시·군계획시설결정이 미집행으로 실효되는 기간이다.",
+      "original_sha256": "7032dd903e8328f4f6247d4e300d51088ff8da431e57a52a34268cfbc559dc9e"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/11",
+      "printed_number": 11,
+      "leaf_id": "appraisal-law-plans",
+      "secondary": [],
+      "reason": "광역도시계획을 수립하는 주체와 절차를 구별한다.",
+      "original_sha256": "bfd9a26fce9fff3ef7f649527185093397774dd3684c0f3f61f0368694ce8cd2"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/12",
+      "printed_number": 12,
+      "leaf_id": "appraisal-law-infrastructure-burden",
+      "secondary": [],
+      "reason": "기반시설부담구역에서 설치해야 할 시설을 구별한다.",
+      "original_sha256": "a03af80e39214aaf15916ce40cb25ad3ecf1050e970e349cede6a5f8b2ab7977"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/13",
+      "printed_number": 13,
+      "leaf_id": "appraisal-law-infrastructure-types",
+      "secondary": [],
+      "reason": "기반시설 중 공공·문화체육시설의 세부 종류다.",
+      "original_sha256": "cec2df635dc1b70f0c2e173a8f7a88869f8fe52d2bf183c1df92fef247fc1529"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/14",
+      "printed_number": 14,
+      "leaf_id": "appraisal-law-method",
+      "secondary": [],
+      "reason": "토지 평가에서 공시지가 기준의 예외가 되는 의뢰·목적을 묻는다.",
+      "original_sha256": "02c580c17595963d0317be942410e010b87b878e36b9f17d73edc16df2662bea"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/15",
+      "printed_number": 15,
+      "leaf_id": "appraisal-law-appraisal-report",
+      "secondary": [],
+      "reason": "폐업 뒤 평가서 원본 보관주체가 맞는지 판단한다.",
+      "original_sha256": "e781bfe298879c16f0695698b409f2a2976d07a40fb596dbc5fc8278ed96f7f8"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/16",
+      "printed_number": 16,
+      "leaf_id": "appraisal-law-firm",
+      "secondary": [],
+      "reason": "법인등의 영업범위와 사무직원 관련 제한을 묻는다.",
+      "original_sha256": "86ea06383c25c698dbc72ca63a42d6a88a529d981368b81ff95d6d87a28a99b5"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/17",
+      "printed_number": 17,
+      "leaf_id": "appraisal-law-housing",
+      "secondary": [],
+      "reason": "대수선한 주택의 개별주택가격 공시기준일이다.",
+      "original_sha256": "549cc51f20ddd6bbc4f10f1df8dd74789643ec7517a7d63dfaca038cc6ed53cc"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/18",
+      "printed_number": 18,
+      "leaf_id": "appraisal-law-individual-land",
+      "secondary": [],
+      "reason": "개별공시지가 결정·공시 대상과 절차를 판단한다.",
+      "original_sha256": "4c1382bbd3c764fe1b23c12d81890eb69b947a871747f606419d6fd39b64083d"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/19",
+      "printed_number": 19,
+      "leaf_id": "appraisal-law-standard-land",
+      "secondary": [],
+      "reason": "표준지공시지가에 포함될 사항과 공시방법이다.",
+      "original_sha256": "01454cebfd3acf294e8143946ef6f6c048eb0ec34e64fe8d854e2e9e023f7b66"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/20",
+      "printed_number": 20,
+      "leaf_id": "appraisal-law-classification",
+      "secondary": [],
+      "reason": "국유재산을 용도별로 구분하는 기준이다.",
+      "original_sha256": "0bfb863866289894a35f23a3c4a0cd30caf671834164db11c14d4155f3ab693f"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/21",
+      "printed_number": 21,
+      "leaf_id": "appraisal-law-administrative",
+      "secondary": [],
+      "reason": "행정재산 사용허가와 관리에 관한 제한이다.",
+      "original_sha256": "a6b1cd385f906d158d2a759afd68e8cce1ee5a27fe861ad9ffa223ddd2f2ca1f"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/22",
+      "printed_number": 22,
+      "leaf_id": "appraisal-law-general-assets",
+      "secondary": [],
+      "reason": "일반재산 처분예정가격의 산정방법을 묻는다.",
+      "original_sha256": "3fc9098f6b6c16c34d033471ffbdbaa964a761a5845f29ca1fdc8656583ff102"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/23",
+      "printed_number": 23,
+      "leaf_id": "appraisal-law-state-ip",
+      "secondary": [],
+      "reason": "국가 소유 품종보호권 등 지식재산의 사용·수익 특례다.",
+      "original_sha256": "2028ea001f7e7e3ed6ce2533570426016e018cb4462eada0082b8d4f914100da"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/24",
+      "printed_number": 24,
+      "leaf_id": "appraisal-law-building-def",
+      "secondary": [],
+      "reason": "지하층 등의 정의에 들어가는 법정 수치다.",
+      "original_sha256": "69389b3f4b085f2b759ccc834d8f877000108e8c684a8e6b43cac0ee0b745ff2"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/25",
+      "printed_number": 25,
+      "leaf_id": "appraisal-law-structure",
+      "secondary": [],
+      "reason": "건축물 안전영향평가 대상과 안전성 검토절차를 묻는다.",
+      "original_sha256": "1441d32af94653e2ef9e78922cbcb5b3538cfadb527b51fc682eded7fb452376"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/26",
+      "printed_number": 26,
+      "leaf_id": "appraisal-law-building-permit",
+      "secondary": [],
+      "reason": "특정 용도 건축물의 건축허가에 선행하는 승인의 대상이다.",
+      "original_sha256": "27e3f787bd523c2e85ddba28b5221dec33e2c3f1d1e4593d6540ab23259d63f0"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/27",
+      "printed_number": 27,
+      "leaf_id": "appraisal-law-lot",
+      "secondary": [],
+      "reason": "대지에 설치할 공개공지 등의 설치대상과 기준을 묻는다.",
+      "original_sha256": "d48c72de1e830679ae1ffbf168e04e0bebfa5d4a5734f4c8655d807738415d45"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/28",
+      "printed_number": 28,
+      "leaf_id": "appraisal-law-parcel",
+      "secondary": [],
+      "reason": "구체적인 토지 용도에 맞는 지목을 연결한다.",
+      "original_sha256": "ce93973be08aed444f2f1b5180e791b1da5c2cddf95cf6c2e4061f7e5165a464"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/29",
+      "printed_number": 29,
+      "leaf_id": "appraisal-law-mutation",
+      "secondary": [],
+      "reason": "토지 합병을 신청하지 못하는 경우를 판단한다.",
+      "original_sha256": "f9bfba6e2ee70cf3457ee509d73cfb31b156b522eea86700063341676c8575c5"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/30",
+      "printed_number": 30,
+      "leaf_id": "appraisal-law-mutation",
+      "secondary": [],
+      "reason": "토지대장 사항 변경 중 법정 토지이동에 속하는지 묻는다.",
+      "original_sha256": "86548eae0825286740c2fd646cea9cb52de98d89e4488f9a250957b555785cdd"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/31",
+      "printed_number": 31,
+      "leaf_id": "appraisal-law-map",
+      "secondary": [],
+      "reason": "지적공부 중 공유지연명부의 등록사항을 구분한다.",
+      "original_sha256": "40b8057281f49ccb34ec8d720e2a76637c580c2dbe8c6118f392eaea10394c66"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/32",
+      "printed_number": 32,
+      "leaf_id": "appraisal-law-register",
+      "secondary": [],
+      "reason": "구분건물 등기기록 표제부의 기재사항이며 실체적 구분소유권은 묻지 않는다.",
+      "original_sha256": "4cb04365bad36332721154fcb1f858627cf2d375d57ad6bfc8b1f83f1b794a58"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/33",
+      "printed_number": 33,
+      "leaf_id": "appraisal-law-application",
+      "secondary": [],
+      "reason": "등기 신청과 접수·효력발생시점을 구별한다.",
+      "original_sha256": "7351d35fdfc5c9714d0d34be70c13f4a319b239ea7178b4c2b57bbaa99be0f9f"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/34",
+      "printed_number": 34,
+      "leaf_id": "appraisal-law-register",
+      "secondary": [],
+      "reason": "부기등기라는 기록 형식이 필요한 등기를 가린다.",
+      "original_sha256": "74af19912ed1a1257126634ba6d8f4be9d186981c2c647ff9bad2047e9ef0768"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/35",
+      "printed_number": 35,
+      "leaf_id": "appraisal-law-encumbrance",
+      "secondary": [],
+      "reason": "용익권·담보권 설정등기에 기록할 약정사항을 대응시킨다.",
+      "original_sha256": "cf65da385dfdd2284134c57bcd680742de8b6336560346e2afb49790d7ed8df7"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/36",
+      "printed_number": 36,
+      "leaf_id": "appraisal-law-movables",
+      "secondary": [],
+      "reason": "동산담보권의 담보목적물 및 대체물에 대한 효력이다.",
+      "original_sha256": "5b2795cd00409bc1bbb6e69490acfd36920438eb1902fd3f3cb53cc29fd137df"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/37",
+      "printed_number": 37,
+      "leaf_id": "appraisal-law-renewal-plan",
+      "secondary": [],
+      "reason": "구역 지정 후 허가가 필요한 건축 등 제한행위를 구별한다.",
+      "original_sha256": "4c4d140da94bba1b97a71f3d5f99e8e0166b1e90fa6c17132566ca50d513b159"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/38",
+      "printed_number": 38,
+      "leaf_id": "appraisal-law-implementation",
+      "secondary": [],
+      "reason": "시장·군수 직접시행 또는 공공 시행자 지정의 요건이다.",
+      "original_sha256": "9befad3f9be8bdb3ce09c7249583da8425ab87f993785abc3a9734e9fbf7c6e8"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/39",
+      "printed_number": 39,
+      "leaf_id": "appraisal-law-allocation",
+      "secondary": [],
+      "reason": "관리처분계획에 적어야 할 분양·가격 등 사항이다.",
+      "original_sha256": "6bda4e58767214cb8915c76947e9b03579f0d633e49f3c3b6cecbbbf1178952e"
+    },
+    {
+      "question_id": "edu/1/appraisal_law/33/40",
+      "printed_number": 40,
+      "leaf_id": "appraisal-law-renewal-plan",
+      "secondary": [],
+      "reason": "도시·주거환경정비기본계획의 법정 내용을 구별한다.",
+      "original_sha256": "0c64e500645e047917cbd7981a5a3b3e75ba8751bfe2d1eada6e1873f2ac5a7f"
+    },
+    {
+      "question_id": "edu/1/accounting/27/01",
+      "printed_number": 41,
+      "leaf_id": "accounting-framework",
+      "secondary": [],
+      "reason": "개념체계의 재무제표 요소 정의와 인식요건을 구별한다.",
+      "original_sha256": "d856c1c4e6609521d8a2fe272b30706d8ec6f9806dec9daa703a3784317e137d"
+    },
+    {
+      "question_id": "edu/1/accounting/27/02",
+      "printed_number": 42,
+      "leaf_id": "accounting-bonds",
+      "secondary": [],
+      "reason": "전환사채 60%의 전환으로 늘어나는 주식발행초과금을 계산한다.",
+      "original_sha256": "7041cc0d25e1289ae15502334718db7243e773c9ae402aeffd0f7825f35040ad"
+    },
+    {
+      "question_id": "edu/1/accounting/27/03",
+      "printed_number": 43,
+      "leaf_id": "accounting-ppe",
+      "secondary": [],
+      "reason": "일괄취득·철거한 부동산 지출을 토지와 건물 원가로 배분한다.",
+      "original_sha256": "c0fca466b0100250de482dcab397d47f8d62d32dadedc7331ec974c5b65da15c"
+    },
+    {
+      "question_id": "edu/1/accounting/27/04",
+      "printed_number": 44,
+      "leaf_id": "accounting-equity",
+      "secondary": [],
+      "reason": "자기주식 재발행과 처분차액의 자본 변동을 계산한다.",
+      "original_sha256": "a513ceb8207fe148478feacfb43dd1dab04d03f92da3a907d42b54d886097ed5"
+    },
+    {
+      "question_id": "edu/1/accounting/27/05",
+      "printed_number": 45,
+      "leaf_id": "accounting-investment-property",
+      "secondary": [],
+      "reason": "투자부동산 계정대체 시점의 측정과 평가방법이다.",
+      "original_sha256": "7a27779f2830f9bdc6a0690c710f66d30996926561ef9a58eaefa7b0fa4d9114"
+    },
+    {
+      "question_id": "edu/1/accounting/27/06",
+      "printed_number": 46,
+      "leaf_id": "accounting-benefits",
+      "secondary": [],
+      "reason": "퇴직급여 항목 중 기타포괄손익의 재측정요소를 산출한다.",
+      "original_sha256": "8c0a1eb23632d248fcdfa46e544e40d26192db71a4ad599f4cd4851fb7d21826"
+    },
+    {
+      "question_id": "edu/1/accounting/27/07",
+      "printed_number": 47,
+      "leaf_id": "accounting-intangible",
+      "secondary": [],
+      "reason": "무형자산의 인식과 후속 회계처리를 판단한다.",
+      "original_sha256": "2a06ace57fdddec08a82f0759de5eb0104dfcf9e7d30dba23215e96f8968879f"
+    },
+    {
+      "question_id": "edu/1/accounting/27/08",
+      "printed_number": 48,
+      "leaf_id": "accounting-revenue",
+      "secondary": [],
+      "reason": "누적원가로 측정한 공사진행률에 따라 기간 수익·비용을 인식한다.",
+      "original_sha256": "2a761e3906a3764e6d2b5e9ff8bf8e9db01e1403185535ee5e27b7c19937a9cf"
+    },
+    {
+      "question_id": "edu/1/accounting/27/09",
+      "printed_number": 49,
+      "leaf_id": "accounting-ppe",
+      "secondary": [],
+      "reason": "기계장치 교환 시 제공 자산의 공정가치와 장부가액에서 처분손익을 구한다.",
+      "original_sha256": "ca2be9786386a08471a68ad033f310d962242a94f3bf015990c47b956d75ebda"
+    },
+    {
+      "question_id": "edu/1/accounting/27/10",
+      "printed_number": 50,
+      "leaf_id": "accounting-share-pay",
+      "secondary": [],
+      "reason": "근무조건이 있는 주식선택권의 보상원가 인식액이다.",
+      "original_sha256": "c4581fcf9b214692b9f8c4606ed1f988c33a9fd80ac1bcc3bc401c4200abb977"
+    },
+    {
+      "question_id": "edu/1/accounting/27/11",
+      "printed_number": 51,
+      "leaf_id": "accounting-statements",
+      "secondary": [],
+      "reason": "재무제표 표시 형식과 항목 구분을 판별한다.",
+      "original_sha256": "1255c541a5ca0928c99345b0ed83782cb51120fdcb358574db9d4714cdbf6aaa"
+    },
+    {
+      "question_id": "edu/1/accounting/27/12",
+      "printed_number": 52,
+      "leaf_id": "accounting-ratios",
+      "secondary": [],
+      "reason": "채권 회수기간과 재고회전율을 역산해 매출총이익을 구한다.",
+      "original_sha256": "b2a5b6b84dbb9da6c6aef366c7d2783ef075549b4efe3769d99a8018ea827198"
+    },
+    {
+      "question_id": "edu/1/accounting/27/13",
+      "printed_number": 53,
+      "leaf_id": "accounting-bonds",
+      "secondary": [],
+      "reason": "시장수익률로 발행된 사채의 장부금액과 후속거래를 계산한다.",
+      "original_sha256": "d4bd7c60d5799629c0c4fbfd85c7cd8b11d5791465a0cda7769c1ff726d9b506"
+    },
+    {
+      "question_id": "edu/1/accounting/27/14",
+      "printed_number": 54,
+      "leaf_id": "accounting-leases",
+      "secondary": [],
+      "reason": "금융리스의 기간·반환조건을 적용해 이용자의 회계금액을 산정한다.",
+      "original_sha256": "66527df0f5904fee321f68cb7edbe7c2cb8f81159deb212141c1e69f30774e01"
+    },
+    {
+      "question_id": "edu/1/accounting/27/15",
+      "printed_number": 55,
+      "leaf_id": "accounting-errors",
+      "secondary": [],
+      "reason": "전기·당기 재고의 과소·과대계상 오류를 당기손익에서 수정한다.",
+      "original_sha256": "cc097e15baf6271d2ca3c17053dbbd38f111dd986c5b5f2210c104bcd82212cb"
+    },
+    {
+      "question_id": "edu/1/accounting/27/16",
+      "printed_number": 56,
+      "leaf_id": "accounting-ppe",
+      "secondary": [],
+      "reason": "기계 취득 관련 지출 중 취득원가에 포함할 금액을 구한다.",
+      "original_sha256": "1277653ece21bf188c0c4e2ec06a116839cee340418cb26a07ac335882329844"
+    },
+    {
+      "question_id": "edu/1/accounting/27/17",
+      "printed_number": 57,
+      "leaf_id": "accounting-revenue",
+      "secondary": [],
+      "reason": "거래별 수익인식 요건을 구별한다.",
+      "original_sha256": "de41bd3ea3365a629a197182eec15d7d3e733e6faba288d0d62567b71568ae45"
+    },
+    {
+      "question_id": "edu/1/accounting/27/18",
+      "printed_number": 58,
+      "leaf_id": "accounting-fair-value",
+      "secondary": [],
+      "reason": "시장참여자 관점 등 공정가치 측정원칙을 판별한다.",
+      "original_sha256": "6978d7515de6d9c57bb651ab10fca67bb1020249912ccfd617682bcdafacba68"
+    },
+    {
+      "question_id": "edu/1/accounting/27/19",
+      "printed_number": 59,
+      "leaf_id": "accounting-events",
+      "secondary": [],
+      "reason": "보고기간 말의 상태를 확인해 주는 후속사건인지 가린다.",
+      "original_sha256": "39589cd274e33e558099ffa47f357999dd7388dcc39428ac64da1ec77658c98f"
+    },
+    {
+      "question_id": "edu/1/accounting/27/20",
+      "printed_number": 60,
+      "leaf_id": "accounting-impairment",
+      "secondary": [],
+      "reason": "일괄취득 자산의 회수가능액과 장부액으로 손상인식을 판단한다.",
+      "original_sha256": "9ac3d35b0705383593c9186fbbc0a69dac7263481ab17f8b1f2be71783150d41"
+    },
+    {
+      "question_id": "edu/1/accounting/27/21",
+      "printed_number": 61,
+      "leaf_id": "accounting-borrowing",
+      "secondary": [],
+      "reason": "건설 중인 적격자산에 자본화할 차입원가를 계산한다.",
+      "original_sha256": "3fd8e9475a9e0b9d279543d2cd262b8cca7da9253db7f762effdebb5b0b588e5"
+    },
+    {
+      "question_id": "edu/1/accounting/27/22",
+      "printed_number": 62,
+      "leaf_id": "accounting-income-tax",
+      "secondary": [],
+      "reason": "일시적 차이의 실현가능성을 고려해 법인세 회계금액을 구한다.",
+      "original_sha256": "6a7ac5952df4ec7f269e0f79c75ffa58a983565262a8ce4abb5b4c5f2da4f6c7"
+    },
+    {
+      "question_id": "edu/1/accounting/27/23",
+      "printed_number": 63,
+      "leaf_id": "accounting-eps",
+      "secondary": [],
+      "reason": "전환 전후 가중주식수로 기본·희석주당이익을 각각 구한다.",
+      "original_sha256": "fc28af4840a53916332de6dd2fd72e74a2153449bd982fe58b7f0f955d19d06d"
+    },
+    {
+      "question_id": "edu/1/accounting/27/24",
+      "printed_number": 64,
+      "leaf_id": "accounting-framework",
+      "secondary": [],
+      "reason": "일반목적 재무보고의 정보이용자와 목적을 판별한다.",
+      "original_sha256": "92ca6333a52c16b8c81792566440aea5b3b5f89c3133c522b4f30412e8c13801"
+    },
+    {
+      "question_id": "edu/1/accounting/27/25",
+      "printed_number": 65,
+      "leaf_id": "accounting-provision",
+      "secondary": [
+        "accounting-ppe"
+      ],
+      "reason": "원상복구의무의 현재가치·이자와 자산 원가에 가산된 금액의 상각을 각각 계산한다.",
+      "original_sha256": "144ec6bc15d272855be3648dae6e8faa5a2ddafcc8105592d6a3456c80639bb2"
+    },
+    {
+      "question_id": "edu/1/accounting/27/26",
+      "printed_number": 66,
+      "leaf_id": "accounting-inventory",
+      "secondary": [],
+      "reason": "선입선출 원가와 정상감모·순실현가능가치로 재고를 평가한다.",
+      "original_sha256": "1dee8580290e04eb6947d0f7fd256545f2dc8b930aa76be30e9f0d30542e8ec6"
+    },
+    {
+      "question_id": "edu/1/accounting/27/27",
+      "printed_number": 67,
+      "leaf_id": "accounting-consolidation",
+      "secondary": [],
+      "reason": "종속기업 취득일 공정가치와 후속 이익을 반영해 비지배지분을 계산한다.",
+      "original_sha256": "49050397ca22d36bdc0d30fadcd0a62957b711a7558cb51f2cc571ab00d72307"
+    },
+    {
+      "question_id": "edu/1/accounting/27/28",
+      "printed_number": 68,
+      "leaf_id": "accounting-cash-flow",
+      "secondary": [],
+      "reason": "매출채권의 기초·기말 변동에서 고객 현금유입을 역산한다.",
+      "original_sha256": "2b3c381ab92d723f816eccbbee812d19f9f2411f62bcb80bf675d18d4c5bd57b"
+    },
+    {
+      "question_id": "edu/1/accounting/27/29",
+      "printed_number": 69,
+      "leaf_id": "accounting-provision",
+      "secondary": [],
+      "reason": "충당부채와 우발부채의 인식·공시 조건을 비교한다.",
+      "original_sha256": "b0a5eb203058966952bc3d6adbda70b154200826aacb573195002e3d58311f60"
+    },
+    {
+      "question_id": "edu/1/accounting/27/30",
+      "printed_number": 70,
+      "leaf_id": "accounting-ppe",
+      "secondary": [],
+      "reason": "일괄취득가를 배분한 기계장치에 연수합계법을 적용한다.",
+      "original_sha256": "70a65834ea8b471824a0ddf624680e6f9360e7b992ffd832aaa7946df6a56ca8"
+    },
+    {
+      "question_id": "edu/1/accounting/27/31",
+      "printed_number": 71,
+      "leaf_id": "accounting-cost-flow",
+      "secondary": [],
+      "reason": "생산·판매 자료에서 직접재료비와 직접노무비인 기본원가를 찾는다.",
+      "original_sha256": "8ab1d9d1b1e0140685d7c44e5582ba9215e1da887f7ca9952def2c0f98a71459"
+    },
+    {
+      "question_id": "edu/1/accounting/27/32",
+      "printed_number": 72,
+      "leaf_id": "accounting-cvp",
+      "secondary": [],
+      "reason": "두 조업도의 자료로 원가행태를 추정해 목표생산량의 총원가를 산출한다.",
+      "original_sha256": "74d2ddb521624554ac521484b777fc52d9a484859cb00605d9b33fdcf6cb138a"
+    },
+    {
+      "question_id": "edu/1/accounting/27/33",
+      "printed_number": 73,
+      "leaf_id": "accounting-allocation",
+      "secondary": [],
+      "reason": "고객별 활동량에 활동원가율을 적용해 간접원가를 배부한다.",
+      "original_sha256": "497f405a8b4ad4b163027e14e74a1e0afc215688713f00d722e7396c74695321"
+    },
+    {
+      "question_id": "edu/1/accounting/27/34",
+      "printed_number": 74,
+      "leaf_id": "accounting-absorption",
+      "secondary": [],
+      "reason": "전부·변동원가계산에서 고정제조원가가 재고에 남는 차이다.",
+      "original_sha256": "9a98b165e91a398434cbf3f46db9f3a12c31c5f8e3393346ec0d04c4f70ecdb6"
+    },
+    {
+      "question_id": "edu/1/accounting/27/35",
+      "printed_number": 75,
+      "leaf_id": "accounting-cvp",
+      "secondary": [],
+      "reason": "일정한 매출배합에서 손익분기점 품목별 수량을 계산한다.",
+      "original_sha256": "f78fd32fbba7ee66a20f7e4ebc8285ccc7fe72bea21024c9c96a717338ca5603"
+    },
+    {
+      "question_id": "edu/1/accounting/27/36",
+      "printed_number": 76,
+      "leaf_id": "accounting-performance",
+      "secondary": [],
+      "reason": "사업부 성과를 ROI와 잔여이익으로 비교한다.",
+      "original_sha256": "966322572ead1aebf60d0e889e411759645b3a47ef2cb7557d1f144f99758402"
+    },
+    {
+      "question_id": "edu/1/accounting/27/37",
+      "printed_number": 77,
+      "leaf_id": "accounting-joint",
+      "secondary": [],
+      "reason": "순실현가치에 의한 결합원가 배분과 부산물 평가를 적용한다.",
+      "original_sha256": "dd9a6f13e7707756895a5b1ab04db99a62656e27bebf62b212d2c4c305596c9c"
+    },
+    {
+      "question_id": "edu/1/accounting/27/38",
+      "printed_number": 78,
+      "leaf_id": "accounting-standard",
+      "secondary": [],
+      "reason": "기준 조업도와 실제 생산으로 고정제조간접원가 조업도차이를 구한다.",
+      "original_sha256": "4f149f6d03195eeafc040a015060dd45ad859b0b315470be4a4881be4ec410d6"
+    },
+    {
+      "question_id": "edu/1/accounting/27/39",
+      "printed_number": 79,
+      "leaf_id": "accounting-cvp",
+      "secondary": [],
+      "reason": "실제 매출과 손익분기 매출 차이로 안전한계율을 계산한다.",
+      "original_sha256": "4c9d0c8aa8142ce87c06ce108bbf24dfe4981d7e6cc1a45abe77f8a4094558f5"
+    },
+    {
+      "question_id": "edu/1/accounting/27/40",
+      "printed_number": 80,
+      "leaf_id": "accounting-relevant",
+      "secondary": [],
+      "reason": "유휴능력 아래 추가 주문의 증분수익과 관련원가를 비교한다.",
+      "original_sha256": "b72cf56aa77d3cc31c572cedcf21ad2144203df08bf54b0a7f3fd283499fc5cc"
+    },
+    {
+      "question_id": "edu/1/accounting/33/01",
+      "printed_number": 41,
+      "leaf_id": "accounting-cycle",
+      "secondary": [],
+      "reason": "은행계정 조정항목 중 회사 장부에 분개할 항목을 찾는다.",
+      "original_sha256": "88877a282ee9bff0ec36a6fa7e0cc50675f28b9657590b6254437c3260714d47"
+    },
+    {
+      "question_id": "edu/1/accounting/33/02",
+      "printed_number": 42,
+      "leaf_id": "accounting-framework",
+      "secondary": [],
+      "reason": "자본유지 개념에 따라 출자 이후 발생한 이익을 측정한다.",
+      "original_sha256": "d7d0be973a6a91fd0919e77f740fd97770fbda14218e1ba8f4e9492a8406acf7"
+    },
+    {
+      "question_id": "edu/1/accounting/33/03",
+      "printed_number": 43,
+      "leaf_id": "accounting-ratios",
+      "secondary": [],
+      "reason": "거래별 유동비율과 당좌비율 변화 방향을 판단한다.",
+      "original_sha256": "a4b7a9ee7be7df6787888ed429d56c707239b9558d95be16706a72ac6cda936c"
+    },
+    {
+      "question_id": "edu/1/accounting/33/04",
+      "printed_number": 44,
+      "leaf_id": "accounting-investment-property",
+      "secondary": [],
+      "reason": "임대건물의 후속평가에서 원가모형과 공정가치모형을 비교한다.",
+      "original_sha256": "bfb4fdb29d8d7708b65be9a8a075002d799390a269c8e7d324e882279b18d6bd"
+    },
+    {
+      "question_id": "edu/1/accounting/33/05",
+      "printed_number": 45,
+      "leaf_id": "accounting-framework",
+      "secondary": [],
+      "reason": "개념체계의 재무제표 요소별 측정기준을 구별한다.",
+      "original_sha256": "2d0949d57ad121aa4f18db8df0869ecf00548af7cee4ebd110a8f22550e74939"
+    },
+    {
+      "question_id": "edu/1/accounting/33/06",
+      "printed_number": 46,
+      "leaf_id": "accounting-inventory",
+      "secondary": [],
+      "reason": "품목별 취득원가와 순실현가능가치를 비교해 재고금액을 결정한다.",
+      "original_sha256": "0e4d2b3d799e51ad1bd29883e8185df9ded952eb2fd6dc2e76201d234a603fbd"
+    },
+    {
+      "question_id": "edu/1/accounting/33/07",
+      "printed_number": 47,
+      "leaf_id": "accounting-framework",
+      "secondary": [],
+      "reason": "자산·부채 등 재무제표 요소의 정의를 구별한다.",
+      "original_sha256": "b7e18a89b2c291494294d794c1ada2ca0005f0872bb8204f94af5daf18b82bb0"
+    },
+    {
+      "question_id": "edu/1/accounting/33/08",
+      "printed_number": 48,
+      "leaf_id": "accounting-inventory",
+      "secondary": [],
+      "reason": "평균법 소매재고법으로 기말재고와 매출원가를 구한다.",
+      "original_sha256": "8e67ce95dfcef9a6020f69cde0bbd1fa3d7ceda9a1da9ca8e476dd01ebc7d72a"
+    },
+    {
+      "question_id": "edu/1/accounting/33/09",
+      "printed_number": 49,
+      "leaf_id": "accounting-inventory",
+      "secondary": [],
+      "reason": "재고의 취득·평가·비용 인식 기준을 구분한다.",
+      "original_sha256": "ed93fac7b879af0c1e532c831aa2ae3c7573d6bc5f20ab9773caa5887b67cf1e"
+    },
+    {
+      "question_id": "edu/1/accounting/33/10",
+      "printed_number": 50,
+      "leaf_id": "accounting-inventory",
+      "secondary": [],
+      "reason": "선입선출 단위원가로 기말재고 감모와 평가를 반영한다.",
+      "original_sha256": "fb39291526ae796967ebabf78da05a56a98ac6960f980bea4d5e46247ce2259f"
+    },
+    {
+      "question_id": "edu/1/accounting/33/11",
+      "printed_number": 51,
+      "leaf_id": "accounting-cash-flow",
+      "secondary": [],
+      "reason": "재무상태표와 손익자료를 고객 현금유입·영업비용 현금유출로 환산한다.",
+      "original_sha256": "c388f325ec70530ae1a4d49d84371972f4a8eba8a756d141bd6b861633dd3094"
+    },
+    {
+      "question_id": "edu/1/accounting/33/12",
+      "printed_number": 52,
+      "leaf_id": "accounting-bonds",
+      "secondary": [],
+      "reason": "전환이 없을 때 상환할증금을 포함해 발행자가 3년 동안 인식할 총이자비용을 구한다.",
+      "original_sha256": "68152097166ed365fa0d659acdbcb49dda8b7f62ea155a74f269757e7957faa5"
+    },
+    {
+      "question_id": "edu/1/accounting/33/13",
+      "printed_number": 53,
+      "leaf_id": "accounting-leases",
+      "secondary": [],
+      "reason": "리스기간과 리스료를 반영한 이용자 회계금액을 계산한다.",
+      "original_sha256": "66e426c0f5e1cc967caa9b8861729db87b0089b18312dc1762677eb3eb39b92c"
+    },
+    {
+      "question_id": "edu/1/accounting/33/14",
+      "printed_number": 54,
+      "leaf_id": "accounting-provision",
+      "secondary": [],
+      "reason": "충당부채와 우발자산·우발부채의 인식 및 공시 기준이다.",
+      "original_sha256": "15466a10f8459115eb0457826f4064b344eecfe466d211b82da026cb873e455c"
+    },
+    {
+      "question_id": "edu/1/accounting/33/15",
+      "printed_number": 55,
+      "leaf_id": "accounting-revenue",
+      "secondary": [],
+      "reason": "재매입 약정이 있는 판매의 통제이전과 수익인식을 판단한다.",
+      "original_sha256": "3fa51c3fcca6e595883350901f8c0871cb71872335d6009dc550ef34191bf001"
+    },
+    {
+      "question_id": "edu/1/accounting/33/16",
+      "printed_number": 56,
+      "leaf_id": "accounting-statements",
+      "secondary": [],
+      "reason": "기초·기말 순자산에서 자본거래와 기타포괄손익을 제외해 당기순이익을 구한다.",
+      "original_sha256": "18a194347a52585a77625cc05662d5d6d060c18c0b8c2df4ee4db95661f31f6a"
+    },
+    {
+      "question_id": "edu/1/accounting/33/17",
+      "printed_number": 57,
+      "leaf_id": "accounting-financial-instruments",
+      "secondary": [],
+      "reason": "금융상품의 분류와 측정기준을 구별한다.",
+      "original_sha256": "1cae786146345dde3f2b73160b76aa358d5f1582253b18951e8c2f22b35914d6"
+    },
+    {
+      "question_id": "edu/1/accounting/33/18",
+      "printed_number": 58,
+      "leaf_id": "accounting-revenue",
+      "secondary": [],
+      "reason": "고객과의 계약에 따른 수익의 인식요건을 판단한다.",
+      "original_sha256": "b60f490886b79d6812025bbf47607e18d6fcfd1317d381c828a7d96924edc3bd"
+    },
+    {
+      "question_id": "edu/1/accounting/33/19",
+      "printed_number": 59,
+      "leaf_id": "accounting-income-tax",
+      "secondary": [],
+      "reason": "미수이자 누락으로 달라지는 과세·일시적 차이와 법인세 효과를 판별한다.",
+      "original_sha256": "172d32b182e1b72cb8490fe6f8d5d53e5d7083cfc304c5e966bc60bce33a49d2"
+    },
+    {
+      "question_id": "edu/1/accounting/33/20",
+      "printed_number": 60,
+      "leaf_id": "accounting-financial-instruments",
+      "secondary": [],
+      "reason": "투자자가 보유한 당기손익 공정가치 채무상품의 후속측정이다.",
+      "original_sha256": "6f3c6f5e7dfba32269380f60366490104a1b40f73c3ea2997e7e97163475e069"
+    },
+    {
+      "question_id": "edu/1/accounting/33/21",
+      "printed_number": 61,
+      "leaf_id": "accounting-borrowing",
+      "secondary": [],
+      "reason": "일반차입금으로 조성한 건물의 연도별 자본화 이자를 계산한다.",
+      "original_sha256": "f776bd9df12f3df472e2f13ea3d9cea915367bb8152eb9e50e1375bffd5eafe4"
+    },
+    {
+      "question_id": "edu/1/accounting/33/22",
+      "printed_number": 62,
+      "leaf_id": "accounting-eps",
+      "secondary": [],
+      "reason": "할인 유상증자 효과를 반영해 주당이익의 가중평균주식수를 구한다.",
+      "original_sha256": "d6ceff5d9c46dc5e2a869872b811b83a97e3d546dfed9d863402b6a175f44afc"
+    },
+    {
+      "question_id": "edu/1/accounting/33/23",
+      "printed_number": 63,
+      "leaf_id": "accounting-share-pay",
+      "secondary": [],
+      "reason": "용역조건부 주식선택권 보상의 기간별 인식액을 계산한다.",
+      "original_sha256": "62b7eee337fa61e2b810e10aeee798aa10192c58a355ac058eca239ace1a0785"
+    },
+    {
+      "question_id": "edu/1/accounting/33/24",
+      "printed_number": 64,
+      "leaf_id": "accounting-benefits",
+      "secondary": [],
+      "reason": "퇴직급여제도별 회계처리와 측정 기준을 구분한다.",
+      "original_sha256": "09b067c976dc6836286ce32b2c2e5b39df6afb0108fb28d5090892daee334eec"
+    },
+    {
+      "question_id": "edu/1/accounting/33/25",
+      "printed_number": 65,
+      "leaf_id": "accounting-ppe",
+      "secondary": [],
+      "reason": "재평가모형 건물의 감가 및 재평가잉여금 변동을 계산한다.",
+      "original_sha256": "f1420ec4c84e1ef1e3e92ea95a2991f3f8ee8fef26c1b6fa54fb1ccea8368bf2"
+    },
+    {
+      "question_id": "edu/1/accounting/33/26",
+      "printed_number": 66,
+      "leaf_id": "accounting-intangible",
+      "secondary": [],
+      "reason": "무형자산의 인식·측정과 상각 원칙을 판별한다.",
+      "original_sha256": "f97feed812ef21b13b3e8db8cf7df1e2d97faadbf9a21cf0e5d5bff0aed3e81b"
+    },
+    {
+      "question_id": "edu/1/accounting/33/27",
+      "printed_number": 67,
+      "leaf_id": "accounting-fx",
+      "secondary": [],
+      "reason": "외화표시 토지의 취득·처분 금액을 적절한 환율로 환산한다.",
+      "original_sha256": "7bfddda5b217c4a35ec653baae4cd8f52f7312887b1b10025c35a02b80ebd659"
+    },
+    {
+      "question_id": "edu/1/accounting/33/28",
+      "printed_number": 68,
+      "leaf_id": "accounting-impairment",
+      "secondary": [],
+      "reason": "재평가된 기계의 회수가능액에 따라 손상·환입 효과를 정한다.",
+      "original_sha256": "5c1dcf9f6f8c62346b4f447c1659808f7aa2f79907aa242609b173f70831be7f"
+    },
+    {
+      "question_id": "edu/1/accounting/33/29",
+      "printed_number": 69,
+      "leaf_id": "accounting-benefits",
+      "secondary": [],
+      "reason": "확정급여채무 재측정요소 중 기타포괄손익 인식액이다.",
+      "original_sha256": "ee2e8b550866f6a7cd575c30e942554343d971b3d6ca60d96e51aed55ab96173"
+    },
+    {
+      "question_id": "edu/1/accounting/33/30",
+      "printed_number": 70,
+      "leaf_id": "accounting-disposal",
+      "secondary": [],
+      "reason": "매각예정 분류 자산·처분자산집단의 후속처리를 판단한다.",
+      "original_sha256": "99ad24184424de88b6b812bc953652f6c69427ffdc401eaeb3d6abfea6a368dc"
+    },
+    {
+      "question_id": "edu/1/accounting/33/31",
+      "printed_number": 71,
+      "leaf_id": "accounting-joint",
+      "secondary": [],
+      "reason": "추가가공비를 제외한 순실현가치로 결합원가를 배분한다.",
+      "original_sha256": "b2e62b790a808cb108469acaea8955c2ca21c340a6766807d8af922b59457c6d"
+    },
+    {
+      "question_id": "edu/1/accounting/33/32",
+      "printed_number": 72,
+      "leaf_id": "accounting-cost-flow",
+      "secondary": [],
+      "reason": "원가의 분류와 개념별 차이를 구별한다.",
+      "original_sha256": "cb9c88db4ab14d8017c04070f393d5147bef45c018f0469c530f38d77ddc0be9"
+    },
+    {
+      "question_id": "edu/1/accounting/33/33",
+      "printed_number": 73,
+      "leaf_id": "accounting-cvp",
+      "secondary": [],
+      "reason": "추가 광고비와 증분매출의 공헌이익을 비교해 영업이익 변동을 구한다.",
+      "original_sha256": "5473cbd0869a7e071b8cd3d48ad590075656a339793efe795c812052d40287af"
+    },
+    {
+      "question_id": "edu/1/accounting/33/34",
+      "printed_number": 74,
+      "leaf_id": "accounting-allocation",
+      "secondary": [],
+      "reason": "보조부문 원가를 제조부문에 배부하는 절차다.",
+      "original_sha256": "dd3db882f7168a504394aa1353d92926638fedc96f95e12fec2fffd5b2b1525a"
+    },
+    {
+      "question_id": "edu/1/accounting/33/35",
+      "printed_number": 75,
+      "leaf_id": "accounting-cvp",
+      "secondary": [],
+      "reason": "비현금비용과 세율을 반영한 세후 현금흐름 분기점이다.",
+      "original_sha256": "7bab22a7a5d281ad18da6cad361ab0abb559911be3a4a5ba24855c857c18744f"
+    },
+    {
+      "question_id": "edu/1/accounting/33/36",
+      "printed_number": 76,
+      "leaf_id": "accounting-allocation",
+      "secondary": [],
+      "reason": "제품별 활동원가동인 사용량으로 제조간접원가를 배부한다.",
+      "original_sha256": "22334e56d7925c6d8a8ed2b25372b1a542860758346bec705907b392978094c6"
+    },
+    {
+      "question_id": "edu/1/accounting/33/37",
+      "printed_number": 77,
+      "leaf_id": "accounting-budget",
+      "secondary": [],
+      "reason": "예상 판매·생산과 재고정책에서 원재료 구매예산을 작성한다.",
+      "original_sha256": "407e2bae94ae3d9086c70c3421776b8b4a6e48529d2fa22d0080ebb294e65349"
+    },
+    {
+      "question_id": "edu/1/accounting/33/38",
+      "printed_number": 78,
+      "leaf_id": "accounting-absorption",
+      "secondary": [],
+      "reason": "공헌이익계산서와 전부원가 자료로 재고의 고정원가를 복원한다.",
+      "original_sha256": "a632786c01eb4e19150e6e4610475112e759dd84e338fb8c48dedd466d43f3bd"
+    },
+    {
+      "question_id": "edu/1/accounting/33/39",
+      "printed_number": 79,
+      "leaf_id": "accounting-process",
+      "secondary": [],
+      "reason": "기초재공품 완성도와 당기투입원가로 완성품환산량을 계산한다.",
+      "original_sha256": "dd58c8bdffb92c102824ca8ead476e9fa1a9c24127fbd705c7c0a1254c1811f5"
+    },
+    {
+      "question_id": "edu/1/accounting/33/40",
+      "printed_number": 80,
+      "leaf_id": "accounting-standard",
+      "secondary": [],
+      "reason": "노무원가 표준과 차이정보로 실제 총노무원가를 역산한다.",
+      "original_sha256": "bf1560b7b45141d982faa0c612e307739a88d7e52297e076ed5698f2c155cbcf"
+    },
+    {
+      "question_id": "edu/2/appraisal_practice/30/01",
+      "printed_number": 1,
+      "leaf_id": "appraisal-practice-enterprise",
+      "secondary": [
+        "appraisal-practice-rights"
+      ],
+      "reason": "기업가치 25점과 영업권 5점이 대표이고, 특허권 수명·가치 산정 10점은 별도다.",
+      "original_sha256": "b835859ea5e65cf195e738afd92bf43e61758e1ff4aa165d78bdefceb01f0f79"
+    },
+    {
+      "question_id": "edu/2/appraisal_practice/30/02",
+      "printed_number": 2,
+      "leaf_id": "appraisal-practice-comp-land",
+      "secondary": [],
+      "reason": "의뢰 목적은 공익사업 대상 토지의 보상액 결정이다.",
+      "original_sha256": "bbb8ba694673df610abd9253163e67a5581972ea7bcb80458e02032c918e7a51"
+    },
+    {
+      "question_id": "edu/2/appraisal_practice/30/03",
+      "printed_number": 3,
+      "leaf_id": "appraisal-practice-feasibility",
+      "secondary": [],
+      "reason": "개발계획 실행을 가정한 사업의 타당성을 분석하는 단일 요구다.",
+      "original_sha256": "c7dc4990a0abe34055e7cafe7749bb03ee09d4459fe188badf82b6b128679a7b"
+    },
+    {
+      "question_id": "edu/2/appraisal_practice/30/04",
+      "printed_number": 4,
+      "leaf_id": "appraisal-practice-comparison",
+      "secondary": [
+        "appraisal-practice-income"
+      ],
+      "reason": "두 물음 각 5점으로 공통 방법이 없어 첫 사정보정률을 대표, 둘째 환원율 차이를 보조로 둔다.",
+      "original_sha256": "fd861c1219f444dc9fe97085dd9807d4c28d706b8073587ff10d24c338bc558f"
+    },
+    {
+      "question_id": "edu/2/appraisal_practice/35/01",
+      "printed_number": 1,
+      "leaf_id": "appraisal-practice-land-standard",
+      "secondary": [
+        "appraisal-practice-comp-land",
+        "appraisal-practice-comp-objects"
+      ],
+      "reason": "비교표준지 기준일·지가변동률 20점이 대표이며 토지·지장물 보상액 산정은 각각 10점이다.",
+      "original_sha256": "8c784331f002e47a32f4009203c4962351d2a86d1c07faab8da4484e6f008b5c"
+    },
+    {
+      "question_id": "edu/2/appraisal_practice/35/02",
+      "printed_number": 2,
+      "leaf_id": "appraisal-practice-income",
+      "secondary": [
+        "appraisal-practice-reconcile"
+      ],
+      "reason": "환원율 오류 진단과 적정률·수익가액 적용이 20점, 시산가액 조정이 10점으로 일반 평가검토가 아니다.",
+      "original_sha256": "02e0f0db904d114684e8839643bd72276d6ba8c78bc22fd84e03a39c5875283a"
+    },
+    {
+      "question_id": "edu/2/appraisal_practice/35/03",
+      "printed_number": 3,
+      "leaf_id": "appraisal-practice-renewal",
+      "secondary": [],
+      "reason": "환지청산금 정산 여부별 사정면적·가격 산정이 두 물음의 공통 요구다.",
+      "original_sha256": "b4d6aef03bb19ea05b49ee3f1d855f217e10edf2bb73f6c7499df4a6e817f118"
+    },
+    {
+      "question_id": "edu/2/appraisal_practice/35/04",
+      "printed_number": 4,
+      "leaf_id": "appraisal-practice-enterprise",
+      "secondary": [],
+      "reason": "두 물음 모두 영업권의 초과수익과 정상수익 산정에 관한 것이다.",
+      "original_sha256": "787f0f7126f2a9917973c92b1b124cdff095aa4e30a89f6c9e90b7b2a9b83682"
+    },
+    {
+      "question_id": "edu/2/appraisal_theory/30/01",
+      "printed_number": 1,
+      "leaf_id": "appraisal-theory-other-methods",
+      "secondary": [
+        "appraisal-theory-highest"
+      ],
+      "reason": "개발비용 공제 방식의 현재가치 산정이 20점이고 후분양 시 최유효이용 관점도 별도로 요구한다.",
+      "original_sha256": "d7ed06583a457f794f6b9c4406ac417903fc26575724861ad0e1a36fc8b6a634"
+    },
+    {
+      "question_id": "edu/2/appraisal_theory/30/02",
+      "printed_number": 2,
+      "leaf_id": "appraisal-theory-types",
+      "secondary": [],
+      "reason": "시장가치의 최빈가격 정의 및 최고가격과의 비교에 20점이 배정됐다.",
+      "original_sha256": "4b7e5b35ef72789cef956ec7253dde215bb2b8384a7d958ebe578226110aabdc"
+    },
+    {
+      "question_id": "edu/2/appraisal_theory/30/03",
+      "printed_number": 3,
+      "leaf_id": "appraisal-theory-types",
+      "secondary": [],
+      "reason": "시장가치 원칙의 예외로 인정할 수 있는 가치유형을 설명한다.",
+      "original_sha256": "2e47f8911bd15ed86ef2fa02428a5a56d1f27036a8592910085520291b42ee93"
+    },
+    {
+      "question_id": "edu/2/appraisal_theory/30/04",
+      "printed_number": 4,
+      "leaf_id": "appraisal-theory-disclosure",
+      "secondary": [],
+      "reason": "공시가격 조사·평가와 조사·산정의 절차·성격을 비교한다.",
+      "original_sha256": "6231b6d1723d719b0f536277e7a811bb312abbe84b93ec7a4097cb96b8818c47"
+    },
+    {
+      "question_id": "edu/2/appraisal_theory/35/01",
+      "printed_number": 1,
+      "leaf_id": "appraisal-theory-cost",
+      "secondary": [],
+      "reason": "재조달원가 15점과 감가수정·감가요인 25점 모두 원가방식의 논리다.",
+      "original_sha256": "7a61e928de3ea88c1f8f7ee2637447d3605a6dbe0353b0fab832c2898447d78e"
+    },
+    {
+      "question_id": "edu/2/appraisal_theory/35/02",
+      "printed_number": 2,
+      "leaf_id": "appraisal-theory-asset",
+      "secondary": [],
+      "reason": "개별·일괄평가 결정과 방법 선택은 모두 복합물건의 평가단위가 공통 요구다.",
+      "original_sha256": "d0dc85e5f1cbf99a80a3416ec6f91407a422ec086fbd5700cda0a7fbb34d8f81"
+    },
+    {
+      "question_id": "edu/2/appraisal_theory/35/03",
+      "printed_number": 3,
+      "leaf_id": "appraisal-theory-advisory",
+      "secondary": [],
+      "reason": "탁상자문의 개념·방식과 정식평가의 차이를 설명한다.",
+      "original_sha256": "3c05ec0d100683ea3c29fad6fb30f3a24eb2a930ca84f365f708f07cfca1c67e"
+    },
+    {
+      "question_id": "edu/2/appraisal_theory/35/04",
+      "printed_number": 4,
+      "leaf_id": "appraisal-theory-formation",
+      "secondary": [],
+      "reason": "ESG 요인과 친환경 인증이 건물 가치형성에 반영되는 경로를 설명한다.",
+      "original_sha256": "13943cf202542b3de2424f7ac056f682e029082fd373a49a677ff4f07ac63386"
+    },
+    {
+      "question_id": "edu/2/compensation_law/30/01",
+      "printed_number": 1,
+      "leaf_id": "compensation-law-remedies",
+      "secondary": [
+        "compensation-law-individual",
+        "compensation-law-acts"
+      ],
+      "reason": "정정지가 불복(물음1 15점)과 처분 하자치유(물음3 15점) 동점에서 공시지가 불복이 공통 맥락·선행 물음이며 정정요건 10점도 별도다.",
+      "original_sha256": "66f8fbb769756fa32039a903c1e4f6d8e67a7c3aa89e07ab0d5b2a360d24ed0c"
+    },
+    {
+      "question_id": "edu/2/compensation_law/30/02",
+      "printed_number": 2,
+      "leaf_id": "compensation-law-appeal",
+      "secondary": [
+        "compensation-law-remnant"
+      ],
+      "reason": "잔여시설 가격하락의 보상청구 소송이 20점으로 대체시설비 보상요건 10점보다 크다.",
+      "original_sha256": "a1f3fe4a08add37486be136f330b7ec105aa4335767a2f9650569825a6b40187"
+    },
+    {
+      "question_id": "edu/2/compensation_law/30/03",
+      "printed_number": 3,
+      "leaf_id": "compensation-law-indirect",
+      "secondary": [],
+      "reason": "사업구역 밖 위탁판매장의 어업매출 감소를 간접손실로 보상할 수 있는지 묻는다.",
+      "original_sha256": "33f30cb315a17727749668f5cad782791dc37e9553084eb748a9ac4404b66536"
+    },
+    {
+      "question_id": "edu/2/compensation_law/30/04",
+      "printed_number": 4,
+      "leaf_id": "compensation-law-entry",
+      "secondary": [],
+      "reason": "재결 전 협의의 전치 여부와 협의성립 확인의 법적 효과다.",
+      "original_sha256": "7744a6ed6817525c2e2844f2b124bfbc19d407890305da2aa11799b233c099e2"
+    },
+    {
+      "question_id": "edu/2/compensation_law/35/01",
+      "printed_number": 1,
+      "leaf_id": "compensation-law-repurchase",
+      "secondary": [
+        "compensation-law-acts"
+      ],
+      "reason": "환매권·대금 증액 및 이행관계 25점이 대표이고 재결 하자와 불가쟁력 15점은 독립이다.",
+      "original_sha256": "c14a8f1f0a87f0481c55420c6bcc4dd2e529f91756f9b678cde79a6ae54ba63c"
+    },
+    {
+      "question_id": "edu/2/compensation_law/35/02",
+      "printed_number": 2,
+      "leaf_id": "compensation-law-remedies",
+      "secondary": [
+        "compensation-law-individual"
+      ],
+      "reason": "정정거부 불복과 정정·과세처분 효력이 각 15점으로 공통 불복쟁점을 대표, 정정의 실체요건을 보조로 둔다.",
+      "original_sha256": "273056a1598149515a20152321e05999050cd1df28bdcedeec230d98f8f9c81e"
+    },
+    {
+      "question_id": "edu/2/compensation_law/35/03",
+      "printed_number": 3,
+      "leaf_id": "compensation-law-sanctions",
+      "secondary": [
+        "compensation-law-duty"
+      ],
+      "reason": "각 10점인 징계 감경판결과 법인 성실의무에서 공통 제재 불복 및 첫 물음을 대표로 둔다.",
+      "original_sha256": "c4699fd5bf4f78e480968fee6b9cc9ef5ffd375a0944efafeed06406e3811568"
+    },
+    {
+      "question_id": "edu/2/compensation_law/35/04",
+      "printed_number": 4,
+      "leaf_id": "compensation-law-duty",
+      "secondary": [
+        "compensation-law-sanctions"
+      ],
+      "reason": "손해배상 보장조치 의무의 내용이 선행·공통 전제이고, 미이행 제재도 별도 요구한다.",
+      "original_sha256": "7af420e375bea64ae0535a874f8d29498744ea2117bfbc00f7d022cfee1ea447"
+    }
+  ],
+  "taxonomy_sha256": "ed8cb5186d89b00d98862598802b1779a3f64e2e8d412a9da7f730d4df94bfce"
+}

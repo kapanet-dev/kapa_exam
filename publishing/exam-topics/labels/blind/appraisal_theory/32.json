@@ -1,0 +1,51 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "32",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "appraisal_theory/32/01",
+      "printed": 1,
+      "primary": "appraisal-theory-market-finance",
+      "secondary": [
+        "appraisal-theory-market-analysis",
+        "appraisal-theory-market-regulation",
+        "appraisal-theory-cycles"
+      ],
+      "confidence": "medium",
+      "reason": "공간·자산시장 연결과 담보금리 충격을 공통으로 보되 혼합 20점을 나누지 않고 양도세·경기별 평가도 구분한다."
+    },
+    {
+      "id": "appraisal_theory/32/02",
+      "printed": 2,
+      "primary": "appraisal-theory-ethics",
+      "secondary": [
+        "appraisal-theory-terms"
+      ],
+      "confidence": "high",
+      "reason": "기본윤리와 업무윤리(20점)가 평가의 절차(10점)에 앞선다."
+    },
+    {
+      "id": "appraisal_theory/32/03",
+      "printed": 3,
+      "primary": "appraisal-theory-asset",
+      "secondary": [
+        "appraisal-theory-individual"
+      ],
+      "confidence": "medium",
+      "reason": "광평수 토지의 단독이용 평가가 중심이고 면적 자체의 증·감가 영향은 따로 설명한다."
+    },
+    {
+      "id": "appraisal_theory/32/04",
+      "printed": 4,
+      "primary": "appraisal-theory-report",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "감정평가심사와 감정평가검토의 대상·기능 차이를 묻는다."
+    }
+  ],
+  "gaps": []
+}

@@ -1,0 +1,63 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "civil_law/35/08",
+      "decision": "blind",
+      "primary": "civil-law-prescription",
+      "secondary_accepted": [
+        "civil-law-delivery",
+        "civil-law-objects"
+      ],
+      "reason": "②는 분할 없는 분필등기에 의한 시효취득, ①·⑤는 물건의 독립성, ④는 경매매수인의 동산 선의취득을 묻는다."
+    },
+    {
+      "id": "civil_law/35/10",
+      "decision": "blind",
+      "primary": "civil-law-mistake",
+      "secondary_accepted": [
+        "civil-law-declaration",
+        "civil-law-notice"
+      ],
+      "reason": "⑤의 착오 이용 외에 ②·③은 허위표시의 성립·효과, ①은 통지 발송 후 표의자 사망의 효과를 묻는다."
+    },
+    {
+      "id": "civil_law/35/15",
+      "decision": "blind",
+      "primary": "civil-law-invalid",
+      "secondary_accepted": [
+        "civil-law-mistake"
+      ],
+      "reason": "②는 허가 협력의무 위반만으로 해제할 수 있는지, ⑤는 사기를 이유로 허가 신청 전 취소할 수 있는지 묻는다."
+    },
+    {
+      "id": "civil_law/35/16",
+      "decision": "proposed",
+      "primary": "civil-law-invalid",
+      "secondary_accepted": [],
+      "reason": "①은 착오의 요건이 아니라 매도인의 선행 해제가 매수인의 취소권 행사를 차단하는지 묻는다."
+    },
+    {
+      "id": "civil_law/35/21",
+      "decision": "blind",
+      "primary": "civil-law-real-right",
+      "secondary_accepted": [
+        "civil-law-prescription",
+        "civil-law-registration"
+      ],
+      "reason": "④의 부속건물 독립 매각과 별도로 ①·③은 토지 일부의 보존등기와 점유취득시효 허용 여부를 대비한다."
+    },
+    {
+      "id": "civil_law/35/29",
+      "decision": "blind",
+      "primary": "civil-law-lien",
+      "secondary_accepted": [
+        "civil-law-extinction"
+      ],
+      "reason": "②는 유치권 포기 후 점유 반환을 요하는지, ①·③·⑤는 동일인 귀속에 따른 혼동의 예외를 묻는다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

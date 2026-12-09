@@ -1,0 +1,48 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "36",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "appraisal_practice/36/01",
+      "printed": 1,
+      "primary": "appraisal-practice-buildings",
+      "secondary": [
+        "appraisal-practice-income",
+        "appraisal-practice-investment"
+      ],
+      "confidence": "high",
+      "reason": "공사중단 물건의 현상·완성 상태별 적정 매수가액이 20점이며 완성 수익가격과 시장변화에 따른 투자지표는 각각 10점이다."
+    },
+    {
+      "id": "appraisal_practice/36/02",
+      "printed": 2,
+      "primary": "appraisal-practice-enterprise",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "법인전환에 따른 영업현금흐름과 영업투하자본을 이용해 영업관련 기업가치 및 영업권을 산정한다."
+    },
+    {
+      "id": "appraisal_practice/36/03",
+      "printed": 3,
+      "primary": "appraisal-practice-damage",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "환매권 상실 손해를 입증하기 위해 상실 당시의 대상가액과 당해 사업 영향이 없는 유사지가 변동률을 산정한다."
+    },
+    {
+      "id": "appraisal_practice/36/04",
+      "printed": 4,
+      "primary": "appraisal-practice-land",
+      "secondary": [
+        "appraisal-practice-encumbrance-analysis"
+      ],
+      "confidence": "high",
+      "reason": "각 5점 중 의뢰 중심은 분묘기지권으로 제한된 토지의 평가이며 권리 성립요건은 별도로 묻는다."
+    }
+  ],
+  "gaps": []
+}

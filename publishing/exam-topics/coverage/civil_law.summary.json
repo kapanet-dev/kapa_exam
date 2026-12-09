@@ -1,0 +1,182 @@
+{
+  "taxonomy_sha256": "8c232e94996ae002998567e9cd2f87203d62499fb18622bafd61e15915a17b03",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "civil_law",
+  "rounds": [
+    {
+      "round": 19,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 20,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 21,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 22,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 1
+    },
+    {
+      "round": 23,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 24,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 25,
+      "questions": 40,
+      "assigned": 39,
+      "gaps": 1,
+      "conflicts": 1
+    },
+    {
+      "round": 26,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 27,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 1
+    },
+    {
+      "round": 28,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 29,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 30,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 31,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 32,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 33,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 34,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 35,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 36,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 37,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    }
+  ],
+  "questions": 760,
+  "assigned": 759,
+  "gaps": 1,
+  "conflicts": 3,
+  "gap_list": [
+    {
+      "id": "civil_law/25/09",
+      "printed": 9,
+      "tested_point": "부동산등기 공동신청 원칙과 판결·표시변경·신탁·포괄승계의 단독신청 예외",
+      "why_no_leaf": "civil-law-registration은 등기와 실체적 물권변동을 다루며 등기신청 방식 자체를 묻는 문항과 맞지 않고 관계법규 말단은 타 과목이다.",
+      "proposal": {
+        "parent": "civil-law-property",
+        "label": "부동산등기 신청절차",
+        "scope_note": "민법 기출에서 실체적 물권변동과 독립하여 등기권리자·의무자와 공동·단독 신청을 직접 묻는 경우만 포함.",
+        "aliases": [
+          "등기 공동신청",
+          "등기 단독신청"
+        ]
+      }
+    }
+  ],
+  "conflict_list": [
+    {
+      "id": "civil_law/22/33",
+      "rule": "DESIGN §3 판별점 우선",
+      "issue": "저장된 정답 하나만 따르면 다른 보존등기 추정력 명제의 판정 문제를 가릴 수 있는 원출제 오류 지정 문항이다. 다만 모든 해당 보기가 등기 추정력에 속해 대표에는 영향이 없다.",
+      "proposal": "원문 판본과 원출제 오류 대장을 분리해 확인하고, 정답의 유일성에 기대지 말고 공통 판별점인 registration으로 유지."
+    },
+    {
+      "id": "civil_law/25/09",
+      "rule": "DESIGN §1 민법 과목 범위 및 1차 관계법규와의 분업",
+      "issue": "실제 민법 시험은 등기신청 절차를 독립 출제했으나 절차 말단은 다른 과목에만 있다.",
+      "proposal": "실체법 등기와 구분되는 역사적 실제출제 예외를 범위 주석과 함께 심사한다."
+    },
+    {
+      "id": "civil_law/27/09",
+      "rule": "DESIGN §3 판별점 우선 및 civil-law-declaration의 27/09 명시 예시",
+      "issue": "⑤를 가르는 핵심은 착오에서 중과실의 증명책임인데 기존 설명은 의사표시 전반 비교라 하여 declaration을 지시한다.",
+      "proposal": "증명책임 비교의 기본은 declaration, 특정 착오 요건의 입증 주체가 유일한 판별점일 때는 mistake 우선이라는 경계 예시를 승인 심사에서 정한다."
+    }
+  ],
+  "conflicts_from_replaced_shards": []
+}

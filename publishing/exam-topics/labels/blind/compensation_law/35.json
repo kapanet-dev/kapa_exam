@@ -1,0 +1,51 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "35",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "compensation_law/35/01",
+      "printed": 1,
+      "primary": "compensation-law-repurchase",
+      "secondary": [
+        "compensation-law-acts"
+      ],
+      "confidence": "high",
+      "reason": "환매권·대금증액의 성질과 이행항변이 대표이고 불가쟁력 있는 재결을 근거로 한 등기말소 가능성은 별도다."
+    },
+    {
+      "id": "compensation_law/35/02",
+      "printed": 2,
+      "primary": "compensation-law-remedies",
+      "secondary": [
+        "compensation-law-individual"
+      ],
+      "confidence": "high",
+      "reason": "정정불가 통지의 처분성과 정정 공시지가에 기초한 증여세 불복이 중심이며 정정 요건은 독립적이다."
+    },
+    {
+      "id": "compensation_law/35/03",
+      "printed": 3,
+      "primary": "compensation-law-sanctions",
+      "secondary": [
+        "compensation-law-duty"
+      ],
+      "confidence": "medium",
+      "reason": "각 10점인 징계 감경판결과 법인의 성실의무 중 제재 불복의 공통 요구 및 선행 물음에 따라 징계를 대표로 둔다."
+    },
+    {
+      "id": "compensation_law/35/04",
+      "printed": 4,
+      "primary": "compensation-law-duty",
+      "secondary": [
+        "compensation-law-sanctions"
+      ],
+      "confidence": "medium",
+      "reason": "손해배상 보장조치와 불이행 제재의 합계 배점을 나누지 않고 보장의무를 대표로 둔다."
+    }
+  ],
+  "gaps": []
+}

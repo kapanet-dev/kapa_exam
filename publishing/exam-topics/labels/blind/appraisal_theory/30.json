@@ -1,0 +1,47 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "30",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "appraisal_theory/30/01",
+      "printed": 1,
+      "primary": "appraisal-theory-other-methods",
+      "secondary": [
+        "appraisal-theory-highest"
+      ],
+      "confidence": "high",
+      "reason": "분양대금과 개발비를 현재가치로 환산하는 개발법(20점)이 중심이고 후분양 시 최유효이용 판단도 묻는다."
+    },
+    {
+      "id": "appraisal_theory/30/02",
+      "printed": 2,
+      "primary": "appraisal-theory-types",
+      "secondary": [
+        "appraisal-theory-formation"
+      ],
+      "confidence": "high",
+      "reason": "최빈 가격으로서 시장가치와 최고가격의 차이가 20점이며 가치 이론과 추계방법의 관계도 묻는다."
+    },
+    {
+      "id": "appraisal_theory/30/03",
+      "printed": 3,
+      "primary": "appraisal-theory-types",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "시장가치 원칙의 예외로 적용 가능한 구체적인 가치 유형을 묻는다."
+    },
+    {
+      "id": "appraisal_theory/30/04",
+      "printed": 4,
+      "primary": "appraisal-theory-disclosure",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "가격공시에서 조사·평가와 조사·산정 방식의 차이를 묻는다."
+    }
+  ],
+  "gaps": []
+}

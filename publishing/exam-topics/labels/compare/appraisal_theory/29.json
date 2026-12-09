@@ -1,0 +1,113 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "29",
+  "rows": [
+    {
+      "id": "appraisal_theory/29/01",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "appraisal_theory/29/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-formation",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "가치발생·가격형성과 가치 3면성의 공통 논점; 혼합 배점 분할 금지"
+      },
+      "blind": {
+        "id": "appraisal_theory/29/01",
+        "printed": 1,
+        "primary": "appraisal-theory-formation",
+        "secondary": [
+          "appraisal-theory-comparison",
+          "appraisal-theory-cost",
+          "appraisal-theory-income"
+        ],
+        "confidence": "high",
+        "reason": "가치 발생과 가격 결정에서 가치의 3면성까지가 공통 논점이고 세 방식의 대응 관계도 묻되 20점을 나누지 않는다."
+      }
+    },
+    {
+      "id": "appraisal_theory/29/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/29/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-region",
+        "secondary": [
+          "appraisal-theory-market-analysis"
+        ],
+        "confidence": "low",
+        "reason": "지역분석과 유형별 시장영향이 각 15점으로 동점이므로 앞선 지역분석 대표"
+      },
+      "blind": {
+        "id": "appraisal_theory/29/02",
+        "printed": 2,
+        "primary": "appraisal-theory-region",
+        "secondary": [
+          "appraisal-theory-market-analysis"
+        ],
+        "confidence": "medium",
+        "reason": "동점 중 신설 역세권의 지역분석을 먼저 묻고 광역 접근성이 유형별 시장 수급에 주는 효과도 묻는다."
+      }
+    },
+    {
+      "id": "appraisal_theory/29/03",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/29/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-types",
+        "secondary": [
+          "appraisal-theory-purpose"
+        ],
+        "confidence": "low",
+        "reason": "시장가치·공정가치·장부가치 비교 15점 우선, 감정 개념 비교는 독립 요구"
+      },
+      "blind": {
+        "id": "appraisal_theory/29/03",
+        "printed": 3,
+        "primary": "appraisal-theory-types",
+        "secondary": [
+          "appraisal-theory-purpose"
+        ],
+        "confidence": "high",
+        "reason": "공정가치·시장가치·장부가치의 구별(15점)이 감정평가와 회계감정의 개념 차이(5점)에 앞선다."
+      }
+    },
+    {
+      "id": "appraisal_theory/29/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/29/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-ethics",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "감정평가의 공정성과 독립성"
+      },
+      "blind": {
+        "id": "appraisal_theory/29/04",
+        "printed": 4,
+        "primary": "appraisal-theory-ethics",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "공정한 감정평가를 위해 독립적인 전문가 판단이 필요한 이유를 묻는다."
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "32",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "appraisal_practice/32/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "overlay_proposer": "model:gpt-6.2-astra",
+      "decision_id": "appraisal-practice-income--reject",
+      "original_sha256": "10c889bd90440005befe513a1f1762c3c044616d4f54add582245c7182629758",
+      "primary": "appraisal-practice-income",
+      "secondary": [
+        "appraisal-practice-comparison",
+        "appraisal-practice-cost",
+        "appraisal-practice-land-standard",
+        "appraisal-practice-reconcile"
+      ],
+      "confidence": "low",
+      "reason": "첫 18점은 토지 공시지가·거래사례와 건물 원가의 합계여서 배분하지 않는다. 명시 단일 배점은 일괄 수익 12점, 일괄 비교 7점, 조정 3점 순이다. 수익 대표, 나머지 요구 방법·조정은 보조다."
+    },
+    {
+      "id": "appraisal_practice/32/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-cost",
+      "secondary": [
+        "appraisal-practice-review"
+      ],
+      "confidence": "low",
+      "reason": "시장 기대이율 산정 15점, 연도별 적산임료 5점, 적산법 장단점 5점이 적산법에 모인다. 종전 평가에 대한 이의가 타당한지 검토하는 5점은 별개다."
+    },
+    {
+      "id": "appraisal_practice/32/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-comp-land",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "두 편입토지와 적법한 점유 개간자의 개간비를 평가한다. 개간비는 독립 건축물 이전비가 아니라 개간에 따른 토지가치 증가와 소요비용을 다루는 토지보상이다."
+    },
+    {
+      "id": "appraisal_practice/32/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-comp-objects",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "상가 일부편입에 따른 편입부분 가액과 잔여건축물 보수비를 산정한다. 토지나 영업손실은 대상이 아니다."
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

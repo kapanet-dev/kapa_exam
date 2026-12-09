@@ -1,0 +1,52 @@
+{
+  "taxonomy_sha256": "8c232e94996ae002998567e9cd2f87203d62499fb18622bafd61e15915a17b03",
+  "source_commit": "1cdd53d0",
+  "subject": "appraisal_practice",
+  "round": 33,
+  "verified_full_source": true,
+  "rows": [
+    {
+      "id": "appraisal_practice/33/01",
+      "printed": 1,
+      "leaf": "appraisal-practice-comp-objects",
+      "secondary": [
+        "appraisal-practice-comp-business",
+        "appraisal-practice-comp-land",
+        "appraisal-practice-comp-livelihood"
+      ],
+      "reason": "건축물 10점과 관상수 6점은 지장물 보상 16점이다. 토지 10점, 이주·주거이전·이사 8점, 양봉·산란계 축산손실 6점은 각각 독립 요구다."
+    },
+    {
+      "id": "appraisal_practice/33/02",
+      "printed": 2,
+      "leaf": "appraisal-practice-comparison",
+      "secondary": [],
+      "reason": "각 10점의 세 물음 모두 사례가격 정상화가 목적이다. 공정률·저당지불액·명도비와 낙찰률은 각 사례의 보정 과정이다."
+    },
+    {
+      "id": "appraisal_practice/33/03",
+      "printed": 3,
+      "leaf": "appraisal-practice-leasehold-rights",
+      "secondary": [
+        "appraisal-practice-reconcile"
+      ],
+      "reason": "장기임차권 매입금액·권리 거래사례에 의한 시산가액이 각 6점, 시산가액 조정과 복수감정평가의 장단점이 각 4점이다. 뒤 두 요구는 서로 다르다."
+    },
+    {
+      "id": "appraisal_practice/33/04",
+      "printed": 4,
+      "leaf": "appraisal-practice-rent-and-premium",
+      "secondary": [],
+      "reason": "명도소송의 절차가 아니라 시설·영업·바닥 권리금을 구분해 사업체 권리금을 제시한다."
+    }
+  ],
+  "gaps": [],
+  "conflicts": [
+    {
+      "id": "appraisal_practice/33/03",
+      "rule": "동일 과목의 독립 보조 논점",
+      "issue": "물음 4는 복수 평가주체를 두는 장단점(4점)이다. 한 평가자가 시산가액을 조정하는 물음 3이나 타 평가서 검토와 다르다.",
+      "proposal": "foundations에 ‘복수 감정평가의 의뢰·운영’ 범위를 추가하고 보조로 연결한다. 이론 과목 ID는 사용하지 않는다."
+    }
+  ]
+}

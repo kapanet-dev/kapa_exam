@@ -1,0 +1,48 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "37",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "appraisal_practice/37/01",
+      "printed": 1,
+      "primary": "appraisal-practice-development",
+      "secondary": [
+        "appraisal-practice-land-standard",
+        "appraisal-practice-reconcile"
+      ],
+      "confidence": "medium",
+      "reason": "방법별 산정과 조정이 각 10점이고 두 방법 장단점의 혼합 10점은 나누지 않으며, 개발이익 포함 시가를 포착하는 수입·비용 현가 차감이 변별점이다."
+    },
+    {
+      "id": "appraisal_practice/37/02",
+      "printed": 2,
+      "primary": "appraisal-practice-damage",
+      "secondary": [
+        "appraisal-practice-engagement"
+      ],
+      "confidence": "high",
+      "reason": "오염 정화비와 정화기간 휴업 피해액이 25점이며 의뢰인의 하한액 요구에 대한 성실의무는 독립 5점이다."
+    },
+    {
+      "id": "appraisal_practice/37/03",
+      "printed": 3,
+      "primary": "appraisal-practice-forest",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "과수원 일체 거래가 없을 때 토지와 과수목을 나누고 수익수·유령수를 생육단계에 맞게 평가한다."
+    },
+    {
+      "id": "appraisal_practice/37/04",
+      "printed": 4,
+      "primary": "appraisal-practice-renewal",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "환지예정지 지정 여부와 청산금 미납을 반영해 종전·권리·환지 면적 중 평가 사정면적을 확정한다."
+    }
+  ],
+  "gaps": []
+}

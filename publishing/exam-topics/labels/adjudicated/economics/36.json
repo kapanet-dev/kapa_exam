@@ -1,0 +1,70 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "economics/36/02",
+      "decision": "blind",
+      "primary": "economics-demand-effects",
+      "secondary_accepted": [],
+      "reason": "틀린 ⑤는 순판매자의 가격상승에서 부존가치 증가의 소득효과와 대체효과가 열등재 소비에 미치는 방향을 뒤집었다."
+    },
+    {
+      "id": "economics/36/05",
+      "decision": "blind",
+      "primary": "economics-externality",
+      "secondary_accepted": [],
+      "reason": "긍정적 외부성도 과소생산으로 후생손실을 낳는다는 점이 ②를 가르며 시장실패 일반 정의가 아니다."
+    },
+    {
+      "id": "economics/36/16",
+      "decision": "blind",
+      "primary": "economics-elasticity",
+      "secondary_accepted": [
+        "economics-consumer-opt"
+      ],
+      "reason": "오류는 교차탄력성 부호·크기이고, ①·②는 서로 다른 예산선에서 고정비율 최적소비점의 궤적을 별도 판독한다."
+    },
+    {
+      "id": "economics/36/18",
+      "decision": "blind",
+      "primary": "economics-surplus",
+      "secondary_accepted": [],
+      "reason": "상한제는 조건이며 구하는 값은 계속 거래되는 수량에 가격 하락폭을 곱한 생산자에서 소비자로의 잉여 이전액이다."
+    },
+    {
+      "id": "economics/36/21",
+      "decision": "proposed",
+      "primary": "economics-money-demand",
+      "secondary_accepted": [],
+      "reason": "정답은 소득 증가가 화폐수요곡선을 오른쪽으로 옮겨 금리를 올린다는 화폐시장 조정이며 IS와의 동시균형은 없다."
+    },
+    {
+      "id": "economics/36/34",
+      "decision": "blind",
+      "primary": "economics-growth",
+      "secondary_accepted": [
+        "economics-solow"
+      ],
+      "reason": "내생적 장기성장률과 별도로 솔로우 모형의 기술진보 외생성 및 저축·투자 일치 여부를 묻는다."
+    },
+    {
+      "id": "economics/36/37",
+      "decision": "proposed",
+      "primary": "economics-loanable",
+      "secondary_accepted": [
+        "economics-price-controls"
+      ],
+      "reason": "소비 감소를 확정하려면 변화된 산출에서 S=I로 총저축을 다시 구하며, 고용 변화는 구속적 임금하한에서 노동수요로 별도 결정된다."
+    },
+    {
+      "id": "economics/36/38",
+      "decision": "blind",
+      "primary": "economics-inflation",
+      "secondary_accepted": [],
+      "reason": "통화증가율과 물가상승률이 일치하면 실질 발행수입과 화폐 보유자의 구매력 손실이 같다는 조건을 가린다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

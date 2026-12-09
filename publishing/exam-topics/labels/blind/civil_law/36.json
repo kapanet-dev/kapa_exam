@@ -1,0 +1,362 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "civil_law",
+  "round": "36",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "civil_law/36/01",
+      "printed": 1,
+      "primary": "civil-law-good-faith",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "강행규정 위반을 한 자가 거래의 무효를 주장하는 것이 신의칙에 반하는지 가린다."
+    },
+    {
+      "id": "civil_law/36/02",
+      "printed": 2,
+      "primary": "civil-law-protected",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "성년후견 개시에 본인 의사 고려가 필요한지와 본인의 반대가 절대적 장애인지 구별한다."
+    },
+    {
+      "id": "civil_law/36/03",
+      "printed": 3,
+      "primary": "civil-law-protected",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "제한능력자 본인에 대한 철회 가능성과 상대방의 확답촉구·거절 및 속임수의 효과를 가린다."
+    },
+    {
+      "id": "civil_law/36/04",
+      "printed": 4,
+      "primary": "civil-law-domicile",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "부재자가 직접 처분권을 위임한 재산관리인에게 법원 허가가 필요한지 가린다."
+    },
+    {
+      "id": "civil_law/36/05",
+      "printed": 5,
+      "primary": "civil-law-domicile",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "선순위 상속인이 있는 경우 후순위자의 실종선고 청구 가능성과 취소 후 반환의무를 가린다."
+    },
+    {
+      "id": "civil_law/36/06",
+      "printed": 6,
+      "primary": "civil-law-corporation",
+      "secondary": [
+        "civil-law-liquidation"
+      ],
+      "confidence": "high",
+      "reason": "사원자격 득실이 설립등기 사항인지가 판별점이며 청산종결등기 기간도 별도로 묻는다."
+    },
+    {
+      "id": "civil_law/36/07",
+      "printed": 7,
+      "primary": "civil-law-corporation",
+      "secondary": [
+        "civil-law-unincorporated-association"
+      ],
+      "confidence": "medium",
+      "reason": "법인 대표이사의 개인 배상책임과 비법인사단의 대표행위에서 피해자 중과실도 판단한다."
+    },
+    {
+      "id": "civil_law/36/08",
+      "printed": 8,
+      "primary": "civil-law-liquidation",
+      "secondary": [
+        "civil-law-corporation",
+        "civil-law-unincorporated-association"
+      ],
+      "confidence": "medium",
+      "reason": "사단법인 해산 결의 정족수가 판별점이며 정관·총회 운영 및 비법인사단 지위 상속도 묻는다."
+    },
+    {
+      "id": "civil_law/36/09",
+      "printed": 9,
+      "primary": "civil-law-sectional-ownership",
+      "secondary": [
+        "civil-law-objects"
+      ],
+      "confidence": "high",
+      "reason": "증축부의 독립성 외에 구분행위가 필요한지가 판별점이고 건물 개수·종물·과실도 별도로 묻는다."
+    },
+    {
+      "id": "civil_law/36/10",
+      "printed": 10,
+      "primary": "civil-law-mistake",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "대리인의 강박이 제3자 강박인지, 제3자의 선의 입증과 중요사항 허위 고지를 가린다."
+    },
+    {
+      "id": "civil_law/36/11",
+      "printed": 11,
+      "primary": "civil-law-declaration",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "강박으로 한 증여가 불원한 처분이라는 사정만으로 내심의 효과의사가 결여되는지 가린다."
+    },
+    {
+      "id": "civil_law/36/12",
+      "printed": 12,
+      "primary": "civil-law-social",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "매도인의 배임에 적극 가담한 이중매매의 반사회적 무효와 전득자·무단점유자에 대한 효과를 묻는다."
+    },
+    {
+      "id": "civil_law/36/13",
+      "printed": 13,
+      "primary": "civil-law-agency",
+      "secondary": [
+        "civil-law-unauthorized"
+      ],
+      "confidence": "high",
+      "reason": "복대리인을 적법하게 선임한 후 원대리권이 남는지가 판별점이고 표현대리의 기본대리권도 묻는다."
+    },
+    {
+      "id": "civil_law/36/14",
+      "printed": 14,
+      "primary": "civil-law-unauthorized",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "상대방이 유효하게 철회한 뒤에 무권대리행위를 추인할 수 있는지 가린다."
+    },
+    {
+      "id": "civil_law/36/15",
+      "printed": 15,
+      "primary": "civil-law-invalid",
+      "secondary": [
+        "civil-law-registration"
+      ],
+      "confidence": "medium",
+      "reason": "토지거래허가의 소급효가 판별점이고 최초 매도인과 전매수인 사이 허가에 의한 중간생략등기도 판단한다."
+    },
+    {
+      "id": "civil_law/36/16",
+      "printed": 16,
+      "primary": "civil-law-tolling",
+      "secondary": [
+        "civil-law-servitude"
+      ],
+      "confidence": "high",
+      "reason": "본안 확정 후 가압류의 시효중단 효과가 흡수되는지가 판별점이며 공유 요역지의 중단 효력도 묻는다."
+    },
+    {
+      "id": "civil_law/36/17",
+      "printed": 17,
+      "primary": "civil-law-conditions",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "조건을 붙일 수 없는 행위에 조건을 붙인 경우 전부 또는 일부가 무효인지 판단한다."
+    },
+    {
+      "id": "civil_law/36/18",
+      "printed": 18,
+      "primary": "civil-law-limitation",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "정지조건 성취 전에 시효가 진행하는지와 지급명령 등으로 확정된 채권의 시효기간을 가린다."
+    },
+    {
+      "id": "civil_law/36/19",
+      "printed": 19,
+      "primary": "civil-law-social",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "다수의 보험을 통한 보험금 부정취득 목적을 다른 불법 동기와 구별하여 반사회적 무효를 가린다."
+    },
+    {
+      "id": "civil_law/36/20",
+      "printed": 20,
+      "primary": "civil-law-social",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "특정 분야에 국한된 경험 부족이 불공정한 법률행위의 무경험에 해당하는지 가린다."
+    },
+    {
+      "id": "civil_law/36/21",
+      "printed": 21,
+      "primary": "civil-law-real-right",
+      "secondary": [
+        "civil-law-registration"
+      ],
+      "confidence": "medium",
+      "reason": "미등기건물 매수인의 사실상 처분권과 소유권을 구별하며 일부 토지의 보존등기 요건도 묻는다."
+    },
+    {
+      "id": "civil_law/36/22",
+      "printed": 22,
+      "primary": "civil-law-real-change",
+      "secondary": [
+        "civil-law-coownership"
+      ],
+      "confidence": "high",
+      "reason": "계약 해제로 소유권이 등기 없이 복귀하는지와 화해·현물분할 조정의 등기 필요성을 묻는다."
+    },
+    {
+      "id": "civil_law/36/23",
+      "printed": 23,
+      "primary": "civil-law-limitation",
+      "secondary": [
+        "civil-law-registration"
+      ],
+      "confidence": "medium",
+      "reason": "인도받은 매수인이 재매도·인도한 뒤 등기청구권 시효가 진행하는지와 해당 청구권의 양도 제한을 묻는다."
+    },
+    {
+      "id": "civil_law/36/24",
+      "printed": 24,
+      "primary": "civil-law-registration",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "청구권 보전 가등기만으로 본등기청구의 법률관계가 추정되는지 가린다."
+    },
+    {
+      "id": "civil_law/36/25",
+      "printed": 25,
+      "primary": "civil-law-possession",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "건물을 현실적으로 점거하지 않는 건물소유자의 부지 점유를 인정할 수 있는지 묻는다."
+    },
+    {
+      "id": "civil_law/36/26",
+      "printed": 26,
+      "primary": "civil-law-possession",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "토지임차인의 건물 신축이 소유 의사 표시로서 점유 성질을 바꾸는지 가린다."
+    },
+    {
+      "id": "civil_law/36/27",
+      "printed": 27,
+      "primary": "civil-law-possessory-return",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "점유물반환청구권 행사기간이 소 제기 기간인지와 침탈·상대방을 판단한다."
+    },
+    {
+      "id": "civil_law/36/28",
+      "printed": 28,
+      "primary": "civil-law-coownership",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "공유토지에 신축 후 임대하는 결정이 과반수로 할 수 있는 관리행위인지 가린다."
+    },
+    {
+      "id": "civil_law/36/29",
+      "printed": 29,
+      "primary": "civil-law-prescription",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "집합건물 구분소유자의 대지 공동점유도 소유권 취득시효의 기초가 되는지 가린다."
+    },
+    {
+      "id": "civil_law/36/30",
+      "printed": 30,
+      "primary": "civil-law-vindication",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "현 점유 여부, 무단 신축자의 퇴거 및 시효 완성자를 상대로 소유권에 기한 반환이 가능한지를 가린다."
+    },
+    {
+      "id": "civil_law/36/31",
+      "printed": 31,
+      "primary": "civil-law-superficies",
+      "secondary": [
+        "civil-law-extinction"
+      ],
+      "confidence": "medium",
+      "reason": "지상권자가 구분지상권을 설정할 수 있는지가 판별점이며 저당권이 있는 지상권의 혼동 예외도 묻는다."
+    },
+    {
+      "id": "civil_law/36/32",
+      "printed": 32,
+      "primary": "civil-law-superficies",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "철거특약 없이 미등기건물의 부지만 매도할 때 관습상 법정지상권이 성립할 수 있는지 판단한다."
+    },
+    {
+      "id": "civil_law/36/33",
+      "printed": 33,
+      "primary": "civil-law-servitude",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "전망지역권의 소멸시효와 지역권의 승계·공존·시효취득 후 보상을 가린다."
+    },
+    {
+      "id": "civil_law/36/34",
+      "printed": 34,
+      "primary": "civil-law-jeonse",
+      "secondary": [
+        "civil-law-mortgage"
+      ],
+      "confidence": "medium",
+      "reason": "임차보증금 담보 전세권에서 연체차임 공제의 효과와 전세권 저당권자에 대한 대항도 별도로 묻는다."
+    },
+    {
+      "id": "civil_law/36/35",
+      "printed": 35,
+      "primary": "civil-law-lien",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "임차보증금 반환채권과 임차주택 사이의 견련성을 다른 비용·공사대금채권과 구별한다."
+    },
+    {
+      "id": "civil_law/36/36",
+      "printed": 36,
+      "primary": "civil-law-lien",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "여러 필지 중 일부에 대한 선관주의의무 위반이 전체 유치권의 소멸을 정당화하는지 묻는다."
+    },
+    {
+      "id": "civil_law/36/37",
+      "printed": 37,
+      "primary": "civil-law-pledge",
+      "secondary": [
+        "civil-law-delivery"
+      ],
+      "confidence": "high",
+      "reason": "제3자 강제집행에 따른 근질권의 피담보채권 확정 시점과 동산질권의 선의취득 증명책임을 묻는다."
+    },
+    {
+      "id": "civil_law/36/38",
+      "printed": 38,
+      "primary": "civil-law-pledge",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "질권자 동의 없는 입질채권의 소멸행위의 무효를 제3자도 주장할 수 있는지 가린다."
+    },
+    {
+      "id": "civil_law/36/39",
+      "printed": 39,
+      "primary": "civil-law-mortgage",
+      "secondary": [
+        "civil-law-superficies"
+      ],
+      "confidence": "medium",
+      "reason": "건물 저당권의 종물·부속 지상권에 대한 효력과 경매 매수인에 대한 지상물매수청구권을 판단한다."
+    },
+    {
+      "id": "civil_law/36/40",
+      "printed": 40,
+      "primary": "civil-law-joint-mortgage",
+      "secondary": [
+        "civil-law-mortgage"
+      ],
+      "confidence": "medium",
+      "reason": "물상보증인과 채무자 양수인의 목적물이 공동저당된 경우 배당·대위 순위와 제3취득자의 유익비 우선을 가린다."
+    }
+  ],
+  "gaps": []
+}

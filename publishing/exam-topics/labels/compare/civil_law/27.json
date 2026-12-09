@@ -1,0 +1,936 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "civil_law",
+  "round": "27",
+  "rows": [
+    {
+      "id": "civil_law/27/01",
+      "classification": "disagree",
+      "proposed": {
+        "id": "civil_law/27/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-capacity",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "성년후견 개시와 피성년후견인의 행위능력·취소 범위."
+      },
+      "blind": {
+        "id": "civil_law/27/01",
+        "printed": 1,
+        "primary": "civil-law-protected",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "성년후견의 취소 가능 범위 지정과 한정후견의 동의 필요 범위 지정 구별."
+      }
+    },
+    {
+      "id": "civil_law/27/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-domicile",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "실종선고의 청구 이해관계·효과·취소에 따른 반환."
+      },
+      "blind": {
+        "id": "civil_law/27/02",
+        "printed": 2,
+        "primary": "civil-law-domicile",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "실종선고 취소에도 보호되는 선의행위의 시작점인 실종선고 시점."
+      }
+    },
+    {
+      "id": "civil_law/27/03",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-corporation",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "사원총회의 결의권·소집·정관변경 권한."
+      },
+      "blind": {
+        "id": "civil_law/27/03",
+        "printed": 3,
+        "primary": "civil-law-corporation",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "사원총회의 사원별 결의권을 정관으로 달리 정할 수 있는지."
+      }
+    },
+    {
+      "id": "civil_law/27/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-corporation",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "법인의 대표기관·임시기관·감사와 대표자의 책임."
+      },
+      "blind": {
+        "id": "civil_law/27/04",
+        "printed": 4,
+        "primary": "civil-law-corporation",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "감사의 임의기관 여부와 그 성명·주소의 등기 필요성."
+      }
+    },
+    {
+      "id": "civil_law/27/05",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/05",
+        "printed": 5,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-objects",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "주물·종물의 독립 처분과 권리 간 유추 적용 여부."
+      },
+      "blind": {
+        "id": "civil_law/27/05",
+        "printed": 5,
+        "primary": "civil-law-objects",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "주물 처분 시 특약에 의한 종물 별도 처분."
+      }
+    },
+    {
+      "id": "civil_law/27/06",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/06",
+        "printed": 6,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-social",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "반사회질서 법률행위 해당성과 선의 제3자에 대한 무효 대항."
+      },
+      "blind": {
+        "id": "civil_law/27/06",
+        "printed": 6,
+        "primary": "civil-law-social",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "반사회질서 법률행위의 무효를 선의의 제3자에게 주장할 수 있는지."
+      }
+    },
+    {
+      "id": "civil_law/27/07",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/07",
+        "printed": 7,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-declaration",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "통정허위표시 무효를 대항할 수 없는 제3자의 범위."
+      },
+      "blind": {
+        "id": "civil_law/27/07",
+        "printed": 7,
+        "primary": "civil-law-declaration",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "가장행위에 기초하여 새 이해관계를 형성한 가압류권자·가등기권자·전득자·저당권자의 보호."
+      }
+    },
+    {
+      "id": "civil_law/27/08",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/08",
+        "printed": 8,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-mistake",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "착오 취소의 판단 기준과 표의자 중과실 예외."
+      },
+      "blind": {
+        "id": "civil_law/27/08",
+        "printed": 8,
+        "primary": "civil-law-mistake",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "표의자 중과실이 있어도 상대방이 착오를 알고 이용한 경우 취소 가능성."
+      }
+    },
+    {
+      "id": "civil_law/27/09",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/09",
+        "printed": 9,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "overlay_proposer": "model:gpt-6.2-astra",
+        "decision_id": "civil-law-mistake--reject",
+        "original_sha256": "0992bd920e489bc6ba7d6dccf67ab34d9fed7f24cfc410940b6a58aa0e989d37",
+        "primary": "civil-law-mistake",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "문두는 의사표시 전반의 증명책임이지만 ⑤ 착오 취소에서 중대한 과실의 입증 주체가 정오를 가른다. 다른 보기의 비진의·통정허위표시는 독립 요구가 아니다."
+      },
+      "blind": {
+        "id": "civil_law/27/09",
+        "printed": 9,
+        "primary": "civil-law-mistake",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "중요부분 착오의 증명책임과 표의자 중과실에 대한 상대방의 증명책임 구별."
+      }
+    },
+    {
+      "id": "civil_law/27/10",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/10",
+        "printed": 10,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-unauthorized",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "권한을 넘은 표현대리의 기본대리권과 정당한 이유."
+      },
+      "blind": {
+        "id": "civil_law/27/10",
+        "printed": 10,
+        "primary": "civil-law-unauthorized",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "권한초과 표현대리에서 정당한 이유 판단의 기준 시점."
+      }
+    },
+    {
+      "id": "civil_law/27/11",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/11",
+        "printed": 11,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-agency",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "본인·대리인의 사망·파산·성년후견과 임의대리권 소멸."
+      },
+      "blind": {
+        "id": "civil_law/27/11",
+        "printed": 11,
+        "primary": "civil-law-agency",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "대리권 소멸사유에서 본인의 성년후견 개시와 대리인의 성년후견 개시의 구별."
+      }
+    },
+    {
+      "id": "civil_law/27/12",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/12",
+        "printed": 12,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-unauthorized",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "무권대리의 추인·철회·효과 및 행위자의 책임."
+      },
+      "blind": {
+        "id": "civil_law/27/12",
+        "printed": 12,
+        "primary": "civil-law-unauthorized",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "무권대리인에게 한 추인을 모르는 상대방의 계약 철회 가능성."
+      }
+    },
+    {
+      "id": "civil_law/27/13",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/13",
+        "printed": 13,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-agency",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "복대리인의 선임·지위와 대리권 소멸."
+      },
+      "blind": {
+        "id": "civil_law/27/13",
+        "printed": 13,
+        "primary": "civil-law-agency",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "복대리인의 선임 명의와 대리하는 본인의 구별."
+      }
+    },
+    {
+      "id": "civil_law/27/14",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/14",
+        "printed": 14,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-conditions",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "조건부 권리의 처분과 조건 성취 방해·불능의 효과."
+      },
+      "blind": {
+        "id": "civil_law/27/14",
+        "printed": 14,
+        "primary": "civil-law-conditions",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "성취 여부가 미정인 조건부 권리의 처분·상속 가능성."
+      }
+    },
+    {
+      "id": "civil_law/27/15",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/15",
+        "printed": 15,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-invalid",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "토지거래허가 전 매매의 유동적 무효와 확정적 유효·무효 전환."
+      },
+      "blind": {
+        "id": "civil_law/27/15",
+        "printed": 15,
+        "primary": "civil-law-invalid",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "토지거래허가 전 유동적 무효와 확정적 무효에 귀책 있는 당사자의 무효 주장 가부."
+      }
+    },
+    {
+      "id": "civil_law/27/16",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/16",
+        "printed": 16,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-limitation",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "각 채권 유형별 소멸시효 기산 시점."
+      },
+      "blind": {
+        "id": "civil_law/27/16",
+        "printed": 16,
+        "primary": "civil-law-limitation",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "동시이행항변권이 붙은 채권에서 항변권 소멸과 무관한 시효 기산점."
+      }
+    },
+    {
+      "id": "civil_law/27/17",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/17",
+        "printed": 17,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-period",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "제한능력자가 취소권을 행사할 수 있는 기간의 만료 계산."
+      },
+      "blind": {
+        "id": "civil_law/27/17",
+        "printed": 17,
+        "primary": "civil-law-period",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "성년이 되어 독자 추인할 수 있는 첫날부터 취소 제척기간 3년의 만료일 계산."
+      }
+    },
+    {
+      "id": "civil_law/27/18",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/18",
+        "printed": 18,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-invalid",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "일부무효·무효행위 전환·추인과 불공정행위의 무효."
+      },
+      "blind": {
+        "id": "civil_law/27/18",
+        "printed": 18,
+        "primary": "civil-law-invalid",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "불공정 매매가 무효일 때 무효행위 전환으로 적정 대금의 계약이 성립할 수 있는지."
+      }
+    },
+    {
+      "id": "civil_law/27/19",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/19",
+        "printed": 19,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-conditions",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "조건부 법률행위의 표시·입증·성취 전 권리 보호."
+      },
+      "blind": {
+        "id": "civil_law/27/19",
+        "printed": 19,
+        "primary": "civil-law-conditions",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "부관의 사실이 불발로 확정되어도 이행해야 하면 불확정기한으로 해석."
+      }
+    },
+    {
+      "id": "civil_law/27/20",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/20",
+        "printed": 20,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-tolling",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "소멸시효 대상·중단 사유 및 승인 시점."
+      },
+      "blind": {
+        "id": "civil_law/27/20",
+        "printed": 20,
+        "primary": "civil-law-tolling",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "근저당권설정등기청구 소제기가 피담보예정채권의 시효도 중단하는지."
+      }
+    },
+    {
+      "id": "civil_law/27/21",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/21",
+        "printed": 21,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-registration",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "가등기의 보전 대상·본등기 효력과 청구권 관계."
+      },
+      "blind": {
+        "id": "civil_law/27/21",
+        "printed": 21,
+        "primary": "civil-law-registration",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "저당권설정등기청구권을 보전하기 위한 가등기의 허용 여부."
+      }
+    },
+    {
+      "id": "civil_law/27/22",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/22",
+        "printed": 22,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-real-change",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "명인방법으로 지상물의 독립 거래를 공시하는 요건·기능."
+      },
+      "blind": {
+        "id": "civil_law/27/22",
+        "printed": 22,
+        "primary": "civil-law-real-change",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "토지 지상물을 독립해 거래할 때 명인방법으로 양도담보를 공시할 수 있는지."
+      }
+    },
+    {
+      "id": "civil_law/27/23",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/23",
+        "printed": 23,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-delivery",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "동산 선의취득의 인도 방식·대상 및 선의무과실 기준시점."
+      },
+      "blind": {
+        "id": "civil_law/27/23",
+        "printed": 23,
+        "primary": "civil-law-delivery",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "경매에 의한 동산취득에서도 선의취득이 인정되는지."
+      }
+    },
+    {
+      "id": "civil_law/27/24",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/24",
+        "printed": 24,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-registration",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "부동산 등기의 추정력과 가등기의 법률관계 추정 여부."
+      },
+      "blind": {
+        "id": "civil_law/27/24",
+        "printed": 24,
+        "primary": "civil-law-registration",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "청구권보전 가등기에 기초 관계의 추정력이 있는지."
+      }
+    },
+    {
+      "id": "civil_law/27/25",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/25",
+        "printed": 25,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-registration",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "중간생략등기의 효력과 당사자 합의·허가의 영향."
+      },
+      "blind": {
+        "id": "civil_law/27/25",
+        "printed": 25,
+        "primary": "civil-law-registration",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "중간생략등기 합의에도 중간매수인의 대금 미지급을 이유로 한 등기 거절 가능성."
+      }
+    },
+    {
+      "id": "civil_law/27/26",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/26",
+        "printed": 26,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-title-trust",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "계약명의신탁의 선악의에 따른 등기·부당이득·청구관계."
+      },
+      "blind": {
+        "id": "civil_law/27/26",
+        "printed": 26,
+        "primary": "civil-law-title-trust",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "매도인 악의의 계약명의신탁에서 명의수탁자의 매매대금 반환청구."
+      }
+    },
+    {
+      "id": "civil_law/27/27",
+      "classification": "disagree",
+      "proposed": {
+        "id": "civil_law/27/27",
+        "printed": 27,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-registration",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "부동산 보존등기·중복등기·등기 유용과 추정력."
+      },
+      "blind": {
+        "id": "civil_law/27/27",
+        "printed": 27,
+        "primary": "civil-law-real-change",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "신축건물의 원시취득에 보존등기가 필요한지."
+      }
+    },
+    {
+      "id": "civil_law/27/28",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/28",
+        "printed": 28,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-coownership",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "공유자의 비용분담·지분귀속과 보존행위의 범위."
+      },
+      "blind": {
+        "id": "civil_law/27/28",
+        "printed": 28,
+        "primary": "civil-law-coownership",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "공유물 손괴에 대한 공유자 개인의 손해 전액 청구 가능성."
+      }
+    },
+    {
+      "id": "civil_law/27/29",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/29",
+        "printed": 29,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-accession",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "부동산·동산의 부합에 따른 소유권 귀속."
+      },
+      "blind": {
+        "id": "civil_law/27/29",
+        "printed": 29,
+        "primary": "civil-law-accession",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "토지에 무권원·무승낙으로 심은 수목의 토지 부합."
+      }
+    },
+    {
+      "id": "civil_law/27/30",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/30",
+        "printed": 30,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-prescription",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "점유취득시효 완성 후 제3자 이전과 시효취득자의 권리."
+      },
+      "blind": {
+        "id": "civil_law/27/30",
+        "printed": 30,
+        "primary": "civil-law-prescription",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "취득시효 완성 후 점유 상실이 시효이익 포기나 이전등기청구권 소멸을 뜻하는지."
+      }
+    },
+    {
+      "id": "civil_law/27/31",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/31",
+        "printed": 31,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-possessor",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "점유자의 과실·손해배상·필요비와 회복자의 관계."
+      },
+      "blind": {
+        "id": "civil_law/27/31",
+        "printed": 31,
+        "primary": "civil-law-possessor",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "본권소송에서 패소한 선의점유자의 제소 시 악의 의제와 과실 반환."
+      }
+    },
+    {
+      "id": "civil_law/27/32",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/32",
+        "printed": 32,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-ownership",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "주위토지통행권의 성립·소멸과 통행 범위·보상."
+      },
+      "blind": {
+        "id": "civil_law/27/32",
+        "printed": 32,
+        "primary": "civil-law-ownership",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "주위토지통행권 범위가 건축법상 도로 폭에 반드시 따라야 하는지."
+      }
+    },
+    {
+      "id": "civil_law/27/33",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/33",
+        "printed": 33,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-sectional-ownership",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "구분소유 성립·공용부분·대지사용권과 관리단."
+      },
+      "blind": {
+        "id": "civil_law/27/33",
+        "printed": 33,
+        "primary": "civil-law-sectional-ownership",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "복도·계단 등 공용부분 무단 사용에 따른 다른 구분소유자의 손해 판단."
+      }
+    },
+    {
+      "id": "civil_law/27/34",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/34",
+        "printed": 34,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-joint-mortgage",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "근저당권의 채무자 변경·피담보채권 확정과 말소."
+      },
+      "blind": {
+        "id": "civil_law/27/34",
+        "printed": 34,
+        "primary": "civil-law-joint-mortgage",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "근저당권 확정 전에 생긴 원본채권의 확정 후 이자가 채권최고액에 담보되는지."
+      }
+    },
+    {
+      "id": "civil_law/27/35",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/35",
+        "printed": 35,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-lien",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "유치권의 견련성·배제특약·변제기와 과실 수취."
+      },
+      "blind": {
+        "id": "civil_law/27/35",
+        "printed": 35,
+        "primary": "civil-law-lien",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "유치권 침탈 시 점유회수의 소 제기만으로 유치권이 회복되는지."
+      }
+    },
+    {
+      "id": "civil_law/27/36",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/36",
+        "printed": 36,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-jeonse",
+        "secondary": [
+          "civil-law-mortgage"
+        ],
+        "confidence": "low",
+        "reason": "전세권의 종료·법정갱신과 전세권저당권의 존속·양도."
+      },
+      "blind": {
+        "id": "civil_law/27/36",
+        "printed": 36,
+        "primary": "civil-law-jeonse",
+        "secondary": [
+          "civil-law-mortgage"
+        ],
+        "confidence": "high",
+        "reason": "전세권의 등기 없는 기간 만료·법정갱신과 별개인 전세권저당권의 양도 및 실행."
+      }
+    },
+    {
+      "id": "civil_law/27/37",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/37",
+        "printed": 37,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-atypical",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "유동집합동산 양도담보의 효력범위와 선의취득."
+      },
+      "blind": {
+        "id": "civil_law/27/37",
+        "printed": 37,
+        "primary": "civil-law-atypical",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "유동집합물 양도담보에서 점유개정으로 이중 설정된 후순위 양도담보권의 선의취득 가부."
+      }
+    },
+    {
+      "id": "civil_law/27/38",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/38",
+        "printed": 38,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-servitude",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "지역권의 존속·이전·공시 및 방해예방청구."
+      },
+      "blind": {
+        "id": "civil_law/27/38",
+        "printed": 38,
+        "primary": "civil-law-servitude",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "지역권에 법정 최장존속기간 30년이 적용되는지."
+      }
+    },
+    {
+      "id": "civil_law/27/39",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/39",
+        "printed": 39,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-superficies",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "관습상·법정지상권의 성립 요건과 존속·범위."
+      },
+      "blind": {
+        "id": "civil_law/27/39",
+        "printed": 39,
+        "primary": "civil-law-superficies",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "가압류 뒤 강제경매에서 관습법상 법정지상권의 동일소유 판단 기준 시점."
+      }
+    },
+    {
+      "id": "civil_law/27/40",
+      "classification": "agree",
+      "proposed": {
+        "id": "civil_law/27/40",
+        "printed": 40,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "civil-law-jeonse",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "전세권의 양도·목적물 범위·필요비와 경매청구."
+      },
+      "blind": {
+        "id": "civil_law/27/40",
+        "printed": 40,
+        "primary": "civil-law-jeonse",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "전세권자의 통상 필요비 부담과 유익비 상환청구를 구별."
+      }
+    }
+  ]
+}

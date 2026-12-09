@@ -1,0 +1,63 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "economics/24/04",
+      "decision": "proposed",
+      "primary": "economics-consumer-opt",
+      "secondary_accepted": [
+        "economics-demand-effects",
+        "economics-elasticity"
+      ],
+      "reason": "가격소비곡선은 고정비율 최적묶음의 궤적이며 ①의 보상 대체효과와 ②의 소득탄력성은 서로 다른 수요 성질을 명시적으로 묻는다."
+    },
+    {
+      "id": "economics/24/09",
+      "decision": "blind",
+      "primary": "economics-monopoly",
+      "secondary_accepted": [],
+      "reason": "오답은 B를 개별판매할 때 600원이 수입극대 가격이라는 주장으로, B의 단일가격별 매출을 비교하면 판별된다."
+    },
+    {
+      "id": "economics/24/10",
+      "decision": "blind",
+      "primary": "economics-cost",
+      "secondary_accepted": [
+        "economics-production"
+      ],
+      "reason": "비용극소 투입비율 K/L=w/r과 별도로 생산함수 자체의 동차성과 요소대체탄력성을 판단한다."
+    },
+    {
+      "id": "economics/24/13",
+      "decision": "proposed",
+      "primary": "economics-elasticity",
+      "secondary_accepted": [
+        "economics-demand-effects",
+        "economics-consumer-opt"
+      ],
+      "reason": "정답인 직선수요의 탄력성 외에 완전보완재의 대체효과와 완전대체재의 최적 모서리해를 각각 판별한다."
+    },
+    {
+      "id": "economics/24/24",
+      "decision": "blind",
+      "primary": "economics-gdp",
+      "secondary_accepted": [
+        "economics-price-index"
+      ],
+      "reason": "기준가격으로 잰 산출 증가율과 당년 가격을 반영한 디플레이터 상승률을 각각 산출한다."
+    },
+    {
+      "id": "economics/24/26",
+      "decision": "proposed",
+      "primary": "economics-factor",
+      "secondary_accepted": [
+        "economics-production",
+        "economics-growth"
+      ],
+      "reason": "TFP와 무관한 요소소득 비율 외에 ③은 규모수익, ⑤는 투입 증가 없는 성장의 TFP 기여를 별도로 묻는다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

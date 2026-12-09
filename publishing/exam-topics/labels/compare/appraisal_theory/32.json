@@ -1,0 +1,116 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "32",
+  "rows": [
+    {
+      "id": "appraisal_theory/32/01",
+      "classification": "disagree",
+      "proposed": {
+        "id": "appraisal_theory/32/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-market-analysis",
+        "secondary": [
+          "appraisal-theory-market-regulation",
+          "appraisal-theory-cycles"
+        ],
+        "confidence": "low",
+        "reason": "공간시장과 자산시장 관계 및 금리영향 20점의 중심 요구; 조세영향과 경기변동 유의사항 별도"
+      },
+      "blind": {
+        "id": "appraisal_theory/32/01",
+        "printed": 1,
+        "primary": "appraisal-theory-market-finance",
+        "secondary": [
+          "appraisal-theory-market-analysis",
+          "appraisal-theory-market-regulation",
+          "appraisal-theory-cycles"
+        ],
+        "confidence": "medium",
+        "reason": "공간·자산시장 연결과 담보금리 충격을 공통으로 보되 혼합 20점을 나누지 않고 양도세·경기별 평가도 구분한다."
+      }
+    },
+    {
+      "id": "appraisal_theory/32/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/32/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-ethics",
+        "secondary": [
+          "appraisal-theory-terms"
+        ],
+        "confidence": "low",
+        "reason": "윤리 20점 우선, 감정평가 절차 10점 별도"
+      },
+      "blind": {
+        "id": "appraisal_theory/32/02",
+        "printed": 2,
+        "primary": "appraisal-theory-ethics",
+        "secondary": [
+          "appraisal-theory-terms"
+        ],
+        "confidence": "high",
+        "reason": "기본윤리와 업무윤리(20점)가 평가의 절차(10점)에 앞선다."
+      }
+    },
+    {
+      "id": "appraisal_theory/32/03",
+      "classification": "disagree",
+      "proposed": {
+        "id": "appraisal_theory/32/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-individual",
+        "secondary": [
+          "appraisal-theory-asset"
+        ],
+        "confidence": "low",
+        "reason": "광평수 면적의 가치영향과 단독이용 평가방법 각 10점, 앞선 개별요인 대표"
+      },
+      "blind": {
+        "id": "appraisal_theory/32/03",
+        "printed": 3,
+        "primary": "appraisal-theory-asset",
+        "secondary": [
+          "appraisal-theory-individual"
+        ],
+        "confidence": "medium",
+        "reason": "광평수 토지의 단독이용 평가가 중심이고 면적 자체의 증·감가 영향은 따로 설명한다."
+      }
+    },
+    {
+      "id": "appraisal_theory/32/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/32/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-report",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "감정평가심사와 감정평가검토 비교"
+      },
+      "blind": {
+        "id": "appraisal_theory/32/04",
+        "printed": 4,
+        "primary": "appraisal-theory-report",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "감정평가심사와 감정평가검토의 대상·기능 차이를 묻는다."
+      }
+    }
+  ]
+}

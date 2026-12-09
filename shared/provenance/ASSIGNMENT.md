@@ -86,7 +86,26 @@ legacy-map의 `declared_new`에 범주와 사유를 적었습니다. 범주는 `
 - 이슈 템플릿 `first-new-exam-round.md`·`second-new-exam-round.md`의 `name`이 같아 선택 화면에서 구분되지 않습니다(바이트 보존 때문). PR 템플릿은 `PULL_REQUEST_TEMPLATE/` 디렉터리라 기본 템플릿이 없습니다. 3단계 전에 이름·기본 템플릿을 정합니다.
 - `first/changes/`(207개 조각)·`second/changes/`(10개 조각)는 구 저장소의 미배포 변경 조각입니다. 루트 `tools/changelog_fragments.py --check`는 루트 `changes/`만 검사합니다. 시험별 `CHANGELOG.md`로 수집할지 3단계에서 결정합니다.
 - `first/CHANGELOG.md`·`second/CHANGELOG.md`의 과거 릴리스 링크에는 이전 계정 이름이 남아 있습니다(역사 기록, 바이트 보존).
-- §1 2단계의 `publishing/` 이동(`_orchestrator/exam-topics/`, `hf-exam/`, `topic-stats/`)과 관문 2·3은 이번 범위 밖입니다.
+- §1 2단계의 `publishing/` 이동과 관문 3은 아래 "publishing 이동 (관문 3)" 절에 기록했습니다.
+
+## publishing 이동 (관문 3)
+
+구 시험 저장소가 아니라 `_orchestrator`(Git 저장소 아님)에서 옮긴 시험 생산 도구입니다. legacy-map의 `mapped`가 아니라 `declared_new`(범주 `publishing`, 새로 쓴 `publishing/release_compat.py`·`private_inputs.py`·`exam-topics/test_public_scope.py`는 `publishing-new`)로 두고, 파일별 원본 경로·SHA-256·크기·새 blob OID는 [publishing-origin.json](publishing-origin.json)에 기록했습니다. 검증기는 `intentional_change`가 없는 행의 바이트가 원본과 같은지, 변경 행이 코드·테스트·문서(`.py`·`.md`·`.txt`, `subq/`·`out/` 제외)인지 확인하고, `--orchestrator <경로>`를 주면 원본 파일을 다시 해시합니다.
+
+| 원본 | 새 경로 | 파일 | 비고 |
+|---|---|---:|---|
+| `_orchestrator/exam-topics/` | `publishing/exam-topics/` | 930 | 분류표(`releases/`·`history/`·`taxonomy.*`), 라벨 전 단계(`labels/`, 2차 제19–24회 제외), 재생·검증 도구와 테스트, 결정 대장(`draft6/7-*`, `minor-0.1.1-resolution.json`), 회귀 표본, `coverage/` 자료, 동결 분할기 `subq/` 4개(SHA-256 48899a46…·4d0f67c3…·851bb31a…·20fcdd80… 그대로), 승인 taxonomy 수락 기록이 인용하는 검토 근거 5개 |
+| `_orchestrator/hf-exam/` | `publishing/hf-exam/` | 7 | `build_exam.py`, `verify_exam.py`, `test_build_exam.py`, 카드 템플릿 2개, `requirements.txt`, `BUILD.md` |
+| `_orchestrator/scripts/hf_exam_upload.py` | `publishing/hf-exam/hf_exam_upload.py` | 1 | 비밀 없는 코드만(의도적 변경). 토큰은 `HF_TOKEN` 또는 `--token-file`(저장소 밖) |
+| `_orchestrator/topic-stats/` | `publishing/topic-stats/` | 21 | `build_stats.py`(HF provenance에 해시 고정, 불변), 테스트, README, 검토 고정 산출물 `out/` 17개 |
+
+- 제외(사유는 publishing-origin.json `excluded`): 인용되지 않은 검토 전문, 에이전트 지시문(`*-BRIEF.md`, 로컬 절대경로 포함), 설계 문서(`SUBQ-DESIGN.md`, `CURRENT-LAW-DESIGN.md`), `current-law-survey/`, 일회성 `coverage/analyze_questions.py`, 생성 산출물 `hf-exam/output-*`, `topic-stats/parked/`, `__pycache__`.
+- 비공개 입력 135개(`withheld_private`): 2차 제19–24회는 전수 집계만 공개하므로 그 회차의 문항별 ID·라벨이 든 파일을 옮기지 않았습니다. 라벨 6단계(`proposed`·`blind`·`compare`·`adjudicated`·`accepted`·`final`)와 `coverage/`의 해당 회차 파일 126개, `adjudicated/appraisal_theory/{20,21,24}.coi.json` 3개, 그 행을 포함한 파일 6개(`draft6-gap-resolution.json`, `draft6-relabel.json`, `coverage/appraisal_practice.summary.json`, `coverage/compensation_law.json`, `coverage/compensation_law.summary.json`, `labels/compare/summary.json`, 고정 해시 때문에 행만 빼지 않고 파일째)입니다. 원본(`_orchestrator/exam-topics/`)에 그대로 두고 `shared/manifest.json` `publishing.private_inputs`에 SHA-256으로 고정했습니다. 빌더는 `--private-labels`로 받고, 검증기는 이 파일들이 추적되지 않는지와 핀 일치를 확인합니다(`--orchestrator`면 원본 재해시).
+- 구조 전용 `subq/inventory.json`·`segment.py`·`construct-allowlist.json`·`test_segment.py`의 2차 제19–24회 경로는 유지했습니다. 이미 공개된 `second/` 원문에서 나온 분할 구조(스팬·배점·노드 ID)이고 주제 필드가 없습니다(`test_public_scope.py`가 확인).
+- 의도적 변경 14개: `build_exam.py`·`test_build_exam.py`·`BUILD.md`, `finalize_labels.py`·`compare_labels.py`·`build_proposed_labels.py`·`check_sample.py`, `test_finalize_labels.py`·`test_draft6.py`·`test_draft7.py`·`test_build_proposed_labels.py`, `test_build_stats.py`·topic-stats `README.md`, `hf_exam_upload.py`. 사유는 각 행의 `intentional_change`.
+- 바이트 보존: 원본 일부(승인 라벨·수락 기록·`construct-allowlist.json` 등)가 CRLF이고 해시로 고정되어 있어 `.gitattributes`에 `publishing/** -text whitespace=-blank-at-eof,cr-at-eol`을 두었습니다.
+- 레이아웃 연결: [publishing/release_compat.py](../../publishing/release_compat.py)가 `first/`·`second/`에서 구 고정 커밋 보기를 증명하며 제공합니다. 결과: [GATE3.md](GATE3.md).
+- `shared/manifest.json`의 `publishing` 절에 원본 기록, release 고정 커밋, HF 리비전, 생산기 7개(blob OID·SHA-256), 비공개 입력 135개 핀(`private_inputs`)를 두었고 검증기가 해시를 대조합니다.
 
 ## 전체 배정표
 

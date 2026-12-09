@@ -1,0 +1,47 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "37",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "appraisal_theory/37/01",
+      "printed": 1,
+      "primary": "appraisal-theory-region",
+      "secondary": [
+        "appraisal-theory-disclosure"
+      ],
+      "confidence": "medium",
+      "reason": "독립된 20점 동점 중 앞선 지역분석의 목적·절차를 대표로 두고 표준지 평가기준의 검토는 별도다."
+    },
+    {
+      "id": "appraisal_theory/37/02",
+      "printed": 2,
+      "primary": "appraisal-theory-cycles",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "감정평가액의 평활화·시차가 생기는 원인과 급변 시장에서 신뢰성에 주는 영향을 묻는다."
+    },
+    {
+      "id": "appraisal_theory/37/03",
+      "printed": 3,
+      "primary": "appraisal-theory-formation",
+      "secondary": [
+        "appraisal-theory-statistics"
+      ],
+      "confidence": "medium",
+      "reason": "동점 중 주가의 가치형성 경로에 대한 비판이 먼저이며 회귀의 표본 대표성과 결과 해석은 별도다."
+    },
+    {
+      "id": "appraisal_theory/37/04",
+      "printed": 4,
+      "primary": "appraisal-theory-data",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "공부와 현황의 물적 불일치를 확인하고 사례별로 처리하는 것이 판별점이다."
+    }
+  ],
+  "gaps": []
+}

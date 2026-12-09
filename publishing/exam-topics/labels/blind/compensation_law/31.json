@@ -1,0 +1,51 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "31",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "compensation_law/31/01",
+      "printed": 1,
+      "primary": "compensation-law-appeal",
+      "secondary": [
+        "compensation-law-land",
+        "compensation-law-taking"
+      ],
+      "confidence": "medium",
+      "reason": "증액소송의 특수성과 공물 수용의 각 15점이 별개여서 먼저 나온 소송이 대표이고 공법상 제한 평가는 10점이다."
+    },
+    {
+      "id": "compensation_law/31/02",
+      "printed": 2,
+      "primary": "compensation-law-damages",
+      "secondary": [
+        "compensation-law-individual",
+        "compensation-law-remedies"
+      ],
+      "confidence": "medium",
+      "reason": "공시지가에 대한 신뢰와 투자손해의 국가배상상 인과관계(15점)가 정정사유(5점)와 불복소송(10점)에 앞선다."
+    },
+    {
+      "id": "compensation_law/31/03",
+      "printed": 3,
+      "primary": "compensation-law-qualification",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "무자격 회사 임원이 보수를 받고 수행한 자산재평가가 법정 감정평가 업무인지를 묻는다."
+    },
+    {
+      "id": "compensation_law/31/04",
+      "printed": 4,
+      "primary": "compensation-law-criteria",
+      "secondary": [
+        "compensation-law-sanctions"
+      ],
+      "confidence": "medium",
+      "reason": "평가기준과 타당성 조사 절차에 합산배점만 있으므로 먼저 나온 기준을 대표로 둔다."
+    }
+  ],
+  "gaps": []
+}

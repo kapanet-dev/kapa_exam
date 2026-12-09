@@ -1,0 +1,113 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "26",
+  "rows": [
+    {
+      "id": "appraisal_practice/26/01",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "appraisal_practice/26/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-reconcile",
+        "secondary": [
+          "appraisal-practice-buildings"
+        ],
+        "confidence": "low",
+        "reason": "시산가액 조정 30점이 대표다. 집합건물의 층별효용지수 자체가 10점의 독립 산출물이며 헤도닉모형 추정결과는 주어진 자료다."
+      },
+      "blind": {
+        "id": "appraisal_practice/26/01",
+        "printed": 1,
+        "primary": "appraisal-practice-reconcile",
+        "secondary": [
+          "appraisal-practice-mass"
+        ],
+        "confidence": "high",
+        "reason": "시산가액을 조정한 최종 평가가 30점이고 헤도닉 가격자료에서 층별 효용지수를 구하는 물음은 독립 10점이다."
+      }
+    },
+    {
+      "id": "appraisal_practice/26/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/26/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-leasehold-rights",
+        "secondary": [
+          "appraisal-practice-reconcile"
+        ],
+        "confidence": "low",
+        "reason": "두 물음 모두 철거되는 송전선의 구분지상권 자체를 평가한다. 권리평가 방법·장단점 10점, 보상액을 여러 방식으로 산정·조정하는 20점을 방법별로 나누지 않는다."
+      },
+      "blind": {
+        "id": "appraisal_practice/26/02",
+        "printed": 2,
+        "primary": "appraisal-practice-leasehold-rights",
+        "secondary": [
+          "appraisal-practice-reconcile"
+        ],
+        "confidence": "medium",
+        "reason": "송전선 철거 시 보상할 구분지상권의 가치가 두 물음의 공통 대상이며 물음 2의 다방식 산정·조정 20점을 분할하지 않는다."
+      }
+    },
+    {
+      "id": "appraisal_practice/26/03",
+      "classification": "disagree",
+      "proposed": {
+        "id": "appraisal_practice/26/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-comp-land",
+        "secondary": [
+          "appraisal-practice-comp-business"
+        ],
+        "confidence": "low",
+        "reason": "토지 보상 10점과 농업손실 5+5점이 동점이다. 먼저 나온 토지를 대표로 하며 경작자별 농업손실은 독립 산출물이다."
+      },
+      "blind": {
+        "id": "appraisal_practice/26/03",
+        "printed": 3,
+        "primary": "appraisal-practice-comp-business",
+        "secondary": [
+          "appraisal-practice-comp-land"
+        ],
+        "confidence": "medium",
+        "reason": "동점(각 10점)에서 불법 형질변경지의 농업손실 대상 판정과 실제소득·수급자별 보상 산정이 특유의 변별점이다."
+      }
+    },
+    {
+      "id": "appraisal_practice/26/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/26/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-auction",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "경매명령 목록 외 건물의 가액과 제외 시 대지 소유권 제한을 반영하는 것이 핵심이다."
+      },
+      "blind": {
+        "id": "appraisal_practice/26/04",
+        "printed": 4,
+        "primary": "appraisal-practice-auction",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "법원 제시목록 외 건물의 별도 가액과 경매제외 시 토지의 권리행사 제한을 반영한다."
+      }
+    }
+  ]
+}

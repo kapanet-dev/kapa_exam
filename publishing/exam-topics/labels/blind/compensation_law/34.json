@@ -1,0 +1,49 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "34",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "compensation_law/34/01",
+      "printed": 1,
+      "primary": "compensation-law-appeal",
+      "secondary": [
+        "compensation-law-taking"
+      ],
+      "confidence": "high",
+      "reason": "수용재결 취소의 대상·피고와 보상액·누락 지장물 불복이 중심이고 사업인정·고시의 법적 성질이 별도다."
+    },
+    {
+      "id": "compensation_law/34/02",
+      "printed": 2,
+      "primary": "compensation-law-remedies",
+      "secondary": [
+        "compensation-law-individual"
+      ],
+      "confidence": "high",
+      "reason": "불복하지 않은 개별공시지가의 하자를 재산세 취소에 원용할 수 있는지가 대표이며 비교표준지 선정의 위법성도 별도다."
+    },
+    {
+      "id": "compensation_law/34/03",
+      "printed": 3,
+      "primary": "compensation-law-sanctions",
+      "secondary": [
+        "compensation-law-litigation"
+      ],
+      "confidence": "medium",
+      "reason": "집행정지와 본안 기각 후 업무정지 징계의 효력·공고조치를 묻되 합산 20점을 나누지 않는다."
+    },
+    {
+      "id": "compensation_law/34/04",
+      "printed": 4,
+      "primary": "compensation-law-qualification",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "감정평가법 제21조의 사무소 개설 규율을 직접 묻는다."
+    }
+  ],
+  "gaps": []
+}

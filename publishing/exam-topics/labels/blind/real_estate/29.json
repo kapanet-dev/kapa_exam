@@ -1,0 +1,333 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "real_estate",
+  "round": "29",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "real_estate/29/01",
+      "printed": 81,
+      "primary": "real-estate-attributes",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "임장활동·외부효과·활동의 국지화를 유발하는 토지의 부동성을 식별한다."
+    },
+    {
+      "id": "real_estate/29/02",
+      "printed": 82,
+      "primary": "real-estate-concept",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "용도 전환이 예상되는 후보지와 용도 조성 이전의 소지를 구별한다."
+    },
+    {
+      "id": "real_estate/29/03",
+      "printed": 83,
+      "primary": "real-estate-concept",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "독립된 거래객체인 입목을 위해 법정지상권이 성립할 수 있는지 판단한다."
+    },
+    {
+      "id": "real_estate/29/04",
+      "printed": 84,
+      "primary": "real-estate-assessed-area",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "임야대장의 옛 단위 정·무를 제곱미터로 환산하여 사정면적을 정한다."
+    },
+    {
+      "id": "real_estate/29/05",
+      "printed": 85,
+      "primary": "real-estate-concept",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "준부동산인 자동차의 압류 공시방법과 독립된 정착물의 법적 취급을 판별한다."
+    },
+    {
+      "id": "real_estate/29/06",
+      "printed": 86,
+      "primary": "real-estate-market",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "정보 효율성의 강도와 자원배분의 할당 효율성은 동일하지 않다."
+    },
+    {
+      "id": "real_estate/29/07",
+      "printed": 87,
+      "primary": "real-estate-spatial",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "최소마찰비용 입지설명과 집적이익의 누적적 인과에 의한 설명을 구별한다."
+    },
+    {
+      "id": "real_estate/29/08",
+      "printed": 88,
+      "primary": "real-estate-spatial",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "지역 내 산업 고용비중을 전국 고용비중으로 나눈 입지계수를 비교한다."
+    },
+    {
+      "id": "real_estate/29/09",
+      "printed": 89,
+      "primary": "real-estate-supply",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "수요 이동 전후의 교점과 수요·공급곡선 사이의 잉여 면적을 구한다."
+    },
+    {
+      "id": "real_estate/29/10",
+      "printed": 90,
+      "primary": "real-estate-value",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "부동산 가치는 장래 편익을 기준시점의 현재가치로 환산한 결과다."
+    },
+    {
+      "id": "real_estate/29/11",
+      "printed": 91,
+      "primary": "real-estate-marketing",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "쇼핑센터 면적과 거리마찰로 계산한 선택확률을 이용인구에 적용한다."
+    },
+    {
+      "id": "real_estate/29/12",
+      "printed": 92,
+      "primary": "real-estate-returns",
+      "secondary": [
+        "real-estate-underwriting"
+      ],
+      "confidence": "high",
+      "reason": "NOI를 총투자액과 저당지불액으로 각각 나누어 ROI와 DCR을 독립 산출한다."
+    },
+    {
+      "id": "real_estate/29/13",
+      "printed": 93,
+      "primary": "real-estate-discount",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "수익성지수의 분자로 순현가가 아닌 현금유입 현가를 사용한다."
+    },
+    {
+      "id": "real_estate/29/14",
+      "printed": 94,
+      "primary": "real-estate-portfolio",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "위험을 더 부담할수록 더 높은 기대수익률을 갖는 효율적 투자선의 방향을 판단한다."
+    },
+    {
+      "id": "real_estate/29/15",
+      "printed": 95,
+      "primary": "real-estate-portfolio",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "상가 수익률의 표준편차를 기대수익률로 나누어 변동계수를 구한다."
+    },
+    {
+      "id": "real_estate/29/16",
+      "printed": 96,
+      "primary": "real-estate-reits",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "리츠의 발기설립 단계에서 현물출자가 가능한지 판단한다."
+    },
+    {
+      "id": "real_estate/29/17",
+      "printed": 97,
+      "primary": "real-estate-mortgage-repayment",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "연이율을 12로 나누고 120회의 상환을 적용해 월 저당상수를 구성한다."
+    },
+    {
+      "id": "real_estate/29/18",
+      "printed": 98,
+      "primary": "real-estate-reverse",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "주택연금 가입연령 요건에서 부부 중 어느 사람이 충족해야 하는지 판단한다."
+    },
+    {
+      "id": "real_estate/29/19",
+      "printed": 99,
+      "primary": "real-estate-project",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "보증을 제공하지 않은 사업주에게 소구할 수 없는 PF 특수목적회사의 구조를 파악한다."
+    },
+    {
+      "id": "real_estate/29/20",
+      "printed": 100,
+      "primary": "real-estate-intervention",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "정보 비대칭이 외부효과·공공재와 마찬가지로 시장실패를 일으킬 수 있다."
+    },
+    {
+      "id": "real_estate/29/21",
+      "printed": 101,
+      "primary": "real-estate-land",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "폐지된 택지소유상한제를 당시 시행 중인 토지정책 수단과 구별한다."
+    },
+    {
+      "id": "real_estate/29/22",
+      "printed": 102,
+      "primary": "real-estate-intervention",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "정부가 토지를 직접 매입하는 토지비축을 금융지원 등 간접개입과 구별한다."
+    },
+    {
+      "id": "real_estate/29/23",
+      "printed": 103,
+      "primary": "real-estate-tax-classification",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "종합부동산세와 상속세를 국세로 분류하고 지방세 등과 구별한다."
+    },
+    {
+      "id": "real_estate/29/24",
+      "printed": 104,
+      "primary": "real-estate-tax-type",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "지상권·전세권과 달리 지역권이 양도소득세의 과세대상 권리에 포함되는지 판단한다."
+    },
+    {
+      "id": "real_estate/29/25",
+      "printed": 105,
+      "primary": "real-estate-development-process",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "준공 시 소유권을 이전한 뒤 공공이 임차하는 BTL 사업방식을 식별한다."
+    },
+    {
+      "id": "real_estate/29/26",
+      "printed": 106,
+      "primary": "real-estate-management",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "입주자와의 직접 소통에 유리한 자기관리와 위탁관리를 비교한다."
+    },
+    {
+      "id": "real_estate/29/27",
+      "printed": 107,
+      "primary": "real-estate-marketing",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "4P의 가격 요소와 시장점유 전략을 AIDA 기반 고객점유 전략과 구별한다."
+    },
+    {
+      "id": "real_estate/29/28",
+      "printed": 108,
+      "primary": "real-estate-development-risk",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "사업의 투자결정 분석과 인근 환경요인 전망 분석을 구분한다."
+    },
+    {
+      "id": "real_estate/29/29",
+      "printed": 109,
+      "primary": "real-estate-portfolio",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "파업·임대료 연체·영업경비 증가는 투자자산의 운영위험이다."
+    },
+    {
+      "id": "real_estate/29/30",
+      "printed": 110,
+      "primary": "real-estate-land-standard",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "비교표준지와의 세항목별 우열을 비율로 바꾸어 곱해 개별요인 비교치를 구한다."
+    },
+    {
+      "id": "real_estate/29/31",
+      "printed": 111,
+      "primary": "real-estate-valuation-analysis",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "대상 부동산이 직접 속한 인근지역과 그와 별개의 유사지역을 구별한다."
+    },
+    {
+      "id": "real_estate/29/32",
+      "printed": 112,
+      "primary": "real-estate-asset-method",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "과수원·자동차·채권 등 대상 유형별로 적용할 주된 평가방법을 구별한다."
+    },
+    {
+      "id": "real_estate/29/33",
+      "printed": 113,
+      "primary": "real-estate-public-pricing",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "개별주택가격 결정·공시의 생략 대상과 공시의 기준·권한을 구별한다."
+    },
+    {
+      "id": "real_estate/29/34",
+      "printed": 114,
+      "primary": "real-estate-public-pricing",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "표준지조사평가보고서에 답의 축사 이용과 도로 두 면 접면을 어떻게 기재할지 판별한다."
+    },
+    {
+      "id": "real_estate/29/35",
+      "printed": 115,
+      "primary": "real-estate-valuation-process",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "의뢰인과 협의할 기본사항과 실지조사 절차를 구별한다."
+    },
+    {
+      "id": "real_estate/29/36",
+      "printed": 116,
+      "primary": "real-estate-brokerage",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "중개사의 확인·설명의무에 권리·환경 등은 포함되나 최유효이용 판단은 포함되지 않는다."
+    },
+    {
+      "id": "real_estate/29/37",
+      "printed": 117,
+      "primary": "real-estate-brokerage",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "계약금·중도금의 보관이 법인 중개사의 허용 겸업에 해당하는지 구별한다."
+    },
+    {
+      "id": "real_estate/29/38",
+      "printed": 118,
+      "primary": "real-estate-due-diligence",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "소유권 이외 등기권리인 구분지상권을 등기사항증명서 을구에서 확인한다."
+    },
+    {
+      "id": "real_estate/29/39",
+      "printed": 119,
+      "primary": "real-estate-auction",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "경매에서 전세권 등 권리의 말소기준 해당 여부와 낙찰자 인수 관계를 판별한다."
+    },
+    {
+      "id": "real_estate/29/40",
+      "printed": 120,
+      "primary": "real-estate-income",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "유효총수익에서 재산세 등 운영비를 공제하되 자본적 지출과 사업소득세는 제외한다."
+    }
+  ],
+  "gaps": []
+}

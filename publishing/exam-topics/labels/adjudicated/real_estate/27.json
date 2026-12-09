@@ -1,0 +1,22 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "real_estate/27/34",
+      "decision": "blind",
+      "primary": "real-estate-transaction-reporting",
+      "secondary_accepted": [],
+      "reason": "신고기한을 잔금일부터 세는지 계약 체결일부터 세는지가 ②의 오류로, 거래정보체계의 기능을 묻지 않는다."
+    },
+    {
+      "id": "real_estate/27/36",
+      "decision": "blind",
+      "primary": "real-estate-tax-classification",
+      "secondary_accepted": [],
+      "reason": "상속세 과세표준을 화폐액으로 표시하면서 종량세라 한 ①은 종가세와 종량세의 구분으로 판별한다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

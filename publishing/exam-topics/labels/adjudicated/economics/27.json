@@ -1,0 +1,35 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "economics/27/07",
+      "decision": "blind",
+      "primary": "economics-indifference",
+      "secondary_accepted": [
+        "economics-consumer-opt",
+        "economics-elasticity"
+      ],
+      "reason": "한계대체율 체감과 별개로 완전대체재의 상대가격별 최적묶음, 완전보완재 수요의 교차가격 반응을 판단한다."
+    },
+    {
+      "id": "economics/27/18",
+      "decision": "blind",
+      "primary": "economics-revealed",
+      "secondary_accepted": [],
+      "reason": "예산과 고정 소비비율은 조건이며 요구하는 출력은 모든 X 가격에서의 수요함수이다."
+    },
+    {
+      "id": "economics/27/33",
+      "decision": "proposed",
+      "primary": "economics-ad-as",
+      "secondary_accepted": [
+        "economics-fiscal",
+        "economics-monetary"
+      ],
+      "reason": "공통 요구는 총수요 확대이며 세율·지출과 지급준비율·공개시장조작의 부양 방향을 각각 판정해야 한다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

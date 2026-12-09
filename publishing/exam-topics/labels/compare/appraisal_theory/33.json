@@ -1,0 +1,105 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "33",
+  "rows": [
+    {
+      "id": "appraisal_theory/33/01",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "appraisal_theory/33/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-intangible",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "지식재산권 자료와 3방식 적용 30점, 방식 성립근거는 관련 독립 요구"
+      },
+      "blind": {
+        "id": "appraisal_theory/33/01",
+        "printed": 1,
+        "primary": "appraisal-theory-intangible",
+        "secondary": [
+          "appraisal-theory-comparison",
+          "appraisal-theory-cost",
+          "appraisal-theory-income"
+        ],
+        "confidence": "high",
+        "reason": "지식재산권의 자료와 방식별 평가 유의점이 중심이고 일반적인 세 방식의 성립과 관계도 독립적으로 묻는다."
+      }
+    },
+    {
+      "id": "appraisal_theory/33/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/33/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-income",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "투자결합법과 환원율 조정"
+      },
+      "blind": {
+        "id": "appraisal_theory/33/02",
+        "printed": 2,
+        "primary": "appraisal-theory-income",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "자본환원율 산정의 투자결합법·엘우드법과 환원율 조정을 묻는다."
+      }
+    },
+    {
+      "id": "appraisal_theory/33/03",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/33/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-damages",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "시장자료 유무에 따른 손해액 평가방법과 상한"
+      },
+      "blind": {
+        "id": "appraisal_theory/33/03",
+        "printed": 3,
+        "primary": "appraisal-theory-damages",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "주차 불가능에 따른 손해액을 시장자료 유무별로 추정하고 손해액 상한을 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_theory/33/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/33/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-asset",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "초과토지와 잉여토지 구분"
+      },
+      "blind": {
+        "id": "appraisal_theory/33/04",
+        "printed": 4,
+        "primary": "appraisal-theory-asset",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "초과토지와 잉여토지를 독립 이용·처분 가능성으로 구별한다."
+      }
+    }
+  ]
+}

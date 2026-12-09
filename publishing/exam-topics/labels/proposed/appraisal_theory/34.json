@@ -1,0 +1,61 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "34",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "appraisal_theory/34/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-income",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "직접환원법과 DCF 비교 및 확률적 DCF"
+    },
+    {
+      "id": "appraisal_theory/34/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-region",
+      "secondary": [
+        "appraisal-theory-types",
+        "appraisal-theory-report"
+      ],
+      "confidence": "low",
+      "reason": "혼합 기준가치 물음과 독립 지역요인 심사 각 15점; 지역요인 심사는 단일 명시배점"
+    },
+    {
+      "id": "appraisal_theory/34/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-ethics",
+      "secondary": [
+        "appraisal-theory-report"
+      ],
+      "confidence": "low",
+      "reason": "공정·독립과 평가서 심사 역할 각 10점, 먼저 제시된 독립성 대표"
+    },
+    {
+      "id": "appraisal_theory/34/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-comparison",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "거래사례비교법 사례 요건과 고려사항"
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

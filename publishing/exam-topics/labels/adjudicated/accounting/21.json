@@ -1,0 +1,22 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "accounting/21/08",
+      "decision": "proposed",
+      "primary": "accounting-inventory",
+      "secondary_accepted": [],
+      "reason": "위탁·운송·반품조건별로 기말재고에 포함할 상품원가를 고르는 것이 전부이며 매출액을 따로 측정하지 않는다."
+    },
+    {
+      "id": "accounting/21/21",
+      "decision": "proposed",
+      "primary": "accounting-equity",
+      "secondary_accepted": [],
+      "reason": "수정된 기초자본과 당기 발생 자본거래를 구분해 현금배당 하나를 역산하며 오류수정액은 이미 주어졌다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

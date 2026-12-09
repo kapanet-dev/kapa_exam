@@ -1,0 +1,28 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "appraisal_theory/25/01",
+      "decision": "blind",
+      "primary": "appraisal-theory-standards",
+      "secondary_accepted": [
+        "appraisal-theory-asset",
+        "appraisal-theory-damages"
+      ],
+      "reason": "각 15점 중 먼저 나온 요구는 오염이 의심되나 확정되지 않은 토지의 평가 전제와 처리방법이고, 리모델링 물건의 방식별 유의점과 지구해제 손실은 별도다."
+    },
+    {
+      "id": "appraisal_theory/25/02",
+      "decision": "blind",
+      "primary": "appraisal-theory-reconcile",
+      "secondary_accepted": [
+        "appraisal-theory-cost",
+        "appraisal-theory-income"
+      ],
+      "reason": "사례비교법의 한계만 밝히는 것으로는 부족하고 사례가 희소한 구분점포에 대안으로 적용할 수익·원가방식의 개요와 적용상 제약도 설명해야 한다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

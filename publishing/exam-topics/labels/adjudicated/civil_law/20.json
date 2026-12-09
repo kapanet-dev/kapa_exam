@@ -1,0 +1,33 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "civil_law/20/10",
+      "decision": "proposed",
+      "primary": "civil-law-registration",
+      "secondary_accepted": [],
+      "reason": "각 취득원인에 부동산 등기가 효력요건인지 묻는 문제로 공시 일반보다 등기 말단이 구체적이다."
+    },
+    {
+      "id": "civil_law/20/31",
+      "decision": "proposed",
+      "primary": "civil-law-period",
+      "secondary_accepted": [
+        "civil-law-conditions"
+      ],
+      "reason": "⑤의 출생일 산입 특칙과 별도로 ①·③·④는 조건성취와 기한도래의 효과 및 기한의 이익을 묻는다."
+    },
+    {
+      "id": "civil_law/20/33",
+      "decision": "blind",
+      "primary": "civil-law-registration",
+      "secondary_accepted": [
+        "civil-law-invalid"
+      ],
+      "reason": "②의 판별점은 무효 가등기 유용의 효력이 생기는 시점이며, ③~⑤는 무효행위의 전환·추인·취소 효과를 별도로 묻는다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}
