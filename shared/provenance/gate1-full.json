@@ -1,10 +1,10 @@
 {
  "schema": "kapa-exam-gate1-full-record/1",
  "description": "관문 1 전체 모드 검증 기록. 검사 대상은 이 파일을 추가한 커밋의 부모(checked_rev)이며, 이 기록 커밋은 이 파일·legacy-map declared_new 행·tools/validate.py NO_COMMENT 목록만 더한다. 병합 전 최종 head가 바뀌면 다시 실행해 갱신한다.",
- "checked_rev": "584038ca07546efd1776abfa359728c4c9e9d625",
+ "checked_rev": "bb366b3360b09a386eb06c09994be1e39e4d75d2",
  "branch": "migrate/step2-publishing",
  "command": "python -I -B shared/tools/verify_legacy_map.py --rev <checked_rev> --old kapa_edu_1=../kapa_edu_1 --old kapa_edu_2=../kapa_edu_2",
- "verifier_sha256": "aba3ce15f4ebf85fa8bee3e913589e6fbfb795d1d16dd03a4a79fb02b08fd569",
+ "verifier_sha256": "f4b672f7685af2a15b0fb05fdc88e03d39f5796c645f169fe5fa2f088041ea4a",
  "old_repositories": {
   "kapa_edu_1": "21b6e8fe310c6e997053eafcb4530469edaa7d62",
   "kapa_edu_2": "994132808b383aa49bf025999a6955918c108722"
@@ -13,10 +13,10 @@
  "summary": {
   "mapped_rows": 5092,
   "mapped_new_paths": 5072,
-  "intentional_changes": 5,
+  "intentional_changes": 7,
   "dropped": 22,
-  "declared_new": 1004,
-  "tracked": 6076,
+  "declared_new": 1006,
+  "tracked": 6078,
   "manifest_entries": 24,
   "old_paths_checked": 5112,
   "mode": "full",
