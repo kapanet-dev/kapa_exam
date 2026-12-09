@@ -16,7 +16,7 @@ BINARY = {".png", ".jpg", ".pdf"}
 # Standard JSON has no comment syntax (see CONTRIBUTING.md). Only these new JSON files
 # are exempt; legacy-mapped JSON is exempt through LEGACY below. Any other new JSON
 # file must be added here explicitly.
-NO_COMMENT = {"shared/manifest.json", "shared/provenance/legacy-map.json"}
+NO_COMMENT = {"shared/manifest.json", "shared/provenance/legacy-map.json", "shared/provenance/gate1-full.json"}
 # Files moved byte-for-byte from kapa_edu_1/2 keep their original bytes and header policy.
 LEGACY_MAP = ROOT / "shared" / "provenance" / "legacy-map.json"
 
