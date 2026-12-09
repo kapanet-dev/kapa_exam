@@ -1,0 +1,816 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "accounting",
+  "round": "29",
+  "rows": [
+    {
+      "id": "accounting/29/01",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-framework",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/02",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-inventory",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/03",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-impairment",
+      "secondary": [
+        "accounting-ppe"
+      ],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/04",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-inventory",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/05",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/06",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-framework",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/07",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-borrowing",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/08",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/09",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/10",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-intangible",
+      "secondary": [
+        "accounting-investment-property",
+        "accounting-ppe"
+      ],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/11",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-financial-instruments",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/12",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-benefits",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/13",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-bonds",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/14",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-cash-flow",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/15",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-eps",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/16",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-business-combination",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/17",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-share-pay",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/18",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-provision",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/19",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "accounting-errors",
+      "secondary": [],
+      "secondary_pending": [
+        "accounting-ppe"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/20",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-income-tax",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/21",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-eps",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/22",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-bonds",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/23",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-investment-property",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/24",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/25",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-agriculture",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/26",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-inventory",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/27",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-inventory",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/28",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-errors",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/29",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-impairment",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/30",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/31",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-absorption",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/32",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-cost-flow",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/33",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-job",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/34",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-allocation",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/35",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-cvp",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/36",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-absorption",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/37",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-allocation",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/38",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-relevant",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/39",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-process",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "accounting/29/40",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "accounting-cost-flow",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ]
+}

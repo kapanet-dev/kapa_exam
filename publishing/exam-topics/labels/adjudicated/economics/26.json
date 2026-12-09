@@ -1,0 +1,51 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "economics/26/01",
+      "decision": "blind",
+      "primary": "economics-surplus",
+      "secondary_accepted": [
+        "economics-tax-incidence"
+      ],
+      "reason": "③은 과세 후 생산자잉여의 감소를, ①은 수평수요에서 소비자에게 세부담을 전가할 수 있는지를 판별한다."
+    },
+    {
+      "id": "economics/26/07",
+      "decision": "blind",
+      "primary": "economics-surplus",
+      "secondary_accepted": [
+        "economics-equilibrium"
+      ],
+      "reason": "틀린 ⑤는 대체재 베이컨 시장의 총잉여가 불변이라는 주장이며 보완재 크림치즈의 거래량 방향도 따로 묻는다."
+    },
+    {
+      "id": "economics/26/19",
+      "decision": "blind",
+      "primary": "economics-game",
+      "secondary_accepted": [
+        "economics-pareto"
+      ],
+      "reason": "乙의 최적반응과 달리 ③은 공동 고가 선택이 내쉬균형보다 양쪽 모두에게 더 나은지를 비교한다."
+    },
+    {
+      "id": "economics/26/21",
+      "decision": "blind",
+      "primary": "economics-price-index",
+      "secondary_accepted": [
+        "economics-gdp"
+      ],
+      "reason": "디플레이터 분자·분모를 뒤바꾼 오류 외에도 GDP의 국내 생산 경계와 지출 구성항목을 별도 판단한다."
+    },
+    {
+      "id": "economics/26/35",
+      "decision": "blind",
+      "primary": "economics-okun",
+      "secondary_accepted": [],
+      "reason": "희생비율 식과 인플레이션 하락폭은 주어져 있으며 누락된 분자를 실업률 변화에서 환산하는 데 오쿤 법칙이 필요하다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

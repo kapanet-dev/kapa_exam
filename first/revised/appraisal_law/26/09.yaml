@@ -1,0 +1,588 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "82af16e933129b6b5842257e5190f6c914c04fa5dcb5a433018fb9cea80b17df",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제88조제2항",
+      "promulgation_number": "법률 제12974호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2003-01-01",
+      "mst": "166507",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166507&efYd=20150106&efGubun=Y&ancYd=20150106&ancNo=12974&nwJoYnInfo=N&ancYnChk=0#J88:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 도시ㆍ군계획시설사업의 시행자(국토교통부장관, 시ㆍ도지사와 대도시 시장은 제외한다. 이하 제3항에서 같다)는 제1항에 따라 실시계획을 작성하면 대통령령으로 정하는 바에 따라 국토교통부장관, 시ㆍ도지사 또는 대도시 시장의 인가를 받아야 한다. 다만, 제98조에 따른 준공검사를 받은 후에 해당 도시ㆍ군계획시설사업에 대하여 국토교통부령으로 정하는 경미한 사항을 변경하기 위하여 실시계획을 작성하는 경우에는 국토교통부장관, 시ㆍ도지사 또는 대도시 시장의 인가를 받지 아니한다.",
+      "quote_sha256": "de91649184195ec1c43d579a24e087c1155352761b25a30cd445edd57fd132af",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제88조제5항",
+      "promulgation_number": "법률 제12974호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2003-01-01",
+      "mst": "166507",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166507&efYd=20150106&efGubun=Y&ancYd=20150106&ancNo=12974&nwJoYnInfo=N&ancYnChk=0#J88:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤ 실시계획에는 사업시행에 필요한 설계도서, 자금계획, 시행기간, 그 밖에 대통령령으로 정하는 사항을 자세히 밝히거나 첨부하여야 한다.",
+      "quote_sha256": "4d2d1b73378cd511fa6e3661950f5d752fb96509b4982b5353570bfaca2f28bb",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제97조제2항",
+      "promulgation_number": "대통령령 제26142호",
+      "promulgated_on": "2015-03-11",
+      "effective_on": "2003-01-01",
+      "mst": "169126",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=169126&efYd=20150311&efGubun=Y&ancYd=20150311&ancNo=26142&nwJoYnInfo=N&ancYnChk=0#J97:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②법 제88조제2항 본문에 따라 도시ㆍ군계획시설사업의 시행자가 실시계획의 인가를 받고자 하는 경우 국토교통부장관이 지정한 시행자는 국토교통부장관의 인가를 받아야 하며, 그 밖의 시행자는 시ㆍ도지사 또는 대도시 시장의 인가를 받아야 한다.",
+      "quote_sha256": "39dc4af0626b92944ae97ebc6c5d3249f74b8c79dd05be5977f17f09b008b55d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행규칙",
+      "article": "제16조제1항",
+      "promulgation_number": "국토교통부령 제169호",
+      "promulgated_on": "2014-12-31",
+      "effective_on": "2014-01-17",
+      "mst": "166125",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166125&efYd=20150101&efGubun=Y&ancYd=20141231&ancNo=00169&nwJoYnInfo=N&ancYnChk=0#J16:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제88조제2항 단서에서 “국토교통부령으로 정하는 경미한 사항을 변경하기 위하여 실시계획을 작성하는 경우”란 다음 각 호의 경우를 위하여 실시계획을 작성하는 경우를 말한다.",
+      "quote_sha256": "3ee4faae25a8a1b03a73669795c9d86ad242b0b8729f24f1e42afd9de3be3fcc",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행규칙",
+      "article": "제16조제1항제1호",
+      "promulgation_number": "국토교통부령 제169호",
+      "promulgated_on": "2014-12-31",
+      "effective_on": "2003-01-01",
+      "mst": "166125",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166125&efYd=20150101&efGubun=Y&ancYd=20141231&ancNo=00169&nwJoYnInfo=N&ancYnChk=0#J16:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 사업명칭을 변경하는 경우",
+      "quote_sha256": "9d5b72e9527fc8a5a20c9250d8292e267d2ec9cf36f120d414eeccb0d77051c2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제97조제1항제2호",
+      "promulgation_number": "대통령령 제26142호",
+      "promulgated_on": "2015-03-11",
+      "effective_on": "2003-01-01",
+      "mst": "169126",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=169126&efYd=20150311&efGubun=Y&ancYd=20150311&ancNo=26142&nwJoYnInfo=N&ancYnChk=0#J97:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 사업의 면적 또는 규모",
+      "quote_sha256": "0a651079a0a1af8513492062b3e8342801e7c4473eba68cddf6f44ee99264287",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제134조",
+      "promulgation_number": "법률 제12974호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2003-01-01",
+      "mst": "166507",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166507&efYd=20150106&efGubun=Y&ancYd=20150106&ancNo=12974&nwJoYnInfo=N&ancYnChk=0#J134:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제134조(행정심판) 이 법에 따른 도시ㆍ군계획시설사업 시행자의 처분에 대하여는 「행정심판법」에 따라 행정심판을 제기할 수 있다. 이 경우 행정청이 아닌 시행자의 처분에 대하여는 제86조제5항에 따라 그 시행자를 지정한 자에게 행정심판을 제기하여야 한다.",
+      "quote_sha256": "4b62721961ccf64d7fb603fee12f5bc9070095d2a35c4c46a6a2705630e9f9a2",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제97조제5항",
+      "promulgation_number": "대통령령 제26142호",
+      "promulgated_on": "2015-03-11",
+      "effective_on": "2003-01-01",
+      "mst": "169126",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=169126&efYd=20150311&efGubun=Y&ancYd=20150311&ancNo=26142&nwJoYnInfo=N&ancYnChk=0#J97:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤법 제87조의 규정에 의하여 도시ㆍ군계획시설사업을 분할시행하는 때에는 분할된 지역별로 실시계획을 작성할 수 있다.",
+      "quote_sha256": "157d9a2fe6e9e6b7467abdc2b6033f7dfa774b90346de27f503ef703c63da270",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제88조제2항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=Y&ancYnChk=0#J88:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 도시ㆍ군계획시설사업의 시행자(국토교통부장관, 시ㆍ도지사와 대도시 시장은 제외한다. 이하 제3항에서 같다)는 제1항에 따라 실시계획을 작성하면 대통령령으로 정하는 바에 따라 국토교통부장관, 시ㆍ도지사 또는 대도시 시장의 인가를 받아야 한다. 다만, 제98조에 따른 준공검사를 받은 후에 해당 도시ㆍ군계획시설사업에 대하여 국토교통부령으로 정하는 경미한 사항을 변경하기 위하여 실시계획을 작성하는 경우에는 국토교통부장관, 시ㆍ도지사 또는 대도시 시장의 인가를 받지 아니한다.",
+      "quote_sha256": "de91649184195ec1c43d579a24e087c1155352761b25a30cd445edd57fd132af",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제88조제5항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=Y&ancYnChk=0#J88:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤ 실시계획에는 사업시행에 필요한 설계도서, 자금계획, 시행기간, 그 밖에 대통령령으로 정하는 사항(제4항에 따라 실시계획을 변경하는 경우에는 변경되는 사항에 한정한다)을 자세히 밝히거나 첨부하여야 한다.",
+      "quote_sha256": "d405f8b029d3753233d9d27e77d03be35acfdb588a8654c3dca7f475dbe86d28",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제97조제2항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J97:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "②법 제88조제2항 본문에 따라 도시ㆍ군계획시설사업의 시행자가 실시계획의 인가를 받고자 하는 경우 국토교통부장관이 지정한 시행자는 국토교통부장관의 인가를 받아야 하며, 그 밖의 시행자는 시ㆍ도지사 또는 대도시 시장의 인가를 받아야 한다.",
+      "quote_sha256": "39dc4af0626b92944ae97ebc6c5d3249f74b8c79dd05be5977f17f09b008b55d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행규칙",
+      "article": "제16조제1항",
+      "promulgation_number": "국토교통부령 제1638호",
+      "promulgated_on": "2026-11-16",
+      "effective_on": "2014-01-17",
+      "mst": "291965",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291965&efYd=20261116&efGubun=Y&ancYd=20261116&ancNo=01638&nwJoYnInfo=Y&ancYnChk=0#J16:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제88조제2항 단서에서 “국토교통부령으로 정하는 경미한 사항을 변경하기 위하여 실시계획을 작성하는 경우”란 다음 각 호의 어느 하나에 해당하는 경우(다른 호에 저촉되지 않는 경우로 한정한다)를 위하여 실시계획을 작성하는 경우를 말한다.",
+      "quote_sha256": "7c65b5d84a55c6ebff5875439e5e5b5adc02e5717e04a2fd243cd69a579d3b03",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행규칙",
+      "article": "제16조제1항제1호",
+      "promulgation_number": "국토교통부령 제1638호",
+      "promulgated_on": "2026-11-16",
+      "effective_on": "2003-01-01",
+      "mst": "291965",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291965&efYd=20261116&efGubun=Y&ancYd=20261116&ancNo=01638&nwJoYnInfo=Y&ancYnChk=0#J16:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 사업명칭을 변경하는 경우",
+      "quote_sha256": "9d5b72e9527fc8a5a20c9250d8292e267d2ec9cf36f120d414eeccb0d77051c2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제97조제1항제2호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J97:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "2. 사업의 면적 또는 규모",
+      "quote_sha256": "0a651079a0a1af8513492062b3e8342801e7c4473eba68cddf6f44ee99264287",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제134조",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=Y&ancYnChk=0#J134:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제134조(행정심판) 이 법에 따른 도시ㆍ군계획시설사업 시행자의 처분에 대하여는 「행정심판법」에 따라 행정심판을 제기할 수 있다. 이 경우 행정청이 아닌 시행자의 처분에 대하여는 제86조제5항에 따라 그 시행자를 지정한 자에게 행정심판을 제기하여야 한다.",
+      "quote_sha256": "4b62721961ccf64d7fb603fee12f5bc9070095d2a35c4c46a6a2705630e9f9a2",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제97조제5항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J97:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "⑤법 제87조의 규정에 의하여 도시ㆍ군계획시설사업을 분할시행하는 때에는 분할된 지역별로 실시계획을 작성할 수 있다.",
+      "quote_sha256": "157d9a2fe6e9e6b7467abdc2b6033f7dfa774b90346de27f503ef703c63da270",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제88조제2항",
+      "promulgation_number": "법률 제12974호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2014-01-17",
+      "mst": "166507",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166507&efYd=20150106&efGubun=Y&ancYd=20150106&ancNo=12974&nwJoYnInfo=N&ancYnChk=0#J88:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 도시ㆍ군계획시설사업의 시행자(국토교통부장관, 시ㆍ도지사와 대도시 시장은 제외한다. 이하 제3항에서 같다)는 제1항에 따라 실시계획을 작성하면 대통령령으로 정하는 바에 따라 국토교통부장관, 시ㆍ도지사 또는 대도시 시장의 인가를 받아야 한다. 다만, 제98조에 따른 준공검사를 받은 후에 해당 도시ㆍ군계획시설사업에 대하여 국토교통부령으로 정하는 경미한 사항을 변경하기 위하여 실시계획을 작성하는 경우에는 국토교통부장관, 시ㆍ도지사 또는 대도시 시장의 인가를 받지 아니한다.",
+      "quote_sha256": "de91649184195ec1c43d579a24e087c1155352761b25a30cd445edd57fd132af",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제88조제2항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2014-01-17",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=Y&ancYnChk=0#J88:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 도시ㆍ군계획시설사업의 시행자(국토교통부장관, 시ㆍ도지사와 대도시 시장은 제외한다. 이하 제3항에서 같다)는 제1항에 따라 실시계획을 작성하면 대통령령으로 정하는 바에 따라 국토교통부장관, 시ㆍ도지사 또는 대도시 시장의 인가를 받아야 한다. 다만, 제98조에 따른 준공검사를 받은 후에 해당 도시ㆍ군계획시설사업에 대하여 국토교통부령으로 정하는 경미한 사항을 변경하기 위하여 실시계획을 작성하는 경우에는 국토교통부장관, 시ㆍ도지사 또는 대도시 시장의 인가를 받지 아니한다.",
+      "quote_sha256": "de91649184195ec1c43d579a24e087c1155352761b25a30cd445edd57fd132af",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "open_points": [
+    "진위(보기 또는 명제 순서): 당시 X X X X O / 현행 X X X X O.",
+    "출제 당시 기준: 2015-03-27 시행 법령(시험일 2015-06-27).",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "시행일 검토표 {\"ref\":\"basis:1\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제88조제2항\",\"mst\":\"166507\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"제정법 제88조제2항의 실시계획 인가 원칙 및 영 제97조제2항의 장관 지정 시행자에 대한 장관 인가. 대도시 시장 추가는 이 판단과 구별.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=166507&joSeq=60037199&chrClsCd=010202\",\"targets\":[\"choice:1\"],\"decree_evidence\":{\"citation\":\"대통령령 제17816호 부칙 제1조·본문 제97조제2항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\"}}",
+    "시행일 검토표 {\"ref\":\"basis:2\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제88조제5항\",\"mst\":\"166507\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"실시계획에 사업 설계도서·자금계획·시행기간·면적 등 명시; 변경 시 첨부 범위의 후속 개정과 구별\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=166507&joSeq=60037199&chrClsCd=010202\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:3\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제97조제2항\",\"mst\":\"169126\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"제정 시행령 제97조제2항: 장관이 지정한 시설사업 시행자의 실시계획을 그 장관이 인가한다. 2014년의 인용 조항 정비 및 준공검사 뒤 경미 변경의 별도 예외와 구별.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=169126&joSeq=64584579&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:4\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행규칙\",\"article\":\"제16조제1항\",\"mst\":\"166125\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2014-01-17\",\"citation\":\"국토교통부령 제63호 부칙 시행문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=150528&efYd=20140117\",\"note\":\"준공검사 후 실시계획 경미 변경의 적용 대상; 종전 규칙을 현행 상위법 단서에 대응시킨 연혁\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009469&lsiSeq=166125&joSeq=64801531&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:5\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행규칙\",\"article\":\"제16조제1항제1호\",\"mst\":\"166125\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"건설교통부령 제345호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58158&efYd=20030101\",\"note\":\"사업명칭 변경의 실시계획 인가 예외\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009469&lsiSeq=166125&joSeq=64801531&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:6\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제97조제1항제2호\",\"mst\":\"169126\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"실시계획에 사업 면적 또는 규모 명시\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=169126&joSeq=64584579&chrClsCd=010202\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:7\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제134조\",\"mst\":\"166507\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"시설사업 시행자의 처분에 대한 행정심판; 비행정청은 시행자 지정자에게 제기\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=166507&joSeq=60037309&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:8\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제97조제5항\",\"mst\":\"169126\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"분할시행 시 분할 지역별 실시계획 작성 가능\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=169126&joSeq=64584579&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:9\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제88조제2항\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"제정법 제88조제2항의 실시계획 인가 원칙 및 영 제97조제2항의 장관 지정 시행자에 대한 장관 인가. 대도시 시장 추가는 이 판단과 구별.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835537&chrClsCd=010202\",\"targets\":[\"choice:1\"],\"decree_evidence\":{\"citation\":\"대통령령 제17816호 부칙 제1조·본문 제97조제2항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\"}}",
+    "시행일 검토표 {\"ref\":\"basis:10\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제88조제5항\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"실시계획에 사업 설계도서·자금계획·시행기간·면적 등 명시; 변경 시 첨부 범위의 후속 개정과 구별\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835537&chrClsCd=010202\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:11\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제97조제2항\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"제정 시행령 제97조제2항: 장관이 지정한 시설사업 시행자의 실시계획을 그 장관이 인가한다. 2014년의 인용 조항 정비 및 준공검사 뒤 경미 변경의 별도 예외와 구별.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380217&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:12\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행규칙\",\"article\":\"제16조제1항\",\"mst\":\"291965\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2014-01-17\",\"citation\":\"국토교통부령 제63호 부칙 시행문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=150528&efYd=20140117\",\"note\":\"준공검사 후 사업명칭만 변경하는 경우의 실시계획 인가 예외. 2019-08-07 개정은 다른 호에 저촉되지 않는 경우로 한정하는 문구를 추가했다. 사업명칭 변경의 열거 자체는 2003-01-01(basis:5,13)이다.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009469&lsiSeq=291965&joSeq=100333853&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:13\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행규칙\",\"article\":\"제16조제1항제1호\",\"mst\":\"291965\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"건설교통부령 제345호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58158&efYd=20030101\",\"note\":\"사업명칭 변경의 실시계획 인가 예외\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009469&lsiSeq=291965&joSeq=100333853&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:14\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제97조제1항제2호\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"실시계획에 사업 면적 또는 규모 명시\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380217&chrClsCd=010202\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:15\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제134조\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"시설사업 시행자의 처분에 대한 행정심판; 비행정청은 시행자 지정자에게 제기\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835647&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:16\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제97조제5항\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"분할시행 시 분할 지역별 실시계획 작성 가능\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380217&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:17\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제88조제2항\",\"mst\":\"166507\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2014-01-17\",\"citation\":\"법률 제11922호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=142040&efYd=20140117\",\"note\":\"준공검사 후 경미한 사항을 변경하기 위한 실시계획에는 인가가 필요하지 않다는 예외. 제정법의 인가 원칙 및 대도시 시장 추가와 구별.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=166507&joSeq=60037199&chrClsCd=010202\",\"targets\":[\"choice:2\"],\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=142040&chrClsCd=010202\"}",
+    "시행일 검토표 {\"ref\":\"basis:18\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제88조제2항\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2014-01-17\",\"citation\":\"법률 제11922호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=142040&efYd=20140117\",\"note\":\"준공검사 후 경미한 사항을 변경하기 위한 실시계획에는 인가가 필요하지 않다는 예외. 제정법의 인가 원칙 및 대도시 시장 추가와 구별.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835537&chrClsCd=010202\",\"targets\":[\"choice:2\"],\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=142040&chrClsCd=010202\"}",
+    "독립 검토 — model:gpt-6.2-astra가 판단 규범의 시행일, 부칙·연혁 및 정답을 대조하여 수락했다."
+  ],
+  "content_sha256": "9dd24e97be5e68903a50593fd43d848556cbf87d3b839e35b54b5f2c2c1d9973",
+  "review_state": "accepted",
+  "revision": 3,
+  "issue_history": []
+}

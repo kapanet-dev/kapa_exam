@@ -1,0 +1,203 @@
+{
+  "status": "valid",
+  "answer": 3,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1023",
+      "paragraph": "12",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9861&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "실제 발생한 차입원가에서\n당해 차입금의 일시적 운용에서 생긴 투자수익을 차감한 금액을\n자본화가능차입원가로 결정한다.",
+      "quote_sha256": "f4890454d3abaffd87b71525fb26634d1d1cab8be1a3b5fd7b200ac52f259a0d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1023",
+      "paragraph": "14",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9861&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "당해 자산 관련 지출액에 자본화이자\n율을 적용하는 방식으로 자본화가능차입원가를 결정한다.",
+      "quote_sha256": "e431a82b8ca31f7eb0a20339667725f4ca3dc7fd639a88cc559dd62ddb14c2b7",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "16⑴",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "관세 및 환급불가능한 취득 관련 세금을 가산",
+      "quote_sha256": "203d8f2cb38d33dbef9bc00cf35e73b0556d8c46a3befe42db647e136042e8a9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "55",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "유형자산의 감가상각은 자산이 사용가능한 때부터 시작한다.",
+      "quote_sha256": "ae22a7b795869404c47e3a2f5bdf376204d231b5978a0a0121a97768980309ae",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2010-04-30(공고일, 의무 도입 전이지만 00.tex가 K-IFRS 계속 적용을 명시), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1023 문단 8·12·14·22; 1016 문단 16·55 — KASB 2009년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ③. 700+50+100+100×20%+(400−100)×10%=900. 자본화 종료는 개조 완료 시점; 그 해 감가상각할 운항·사용가능 기간이 별도로 주어지지 않음.",
+    "현행 판본 — 제1023호 29D에 따라 문단 14의 일반차입금 이자율 산정 규정은 2019-01-01 이후 개시연도부터 개정 적용된다. 발췌한 방법의 첫 문장은 2009년 말 통합본에도 같다. [3] 제1016호 16⑴은 두 판본에 공통인 직접 취득 관련 세금·관세 가산 구절만 발췌했다.",
+    "판단 규범 시행일 대조 — 제1023호 14: 2009년 말 본문 14 및 한29A.1: 가중평균 및 실제 발생액 상한. 2019년 특정 목적 차입금의 포함 시점 개정은 이 계산에 적용하지 않는다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "9aa3d5d6b231708eb59a82d9ec9a5b30817af0fbc601d521912645e28559328e",
+  "context_sha256": "7b87891b88897d5036dcd52513d2b5cb87abe96e30981f7c255d35c5e0ac0c98",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 2,
+  "issue_history": [],
+  "content_sha256": "cb16121b8b1f14440c63c3d4605542e3b9411d743293054ff45200d60c5bf7d9"
+}

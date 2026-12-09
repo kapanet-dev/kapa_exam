@@ -1,0 +1,94 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "53e6316640476e2e6d430c4b94087a95daaae10bd8e7ef9550562a73a65166de",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2024-04-12",
+      "case_number": "2023다309020, 309037",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=240669",
+      "retrieved_at": "2026-11-21",
+      "quote": "그런데 민법 제643조에서 정한 지상물매수청구권은 이른바 형성권이므로, 그 행사로써 곧바로 임대인과 임차인 사이에 임차 토지 지상의 건물에 관하여 매수청구권 행사 당시의 건물 시가를 대금으로 하는 매매계약이 체결된 것과 같은 효과가 발생한다.",
+      "quote_sha256": "fcbc7e8cf320794b41d739069aa523104e3c35f1c03de0a84203d30f0e381b0e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제37회 공고에 따라 시험일 2026-04-04 시행법을 적용한다. 원정답 1.",
+    "①②③④⑤ 순서(O 참·해당, X 거짓·비해당, ? 직접 근거 미완): 시험일 O X X X X / 2026-11-21 O X X X X.",
+    "명칭에 청구권이 들어가지만 권리 행사로 매매가 성립하므로 작용별 분류는 형성권 하나이다.",
+    "민법 연혁·개정이유와 시행본 확인: 두 시점 모두 MST 284415(2026-03-17 시행). 후속 판례는 2026-11-21 국가법령정보센터 precSc.do에서 선고일 2026-04-05부터 기준일까지 “지상물매수청구권”로 조회한 범위이며 전수조사는 아니다."
+  ],
+  "content_sha256": "b11dcead5e8aea50ac086c179301ed4effe558be8b98946488f95ffd9c0b92e3"
+}

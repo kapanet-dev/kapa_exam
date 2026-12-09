@@ -1,0 +1,929 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "accounting",
+  "round": "24",
+  "rows": [
+    {
+      "id": "accounting/24/01",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-framework",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "재무제표 구성요소 인식"
+      },
+      "blind": {
+        "id": "accounting/24/01",
+        "printed": 1,
+        "primary": "accounting-framework",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "자본은 소유주 지분의 공정가치가 아닌 인식한 자산에서 부채를 차감한 잔여지분이다."
+      }
+    },
+    {
+      "id": "accounting/24/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-statements",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "포괄손익계산서 표시"
+      },
+      "blind": {
+        "id": "accounting/24/02",
+        "printed": 2,
+        "primary": "accounting-statements",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "당시 포괄손익계산서의 영업손익 구분표시와 기타포괄손익 관련 표시 규정을 판별한다."
+      }
+    },
+    {
+      "id": "accounting/24/03",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-impairment",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "손상차손 환입과 당기손익"
+      },
+      "blind": {
+        "id": "accounting/24/03",
+        "printed": 3,
+        "primary": "accounting-impairment",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "손상 후 상각과 손상 없었을 장부금액의 한도를 적용한 환입의 순손익효과를 구한다."
+      }
+    },
+    {
+      "id": "accounting/24/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-ppe",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "유형자산 재평가손실"
+      },
+      "blind": {
+        "id": "accounting/24/04",
+        "printed": 4,
+        "primary": "accounting-ppe",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "감가상각 후 재평가 감소분에서 기존 재평가잉여금을 먼저 차감한다."
+      }
+    },
+    {
+      "id": "accounting/24/05",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/05",
+        "printed": 5,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-ppe",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "재평가이익과 재평가잉여금"
+      },
+      "blind": {
+        "id": "accounting/24/05",
+        "printed": 5,
+        "primary": "accounting-ppe",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "변경된 상각으로 재평가 직전 장부금액을 구한 뒤 증가분을 과거 손실 환입과 잉여금으로 나눈다."
+      }
+    },
+    {
+      "id": "accounting/24/06",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/06",
+        "printed": 6,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-borrowing",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "자본화 차입원가 역산"
+      },
+      "blind": {
+        "id": "accounting/24/06",
+        "printed": 6,
+        "primary": "accounting-borrowing",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "일반차입금 자본화액에서 가중평균지출을 역산해 특정차입금 투입액을 구한다."
+      }
+    },
+    {
+      "id": "accounting/24/07",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/07",
+        "printed": 7,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-grants",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "정부보조금 차감과 장부금액"
+      },
+      "blind": {
+        "id": "accounting/24/07",
+        "printed": 7,
+        "primary": "accounting-grants",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "정부보조금 차감 후 상각대상금액에 연수합계법을 적용해 순장부금액을 측정한다."
+      }
+    },
+    {
+      "id": "accounting/24/08",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/08",
+        "printed": 8,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-ppe",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "철거대상 건물 포함 토지취득원가"
+      },
+      "blind": {
+        "id": "accounting/24/08",
+        "printed": 8,
+        "primary": "accounting-ppe",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "즉시 철거 목적의 건물을 포함한 일괄 대가와 순철거비를 토지의 원가에 귀속한다."
+      }
+    },
+    {
+      "id": "accounting/24/09",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/09",
+        "printed": 9,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-investment-property",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "자가사용에서 투자부동산으로 전환"
+      },
+      "blind": {
+        "id": "accounting/24/09",
+        "printed": 9,
+        "primary": "accounting-investment-property",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "자가사용 부동산을 공정가치 투자부동산으로 전환하는 시점의 차이 중 당기손익분을 판별한다."
+      }
+    },
+    {
+      "id": "accounting/24/10",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/10",
+        "printed": 10,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-intangible",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "무형자산 최초 인식"
+      },
+      "blind": {
+        "id": "accounting/24/10",
+        "printed": 10,
+        "primary": "accounting-intangible",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "무형자산 최초 측정 기준인 원가와 자본화할 직접 지출을 판별한다."
+      }
+    },
+    {
+      "id": "accounting/24/11",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/11",
+        "printed": 11,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-inventory",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "소매재고법과 평가손실"
+      },
+      "blind": {
+        "id": "accounting/24/11",
+        "printed": 11,
+        "primary": "accounting-inventory",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "소매재고법의 평균법과 선입선출법 원가율을 각각 적용하고 순실현가능가치와 비교한다."
+      }
+    },
+    {
+      "id": "accounting/24/12",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/12",
+        "printed": 12,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-inventory",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "재고자산 측정방법"
+      },
+      "blind": {
+        "id": "accounting/24/12",
+        "printed": 12,
+        "primary": "accounting-inventory",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "표준원가법은 실제 재고원가와 유사할 때 측정 편의로 사용할 수 있다."
+      }
+    },
+    {
+      "id": "accounting/24/13",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/13",
+        "printed": 13,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-inventory",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "재고자산 저가평가"
+      },
+      "blind": {
+        "id": "accounting/24/13",
+        "printed": 13,
+        "primary": "accounting-inventory",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "완제품이 원가 이상으로 회수될 때 해당 원재료를 감액하지 않고 상품의 순실현가능가치 하락만 반영한다."
+      }
+    },
+    {
+      "id": "accounting/24/14",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/14",
+        "printed": 14,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-revenue",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "판매 및 용역의 수익인식"
+      },
+      "blind": {
+        "id": "accounting/24/14",
+        "printed": 14,
+        "primary": "accounting-revenue",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "당시 기준에서 광고매체와 광고제작용역의 차이 및 제작 진행률 인식을 판별한다."
+      }
+    },
+    {
+      "id": "accounting/24/15",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/15",
+        "printed": 15,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-inventory",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "원가흐름가정과 매출총이익"
+      },
+      "blind": {
+        "id": "accounting/24/15",
+        "printed": 15,
+        "primary": "accounting-inventory",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "두 원가흐름 가정의 기초·기말 재고 차이로 매출원가와 매출총이익을 조정한다."
+      }
+    },
+    {
+      "id": "accounting/24/16",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/16",
+        "printed": 16,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-financial-instruments",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "매도가능 채무증권 평가"
+      },
+      "blind": {
+        "id": "accounting/24/16",
+        "printed": 16,
+        "primary": "accounting-financial-instruments",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "매도가능채권의 상각후원가와 경과이자를 일관되게 반영한 기말 공정가치를 비교한다."
+      }
+    },
+    {
+      "id": "accounting/24/17",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/17",
+        "printed": 17,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-financial-instruments",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "매도가능 지분증권 처분손익"
+      },
+      "blind": {
+        "id": "accounting/24/17",
+        "printed": 17,
+        "primary": "accounting-financial-instruments",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "당시 매도가능지분 처분 시 평가누계액을 재분류하여 수수료 포함 원가 대비 손익을 인식한다."
+      }
+    },
+    {
+      "id": "accounting/24/18",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/18",
+        "printed": 18,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-bonds",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "사채 이자지급일 사이 발행"
+      },
+      "blind": {
+        "id": "accounting/24/18",
+        "printed": 18,
+        "primary": "accounting-bonds",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "권면일 후 발행 시 경과이자를 포함한 최초 부채 증가액을 산정한다."
+      }
+    },
+    {
+      "id": "accounting/24/19",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/19",
+        "printed": 19,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-bonds",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "전환사채 전환과 자본"
+      },
+      "blind": {
+        "id": "accounting/24/19",
+        "printed": 19,
+        "primary": "accounting-bonds",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "전환사채 부채요소를 상각후원가로 계산하여 전환분의 자본총계 증가액을 구한다."
+      }
+    },
+    {
+      "id": "accounting/24/20",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/20",
+        "printed": 20,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-revenue",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "진행기준 미청구공사"
+      },
+      "blind": {
+        "id": "accounting/24/20",
+        "printed": 20,
+        "primary": "accounting-revenue",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "변경 계약금액과 원가 진행률로 누적수익을 구하고 누적 청구액과 비교한다."
+      }
+    },
+    {
+      "id": "accounting/24/21",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/21",
+        "printed": 21,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-cycle",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "채권 채무와 재고 계정흐름에서 매출총이익"
+      },
+      "blind": {
+        "id": "accounting/24/21",
+        "printed": 21,
+        "primary": "accounting-cycle",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "채권·채무와 현금 변동에서 매출·매입을 복원한 뒤 재고 조정을 거쳐 매출총이익을 구한다."
+      }
+    },
+    {
+      "id": "accounting/24/22",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/22",
+        "printed": 22,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-errors",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "재고자산 오류의 비교재무제표 수정"
+      },
+      "blind": {
+        "id": "accounting/24/22",
+        "printed": 22,
+        "primary": "accounting-errors",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "기말재고 오류가 다음 해 매출원가로 역전되어 누적 이익잉여금에서 상쇄됨을 판별한다."
+      }
+    },
+    {
+      "id": "accounting/24/23",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/23",
+        "printed": 23,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-cash-flow",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "영업현금흐름 간접법 역산"
+      },
+      "blind": {
+        "id": "accounting/24/23",
+        "printed": 23,
+        "primary": "accounting-cash-flow",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "운전자본 변동과 비현금 조정을 간접법의 역방향으로 적용해 순이익을 복원한다."
+      }
+    },
+    {
+      "id": "accounting/24/24",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/24",
+        "printed": 24,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-leases",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "금융리스 내재이자율과 자산 공정가치"
+      },
+      "blind": {
+        "id": "accounting/24/24",
+        "printed": 24,
+        "primary": "accounting-leases",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "제공자 내재이자율로 리스료와 잔존가치를 할인하고 개설직접원가를 분리한다."
+      }
+    },
+    {
+      "id": "accounting/24/25",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/25",
+        "printed": 25,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-financial-instruments",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "받을어음 할인 처분손실"
+      },
+      "blind": {
+        "id": "accounting/24/25",
+        "printed": 25,
+        "primary": "accounting-financial-instruments",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "제거되는 이자부어음의 만기액 할인대금과 경과이자 포함 장부금액을 비교한다."
+      }
+    },
+    {
+      "id": "accounting/24/26",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/26",
+        "printed": 26,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-share-pay",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "현금결제형 주식기준보상"
+      },
+      "blind": {
+        "id": "accounting/24/26",
+        "printed": 26,
+        "primary": "accounting-share-pay",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "현금결제형 주식기준보상 부채의 공정가치 재측정차이는 당기손익으로 처리한다."
+      }
+    },
+    {
+      "id": "accounting/24/27",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/27",
+        "printed": 27,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-business-combination",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "취득일 우발부채를 반영한 영업권"
+      },
+      "blind": {
+        "id": "accounting/24/27",
+        "printed": 27,
+        "primary": "accounting-business-combination",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "취득법상 개별 장부에 미인식한 우발부채까지 취득일에 측정하여 영업권을 구한다."
+      }
+    },
+    {
+      "id": "accounting/24/28",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/28",
+        "printed": 28,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-ratios",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "거래가 유동비율 부채비율에 미치는 영향"
+      },
+      "blind": {
+        "id": "accounting/24/28",
+        "printed": 28,
+        "primary": "accounting-ratios",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "현금으로 장기부채를 상환할 때 유동비율과 부채비율이 함께 하락하는지 판별한다."
+      }
+    },
+    {
+      "id": "accounting/24/29",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/29",
+        "printed": 29,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-equity",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "주식발행초과금"
+      },
+      "blind": {
+        "id": "accounting/24/29",
+        "printed": 29,
+        "primary": "accounting-equity",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "일괄 현금발행과 토지 현물출자에서 보통주 액면초과 발행금액을 산정한다."
+      }
+    },
+    {
+      "id": "accounting/24/30",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/30",
+        "printed": 30,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-consolidation",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "관계기업 지분법"
+      },
+      "blind": {
+        "id": "accounting/24/30",
+        "printed": 30,
+        "primary": "accounting-consolidation",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "관계기업의 공정가치 차이 실현·손익·기타포괄손익·배당을 지분법 투자잔액에 반영한다."
+      }
+    },
+    {
+      "id": "accounting/24/31",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/31",
+        "printed": 31,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-allocation",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "보조부문 상호배부"
+      },
+      "blind": {
+        "id": "accounting/24/31",
+        "printed": 31,
+        "primary": "accounting-allocation",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "자가용역을 제외하고 보조부문 상호용역을 연립해 조립부문에 배부한다."
+      }
+    },
+    {
+      "id": "accounting/24/32",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/32",
+        "printed": 32,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-allocation",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "활동기준 원가배분"
+      },
+      "blind": {
+        "id": "accounting/24/32",
+        "printed": 32,
+        "primary": "accounting-allocation",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "단일 배부기준과 다수 활동동인에 따른 일반관리비 귀속액을 비교한다."
+      }
+    },
+    {
+      "id": "accounting/24/33",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/33",
+        "printed": 33,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-process",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "완성품환산량과 완성도"
+      },
+      "blind": {
+        "id": "accounting/24/33",
+        "printed": 33,
+        "primary": "accounting-process",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "재료와 가공의 완성품환산량 차이로 기말재공품 가공 완성도를 구한다."
+      }
+    },
+    {
+      "id": "accounting/24/34",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/34",
+        "printed": 34,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-job",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "개별 정상원가 제품제조원가"
+      },
+      "blind": {
+        "id": "accounting/24/34",
+        "printed": 34,
+        "primary": "accounting-job",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "예정배부율로 제조간접원가를 작업에 배부하고 당기 완성작업 제조원가를 집계한다."
+      }
+    },
+    {
+      "id": "accounting/24/35",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/35",
+        "printed": 35,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-joint",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "순실현가치 결합원가 배부"
+      },
+      "blind": {
+        "id": "accounting/24/35",
+        "printed": 35,
+        "primary": "accounting-joint",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "제품별 순실현가치로 결합원가를 배부하고 단위당 매출총이익을 비교한다."
+      }
+    },
+    {
+      "id": "accounting/24/36",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/36",
+        "printed": 36,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-relevant",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "유휴능력 특별주문"
+      },
+      "blind": {
+        "id": "accounting/24/36",
+        "printed": 36,
+        "primary": "accounting-relevant",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "유휴능력에서 특별주문 수입과 증분 제조·판매원가만 비교한다."
+      }
+    },
+    {
+      "id": "accounting/24/37",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/37",
+        "printed": 37,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-absorption",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "전부원가와 변동원가 이익 차이"
+      },
+      "blind": {
+        "id": "accounting/24/37",
+        "printed": 37,
+        "primary": "accounting-absorption",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "기초·기말 제품재고에 포함된 고정간접원가 차이로 전부원가 이익을 변동원가 이익으로 환산한다."
+      }
+    },
+    {
+      "id": "accounting/24/38",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/38",
+        "printed": 38,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-performance",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "유휴능력 사내대체가격"
+      },
+      "blind": {
+        "id": "accounting/24/38",
+        "printed": 38,
+        "primary": "accounting-performance",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "유휴생산능력 때문에 기회원가가 없어 증분제조원가가 최소 사내대체가격이다."
+      }
+    },
+    {
+      "id": "accounting/24/39",
+      "classification": "agree",
+      "proposed": {
+        "id": "accounting/24/39",
+        "printed": 39,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-standard",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "직접노무 능률차이"
+      },
+      "blind": {
+        "id": "accounting/24/39",
+        "printed": 39,
+        "primary": "accounting-standard",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "허용표준 직접노무시간과 실제시간 차이에 표준임률을 곱하여 능률차이를 구한다."
+      }
+    },
+    {
+      "id": "accounting/24/40",
+      "classification": "disagree",
+      "proposed": {
+        "id": "accounting/24/40",
+        "printed": 40,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "accounting-cost-flow",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "품질원가 중 외부실패원가 분류"
+      },
+      "blind": {
+        "id": "accounting/24/40",
+        "printed": 40,
+        "primary": "accounting-strategic",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "품질원가 관리에서 판매 후 보증·고객서비스·판매기회 상실을 외부실패원가로 분류한다."
+      }
+    }
+  ]
+}

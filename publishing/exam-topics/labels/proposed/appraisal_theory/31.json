@@ -1,0 +1,61 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "31",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "appraisal_theory/31/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-purpose",
+      "secondary": [
+        "appraisal-theory-types",
+        "appraisal-theory-multiple-appraisals"
+      ],
+      "confidence": "low",
+      "reason": "두 혼합 물음의 공통 중심은 감정평가의 개념과 필요성; 시장가치 비교·복수평가 독립 요구"
+    },
+    {
+      "id": "appraisal_theory/31/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-disclosure",
+      "secondary": [
+        "appraisal-theory-comparison"
+      ],
+      "confidence": "low",
+      "reason": "공시지가기준법과 개별공시지가 및 거래사례비교법의 관계; 두 15점 물음 중 앞선 공시 논점"
+    },
+    {
+      "id": "appraisal_theory/31/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-purpose-app",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "종전자산과 보상 평가의 목적별 기준과 개발이익 비교"
+    },
+    {
+      "id": "appraisal_theory/31/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-terms",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "현황기준 원칙의 예외와 사례"
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

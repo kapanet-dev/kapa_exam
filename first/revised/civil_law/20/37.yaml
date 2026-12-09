@@ -1,0 +1,257 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "as_of": "2026-11-21",
+  "revision": 1,
+  "issue_history": [],
+  "original_sha256": "af3466aefd61e0a53d3969f21ff7ffab0e70047956ed17b0c4f3c8767f418cf5",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "0f2113ceee369805c4f4a8dcd97d765cc903a461fc1639cc51e3a02f2a265aad",
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "changes": [],
+  "basis": [
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제166조 제1항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J166:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①소멸시효는 권리를 행사할 수 있는 때로부터 진행한다.",
+      "quote_sha256": "5bc897b01662550f5a24d9c8fd1c71a3f24957652efaa2681fc99d18037c57e0",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제166조 제2항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J166:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②부작위를 목적으로 하는 채권의 소멸시효는 위반행위를 한 때로부터 진행한다.",
+      "quote_sha256": "7c4b43014a5f26b7729720feb42f67165d304d8592085d0945d53158d829c235",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2017-07-18",
+      "case_number": "2017다9039, 9046",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=195439",
+      "retrieved_at": "2026-11-21",
+      "quote": "가.  부당이득반환청구권은 법률상 원인 없이 타인의 재산 또는 노무로 인하여 이익을 얻고 이로 인하여 타인에게 손해를 가한 경우에 성립하며, 그 성립과 동시에 권리를 행사할 수 있으므로 청구권이 성립한 때부터 소멸시효가 진행한다(대법원 2008. 12. 11. 선고 2008다47886 판결 등 참조).",
+      "quote_sha256": "073a84b24266bc0d7b53ff53ff6c819229523cace919c98987ab7a82db88c435",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2026-01-22",
+      "case_number": "2023다285162",
+      "en_banc": true,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616527",
+      "retrieved_at": "2026-11-21",
+      "quote": "민법 제166조 제1항에 따른 소멸시효 기산점인 ‘권리를 행사할 수 있는 때’의 궁극적 판단 기준은 ‘권리행사의 객관적, 합리적 기대가능성’이다. 그러므로 불법행위로 인한 손해배상청구권 행사의 객관적, 합리적 기대가능성을 부정하는 사유가 있다면 그것이 일반적으로 이해되는 법률상 장애사유가 아니라도 민법 제766조 제1항의 단기소멸시효가 진행하지 않는다고 보아야 한다. 이때 권리행사의 객관적, 합리적 기대가능성이 있는지는 소멸시효 제도의 취지와 더불어 권리의 목적과 성격, 채권자와 채무자의 특성과 상호 관계, 사안의 유형과 맥락 등을 두루 규범적으로 고려하여 권리행사가 문제 되는 시점의 일반인을 기준으로 판단하여야 한다.",
+      "quote_sha256": "7546b6b375954a50f814543ffcb468b8dd8240c81b7871bd73185203262df41c",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1993-12-14",
+      "case_number": "93다27314",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200778",
+      "retrieved_at": "2026-11-21",
+      "quote": "점포의 임대차 청약을 하면서 청약금을 지급하고 점포에 입주하여 점유하였으나 임대차계약의 체결이 거절된 경우 점포임대차 청약금반환채권이 점포명도의무와 동시이행 관계에 있다 하더라도 청약금반환의무자는 청약자로부터 점포명도의무의 이행제공을 받을 때까지 청약금의 지급을 거절할 수 있는데 지나지 아니하므로 청약금반환채권은 청약에 대한 거절이 확정된 때 이후부터 소멸시효가 진행한다.",
+      "quote_sha256": "c6c1ffbe81243a874de79e4621fe99619bdec1b45c4f5a154d1493cf92574181",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2022-09-29",
+      "case_number": "2019다204593",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=231445",
+      "retrieved_at": "2026-11-21",
+      "quote": "당사자가 불확정한 사실이 발생한 때를 이행기로 정하였다면 그 사실이 발생한 때는 물론 그 사실의 발생이 불가능하게 된 때에도 이행기가 도래하였다고 보아야 한다",
+      "quote_sha256": "6a3a23227fc08ba637cdd2893161426554b90b2916375e7e5e9446a480bc13e0",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1982-01-19",
+      "case_number": "80다2626",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=207018",
+      "retrieved_at": "2026-11-21",
+      "quote": "이행기가 정해진 채권은 그 기한이 도래한 때부터 소멸시효가 진행한다.",
+      "quote_sha256": "952be22040e57398dde5d1d7d96492c60f89e9ddbbc7da7c84ac2c9f49d8f880",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "수원고등법원",
+      "decision_on": "2021-05-13",
+      "case_number": "2020나10196",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=218383",
+      "retrieved_at": "2026-11-21",
+      "quote": "이 사건 공사대금채권은 사용승인 후 4개월이 경과한 시점인 2014. 7. 7.에 불확정기한이 도래하였다. 나아가 이 사건 공사대금채권은 3년간 행사하지 아니하면 소멸시효가 완성되는데(민법 제163조 제3호), 원고가 이 사건 공사대금채권의 이행기인 위 2014. 7. 7.부터 3년이 경과한 2017. 10. 19. 이 사건 소를 제기한 사실은 기록상 명백하다.",
+      "quote_sha256": "5990d781e28e017e0cd77a29101afedbdc3905942d13b38cda5f610714617bc9",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "명제 ㄱ–ㄹ | 2009-07-05 원문(출제 의도): ○ ○ ○ × | 2026-11-21 원문: ○ ○ ○ × (○ 참, × 거짓, ? 미확정).",
+    "ㄴ 부작위 위반일, ㄷ 부당이득반환청구권 성립시가 원칙이다. 2023다285162는 불법행위 손해배상청구권의 단기시효에 대한 판시로, 이 판결만으로 일반 부당이득채권의 기산점을 일률적으로 옮기지 않았다. ㄹ 동시이행항변권은 청구권 행사 자체의 법률상 장애가 아니다.",
+    "현행성 탐색(2026-11-20): 국가법령정보센터 판례 전체검색. 검색어: 부당이득반환청구권 권리행사 장애 소멸시효 전원합의체, 불확정기한 소멸시효 도래한 때, 동시이행항변권 소멸시효 기산점, 부당이득반환청구권 성립과 동시에 소멸시효, 불확정기한이 도래 소멸시효. 검색 결과의 부재 자체를 근거로 삼지 않았다.",
+    "민법 연혁 대조: 2008. 1. 1. 시행본과 2026. 3. 17. 시행본의 제166조 (같은 문언).",
+    "2026-11-21 국가법령정보센터: 80다2626은 이행기가 정해진 채권의 기한 도래를, 2020나10196은 불확정기한인 공사대금의 이행기가 객관적으로 도래한 날짜를 시효 기산점으로 삼았다. 이행지체를 위한 통지나 동시이행의 제공과 혼동하지 않는다. ㄱ·ㄴ·ㄷ은 참, ㄹ은 거짓이므로 ①이다."
+  ]
+}

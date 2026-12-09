@@ -1,0 +1,31 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "accounting/25/03",
+      "decision": "blind",
+      "primary": "accounting-bonds",
+      "secondary_accepted": [],
+      "reason": "어음할인을 차입거래로 명시했으므로 양도손익이 아닌 차입원금 수취액과 당기 귀속 조달이자를 구한다."
+    },
+    {
+      "id": "accounting/25/12",
+      "decision": "proposed",
+      "primary": "accounting-inventory",
+      "secondary_accepted": [],
+      "reason": "판매·위탁·운송 조건은 기말재고 귀속을 정하는 자료이며 결과로 요구하는 것은 매출원가뿐이다."
+    },
+    {
+      "id": "accounting/25/22",
+      "decision": "blind",
+      "primary": "accounting-intangible",
+      "secondary_accepted": [
+        "accounting-business-combination"
+      ],
+      "reason": "개별 지출의 무형자산 인식과 별도로 ㅁ은 사업 취득대가가 식별순자산 공정가치를 초과한 영업권 사례를 판별한다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

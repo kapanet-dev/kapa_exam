@@ -1,0 +1,941 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "economics",
+  "round": "19",
+  "rows": [
+    {
+      "id": "economics/19/01",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-scarcity",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "포기한 비디오 감상의 기회비용"
+      },
+      "blind": {
+        "id": "economics/19/01",
+        "printed": 1,
+        "primary": "economics-scarcity",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "아르바이트를 선택하며 포기한 대안의 즐거움이 기회비용이다."
+      }
+    },
+    {
+      "id": "economics/19/02",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "economics/19/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-fx-parity",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "구매력·이자율평가에서 환율과 물가상승률 추론"
+      },
+      "blind": {
+        "id": "economics/19/02",
+        "printed": 2,
+        "primary": "economics-fx-parity",
+        "secondary": [
+          "economics-interest"
+        ],
+        "confidence": "high",
+        "reason": "구매력·이자율평가로 예상 환율과 양국 물가를 연결하며, 한국 실질금리는 주어진 수치에서 별도로 구한다."
+      }
+    },
+    {
+      "id": "economics/19/03",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-tax-incidence",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "생산자 과세 후 균형거래량과 세수"
+      },
+      "blind": {
+        "id": "economics/19/03",
+        "printed": 3,
+        "primary": "economics-tax-incidence",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "생산자 종량세가 만든 가격 쐐기로 과세 후 거래량과 세수를 구한다."
+      }
+    },
+    {
+      "id": "economics/19/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-solow",
+        "secondary": [
+          "economics-golden-rule"
+        ],
+        "confidence": "low",
+        "reason": "저축·인구증가와 균제상태 및 수렴"
+      },
+      "blind": {
+        "id": "economics/19/04",
+        "printed": 4,
+        "primary": "economics-solow",
+        "secondary": [
+          "economics-golden-rule"
+        ],
+        "confidence": "high",
+        "reason": "인구·저축과 균제상태로의 수렴이 대표이며 요소소득별 저축의 황금률 달성 여부는 별도다."
+      }
+    },
+    {
+      "id": "economics/19/05",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/05",
+        "printed": 5,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-interest",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "명목금리 과세 후 실질이자율"
+      },
+      "blind": {
+        "id": "economics/19/05",
+        "printed": 5,
+        "primary": "economics-interest",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "명목 이자소득에 과세한 뒤 물가상승률을 반영해 세후 실질금리를 구한다."
+      }
+    },
+    {
+      "id": "economics/19/06",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/06",
+        "printed": 6,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-specialization",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "기회비용에 따른 비교우위와 교역"
+      },
+      "blind": {
+        "id": "economics/19/06",
+        "printed": 6,
+        "primary": "economics-specialization",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "절대우위가 아닌 낮은 기회비용과 상호 교역 이득을 판단한다."
+      }
+    },
+    {
+      "id": "economics/19/07",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/07",
+        "printed": 7,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-open-income",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "수입누출을 반영한 정부지출 승수"
+      },
+      "blind": {
+        "id": "economics/19/07",
+        "printed": 7,
+        "primary": "economics-open-income",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "수입의 소득 누출을 뺀 개방경제 재정지출 승수를 적용한다."
+      }
+    },
+    {
+      "id": "economics/19/08",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/08",
+        "printed": 8,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-investment",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "토빈 q와 투자 결정"
+      },
+      "blind": {
+        "id": "economics/19/08",
+        "printed": 8,
+        "primary": "economics-investment",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "토빈 q를 시장가치와 대체비용의 비로 보고 한계생산 증가의 효과를 판단한다."
+      }
+    },
+    {
+      "id": "economics/19/09",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/09",
+        "printed": 9,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-asymmetry",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "보험·성과급과 도덕적 해이"
+      },
+      "blind": {
+        "id": "economics/19/09",
+        "printed": 9,
+        "primary": "economics-asymmetry",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "계약 후의 숨은 행동을 자기부담금·성과급으로 통제하는 문제다."
+      }
+    },
+    {
+      "id": "economics/19/10",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/10",
+        "printed": 10,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-consumption",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "항상소득가설과 소비성향"
+      },
+      "blind": {
+        "id": "economics/19/10",
+        "printed": 10,
+        "primary": "economics-consumption",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "일시소득 증가에 소비가 덜 반응해 평균소비성향이 하락하는지 묻는다."
+      }
+    },
+    {
+      "id": "economics/19/11",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/11",
+        "printed": 11,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-money-supply",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "현금비율·준비율 및 본원통화의 통화공급 효과"
+      },
+      "blind": {
+        "id": "economics/19/11",
+        "printed": 11,
+        "primary": "economics-money-supply",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "현금·지준 비율의 승수 효과와 중앙은행 거래의 본원통화 효과를 판단한다."
+      }
+    },
+    {
+      "id": "economics/19/12",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/12",
+        "printed": 12,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-monopolistic",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "독점적 경쟁의 장기균형 생산량"
+      },
+      "blind": {
+        "id": "economics/19/12",
+        "printed": 12,
+        "primary": "economics-monopolistic",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "독점적 경쟁 장기균형 생산량과 가격=한계비용 생산량을 비교한다."
+      }
+    },
+    {
+      "id": "economics/19/13",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/13",
+        "printed": 13,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-money-supply",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "현금·예금·지급준비금으로 본원통화와 M1 산출"
+      },
+      "blind": {
+        "id": "economics/19/13",
+        "printed": 13,
+        "primary": "economics-money-supply",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "지급준비금과 비율로 현금·예금을 복원해 본원통화와 M1을 계산한다."
+      }
+    },
+    {
+      "id": "economics/19/14",
+      "classification": "disagree",
+      "proposed": {
+        "id": "economics/19/14",
+        "printed": 14,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-fiscal",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "소득계층별 물품세 부담의 역진성"
+      },
+      "blind": {
+        "id": "economics/19/14",
+        "printed": 14,
+        "primary": "economics-tax-incidence",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "소득 대비 물품세 부담이 저소득층에서 더 커지는 역진성을 판별한다."
+      }
+    },
+    {
+      "id": "economics/19/15",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "economics/19/15",
+        "printed": 15,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-rules",
+        "secondary": [
+          "economics-policy-lags"
+        ],
+        "confidence": "low",
+        "reason": "재량 대비 준칙과 시간불일치"
+      },
+      "blind": {
+        "id": "economics/19/15",
+        "printed": 15,
+        "primary": "economics-rules",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "시간불일치와 조정속도·정책시차를 모두 준칙 대 재량의 선택 기준으로 판단한다."
+      }
+    },
+    {
+      "id": "economics/19/16",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/16",
+        "printed": 16,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-fx",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "수출입·자본이동에 따른 원화가치"
+      },
+      "blind": {
+        "id": "economics/19/16",
+        "printed": 16,
+        "primary": "economics-fx",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "해외투자와 수입대금 증가가 외화 수요를 늘려 원화를 절하시키는지 묻는다."
+      }
+    },
+    {
+      "id": "economics/19/17",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "economics/19/17",
+        "printed": 17,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-game",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "정책 보수표에서 전략 및 파레토 개선 판단"
+      },
+      "blind": {
+        "id": "economics/19/17",
+        "printed": 17,
+        "primary": "economics-game",
+        "secondary": [
+          "economics-pareto"
+        ],
+        "confidence": "medium",
+        "reason": "정책 보수표로 각국의 최적 대응을 판단하고, 공동 중립의 파레토 효율성도 따로 확인한다."
+      }
+    },
+    {
+      "id": "economics/19/18",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/18",
+        "printed": 18,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-fiscal",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "정부부채와 리카도 대등정리의 성립 조건"
+      },
+      "blind": {
+        "id": "economics/19/18",
+        "printed": 18,
+        "primary": "economics-fiscal",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "국채 발행과 조세가 대등해질 리카도 대등정리의 성립 전제를 묻는다."
+      }
+    },
+    {
+      "id": "economics/19/19",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/19",
+        "printed": 19,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-exchange-regimes",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "고정환율의 외환개입 및 통화정책 제약"
+      },
+      "blind": {
+        "id": "economics/19/19",
+        "printed": 19,
+        "primary": "economics-exchange-regimes",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "고정환율 방어를 위한 외환 개입과 국내 통화정책 제약을 판별한다."
+      }
+    },
+    {
+      "id": "economics/19/20",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "economics/19/20",
+        "printed": 20,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-production",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "생산함수의 요소별 한계생산 체감"
+      },
+      "blind": {
+        "id": "economics/19/20",
+        "printed": 20,
+        "primary": "economics-production",
+        "secondary": [
+          "economics-cost"
+        ],
+        "confidence": "high",
+        "reason": "생산함수의 한계생산 체감·규모수익이 중심이며 동일 요소가격에서의 최적 투입비는 별도 조건이다."
+      }
+    },
+    {
+      "id": "economics/19/21",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/21",
+        "printed": 21,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-interest",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "통화증가와 장기 명목이자율의 피셔효과"
+      },
+      "blind": {
+        "id": "economics/19/21",
+        "printed": 21,
+        "primary": "economics-interest",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "장기 인플레이션 상승이 피셔효과를 통해 명목금리를 올리는지가 판별점이다."
+      }
+    },
+    {
+      "id": "economics/19/22",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/22",
+        "printed": 22,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-unemployment",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "실업률과 경제활동참가율로 취업자 산출"
+      },
+      "blind": {
+        "id": "economics/19/22",
+        "printed": 22,
+        "primary": "economics-unemployment",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "참가율의 모집단과 실업률의 분모를 구분해 취업자를 역산한다."
+      }
+    },
+    {
+      "id": "economics/19/23",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/23",
+        "printed": 23,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-monopoly",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "독점의 한계수입 조건과 수요탄력성"
+      },
+      "blind": {
+        "id": "economics/19/23",
+        "printed": 23,
+        "primary": "economics-monopoly",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "독점의 MR=MC 조건에서 MC가 0이면 수요가 단위탄력적이다."
+      }
+    },
+    {
+      "id": "economics/19/24",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/24",
+        "printed": 24,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-monopsony",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "수요독점자의 한계요소비용과 고용"
+      },
+      "blind": {
+        "id": "economics/19/24",
+        "printed": 24,
+        "primary": "economics-monopsony",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "요소 수요독점의 한계요소비용을 한계생산물가치와 일치시킨다."
+      }
+    },
+    {
+      "id": "economics/19/25",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/25",
+        "printed": 25,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-consumer-opt",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "콥더글러스 효용의 최적 소비"
+      },
+      "blind": {
+        "id": "economics/19/25",
+        "printed": 25,
+        "primary": "economics-consumer-opt",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "대칭 콥더글러스 선호에서 동일 가격일 때 최적 소비량이 같다."
+      }
+    },
+    {
+      "id": "economics/19/26",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/26",
+        "printed": 26,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-macro-schools",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "거시학파별 정책효과와 가정 비교"
+      },
+      "blind": {
+        "id": "economics/19/26",
+        "printed": 26,
+        "primary": "economics-macro-schools",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "새고전·새케인즈 및 통화론의 정책 유효성 전제를 대조한다."
+      }
+    },
+    {
+      "id": "economics/19/27",
+      "classification": "disagree",
+      "proposed": {
+        "id": "economics/19/27",
+        "printed": 27,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-revealed",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "소득소비곡선에서 열등재와 엥겔곡선 도출"
+      },
+      "blind": {
+        "id": "economics/19/27",
+        "printed": 27,
+        "primary": "economics-demand-effects",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "소득소비곡선의 음의 기울기에서 소득 증가에 따른 열등재와 정상재를 식별한다."
+      }
+    },
+    {
+      "id": "economics/19/28",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/28",
+        "printed": 28,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-multiplier",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "정부지출과 조세의 상대적 승수로 총수요 유지"
+      },
+      "blind": {
+        "id": "economics/19/28",
+        "printed": 28,
+        "primary": "economics-multiplier",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "물가가 오르지 않도록 정부지출 효과를 더 작은 절대 조세승수로 상쇄한다."
+      }
+    },
+    {
+      "id": "economics/19/29",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/29",
+        "printed": 29,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-elasticity",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "일정 지출비중에서 가격탄력성 판단"
+      },
+      "blind": {
+        "id": "economics/19/29",
+        "printed": 29,
+        "primary": "economics-elasticity",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "일정한 지출 비중으로부터 가격탄력성이 단위탄력적인지 판단한다."
+      }
+    },
+    {
+      "id": "economics/19/30",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/30",
+        "printed": 30,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-tariff",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "수입관세의 수입량·잉여 효과"
+      },
+      "blind": {
+        "id": "economics/19/30",
+        "printed": 30,
+        "primary": "economics-tariff",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "소국 관세에 따른 수입 감소와 국내 소비자·생산자 잉여 변화를 판단한다."
+      }
+    },
+    {
+      "id": "economics/19/31",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/31",
+        "printed": 31,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-game",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "보수표의 우월전략·내시균형·위협 신뢰성"
+      },
+      "blind": {
+        "id": "economics/19/31",
+        "printed": 31,
+        "primary": "economics-game",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "보수표의 우월전략·내시균형과 진입저지 위협의 신빙성을 판별한다."
+      }
+    },
+    {
+      "id": "economics/19/32",
+      "classification": "disagree",
+      "proposed": {
+        "id": "economics/19/32",
+        "printed": 32,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-macro-schools",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "고전학파와 케인즈학파의 화폐중립성과 가격경직성 비교"
+      },
+      "blind": {
+        "id": "economics/19/32",
+        "printed": 32,
+        "primary": "economics-money-demand",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "화폐중립성의 정의 및 가격 경직성에서 성립하지 않는 조건을 판단한다."
+      }
+    },
+    {
+      "id": "economics/19/33",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/33",
+        "printed": 33,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-competition",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "완전경쟁 기업의 단기 조업과 장기 퇴출"
+      },
+      "blind": {
+        "id": "economics/19/33",
+        "printed": 33,
+        "primary": "economics-competition",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "완전경쟁 기업이 단기 조업하지만 장기 퇴출하는 AVC와 ATC 사이 가격을 찾는다."
+      }
+    },
+    {
+      "id": "economics/19/34",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/34",
+        "printed": 34,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-phillips",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "기대인플레이션별 필립스곡선 계산"
+      },
+      "blind": {
+        "id": "economics/19/34",
+        "printed": 34,
+        "primary": "economics-phillips",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "기대 인플레이션별로 자연실업률보다 낮은 실업률의 실제 인플레이션을 구한다."
+      }
+    },
+    {
+      "id": "economics/19/35",
+      "classification": "disagree",
+      "proposed": {
+        "id": "economics/19/35",
+        "printed": 35,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-price-controls",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "최저임금 규제에 따른 사중손실"
+      },
+      "blind": {
+        "id": "economics/19/35",
+        "printed": 35,
+        "primary": "economics-surplus",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "최저임금으로 사라진 노동거래의 사중손실 삼각형을 계산한다."
+      }
+    },
+    {
+      "id": "economics/19/36",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/36",
+        "printed": 36,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-tax-incidence",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "임대업자 조세감면의 가격 및 귀착 효과"
+      },
+      "blind": {
+        "id": "economics/19/36",
+        "printed": 36,
+        "primary": "economics-tax-incidence",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "임대업자 세금 감면이 세후 공급과 임차인 가격 부담을 바꾸는지를 판단한다."
+      }
+    },
+    {
+      "id": "economics/19/37",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/37",
+        "printed": 37,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-elasticity",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "완전보완재 최적수요의 소득탄력성"
+      },
+      "blind": {
+        "id": "economics/19/37",
+        "printed": 37,
+        "primary": "economics-elasticity",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "완전보완 수요량이 소득에 비례하므로 소득탄력성은 1이다."
+      }
+    },
+    {
+      "id": "economics/19/38",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/38",
+        "printed": 38,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-growth",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "AK 생산함수의 지속적 성장률"
+      },
+      "blind": {
+        "id": "economics/19/38",
+        "printed": 38,
+        "primary": "economics-growth",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "AK에서 자본수확 체감이 없어 내생적으로 영구 성장하는 조건을 판단한다."
+      }
+    },
+    {
+      "id": "economics/19/39",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/39",
+        "printed": 39,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-commons",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "경합성과 비배제성에 따른 공유의 비극"
+      },
+      "blind": {
+        "id": "economics/19/39",
+        "printed": 39,
+        "primary": "economics-commons",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "공유자원 과다 이용이 비배제적이고 경합적인 재화에서 발생함을 식별한다."
+      }
+    },
+    {
+      "id": "economics/19/40",
+      "classification": "agree",
+      "proposed": {
+        "id": "economics/19/40",
+        "printed": 40,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "economics-intertemporal",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "차입제약과 미래 감세의 기간별 소비효과"
+      },
+      "blind": {
+        "id": "economics/19/40",
+        "printed": 40,
+        "primary": "economics-intertemporal",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "차입제약 아래 미래 감세로 현재 소비를 앞당길 수 없는 2기간 선택을 판단한다."
+      }
+    }
+  ]
+}

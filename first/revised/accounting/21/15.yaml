@@ -1,0 +1,201 @@
+{
+  "status": "valid",
+  "answer": 2,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "81",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "리스제공자는 정액 기준이나 다른 체계적인 기준으로 운용리스의\n리스료를 수익으로 인식한다.",
+      "quote_sha256": "67b42157a801f2ff850c3f673a20023198e39ab9ff1cdf2c874abcacf3abe538",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "83",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "리스개설직접원\n가를 기초자산의 장부금액에 더하고 리스료 수익과 같은 기준으\n로 리스기간에 걸쳐 비용으로 인식한다.",
+      "quote_sha256": "816f3440690365c8acd85e55bd203ebb5c29e50c0951b80862f2ef130ebb98fc",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "84",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "리스제공자는 감가상각비를 기업회계기준서 제1016호\n와 제1038호에 따라 계산한다.",
+      "quote_sha256": "ed5b705efa9af4ae5bd1c630045bc636e26f79aad5c0b7562308c16f06d2cb1d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "50",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "유형자산의 감가상각대상금액은 내용연수에 걸쳐 체계적인 방법\n으로 배분한다.",
+      "quote_sha256": "34aa68144c94e806206f2909360a37ef5bb9b6caa11661dfbffa10ef4108e156",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2010-04-30(공고일, 의무 도입 전이지만 00.tex가 K-IFRS 계속 적용을 명시), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1017 문단 50~53 — KASB 2009년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ②. 제공자 운용리스 수익 (45,000+40,000+32,000)/3=39,000; 감가상각 (200,000−20,000)/10=18,000; 직접원가 6,000/3=2,000; 순이익 +19,000. 1116의 이용자 단일모형과 무관; 원문이 직접원가라고 전제한다."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "b9f34a63fff1425718c00c725469ce62f3ba4e5f5873f5ce8a2552ddd225c8cf",
+  "context_sha256": "7b87891b88897d5036dcd52513d2b5cb87abe96e30981f7c255d35c5e0ac0c98",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "799b5a3bf9d15b3d1e69167c586312603278ca7118a6975ef206ac327adc3ec7"
+}

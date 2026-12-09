@@ -1,0 +1,169 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "as_of": "2026-11-20",
+  "revision": 1,
+  "issue_history": [],
+  "original_sha256": "48ab1dde18154151465be72cb56cbf964020607f5f90a8347d8e14db38639885",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "24d504a959b7b6c592386063d7a3cf628883c355e3ea8a2173462242d1dcb476",
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1991-05-28",
+      "case_number": "90다19770",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=205284",
+      "retrieved_at": "2026-11-20",
+      "quote": "가. 주택개량사업구역 내의 주택에 거주하는 세입자가 주택개량재개발조합으로부터 장차 신축될 아파트의 방 1간을 분양받을 수 있는 피분양권(이른바 세입자입주권)을 15매나 매수하였고 또 그것이 투기의 목적으로 행하여진 것이라 하여 그것만으로 그 피분양권매매계약이 사회질서에 반하는 법률행위로서 무효로 된다고 할 수 없다.",
+      "quote_sha256": "4ba8484677462049cb7f648b04d595e6329db0dd18fbfaa8182461235b55149e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2002-04-26",
+      "case_number": "2001다8097, 8103",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81471",
+      "retrieved_at": "2026-11-20",
+      "quote": "[2] 부동산의 제2매수인이 매도인의 배임행위에 적극 가담한 결과 제2매매계약이 반사회적 법률행위에 해당하여 무효인 경우에, 그 무효인 제2매매계약을 원인으로 하는 제2매수인 앞으로의 소유권이전등기가 확정판결에 따라 마쳐졌다 하더라도, 그 확정판결의 기판력에 저촉되지 않는 범위에서는 제1매수인이 위 소유권이전등기의 무효를 주장할 수 있다.",
+      "quote_sha256": "2bd43297c8c60d0c0d35677d6a5bcb86fd05d9baf4cace6fd773cf5c6628e542",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1966-06-21",
+      "case_number": "66다530",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=158911",
+      "retrieved_at": "2026-11-20",
+      "quote": "부첩관계인 부부생활의 종료를 해제조건으로 하는 증여계약은 그 조건만이 무효인 것이 아니라 증여계약 자체가 무효이다.",
+      "quote_sha256": "5409f97f9993305a5cedef7ba7da8e76d751aff9f298967c90139f1822adcb5f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1976-04-13",
+      "case_number": "75다2234",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=92920",
+      "retrieved_at": "2026-11-20",
+      "quote": "사찰의 주지이었던 사람이 사찰에 출입하기 위하여서는 통과하여야만 하고 사찰에 있어서 꼭 필요한 불교재산리법 소정의 경내지이며 자고로 소유하여 왔던 사찰의 가장 중요한 재산인 임야를 학교법인에 증여한 행위가 그 사찰의 목적수행을 불가능케 하고 그 존립자체를 위태롭게 하는 정도의 것인 경우에는 설사 그 증여에 대한 관할청인 문교부장관의 허가를 얻었다 하더라도 그 증여는 당연무효이다.",
+      "quote_sha256": "c3eac2e6b7b03fe069a2f0876163a0d626896ae85457b69c9220fcc55eeac603",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1990-05-11",
+      "case_number": "89다카10514",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=106743",
+      "retrieved_at": "2026-11-20",
+      "quote": "위 양도약정은 변호사가 아닌 김창운이 원고가 이회용을 상대로 제소한 소유권이전등기말소 청구사건과 정 수복 등이 원고를 상대로 제소한 소유권이전등기 청구사건에 관하여 원고를 승소시켜 주고 원고로부터 그 대가를 받기로 하는 것을 내용으로 하는 것이어서 강행법규인 변호사법 제78조 제2호에 위반되는 반사회적 법률행위로서 무효라 할 것 이므로",
+      "quote_sha256": "26c15cd6038aff0a108fd74f8e611180f661dc19cf4693171845e89ab2101a0c",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "보기 ①–⑤ | 2009 원문(출제 의도): ○ × × × × | 기준일 원문: ○ × × × × (○ 참, × 거짓).",
+    "표는 ‘반사회질서로 무효인 경우가 아니다’에 해당하면 ○이다. 세입자입주권을 여러 장 투기 목적으로 산 사정만으로 제103조 위반이라고 할 수 없다. 이는 거래가 다른 금지 규정에도 불구하고 언제나 유효하다는 뜻은 아니다.",
+    "현행성 탐색(2026-11-20): 국가법령정보센터 판례 전체검색. 검색어: 세입자입주권 투기 반사회질서, 세입자입주권, 부첩관계 해제조건, 사찰 존립 필요불가결 증여, 89다카10514. 검색 결과의 부재 자체를 근거로 삼지 않았다."
+  ]
+}

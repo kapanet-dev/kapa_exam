@@ -1,0 +1,219 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "6cdaf9fe051b9a26bfcd52b6105ce74d5f801c9c525607d8ac977bafee30811c",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제263조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J263:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유자는 그 지분을 처분할 수 있고 공유물 전부를 지분의 비율로 사용, 수익할 수 있다.",
+      "quote_sha256": "62034f7740c9f0cdbc81b74eed5f96fc6f51be2c56caa1a93115447d902cc4f2",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제263조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J263:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유자는 그 지분을 처분할 수 있고 공유물 전부를 지분의 비율로 사용, 수익할 수 있다.",
+      "quote_sha256": "62034f7740c9f0cdbc81b74eed5f96fc6f51be2c56caa1a93115447d902cc4f2",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2018다287522",
+      "decision_on": "2020-05-21",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=226319",
+      "retrieved_at": "2026-11-21",
+      "quote": "[다수의견] (가) 공유물의 소수지분권자인 피고가 다른 공유자와 협의하지 않고 공유물의 전부 또는 일부를 독점적으로 점유하는 경우 다른 소수지분권자인 원고가 피고를 상대로 공유물의 인도를 청구할 수는 없다고 보아야 한다.",
+      "quote_sha256": "6c16c34e1de8f09dcaf75e7d715fe820ace4478f274c3ae76cd1e552155808b1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2002다9738",
+      "decision_on": "2002-05-14",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81526",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 과반수 지분의 공유자는 공유자와 사이에 미리 공유물의 관리방법에 관하여 협의가 없었다 하더라도 공유물의 관리에 관한 사항을 단독으로 결정할 수 있으므로 과반수 지분의 공유자는 그 공유물의 관리방법으로서 그 공유토지의 특정된 한 부분을 배타적으로 사용·수익할 수 있으나, 그로 말미암아 지분은 있으되 그 특정 부분의 사용·수익을 전혀 하지 못하여 손해를 입고 있는 소수지분권자에 대하여 그 지분에 상응하는 임료 상당의 부당이득을 하고 있다 할 것이므로 이를 반환할 의무가 있다 할 것이나, 그 과반수 지분의 공유자로부터 다시 그 특정 부분의 사용·수익을 허락받은 제3자의 점유는 다수지분권자의 공유물관리권에 터잡은 적법한 점유이므로 그 제3자는 소수지분권자에 대하여도 그 점유로 인하여 법률상 원인 없이 이득을 얻고 있다고는 볼 수 없다.",
+      "quote_sha256": "caeac6dca7456d082c002a790912aa6f6fdb26784a29cf46cd95a4f50c981847",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2005다1827",
+      "decision_on": "2005-05-12",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193771",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유자 간의 공유물에 대한 사용수익·관리에 관한 특약은 공유자의 특정승계인에 대하여도 당연히 승계된다고 할 것이나, 민법 제265조는 \"공유물의 관리에 관한 사항은 공유자의 지분의 과반수로써 결정한다.\"라고 규정하고 있으므로, 위와 같은 특약 후에 공유자에 변경이 있고 특약을 변경할 만한 사정이 있는 경우에는 공유자의 지분의 과반수의 결정으로 기존 특약을 변경할 수 있다.",
+      "quote_sha256": "792d0fb7c2abad1b0d439411fd8db1395b38e192b403dbaad47a8d0d82ae928d",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2018다287522",
+      "decision_on": "2020-05-21",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=226319",
+      "retrieved_at": "2026-11-21",
+      "quote": "원고는 공유물을 점유할 아무런 권리가 없는 제3자에 대해서는 소유자, 정확하게는 공유물에 대한 지분권자로서 공유물을 점유할 권원이 있는 자신에게 그 반환을 청구할 수 있지만, 공유자인 피고에 대해서는 소수지분권자에 불과하여 공유물을 단독으로 점유할 권원이 없다.",
+      "quote_sha256": "42c10e6e88417aa1c1505966674323912aff5b0e5cc156098bd8397527e385c5",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제33회 소수지분권자와 무권원 제3자의 구별·과반수 임대·특약 승계·지분처분. 공식 정답 3. 시험일(2022-04-02) 현재 시행 법령을 적용한다.",
+    "①②③④⑤ 순서, O=참·해당, X=거짓·비해당, ?=직접 판단 유보. 시험일 O O X O O / 2026-11-21 O O X O O.",
+    "2018다287522 전합은 시험 전에 선고되었다. ①의 소수지분권자 간 인도와 ②의 권원 없는 제3자 상대 인도는 결론이 다르다. ③의 상대방은 임대인인 과반수지분권자가 아니라 그의 사용 허락을 받은 임차인이다.",
+    "2026-11-21 국가법령정보센터 판례 상세 원문을 대조했다. 사건번호와 쟁점으로 확인한 범위이며 모든 후속 판결을 망라한 것은 아니다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "711cff9ae690f74d5cad5760e71c33b907af90111f03106109aa5cb4023279d3"
+}

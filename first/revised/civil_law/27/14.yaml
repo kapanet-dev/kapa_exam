@@ -1,0 +1,319 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "45d472087b1006b6c2604f90c7b87d29df394c8d0c7b7e2e685ce9693b31a303",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제149조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J149:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "조건의 성취가 미정한 권리의무는 일반규정에 의하여 처분, 상속, 보존 또는 담보로 할 수 있다.",
+      "quote_sha256": "acc07a9131892b010bd7e1d48a9766cc5438cc8358b33de84edcf0274617ba86",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제150조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J150:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①조건의 성취로 인하여 불이익을 받을 당사자가 신의성실에 반하여 조건의 성취를 방해한 때에는 상대방은 그 조건이 성취한 것으로 주장할 수 있다.",
+      "quote_sha256": "9f2d836688c17a8445c7992315280863a0ec93af3a11c7225bf541365d1cb5e4",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제493조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J493:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①상계는 상대방에 대한 의사표시로 한다. 이 의사표시에는 조건 또는 기한을 붙이지 못한다.",
+      "quote_sha256": "9d8f8d980ed946ed7ab199cfdd68434ccf19c4bd1db8f0cc26b171c4b970730c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제151조제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J151:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②조건이 법률행위의 당시 이미 성취한 것인 경우에는 그 조건이 정지조건이면 조건없는 법률행위로 하고 해제조건이면 그 법률행위는 무효로 한다.",
+      "quote_sha256": "7ea26a606f4b98b8fb0e7008dd8f71423435c8401e96ff5dddd7cd3173e60df6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제151조제3항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J151:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③조건이 법률행위의 당시에 이미 성취할 수 없는 것인 경우에는 그 조건이 해제조건이면 조건없는 법률행위로 하고 정지조건이면 그 법률행위는 무효로 한다.",
+      "quote_sha256": "246a14267a35394197ea3945ad11e244f46941d381c80a43e109a7c907c0ec64",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제149조",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J149:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "조건의 성취가 미정한 권리의무는 일반규정에 의하여 처분, 상속, 보존 또는 담보로 할 수 있다.",
+      "quote_sha256": "acc07a9131892b010bd7e1d48a9766cc5438cc8358b33de84edcf0274617ba86",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제150조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J150:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①조건의 성취로 인하여 불이익을 받을 당사자가 신의성실에 반하여 조건의 성취를 방해한 때에는 상대방은 그 조건이 성취한 것으로 주장할 수 있다.",
+      "quote_sha256": "9f2d836688c17a8445c7992315280863a0ec93af3a11c7225bf541365d1cb5e4",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제493조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J493:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①상계는 상대방에 대한 의사표시로 한다. 이 의사표시에는 조건 또는 기한을 붙이지 못한다.",
+      "quote_sha256": "9d8f8d980ed946ed7ab199cfdd68434ccf19c4bd1db8f0cc26b171c4b970730c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제151조제2항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J151:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②조건이 법률행위의 당시 이미 성취한 것인 경우에는 그 조건이 정지조건이면 조건없는 법률행위로 하고 해제조건이면 그 법률행위는 무효로 한다.",
+      "quote_sha256": "7ea26a606f4b98b8fb0e7008dd8f71423435c8401e96ff5dddd7cd3173e60df6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제151조제3항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J151:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③조건이 법률행위의 당시에 이미 성취할 수 없는 것인 경우에는 그 조건이 해제조건이면 조건없는 법률행위로 하고 정지조건이면 그 법률행위는 무효로 한다.",
+      "quote_sha256": "246a14267a35394197ea3945ad11e244f46941d381c80a43e109a7c907c0ec64",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 당시: 2015-12-11 공고일 현재 시행법. 현행 판단: 2026-11-21.",
+    "모든 행위에 조건을 붙일 수 있다는 ③은 반례 하나로 배제된다. 제493조제1항은 상계 의사표시에 조건을 붙이지 못하게 한다.",
+    "보기별 대조 (1·2·3·4·5 순, O 참 / X 거짓 / ? 직접 근거 미완): 공고일 O X X X X; 현행 O X X X X."
+  ],
+  "content_sha256": "ed153b13dfe6de8043c42b069d53bf5847e106a7d441fbb7c929c26644f04c94"
+}

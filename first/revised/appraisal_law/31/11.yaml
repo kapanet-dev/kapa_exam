@@ -1,0 +1,341 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "c10bf5c8069125c3496b69ddaeaf1d40ef64b00858d990f90b405405b6f3b047",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "46dba7331a4e2ee9bcecd038676c76c29a2105738efb24083132a27e2949fdc5",
+  "revision": 3,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제7호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2018-12-27",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J2:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "7. 환경기초시설 : 하수도ㆍ폐기물처리 및 재활용시설ㆍ빗물저장 및 이용시설ㆍ수질오염방지시설ㆍ폐차장",
+      "quote_sha256": "4b2039875c53808ea4ccd13bc59344ce4a0ba266f3ff384124545c7468658a68",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제7호",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2018-12-27",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. 환경기초시설 : 하수도ㆍ폐기물처리 및 재활용시설ㆍ빗물저장 및 이용시설ㆍ수질오염방지시설ㆍ폐차장",
+      "quote_sha256": "4b2039875c53808ea4ccd13bc59344ce4a0ba266f3ff384124545c7468658a68",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제5호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J2:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "5. 방재시설 : 하천ㆍ유수지ㆍ저수지ㆍ방화설비ㆍ방풍설비ㆍ방수설비ㆍ사방설비ㆍ방조설비",
+      "quote_sha256": "5d4962a0f98e76b0c262166105900f4e19bd7a9e023c1286bc01d6d85a222f56",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제5호",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2003-01-01",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 방재시설 : 하천ㆍ유수지ㆍ저수지ㆍ방화설비ㆍ방풍설비ㆍ방수설비ㆍ사방설비ㆍ방조설비",
+      "quote_sha256": "5d4962a0f98e76b0c262166105900f4e19bd7a9e023c1286bc01d6d85a222f56",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제3호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J2:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "3. 유통ㆍ공급시설 : 유통업무설비, 수도ㆍ전기ㆍ가스ㆍ열공급설비, 방송ㆍ통신시설, 공동구ㆍ시장, 유류저장 및 송유설비",
+      "quote_sha256": "4f0e7cb3ade6e537e1462abc861e7b788d1db8c1af1cb9ae2c94e8f2bc052423",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제3호",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2003-01-01",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 유통ㆍ공급시설 : 유통업무설비, 수도ㆍ전기ㆍ가스ㆍ열공급설비, 방송ㆍ통신시설, 공동구ㆍ시장, 유류저장 및 송유설비",
+      "quote_sha256": "4f0e7cb3ade6e537e1462abc861e7b788d1db8c1af1cb9ae2c94e8f2bc052423",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제1호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J2:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "1. 교통시설 : 도로ㆍ철도ㆍ항만ㆍ공항ㆍ주차장ㆍ자동차정류장ㆍ궤도ㆍ차량 검사 및 면허시설",
+      "quote_sha256": "f359e1e9d6f0c5a7ed93d29cf8be23f7317c16ace9664f11bf665b6d4411a4a5",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제1호",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2003-01-01",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 교통시설 : 도로ㆍ철도ㆍ항만ㆍ공항ㆍ주차장ㆍ자동차정류장ㆍ궤도ㆍ차량 검사 및 면허시설",
+      "quote_sha256": "f359e1e9d6f0c5a7ed93d29cf8be23f7317c16ace9664f11bf665b6d4411a4a5",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제6호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J2:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "6. 보건위생시설 : 장사시설ㆍ도축장ㆍ종합의료시설",
+      "quote_sha256": "066770ef888a313064d1a2cc9248f57409a6b3d3fe40eb1e8b7981c6a7dcd35b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제6호",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2003-01-01",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "6. 보건위생시설 : 장사시설ㆍ도축장ㆍ종합의료시설",
+      "quote_sha256": "066770ef888a313064d1a2cc9248f57409a6b3d3fe40eb1e8b7981c6a7dcd35b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "진위 비교(시험일 2020-06-13 → 2026-11-21, 보기 또는 개별 명제 순서): ××○×× → ××○××",
+    "공동구는 유통ㆍ공급시설이다. 나머지는 각각 환경기초ㆍ방재ㆍ교통ㆍ보건위생시설이다.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "규범 시행일 — 제2조제1항제5호, 제2조제1항제3호, 제2조제1항제1호, 제2조제1항제6호: 2003-01-01. 제정령 제2조제1항의 보기 대상 시설 분류; 열거 중 다른 시설의 명칭·범위 변경은 이 판단과 무관. 대통령령 제17816호 부칙 제1조 및 본문(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101) 대조.",
+    "시행일 | basis[1] | 국토의 계획 및 이용에 관한 법률 시행령 제2조제1항제7호 | choice:1:direct | 2018-12-27 | 대통령령 제29284호 부칙 제1조 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=205158 | 제2조제1항제7호가 폐기물처리 및 재활용시설로 범위를 명시하여 재활용시설을 환경기초시설로 분류.",
+    "시행일 | basis[2] | 국토의 계획 및 이용에 관한 법률 시행령 제2조제1항제7호 | choice:1:historical | 2018-12-27 | 대통령령 제29284호 부칙 제1조 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=205158 | 제2조제1항제7호가 폐기물처리 및 재활용시설로 범위를 명시하여 재활용시설을 환경기초시설로 분류.",
+    "시행일 | basis[3] | 국토의 계획 및 이용에 관한 법률 시행령 제2조제1항제5호 | choice:2:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 1차 확인 기록의 근거와 동일. 대상·범위 근거는 위 원기록 참조.",
+    "시행일 | basis[4] | 국토의 계획 및 이용에 관한 법률 시행령 제2조제1항제5호 | choice:2:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 같은 계보 조문연혁의 제정령부터 인용한 판단 문언이 이어짐. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100378779&chrClsCd=010202",
+    "시행일 | basis[5] | 국토의 계획 및 이용에 관한 법률 시행령 제2조제1항제3호 | choice:3:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 1차 확인 기록의 근거와 동일. 대상·범위 근거는 위 원기록 참조.",
+    "시행일 | basis[6] | 국토의 계획 및 이용에 관한 법률 시행령 제2조제1항제3호 | choice:3:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 같은 계보 조문연혁의 제정령부터 인용한 판단 문언이 이어짐. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100378779&chrClsCd=010202",
+    "시행일 | basis[7] | 국토의 계획 및 이용에 관한 법률 시행령 제2조제1항제1호 | choice:4:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 1차 확인 기록의 근거와 동일. 대상·범위 근거는 위 원기록 참조.",
+    "시행일 | basis[8] | 국토의 계획 및 이용에 관한 법률 시행령 제2조제1항제1호 | choice:4:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 같은 대장 내 다른 시점 발췌의 조문 및 판단 문언이 일치함; 1차 확인 근거를 동일하게 적용.",
+    "시행일 | basis[9] | 국토의 계획 및 이용에 관한 법률 시행령 제2조제1항제6호 | choice:5:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 1차 확인 기록의 근거와 동일. 대상·범위 근거는 위 원기록 참조.",
+    "시행일 | basis[10] | 국토의 계획 및 이용에 관한 법률 시행령 제2조제1항제6호 | choice:5:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 같은 대장 내 다른 시점 발췌의 조문 및 판단 문언이 일치함; 1차 확인 근거를 동일하게 적용.",
+    "2026-12-08 독립 대조 완료 — 법령 원문·같은 계보의 부칙·경과규정 및 보기별 판단을 확인했고 기존 승인 정답을 유지한다."
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "economics",
+  "round": "26",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "economics/26/01",
+      "printed": 41,
+      "primary": "economics-surplus",
+      "secondary": [
+        "economics-tax-incidence"
+      ],
+      "confidence": "medium",
+      "reason": "완전탄력 수요에서 생산자잉여 감소가 판별점이며 소비자·생산자 단위당 조세부담도 판단한다."
+    },
+    {
+      "id": "economics/26/02",
+      "printed": 42,
+      "primary": "economics-price-controls",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "균형 이하의 가격상한은 초과수요와 암시장 가능성을 만든다."
+    },
+    {
+      "id": "economics/26/03",
+      "printed": 43,
+      "primary": "economics-surplus",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "시장균형 가격을 기준으로 수요곡선 아래와 공급곡선 위의 잉여를 계산한다."
+    },
+    {
+      "id": "economics/26/04",
+      "printed": 44,
+      "primary": "economics-elasticity",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "수요·공급 교차점에서 수요곡선의 기울기를 점탄력성으로 변환한다."
+    },
+    {
+      "id": "economics/26/05",
+      "printed": 45,
+      "primary": "economics-consumer-opt",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "대칭 콥더글러스 효용에서 예산의 절반씩을 두 재화에 지출한다."
+    },
+    {
+      "id": "economics/26/06",
+      "printed": 46,
+      "primary": "economics-demand-effects",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "기펜재에서는 열등재의 소득효과가 대체효과를 압도해 수요가 우상향한다."
+    },
+    {
+      "id": "economics/26/07",
+      "printed": 47,
+      "primary": "economics-surplus",
+      "secondary": [
+        "economics-equilibrium"
+      ],
+      "confidence": "medium",
+      "reason": "대체재 베이컨 시장의 총잉여가 증가하는지가 핵심이며 각 시장의 수요·공급 이동도 별도다."
+    },
+    {
+      "id": "economics/26/08",
+      "printed": 48,
+      "primary": "economics-indifference",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "완전대체 선호에서는 모든 묶음에서 무차별곡선 기울기와 MRS가 일정하다."
+    },
+    {
+      "id": "economics/26/09",
+      "printed": 49,
+      "primary": "economics-cost",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "양의 고정비용 때문에 평균비용은 일정한 한계비용보다 높다."
+    },
+    {
+      "id": "economics/26/10",
+      "printed": 50,
+      "primary": "economics-factor",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "자본과 노동 각각의 한계생산물가치를 요소가격에 맞춰 최적 투입량을 구한다."
+    },
+    {
+      "id": "economics/26/11",
+      "printed": 51,
+      "primary": "economics-labor-supply",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "임금 하락 시 정상재 여가의 소득효과가 우세하면 노동공급이 늘어난다."
+    },
+    {
+      "id": "economics/26/12",
+      "printed": 52,
+      "primary": "economics-monopsony",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "수요독점의 한계요소비용을 한계수입생산과 같게 한 뒤 공급곡선에서 임금을 찾는다."
+    },
+    {
+      "id": "economics/26/13",
+      "printed": 53,
+      "primary": "economics-monopoly",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "양의 한계비용과 독점 한계수입을 일치시키려면 수요가 탄력적인 구간에서 생산해야 한다."
+    },
+    {
+      "id": "economics/26/14",
+      "printed": 54,
+      "primary": "economics-monopoly",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "독점의 MR을 종량세를 포함한 한계비용과 일치시켜 산출량을 구한다."
+    },
+    {
+      "id": "economics/26/15",
+      "printed": 55,
+      "primary": "economics-oligopoly",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "쿠르노 복점의 상대방 수량을 주어진 것으로 보고 반응함수를 연립한다."
+    },
+    {
+      "id": "economics/26/16",
+      "printed": 56,
+      "primary": "economics-externality",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "음의 생산 외부성에서는 시장균형가격보다 사회 한계비용이 높아 과다 생산한다."
+    },
+    {
+      "id": "economics/26/17",
+      "printed": 57,
+      "primary": "economics-public-goods",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "경합적이지만 비배제적인 재화를 분류표에서 식별한다."
+    },
+    {
+      "id": "economics/26/18",
+      "printed": 58,
+      "primary": "economics-inequality",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "분위별 소득점유율에서 지니계수와 십분위분배율을 비교한다."
+    },
+    {
+      "id": "economics/26/19",
+      "printed": 59,
+      "primary": "economics-game",
+      "secondary": [
+        "economics-pareto"
+      ],
+      "confidence": "high",
+      "reason": "보수표에서 상대 전략별 최적대응을 찾아 내시균형을 판별하고 그 결과의 파레토 효율성도 확인한다."
+    },
+    {
+      "id": "economics/26/20",
+      "printed": 60,
+      "primary": "economics-asymmetry",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "중고차 품질의 비대칭이 역선택을 일으키며 보증은 품질 신호가 된다."
+    },
+    {
+      "id": "economics/26/21",
+      "printed": 61,
+      "primary": "economics-price-index",
+      "secondary": [
+        "economics-gdp"
+      ],
+      "confidence": "high",
+      "reason": "디플레이터는 명목 GDP를 실질 GDP로 나누며, GDP 측정 범위와 지출 항목도 별도다."
+    },
+    {
+      "id": "economics/26/22",
+      "printed": 62,
+      "primary": "economics-gdp",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "기준연도 가격으로 생산량을 평가하여 실질 GDP 수준과 성장률을 산출한다."
+    },
+    {
+      "id": "economics/26/23",
+      "printed": 63,
+      "primary": "economics-consumption",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "절대·상대·항상소득 및 생애주기 가설에서 소비를 결정하는 소득 개념을 구분한다."
+    },
+    {
+      "id": "economics/26/24",
+      "printed": 64,
+      "primary": "economics-investment",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "프로젝트 수익을 기간별 시장금리로 할인해 초기비용을 뺀다."
+    },
+    {
+      "id": "economics/26/25",
+      "printed": 65,
+      "primary": "economics-unemployment",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "취업·실업자 합을 구하고 실업률 및 고용률의 서로 다른 분모를 적용한다."
+    },
+    {
+      "id": "economics/26/26",
+      "printed": 66,
+      "primary": "economics-is-lm",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "확장재정과 확장통화는 소득을 함께 늘리지만 금리에는 반대로 작용한다."
+    },
+    {
+      "id": "economics/26/27",
+      "printed": 67,
+      "primary": "economics-money-supply",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "실제 은행 지급준비금에서 법정 필요 지급준비금을 뺀다."
+    },
+    {
+      "id": "economics/26/28",
+      "printed": 68,
+      "primary": "economics-interest",
+      "secondary": [
+        "economics-inflation"
+      ],
+      "confidence": "high",
+      "reason": "피셔효과는 기대 인플레이션으로 실질금리가 오르지 않음을 뜻하며 불의 인플레이션의 부 재분배도 별도다."
+    },
+    {
+      "id": "economics/26/29",
+      "printed": 69,
+      "primary": "economics-liquidity-trap",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "수평 LM의 금리에서 통화확대가 금리를 더 낮추지 못한다."
+    },
+    {
+      "id": "economics/26/30",
+      "printed": 70,
+      "primary": "economics-is-lm",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "조세를 반영한 재화시장 균형식과 화폐시장 균형식을 연립한다."
+    },
+    {
+      "id": "economics/26/31",
+      "printed": 71,
+      "primary": "economics-monetary",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "국공채 매입, 법정지준율 인하, 재할인율 인하를 확장 수단으로 식별한다."
+    },
+    {
+      "id": "economics/26/32",
+      "printed": 72,
+      "primary": "economics-ad-as",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "세금·이전지출·순수출 충격이 총수요를 왼쪽으로 이동시키는지 판별한다."
+    },
+    {
+      "id": "economics/26/33",
+      "printed": 73,
+      "primary": "economics-ad-as",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "자연실업률 상승이 잠재산출을 감소시키므로 총공급의 우측 이동 요인이 아니다."
+    },
+    {
+      "id": "economics/26/34",
+      "printed": 74,
+      "primary": "economics-macro-schools",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "통화주의가 재량적 안정화 대신 통화준칙을 선호하는지를 다른 학파와 비교한다."
+    },
+    {
+      "id": "economics/26/35",
+      "printed": 75,
+      "primary": "economics-okun",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "오쿤식으로 실업률 상승을 실질 GDP 손실로 바꿔 주어진 희생비율을 산출한다."
+    },
+    {
+      "id": "economics/26/36",
+      "printed": 76,
+      "primary": "economics-cycles",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "2015년 경기 동행종합지수에 포함되는 광공업생산지수를 식별한다."
+    },
+    {
+      "id": "economics/26/37",
+      "printed": 77,
+      "primary": "economics-growth",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "성장회계에서 1인당 산출 증가율의 생산성 기여를 빼고 자본 가중치로 나눈다."
+    },
+    {
+      "id": "economics/26/38",
+      "printed": 78,
+      "primary": "economics-specialization",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "두 나라의 비교 기회비용 사이에 있는 상호 이익의 교환가격을 찾는다."
+    },
+    {
+      "id": "economics/26/39",
+      "printed": 79,
+      "primary": "economics-payments",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "외국인 주식 취득은 경상거래가 아니라 금융거래임을 구별한다."
+    },
+    {
+      "id": "economics/26/40",
+      "printed": 80,
+      "primary": "economics-fx",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "원·달러 명목환율에 미국과 한국의 상대물가를 반영한다."
+    }
+  ],
+  "gaps": []
+}

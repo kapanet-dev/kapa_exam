@@ -1,0 +1,160 @@
+{
+  "status": "valid",
+  "answer": 3,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1102",
+      "paragraph": "11",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990973&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "부여한 지분상품의 공정가치는 부\n여일 기준으로 측정한다.",
+      "quote_sha256": "e92dd1b9c12171690c78e19beb3ebb470599588bf4315df7dae67b9bab2cd494",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1102",
+      "paragraph": "15",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990973&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "가득기간동안 용역을 제공함에 따라 회계처리",
+      "quote_sha256": "12a3b83c7970e462f9c989682562b72b758b49846177b429704914d493598d13",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1102",
+      "paragraph": "20",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990973&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "가득될 것으로 예상하는 지분상품 수량에 대한 최선의 추정\n치에 기초하여 인식한다.",
+      "quote_sha256": "73b0ee2649240b7fdbfb22311fb9a0546ff089ba98bfe532a537296b2f4a5a36",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2011-04-29(공고일, 00.tex에서 K-IFRS 계속 적용), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1102 문단 11·15·19~20 — KASB 2010년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ③. 추가 추정 변경이 없어 예상 가득 200×70%=140명, 총 140×100×5,000=70,000,000. 1년 누적 17,500,000, 2년 누적 35,000,000, 당기 17,500,000. 실제 퇴사 30명은 예상치와 양립하며 예상 인원에 다시 차감하지 않는다.",
+    "판본 대조 — 2010년 말 통합본 제1102호 11은 현행과 같은 부여일 기준이고, 당시 15·20은 각각 가득기간 배분과 가득 예상 수량의 최선 추정에 따르도록 한다.",
+    "현행 판본 계보 미확정 — basis[2–3](제1102호 15·20): 현행 발췌는 KASB 2014년 통합본 문언과 다르고 수정목록 17-1 반영본에서 확인된다. 해당 한글 발췌가 처음 적용된 날짜는 미확인; 기존 연도·일자로 확정하지 않는다."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "f3cf704d85dfeb8e8197816801ba3c9aa0d9f1af7f787be25f1a9e81f88f4939",
+  "context_sha256": "2244d4af363c266bd84c416ff862bacd991152f61ce18ae2952ce7c0a24685b9",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "60604c563065bd755e69cc55efa2fc5d58de5e0af96455a04c0c87797dd9417e"
+}

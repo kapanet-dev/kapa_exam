@@ -1,0 +1,638 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "5231d7601cd5fcff95447abdf83562554ea2b059846aab3d7ac6726d9bec7370",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제79조제1항",
+      "promulgation_number": "법률 제12974호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2015-01-06",
+      "mst": "166507",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166507&efYd=20150106&efGubun=Y&ancYd=20150106&ancNo=12974&nwJoYnInfo=N&ancYnChk=0#J79:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 도시지역, 관리지역, 농림지역 또는 자연환경보전지역으로 용도가 지정되지 아니한 지역에 대하여는 제76조부터 제78조까지의 규정을 적용할 때에 자연환경보전지역에 관한 규정을 적용한다.",
+      "quote_sha256": "db7eb1e56fd4bfe803e05bfa605cb68ea7a8d3f5b5638fcb38ff410f210d602c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제36조제1항제1호",
+      "promulgation_number": "법률 제12974호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2015-01-06",
+      "mst": "166507",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166507&efYd=20150106&efGubun=Y&ancYd=20150106&ancNo=12974&nwJoYnInfo=N&ancYnChk=0#J36:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 도시지역: 다음 각 목의 어느 하나로 구분하여 지정한다.",
+      "quote_sha256": "6b237a909f4e93d0390683eab6e514ad54fdf5471cc09d1d3b63eea0a83f3af2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제36조제1항제1호라목",
+      "promulgation_number": "법률 제12974호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2015-01-06",
+      "mst": "166507",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166507&efYd=20150106&efGubun=Y&ancYd=20150106&ancNo=12974&nwJoYnInfo=N&ancYnChk=0#J36:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "라. 녹지지역: 자연환경ㆍ농지 및 산림의 보호, 보건위생, 보안과 도시의 무질서한 확산을 방지하기 위하여 녹지의 보전이 필요한 지역",
+      "quote_sha256": "520246ec9fa936627e9fd5b96c4f8507505e100badd64fbb1c382ba8fc48845d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제36조제1항제2호",
+      "promulgation_number": "법률 제12974호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2015-01-06",
+      "mst": "166507",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166507&efYd=20150106&efGubun=Y&ancYd=20150106&ancNo=12974&nwJoYnInfo=N&ancYnChk=0#J36:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 관리지역: 다음 각 목의 어느 하나로 구분하여 지정한다.",
+      "quote_sha256": "57006598c6a67540b53a2b91d0bdefae38885ce480782d598ad27732c73ddf1e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제36조제1항제2호가목",
+      "promulgation_number": "법률 제12974호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2015-01-06",
+      "mst": "166507",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166507&efYd=20150106&efGubun=Y&ancYd=20150106&ancNo=12974&nwJoYnInfo=N&ancYnChk=0#J36:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 보전관리지역: 자연환경 보호, 산림 보호, 수질오염 방지, 녹지공간 확보 및 생태계 보전 등을 위하여 보전이 필요하나, 주변 용도지역과의 관계 등을 고려할 때 자연환경보전지역으로 지정하여 관리하기가 곤란한 지역",
+      "quote_sha256": "d3dd58c392589657fc518c5c6bd974c38ab34d00d658b09c5afe37bd762b181b",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제36조제1항제4호",
+      "promulgation_number": "법률 제12974호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2015-01-06",
+      "mst": "166507",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166507&efYd=20150106&efGubun=Y&ancYd=20150106&ancNo=12974&nwJoYnInfo=N&ancYnChk=0#J36:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 자연환경보전지역",
+      "quote_sha256": "77428af354e5fe332d11a961ab17673d5fea16e9c8b4a94703519e85fa233163",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제42조제1항",
+      "promulgation_number": "법률 제12974호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2015-01-06",
+      "mst": "166507",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166507&efYd=20150106&efGubun=Y&ancYd=20150106&ancNo=12974&nwJoYnInfo=N&ancYnChk=0#J42:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 다음 각 호의 어느 하나의 구역 등으로 지정ㆍ고시된 지역은 이 법에 따른 도시지역으로 결정ㆍ고시된 것으로 본다.",
+      "quote_sha256": "ebda1b91651ec1cc517beccf98656254316a04ff7f8671286fbab1f70052f0d2",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제42조제1항제1호",
+      "promulgation_number": "법률 제12974호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2015-01-06",
+      "mst": "166507",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166507&efYd=20150106&efGubun=Y&ancYd=20150106&ancNo=12974&nwJoYnInfo=N&ancYnChk=0#J42:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 「항만법」 제2조제4호에 따른 항만구역으로서 도시지역에 연접한 공유수면",
+      "quote_sha256": "8f241a70c1cf16768fb1e4e8df8a9ed6a98405c235f6df5403093d9dcfdecdbe",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제83조",
+      "promulgation_number": "법률 제12974호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2015-01-06",
+      "mst": "166507",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166507&efYd=20150106&efGubun=Y&ancYd=20150106&ancNo=12974&nwJoYnInfo=N&ancYnChk=0#J83:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제83조(도시지역에서의 다른 법률의 적용 배제) 도시지역에 대하여는 다음 각 호의 법률 규정을 적용하지 아니한다.",
+      "quote_sha256": "59551cfd28c32c9cc3725781e82a724e896b6accf371b7ba5e7e046a8fa01f67",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제83조제1호",
+      "promulgation_number": "법률 제12974호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2015-01-06",
+      "mst": "166507",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166507&efYd=20150106&efGubun=Y&ancYd=20150106&ancNo=12974&nwJoYnInfo=N&ancYnChk=0#J83:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 「도로법」 제40조에 따른 접도구역",
+      "quote_sha256": "d769620966c463fbc20b115b86c0bd92a05ae3fb05a376be60fed95529bf0218",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제79조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=Y&ancYnChk=0#J79:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 도시지역, 관리지역, 농림지역 또는 자연환경보전지역으로 용도가 지정되지 아니한 지역에 대하여는 제76조부터 제78조까지의 규정을 적용할 때에 자연환경보전지역에 관한 규정을 적용한다.",
+      "quote_sha256": "db7eb1e56fd4bfe803e05bfa605cb68ea7a8d3f5b5638fcb38ff410f210d602c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제36조제1항제1호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=Y&ancYnChk=0#J36:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 도시지역: 다음 각 목의 어느 하나로 구분하여 지정한다.",
+      "quote_sha256": "6b237a909f4e93d0390683eab6e514ad54fdf5471cc09d1d3b63eea0a83f3af2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제36조제1항제1호라목",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=Y&ancYnChk=0#J36:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "라. 녹지지역: 자연환경ㆍ농지 및 산림의 보호, 보건위생, 보안과 도시의 무질서한 확산을 방지하기 위하여 녹지의 보전이 필요한 지역",
+      "quote_sha256": "520246ec9fa936627e9fd5b96c4f8507505e100badd64fbb1c382ba8fc48845d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제36조제1항제2호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=Y&ancYnChk=0#J36:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 관리지역: 다음 각 목의 어느 하나로 구분하여 지정한다.",
+      "quote_sha256": "57006598c6a67540b53a2b91d0bdefae38885ce480782d598ad27732c73ddf1e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제36조제1항제2호가목",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=Y&ancYnChk=0#J36:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 보전관리지역: 자연환경 보호, 산림 보호, 수질오염 방지, 녹지공간 확보 및 생태계 보전 등을 위하여 보전이 필요하나, 주변 용도지역과의 관계 등을 고려할 때 자연환경보전지역으로 지정하여 관리하기가 곤란한 지역",
+      "quote_sha256": "d3dd58c392589657fc518c5c6bd974c38ab34d00d658b09c5afe37bd762b181b",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제36조제1항제4호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=Y&ancYnChk=0#J36:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 자연환경보전지역",
+      "quote_sha256": "77428af354e5fe332d11a961ab17673d5fea16e9c8b4a94703519e85fa233163",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제42조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=Y&ancYnChk=0#J42:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 다음 각 호의 어느 하나의 구역 등으로 지정ㆍ고시된 지역은 이 법에 따른 도시지역으로 결정ㆍ고시된 것으로 본다.",
+      "quote_sha256": "ebda1b91651ec1cc517beccf98656254316a04ff7f8671286fbab1f70052f0d2",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제42조제1항제1호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=Y&ancYnChk=0#J42:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 「항만법」 제2조제4호에 따른 항만구역으로서 도시지역에 연접한 공유수면",
+      "quote_sha256": "8f241a70c1cf16768fb1e4e8df8a9ed6a98405c235f6df5403093d9dcfdecdbe",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제83조",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=Y&ancYnChk=0#J83:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제83조(도시지역에서의 다른 법률의 적용 배제) 도시지역에 대하여는 다음 각 호의 법률 규정을 적용하지 아니한다.",
+      "quote_sha256": "59551cfd28c32c9cc3725781e82a724e896b6accf371b7ba5e7e046a8fa01f67",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제83조제1호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=Y&ancYnChk=0#J83:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 「도로법」 제40조에 따른 접도구역",
+      "quote_sha256": "d769620966c463fbc20b115b86c0bd92a05ae3fb05a376be60fed95529bf0218",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도로법",
+      "article": "제40조제1항",
+      "promulgation_number": "법률 제21480호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-09-18",
+      "mst": "284465",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284465&efYd=20260918&efGubun=Y&ancYd=20260317&ancNo=21480&nwJoYnInfo=Y&ancYnChk=0#J40:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 도로관리청은 도로 구조의 파손 방지, 미관(美觀)의 훼손 또는 교통에 대한 위험 방지를 위하여 필요하면 소관 도로의 경계선에서 20미터(고속국도의 경우 50미터)를 초과하지 아니하는 범위에서 대통령령으로 정하는 바에 따라 접도구역(接道區域)을 지정할 수 있다.",
+      "quote_sha256": "d81bf06abc6335a1e7bb83c0142e66e0661c5614fd5c147ac72775e645fcf32e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "open_points": [
+    "진위(보기 또는 명제 순서): 당시 O X X X X / 현행 O X X X X.",
+    "출제 당시 기준: 2015-03-27 시행 법령(시험일 2015-06-27).",
+    "⑤의 원문 띄어쓰기는 보존한다."
+  ],
+  "content_sha256": "f111598bd70527e6049773d813b70551d37acab9917ce61adb80202c68261bd9",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": []
+}

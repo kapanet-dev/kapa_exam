@@ -1,0 +1,30 @@
+{
+  "status": "valid",
+  "answer": 1,
+  "changes": [],
+  "basis": [],
+  "open_points": [
+    "양 시점 ①. 기초자본=212,000−97,500=114,500; 기말자본=333,000−108,100=224,900; 실제 배당=114,500+98,500+100,000−224,900=88,100.",
+    "비교 기준: 당시 K-GAAP 2008-05-09(시행공고일; 시험 2008-07-06), 현행 K-IFRS 2026-11-21. 당시 기준서의 개별 판본이 확인되지 않은 부분은 공식 정답과 잠정 풀이를 구분해 적었다.",
+    "2026-12-07 독립 대조 완료 — ①. 순자산 기초 114,500원, 기말 224,900원. 다른 변동이 없어 배당은 88,100원으로 유일하다. 외부 근거 면제 확인."
+  ],
+  "no_external_dependency": true,
+  "no_external_dependency_reason": "배당가능 한도를 구하거나 법령을 적용하지 않는다. 문두가 모든 변동을 한정하므로 두 시점 모두 자본 잔액의 산술 역산만으로 다섯 수치의 진위가 정해진다.",
+  "as_of": "2026-11-21",
+  "original_sha256": "fd5c42c0563d93b7be11088ac07f923f75af93043b6726094ac7e760ee730f46",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "a2bc7550f6fcc99a1fe7c3801ed104ee73bb596f4083f514a00543a9256f5d4e"
+}

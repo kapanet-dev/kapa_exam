@@ -1,0 +1,1138 @@
+{
+  "schema": "kapa-exam-shared-manifest/1",
+  "owner": "kapanet-dev/kapa_exam",
+  "owner_note": "shared/ 의 정본 소유자는 kapa_exam 이다. 이전 정본은 kapa_edu_1 tools/shared_tools.json(canonical_owner=kapa_edu_1)이었다.",
+  "layout": {
+    "version": 1,
+    "name": "kapa_exam-first-second-shared",
+    "roots": {
+      "first": "first/",
+      "second": "second/",
+      "shared": "shared/",
+      "publishing": "publishing/"
+    }
+  },
+  "inputs": [
+    {
+      "repo": "kapanet-dev/kapa_edu_1",
+      "commit": "21b6e8fe310c6e997053eafcb4530469edaa7d62",
+      "exam": "first"
+    },
+    {
+      "repo": "kapanet-dev/kapa_edu_2",
+      "commit": "994132808b383aa49bf025999a6955918c108722",
+      "exam": "second"
+    }
+  ],
+  "replaces": [
+    {
+      "repo": "kapanet-dev/kapa_edu_1",
+      "path": "tools/shared_tools.json",
+      "blob_oid": "f6028558d3abc67c02c1f2b38fb7c44312947918"
+    },
+    {
+      "repo": "kapanet-dev/kapa_edu_2",
+      "path": "tools/shared_tools.json",
+      "blob_oid": "f6028558d3abc67c02c1f2b38fb7c44312947918"
+    }
+  ],
+  "previous_shared_tools_sha256": {
+    "shared/tools/build.py": "2d05e0a5b9e33e4906283c85812d85e1bd4ab96de6ea7c02052f76453f4a3484",
+    "shared/tools/pipeline/qnet_fetch.py": "df9cfc27fd27cd663270ebb8a002946f417df4066308bc7a51aa2cc3128baa49",
+    "shared/tools/pipeline/rhwp_pages.py": "8add417b1b66c1d0f9f12d4d2e9949394b2dc6d9ba8b659a7731a355a574b2b8",
+    "shared/tools/pipeline/text_crosscheck.py": "5739ef062ebd208908832224e5edad390e8b8d2ce0757dde4627a2af30b555e7"
+  },
+  "builder": {
+    "path": "shared/tools/build.py",
+    "blob_oid": "098a52a2ffe40fcad6e9855d7ddec7e6b8b5cae0",
+    "sha256": "2d05e0a5b9e33e4906283c85812d85e1bd4ab96de6ea7c02052f76453f4a3484",
+    "note": "바이트 불변. kapa_mcp render.py _BUILD_HASHES 핀과 상대경로 갱신은 관문 2 레이아웃 어댑터에서 명시 검토한다."
+  },
+  "style": {
+    "path": "shared/latex/kapa-exam.sty",
+    "blob_oid": "261430aa2f9aa69344507e7371c14cb4d545624f",
+    "sha256": "5bdd7a5dcafae4e63302e28c2434bf83890f4e0a0d589c8b779d0713420276a3",
+    "bytes": 6326,
+    "legacy": [
+      "kapa_edu_1:latex/kapa-exam.sty",
+      "kapa_edu_2:latex/kapa-exam.sty"
+    ]
+  },
+  "tools": [
+    {
+      "path": "shared/tools/__init__.py",
+      "blob_oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "legacy": [
+        "kapa_edu_1:tools/__init__.py",
+        "kapa_edu_2:tools/__init__.py"
+      ]
+    },
+    {
+      "path": "shared/tools/build.py",
+      "blob_oid": "098a52a2ffe40fcad6e9855d7ddec7e6b8b5cae0",
+      "sha256": "2d05e0a5b9e33e4906283c85812d85e1bd4ab96de6ea7c02052f76453f4a3484",
+      "bytes": 12184,
+      "legacy": [
+        "kapa_edu_1:tools/build.py",
+        "kapa_edu_2:tools/build.py"
+      ]
+    },
+    {
+      "path": "shared/tools/build_exam.py",
+      "blob_oid": "487a5e95100a10bb6ac576c4b3b9c0fd14219319",
+      "sha256": "ca36c8769317e96ace213add5d104f4334ded639a6e974353a4755c48ca3b27a",
+      "bytes": 1942,
+      "legacy": [],
+      "note": "관문 2 레이아웃 어댑터(신규). kapa_mcp 가 시험 레이아웃을 이 진입점으로 실행한다면 이 해시도 검토 대상"
+    },
+    {
+      "path": "shared/tools/ci_base.sh",
+      "blob_oid": "ed2f8e01b3d97224756882b5b87ede55fab29a02",
+      "sha256": "d244f16ec5882cd345cc7c5ea1bd7275d70720f970e641f084e7b3906ffa1005",
+      "bytes": 1668,
+      "legacy": [
+        "kapa_edu_1:tools/ci_base.sh",
+        "kapa_edu_2:tools/ci_base.sh"
+      ]
+    },
+    {
+      "path": "shared/tools/ci_layout_check.py",
+      "blob_oid": "8546763a2d02116d941c182141eecaabad21454e",
+      "sha256": "9560dd4f8629f70634b0f1951376a3d3ba92baf4e975aa3ad4cb29a26946cac1",
+      "bytes": 1467,
+      "legacy": [
+        "kapa_edu_1:tools/ci_layout_check.py",
+        "kapa_edu_2:tools/ci_layout_check.py"
+      ]
+    },
+    {
+      "path": "shared/tools/ci_tests.sh",
+      "blob_oid": "1f18018ef0191015b06e42fc20d7a3912173de72",
+      "sha256": "709f57204dc20ed1a77eabe7e998a8f815e1e94e91ee0605905e3929911ad32c",
+      "bytes": 232,
+      "legacy": [
+        "kapa_edu_1:tools/ci_tests.sh",
+        "kapa_edu_2:tools/ci_tests.sh"
+      ]
+    },
+    {
+      "path": "shared/tools/ci_tests_supervise.py",
+      "blob_oid": "09147abb73d635a5a933b1b49a3648d253453979",
+      "sha256": "3064a59bdf4edc18c93be9d36a5a44319346e8728fb422fbf7cf216caadf126a",
+      "bytes": 8860,
+      "legacy": [
+        "kapa_edu_1:tools/ci_tests_supervise.py",
+        "kapa_edu_2:tools/ci_tests_supervise.py"
+      ]
+    },
+    {
+      "path": "shared/tools/exam_layout.py",
+      "blob_oid": "e99dd8d01af8e19d521279ed76c4e983bf24e055",
+      "sha256": "72f3c30a5e6ebc5fd081e455ccc9600be8aa8e1e7e1481f2edb8e737e7a1a40b",
+      "bytes": 5703,
+      "legacy": [],
+      "note": "관문 2 레이아웃 어댑터(신규). kapa_mcp 가 시험 레이아웃을 이 진입점으로 실행한다면 이 해시도 검토 대상"
+    },
+    {
+      "path": "shared/tools/optimize_figures.py",
+      "blob_oid": "e3c147388fd623956fe2a62442825c03607b788c",
+      "sha256": "2fca867d75811c57f6e9a52fc1fcf3292af225c5a2227bebe2b5e7a3d6c755ff",
+      "bytes": 2004,
+      "legacy": [
+        "kapa_edu_1:tools/optimize_figures.py",
+        "kapa_edu_2:tools/optimize_figures.py"
+      ]
+    },
+    {
+      "path": "shared/tools/pipeline/qnet_fetch.py",
+      "blob_oid": "7255b7020649ddc422a0d8f58fcedef9ac11223c",
+      "sha256": "df9cfc27fd27cd663270ebb8a002946f417df4066308bc7a51aa2cc3128baa49",
+      "bytes": 3667,
+      "legacy": [
+        "kapa_edu_1:tools/pipeline/qnet_fetch.py",
+        "kapa_edu_2:tools/pipeline/qnet_fetch.py"
+      ]
+    },
+    {
+      "path": "shared/tools/pipeline/rhwp_pages.py",
+      "blob_oid": "8585f4ff36a368b728e5a1e051bdf158979408c5",
+      "sha256": "8add417b1b66c1d0f9f12d4d2e9949394b2dc6d9ba8b659a7731a355a574b2b8",
+      "bytes": 1468,
+      "legacy": [
+        "kapa_edu_1:tools/pipeline/rhwp_pages.py",
+        "kapa_edu_2:tools/pipeline/rhwp_pages.py"
+      ]
+    },
+    {
+      "path": "shared/tools/pipeline/text_crosscheck.py",
+      "blob_oid": "743e12530fe482019fca0dc7dbcaeda54b54fa1f",
+      "sha256": "5739ef062ebd208908832224e5edad390e8b8d2ce0757dde4627a2af30b555e7",
+      "bytes": 2754,
+      "legacy": [
+        "kapa_edu_1:tools/pipeline/text_crosscheck.py",
+        "kapa_edu_2:tools/pipeline/text_crosscheck.py"
+      ]
+    },
+    {
+      "path": "shared/tools/test_build.py",
+      "blob_oid": "ef5f05c94ea59a1dcb320b95019fba038c6bb1f1",
+      "sha256": "3b8310d3f01468c53413726e2f7d0d46760b473666a793ddd9662ed316decbc1",
+      "bytes": 11866,
+      "legacy": [
+        "kapa_edu_1:tools/test_build.py",
+        "kapa_edu_2:tools/test_build.py"
+      ]
+    },
+    {
+      "path": "shared/tools/test_ci_base.py",
+      "blob_oid": "3c9cc53747d9d575839fde8bdc36310e9b531058",
+      "sha256": "e98abbccd876ec9ea6d6312480f3a364b05d278ab038d6a9d418e439bcf355f8",
+      "bytes": 3502,
+      "legacy": [
+        "kapa_edu_1:tools/test_ci_base.py",
+        "kapa_edu_2:tools/test_ci_base.py"
+      ]
+    },
+    {
+      "path": "shared/tools/test_ci_discovery.py",
+      "blob_oid": "39b7965e0e2878229f403787e5f030b191f92d5f",
+      "sha256": "122391e75e4dbc849a225c254d7f6b297c04b5c53de55df883d3e957d761a5b9",
+      "bytes": 16737,
+      "legacy": [
+        "kapa_edu_1:tools/test_ci_discovery.py",
+        "kapa_edu_2:tools/test_ci_discovery.py"
+      ]
+    }
+  ],
+  "public_scope": {
+    "repository_visibility": "private (공개 전환은 이행 3단계)",
+    "allowed_public_when_opened": [
+      "first/",
+      "second/",
+      "shared/",
+      "publishing/",
+      "루트 정책 파일·skills/"
+    ],
+    "restrictions": [
+      "원자료 조건은 NOTICE.md 를 따른다: 제25–37회 공공누리 제1유형(출처표시), 제19–24회는 별도 이용허락 미확인",
+      "2차 공식 모범답안을 생성하지 않는다",
+      "HF 게시에서 2차 제19–24회 원문·문항 라벨은 비공개, 전수 집계만 공개(관문 3)",
+      "비밀값·자격 증명·로컬 경로는 어떤 범위에도 넣지 않는다"
+    ]
+  },
+  "verification": {
+    "workflow": ".github/workflows/ci.yml",
+    "job": "shared (required aggregate: validate)",
+    "step": "Check legacy map and shared manifest (offline)",
+    "command": "python -I -B shared/tools/verify_legacy_map.py --new-only",
+    "full_command": "python -I -B shared/tools/verify_legacy_map.py --old kapa_edu_1=<kapa_edu_1 checkout> --old kapa_edu_2=<kapa_edu_2 checkout>",
+    "note": "CI(--new-only)는 새 저장소 쪽만 검사한다: 매핑 경로의 blob·SHA-256, intentional_change 허용 범위, 선언된 신규 파일, manifest 해시. 매핑 파일과 그 legacy-map 행을 함께 고친 변경은 --new-only 로 잡을 수 없다(행의 old_* 값은 구 저장소 없이는 확인 불가). 따라서 병합 전 최종 브랜치 head 에서 full_command(--old ...)를 관문 1 단계로 실행하고 결과를 shared/provenance/gate1-full.json 에 기록한다.",
+    "full_record": "shared/provenance/gate1-full.json"
+  },
+  "publishing": {
+    "note": "publishing/ 은 _orchestrator 에서 옮긴 시험 생산 도구다. 원본 기록: shared/provenance/publishing-origin.json. HF 출력은 release-compat 모드(구 고정 커밋 SHA 유지)로 공개판과 바이트 동일해야 한다(관문 3).",
+    "origin_record": "shared/provenance/publishing-origin.json",
+    "release_compat": {
+      "module": "publishing/release_compat.py",
+      "release_pins": {
+        "kapa_edu_1": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+        "kapa_edu_1_revised": "21b6e8fe310c6e997053eafcb4530469edaa7d62",
+        "kapa_edu_2": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd"
+      },
+      "layout": {
+        "kapa_edu_1": "first/",
+        "kapa_edu_2": "second/"
+      },
+      "check_command": "python -I -B publishing/release_compat.py --old kapa_edu_1=<checkout> --old kapa_edu_2=<checkout>"
+    },
+    "hf_datasets": [
+      {
+        "repo": "kapanet-dev/kapa-exam-1st",
+        "revision": "ffa4df8cf4dcc317d017dee183c29537e04cb710",
+        "configs": [
+          "original",
+          "revised",
+          "taxonomy",
+          "topic_stats",
+          "topic_stats_full"
+        ]
+      },
+      {
+        "repo": "kapanet-dev/kapa-exam-2nd",
+        "revision": "60dca412fc71f012335c6421f3daafe650e9ce55",
+        "configs": [
+          "original",
+          "taxonomy",
+          "topic_stats",
+          "topic_stats_full"
+        ],
+        "scope": "제25–37회 원문·문항 라벨; 제19–24회는 topic_stats_full 전수 집계만"
+      }
+    ],
+    "credentials": "저장소 밖(HF_TOKEN 또는 --token-file). 이 저장소에는 토큰·토큰 경로를 두지 않는다.",
+    "producers": [
+      {
+        "path": "publishing/release_compat.py",
+        "blob_oid": "c896fa1a6f3c60dfc1b25c9cdfcb31c95b9863db",
+        "sha256": "a02d9414664085120ba92252b45c20d7fee30d8880f1399fdcdf383d3a523b55",
+        "bytes": 13232
+      },
+      {
+        "path": "publishing/private_inputs.py",
+        "blob_oid": "0dde200f17ec40b578543a6ca4d68e2fd1c2f882",
+        "sha256": "1d37c55d4de71180b41dccd041d0396968f440aa825d69b771a68d04acd74700",
+        "bytes": 4852
+      },
+      {
+        "path": "publishing/hf-exam/build_exam.py",
+        "blob_oid": "2a3976828860c751157bd21e8f7015fd5ba324bc",
+        "sha256": "32629123fac89a8735333604fe805f0f3bf0af2faa2c5ce2b01834b3f3fa28ea",
+        "bytes": 36974
+      },
+      {
+        "path": "publishing/hf-exam/verify_exam.py",
+        "blob_oid": "eac21141ce1fc0691147d6b852a2c3eff91f8238",
+        "sha256": "f7e540f9b1aa7ee2277b88c482ad9789c7b3a7e8af42f8701580db049e05c36d",
+        "bytes": 3216
+      },
+      {
+        "path": "publishing/hf-exam/hf_exam_upload.py",
+        "blob_oid": "9f432c433c72f512c46092fcbe6ca06a38006d3c",
+        "sha256": "3fc7332dffb8b7499011a486b7581bc5f069557b28fa85ead422b84e2812e1e6",
+        "bytes": 4093
+      },
+      {
+        "path": "publishing/topic-stats/build_stats.py",
+        "blob_oid": "911a242677dbc844f63e5090b953f6f73feac729",
+        "sha256": "3e003b849a187275ca873d24a6341dfdf3b63617d3c2a1f8ade1946ed6704aa8",
+        "bytes": 11635
+      },
+      {
+        "path": "publishing/exam-topics/subq/segment.py",
+        "blob_oid": "637fecf46f530e48646ac24245776de3365a46c0",
+        "sha256": "48899a46750e3a4fa48e2461c375605f4fdeaafe9308d74f9ca29f8eceacf383",
+        "bytes": 49884
+      }
+    ],
+    "private_inputs": {
+      "policy": "2차 제19–24회는 전수 집계만 공개한다. 문항별 ID·라벨이 든 파일은 이 저장소에 두지 않는다.",
+      "location": "저장소 밖 비공개 디렉터리(원본: _orchestrator/exam-topics), 아래 path 는 그 디렉터리 기준 상대 경로",
+      "supply": "build_exam.py --private-labels <dir> / 테스트는 KAPA_EXAM_PRIVATE_LABELS=<dir>",
+      "fail_closed": "없거나 SHA-256 이 다르면 2차 topic_stats_full·stats·provenance 를 만들지 않고 실패한다(--public-only 는 공개 출력만 만들고 이 셋을 보류)",
+      "files": [
+        {
+          "path": "coverage/appraisal_practice.summary.json",
+          "sha256": "ef434113eb54b48707ddbe0d23c62bbe27a2def5d7937f95d688ece679f0fe7f",
+          "bytes": 19355,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/appraisal_practice/19.json",
+          "sha256": "fd9dd9fc66dff0cb4f11a34763270a97aba4809f5fdc20b9ccc33cffd6a22a13",
+          "bytes": 2020,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/appraisal_practice/20.json",
+          "sha256": "98a5220637578f95afda43cbbb06adeed4fc5316e5d0d381acc7c4adcb0cb853",
+          "bytes": 1788,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/appraisal_practice/21.json",
+          "sha256": "5337167bdf18ca165d3cbc0bfaa3d07b0b7b107643ede71384a39056577caf2e",
+          "bytes": 2004,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/appraisal_practice/22.json",
+          "sha256": "1567a7f975634419da9758d0a1e8909b046fe468e2b9a73d12beaee4a8f8d320",
+          "bytes": 2123,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/appraisal_practice/23.json",
+          "sha256": "c8c1575e1f5e9e619a843058ddf10fe8b70f31ecd331d1019904e502c7f879c4",
+          "bytes": 2306,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/appraisal_practice/24.json",
+          "sha256": "a0f437a0c8797c26b8e3f5f731956092ef99ecbb4f6ea02fd74d0826e350506f",
+          "bytes": 1807,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/appraisal_theory/19.json",
+          "sha256": "c1a524eec473f09851e31bc7052789c553ae690848acc48cd0dd3ac7f1f74523",
+          "bytes": 1901,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/appraisal_theory/20.json",
+          "sha256": "a774afbcc0f1ac7221482f16c5bd60c725296aaedee741989bd81a49a95e23c1",
+          "bytes": 1610,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/appraisal_theory/21.json",
+          "sha256": "2e9b2feb7577d893feb7439d5182f03b756c31611b4a6d6dcf2fb2c802c286b0",
+          "bytes": 1255,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/appraisal_theory/22.json",
+          "sha256": "501421b6615a7dc43956b8390b62d94a7ca99a7bb10851bbb2e6b4b959daf0dd",
+          "bytes": 1194,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/appraisal_theory/23.json",
+          "sha256": "894c01b239531ab792d45eb74300a35d9dda1ddd69c65d0e1fc0de670eecb55a",
+          "bytes": 992,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/appraisal_theory/24.json",
+          "sha256": "0542b675a5e9c66558af6981a18fb93558b1b14bd108196bb25f7a9b102bb301",
+          "bytes": 1240,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/compensation_law.json",
+          "sha256": "bce5ed3ac40741db1f3d24f3c27094354bd4adc92d75f9426e98d73502c4f312",
+          "bytes": 23826,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/compensation_law.summary.json",
+          "sha256": "0a49fcf236ab67e531e3ca134d0f877db5de56b6836f970c112bc1e77b8d6d3a",
+          "bytes": 3873,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/compensation_law/19.json",
+          "sha256": "aadf4dcef0a302e1166cc1a022bf9cda6b8d61831826bf4b2dbda6a9ffa0d606",
+          "bytes": 1193,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/compensation_law/20.json",
+          "sha256": "bcc16afbcfeee5c2f701663817121ce915e1331487c200122c0dc7120023dcea",
+          "bytes": 1248,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/compensation_law/21.json",
+          "sha256": "1451ba40c7a75275d4e94199d50b7f20d774ab772f383dd6853ed563c1d6dc37",
+          "bytes": 1292,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/compensation_law/22.json",
+          "sha256": "7aef5eb1990ba1f27494910a512252ca36c32e9d7751122b0fd13a8d2e4fbf2f",
+          "bytes": 1615,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/compensation_law/23.json",
+          "sha256": "28d783af56578d5ea402c83757d46d8f02724a1c4ce0a18ff5993b3d0b0133fb",
+          "bytes": 1381,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "coverage/compensation_law/24.json",
+          "sha256": "acae6e812f47842036bca066848c067d05cb0f6c63006960a167adcfd480dd6f",
+          "bytes": 1477,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "draft6-gap-resolution.json",
+          "sha256": "90654d2138abe6f7fdd14eaa96f01be9204a5e930cd1027b00414898bfa8939b",
+          "bytes": 63216,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "draft6-relabel.json",
+          "sha256": "7e38723bbbf68cc15299e1a6a6e79d99e0716b4e99d89f82083145644fa68124",
+          "bytes": 20776,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/appraisal_practice/19.json",
+          "sha256": "fc0b53448bcb670cd5f11541daaa6b49ff80eee5b4752874de9c662f8be936cb",
+          "bytes": 2898,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/appraisal_practice/20.json",
+          "sha256": "c7eec23d992a6d34615f0cc4759dd6b3fb0b4c086ba7584912d75c6810cc9604",
+          "bytes": 2385,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/appraisal_practice/21.json",
+          "sha256": "c9b16973532624f42f784d66e5b3cd8032c3cd5507fd700dc49f9ca6085a2e9a",
+          "bytes": 2444,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/appraisal_practice/22.json",
+          "sha256": "b8ab2dd73309d14ee4d0afefc968384d9e0850db9465d4448b16bf6a7a7cf316",
+          "bytes": 2730,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/appraisal_practice/23.json",
+          "sha256": "7a69eaa07346ab74c276a0376ae4d3bc335da1c96acd8ef8dfb9e98305858cd1",
+          "bytes": 2434,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/appraisal_practice/24.json",
+          "sha256": "0af62601c0959e5641ea3b66c6996ffafb6b1aabbe5c1bea0a3efc41616ee08b",
+          "bytes": 2382,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/appraisal_theory/19.json",
+          "sha256": "13f68c4b9479e8582a36fc55605b695c56a595b242cde4351e7041c653fbadab",
+          "bytes": 1687,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/appraisal_theory/20.json",
+          "sha256": "6c970821ecd0c863ce8648563a22a083afa2d83f83555f67de4860faecaf482b",
+          "bytes": 2751,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/appraisal_theory/21.json",
+          "sha256": "9e2efb39823c2f92220bea1b8da6dee33e121729e7a2e358a7ae79c3ef317bce",
+          "bytes": 1528,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/appraisal_theory/22.json",
+          "sha256": "25a779e428f39693fc5f21c10da1585ad3bb828459d04ad7e68935b9d9d3d06b",
+          "bytes": 1449,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/appraisal_theory/23.json",
+          "sha256": "cc8b83884e390fc59bf3e8b1f60cd6f9d46687b945b383aa67e8464b2c244feb",
+          "bytes": 1837,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/appraisal_theory/24.json",
+          "sha256": "ec4539dee15fe8e2adc8e74d53768b73b902ff5129c447e05fdba8d30b327683",
+          "bytes": 2257,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/compensation_law/19.json",
+          "sha256": "2b286669123e9f3e5729dc574fefccc0c819e69894ca17d6db17274757ef5d29",
+          "bytes": 1785,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/compensation_law/20.json",
+          "sha256": "3d5bda02759fedf9ae009c74acbb4904d59711e655c91430a5c707ae6c5edb18",
+          "bytes": 1812,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/compensation_law/21.json",
+          "sha256": "ddd06bfd7394ad23c1eb42ab39448254aa0ad063c825dd85711eda6b5fc583cb",
+          "bytes": 1053,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/compensation_law/22.json",
+          "sha256": "bf40653a44898ce501e0b60e6a1ca34b6ac36b40975f081257dbaa38eb295666",
+          "bytes": 1788,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/compensation_law/23.json",
+          "sha256": "be0a3a2da4e2b75b458dbd700c10363be457a806f1bd4d9da73492fa6ff4e054",
+          "bytes": 1447,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/accepted/compensation_law/24.json",
+          "sha256": "725be119d323fd152a984a8d63f40b982672d22d2f8cce2703a1771b0ddb368c",
+          "bytes": 2156,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/appraisal_practice/19.json",
+          "sha256": "8e3a13683ec5eaa6fea4cd56219cf17c5f3fdc74b6c8015d1e1596fe145c50f4",
+          "bytes": 550,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/appraisal_practice/20.json",
+          "sha256": "257d499e3ba8d7570806d081d2d444b6600ef205d7b2b1ae950d484b0e79b95e",
+          "bytes": 555,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/appraisal_practice/21.json",
+          "sha256": "719a8c7e960511f1d5f1ddbfa201b9beb441489114c8084b060930a9c5deca5f",
+          "bytes": 543,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/appraisal_practice/22.json",
+          "sha256": "89ae397c4d95d08dd663effe3907bd1e08dba628332994af3f04c6ba20e3d211",
+          "bytes": 515,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/appraisal_practice/23.json",
+          "sha256": "98b8a6c6e9c2f03bbadaa4eb33274cc8493ee59dfd2d50c3d5dcebba9fbf50e7",
+          "bytes": 573,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/appraisal_practice/24.json",
+          "sha256": "5f388a3773e88338466b20eced917cc827fcac36ea64870c2c53f529bce48616",
+          "bytes": 551,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/appraisal_theory/19.json",
+          "sha256": "74d387f5d0063e1915bcadd4ab19951acb6285da7c50a956d764459128b7d0af",
+          "bytes": 1584,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/appraisal_theory/20.coi.json",
+          "sha256": "e0ec58a446b9bb7c7010a501404de639d8f4f56b75b198a55f88c89624fc723e",
+          "bytes": 522,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/appraisal_theory/20.json",
+          "sha256": "07ce15264e02a9440766423f6b524751daed126e1251fad55b154f9438bb2828",
+          "bytes": 629,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/appraisal_theory/21.coi.json",
+          "sha256": "1514f43f215023eaf9d1ab90cd24ab2af276b8c715b930db5a9eeb8dd7497d60",
+          "bytes": 540,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/appraisal_theory/21.json",
+          "sha256": "57656af66bfe886963e165d654ffc34d080d815c7130c0c6ad5168cf0877e7bb",
+          "bytes": 1032,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/appraisal_theory/22.json",
+          "sha256": "e65ed3777c3ec4836b1f1515b0f987d262f6dde5d401abd776d661f35a3a6130",
+          "bytes": 1091,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/appraisal_theory/23.json",
+          "sha256": "f2bc81d31445f52f8e495b76b3cbb1fe8b5ca3ba7a56e191494f5874cb79c44a",
+          "bytes": 967,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/appraisal_theory/24.coi.json",
+          "sha256": "647a506cdff7c4083ee34989ea5c176df23effdb30b7a39a337a96c87fe0af9f",
+          "bytes": 520,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/appraisal_theory/24.json",
+          "sha256": "10f4b56b6186ba16c4021222631de4bc7537a5ad5a4a6642a2484d8a65c87d9f",
+          "bytes": 243,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/compensation_law/19.json",
+          "sha256": "d03cc230b9aa7604807594c5f0e3705aeedf1cb5f2531386a091600d12995f02",
+          "bytes": 838,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/compensation_law/20.json",
+          "sha256": "f5d76b79ed34ad226bd80957bfd1352b44dd3ab73f9fdc1d86729e73015194ad",
+          "bytes": 489,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/compensation_law/21.json",
+          "sha256": "497a5f9e35951c01a00fd6f927682badaad3a955e659c26457f241cf62cb870e",
+          "bytes": 1212,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/compensation_law/22.json",
+          "sha256": "83a1d22013589db8aad0c1317f7cf8c139af97fc732a96ae00096bd999a3489c",
+          "bytes": 211,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/compensation_law/23.json",
+          "sha256": "3a9e16d30e5fcbd597153620a9ac837e3c82d69aefa7fade211cfa5b7dfc849b",
+          "bytes": 855,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/adjudicated/compensation_law/24.json",
+          "sha256": "83a1d22013589db8aad0c1317f7cf8c139af97fc732a96ae00096bd999a3489c",
+          "bytes": 211,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/appraisal_practice/19.json",
+          "sha256": "832b2507c0be2144fee07edf205c277b4aba11b47a568f0adca173a0e6d8e278",
+          "bytes": 2102,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/appraisal_practice/20.json",
+          "sha256": "ccb01722f6a679bda370e465aeda30f6ec4bd261fd624311af76d58a64bf3324",
+          "bytes": 1881,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/appraisal_practice/21.json",
+          "sha256": "88d4e6c750f1a140ee31d8d9d7a3ddace87710f73ef98ede5a317d8eef0440d9",
+          "bytes": 2192,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/appraisal_practice/22.json",
+          "sha256": "1a6b47e83f084e114a79497452c9285d46178ada81b11e43903e92f5c8c4b47e",
+          "bytes": 2206,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/appraisal_practice/23.json",
+          "sha256": "af61750c4a1ff86c78b1be243d4c92a7a25d560f3dfd1729c6cd42a774c24d9e",
+          "bytes": 1841,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/appraisal_practice/24.json",
+          "sha256": "e2d42d28b6e3889658297b5417b342ecb8c5d65814bfcac6368ab02d03606780",
+          "bytes": 1870,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/appraisal_theory/19.json",
+          "sha256": "ed698a2b252b4236fda0f6e14f65b9ca5ded950de1c4ff525fe1dec678e197aa",
+          "bytes": 1904,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/appraisal_theory/20.json",
+          "sha256": "8d61d890470c6598e7aa4854a400b5d00915189cffe6287449be18b0aa34cdf7",
+          "bytes": 1746,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/appraisal_theory/21.json",
+          "sha256": "2670f4ffd6f87bcdf21506d4b0aeb42540aafe8ad5ef0944616afe2275420c64",
+          "bytes": 1363,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/appraisal_theory/22.json",
+          "sha256": "5d94ec90baf71322e8869cef92278a3917027d7adcfc034fc23fdecf52131d4a",
+          "bytes": 1674,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/appraisal_theory/23.json",
+          "sha256": "302272a3ac2d680b117f442d9f05b3ee17bf6d49b5b59c1d03f5280bcf8f2c63",
+          "bytes": 1584,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/appraisal_theory/24.json",
+          "sha256": "ffb6805e6d0873a0759ce509b3c8d6ffda1623f313a6940ef1705f273c69d0c3",
+          "bytes": 1500,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/compensation_law/19.json",
+          "sha256": "a88542a98090eae134d0c53186fb04fb84e98750717a8d8e89825bef0c3fc12c",
+          "bytes": 1196,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/compensation_law/20.json",
+          "sha256": "b6b14f8e3252d980e9e9b12252be3db59198ba3c3ba5ac4a548a8e27249af049",
+          "bytes": 1329,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/compensation_law/21.json",
+          "sha256": "7705f683ba2c4e704063ee89947528a3b2efb6fae73922804a391d5b87e54aa1",
+          "bytes": 1392,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/compensation_law/22.json",
+          "sha256": "0bc5d76c0ff8a1451d5795bc380ea873567052f4a3a52a6ceea46e1a2999f01d",
+          "bytes": 1361,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/compensation_law/23.json",
+          "sha256": "3bec1af0d8685c6d3e030b5f6a17f26ee95314a66b902426ecbd6fb9cbb4b47e",
+          "bytes": 1536,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/blind/compensation_law/24.json",
+          "sha256": "3c6d5b17c392a7eb711e4fb915ff1be8fda7d51ec5c3fdaf9d7ea2511123192d",
+          "bytes": 1609,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/appraisal_practice/19.json",
+          "sha256": "acaba3d8dfab8d2836ee793fcb5a0acc37a9606166f2046f4b468fcfdd0d92cd",
+          "bytes": 5784,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/appraisal_practice/20.json",
+          "sha256": "673a4f00ad8006d96fdb8d444b4279fe9f36b159a2121b437a05212591dd4913",
+          "bytes": 4956,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/appraisal_practice/21.json",
+          "sha256": "bd673917e90ed9f273b535426438daadb77147f849942a3646f800b113d4aad3",
+          "bytes": 5844,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/appraisal_practice/22.json",
+          "sha256": "4c4e4a5c69448f727ba46f773cf96f4d9fc688d8d4f165591254970b6cee182c",
+          "bytes": 6307,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/appraisal_practice/23.json",
+          "sha256": "95000f4a7fb46f6eb8a1497a2b27acb9a193f259cfa528d94de4b23dc0c5bde1",
+          "bytes": 5238,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/appraisal_practice/24.json",
+          "sha256": "ca888ca4b36dbf657fd5653e660d52c7fbadec9c5ed7409ce4db4f73e68c81fe",
+          "bytes": 4961,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/appraisal_theory/19.json",
+          "sha256": "b6e04ffd6f062c0d73d7fc25287c1acd24c9f0e787fb8394c40d1038a1e5fa78",
+          "bytes": 5485,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/appraisal_theory/20.json",
+          "sha256": "6bd70070ea43ac5f9ea30d139a881e021d18301b15c84da0d3d209a9fd334026",
+          "bytes": 5187,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/appraisal_theory/21.json",
+          "sha256": "42be6312f90c612755719c9bf59f65009a30e512c70787e9f2f62cfd7cb4564d",
+          "bytes": 3740,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/appraisal_theory/22.json",
+          "sha256": "ef4754d1dd11e787fe47ab04c6e1a2836e2d5db15b7f89cf7d8b768c603fc2f9",
+          "bytes": 4409,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/appraisal_theory/23.json",
+          "sha256": "498550e1bb7e7e6f7a49d94e9cfb32e25dca622ae5cf68243b35853223516323",
+          "bytes": 4091,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/appraisal_theory/24.json",
+          "sha256": "023a8248a30892e7440172344afe374664839247a9f10de5796919fe891d432e",
+          "bytes": 4302,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/compensation_law/19.json",
+          "sha256": "d3c458f207fd1e218e1ab23c6552fea76298c492fb790ea7c5dc17b1ed61a296",
+          "bytes": 3249,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/compensation_law/20.json",
+          "sha256": "96e4ec8b1cb5e5fcf5ecc68c017ea78d4c961df6ac33ed71943f57c194bd77d2",
+          "bytes": 3430,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/compensation_law/21.json",
+          "sha256": "5ebc79ecfab3f954dcd61f66741a4f9ebe1c04390aee21804986ee85c895c928",
+          "bytes": 3541,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/compensation_law/22.json",
+          "sha256": "d7eb8bc1272089f43639648c4d99123479c2fe5367de7cb3119657d2ba1df950",
+          "bytes": 3787,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/compensation_law/23.json",
+          "sha256": "76c7e874e1e83117e7b79d4107582184367de61246b78a4c933cb610436c371e",
+          "bytes": 4108,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/compensation_law/24.json",
+          "sha256": "69079955bf9b233794a48f81ed586bce2c5cf80a1f1113b46720f3b722b68d45",
+          "bytes": 4271,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/compare/summary.json",
+          "sha256": "451261b727927918f1b9801e6abf12514431d4adeb796e0d6dc4f271bd756ee4",
+          "bytes": 44016,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/final/appraisal_practice/19.json",
+          "sha256": "50377176f949444b9b1e55fc4ed703d9ea28857e199f4a9a3ad8c564eb947c5f",
+          "bytes": 3795,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/appraisal_practice/20.json",
+          "sha256": "4b90a5e7bd38d3ae6a11abbe2c9e1d495ca0f5923250dd79a52ab817b05167a2",
+          "bytes": 3150,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/appraisal_practice/21.json",
+          "sha256": "8493c1b0ea2aa539c5c1756650edb8642d3ca3b3ba9f4432da444246b72d30ca",
+          "bytes": 3753,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/appraisal_practice/22.json",
+          "sha256": "ade15e27823460d05c3578e102392905f882879734dd4c0a7bba79ea03d95132",
+          "bytes": 4162,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/appraisal_practice/23.json",
+          "sha256": "73d8ff17030791384cb4a11eed607bf87997e6005067a940cdc6e86882b69867",
+          "bytes": 3159,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/appraisal_practice/24.json",
+          "sha256": "d3dba890b89485e25f7dc7d11991ac79c9a092c6ed4eb5ba364a9cbb65dec1bf",
+          "bytes": 3154,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/appraisal_theory/19.json",
+          "sha256": "b0bc0daf8508648ca5a77ec2c21c84e140d4626dfddd23d246bc80470f2b8f59",
+          "bytes": 3883,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/appraisal_theory/20.json",
+          "sha256": "e204f58be6c7977a4c803b875c344e0960f1016ba545c743425d76dea4639c2c",
+          "bytes": 3788,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/appraisal_theory/21.json",
+          "sha256": "233f5ef1e4a230171420e567022e5c6f81305df5777ee908879286d652b271de",
+          "bytes": 2720,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/appraisal_theory/22.json",
+          "sha256": "093e8b352ef590aa08cde81859df186c5e65478d89c9ab37a1923d67cf1a9626",
+          "bytes": 3091,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/appraisal_theory/23.json",
+          "sha256": "aea21bffd6747c2f5a6a6701aaf03f38963a4ba3e40dcf46ad935502108f89a5",
+          "bytes": 3080,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/appraisal_theory/24.json",
+          "sha256": "fa67df8294efdbfd50a1c1f1d9e61d99cce9fc37cf472c8ab5a50aaeae12f3b3",
+          "bytes": 3026,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/compensation_law/19.json",
+          "sha256": "9bf9bed7faae86afdc21c5a9b6207a5b26dff9f716e94233af007a6970432141",
+          "bytes": 2489,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/compensation_law/20.json",
+          "sha256": "94f7957b61112ae75568db8961704de82655b4d131f4adf3335549c209c5d102",
+          "bytes": 2370,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/compensation_law/21.json",
+          "sha256": "88633192b9d6f8378361bb70c04e1f822771f91cade541299ffa7766b8f5bea6",
+          "bytes": 2540,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/compensation_law/22.json",
+          "sha256": "6db01d3aa0fbc68a51c46a3289d70cbb74568ae3f7b0c043741ff6cf09368641",
+          "bytes": 2292,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/compensation_law/23.json",
+          "sha256": "e97595a101439d5b34caed8de524a0e7af0f8abcffc5d3a0cc5a58f782952388",
+          "bytes": 3002,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/final/compensation_law/24.json",
+          "sha256": "bc1e9a49fe595d2242f5b544740a8f22610131dd40634c4c2c9b14e822462d66",
+          "bytes": 2828,
+          "used_by": "build_exam.py: 2차 topic_stats_full·stats(REPORT·SVG)·provenance, 라벨 manifest 해시"
+        },
+        {
+          "path": "labels/proposed/appraisal_practice/19.json",
+          "sha256": "c309074205d5585adc0b240648eda34800b002b0ff0d3ff862a24f7dc8a52d9b",
+          "bytes": 3142,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/appraisal_practice/20.json",
+          "sha256": "47211988b96365b2e2c284e79f33f11c22a36fb34157749520194b3131cd1a43",
+          "bytes": 2699,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/appraisal_practice/21.json",
+          "sha256": "6ad513b561fee4b7e6bd1b65e923bcc4e7b5f3710e532c33b8e31ed54dfeaade",
+          "bytes": 3126,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/appraisal_practice/22.json",
+          "sha256": "a16d73c0653d63d1faef1c1369e5fbf5e9945e286c3d32703e070de74da2099d",
+          "bytes": 3456,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/appraisal_practice/23.json",
+          "sha256": "57cc2081ed66ecbdf7e78158172fbfa0e8cf1b26203fe9792d26543e3280d8af",
+          "bytes": 3009,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/appraisal_practice/24.json",
+          "sha256": "39473d3cccdfc6e87d5fb9395633265834290213d82f43f4cb961515d6b28d2f",
+          "bytes": 2718,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/appraisal_theory/19.json",
+          "sha256": "d4f04682c35488ceb1edad03bd2f9431a87ef177f9f350cfcbde16f80a12e1ac",
+          "bytes": 3067,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/appraisal_theory/20.json",
+          "sha256": "3edc7cb01e6061e5db83d868d42c7bfd50a5cecabeabc08cef28311fbee3cad1",
+          "bytes": 2936,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/appraisal_theory/21.json",
+          "sha256": "94a8cfa23e2ff89c2757eb47e103cfebea5a0000a2fd73deacce55d42ae3abe7",
+          "bytes": 2175,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/appraisal_theory/22.json",
+          "sha256": "f94c4060fe64824edf73e10c42ac4f9327ac663d44fef2b7d8c8d5e2cea2c72e",
+          "bytes": 2394,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/appraisal_theory/23.json",
+          "sha256": "8249994f0ad64b11402688f62db970779fcb83fcdb0bfcde0a3ddcca864fb2f2",
+          "bytes": 2161,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/appraisal_theory/24.json",
+          "sha256": "84ea0785a10c935dc627c29d9442ea57db8c1454ccd6f4c72ea6d237badc39ef",
+          "bytes": 2479,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/compensation_law/19.json",
+          "sha256": "17feddf69c7ce73631e7ef67bc5b3f4fbb2b1571d4730508776a0388776dd661",
+          "bytes": 1858,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/compensation_law/20.json",
+          "sha256": "ae6b88c4c1c997e12ec06504f72d0b08da09472e84fd693d97cd660a0f10de28",
+          "bytes": 1911,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/compensation_law/21.json",
+          "sha256": "ec1c0b1efbd2e58735e28df2c5cc71f5bb9852fcfd49825a1abbe03c5b3d4c1d",
+          "bytes": 1956,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/compensation_law/22.json",
+          "sha256": "8d08d2871425be3e1f0ad351155e226ffabb9931c26c3bbf4b4b895fa5340054",
+          "bytes": 2250,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/compensation_law/23.json",
+          "sha256": "d088419bd99a0ad6736f07713cf95f727fbb9db51dba23ce1a052414a220133f",
+          "bytes": 2252,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        },
+        {
+          "path": "labels/proposed/compensation_law/24.json",
+          "sha256": "f2f3ed083db83ec55228291b4bd6b4bd961eb370f50793968d325acb20c36710",
+          "bytes": 2348,
+          "used_by": "라벨 파이프라인 도구·테스트(merged root)"
+        }
+      ]
+    }
+  }
+}

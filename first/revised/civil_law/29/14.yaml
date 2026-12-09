@@ -1,0 +1,246 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "ec3ff8e593deb9ce7b797e0c89be6843a4d796c5bf3965f868c9be83fb458a74",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제139조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J139:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "무효인 법률행위는 추인하여도 그 효력이 생기지 아니한다. 그러나 당사자가 그 무효임을 알고 추인한 때에는 새로운 법률행위로 본다.",
+      "quote_sha256": "1ced4c1103c079bf4958f7300c76545f0a10418c2c1681fe371b46f48385d00e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제139조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J139:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "무효인 법률행위는 추인하여도 그 효력이 생기지 아니한다. 그러나 당사자가 그 무효임을 알고 추인한 때에는 새로운 법률행위로 본다.",
+      "quote_sha256": "1ced4c1103c079bf4958f7300c76545f0a10418c2c1681fe371b46f48385d00e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제138조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J138:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "무효인 법률행위가 다른 법률행위의 요건을 구비하고 당사자가 그 무효를 알았더라면 다른 법률행위를 하는 것을 의욕하였으리라고 인정될 때에는 다른 법률행위로서 효력을 가진다.",
+      "quote_sha256": "979ec92574f43c6513bc6ea9e395ab5ed57f0927304aa5fe2f6c4bc55371de1e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제138조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J138:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "무효인 법률행위가 다른 법률행위의 요건을 구비하고 당사자가 그 무효를 알았더라면 다른 법률행위를 하는 것을 의욕하였으리라고 인정될 때에는 다른 법률행위로서 효력을 가진다.",
+      "quote_sha256": "979ec92574f43c6513bc6ea9e395ab5ed57f0927304aa5fe2f6c4bc55371de1e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-11-27",
+      "case_number": "92다7719",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=602673",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 강박에 의한 법률행위가 무효로 되기 위하여는 강박의 정도가 극심하여 의사표시자의 의사결정의 자유가 완전히 박탈된 상태에서 이루어져야 한다.",
+      "quote_sha256": "bf468f4ef89b7ac25e5abe824cd8ae8af137ad4e755bf1c11070e13e247d8222",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2016-03-24",
+      "case_number": "2015다11281",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=181696",
+      "retrieved_at": "2026-11-21",
+      "quote": "거래 상대방이 배임행위를 유인·교사하거나 배임행위의 전 과정에 관여하는 등 배임행위에 적극 가담하는 경우에는 실행행위자와 체결한 계약이 반사회적 법률행위에 해당하여 무효로 될 수 있고, 선량한 풍속 기타 사회질서에 위반한 사항을 내용으로 하는 법률행위의 무효는 이를 주장할 이익이 있는 자는 누구든지 무효를 주장할 수 있다. 따라서 반사회질서 법률행위를 원인으로 하여 부동산에 관한 소유권이전등기를 마쳤더라도 그 등기는 원인무효로서 말소될 운명에 있으므로 등기명의자가 소유권에 기한 물권적 청구권을 행사하는 경우에, 권리 행사의 상대방은 법률행위의 무효를 항변으로서 주장할 수 있다.",
+      "quote_sha256": "8ed62260471616d869a4378efa810bd3b527cef1ab02098276c4b5635e0fbc01",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2014-03-27",
+      "case_number": "2012다106607",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=173152",
+      "retrieved_at": "2026-11-21",
+      "quote": "무효인 법률행위를 추인에 의하여 새로운 법률행위로 보기 위하여서는 당사자가 이전의 법률행위가 무효임을 알고 그 행위에 대하여 추인하여야 한다. 한편 추인은 묵시적으로도 가능하나, 묵시적 추인을 인정하기 위해서는 본인이 그 행위로 처하게 된 법적 지위를 충분히 이해하고 그럼에도 진의에 기하여 그 행위의 결과가 자기에게 귀속된다는 것을 승인한 것으로 볼만한 사정이 있어야 할 것이므로 이를 판단함에 있어서는 관계되는 여러 사정을 종합적으로 검토하여 신중하게 하여야 한다. 위와 같은 법리를 고려하면, 당사자가 이전의 법률행위가 존재함을 알고 그 유효함을 전제로 하여 이에 터 잡은 후속행위를 하였다고 해서 그것만으로 이전의 법률행위를 묵시적으로 추인하였다고 단정할 수는 없고, 묵시적 추인을 인정하기 위해서는 이전의 법률행위가 무효임을 알거나 적어도 무효임을 의심하면서도 그 행위의 효과를 자기에게 귀속시키도록 하는 의사로 후속행위를 하였음이 인정되어야 할 것이다.",
+      "quote_sha256": "9b375c558395c2e40c95a2d2411c00d1cbab9abd973d2b1ff33803a6b8928e57",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "content_sha256": "196ca4b2cb034992b2a4662856fa2fbfca921ea9b2ba4763dcdf89bbe5784590",
+  "open_points": [
+    "제29회 시험일 2018-03-03, 적용 법령은 공고일 2017-11-29 현재 시행본. 공식 정답 2.",
+    "①–⑤ 순서(O=참·가능·해당, X=거짓·불가·비해당, ?=직접 판단 유보): 공고일 OXOOO / 2026-11-21 OXOOO.",
+    "반사회적 법률행위에 기초한 등기명의자의 물권적 청구에는 무효 항변이 가능하다. 후속행위만으로 묵시적 추인을 단정하지 않는다.",
+    "2026-11-21 국가법령정보센터 사건번호·쟁점어 목록 및 판결 상세 원문을 대조했다. 모든 후속 판결을 망라한 것은 아니다."
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "6d1a8189c16b14f12bee82a88340fbe602cefb7eb576c8e67970dcaf608b591d",
+  "context_sha256": "ae556f6da5758c1d1a0e6f16dd41c55746539470aeefeb185c197e8a352fb3f6",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "22",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "리스이용자는 리스개시일에 사용권자산과 리스부채를 인식한다.",
+      "quote_sha256": "4c57d082c145bed8a7e2d21958ad815d9d302860d75aafa012a75aa3afefebb5",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "5",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "리스이용자는 다음 리스에는 문단 22∼49의 요구사항을 적용하지\n\n   않기로 선택할 수 있다.",
+      "quote_sha256": "2c797bff8128daf11f44f11812720ee988b378733a06ab9ffd213f0d04b9553a",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "5⑴",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑴ 단기리스",
+      "quote_sha256": "bf8e506e534423e5c8342fc1b916cd858f7f9edf90350e61bb6ab92b10b79008",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "5⑵",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑵ 소액 기초자산 리스",
+      "quote_sha256": "b6fa8d12873e5b599e7799dd20d69ab809ad06b2fb98d0eacea227bf7b6f392a",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "26",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 이자율\n을 쉽게 산정할 수 없는 경우에는 리스이용자의 증분차입이자율\n을 사용한다.",
+      "quote_sha256": "54097ddf86c1ac0ee28a299c8b4aae96e9375d1d9316774189a8424723f63ea3",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "33",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "리스이용자는 사용권자산이 손상되었는지를 판단하고 식별되는\n손상차손을 회계처리하기 위하여 기업회계기준서 제1036호 ‘자산\n손상’을 적용한다.",
+      "quote_sha256": "6e45a526adf00572da79b86c90d36b54064a45769a4af6ecfc1a5df0cb7e04e9",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "48",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 사용권자산은 재무상태표에 투자부동산\n으로 표시한다.",
+      "quote_sha256": "0b57bd40d2ce7c4cd413dc5064df48e80a97b6d757e5cf78648713ef2b88d811",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2023-04-08 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 ㄱ○ ㄴ× ㄷ○ ㄹ○(④). 판매후리스 개정(1116 C1D, 2024년 시행)은 이 인식·할인·손상·표시 규칙을 바꾸지 않았다.",
+    "판본 대조 — KASB 2022년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1)과 현행 제1116호 5·22·26·33·48을 대조했다. 단기·소액리스 선택, 개시일 인식, 할인율, 손상 및 투자부동산 표시 발췌는 C1(2019-01-01) 적용 문언이다. 후속 판매후리스 개정의 대상과 구별한다."
+  ],
+  "content_sha256": "aa8f5992911e00ff6851c1e4cc5390763db1fb071006f5ccbab7760a48a6ed87"
+}

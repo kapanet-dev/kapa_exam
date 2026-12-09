@@ -1,0 +1,648 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "439926120b6c223e5cc02e5a6a7325f68e27e181d78767c254061734280e1014",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "56d7c66632dd93b9fb3cfbaaea5cfb4aee6413d937648a2059e107da0e10b34f",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제20조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284065&efYd=20260701#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 정비구역의 지정권자는 다음 각 호의 어느 하나에 해당하는 경우에는 정비구역등을 해제하여야 한다.",
+      "quote_sha256": "69b2f4e237bec4b8348518cbabfb3e52b552785fdcc5a0153b92045eb7e31b74",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제20조제1항제2호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284065&efYd=20260701#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 재개발사업ㆍ재건축사업[제35조에 따른 조합(이하 “조합”이라 한다)이 시행하는 경우로 한정한다]이 다음 각 목의 어느 하나에 해당하는 경우",
+      "quote_sha256": "b7c48d8e553296ab34c492caad3ffad762276c7fff6f30b2b45dc4c8e361daad",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제20조제1항제2호가목",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284065&efYd=20260701#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 토지등소유자가 정비구역으로 지정ㆍ고시된 날부터 2년이 되는 날까지 추진위원회의 승인을 신청하지 아니하는 경우(제31조제2항제1호에 따라 추진위원회를 구성하는 경우로 한정한다)",
+      "quote_sha256": "a7920723bc85fb9d35a82ec5e3e651327adc7dc621b617aaeccb7684a1bb7a1f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제20조제1항",
+      "promulgation_number": "법률 제17453호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-06-09",
+      "mst": "219251",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219251&efYd=20200609#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 정비구역의 지정권자는 다음 각 호의 어느 하나에 해당하는 경우에는 정비구역등을 해제하여야 한다.",
+      "quote_sha256": "69b2f4e237bec4b8348518cbabfb3e52b552785fdcc5a0153b92045eb7e31b74",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제20조제1항제2호",
+      "promulgation_number": "법률 제17453호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-06-09",
+      "mst": "219251",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219251&efYd=20200609#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 재개발사업ㆍ재건축사업[제35조에 따른 조합(이하 “조합”이라 한다)이 시행하는 경우로 한정한다]이 다음 각 목의 어느 하나에 해당하는 경우",
+      "quote_sha256": "b7c48d8e553296ab34c492caad3ffad762276c7fff6f30b2b45dc4c8e361daad",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제20조제1항제2호가목",
+      "promulgation_number": "법률 제17453호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-06-09",
+      "mst": "219251",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219251&efYd=20200609#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 토지등소유자가 정비구역으로 지정ㆍ고시된 날부터 2년이 되는 날까지 제31조에 따른 조합설립추진위원회(이하 “추진위원회”라 한다)의 승인을 신청하지 아니하는 경우",
+      "quote_sha256": "0dda591155c8e46e0069616ca1740f6a0aaec433fcfb8b8fdd72478b1d19a4fa",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제20조제1항제2호나목",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284065&efYd=20260701#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 토지등소유자가 정비구역으로 지정ㆍ고시된 날부터 3년이 되는 날까지 제35조에 따른 조합설립인가(이하 “조합설립인가”라 한다)를 신청하지 아니하는 경우(제31조제7항에 따라 추진위원회를 구성하지 아니하는 경우로 한정한다)",
+      "quote_sha256": "1ab39f197aafadd955e3fd5840bb8ef3d5c60c881bb4fa517dc03f45062607f3",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제20조제1항제2호나목",
+      "promulgation_number": "법률 제17453호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-06-09",
+      "mst": "219251",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219251&efYd=20200609#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 토지등소유자가 정비구역으로 지정ㆍ고시된 날부터 3년이 되는 날까지 제35조에 따른 조합설립인가(이하 “조합설립인가”라 한다)를 신청하지 아니하는 경우(제31조제4항에 따라 추진위원회를 구성하지 아니하는 경우로 한정한다)",
+      "quote_sha256": "9b6a6bb9186081d22189fa0084699903ae08059b32ff890adf5e37f4d9c93a44",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제20조제1항제2호다목",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284065&efYd=20260701#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "다. 추진위원회가 추진위원회 승인일(제31조제2항제2호에 따라 추진위원회를 구성하는 경우에는 제16조에 따른 정비구역 지정ㆍ고시일로 본다)부터 2년이 되는 날까지 조합설립인가를 신청하지 아니하는 경우",
+      "quote_sha256": "dd61217cdf9e7a2d716234393486d6f1f6097d4ccbcc268849f95d4cb92a8efa",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제20조제1항제2호다목",
+      "promulgation_number": "법률 제17453호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-06-09",
+      "mst": "219251",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219251&efYd=20200609#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "다. 추진위원회가 추진위원회 승인일부터 2년이 되는 날까지 조합설립인가를 신청하지 아니하는 경우",
+      "quote_sha256": "109ada317e3cdcd4421011d9ca700442c0d653af49c86cdc7cec73c2b0d9b261",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제20조제1항제3호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284065&efYd=20260701#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 토지등소유자가 시행하는 재개발사업으로서 토지등소유자가 정비구역으로 지정ㆍ고시된 날부터 5년이 되는 날까지 사업시행계획인가를 신청하지 아니하는 경우",
+      "quote_sha256": "4c81aa75c39ea3d3357b30b06bdcd8214656a3d57148ca7818f22dae167cd731",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제20조제1항제3호",
+      "promulgation_number": "법률 제17453호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-06-09",
+      "mst": "219251",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219251&efYd=20200609#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 토지등소유자가 시행하는 재개발사업으로서 토지등소유자가 정비구역으로 지정ㆍ고시된 날부터 5년이 되는 날까지 사업시행계획인가를 신청하지 아니하는 경우",
+      "quote_sha256": "4c81aa75c39ea3d3357b30b06bdcd8214656a3d57148ca7818f22dae167cd731",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제21조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284065&efYd=20260701#J21:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 정비구역의 지정권자는 다음 각 호의 어느 하나에 해당하는 경우 지방도시계획위원회의 심의를 거쳐 정비구역등을 해제할 수 있다. 이 경우 제1호 및 제2호에 따른 구체적인 기준 등에 필요한 사항은 시ㆍ도조례로 정한다.",
+      "quote_sha256": "852bf53611f105e1d7b58c1271538ac87f89806ae9c966dceeccf809fb65fb3d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제21조제1항제3호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284065&efYd=20260701#J21:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 토지등소유자의 100분의 30 이상이 정비구역등(추진위원회가 구성되지 아니한 구역으로 한정한다)의 해제를 요청하는 경우",
+      "quote_sha256": "69b61c00c2acdf4c59483c8ae07bcbd667f48c16f43d0f23608143b398175df6",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제21조제1항제5호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284065&efYd=20260701#J21:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 추진위원회 구성 또는 조합 설립에 동의한 토지등소유자의 2분의 1 이상 3분의 2 이하의 범위에서 시ㆍ도조례로 정하는 비율 이상의 동의로 정비구역의 해제를 요청하는 경우(사업시행계획인가를 신청하지 아니한 경우로 한정한다)",
+      "quote_sha256": "9d20f0e3349ef4ed12b1cc4651f577c080fb0ac4bfebae43b65cb6c494dd47f6",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제21조제1항제6호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284065&efYd=20260701#J21:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "6. 추진위원회가 구성되거나 조합이 설립된 정비구역에서 토지등소유자 과반수의 동의로 정비구역의 해제를 요청하는 경우(사업시행계획인가를 신청하지 아니한 경우로 한정한다)",
+      "quote_sha256": "c6e6ce40711abf4b69eb29a13dda66f865d6a05c0aa1d2702f5e3a7246878510",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제21조제1항",
+      "promulgation_number": "법률 제17453호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-06-09",
+      "mst": "219251",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219251&efYd=20200609#J21:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 정비구역의 지정권자는 다음 각 호의 어느 하나에 해당하는 경우 지방도시계획위원회의 심의를 거쳐 정비구역등을 해제할 수 있다. 이 경우 제1호 및 제2호에 따른 구체적인 기준 등에 필요한 사항은 시ㆍ도조례로 정한다.",
+      "quote_sha256": "852bf53611f105e1d7b58c1271538ac87f89806ae9c966dceeccf809fb65fb3d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제21조제1항제3호",
+      "promulgation_number": "법률 제17453호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-06-09",
+      "mst": "219251",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219251&efYd=20200609#J21:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 토지등소유자의 100분의 30 이상이 정비구역등(추진위원회가 구성되지 아니한 구역으로 한정한다)의 해제를 요청하는 경우",
+      "quote_sha256": "69b61c00c2acdf4c59483c8ae07bcbd667f48c16f43d0f23608143b398175df6",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제21조제1항제5호",
+      "promulgation_number": "법률 제17453호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-06-09",
+      "mst": "219251",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219251&efYd=20200609#J21:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 추진위원회 구성 또는 조합 설립에 동의한 토지등소유자의 2분의 1 이상 3분의 2 이하의 범위에서 시ㆍ도조례로 정하는 비율 이상의 동의로 정비구역의 해제를 요청하는 경우(사업시행계획인가를 신청하지 아니한 경우로 한정한다)",
+      "quote_sha256": "9d20f0e3349ef4ed12b1cc4651f577c080fb0ac4bfebae43b65cb6c494dd47f6",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제21조제1항제6호",
+      "promulgation_number": "법률 제17453호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-06-09",
+      "mst": "219251",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219251&efYd=20200609#J21:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "6. 추진위원회가 구성되거나 조합이 설립된 정비구역에서 토지등소유자 과반수의 동의로 정비구역의 해제를 요청하는 경우(사업시행계획인가를 신청하지 아니한 경우로 한정한다)",
+      "quote_sha256": "c6e6ce40711abf4b69eb29a13dda66f865d6a05c0aa1d2702f5e3a7246878510",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "진위 비교(시험일 2020-06-13 → 2026-11-21, 보기 또는 개별 명제 순서): ×××○× → ×××○×",
+    "법률 제20549호가 추진위원회 구성 시기 일부를 앞당기고 제20조제1항제2호가목·다목에 적용 범위 및 기산일 특칙을 두었으나, 세 오답의 1년·2년·1년과 정답의 5년은 그대로 판단된다. ⑤의 20퍼센트는 법정 요청 요건에 못 미친다."
+  ]
+}

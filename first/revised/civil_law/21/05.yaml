@@ -1,0 +1,255 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "37bbfffa26d7851a28f60d9fbc36b9e37b91b16c3cd3d68ab4b6d32d957ad7b8",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 4,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제186조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J186:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산에 관한 법률행위로 인한 물권의 득실변경은 등기하여야 그 효력이 생긴다.",
+      "quote_sha256": "daf4e448efc422549d3cd25a6518284fd443ca78646f429c90b44aea0faea336",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제186조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J186:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산에 관한 법률행위로 인한 물권의 득실변경은 등기하여야 그 효력이 생긴다.",
+      "quote_sha256": "daf4e448efc422549d3cd25a6518284fd443ca78646f429c90b44aea0faea336",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2007-06-15",
+      "case_number": "2007다11347",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=85141",
+      "retrieved_at": "2026-11-21",
+      "quote": "미등기 무허가건물의 양수인이라 할지라도 그 소유권이전등기를 경료받지 않는 한 그 건물에 대한 소유권을 취득할 수 없고, 그러한 상태의 건물 양수인에게 소유권에 준하는 관습상의 물권이 있다고 볼 수도 없으므로, 건물을 신축하여 그 소유권을 원시취득한 자로부터 그 건물을 매수하였으나 아직 소유권이전등기를 갖추지 못한 자는 그 건물의 불법점거자에 대하여 직접 자신의 소유권 등에 기하여 명도를 청구할 수는 없다.",
+      "quote_sha256": "116348ff309ce0d577237c7c78aa1d6d33fb9f6938f1f431287764aae763eb4a",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1969-05-27",
+      "case_number": "68다725",
+      "en_banc": true,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=153774",
+      "retrieved_at": "2026-11-21",
+      "quote": "소유권을 양도함에 있어 소유권에 의하여 발생되는 물상청구권을 소유권과 분리, 소유권없는 전소유자에게 유보하여 제3자에게 대하여 이를 행사케 한다는 것은 소유권의 절대적 권리인 점에 비추어 허용될 수 없는 것이라 할 것으로서, 이는 양도인인 전소유자가 그 목적물을 양수인에게 인도할 의무있고 그 의무이행이 매매대금 잔액의 지급과 동시이행관계에 있다거나 그 소유권의 양도가 소송계속중에 있었다 하여 다를 리 없고 일단 소유권을 상실한 전소유자는 제3자인 불법점유자에 대하여 물권적청구권에 의한 방해배제를 청구할 수 없다.",
+      "quote_sha256": "c47d65dd819b8d3a69f329c63be90afa360acc7db4b0eaa0e54a99a5d633a53c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1988-04-25",
+      "case_number": "87다카2696",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=104250",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산의 양도담보권설정자는 그 부동산의 등기명의가 양도담보권자 앞으로 되어있다 할지라도 그 부동산의 불법점유자인 제3자에 대하여는 그 실질적 소유자임을 주장하여 불법점유의 상태의 배제권을 행사할 수 있다.",
+      "quote_sha256": "f6bb1c2bc597625004c06953e9fe5c5ef7ef477cd991bfc8a94bc92d2153e7a4",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1998-04-24",
+      "case_number": "97다44416",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196328",
+      "retrieved_at": "2026-11-21",
+      "quote": "명의신탁이 해지된 경우, 소유권에 기한 말소등기청구의 가부(적극)",
+      "quote_sha256": "d2d2b7ba0f590940212988bc6223fc18ae069970e8bb855dfd9072b5ade658f4",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대구고등법원",
+      "decision_on": "1960-11-18",
+      "case_number": "4293민공540",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=232275",
+      "retrieved_at": "2026-11-21",
+      "quote": "귀속재산인 토지를 국가로부터 임차한 원고는 그 임차권을 보전하기 위하여 소유권자인 국가를 대위하여 위 토지상에 권원없이 건물을 소유하고 있는 자에 대하여 위 건물의 철거를 청구할 수 있다.",
+      "quote_sha256": "b1582f6d67f3e80a4f156ebaa01411cf556e40e5dd33402821f7050b7e7ca15e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1973-07-24",
+      "case_number": "73다114",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=207974",
+      "retrieved_at": "2026-11-21",
+      "quote": "그러므로 임대차의 경우에 일단 임대인이 임차인에게 목적물의 인도를 하여 사용·수익케 한 후에 임차인의 고의 과실 혹은 기타의 원인으로 제3자에게 임차목적물을 침범당하였을때 임차인은 임차인으로서 그 임차한 건물의 완전한 사용수익을 그 임차기간 중 계속하여 할 수 있도록 임대인에게 협력해 달라고 할 수 있다는 의미에서 임차목적물의 불법침범자에게 그 임대인을 대위하여 그 소유권에 기한 물적배제청구권을 행사할 수 있다는 것이 본원 종래의 확정판례인데",
+      "quote_sha256": "f9f8f3e38705eb552791807a8e7c822446b0dad13b926298b906ba097a33ce37",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "content_sha256": "19dd062fdedf251c56f35f4be8c4992312b684b628e2e19b72a10e505075ef15",
+  "open_points": [
+    "원문 판단(①–⑤) | 2010-04-30(공고일): 참 · 참 · 참 · 거짓 · 참 | 2026-11-21: 참 · 참 · 참 · 거짓 · 참.",
+    "확인 경로(2026-11-21): 국가법령정보센터 판례 원문·쟁점 검색. 대조 사건: 2007다11347, 68다725, 87다카2696, 97다44416.",
+    "보충 대조(2026-11-21, 국가법령정보센터): ⑤ 임차권 보전을 위해 소유자를 대위하여 무권원 점유자에게 철거를 청구할 수 있다(4293민공540). 73다114는 매수인 사건이므로 임대차 판례를 설명한 부분만 보조로 남긴다."
+  ]
+}

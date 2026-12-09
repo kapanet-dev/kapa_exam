@@ -1,0 +1,62 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "26",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "appraisal_practice/26/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-reconcile",
+      "secondary": [
+        "appraisal-practice-buildings"
+      ],
+      "confidence": "low",
+      "reason": "시산가액 조정 30점이 대표다. 집합건물의 층별효용지수 자체가 10점의 독립 산출물이며 헤도닉모형 추정결과는 주어진 자료다."
+    },
+    {
+      "id": "appraisal_practice/26/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-leasehold-rights",
+      "secondary": [
+        "appraisal-practice-reconcile"
+      ],
+      "confidence": "low",
+      "reason": "두 물음 모두 철거되는 송전선의 구분지상권 자체를 평가한다. 권리평가 방법·장단점 10점, 보상액을 여러 방식으로 산정·조정하는 20점을 방법별로 나누지 않는다."
+    },
+    {
+      "id": "appraisal_practice/26/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-comp-land",
+      "secondary": [
+        "appraisal-practice-comp-business"
+      ],
+      "confidence": "low",
+      "reason": "토지 보상 10점과 농업손실 5+5점이 동점이다. 먼저 나온 토지를 대표로 하며 경작자별 농업손실은 독립 산출물이다."
+    },
+    {
+      "id": "appraisal_practice/26/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-auction",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "경매명령 목록 외 건물의 가액과 제외 시 대지 소유권 제한을 반영하는 것이 핵심이다."
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

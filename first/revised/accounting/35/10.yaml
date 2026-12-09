@@ -1,0 +1,164 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "0baa6bf712cc36bc60811723f6f8d1b38214ec8555c155d81993837ba2f0c211",
+  "context_sha256": "a766fd5402a9b22322897e711551064d1f1092286816318257a1ccadb682170d",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "9",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "다음 기준을 모두 충족하는 때에만, 이 기준서의 적용범위에 포함\n되는 고객과의 계약으로 회계처리한다.",
+      "quote_sha256": "29a4e8f2b3ecf93bac28edbb38d0e819e13e7ac1dfd655de86e189a4debac17f",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "22",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "하\n나의 수행의무로 식별한다.\n⑴ 구별되는 재화나 용역(또는 재화나 용역의 묶음)",
+      "quote_sha256": "69db5f4191c7df65dbb21292b591ef2236f4256f194869b3df4422984be03831",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "47",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "거래가격은 고객에게 약속한 재화나 용역을 이전하고\n그 대가로 기업이 받을 권리를 갖게 될 것으로 예상하는 금액",
+      "quote_sha256": "7b15b86c3e5bbcad61a0e7c86ecc91beb3659b8c7c57f219e6b664f8255c3c75",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "74",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "상\n대적 개별 판매가격을 기준으로 계약에서 식별된 각 수행의무에\n배분한다.",
+      "quote_sha256": "d662c4bec32d724a9cf9b6527c29a15549106780fb331f858ecc98bcb55fb63e",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "31",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "고객에게 약속한 재화나 용역, 즉 자산을 이전하여 수행의무를 이\n행할 때(또는 기간에 걸쳐 이행하는 대로) 수익을 인식한다.",
+      "quote_sha256": "d7eb226b6e0ac8368ff8aee73dcfd5a4c673af073fb34e2be1dd33a78dfe710b",
+      "supports": [
+        {
+          "target": "statement:ㅁ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2024-04-06 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 계약(ㄴ) → 수행의무(ㄹ) → 가격(ㄱ) → 배분(ㄷ) → 인식(ㅁ), ③. 원두 공급 문구는 약정 기간 중 이전에 맞춰 인식한다는 요약이며 정액 인식이라고 하지는 않는다.",
+    "판본 대조 — KASB 2022년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1) 및 현행 제1115호 9·22·31·47·74의 인용 부분은 같다. C1(2018-01-01) 적용 대상이며 C1B의 26·27·29 등과 구분한다."
+  ],
+  "content_sha256": "366f3ac23a36474a4d0342a78bc706328a524e222d67d9b691ae3ae15daf396f"
+}

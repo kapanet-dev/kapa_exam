@@ -1,0 +1,24 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "accounting/30/10",
+      "decision": "blind",
+      "primary": "accounting-revenue",
+      "secondary_accepted": [
+        "accounting-inventory"
+      ],
+      "reason": "첫 요구는 수탁자의 순액 수수료수익이며 둘째는 위탁자의 운반비 포함 재고원가 중 판매분으로 두 주체의 계산이 독립적이다."
+    },
+    {
+      "id": "accounting/30/15",
+      "decision": "proposed",
+      "primary": "accounting-statements",
+      "secondary_accepted": [],
+      "reason": "재측정요소와 해외사업장 환산손익이 OCI인지 분류할 뿐 급여채무나 환산차액 자체를 측정하지 않는다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

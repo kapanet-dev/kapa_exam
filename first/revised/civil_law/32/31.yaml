@@ -1,0 +1,259 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "2c7bf10aa693c4425b057edaded2155c281053a1494252cbe0be80c540705562",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2002-10-25",
+      "case_number": "2002다23840",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194777",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산실권리자명의등기에관한법률 제8조 제2호에서는 배우자 명의로 부동산에 관한 물권을 등기한 경우로서 조세포탈, 강제집행의 면탈 또는 법령상 제한의 회피를 목적으로 하지 아니하는 경우에는 그 명의신탁약정과 그 약정에 기하여 행하여진 물권변동을 무효로 보는 위 법률 제4조 등을 적용하지 않는다고 규정하고 있는바, 어떠한 명의신탁등기가 위 법률에 따라 무효가 되었다고 할지라도 그 후 신탁자와 수탁자가 혼인하여 그 등기의 명의자가 배우자로 된 경우에는 조세포탈, 강제집행의 면탈 또는 법령상 제한의 회피를 목적으로 하지 아니하는 한 이 경우에도 위 법률 제8조 제2호의 특례를 적용하여 그 명의신탁등기는 당사자가 혼인한 때로부터 유효하게 된다고 보아야 한다.",
+      "quote_sha256": "b392b889a4fd9b520661a1d1059269f77f4894f279a39dfa104dbff2f5dbdc8d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2021-11-11",
+      "case_number": "2019다272725",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=219773",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산 실권리자명의 등기에 관한 법률 제4조 제3항에 의하면 명의신탁약정 및 이에 따른 등기로 이루어진 부동산에 관한 물권변동의 무효는 제3자에게 대항하지 못한다. 여기서 ‘제3자’는 명의신탁약정의 당사자 및 포괄승계인 이외의 자로서 명의수탁자가 물권자임을 기초로 그와 사이에 직접 새로운 이해관계를 맺은 사람으로서 소유권이나 저당권 등 물권을 취득한 자뿐만 아니라 압류 또는 가압류채권자도 포함하고 그의 선의·악의를 묻지 않는다. 이러한 법리는 특별한 사정이 없는 한 명의신탁약정에 따라 형성된 외관을 토대로 다시 명의신탁이 이루어지는 등 연속된 명의신탁관계에서 최후의 명의수탁자가 물권자임을 기초로 그와 사이에 직접 새로운 이해관계를 맺은 사람에게도 적용된다.",
+      "quote_sha256": "1ae54f25ef9fbf6f1f2e9620d4d91a684f8aa7261a56b2790b4bfe9cee3e964e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2019-06-20",
+      "case_number": "2013다218156",
+      "en_banc": true,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=208501",
+      "retrieved_at": "2026-11-21",
+      "quote": "[다수의견] 부동산 실권리자명의 등기에 관한 법률(이하 ‘부동산실명법’이라 한다) 규정의 문언, 내용, 체계와 입법 목적 등을 종합하면, 부동산실명법을 위반하여 무효인 명의신탁약정에 따라 명의수탁자 명의로 등기를 하였다는 이유만으로 그것이 당연히 불법원인급여에 해당한다고 단정할 수는 없다. 이는 농지법에 따른 제한을 회피하고자 명의신탁을 한 경우에도 마찬가지이다. 구체적인 이유는 다음과 같다.",
+      "quote_sha256": "454ee0f560542f821991f52724e8f8f823af78f6d71553b7a3309127c26ada20",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 실권리자명의 등기에 관한 법률",
+      "article": "제8조제3호",
+      "promulgation_number": "법률 제11884호",
+      "promulgated_on": "2013-07-12",
+      "effective_on": "2013-07-12",
+      "mst": "215759",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=215759&efYd=20200324#J8:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 종교단체의 명의로 그 산하 조직이 보유한 부동산에 관한 물권을 등기한 경우",
+      "quote_sha256": "c4f745ad04aed9b25237ae046c2c46447b8d8d9009b74b1606476def3ba6b742",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 실권리자명의 등기에 관한 법률",
+      "article": "제8조",
+      "promulgation_number": "법률 제11884호",
+      "promulgated_on": "2013-07-12",
+      "effective_on": "2013-07-12",
+      "mst": "215759",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=215759&efYd=20200324#J8:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "다음 각 호의 어느 하나에 해당하는 경우로서 조세 포탈, 강제집행의 면탈(免脫) 또는 법령상 제한의 회피를 목적으로 하지 아니하는 경우에는 제4조부터 제7조까지 및 제12조제1항부터 제3항까지를 적용하지 아니한다.",
+      "quote_sha256": "1e2cd7f46dd45fbb5a548eab4c6ce866a9eb353363071be7dcb0c00b597ccd0f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 실권리자명의 등기에 관한 법률",
+      "article": "제4조제3항",
+      "promulgation_number": "법률 제4944호",
+      "promulgated_on": "1995-03-30",
+      "effective_on": "1995-07-01",
+      "mst": "215759",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=215759&efYd=20200324#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 제1항 및 제2항의 무효는 제3자에게 대항하지 못한다.",
+      "quote_sha256": "8de78d358be659ce60e9b03b7ad7a9205f4427c57f845ada7053aa3446896e26",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2003-11-27",
+      "case_number": "2003다41722",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=82937",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 부동산실권리자명의등기에관한법률이 규정하는 명의신탁약정은 부동산에 관한 물권의 실권리자가 타인과의 사이에서 대내적으로는 실권리자가 부동산에 관한 물권을 보유하거나 보유하기로 하고 그에 관한 등기는 그 타인의 명의로 하기로 하는 약정을 말하는 것일 뿐이므로, 그 자체로 선량한 풍속 기타 사회질서에 위반하는 경우에 해당한다고 단정할 수 없을 뿐만 아니라, 위 법률은 원칙적으로 명의신탁약정과 그 등기에 기한 물권변동만을 무효로 하고 명의신탁자가 다른 법률관계에 기하여 등기회복 등의 권리행사를 하는 것까지 금지하지는 않는 대신, 명의신탁자에 대하여 행정적 제재나 형벌을 부과함으로써 사적자치 및 재산권보장의 본질을 침해하지 않도록 규정하고 있으므로, 위 법률이 비록 부동산등기제도를 악용한 투기·탈세·탈법행위 등 반사회적 행위를 방지하는 것 등을 목적으로 제정되었다고 하더라도, 무효인 명의신탁약정에 기하여 타인 명의의 등기가 마쳐졌다는 이유만으로 그것이 당연히 불법원인급여에 해당한다고 볼 수 없다.",
+      "quote_sha256": "1301a519c577e33103ea158b676244fcbde0a4b935b11d0e69fdd8b718ae1eb5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 4번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 XXXOX / 2026-11-21 XXXOX.",
+    "혼인은 종전의 무효를 소급하여 치유하지 않는다. 종교단체 명의로 산하 조직 재산을 등기하는 특례는 단체장 개인 명의 등기와 다르다."
+  ],
+  "content_sha256": "9dd2fbf450adcd07ee1bb2e4039bd40f848eb462225ebf567b695a56b422c35d"
+}

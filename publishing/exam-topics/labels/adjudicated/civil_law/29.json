@@ -1,0 +1,101 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "civil_law/29/02",
+      "decision": "proposed",
+      "primary": "civil-law-capacity",
+      "secondary_accepted": [],
+      "reason": "①은 상대방 보호나 취소가 아니라 16세에게 유언능력이 있는지를 묻는다."
+    },
+    {
+      "id": "civil_law/29/07",
+      "decision": "blind",
+      "primary": "civil-law-objects",
+      "secondary_accepted": [
+        "civil-law-jeonse",
+        "civil-law-lien",
+        "civil-law-pledge",
+        "civil-law-possessor"
+      ],
+      "reason": "과실의 정의만으로는 답할 수 없고 ㄱ~ㄹ 각각의 권리자에게 수취권이 있는지 별도로 판별해야 한다."
+    },
+    {
+      "id": "civil_law/29/12",
+      "decision": "blind",
+      "primary": "civil-law-agency",
+      "secondary_accepted": [
+        "civil-law-unauthorized"
+      ],
+      "reason": "④는 복임에 대한 승낙 후 선임감독책임, ⑤는 대리권 소멸 뒤 표현대리의 성립을 묻는다."
+    },
+    {
+      "id": "civil_law/29/15",
+      "decision": "blind",
+      "primary": "civil-law-protected",
+      "secondary_accepted": [
+        "civil-law-invalid"
+      ],
+      "reason": "②의 상대방은 취소권자가 아니라 철회권자이며 ①·④·⑤는 취소 일반의 추인·행사 방법·기간을 묻는다."
+    },
+    {
+      "id": "civil_law/29/16",
+      "decision": "blind",
+      "primary": "civil-law-limitation",
+      "secondary_accepted": [
+        "civil-law-tolling"
+      ],
+      "reason": "①은 판결로 확정된 채권의 시효기간, ③은 최고 후 별도 조치가 없을 때의 중단 효력을 묻는다."
+    },
+    {
+      "id": "civil_law/29/27",
+      "decision": "blind",
+      "primary": "civil-law-coownership",
+      "secondary_accepted": [
+        "civil-law-real-right",
+        "civil-law-registration",
+        "civil-law-superficies"
+      ],
+      "reason": "⑤는 공유지분의 처분 효력, ①~④는 관습물권 인정·등기 말소와 추정·구분지상권의 객체를 따로 묻는다."
+    },
+    {
+      "id": "civil_law/29/32",
+      "decision": "blind",
+      "primary": "civil-law-possession",
+      "secondary_accepted": [
+        "civil-law-possessor"
+      ],
+      "reason": "④의 악의 간주 시점과 별도로 ⑤는 선의 점유자가 사용이익을 반환해야 하는지 묻는다."
+    },
+    {
+      "id": "civil_law/29/33",
+      "decision": "blind",
+      "primary": "civil-law-possessory-return",
+      "secondary_accepted": [
+        "civil-law-possessory-interference"
+      ],
+      "reason": "④는 침탈자의 악의 특별승계인에 대한 반환을, ①·②·⑤는 점유방해제거의 행사기간·주체·공사 제한을 묻는다."
+    },
+    {
+      "id": "civil_law/29/34",
+      "decision": "blind",
+      "primary": "civil-law-registration",
+      "secondary_accepted": [
+        "civil-law-ownership"
+      ],
+      "reason": "④의 면적 불일치는 등기의 유효성 문제이며 ①·⑤는 토지소유권의 수직·수평적 범위를 판단한다."
+    },
+    {
+      "id": "civil_law/29/40",
+      "decision": "blind",
+      "primary": "civil-law-pledge",
+      "secondary_accepted": [
+        "civil-law-delivery"
+      ],
+      "reason": "②는 변제기 이후 유질약정이 가능한지, ①은 동산질권도 선의취득 대상인지 따로 묻는다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

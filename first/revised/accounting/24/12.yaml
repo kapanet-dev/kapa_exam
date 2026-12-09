@@ -1,0 +1,166 @@
+{
+  "status": "valid",
+  "answer": 1,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "21",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "실제 원가와 유사한 경우에 편의상 사용할 수\n있다.",
+      "quote_sha256": "7c825af801efbb8a90c51a56863fa180d1f79c0480ef73a23c5eebb984e8ee80",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "23",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "통상적으로 상호 교환될 수 없는 재고자산항목의 원가와 특정 프\n로젝트별로 생산되고 분리되는 재화 또는 용역의 원가는 개별법\n을 사용하여 결정한다.",
+      "quote_sha256": "ec731c82c77c58a4337dff4cf776a1ce157c5c31ce7619b87e228341a2afe8f5",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "20",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "공정가치에서 처분부대원가를 뺀 금\n액으로 측정하여 수확시점에 최초로 인식한다.",
+      "quote_sha256": "2152b7f3851a189a2f8d0ecb133c3abbd6cf1e13352ca17fbecdb6d334eebd2b",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "22",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "이익률이 유사하고 품종변화가 심한 다품종 상품을\n취급하는 유통업에서 실무적으로 다른 원가측정법을 사용할 수\n없는 경우에 흔히 사용한다.",
+      "quote_sha256": "fb6a9321685a5a54b15cc6479f6e1a5f50a895f578b788b451e695b59d16b1c9",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "25",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "문단 23이 적용되지 않는 재고자산의 단위원가는 선입선출법이나\n가중평균법을 사용하여 결정한다.",
+      "quote_sha256": "eb9daf7d3d6b2230e00a09925351326d2759fa26e83f0857654e9e4f47b45cc5",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2013-06-29(등록부상 시험일, 00.tex에서 K-IFRS 계속 적용), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1002 문단 20~25·BC9~BC21 — KASB 2012년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=628&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ①× ②○ ③○ ④○ ⑤○. ③ 순공정가치는 수확시점 공정가치에서 처분부대원가를 차감한 값으로 문맥상 동일. ⑤ 25의 허용법은 FIFO·가중평균, LIFO 제외. 통용 약칭만으로 고치지 않음.",
+    "판본 대조 — 제1002호 21~23·25의 해당 발췌는 2012BV와 현행에서 같다. 2012BV 20은 수확시점 최초 인식에 ‘순공정가치’를 쓴다.",
+    "현행 판본 계보 미확정 — basis[3](제1002호 20): 현행의 ‘처분부대원가를 뺀 금액’ 문언은 2012BV 및 수정목록 16-1 반영본에는 없고 수정목록 20-1 반영본에서 확인된다. 40C는 문단 6·7 개정으로 문단 20의 문언 적용일을 확정하지 못한다."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "5dcd2dc7b0731858388244fcf4374a8a4320f991c3691a8755a363d5161f3096",
+  "context_sha256": "36c7c8fb42c765f2eacc92a2c1fb13bc29ca7ccaa3d4aac0e0f61833372782c4",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "c72161e2ed854d371ad4644dad415b8c62d74c28cbdb4424a79db7d9838a4e1c"
+}

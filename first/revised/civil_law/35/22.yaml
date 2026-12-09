@@ -1,0 +1,311 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "0fd800cc1e3dfd784fa9d7ecd4910d17e1a8ed2eea90d96921f1035eac34505a",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제195조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J195:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "가사상, 영업상 기타 유사한 관계에 의하여 타인의 지시를 받어 물건에 대한 사실상의 지배를 하는 때에는 그 타인만을 점유자로 한다.",
+      "quote_sha256": "0ba614d6c28abd9cae475472bf0359284fe920a30b20fb1d505857765db241c8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제213조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J213:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "소유자는 그 소유에 속한 물건을 점유한 자에 대하여 반환을 청구할 수 있다. 그러나 점유자가 그 물건을 점유할 권리가 있는 때에는 반환을 거부할 수 있다.",
+      "quote_sha256": "0d04436050bfd8a083b07a45865c9c26d295e32ff42518e567139ca382433983",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2003-01-24",
+      "case_number": "2002다61521",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=82334",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 건물철거는 그 소유권의 종국적 처분에 해당되는 사실행위이므로 원칙으로는 그 소유자(민법상 원칙적으로는 등기명의자)에게만 그 철거처분권이 있다 할 것이고, 예외적으로 건물을 전소유자로부터 매수하여 점유하고 있는 등 그 권리의 범위 내에서 그 점유중인 건물에 대하여 법률상 또는 사실상 처분을 할 수 있는 지위에 있는 자에게도 그 철거처분권이 있다.",
+      "quote_sha256": "f7f938594fb960741b55ba7dc24a3fee3c8bb21d46d93d9dad2cbe7fc4db430a",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2012-05-17",
+      "case_number": "2010다28604",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=163906",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] [다수의견] 소유자가 자신의 소유권에 기하여 실체관계에 부합하지 아니하는 등기의 명의인을 상대로 그 등기말소나 진정명의회복 등을 청구하는 경우에, 그 권리는 물권적 청구권으로서의 방해배제청구권(민법 제214조)의 성질을 가진다. 그러므로 소유자가 그 후에 소유권을 상실함으로써 이제 등기말소 등을 청구할 수 없게 되었다면, 이를 위와 같은 청구권의 실현이 객관적으로 불능이 되었다고 파악하여 등기말소 등 의무자에 대하여 그 권리의 이행불능을 이유로 민법 제390조상의 손해배상청구권을 가진다고 말할 수 없다. 위 법규정에서 정하는 채무불이행을 이유로 하는 손해배상청구권은 계약 또는 법률에 기하여 이미 성립하여 있는 채권관계에서 본래의 채권이 동일성을 유지하면서 그 내용이 확장되거나 변경된 것으로서 발생한다. 그러나 위와 같은 등기말소청구권 등의 물권적 청구권은 그 권리자인 소유자가 소유권을 상실하면 이제 그 발생의 기반이 아예 없게 되어 더 이상 그 존재 자체가 인정되지 아니하는 것이다. 이러한 법리는 선행소송에서 소유권보존등기의 말소등기청구가 확정되었다고 하더라도 그 청구권의 법적 성질이 채권적 청구권으로 바뀌지 아니하므로 마찬가지이다.",
+      "quote_sha256": "d5de97ecb08b2fba526e68c7b7ec4542b3a6a7369cbdeaa4b1f647d6bc80f91b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2013-06-27",
+      "case_number": "2011다50165",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=170170",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 주식회사의 대표이사가 업무집행을 하면서 고의 또는 과실에 의한 위법행위로 타인에게 손해를 가한 경우 주식회사는 상법 제389조 제3항, 제210조에 의하여 제3자에게 손해배상책임을 부담하게 되고, 대표이사도 민법 제750조 또는 상법 제389조 제3항, 제210조에 의하여 주식회사와 연대하여 불법행위책임을 부담하게 된다. 따라서 주식회사의 대표이사가 업무집행과 관련하여 정당한 권한 없이 직원으로 하여금 타인의 부동산을 지배·관리하게 하는 등으로 소유자의 사용수익권을 침해하고 있는 경우, 부동산의 점유자는 회사일 뿐이고 대표이사 개인은 독자적인 점유자는 아니기 때문에 부동산에 대한 인도청구 등의 상대방은 될 수 없다고 하더라도, 고의 또는 과실로 부동산에 대한 불법적인 점유상태를 형성·유지한 위법행위로 인한 손해배상책임은 회사와 별도로 부담한다고 보아야 한다. 대표이사 개인이 부동산에 대한 점유자가 아니라는 것과 업무집행으로 인하여 회사의 불법점유 상태를 야기하는 등으로 직접 불법행위를 한 행위자로서 손해배상책임을 지는 것은 별개라고 보아야 하기 때문이다.",
+      "quote_sha256": "c01e145ee850ce6c1b5002dba56257933540fe741a701780b001629d873f767c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2022-06-30",
+      "case_number": "2021다276256",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=223329",
+      "retrieved_at": "2026-11-21",
+      "quote": "건물 소유자가 건물의 소유를 통하여 타인 소유의 토지를 점유하고 있다고 하더라도 토지 소유자로서는 건물의 철거와 대지 부분의 인도를 청구할 수 있을 뿐, 자기 소유의 건물을 점유하고 있는 사람에 대하여 건물에서 퇴거할 것을 청구할 수 없다. 이러한 법리는 건물이 공유관계에 있는 경우에 건물의 공유자에 대해서도 마찬가지로 적용된다. 그 이유는 다음과 같다.",
+      "quote_sha256": "b721692337fd4d0c7287119b80e52ddc0db457a7654728a77b9693afea9c4069",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1969-05-27",
+      "case_number": "68다725",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=153774",
+      "retrieved_at": "2026-11-21",
+      "quote": "소유권을 양도함에 있어 소유권에 의하여 발생되는 물상청구권을 소유권과 분리, 소유권없는 전소유자에게 유보하여 제3자에게 대하여 이를 행사케 한다는 것은 소유권의 절대적 권리인 점에 비추어 허용될 수 없는 것이라 할 것으로서, 이는 양도인인 전소유자가 그 목적물을 양수인에게 인도할 의무있고 그 의무이행이 매매대금 잔액의 지급과 동시이행관계에 있다거나 그 소유권의 양도가 소송계속중에 있었다 하여 다를 리 없고 일단 소유권을 상실한 전소유자는 제3자인 불법점유자에 대하여 물권적청구권에 의한 방해배제를 청구할 수 없다.(",
+      "quote_sha256": "4ac303a32a404e50c236d19eac463750c6118833c0c23e4a2786578e197c408c",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제195조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J195:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "가사상, 영업상 기타 유사한 관계에 의하여 타인의 지시를 받어 물건에 대한 사실상의 지배를 하는 때에는 그 타인만을 점유자로 한다.",
+      "quote_sha256": "0ba614d6c28abd9cae475472bf0359284fe920a30b20fb1d505857765db241c8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제213조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J213:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "소유자는 그 소유에 속한 물건을 점유한 자에 대하여 반환을 청구할 수 있다. 그러나 점유자가 그 물건을 점유할 권리가 있는 때에는 반환을 거부할 수 있다.",
+      "quote_sha256": "0d04436050bfd8a083b07a45865c9c26d295e32ff42518e567139ca382433983",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제35회 시험일 2024-04-06 시행법을 적용한다. 공식 정답 4.",
+    "12345 순서(O 참·해당, X 거짓·비해당, ? 직접 판단 유보). 시험일: X X X O X / 2026-11-21: X X X O X.",
+    "민법 시험일 시행본(MST 246569)과 현행본(MST 284415)의 해당 문언을 대조했다. 시행일은 인용 조항의 제정·개정법 부칙 기준이다.",
+    "2026-11-21 국가법령정보센터의 사건번호·쟁점별 조회와 상세 판결문에서 확인한 범위이다. 후속 판례의 전수 확인은 아니다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "1ee1d332b9e670f2bcf003b44d55f22cae70bc5c9a7e58a101f067f3bde08a27"
+}

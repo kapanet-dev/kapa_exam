@@ -1,0 +1,1019 @@
+{
+  "subject": "accounting",
+  "round": "21",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "rows": [
+    {
+      "id": "accounting/21/01",
+      "printed": 1,
+      "primary": "accounting-revenue",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/02",
+      "printed": 2,
+      "primary": "accounting-financial-instruments",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/03",
+      "printed": 3,
+      "primary": "accounting-statements",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/04",
+      "printed": 4,
+      "primary": "accounting-business-combination",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/05",
+      "printed": 5,
+      "primary": "accounting-inventory",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/06",
+      "printed": 6,
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/07",
+      "printed": 7,
+      "primary": "accounting-investment-property",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/08",
+      "printed": 8,
+      "primary": "accounting-inventory",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "adjudicator",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "decision_path": [
+        "agree_primary_secondary_diff",
+        "secondary_adjudicated"
+      ]
+    },
+    {
+      "id": "accounting/21/09",
+      "printed": 9,
+      "primary": "accounting-inventory",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/10",
+      "printed": 10,
+      "primary": "accounting-impairment",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/11",
+      "printed": 11,
+      "primary": "accounting-financial-instruments",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/12",
+      "printed": 12,
+      "primary": "accounting-eps",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/13",
+      "printed": 13,
+      "primary": "accounting-benefits",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/14",
+      "printed": 14,
+      "primary": "accounting-provision",
+      "secondary": [
+        "accounting-ppe"
+      ],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/15",
+      "printed": 15,
+      "primary": "accounting-leases",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/16",
+      "printed": 16,
+      "primary": "accounting-eps",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/17",
+      "printed": 17,
+      "primary": "accounting-equity",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/18",
+      "printed": 18,
+      "primary": "accounting-revenue",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/19",
+      "printed": 19,
+      "primary": "accounting-revenue",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/20",
+      "printed": 20,
+      "primary": "accounting-cash-flow",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/21",
+      "printed": 21,
+      "primary": "accounting-equity",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "adjudicator",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "decision_path": [
+        "agree_primary_secondary_diff",
+        "secondary_adjudicated"
+      ]
+    },
+    {
+      "id": "accounting/21/22",
+      "printed": 22,
+      "primary": "accounting-cycle",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/23",
+      "printed": 23,
+      "primary": "accounting-bonds",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/24",
+      "printed": 24,
+      "primary": "accounting-financial-instruments",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/25",
+      "printed": 25,
+      "primary": "accounting-bonds",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/26",
+      "printed": 26,
+      "primary": "accounting-consolidation",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/27",
+      "printed": 27,
+      "primary": "accounting-fx",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/28",
+      "printed": 28,
+      "primary": "accounting-ppe",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/29",
+      "printed": 29,
+      "primary": "accounting-revenue",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/30",
+      "printed": 30,
+      "primary": "accounting-borrowing",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/31",
+      "printed": 31,
+      "primary": "accounting-relevant",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/32",
+      "printed": 32,
+      "primary": "accounting-cvp",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/33",
+      "printed": 33,
+      "primary": "accounting-cvp",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/34",
+      "printed": 34,
+      "primary": "accounting-joint",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/35",
+      "printed": 35,
+      "primary": "accounting-absorption",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/36",
+      "printed": 36,
+      "primary": "accounting-process",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/37",
+      "printed": 37,
+      "primary": "accounting-cost-flow",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/38",
+      "printed": 38,
+      "primary": "accounting-standard",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/39",
+      "printed": 39,
+      "primary": "accounting-job",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    },
+    {
+      "id": "accounting/21/40",
+      "printed": 40,
+      "primary": "accounting-allocation",
+      "secondary": [],
+      "state": "accepted",
+      "taxonomy_version": "0.1.0",
+      "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.1-terra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "decision_path": [
+        "agree",
+        "primary_agreement"
+      ]
+    }
+  ]
+}

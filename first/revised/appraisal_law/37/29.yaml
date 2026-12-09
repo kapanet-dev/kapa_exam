@@ -1,0 +1,72 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "a90dd3de558f8511cb0859bd67bc964a28dd5628217db727292f5c764c81623e",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행규칙",
+      "article": "제69조제6항제1호",
+      "promulgation_number": "국토교통부령 제1553호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "282377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=282377&efYd=20260102&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 지적도: 1/500,  1/600, 1/1000, 1/1200, 1/2400, 1/3000, 1/6000",
+      "quote_sha256": "cdad12c3c3559ebf43a8975b57229a3883a7447e846a1a15d88aae0c6071810e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2026-04-04 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5 순서, O=참·해당·일치, X=거짓·비해당·불일치, ?=유보): OOOXO → OOOXO."
+  ],
+  "content_sha256": "5718b57174d3e9ca3a16a5bd24f77af245729d9b4bf806f5a7a8ec342f21bb27"
+}

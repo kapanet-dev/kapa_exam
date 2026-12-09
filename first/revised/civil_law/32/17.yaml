@@ -1,0 +1,364 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "ca8d82afed4de6fde6e4b246cfbfce4cddc8dfc7c137aa97d38a255e4c334c97",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제133조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J133:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "추인은 다른 의사표시가 없는 때에는 계약시에 소급하여 그 효력이 생긴다. 그러나 제삼자의 권리를 해하지 못한다.",
+      "quote_sha256": "5b887441ebc7e8746bc46065d878a54d632e81a7039f07ac2c5a24893bd1e6b8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제152조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J152:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①시기있는 법률행위는 기한이 도래한 때로부터 그 효력이 생긴다.",
+      "quote_sha256": "db33eac9ab1ae4f16b2cf8d7ca115692bfef77720f6ae5013b2094ee11dbd4b9",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제152조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J152:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②종기있는 법률행위는 기한이 도래한 때로부터 그 효력을 잃는다.",
+      "quote_sha256": "86f09b0fdc89ada805b903cbd5a02d1e6fe44ed349fdd442650835c729de0625",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제167조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J167:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "소멸시효는 그 기산일에 소급하여 효력이 생긴다.",
+      "quote_sha256": "52e5f464279192c2b3fb743074c048963879ae8ddd3cdfe565cb501ef3909ef9",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제141조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J141:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "취소된 법률행위는 처음부터 무효인 것으로 본다. 다만, 제한능력자는 그 행위로 인하여 받은 이익이 현존하는 한도에서 상환(償還)할 책임이 있다.",
+      "quote_sha256": "c7305576f0df7fad5a4045745f3c8b64045f1095d2b7de7c60bfeb78c1bc4fe1",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58431&efYd=19600101#J141:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제133조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J133:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "추인은 다른 의사표시가 없는 때에는 계약시에 소급하여 그 효력이 생긴다. 그러나 제삼자의 권리를 해하지 못한다.",
+      "quote_sha256": "5b887441ebc7e8746bc46065d878a54d632e81a7039f07ac2c5a24893bd1e6b8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제152조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J152:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①시기있는 법률행위는 기한이 도래한 때로부터 그 효력이 생긴다.",
+      "quote_sha256": "db33eac9ab1ae4f16b2cf8d7ca115692bfef77720f6ae5013b2094ee11dbd4b9",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제152조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J152:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②종기있는 법률행위는 기한이 도래한 때로부터 그 효력을 잃는다.",
+      "quote_sha256": "86f09b0fdc89ada805b903cbd5a02d1e6fe44ed349fdd442650835c729de0625",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제167조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J167:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "소멸시효는 그 기산일에 소급하여 효력이 생긴다.",
+      "quote_sha256": "52e5f464279192c2b3fb743074c048963879ae8ddd3cdfe565cb501ef3909ef9",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제141조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J141:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "취소된 법률행위는 처음부터 무효인 것으로 본다. 다만, 제한능력자는 그 행위로 인하여 받은 이익이 현존하는 한도에서 상환(償還)할 책임이 있다.",
+      "quote_sha256": "c7305576f0df7fad5a4045745f3c8b64045f1095d2b7de7c60bfeb78c1bc4fe1",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58431&efYd=19600101#J141:0"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1991-12-24",
+      "case_number": "90다12243",
+      "en_banc": true,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=203923",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 국토이용관리법상의 규제구역 내의 ‘토지등의 거래계약’허가에 관한 관계규정의 내용과 그 입법취지에 비추어 볼 때 토지의 소유권 등 권리를 이전 또는 설정하는 내용의 거래계약은 관할 관청의 허가를 받아야만 그 효력이 발생하고 허가를 받기 전에는 물권적 효력은 물론 채권적 효력도 발생하지 아니하여 무효라고 보아야 할 것인바, 다만 허가를 받기 전의 거래계약이 처음부터 허가를 배제하거나 잠탈하는 내용의 계약일 경우에는 확정적으로 무효로서 유효화될 여지가 없으나 이와 달리 허가받을 것을 전제로 한 거래계약(허가를 배제하거나 잠탈하는 내용의 계약이 아닌 계약은 여기에 해당하는 것으로 본다)일 경우에는 허가를 받을 때까지는 법률상 미완성의 법률행위로서 소유권 등 권리의 이전 또는 설정에 관한 거래의 효력이 전혀 발생하지 않음은 위의 확정적 무효의 경우와 다를 바 없지만, 일단 허가를 받으면 그 계약은 소급하여 유효한 계약이 되고 이와 달리 불허가가 된 때에는 무효로 확정되므로 허가를 받기까지는 유동적 무효의 상태에 있다고 보는 것이 타당하므로 허가받을 것을 전제로 한 거래계약은 허가받기 전의 상태에서는 거래계약의 채권적 효력도 전혀 발생하지 않으므로 권리의 이전 또는 설정에 관한 어떠한 내용의 이행청구도 할 수 없으나 일단 허가를 받으면 그 계약은 소급해서 유효화되므로 허가 후에 새로이 거래계약을 체결할 필요는 없다.",
+      "quote_sha256": "e58c47174b1efd81aba6b3c9654b991bb50699ce796f99a86dd9758086d76bda",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 2번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 OXOOO / 2026-11-21 OXOOO.",
+    "기한은 도래한 때부터 효력이 생긴다. 무권대리 추인·허가를 전제로 한 토지거래허가·시효완성·취소에는 원칙적으로 소급효가 있다.",
+    "제정 제141조도 취소한 법률행위를 처음부터 무효인 것으로 보았다. 2013년 시행 문언은 ‘취소된’으로 표현하고 단서의 능력 용어도 고쳤지만 ⑤의 소급효는 그대로다."
+  ],
+  "content_sha256": "cefb0ab293250b7834578152027c502943ee6e946123a46f131b5c93e4c164ec"
+}

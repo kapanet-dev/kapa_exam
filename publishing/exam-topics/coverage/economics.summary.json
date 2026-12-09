@@ -1,0 +1,244 @@
+{
+  "taxonomy_sha256": "8c232e94996ae002998567e9cd2f87203d62499fb18622bafd61e15915a17b03",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "economics",
+  "per_round": [
+    {
+      "round": 19,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 20,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 21,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 22,
+      "questions": 40,
+      "assigned": 39,
+      "gaps": 1,
+      "conflicts": 0
+    },
+    {
+      "round": 23,
+      "questions": 40,
+      "assigned": 39,
+      "gaps": 1,
+      "conflicts": 0
+    },
+    {
+      "round": 24,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 25,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 26,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 27,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 28,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 29,
+      "questions": 40,
+      "assigned": 39,
+      "gaps": 1,
+      "conflicts": 0
+    },
+    {
+      "round": 30,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 31,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 32,
+      "questions": 40,
+      "assigned": 38,
+      "gaps": 2,
+      "conflicts": 0
+    },
+    {
+      "round": 33,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 34,
+      "questions": 40,
+      "assigned": 39,
+      "gaps": 1,
+      "conflicts": 0
+    },
+    {
+      "round": 35,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 36,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    },
+    {
+      "round": 37,
+      "questions": 40,
+      "assigned": 40,
+      "gaps": 0,
+      "conflicts": 0
+    }
+  ],
+  "totals": {
+    "questions": 760,
+    "assigned": 754,
+    "gaps": 6,
+    "conflicts": 0
+  },
+  "gaps": [
+    {
+      "id": "economics/22/07",
+      "printed": 47,
+      "tested_point": "환율 절하 후 경상수지의 단기 악화 및 장기 개선인 J커브",
+      "why_no_leaf": "fx는 환율 결정·명목 및 실질환율, payments는 국제수지 계정·자본이동, trade는 무역이론·교역조건으로 환율 변동에 대한 무역수지의 시간적 조정이 직접 범위가 아니다.",
+      "proposal": {
+        "parent": "economics-international",
+        "label": "환율변동과 무역수지 조정",
+        "scope_note": "환율 변화의 무역·경상수지 영향, J커브와 마셜–러너 조건을 다룬다.",
+        "aliases": [
+          "J커브",
+          "J-curve",
+          "마셜–러너 조건"
+        ]
+      }
+    },
+    {
+      "id": "economics/23/31",
+      "printed": 71,
+      "tested_point": "오쿤 법칙의 실질 GDP 성장률과 실업률 변동 관계",
+      "why_no_leaf": "unemployment는 실업 측정·유형과 균형실업률이고 cycles는 경기변동과 경기지표로, 산출과 실업의 정량적 관계는 명시되지 않는다.",
+      "proposal": {
+        "parent": "economics-macro",
+        "label": "산출과 실업의 관계",
+        "scope_note": "오쿤 법칙 등 실질산출의 성장·갭과 실업률의 정량적 관계",
+        "aliases": [
+          "오쿤의 법칙",
+          "Okun law"
+        ]
+      }
+    },
+    {
+      "id": "economics/29/33",
+      "printed": 73,
+      "tested_point": "두 위험자산을 조합하여 상태와 무관한 확정수익을 만드는 헤지 포트폴리오 비중",
+      "why_no_leaf": "risk-choice는 불확실성과 기대효용에 대한 선호이며 자산별 상태수익을 상쇄하는 분산·헤지 조합의 구성이 아니다. investment는 거시 자본투자와 사용자비용이다.",
+      "proposal": {
+        "parent": "economics-micro",
+        "label": "위험자산 포트폴리오와 분산",
+        "scope_note": "상태별 수익률, 자산 결합·분산 및 헤지 포트폴리오를 다룬다.",
+        "aliases": [
+          "포트폴리오 선택",
+          "위험분산",
+          "hedging"
+        ]
+      }
+    },
+    {
+      "id": "economics/32/07",
+      "printed": 47,
+      "tested_point": "네트워크효과에 따른 시장수요의 수평합과 속물효과 판별",
+      "why_no_leaf": "equilibrium은 독립적 수요·공급의 균형 이동이며 behavioral은 프레이밍이다. 소비자 간 수요 상호의존과 네트워크 외부성의 수요곡선을 직접 다루는 말단이 없다.",
+      "proposal": {
+        "parent": "economics-micro",
+        "label": "네트워크효과와 수요 상호의존",
+        "scope_note": "밴드왜건·속물효과 및 소비자 간 상호의존적 시장수요를 다룬다.",
+        "aliases": [
+          "네트워크 외부성",
+          "밴드왜건 효과",
+          "속물효과"
+        ]
+      }
+    },
+    {
+      "id": "economics/32/23",
+      "printed": 63,
+      "tested_point": "상품화폐·명령화폐의 내재가치와 화폐의 가치저장 기능",
+      "why_no_leaf": "money-demand는 화폐수요와 수량설, money-supply는 통화공급과 승수이며 화폐 유형과 교환·가치저장 기능을 직접 다루지 않는다.",
+      "proposal": {
+        "parent": "economics-macro",
+        "label": "화폐의 유형과 기능",
+        "scope_note": "상품화폐·명령화폐의 구분과 교환매개·가치저장·가치척도 기능",
+        "aliases": [
+          "상품화폐",
+          "명령화폐",
+          "화폐의 기능"
+        ]
+      }
+    },
+    {
+      "id": "economics/34/18",
+      "printed": 58,
+      "tested_point": "정보재의 높은 고정비·낮은 한계비용, 네트워크 쏠림과 잠김",
+      "why_no_leaf": "cost는 일반 비용곡선, asymmetry는 역선택·도덕적 해이, behavioral은 프레이밍으로 정보재의 비용구조 및 네트워크·잠김 특성 전체를 직접 수용하지 못한다.",
+      "proposal": {
+        "parent": "economics-micro",
+        "label": "정보재의 비용구조와 네트워크효과",
+        "scope_note": "정보재의 복제비용·규모경제, 쏠림·네트워크효과 및 전환비용·잠김을 다룬다.",
+        "aliases": [
+          "정보재",
+          "쏠림효과",
+          "잠김효과",
+          "lock-in"
+        ]
+      }
+    }
+  ]
+}

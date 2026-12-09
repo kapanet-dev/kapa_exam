@@ -1,0 +1,608 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "9d078328f88baa99235c0bc7c147a232c6ac4ea5111d4dc585a96d133225eed1",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "article": "제38조",
+      "retrieved_at": "2026-11-21",
+      "quote": "제38조(원상회복) 사용허가를 받은 자는 허가기간이 끝나거나 제36조에 따라 사용허가가 취소 또는 철회된 경우에는 그 재산을 원래 상태대로 반환하여야 한다. 다만, 중앙관서의 장이 미리 상태의 변경을 승인한 경우에는 변경된 상태로 반환할 수 있다. <개정 2011.3.30>",
+      "quote_sha256": "482adb4b1101942272629a0bcf4f4dcce5acfbbc5116668080d7a7a9af5248fb",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "article": "제38조",
+      "retrieved_at": "2026-11-21",
+      "quote": "제38조(원상회복) 사용허가를 받은 자는 허가기간이 끝나거나 제36조에 따라 사용허가가 취소 또는 철회된 경우에는 그 재산을 원래 상태대로 반환하여야 한다. 다만, 중앙관서의 장이 미리 상태의 변경을 승인한 경우에는 변경된 상태로 반환할 수 있다. <개정 2011.3.30>",
+      "quote_sha256": "482adb4b1101942272629a0bcf4f4dcce5acfbbc5116668080d7a7a9af5248fb",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "article": "제31조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 행정재산을 사용허가하려는 경우에는 그 뜻을 공고하여 일반경쟁에 부쳐야 한다. 다만, 사용허가의 목적ㆍ성질ㆍ규모 등을 고려하여 필요하다고 인정되면 대통령령으로 정하는 바에 따라 참가자의 자격을 제한하거나 참가자를 지명하여 경쟁에 부치거나 수의(隨意)의 방법으로 할 수 있다.",
+      "quote_sha256": "06bb32fcfb94f2e2cfb82c668c7c2fc3c4e41e8993d6ecdf48339012271cc6cd",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "article": "제31조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 행정재산을 사용허가하려는 경우에는 그 뜻을 공고하여 일반경쟁에 부쳐야 한다. 다만, 사용허가의 목적ㆍ성질ㆍ규모 등을 고려하여 필요하다고 인정되면 대통령령으로 정하는 바에 따라 참가자의 자격을 제한하거나 참가자를 지명하여 경쟁에 부치거나 수의(隨意)의 방법으로 할 수 있다.",
+      "quote_sha256": "06bb32fcfb94f2e2cfb82c668c7c2fc3c4e41e8993d6ecdf48339012271cc6cd",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "promulgation_number": "대통령령 제34086호",
+      "promulgated_on": "2024-01-02",
+      "effective_on": "2024-01-02",
+      "mst": "257799",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=257799&efYd=20240102&target=law&type=XML&OC=law",
+      "article": "제27조제3항제2호",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 경작용으로 실경작자에게 사용허가를 하는 경우",
+      "quote_sha256": "a18c8782297925d8c69257133061e2f456072f994e73111b644d8038a9a0d18b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288713&efYd=20260820&target=law&type=XML&OC=law",
+      "article": "제27조제3항제2호",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 경작용으로 실경작자에게 사용허가를 하는 경우",
+      "quote_sha256": "a18c8782297925d8c69257133061e2f456072f994e73111b644d8038a9a0d18b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "article": "제36조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 중앙관서의 장은 행정재산의 사용허가를 받은 자가 다음 각 호의 어느 하나에 해당하면 그 허가를 취소하거나 철회할 수 있다. <개정 2011.3.30>",
+      "quote_sha256": "10f816ac6202c47978f40990b5bba561a82c5dd495e2eb51dadbd12145a114fa",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "article": "제36조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 중앙관서의 장은 행정재산의 사용허가를 받은 자가 다음 각 호의 어느 하나에 해당하면 그 허가를 취소하거나 철회할 수 있다. 이 경우 제1호부터 제3호까지 또는 제5호에 해당하여 허가를 취소하거나 철회한 때에는 그 사실을 대통령령으로 정하는 바에 따라 다른 중앙관서의 장에게 통보하여야 한다. <개정 2011.3.30, 2026.2.19>",
+      "quote_sha256": "968035df360af1e07b067f63b0415c836a0dceb719ed2d12228afe040c382b92",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "article": "제36조제1항제3호",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 해당 재산의 보존을 게을리하였거나 그 사용목적을 위배한 경우",
+      "quote_sha256": "817a66080d5579d0b357e6cf7d1a1ba2beb79bc0c2d95a25def04eb6c77587f0",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "article": "제36조제1항제3호",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 해당 재산의 보존을 게을리하였거나 그 사용목적을 위배한 경우",
+      "quote_sha256": "817a66080d5579d0b357e6cf7d1a1ba2beb79bc0c2d95a25def04eb6c77587f0",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "article": "제31조제3항",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 행정재산의 사용허가에 관하여는 이 법에서 정한 것을 제외하고는 「국가를 당사자로 하는 계약에 관한 법률」의 규정을 준용한다.",
+      "quote_sha256": "c96737e090bf36c71b9823f78941c98ffd07f40d9b435f0575f017d92e2017d6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "article": "제31조제3항",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 행정재산의 사용허가에 관하여는 이 법에서 정한 것을 제외하고는 「국가를 당사자로 하는 계약에 관한 법률」의 규정을 준용한다.",
+      "quote_sha256": "c96737e090bf36c71b9823f78941c98ffd07f40d9b435f0575f017d92e2017d6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "article": "제30조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 중앙관서의 장은 다음 각 호의 범위에서만 행정재산의 사용허가를 할 수 있다. <개정 2011.3.30>",
+      "quote_sha256": "e6a721ae8900bc8e9cfab4f9c027cc149e5269616d30069ed49eb1108397709a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "article": "제30조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 중앙관서의 장은 다음 각 호의 범위에서만 행정재산의 사용허가를 할 수 있다. <개정 2011.3.30>",
+      "quote_sha256": "e6a721ae8900bc8e9cfab4f9c027cc149e5269616d30069ed49eb1108397709a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행규칙",
+      "promulgation_number": "기획재정부령 제958호",
+      "promulgated_on": "2023-01-26",
+      "effective_on": "2023-01-26",
+      "mst": "247983",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=247983&efYd=20230126&target=law&type=XML&OC=law",
+      "article": "제14조제3항",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 중앙관서의 장이 행정재산의 사용허가를 할 때에는 별지 제3호서식의 사용허가서를 발급하여야 한다. <개정 2011.4.27>",
+      "quote_sha256": "076dc4e2113a0bb9eb72ad839db45d97bb05047d9a81e3b2a6b59f7bf76805e5",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행규칙",
+      "promulgation_number": "재정경제부령 제1호",
+      "promulgated_on": "2026-01-02",
+      "effective_on": "2026-01-02",
+      "mst": "282621",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=282621&efYd=20260102&target=law&type=XML&OC=law",
+      "article": "제14조제3항",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 중앙관서의 장이 행정재산의 사용허가를 할 때에는 별지 제3호서식의 사용허가서를 발급하여야 한다. <개정 2011.4.27>",
+      "quote_sha256": "076dc4e2113a0bb9eb72ad839db45d97bb05047d9a81e3b2a6b59f7bf76805e5",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행규칙",
+      "promulgation_number": "기획재정부령 제958호",
+      "promulgated_on": "2023-01-26",
+      "effective_on": "2023-01-26",
+      "mst": "247983",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=247983&efYd=20230126&target=law&type=XML&OC=law",
+      "article": "별지 제3호서식 뒷면 제10조 본문",
+      "retrieved_at": "2026-11-21",
+      "quote": "┃ 제10조(사용인의 행위 제한) 사용인은 우리 부(처ㆍ청)의 승인 없이 다음 각 호의 행위를 하지 못한다.             ┃",
+      "quote_sha256": "d174c0f6962a49e61d82639b3d9f2234a58e2163f1c66dc55856ca8972d61411",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행규칙",
+      "promulgation_number": "기획재정부령 제958호",
+      "promulgated_on": "2023-01-26",
+      "effective_on": "2023-01-26",
+      "mst": "247983",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=247983&efYd=20230126&target=law&type=XML&OC=law",
+      "article": "별지 제3호서식 뒷면 제10조제3호",
+      "retrieved_at": "2026-11-21",
+      "quote": "┃  3. 사용허가재산에의 시설물 설치                                                                             ┃",
+      "quote_sha256": "98a96105c3bf1de1b8cd52d618046e10770a89866016aba13c6e51b4f1bae081",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행규칙",
+      "promulgation_number": "재정경제부령 제1호",
+      "promulgated_on": "2026-01-02",
+      "effective_on": "2026-01-02",
+      "mst": "282621",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=282621&efYd=20260102&target=law&type=XML&OC=law",
+      "article": "별지 제3호서식 뒷면 제10조 본문",
+      "retrieved_at": "2026-11-21",
+      "quote": "┃ 제10조(사용인의 행위 제한) 사용인은 우리 부(처ㆍ청)의 승인 없이 다음 각 호의 행위를 하지 못한다.             ┃",
+      "quote_sha256": "d174c0f6962a49e61d82639b3d9f2234a58e2163f1c66dc55856ca8972d61411",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행규칙",
+      "promulgation_number": "재정경제부령 제1호",
+      "promulgated_on": "2026-01-02",
+      "effective_on": "2026-01-02",
+      "mst": "282621",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=282621&efYd=20260102&target=law&type=XML&OC=law",
+      "article": "별지 제3호서식 뒷면 제10조제3호",
+      "retrieved_at": "2026-11-21",
+      "quote": "┃  3. 사용허가재산에의 시설물 설치                                                                             ┃",
+      "quote_sha256": "98a96105c3bf1de1b8cd52d618046e10770a89866016aba13c6e51b4f1bae081",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2024-04-06 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5; O=참ㆍ해당, X=거짓ㆍ비해당, ?=미확정, -=현행 일반 근거 폐지): XXOXX → XXOXX.",
+    "2026-08-20 시행 사용허가 취소ㆍ철회 관련 추가 효과는 ③의 철회 가능성을 바꾸지 않는다. ⑤ 국유재산법 시행규칙 별지 제3호서식은 허가 관서의 승인을 요구한다."
+  ],
+  "content_sha256": "4e7923870058000a4c9ebf8eb9c7d4e7c1f65d166f32e017710c991d715b0114"
+}

@@ -1,0 +1,326 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "25b6f6fd64fa9ca459c798c610043551866ebb57556aeaab6205ed65f4807e47",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제122조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J122:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "법정대리인은 그 책임으로 복대리인을 선임할 수 있다. 그러나 부득이한 사유로 인한 때에는 전조제1항에 정한 책임만이 있다.",
+      "quote_sha256": "bcd423ab75a33536d836c8bc10619d5129ad1520ceea8db1cf5a0bb494fda6c1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제122조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J122:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "법정대리인은 그 책임으로 복대리인을 선임할 수 있다. 그러나 부득이한 사유로 인한 때에는 전조제1항에 정한 책임만이 있다.",
+      "quote_sha256": "bcd423ab75a33536d836c8bc10619d5129ad1520ceea8db1cf5a0bb494fda6c1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제120조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J120:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "대리권이 법률행위에 의하여 부여된 경우에는 대리인은 본인의 승낙이 있거나 부득이한 사유있는 때가 아니면 복대리인을 선임하지 못한다.",
+      "quote_sha256": "c438ac70ab6b95dbd09cf63a6ae273ff650d4fdb3f1094799dddf8b37b41bb30",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제120조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J120:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "대리권이 법률행위에 의하여 부여된 경우에는 대리인은 본인의 승낙이 있거나 부득이한 사유있는 때가 아니면 복대리인을 선임하지 못한다.",
+      "quote_sha256": "c438ac70ab6b95dbd09cf63a6ae273ff650d4fdb3f1094799dddf8b37b41bb30",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제121조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J121:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①전조의 규정에 의하여 대리인이 복대리인을 선임한 때에는 본인에게 대하여 그 선임감독에 관한 책임이 있다.",
+      "quote_sha256": "a5ef0fdd75a36f15dcff466c9878bd8774e176ed6f51a8c5d73a717fa7cf85a3",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제121조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J121:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①전조의 규정에 의하여 대리인이 복대리인을 선임한 때에는 본인에게 대하여 그 선임감독에 관한 책임이 있다.",
+      "quote_sha256": "a5ef0fdd75a36f15dcff466c9878bd8774e176ed6f51a8c5d73a717fa7cf85a3",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1998-05-29",
+      "case_number": "97다55317",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196258",
+      "retrieved_at": "2026-11-21",
+      "quote": "표현대리의 법리는 거래의 안전을 위하여 어떠한 외관적 사실을 야기한 데 원인을 준 자는 그 외관적 사실을 믿음에 정당한 사유가 있다고 인정되는 자에 대하여는 책임이 있다는 일반적인 권리외관 이론에 그 기초를 두고 있는 것인 점에 비추어 볼 때, 대리인이 대리권 소멸 후 직접 상대방과 사이에 대리행위를 하는 경우는 물론 대리인이 대리권 소멸 후 복대리인을 선임하여 복대리인으로 하여금 상대방과 사이에 대리행위를 하도록 한 경우에도, 상대방이 대리권 소멸 사실을 알지 못하여 복대리인에게 적법한 대리권이 있는 것으로 믿었고 그와 같이 믿은 데 과실이 없다면 민법 제129조에 의한 표현대리가 성립할 수 있다.",
+      "quote_sha256": "e24dfe207fa80ec2af63c9c7a55edcc3f2153aeda327ad0c2ebbb1257963416d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제121조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J121:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②대리인이 본인의 지명에 의하여 복대리인을 선임한 경우에는 그 부적임 또는 불성실함을 알고 본인에게 대한 통지나 그 해임을 태만한 때가 아니면 책임이 없다.",
+      "quote_sha256": "085a3285a5e01c7944e920f901ce9cffe011f96c044713969d1210aa66dcddf8",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제121조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J121:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②대리인이 본인의 지명에 의하여 복대리인을 선임한 경우에는 그 부적임 또는 불성실함을 알고 본인에게 대한 통지나 그 해임을 태만한 때가 아니면 책임이 없다.",
+      "quote_sha256": "085a3285a5e01c7944e920f901ce9cffe011f96c044713969d1210aa66dcddf8",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "content_sha256": "c9f8df82cdc4604a046a88f78c6b2689c9b6a193b221c4cb77dda27c47143bb4",
+  "open_points": [
+    "제29회 시험일 2018-03-03, 적용 법령은 공고일 2017-11-29 현재 시행본. 공식 정답 4.",
+    "①–⑤ 순서(O=참·가능·해당, X=거짓·불가·비해당, ?=직접 판단 유보): 공고일 OOOXO / 2026-11-21 OOOXO.",
+    "부득이한 사유로 복임한 법정대리인은 제121조제1항의 선임·감독책임만 진다. 본인의 승낙과 본인의 지명은 다르다.",
+    "2026-11-21 국가법령정보센터 사건번호·쟁점어 목록 및 판결 상세 원문을 대조했다. 모든 후속 판결을 망라한 것은 아니다."
+  ]
+}

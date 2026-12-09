@@ -1,0 +1,64 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "36",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "appraisal_practice/36/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-buildings",
+      "secondary": [
+        "appraisal-practice-income",
+        "appraisal-practice-investment"
+      ],
+      "confidence": "low",
+      "reason": "중단 건물의 현상·완성 상태별 적정 매수가격 20점, 완성 후 수익가격 10점, 시장동향에 따른 PI·IRR·NPV 변화 10점이다."
+    },
+    {
+      "id": "appraisal_practice/36/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-enterprise",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "법인전환을 위한 영업관련 기업가치 20점과 영업투하자본을 뺀 영업권 가치 10점은 같은 말단이다."
+    },
+    {
+      "id": "appraisal_practice/36/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-damage",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "환매권 상실 손해를 입증할 상실 당시 가액과 인근 유사토지 지가변동률을 각 10점으로 산정한다. 법원 의뢰 자체가 아니라 손해 산정에 맞는 시점·비교대상이 핵심이다."
+    },
+    {
+      "id": "appraisal_practice/36/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "overlay_proposer": "model:gpt-6.2-astra",
+      "decision_id": "appraisal-practice-encumbrance-analysis--add",
+      "original_sha256": "ede6a3adf2d2dd1480d39b61814745cc6205aa0eaff54d6dbea719c047c5e44d",
+      "primary": "appraisal-practice-land",
+      "secondary": [
+        "appraisal-practice-encumbrance-analysis"
+      ],
+      "confidence": "low",
+      "reason": "동점(5:5)에서 의뢰의 중심 산출물은 권리제한 토지의 평가방법이다. 성립요건은 독립 보조, 경매는 배경이다."
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

@@ -1,0 +1,26 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.1-terra",
+  "rows": [
+    {
+      "id": "appraisal_practice/26/01",
+      "decision": "proposed",
+      "primary": "appraisal-practice-reconcile",
+      "secondary_accepted": [
+        "appraisal-practice-buildings"
+      ],
+      "reason": "시산가액 조정이 30점이고 집합건물 층별효용지수는 별도 10점이며 회귀 추정결과는 주어진 자료다."
+    },
+    {
+      "id": "appraisal_practice/26/03",
+      "decision": "proposed",
+      "primary": "appraisal-practice-comp-land",
+      "secondary_accepted": [
+        "appraisal-practice-comp-business"
+      ],
+      "reason": "토지 보상 10점과 농업손실 판정·보상액 5+5점이 동점이므로 먼저 요구한 토지를 대표로 한다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

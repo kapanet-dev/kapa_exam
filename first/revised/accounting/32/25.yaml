@@ -1,0 +1,204 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "1632d2beb89dce4379b43955cd14b1b1eec0aecbcf63ac4b7239d3637999ddfd",
+  "context_sha256": "7fd37d7a7016ac6705aa6b995b9754209bd8fd70b605ed006f45b47011ea0cdd",
+  "revision": 2,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.5",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "후속적인 공정가치 변동을 기타포괄손익으로 표시할\n수 있다.",
+      "quote_sha256": "036bdeb2a27b87b947e35fc46290234d33ed4257965dabe92dc1709f1beb1563",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.1.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "해당 금융자산의 취득이나 해당 금융부채의\n발행과 직접 관련되는 거래원가는 공정가치에 가감한다.",
+      "quote_sha256": "377c623894ae9830a9b47cb24aca00757a02da31d8959dd7badda3f50aeb68e3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.5",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "후속적인 공정가치 변동을 기타포괄손익으로 표시할\n수 있다.",
+      "quote_sha256": "036bdeb2a27b87b947e35fc46290234d33ed4257965dabe92dc1709f1beb1563",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.1.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "해당 금융자산의 취득이나 해당 금융부채의\n발행과 직접 관련되는 거래원가는 공정가치에 가감한다.",
+      "quote_sha256": "377c623894ae9830a9b47cb24aca00757a02da31d8959dd7badda3f50aeb68e3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 적용시점: 2021-04-24 (시험일). 00.tex 대조: 역년, 상장기업 K-IFRS 계속 적용, 주어진 원가·수치 중요, 미제시 사항·법인세효과는 원칙적으로 배제.",
+    "양 시점 비FVPL 지정 지분 최초장부금액=20×180+150=3,750. 기말=20×240=4,800; OCI 이익=1,050(①).",
+    "당시부터 제1115호·제1109호·제1116호 시행(각각 C1, 한7.1.1, C1). 개정 개념체계 적용.",
+    "출제 당시 적용 문단 대조: 시험 전 KASB 2020년 5월 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1).",
+    "판본 대조 — 제1109호 5.1.1·5.7.5는 시험 전 2020년 5월 KASB 통합본과 현행에 있다. 인용한 최초 측정 및 지분상품 선택 구절은 7.1.1(2018-01-01) 적용 계보다.",
+    "판단 규범 시행일 대조 — 제1109호 5.1.1: 구 제1039호 43 및 한103C.1에서 같은 판단 규칙을 확인했다. 분류 명칭과 현행 한국어 발췌는 제1109호 본문에 따르되, 제1109호 자체의 2018년 시행일을 이 결정 규칙의 최초 시행일로 보지 않는다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "content_sha256": "f7b531d4930556789dff9e9845f23fa9c5f1c9a22efe22b50e30a331a333ace8"
+}

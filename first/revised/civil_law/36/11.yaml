@@ -1,0 +1,249 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "0fed561d7f7bb24d0216a641df6ed1db8b0d5c8d8dc9b33c3d4eecf6c2d97790",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "99두9971",
+      "decision_on": "2001-08-24",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=191596",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 이른바 1980년의 공직자숙정계획의 일환으로 일괄사표의 제출과 선별수리의 형식으로 공무원에 대한 의원면직처분이 이루어진 경우, 사직원 제출행위가 강압에 의하여 의사결정의 자유를 박탈당한 상태에서 이루어진 것이라고 할 수 없고 민법상 비진의 의사표시의 무효에 관한 규정은 사인의 공법행위에 적용되지 않는다는 등의 이유로 그 의원면직처분을 당연무효라고 할 수 없다고 한 사례.",
+      "quote_sha256": "3494e900d1e56c0971af38c8137f7d0e1bee5ccea977bea804a38170b442fc18",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "92다41528",
+      "decision_on": "1993-07-16",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=201726",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 비진의의사표시에 있어서의 진의란 특정한 내용의 의사표시를 하고자 하는 표의자의 생각을 말하는 것이지 표의자가 진정으로 마음속에서 바라는 사항을 뜻하는 것은 아니라고 할 것이므로, 비록 재산을 강제로 뺏긴다는 것이 표의자의 본심으로 잠재되어 있었다 하여도 표의자가 강박에 의하여서나마 증여를 하기로 하고 그에 따른 증여의 의사표시를 한 이상 증여의 내심의 효과의사가 결여된 것이라고 할 수는 없다.",
+      "quote_sha256": "e572638641f0717160735c75b71af6716f47ad2168edb2228821446e2b79e79c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "92다2295",
+      "decision_on": "1992-05-22",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=203238",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 어떠한 의사표시가 비진의 의사표시로서 무효라고 주장하는 경우에 그 입증책임은 그 주장자에게 있다.",
+      "quote_sha256": "8e52657c96f00f6fb871ca96c5e2fc4100fa1d6c2c09a42a4d3c98d706417a9c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제107조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J107:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①의사표시는 표의자가 진의아님을 알고 한 것이라도 그 효력이 있다. 그러나 상대방이 표의자의 진의아님을 알았거나 이를 알 수 있었을 경우에는 무효로 한다.",
+      "quote_sha256": "6e24812c36df632ab1c9d572d6bd28ac72309e8c33ddc214aa2106224b57ce26",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제107조제1항",
+      "promulgation_number": "법률 제20432호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265307",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265307&efYd=20250131#J107:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①의사표시는 표의자가 진의아님을 알고 한 것이라도 그 효력이 있다. 그러나 상대방이 표의자의 진의아님을 알았거나 이를 알 수 있었을 경우에는 무효로 한다.",
+      "quote_sha256": "6e24812c36df632ab1c9d572d6bd28ac72309e8c33ddc214aa2106224b57ce26",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제116조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J116:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①의사표시의 효력이 의사의 흠결, 사기, 강박 또는 어느 사정을 알았거나 과실로 알지 못한 것으로 인하여 영향을 받을 경우에 그 사실의 유무는 대리인을 표준하여 결정한다.",
+      "quote_sha256": "fa872f973c5dbcc069e3a648449e6236dbfe9e9a5247c4dcd24bf2e122cb995d",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제116조제1항",
+      "promulgation_number": "법률 제20432호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265307",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265307&efYd=20250131#J116:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①의사표시의 효력이 의사의 흠결, 사기, 강박 또는 어느 사정을 알았거나 과실로 알지 못한 것으로 인하여 영향을 받을 경우에 그 사실의 유무는 대리인을 표준하여 결정한다.",
+      "quote_sha256": "fa872f973c5dbcc069e3a648449e6236dbfe9e9a5247c4dcd24bf2e122cb995d",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제36회 공식 정답 5. 시행계획에 따라 2025-04-05 현재 시행 법령을 적용했다. ①②③④⑤ 순서(O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 시험일 O O O O X / 2026-11-21 O O O O X.",
+    "민법 시험일 시행본(법률 제20432호, 2025-01-31 시행)과 기준일 시행본(법률 제21454호, 2026-03-17 시행)의 해당 조문을 대조했다. 제20432호 부칙 중 상속권 상실 선고 시행 특례는 인용 조문에 적용되지 않는다.",
+    "2026-11-21 국가법령정보센터에서 사건번호·쟁점별로 판례 원문을 대조했다. 후속 판결 전수 확인을 뜻하지 않는다."
+  ],
+  "content_sha256": "364c3f68609903f28aea2b60ddcd8f119da361c4f75af431c71836beded26c13"
+}

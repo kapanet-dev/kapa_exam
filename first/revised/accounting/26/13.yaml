@@ -1,0 +1,298 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "80e9a865884235669a276a29294698383acd2d97a6120513b8c35ef184792d36",
+  "context_sha256": "057ceaa849e5f26a36cf0b06d83a92b53b96e1289eb9f2ca0c6064ca98916a51",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1020",
+      "paragraph": "8",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9857&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "정부보조금에 부수되는 조건의 준수와 보조금 수취에 대한 합리\n적인 확신이 있을 경우에만 정부보조금을 인식한다",
+      "quote_sha256": "12699cb40d291d286e73d5bccd74ef1f7eafe2c3fd989764bd7f8dd32e925c20",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1020",
+      "paragraph": "8",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "정부보조금에 부수되는 조건의 준수와 보조금 수취에 대한 합리\n적인 확신이 있을 경우에만 정부보조금을 인식한다",
+      "quote_sha256": "12699cb40d291d286e73d5bccd74ef1f7eafe2c3fd989764bd7f8dd32e925c20",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1020",
+      "paragraph": "12",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9857&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "체계적인 기준에 따라 정부보조금을 당기손익으로 인\n식한다",
+      "quote_sha256": "390e1583ffd07b4b304c074c80804d249880e0cecb8ccdfac81a74f5a6ffe161",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1020",
+      "paragraph": "12",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "체계적인 기준에 따라 정부보조금을 당기손익으로\n인식한다",
+      "quote_sha256": "b88f7476de5919baaeae159fdcf23b701fd86b5171190a5c35b6013b280c2b99",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1020",
+      "paragraph": "20",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9857&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "정부보조금을 수취할 권리가 발생하는 기간에 당기손익으로\n인식한다",
+      "quote_sha256": "53a85914bd8e5c3f0dac4fead1ee33a73606251bf37301d1c5fa79b778a375ea",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1020",
+      "paragraph": "20",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "정부보조금을 수취할 권리가 발생하는 기간에 당기손익\n으로 인식한다",
+      "quote_sha256": "b553357f38eb7811bfc4c0e46bbe6683d801a6c656b28c67227f2f9019a21c74",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1020",
+      "paragraph": "23",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9857&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "보조금과 자산\n모두를 그 공정가치로 회계처리한다",
+      "quote_sha256": "0f3e68813b2955938123ca8521eb59405d9c6230ffaca8e3872c5974073bae12",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1020",
+      "paragraph": "23",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "보조금과 자산\n모두를 그 공정가치로 회계처리한다",
+      "quote_sha256": "0f3e68813b2955938123ca8521eb59405d9c6230ffaca8e3872c5974073bae12",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1020",
+      "paragraph": "24",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9857&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "재무상태표에 이연수익으로 표시하거나 자산의 장부금액을 결\n정할 때 차감하여 표시한다",
+      "quote_sha256": "7f98e03a8569d9079983c64071ad7939256df49670ec096853d1b03f9966d797",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1020",
+      "paragraph": "24",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "재무상태표에 이연수익으로 표시하거나 자산의 장부금액\n을 결정할 때 차감하여 표시한다",
+      "quote_sha256": "b70b09282c078eab2331774cf071abf5a069288abbe1e4ec7cf19c5fd21ca5c9",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "당시·현행 ①②③⑤ 참, ④ 거짓: 비화폐성 보조금은 일반적으로 공정가치, 대체적으로 명목금액 가능.",
+    "비교일: 시행공고일 2015-03-27 / 현행 2026-11-21. KASB 연혁의 연말 통합본은 해당 문단의 시행시점·경과규정과 구분하였다."
+  ],
+  "content_sha256": "7416b0cd86217d2ab9df31e8fb9851a26ab7032fd5a72b15a325f216a214ec5d"
+}

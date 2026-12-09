@@ -1,0 +1,29 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "as_of": "2026-11-21",
+  "original_sha256": "be4339ce79e259c03c39fb7d5c677d1b33137571cae62b6c98588e266290393d",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "cd1b2c5dd142f043c4a1f08bbce240350bb96783008c3d3d27c2fa1334d38441",
+  "changes": [],
+  "basis": [],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "no_external_dependency": true,
+  "no_external_dependency_reason": "피셔 관계의 1차 근사에서 물가상승률은 5−3=2%이고, 유통속도 일정하에서 통화량 증가율은 2+2=4%이다. 정확한 복리 계산값도 약 3.98%로 동일한 보기에 해당한다.",
+  "open_points": [
+    "다듬기 후보(선택): 근사값을 정수 %로 제시한 보기의 계산 기준을 명시. 철회 이유: 근사값 4%와 복리값 약 3.98%는 정수 단위 보기에서 모두 ④다.",
+    "문구 재선별: model:gpt-6.2-astra (원작성자 유지)."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "31",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "appraisal_theory/31/01",
+      "printed": 1,
+      "primary": "appraisal-theory-purpose",
+      "secondary": [
+        "appraisal-theory-multiple-appraisals",
+        "appraisal-theory-types"
+      ],
+      "confidence": "medium",
+      "reason": "두 혼합 물음에 공통인 평가의 개념·필요성을 대표로 두되 복수평가와 시장가치·거래가격 구별은 따로 묻는다."
+    },
+    {
+      "id": "appraisal_theory/31/02",
+      "printed": 2,
+      "primary": "appraisal-theory-comparison",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "개별공시지가와 거래사례를 주방식으로 쓰지 않고 비교표준지 기준을 쓰는 이유가 공통이다."
+    },
+    {
+      "id": "appraisal_theory/31/03",
+      "printed": 3,
+      "primary": "appraisal-theory-purpose-app",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "같은 재개발 토지에서 종전자산과 현금청산의 기준시점·개발이익 반영이 목적에 따라 어떻게 다른지 묻는다."
+    },
+    {
+      "id": "appraisal_theory/31/04",
+      "printed": 4,
+      "primary": "appraisal-theory-standards",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "현황기준 원칙의 예외와 적용 사례를 묻는다."
+    }
+  ],
+  "gaps": []
+}

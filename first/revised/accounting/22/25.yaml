@@ -1,0 +1,158 @@
+{
+  "status": "valid",
+  "answer": 4,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1103",
+      "paragraph": "18",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993104&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "식별할 수 있는 취득 자산과 인수 부채를 취득일의 공\n정가치로 측정한다.",
+      "quote_sha256": "fca5bae41d46a4141a66a3d5048c04583230904c88acf3359a73b5c3dd6b0e9e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1103",
+      "paragraph": "32",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993104&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 초과금액\n을 측정하여 영업권으로 인식한다.",
+      "quote_sha256": "df3cdeb2a07c5042c911fb8c3d9a4e28ec5e53666a636d7d47f078c30c336c29",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1103",
+      "paragraph": "32⑵",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993104&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "취득일에 측정한 식별할 수 있는 취득 자산\n과 인수 부채의 순액",
+      "quote_sha256": "f7f275ef57cf6dcc295d2e00776e1ea78823691210db6b7d21716b5cdeb91339",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2011-04-29(공고일, 00.tex에서 K-IFRS 계속 적용), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1103 문단 18·32 — KASB 2010년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ④. 식별 순자산 공정가치 31+9−6−6=28백만원. 영업권 = 이전대가 55−28=27백만원. 과거·현행 사업 정의의 차이를 판단할 개별 자산 취득이 아니라 영업하는 기업의 지급 합병으로 제시됐다."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "8f5559f9adb38f886989f08d8e3f9c2514dec65a26d752d96ad9e2917a4122aa",
+  "context_sha256": "2244d4af363c266bd84c416ff862bacd991152f61ce18ae2952ce7c0a24685b9",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "57ec478a453aa38bfc1220ec5427a17716307a8540e20a8e897c9635089fa636"
+}

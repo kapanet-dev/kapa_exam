@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "SPDX-License-Identifier: AGPL-3.0-only",
+  "title": "KAPA first exam date registry",
+  "type": "object",
+  "properties": {
+    "rounds": {"type": "array", "items": {"$ref": "#/$defs/round"}}
+  },
+  "required": ["rounds"],
+  "additionalProperties": false,
+  "$defs": {
+    "text": {
+      "$comment": "The validator also requires a visible Unicode character.",
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}(?![\\s\\S])", "format": "date"},
+    "round": {
+      "type": "object",
+      "properties": {
+        "round": {"type": "integer", "minimum": 1},
+        "first_exam_date": {"$ref": "#/$defs/date"},
+        "source_kind": {"enum": ["official", "secondary-repost"]},
+        "notice": {"$ref": "#/$defs/notice"},
+        "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/source"}},
+        "applicable_law_rule": {"anyOf": [{"$ref": "#/$defs/text"}, {"type": "null"}]},
+        "verified_by": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/reviewer"}},
+        "note": {"$ref": "#/$defs/text"}
+      },
+      "required": ["round", "first_exam_date", "source_kind", "notice", "sources", "applicable_law_rule", "verified_by", "note"],
+      "additionalProperties": false,
+      "if": {"properties": {"source_kind": {"enum": ["secondary-repost"]}}},
+      "then": {"properties": {"notice": {"required": ["agency", "number", "date"]}}}
+    },
+    "notice": {
+      "type": "object",
+      "properties": {
+        "agency": {"$ref": "#/$defs/text"},
+        "number": {"$ref": "#/$defs/text"},
+        "date": {"$ref": "#/$defs/date"}
+      },
+      "additionalProperties": false
+    },
+    "reviewer": {
+      "type": "object",
+      "properties": {"role": {"enum": ["author", "independent"]}, "id": {"$ref": "#/$defs/text"}},
+      "required": ["role", "id"],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "url": {"$ref": "#/$defs/text"},
+        "retrieved_at": {"$ref": "#/$defs/date"},
+        "quote": {"$ref": "#/$defs/text"},
+        "quote_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}(?![\\s\\S])"}
+      },
+      "required": ["url", "retrieved_at", "quote", "quote_sha256"],
+      "additionalProperties": false
+    }
+  }
+}

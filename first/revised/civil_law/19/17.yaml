@@ -1,0 +1,181 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-20",
+  "original_sha256": "b54654c0414c8c05bf346d5ae0c3e2f3efb5c398f40afe0e5f26dd5e81cec275",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 1,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제147조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J147:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "②해제조건있는 법률행위는 조건이 성취한 때로부터 그 효력을 잃는다.",
+      "quote_sha256": "29b04a63f81dd23087bb6a5c86e966310b2fb9cabac64cb6440c958323cce527",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제149조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J149:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제149조(조건부권리의 처분 등) 조건의 성취가 미정한 권리의무는 일반규정에 의하여 처분, 상속, 보존 또는 담보로 할 수 있다.",
+      "quote_sha256": "a9ddc3d2225c5e2f19f688114e31237b464b94a651bd5d03e1fa9b4f02b0ccb0",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2019다293098",
+      "decision_on": "2020-12-24",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=226657",
+      "retrieved_at": "2026-11-20",
+      "quote": "[1] 부관이 붙은 법률행위의 경우에, 부관에 표시된 사실이 발생하지 아니하면 채무를 이행하지 아니하여도 된다고 보는 것이 타당한 경우에는 조건으로 보아야 하고, 표시된 사실이 발생한 때에는 물론이고 반대로 발생하지 아니하는 것이 확정된 때에도 채무를 이행하여야 한다고 보는 것이 타당한 경우에는 표시된 사실의 발생 여부가 확정되는 것을 불확정기한으로 정한 것으로 보아야 한다.",
+      "quote_sha256": "31a8a738ea8ee8b4b0d54b083d77627fd1e6295b57d373e48ad606a35cb45ef8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2026다202594, 202595",
+      "decision_on": "2026-08-12",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=624537",
+      "retrieved_at": "2026-11-20",
+      "quote": "정지조건부 법률행위에서 조건이 성취되었다는 사실은 이에 의하여 권리를 취득하고자 하는 측에서 증명하여야 한다.",
+      "quote_sha256": "4c06cf4e4370d42964cb52964680ccf3ec3f07127af887be4a2b4d868a8a8f1e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1983-08-23",
+      "case_number": "83다카552",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=98026",
+      "retrieved_at": "2026-11-20",
+      "quote": "주택건설을 위한 원·피고간의 토지매매계약에 앞서 양자간의 협의에 의하여 건축허가를 필할 때 매매계약이 성립하고 건축허가 신청이 불허되었을 때에는 이를 무효로 한다는 약정 아래 이루어진 본건 계약은 해제조건부계약이다.",
+      "quote_sha256": "f439cb1eed0d8f82c9454abdcdfbf61b0fce340afd0c3fd4efcd409c81c8947d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "보기 순서 ①–⑤ | 2008 원문: × ○ ○ ○ ○ | 2026-11-20 원문: × ○ ○ ○ ○ (○ 참, × 거짓).",
+    "①만 틀리다. 부관의 사실이 미발생이면 이행할 필요가 없는 것은 조건이다. ② 허가 불발로 효력 소멸은 해제조건, ③ 성취는 이익을 주장하는 자가 증명, ④ 발생 불가능해져도 이행해야 하면 불확정기한, ⑤ 조건부 권리의 처분 가능.",
+    "현행성 확인(2026-11-20): 국가법령정보센터 법령 연혁·시행본 및 판례 전체검색, 선고일 내림차순. 검색어 “정지조건 성취 증명책임” (총 47건). 검색 결과와 인용 판결의 판단 범위를 대조한 것으로, 모든 후속 판결이 없다는 뜻은 아니다.",
+    "버전 대조(MST): 민법 79107 → 284415.",
+    "작성자 조치: ② 건축허가 불허 시 무효라는 약정을 해제조건으로 판정한 83다카552를 추가하고 제147조는 보조로 돌렸다."
+  ],
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "faf26337966241599aee6f1e733f1bbee2a43112d9a4583ff9e6c56a3eba826c"
+}

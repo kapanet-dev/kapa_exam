@@ -1,0 +1,49 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "26",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "compensation_law/26/01",
+      "printed": 1,
+      "primary": "compensation-law-rulemaking",
+      "secondary": [
+        "compensation-law-appeal"
+      ],
+      "confidence": "medium",
+      "reason": "독립된 20점 동점 중 실무기준 고시의 대외적 구속력을 먼저 묻고 증액소송의 특수성을 별도로 묻는다."
+    },
+    {
+      "id": "compensation_law/26/02",
+      "printed": 2,
+      "primary": "compensation-law-livelihood",
+      "secondary": [
+        "compensation-law-objects"
+      ],
+      "confidence": "high",
+      "reason": "소유자·임차인의 주거이전비 지급 요건(20점)이 무허가 건물의 물건보상 범위(10점)에 앞선다."
+    },
+    {
+      "id": "compensation_law/26/03",
+      "printed": 3,
+      "primary": "compensation-law-remnant",
+      "secondary": [
+        "compensation-law-appeal"
+      ],
+      "confidence": "medium",
+      "reason": "잔여지 부지조성비 보상청구의 근거와 재결을 거치지 않은 직접 청구 가능성을 구분한다."
+    },
+    {
+      "id": "compensation_law/26/04",
+      "printed": 4,
+      "primary": "compensation-law-criteria",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "미래가격 추정도 가격형성요인 검토와 일반 평가기준에서 벗어날 수 있는지가 판별점이다."
+    }
+  ],
+  "gaps": []
+}

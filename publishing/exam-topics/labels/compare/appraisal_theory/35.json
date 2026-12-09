@@ -1,0 +1,101 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "35",
+  "rows": [
+    {
+      "id": "appraisal_theory/35/01",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/35/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-cost",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "원가법 재조달원가와 감가수정·감가요인"
+      },
+      "blind": {
+        "id": "appraisal_theory/35/01",
+        "printed": 1,
+        "primary": "appraisal-theory-cost",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "재생산원가·재조달원가 산정과 평가상 감가수정 및 감가요인을 묻는다."
+      }
+    },
+    {
+      "id": "appraisal_theory/35/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/35/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-asset",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "대상물건의 개별평가·일괄평가 판단 및 방법"
+      },
+      "blind": {
+        "id": "appraisal_theory/35/02",
+        "printed": 2,
+        "primary": "appraisal-theory-asset",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "공유 토지와 교회 부속 구분호를 개별·일괄로 판단하고 그 단위별 방법을 설명한다."
+      }
+    },
+    {
+      "id": "appraisal_theory/35/03",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/35/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-advisory",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "탁상자문의 개념·방식과 정식평가 비교"
+      },
+      "blind": {
+        "id": "appraisal_theory/35/03",
+        "printed": 3,
+        "primary": "appraisal-theory-advisory",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "탁상자문의 개념·방식과 정식 감정평가와의 경계를 묻는다."
+      }
+    },
+    {
+      "id": "appraisal_theory/35/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/35/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-formation",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "ESG 구성과 친환경 건축물 가치형성 평가"
+      },
+      "blind": {
+        "id": "appraisal_theory/35/04",
+        "printed": 4,
+        "primary": "appraisal-theory-formation",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "ESG 구성요소와 친환경 인증이 건물의 가치형성에 미치는 평가상 고려점을 묻는다."
+      }
+    }
+  ]
+}

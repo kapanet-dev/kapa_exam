@@ -1,0 +1,574 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "01454cebfd3acf294e8143946ef6f6c048eb0ec34e64fe8d854e2e9e023f7b66",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제5조",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제5조(표준지공시지가의 공시사항) 제3조에 따른 공시에는 다음 각 호의 사항이 포함되어야 한다.",
+      "quote_sha256": "b974e681f83a77e36df04640be87fe131ed4fefcf92ec2b42d00479603e8c78a",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제5조제4호",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 표준지 및 주변토지의 이용상황",
+      "quote_sha256": "8df9ffc82bc256b910775a10de73877c0df442782909f966368cc08242491467",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제9조",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제9조(표준지공시지가의 효력) 표준지공시지가는 토지시장에 지가정보를 제공하고 일반적인 토지거래의 지표가 되며, 국가ㆍ지방자치단체 등이 그 업무와 관련하여 지가를 산정하거나 감정평가법인등이 개별적으로 토지를 감정평가하는 경우에 기준이 된다. <개정 2020.4.7>",
+      "quote_sha256": "20c0585275696adb99ed25d41d69ac9e0c46ec4a8fa1d722156d56d7227bb97e",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제8조",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제8조(표준지공시지가의 적용) 제1호 각 목의 자가 제2호 각 목의 목적을 위하여 지가를 산정할 때에는 그 토지와 이용가치가 비슷하다고 인정되는 하나 또는 둘 이상의 표준지의 공시지가를 기준으로 토지가격비준표를 사용하여 지가를 직접 산정하거나 감정평가법인등에 감정평가를 의뢰하여 산정할 수 있다. 다만, 필요하다고 인정할 때에는 산정된 지가를 제2호 각 목의 목적에 따라 가감(加減) 조정하여 적용할 수 있다. <개정 2020.4.7>",
+      "quote_sha256": "c5ac297e4d71e71e8b39ca8ce0a33bc362f9547bdd86990ec8874ff8b6da906f",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제8조제2호다목",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "다. 그 밖에 대통령령으로 정하는 지가의 산정",
+      "quote_sha256": "3634bcecadb84215383acc4d5c5596da172acbbe70d01cf1170b695c055ab731",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제13조제2항",
+      "promulgation_number": "대통령령 제31243호",
+      "promulgated_on": "2020-12-08",
+      "effective_on": "2020-12-10",
+      "mst": "223905",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=223905&efYd=20201210&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 법 제8조제2호다목에서 \"대통령령으로 정하는 지가의 산정\"이란 다음 각 호의 목적을 위한 지가의 산정을 말한다.",
+      "quote_sha256": "e8c30c9ecb5a9bff12066c781a868119763d9b6b786f87736a77588af6de1105",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제13조제2항",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 법 제8조제2호다목에서 \"대통령령으로 정하는 지가의 산정\"이란 다음 각 호의 목적을 위한 지가의 산정을 말한다.",
+      "quote_sha256": "e8c30c9ecb5a9bff12066c781a868119763d9b6b786f87736a77588af6de1105",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제13조제2항제2호",
+      "promulgation_number": "대통령령 제31243호",
+      "promulgated_on": "2020-12-08",
+      "effective_on": "2020-12-10",
+      "mst": "223905",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=223905&efYd=20201210&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 다음 각 목의 어느 하나에 해당하는 사업을 위한 환지ㆍ체비지(替費地)의 매각 또는 환지신청",
+      "quote_sha256": "22bab1cda60a8371b33f17f9e6c2761f2b339df3d6212f2be6dbf6610a8d97c1",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제13조제2항제2호",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 다음 각 목의 어느 하나에 해당하는 사업을 위한 환지ㆍ체비지(替費地)의 매각 또는 환지신청",
+      "quote_sha256": "22bab1cda60a8371b33f17f9e6c2761f2b339df3d6212f2be6dbf6610a8d97c1",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제13조제2항제2호가목",
+      "promulgation_number": "대통령령 제31243호",
+      "promulgated_on": "2020-12-08",
+      "effective_on": "2020-12-10",
+      "mst": "223905",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=223905&efYd=20201210&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 「도시개발법」 제2조제1항제2호에 따른 도시개발사업",
+      "quote_sha256": "d449ff11d843ccb9ed1f43491135b9c837af3e20fc3c47f1a31305b724f73310",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제13조제2항제2호가목",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 「도시개발법」 제2조제1항제2호에 따른 도시개발사업",
+      "quote_sha256": "d449ff11d843ccb9ed1f43491135b9c837af3e20fc3c47f1a31305b724f73310",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제3조제5항",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤ 국토교통부장관이 제1항에 따라 표준지공시지가를 조사ㆍ평가할 때에는 업무실적, 신인도(信認度) 등을 고려하여 둘 이상의 「감정평가 및 감정평가사에 관한 법률」에 따른 감정평가법인등(이하 \"감정평가법인등\"이라 한다)에게 이를 의뢰하여야 한다. 다만, 지가 변동이 작은 경우 등 대통령령으로 정하는 기준에 해당하는 표준지에 대해서는 하나의 감정평가법인등에 의뢰할 수 있다. <개정 2020.4.7>",
+      "quote_sha256": "b6c3e9ccd28aae7b078c337988a9a13d303b4304cade06a21c6c3d7b80353874",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제7조제4항",
+      "promulgation_number": "대통령령 제31243호",
+      "promulgated_on": "2020-12-08",
+      "effective_on": "2020-12-10",
+      "mst": "223905",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=223905&efYd=20201210&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 법 제3조제5항 단서에서 \"지가 변동이 작은 경우 등 대통령령으로 정하는 기준에 해당하는 표준지\"란 다음 각 호의 요건을 모두 갖춘 지역의 표준지를 말한다.",
+      "quote_sha256": "5cd1ec3a434e9f77ea9ba068842746839eb3ed5a3700c5327750dd6394268b4c",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제7조제4항",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 법 제3조제5항 단서에서 \"지가 변동이 작은 경우 등 대통령령으로 정하는 기준에 해당하는 표준지\"란 다음 각 호의 요건을 모두 갖춘 지역의 표준지를 말한다.",
+      "quote_sha256": "5cd1ec3a434e9f77ea9ba068842746839eb3ed5a3700c5327750dd6394268b4c",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제7조제4항제1호",
+      "promulgation_number": "대통령령 제31243호",
+      "promulgated_on": "2020-12-08",
+      "effective_on": "2020-12-10",
+      "mst": "223905",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=223905&efYd=20201210&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 최근 1년간 읍ㆍ면ㆍ동별 지가변동률이 전국 평균 지가변동률 이하인 지역",
+      "quote_sha256": "100b7358f7779f2972a948bcf0548fe80b76f11a09c90b8a34f33ee50133d838",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제7조제4항제1호",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 최근 1년간 읍ㆍ면ㆍ동별 지가변동률이 전국 평균 지가변동률 이하인 지역",
+      "quote_sha256": "100b7358f7779f2972a948bcf0548fe80b76f11a09c90b8a34f33ee50133d838",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제7조제4항제2호",
+      "promulgation_number": "대통령령 제31243호",
+      "promulgated_on": "2020-12-08",
+      "effective_on": "2020-12-10",
+      "mst": "223905",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=223905&efYd=20201210&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 개발사업이 시행되거나 「국토의 계획 및 이용에 관한 법률」 제2조제15호에 따른 용도지역(이하 \"용도지역\"이라 한다) 또는 같은 조제16호에 따른 용도지구(이하 \"용도지구\"라 한다)가 변경되는 등의 사유가 없는 지역",
+      "quote_sha256": "f3a7d03dc69eeba64ba878af8eb2308c158d27b0943a1aa5835f628c077af015",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제7조제4항제2호",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 개발사업이 시행되거나 「국토의 계획 및 이용에 관한 법률」 제2조제15호에 따른 용도지역(이하 \"용도지역\"이라 한다) 또는 같은 조제16호에 따른 용도지구(이하 \"용도지구\"라 한다)가 변경되는 등의 사유가 없는 지역",
+      "quote_sha256": "f3a7d03dc69eeba64ba878af8eb2308c158d27b0943a1aa5835f628c077af015",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(판단 대상 진위): 시험일 2022-04-02 ㄱ O / ㄴ O / ㄷ X / ㄹ X; 현행 2026-11-21 ㄱ O / ㄴ O / ㄷ X / ㄹ X. 정답 1번 유지.",
+    "ㄹ은 시행령 제7조제4항제1호의 읍·면·동별 기준과 다르고, 제2호의 개발사업·용도지역 등 사유 부존재도 함께 요구된다."
+  ],
+  "content_sha256": "c0c5578510214cfe0dde74d2f7b667db259e175e6e4885c08b4c9488f2efdf2a"
+}

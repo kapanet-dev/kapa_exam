@@ -1,0 +1,377 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "a4caa92749d200f627d2b56c2fe065b1e43fdcca13d2fc57f45fa6a08204c189",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2002-10-11",
+      "case_number": "2001다10113",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81984",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 의사능력이란 자신의 행위의 의미나 결과를 정상적인 인식력과 예기력을 바탕으로 합리적으로 판단할 수 있는 정신적 능력 내지는 지능을 말하는 것으로서, 의사능력의 유무는 구체적인 법률행위와 관련하여 개별적으로 판단되어야 할 것이다.",
+      "quote_sha256": "c6d19676646c8285702f668404c15fac5d4a4ac33c85c6fd286a4b46dd95b0c2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-01-15",
+      "case_number": "2008다58367",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=124869",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 의사능력이란 자신의 행위의 의미나 결과를 정상적인 인식력과 예기력을 바탕으로 합리적으로 판단할 수 있는 정신적 능력 내지는 지능을 말하는 것으로서, 의사능력의 유무는 구체적인 법률행위와 관련하여 개별적으로 판단되어야 하므로, 특히 어떤 법률행위가 그 일상적인 의미만을 이해하여서는 알기 어려운 특별한 법률적인 의미나 효과가 부여되어 있는 경우 의사능력이 인정되기 위하여는 그 행위의 일상적인 의미뿐만 아니라 법률적인 의미나 효과에 대하여도 이해할 수 있을 것을 요한다.",
+      "quote_sha256": "50bcfa3def9418b98f601fed47e0ca1efcede41c6557c6a6262a0eef8f04c135",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1982-02-09",
+      "case_number": "81다534",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=206990",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 의용 민법이나 구관습하에 태아에게는 일반적으로 권리능력이 인정되지 아니하고 손해배상청구권 또는 상속 등 특별한 경우에 한하여 제한된 권리능력을 인정하였을 따름이므로 증여에 관하여는 태아의 수증능력이 인정되지 아니하였고, 또 태아인 동안에는 법정대리인이 있을 수 없으므로 법정대리인에 의한 수증행위도 할 수 없다.",
+      "quote_sha256": "aa3b841d593fffcd5229a17ba02702e54ef71413af0df43a6d3e82dedbfa4729",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-03-09",
+      "case_number": "99다13157",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=80348",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 원래 대습상속제도는 대습자의 상속에 대한 기대를 보호함으로써 공평을 꾀하고 생존 배우자의 생계를 보장하여 주려는 것이고, 또한 동시사망 추정규정도 자연과학적으로 엄밀한 의미의 동시사망은 상상하기 어려운 것이나 사망의 선후를 입증할 수 없는 경우 동시에 사망한 것으로 다루는 것이 결과에 있어 가장 공평하고 합리적이라는 데에 그 입법 취지가 있는 것인바, 상속인이 될 직계비속이나 형제자매(피대습자)의 직계비속 또는 배우자(대습자)는 피대습자가 상속개시 전에 사망한 경우에는 대습상속을 하고, 피대습자가 상속개시 후에 사망한 경우에는 피대습자를 거쳐 피상속인의 재산을 본위상속을 하므로 두 경우 모두 상속을 하는데, 만일 피대습자가 피상속인의 사망, 즉 상속개시와 동시에 사망한 것으로 추정되는 경우에만 그 직계비속 또는 배우자가 본위상속과 대습상속의 어느 쪽도 하지 못하게 된다면 동시사망 추정 이외의 경우에 비하여 현저히 불공평하고 불합리한 것이라 할 것이고, 이는 앞서 본 대습상속제도 및 동시사망 추정규정의 입법 취지에도 반하는 것이므로, 민법 제1001조의 '상속인이 될 직계비속이 상속개시 전에 사망한 경우'에는 '상속인이 될 직계비속이 상속개시와 동시에 사망한 것으로 추정되는 경우'도 포함하는 것으로 합목적적으로 해석함이 상당하다.",
+      "quote_sha256": "c9f666edbb10ae23f102c817a833e95013d8a47e7a4f2c406029a459210215a0",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제3조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "사람은 생존한 동안 권리와 의무의 주체가 된다.",
+      "quote_sha256": "f31a3e803593a94e2703dcdfd252df3d9cc6c130bfdc295b7408fc1f7863f602",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제3조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "사람은 생존한 동안 권리와 의무의 주체가 된다.",
+      "quote_sha256": "f31a3e803593a94e2703dcdfd252df3d9cc6c130bfdc295b7408fc1f7863f602",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제762조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J762:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "태아는 손해배상의 청구권에 관하여는 이미 출생한 것으로 본다.",
+      "quote_sha256": "aedb2879dbf3f3ca5c673ca54c6145c290a4b3c9b321bcf235f4ac465eeea51a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제762조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J762:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "태아는 손해배상의 청구권에 관하여는 이미 출생한 것으로 본다.",
+      "quote_sha256": "aedb2879dbf3f3ca5c673ca54c6145c290a4b3c9b321bcf235f4ac465eeea51a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제1001조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J1001:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "전조제1항제1호와 제3호에 의하여 상속인이 될 직계비속 또는 형제자매가 상속개시전에 사망하거나 제1004조 또는 제1004조의2에 따라 상속인이 되지 못한 때에는 그 직계비속이 사망하거나 상속인이 되지 못한 사람의 순위에 갈음하여 상속인이 된다.",
+      "quote_sha256": "97e9444de7372293bafde6a9172c5426ef9e595a26d70dc0654f7ea4b9fc68a0",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58431&efYd=19600101#J1001:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제1001조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J1001:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "전조제1항제1호와 제3호의 규정에 의하여 상속인이 될 직계비속 또는 형제자매가 상속개시전에 사망하거나 결격자가 된 경우에 그 직계비속이 있는 때에는 그 직계비속이 사망하거나 결격된 자의 순위에 갈음하여 상속인이 된다.",
+      "quote_sha256": "2c8f85ae971bbc9fd050802ca94d7c5d1bacdc188d752999add997fec1284702",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58431&efYd=19600101#J1001:0"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1976-09-14",
+      "case_number": "76다1365",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=93108",
+      "retrieved_at": "2026-11-21",
+      "quote": "특정한 권리에 있어서 태아가 이미 태어난 것으로 본다는 것은 무엇을 말하나 설사 태아가 권리를 취득한다 더라도 현행법상 이를 대행할 기관이 없으니 태아로 있는 동안은 권리능력을 취득할 수 없으니 살아서 출생한 때에 출생시기가 문제의 사건의 시기까지 소급하여 그 때에 태아가 출생한 것과 같이 법률상 보아준다고 해석하여야 상당하므로",
+      "quote_sha256": "5699fb960a54e8392a343abc506e45e5b0f35c1b412810f3b92114935cf23fee",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고 제2020-053호로 연기된 2020-06-13 시험 시행일 현재 시행 중인 법률을 적용한다(당초 3월 7일이 아님). 원정답 3.",
+    "제1001조의 2026년 개정은 상속권 상실을 대습원인에 포함시켰다. ⑤는 사망 순서를 알 수 없는 경우로, 상속권 상실 선고의 사안이 아니다. 의용민법이 적용된 태아 수증 사건은 현행법의 직접 근거로 쓰지 않는다.",
+    "판단 순서 ①②③④⑤ (O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 2020-06-13 OOXOO / 2026-11-21 OOXOO.",
+    "2026-11-21 국가법령정보센터의 공식 원문을 대조한 작성자 초안이다. 쟁점별로 확인한 범위이며 후속 판결을 망라한 독립 검증은 아니다.",
+    "제정 제1001조는 상속개시 전 사망을 대습원인으로 정했다. 2014년 ‘가름하여’가 ‘갈음하여’로 바뀌었고 이후 다른 대습원인이 추가됐지만 선사망 원인은 그대로다. 동시사망 추정에 적용하는 직접 근거는 판례다."
+  ],
+  "content_sha256": "998393c075b1d471feebea2fcad34bb471356fa1dc4f57ac675c753953dd48e0"
+}

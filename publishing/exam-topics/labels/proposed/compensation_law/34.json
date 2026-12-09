@@ -1,0 +1,60 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "34",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "compensation_law/34/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-appeal",
+      "secondary": [
+        "compensation-law-taking"
+      ],
+      "confidence": "low",
+      "reason": "수용 자체와 보상액·누락 물건 불복의 소송·피고(20점·10점)가 중심이며 사업인정 및 고시의 성질(10점)을 구분한다."
+    },
+    {
+      "id": "compensation_law/34/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-remedies",
+      "secondary": [
+        "compensation-law-individual"
+      ],
+      "confidence": "low",
+      "reason": "공시지가 불복과 후행 과세처분에서의 하자 주장이 공통이고 실제 혼용지의 비교표준지 선정도 따로 판단한다."
+    },
+    {
+      "id": "compensation_law/34/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-sanctions",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "업무정지 징계의 집행정지 가능성과 본안 기각 뒤 효력 및 후속 조치를 함께 요구한다."
+    },
+    {
+      "id": "compensation_law/34/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-qualification",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "감정평가사 사무소 개설에 관한 법정 요건과 절차를 묻는다."
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

@@ -1,0 +1,634 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "76f2434b412f663c4de519510f3cebab07db1e5ef0fadf8a2f83043d997317b9",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제157조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J157:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "기간을 일, 주, 월 또는 연으로 정한 때에는 기간의 초일은 산입하지 아니한다. 그러나 그 기간이 오전 영시로부터 시작하는 때에는 그러하지 아니하다.",
+      "quote_sha256": "d6a6b2a209bbb0e6d502fc903c2a73dbfb5cac08c724ef79767dd3ccc5b53576",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제157조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J157:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "기간을 일, 주, 월 또는 연으로 정한 때에는 기간의 초일은 산입하지 아니한다. 그러나 그 기간이 오전 영시로부터 시작하는 때에는 그러하지 아니하다.",
+      "quote_sha256": "d6a6b2a209bbb0e6d502fc903c2a73dbfb5cac08c724ef79767dd3ccc5b53576",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제159조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J159:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "기간을 일, 주, 월 또는 연으로 정한 때에는 기간말일의 종료로 기간이 만료한다.",
+      "quote_sha256": "b543135915cd0a98bf5faa43388057c6d1a332c778e914f67c3e166e78b7b5ab",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제159조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J159:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "기간을 일, 주, 월 또는 연으로 정한 때에는 기간말일의 종료로 기간이 만료한다.",
+      "quote_sha256": "b543135915cd0a98bf5faa43388057c6d1a332c778e914f67c3e166e78b7b5ab",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제160조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J160:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①기간을 주, 월 또는 연으로 정한 때에는 역에 의하여 계산한다.",
+      "quote_sha256": "dbff95a820ad94035eda52d0970b06e8740993d89993ea7e142060de720ea492",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제160조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J160:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①기간을 주, 월 또는 연으로 정한 때에는 역에 의하여 계산한다.",
+      "quote_sha256": "dbff95a820ad94035eda52d0970b06e8740993d89993ea7e142060de720ea492",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제160조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J160:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②주, 월 또는 연의 처음으로부터 기간을 기산하지 아니하는 때에는 최후의 주, 월 또는 연에서 그 기산일에 해당한 날의 전일로 기간이 만료한다.",
+      "quote_sha256": "0456c9a7620742240627a2526219d23e6ebf40e14dba7eb5f0c332fa23b5ec96",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58431&efYd=19600101#J160:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제160조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J160:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②주, 월 또는 연의 처음으로부터 기간을 기산하지 아니하는 때에는 최후의 주, 월 또는 연에서 그 기산일에 해당한 날의 전일로 기간이 만료한다.",
+      "quote_sha256": "0456c9a7620742240627a2526219d23e6ebf40e14dba7eb5f0c332fa23b5ec96",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58431&efYd=19600101#J160:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제4조",
+      "promulgation_number": "법률 제10429호",
+      "promulgated_on": "2011-03-07",
+      "effective_on": "2013-07-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "사람은 19세로 성년에 이르게 된다.",
+      "quote_sha256": "01afc46e3b228ff24dc5062d238cf74a0b7cbe1676a1f039b43aabcdb2ac175b",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제4조",
+      "promulgation_number": "법률 제10429호",
+      "promulgated_on": "2011-03-07",
+      "effective_on": "2013-07-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "사람은 19세로 성년에 이르게 된다.",
+      "quote_sha256": "01afc46e3b228ff24dc5062d238cf74a0b7cbe1676a1f039b43aabcdb2ac175b",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제158조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J158:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "나이는 출생일을 산입하여 만(滿) 나이로 계산하고, 연수(年數)로 표시한다. 다만, 1세에 이르지 아니한 경우에는 월수(月數)로 표시할 수 있다.",
+      "quote_sha256": "256a6192d116d801f7b0492954768e9146f73698d010cecc536fb729457964f5",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58431&efYd=19600101#J158:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제158조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J158:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "연령계산에는 출생일을 산입한다.",
+      "quote_sha256": "f14ea53019f07611d9b843291297900f4002bd44fefa039492e3b1e277862dae",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제71조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J71:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "총회의 소집은 1주간전에 그 회의의 목적사항을 기재한 통지를 발하고 기타 정관에 정한 방법에 의하여야 한다.",
+      "quote_sha256": "7e79f16ddaeacd6242558b2bc9f89ce6f2b841da1c2704c571b4f90b266a437e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제71조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J71:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "총회의 소집은 1주간전에 그 회의의 목적사항을 기재한 통지를 발하고 기타 정관에 정한 방법에 의하여야 한다.",
+      "quote_sha256": "7e79f16ddaeacd6242558b2bc9f89ce6f2b841da1c2704c571b4f90b266a437e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제161조",
+      "promulgation_number": "법률 제8720호",
+      "promulgated_on": "2007-12-21",
+      "effective_on": "2008-03-22",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J161:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "기간의 말일이 토요일 또는 공휴일에 해당한 때에는 기간은 그 익일로 만료한다.",
+      "quote_sha256": "79cf448841432e5f8d4e9f78fb09d78f5bcec708f4df2b701c976d401cb97171",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제161조",
+      "promulgation_number": "법률 제8720호",
+      "promulgated_on": "2007-12-21",
+      "effective_on": "2008-03-22",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J161:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "기간의 말일이 토요일 또는 공휴일에 해당한 때에는 기간은 그 익일로 만료한다.",
+      "quote_sha256": "79cf448841432e5f8d4e9f78fb09d78f5bcec708f4df2b701c976d401cb97171",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고일 2015-03-27 현재 시행법. 시험일 2015-06-27. 공식 정답 5.",
+    "①–⑤ 순 (O=참·해당, X=거짓·비해당, ?=직접 판단 유보). 공고일 원문 OOOOX / 기준일 원문 OOOOX.",
+    "① 6월 17일 기산→26일 말. ② 4월 2일 기산→10월 1일 말. ③ 10월 1일 영시 기산→12월 31일 말. ④ 출생일 산입→2034년 6월 28일 0시 성년. ⑤ 4월 22일부터 28일까지 1주간을 비우려면 21일 말까지 발송해야 한다.",
+    "제정 민법 제158조는 나이를 계산할 때 출생일을 산입하도록 했다. 2023-06-28 시행된 개정문은 만 나이의 계산·표시 방법을 명시했지만 ④의 출생일 산입 기준은 바꾸지 않았다. 제4조의 성년 연령은 20세에서 19세로, 제161조의 만료일 연장 대상은 공휴일에서 토요일 또는 공휴일로 바뀌었다.",
+    "제160조제2항의 제정 문언 ‘최후의 주, 월 또는 년에서’는 인용 판본에서 ‘연에서’로 표기한다. 기산일에 해당하는 날의 전일에 기간이 만료되는 규칙은 같다."
+  ],
+  "content_sha256": "9719ec5011dbe44306cd29d62f29b5168f750c2673955c2c0ef05841f855869b"
+}

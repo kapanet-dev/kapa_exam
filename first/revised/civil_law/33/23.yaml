@@ -1,0 +1,155 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "39d8f0f44ac8e41330c2116d04826b8d0a4ff73245f8b1fda825018ee1d75d6c",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제245조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J245:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "20년간 소유의 의사로 평온, 공연하게 부동산을 점유하는 자는 등기함으로써 그 소유권을 취득한다.",
+      "quote_sha256": "65e714e8f92b932211829dc439d51c1b83e2def869831d39d57265977f119c24",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제245조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J245:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "20년간 소유의 의사로 평온, 공연하게 부동산을 점유하는 자는 등기함으로써 그 소유권을 취득한다.",
+      "quote_sha256": "65e714e8f92b932211829dc439d51c1b83e2def869831d39d57265977f119c24",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "92다51280",
+      "decision_on": "1993-05-25",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=201916",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산에 대한 취득시효가 완성되면 점유자는 소유명의자에 대하여 취득시효완성을 원인으로 한 소유권이전등기절차의 이행을 청구할 수 있고 소유명의자는 이에 응할 의무가 있으므로 점유자가 그 명의로 소유권이전등기를 경료하지 아니하여 아직 소유권을 취득하지 못하였다고 하더라도 소유명의자는 점유자에 대하여 점유로 인한 부당이득반환청구를 할 수 없다.",
+      "quote_sha256": "8856da11abdaefad34908f1e9fb61ca424b368e2bcacbca2a7f67aa8ba5d2af3",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2007다43894",
+      "decision_on": "2007-10-11",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=68993",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산에 관한 점유취득시효기간이 경과하였다고 하더라도 그 점유자가 자신의 명의로 등기하지 아니하고 있는 사이에 먼저 제3자 명의로 소유권이전등기가 경료되어 버리면, 특별한 사정이 없는 한 그 제3자에 대하여는 시효취득을 주장할 수 없으나, 그 제3자가 취득시효기간 만료 당시의 등기명의인으로부터 신탁 또는 명의신탁받은 경우라면 종전 등기명의인으로서는 언제든지 이를 해지하고 소유권이전등기를 청구할 수 있고, 점유시효취득자로서는 종전 등기명의인을 대위하여 이러한 권리를 행사할 수 있으므로, 그러한 제3자가 소유자로서의 권리를 행사하는 경우 점유자로서는 취득시효완성을 이유로 이를 저지할 수 있다( 대법원 1995. 9. 5. 선고 95다24586 판결 참조).",
+      "quote_sha256": "03202f9151b1c941d93b3504801f68ffeb8001287f52ba0916a6cc65863c4145",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제33회 미등기 토지의 취득시효·부당이득·완성 후 명의수탁자의 권리행사. 공식 정답 2. 시험일(2022-04-02) 현재 시행 법령을 적용한다.",
+    "ㄱㄴㄷ 순서, O=참·해당, X=거짓·비해당, ?=직접 판단 유보. 시험일 X X O / 2026-11-21 X X O.",
+    "ㄷ은 명의신탁의 유효성을 전제로 한다. 시효완성 후 통상의 매수인에게 등기가 이전된 사례나, 명의신탁 해지로 신탁자에게 등기가 돌아간 사례가 아니다.",
+    "2026-11-21 국가법령정보센터 판례 상세 원문을 대조했다. 사건번호와 쟁점으로 확인한 범위이며 모든 후속 판결을 망라한 것은 아니다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "4598168039ec96ac46a3a6e3abceb4856d157ed2dc1e5f10a0aaa6028f4ecb6f"
+}

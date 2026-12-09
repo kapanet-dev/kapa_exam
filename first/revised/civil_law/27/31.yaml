@@ -1,0 +1,360 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "9aff797f063c65be7de8801931f178dbb57c3907cfe6a1f1625ee3cb6eaddcaf",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제201조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J201:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①선의의 점유자는 점유물의 과실을 취득한다.",
+      "quote_sha256": "7f4b2611f8cf6c6815867f760191be40c85823ba81ffafb6dcf3e2a782666838",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제201조제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J201:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②악의의 점유자는 수취한 과실을 반환하여야 하며 소비하였거나 과실로 인하여 훼손 또는 수취하지 못한 경우에는 그 과실의 대가를 보상하여야 한다.",
+      "quote_sha256": "9526fd12320da5bd6415e095c21061ae39bedee1ed3066192fa7f4f70b5e94fe",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제202조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J202:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "점유물이 점유자의 책임있는 사유로 인하여 멸실 또는 훼손한 때에는 악의의 점유자는 그 손해의 전부를 배상하여야 하며 선의의 점유자는 이익이 현존하는 한도에서 배상하여야 한다. 소유의 의사가 없는 점유자는 선의인 경우에도 손해의 전부를 배상하여야 한다.",
+      "quote_sha256": "7c6fb7ca3339197e433f3bdb5ed06e610ee56b57bc5396901b16998d6abb9f70",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제197조제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J197:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②선의의 점유자라도 본권에 관한 소에 패소한 때에는 그 소가 제기된 때로부터 악의의 점유자로 본다.",
+      "quote_sha256": "7214bac9553373e0040093660e3616dcc478e4010e0339b9ef65d779edfdb387",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제203조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J203:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①점유자가 점유물을 반환할 때에는 회복자에 대하여 점유물을 보존하기 위하여 지출한 금액 기타 필요비의 상환을 청구할 수 있다. 그러나 점유자가 과실을 취득한 경우에는 통상의 필요비는 청구하지 못한다.",
+      "quote_sha256": "c47e41ef182e2305a1517875e9728547dc35707458e61f99c76e433aaf46d13f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제201조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J201:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①선의의 점유자는 점유물의 과실을 취득한다.",
+      "quote_sha256": "7f4b2611f8cf6c6815867f760191be40c85823ba81ffafb6dcf3e2a782666838",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제201조제2항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J201:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②악의의 점유자는 수취한 과실을 반환하여야 하며 소비하였거나 과실로 인하여 훼손 또는 수취하지 못한 경우에는 그 과실의 대가를 보상하여야 한다.",
+      "quote_sha256": "9526fd12320da5bd6415e095c21061ae39bedee1ed3066192fa7f4f70b5e94fe",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제202조",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J202:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "점유물이 점유자의 책임있는 사유로 인하여 멸실 또는 훼손한 때에는 악의의 점유자는 그 손해의 전부를 배상하여야 하며 선의의 점유자는 이익이 현존하는 한도에서 배상하여야 한다. 소유의 의사가 없는 점유자는 선의인 경우에도 손해의 전부를 배상하여야 한다.",
+      "quote_sha256": "7c6fb7ca3339197e433f3bdb5ed06e610ee56b57bc5396901b16998d6abb9f70",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제197조제2항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J197:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②선의의 점유자라도 본권에 관한 소에 패소한 때에는 그 소가 제기된 때로부터 악의의 점유자로 본다.",
+      "quote_sha256": "7214bac9553373e0040093660e3616dcc478e4010e0339b9ef65d779edfdb387",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제203조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J203:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①점유자가 점유물을 반환할 때에는 회복자에 대하여 점유물을 보존하기 위하여 지출한 금액 기타 필요비의 상환을 청구할 수 있다. 그러나 점유자가 과실을 취득한 경우에는 통상의 필요비는 청구하지 못한다.",
+      "quote_sha256": "c47e41ef182e2305a1517875e9728547dc35707458e61f99c76e433aaf46d13f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1996-01-26",
+      "case_number": "95다44290",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=113134",
+      "retrieved_at": "2026-11-21",
+      "quote": "민법 제201조 제1항에 의하면 선의의 점유자는 점유물의 과실을 취득한다고 규정하고 있는바, 건물을 사용함으로써 얻는 이득은 그 건물의 과실에 준하는 것이므로, 선의의 점유자는 비록 법률상 원인 없이 타인의 건물을 점유·사용하고 이로 말미암아 그에게 손해를 입혔다고 하더라도 그 점유·사용으로 인한 이득을 반환할 의무는 없다.",
+      "quote_sha256": "9b420473e4d8f9f4527d8b418dc831f0f1444d8cd6f83e2e3a1fa563463690f7",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 당시: 2015-12-11 공고일 현재 시행법. 현행 판단: 2026-11-21.",
+    "선의점유자의 사용이익 취득과 패소한 선의점유자의 제소 시 소급 악의 의제를 구별한다. 제197조제2항과 제201조제2항을 함께 적용한다.",
+    "보기별 대조 (1·2·3·4·5 순, O 참 / X 거짓 / ? 직접 근거 미완): 공고일 O O O X O; 현행 O O O X O.",
+    "후속 확인(2026-11-21): 국가법령정보센터 precSc.do의 인용 사건번호별 목록을 확인했다. 목록 조회는 후속 판결 전체의 부존재를 증명하지 않는다."
+  ],
+  "content_sha256": "e7e6c6faf542e14dfa381a38141da9ebe08d5307f0302b24aea999a53ed747e8"
+}

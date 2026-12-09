@@ -1,0 +1,112 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "35",
+  "rows": [
+    {
+      "id": "appraisal_practice/35/01",
+      "classification": "disagree",
+      "proposed": {
+        "id": "appraisal_practice/35/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-land-standard",
+        "secondary": [
+          "appraisal-practice-comp-land",
+          "appraisal-practice-comp-objects"
+        ],
+        "confidence": "low",
+        "reason": "공시기준일 선정과 시점수정에 적용할 지가변동률의 선택·근거가 각각 10점으로 표준지 기준 평가방법에 20점이다. 토지 및 건물의 보상액은 각각 별도 10점이다."
+      },
+      "blind": {
+        "id": "appraisal_practice/35/01",
+        "printed": 1,
+        "primary": "appraisal-practice-comp-land",
+        "secondary": [
+          "appraisal-practice-comp-objects"
+        ],
+        "confidence": "high",
+        "reason": "재생사업 개발이익을 배제하는 공시지가 연도·지가변동률 판단과 토지 보상액이 30점이고 공장 지장물은 별도 10점이다."
+      }
+    },
+    {
+      "id": "appraisal_practice/35/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/35/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-income",
+        "secondary": [
+          "appraisal-practice-cost",
+          "appraisal-practice-reconcile"
+        ],
+        "confidence": "low",
+        "reason": "조정 적정성 10점, 환원율 오류 진단 10점, 적정 환원율과 건물 유효잔존내용연수 역산 합계 10점이다. 혼합 배점은 나누지 않고 물음 2·3 공통의 환원율 판단을 대표로 한다."
+      },
+      "blind": {
+        "id": "appraisal_practice/35/02",
+        "printed": 2,
+        "primary": "appraisal-practice-income",
+        "secondary": [
+          "appraisal-practice-reconcile",
+          "appraisal-practice-cost"
+        ],
+        "confidence": "medium",
+        "reason": "조정과 환원율 진단이 각 10점이며 혼합 10점은 분할하지 않고 물음 2·3의 공통인 환원율 판단을 대표로 둔다."
+      }
+    },
+    {
+      "id": "appraisal_practice/35/03",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/35/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-renewal",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "청산금의 정산·미정산 두 전제에서 과부족면적·사정면적·현재가를 비교한다(각 10점)."
+      },
+      "blind": {
+        "id": "appraisal_practice/35/03",
+        "printed": 3,
+        "primary": "appraisal-practice-renewal",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "과도·부족면적을 구분하고 청산금 정산 여부에 따른 환지의 사정면적과 가격을 산정한다."
+      }
+    },
+    {
+      "id": "appraisal_practice/35/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/35/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-enterprise",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "영업권을 인정할 초과수익의 요건과 정상수익률 산정 방법이 각 5점이다."
+      },
+      "blind": {
+        "id": "appraisal_practice/35/04",
+        "printed": 4,
+        "primary": "appraisal-practice-enterprise",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "영업권을 성립시키는 초과수익 요건과 기준이 되는 정상수익의 추정방법을 설명한다."
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "civil_law/30/04",
+      "decision": "blind",
+      "primary": "civil-law-protected",
+      "secondary_accepted": [],
+      "reason": "③의 부담부 증여는 권리만 얻는 행위가 아니어서 미성년자가 단독으로 수락할 수 없다."
+    },
+    {
+      "id": "civil_law/30/11",
+      "decision": "blind",
+      "primary": "civil-law-social",
+      "secondary_accepted": [
+        "civil-law-declaration"
+      ],
+      "reason": "②의 집행면탈 목적이 제103조 위반인지를 가리고 나머지 보기는 허위표시의 제3자 보호와 은닉행위를 판단한다."
+    },
+    {
+      "id": "civil_law/30/22",
+      "decision": "proposed",
+      "primary": "civil-law-vindication",
+      "secondary_accepted": [],
+      "reason": "ㄴ은 간접점유자도 점유보호를 받는지를 물을 뿐 점유를 유지한 방해제거·예방을 특정하지 않는다."
+    },
+    {
+      "id": "civil_law/30/23",
+      "decision": "proposed",
+      "primary": "civil-law-registration",
+      "secondary_accepted": [],
+      "reason": "시효의 성립 요건은 묻지 않고 ⑤의 시효취득에 등기가 필요한지를 나머지 무등기 변동과 비교한다."
+    },
+    {
+      "id": "civil_law/30/27",
+      "decision": "blind",
+      "primary": "civil-law-coownership",
+      "secondary_accepted": [
+        "civil-law-extinction"
+      ],
+      "reason": "③은 합유지분 포기가 등기 없이 효력이 생기는지, ④·⑤는 혼동에 의한 물권소멸을 별도로 묻는다."
+    },
+    {
+      "id": "civil_law/30/29",
+      "decision": "blind",
+      "primary": "civil-law-possessory-return",
+      "secondary_accepted": [
+        "civil-law-possession",
+        "civil-law-possessory-interference"
+      ],
+      "reason": "③의 침탈 후 반환기간 외에 ④는 비침탈 방해제거, ①은 점유한 권리의 적법 추정을 묻는다."
+    },
+    {
+      "id": "civil_law/30/33",
+      "decision": "blind",
+      "primary": "civil-law-social",
+      "secondary_accepted": [
+        "civil-law-title-trust"
+      ],
+      "reason": "⑤의 배임 적극가담에 따른 반사회성과 ①~④의 명의신탁 효력·배우자 특례·말소청구를 구별한다."
+    },
+    {
+      "id": "civil_law/30/40",
+      "decision": "blind",
+      "primary": "civil-law-joint-mortgage",
+      "secondary_accepted": [],
+      "reason": "②는 장래의 조건부채권을 근저당으로 담보할 수 있는지 묻고 나머지 보기도 근저당의 확정·최고액에 관한 것이다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

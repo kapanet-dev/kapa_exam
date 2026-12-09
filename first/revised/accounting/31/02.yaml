@@ -1,0 +1,380 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "62e36ed08bafa5d2e04dbc2f7b2235944cbb3834f3f9adc81f8447f4cffbf59d",
+  "context_sha256": "42dc1d21a6fcd66c7ce7c401ecabaca7ec82ca83cc3cddfafea77bc6adfcdf03",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "103",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "이 방법에서는 적어도 매출원가를 다른 비용과\n분리하여 공시한다.",
+      "quote_sha256": "fec3d75de89f94ae819628f2da5a335c08292f0c6987e2236521410685982e5f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "103",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "분석의 두 번째 형태는 기능별 분류법 또는 ‘매출원가’법",
+      "quote_sha256": "a654a2ff0d2daf7c0f1b02d2c3853969bf608be1418c3648dde7003992b8babf",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "90",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "포괄손익계산서나 주석에 공시한다.",
+      "quote_sha256": "354eceaade8ce4fa7c38cc74c793d1dc2ce31bc07cbdea3b714b0411f86959a5",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "56",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "유동자산(부채)으로 분류하지 아니한다.",
+      "quote_sha256": "936eda86e2d03e7a5f17136b6501cdb009ad6fbc0e108c84de00b1e149456a52",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "29",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "중요하지 않은 항목은 성격이나 기능이 유사한 항목과 통\n합하여 표시할 수 있다.",
+      "quote_sha256": "9b794a975dac3dfb4381c86716f4b2e8091f21e113e4404491a8eadce93dd6bb",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "25",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "경영진은 재무제표를 작성할 때 계속기업으로서의 존속가능성\n을 평가해야 한다.",
+      "quote_sha256": "1b910ebd09157bf5b077033294fcf2d31a27b0413e2dbf3b0f67abb15e50b527",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "103",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "이 방법에서는 적어도 매출원가를 다른 비용과\n분리하여 공시한다.",
+      "quote_sha256": "fec3d75de89f94ae819628f2da5a335c08292f0c6987e2236521410685982e5f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "103",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "분석의 두 번째 형태는 기능별 분류법 또는 ‘매출원가’법",
+      "quote_sha256": "a654a2ff0d2daf7c0f1b02d2c3853969bf608be1418c3648dde7003992b8babf",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "90",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "포괄손익계산서나 주석에 공시한다.",
+      "quote_sha256": "354eceaade8ce4fa7c38cc74c793d1dc2ce31bc07cbdea3b714b0411f86959a5",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "56",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "유\n동자산(부채)으로 분류하지 아니한다.",
+      "quote_sha256": "9b3beadb475d7ae54842cba0e6e92b17441d47e59cd28b92bdaa9d9a13c30b10",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "29",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "중요하지 않은 항목은 성격이나 기능이 유사한 항목과 통합하\n여 표시할 수 있다.",
+      "quote_sha256": "0dd937217fd990310b717104692a891e295426f272e738673c31372f475bf7f1",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "25",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "경영진은 재무제표를 작성할 때 계속기업으로서의 존속가능성을\n평가해야 한다.",
+      "quote_sha256": "db6fef83f65f622b9e255a2864400c81bb4846a022d9acc2a649531fad4f4441",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 적용시점: 2020-06-13 (시험일). 00.tex 대조: 역년, 상장기업 K-IFRS 계속 적용, 주어진 원가·수치 중요, 미제시 사항·법인세효과는 원칙적으로 배제.",
+    "양 시점 ①~④ 거짓, ⑤ 참. 매출원가 별도는 기능별 분류, OCI 관련 법인세는 주석도 가능, 이연법인세는 비유동, 중요하지 않은 유사항목 통합 가능, 계속기업 평가 필요. 제1118호는 조기적용 가능하나 2027 시행 예정.",
+    "당시부터 제1115호·제1109호·제1116호 시행(각각 C1, 한7.1.1, C1). 개정 개념체계 적용.",
+    "한국회계기준원 당시 시행중 통합본: https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1 (표준번호별 PDF).",
+    "판본 대조 — 제1001호 25·29·56·90·103의 발췌는 2009년 말, 2020년 5월 KASB 통합본과 현행에 공통된다. 139T의 2020-01-01 시행은 중요성 정의인 7의 변경이며, 이 대장의 문언에는 해당하지 않는다. 제1118호 C1은 2027-01-01 이후 개시연도부터 적용한다."
+  ],
+  "pending_amendments": [
+    {
+      "type": "standard",
+      "standard_number": "1118",
+      "paragraph": "C1",
+      "amendment_year": 2025,
+      "effective_on": "2027-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49992586&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이 기준서는 2027년 1월 1일 이후 최초로 시작하는 회계연도부터",
+      "quote_sha256": "d20fbaa862e00c85f29f9959a10d289b7960131f630705b46f45a80248383ee2",
+      "supports": [],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "promulgated_on": "2025-12-19"
+    }
+  ],
+  "content_sha256": "a59c58ee1b322b0dccff502d9188c444a7e0b4f49aba16d9839f3f1aee0e7c4b"
+}

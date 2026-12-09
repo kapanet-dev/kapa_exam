@@ -1,0 +1,303 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "716e244d69bfc5a4d98f003b8af888efae518f60b1666066a230927cc11afb81",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 3,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제249조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J249:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "평온, 공연하게 동산을 양수한 자가 선의이며 과실없이 그 동산을 점유한 경우에는 양도인이 정당한 소유자가 아닌 때에도 즉시 그 동산의 소유권을 취득한다.",
+      "quote_sha256": "c224637fe176af1916bbd11cb61b71324b46097c4236867bbb77019d6ad83e0a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제249조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J249:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "평온, 공연하게 동산을 양수한 자가 선의이며 과실없이 그 동산을 점유한 경우에는 양도인이 정당한 소유자가 아닌 때에도 즉시 그 동산의 소유권을 취득한다.",
+      "quote_sha256": "c224637fe176af1916bbd11cb61b71324b46097c4236867bbb77019d6ad83e0a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-02-18",
+      "case_number": "2004다37430",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83703",
+      "retrieved_at": "2026-11-21",
+      "quote": "점유개정의 방법으로 동산에 대한 이중의 양도담보설정계약이 체결된 경우, 뒤에 설정계약을 체결한 후순위 채권자가 양도담보권을 취득할 수 있는지 여부(소극)",
+      "quote_sha256": "e964a7bb22c4f4f8c4ef043eeb97fc1f4c740651fa8ae1c983fb543ca282c427",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1991-03-22",
+      "case_number": "91다70",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=166937",
+      "retrieved_at": "2026-11-21",
+      "quote": "민법 제249조가 규정하는 선의 무과실의 기준시점은 물권행위가 완성되는 때인 것이므로 물권적 합의가 동산의 인도보다 먼저 행하여 지면 인도된 때를, 인도가 물권적 합의보다 먼저 행하여지면 물권적 합의가 이루어진 때를 기준으로 해야 한다.",
+      "quote_sha256": "a0e0610a8437d48fde6aec84ef2f3939c8932590b21a181eed6d1f31fecaf77d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1998-03-27",
+      "case_number": "97다32680",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196390",
+      "retrieved_at": "2026-11-21",
+      "quote": "채무자 이외의 자의 소유에 속하는 동산을 경매한 경우에도 경매절차에서 그 동산을 경락받아 경락대금을 납부하고 이를 인도받은 경락인은 특별한 사정이 없는 한 소유권을 선의취득 한다고 할 것이지만, 그 동산의 매득금은 채무자의 것이 아니어서 채권자가 이를 배당 받았다고 하더라도 채권은 소멸하지 않고 계속 존속한다고 할 것이므로, 배당을 받은 채권자는 이로 인하여 법률상 원인 없는 이득을 얻고 소유자는 경매에 의하여 소유권을 상실하는 손해를 입게 되었다고 할 것이니, 그 동산의 소유자는 배당을 받은 채권자에 대하여 부당이득으로서 배당받은 금원의 반환을 청구할 수 있다고 할 것인바, 이와 같은 이치는 제3자 소유의 기계·기구가 그의 동의 없이 공장저당법 제4조, 제5조의 규정에 의한 저당권의 목적이 되어 같은 법 제7조의 목록에 기재되는 바람에 공장에 속하는 토지 또는 건물과 함께 일괄경매되어 경락되고 채권자가 그 기계·기구의 경락대금을 배당받은 경우에도 경락인이 그 기계·기구의 소유권을 선의취득 하였다면 마찬가지라고 보아야 한다.",
+      "quote_sha256": "ce6d32425bdeedc53c864aaff3c392d05194c77607e06e9047dcd203193b5348",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제193조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J193:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "점유권은 상속인에 이전한다.",
+      "quote_sha256": "e98363ae39db452b895743a4ba93bdd1198c6d882cbdcbdbb2117ae921aab5fc",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제1005조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J1005:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "상속인은 상속개시된 때로부터 피상속인의 재산에 관한 포괄적 권리의무를 승계한다.",
+      "quote_sha256": "68678f45667972cf58b42798c47f25f5e68fe9b8ace2d2d4bb1c405d3cc326f8",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제193조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J193:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "점유권은 상속인에 이전한다.",
+      "quote_sha256": "e98363ae39db452b895743a4ba93bdd1198c6d882cbdcbdbb2117ae921aab5fc",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제1005조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J1005:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "상속인은 상속개시된 때로부터 피상속인의 재산에 관한 포괄적 권리의무를 승계한다.",
+      "quote_sha256": "68678f45667972cf58b42798c47f25f5e68fe9b8ace2d2d4bb1c405d3cc326f8",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "content_sha256": "a008cd40161163ddc1a1f999ffb986b6470889a9da2c4983b7c90ee22e0967e8",
+  "open_points": [
+    "원문 판단(①–⑤) | 2010-04-30(공고일): 참 · 참 · 거짓 · 참 · 참 | 2026-11-21: 참 · 참 · 거짓 · 참 · 참.",
+    "확인 경로(2026-11-21): 국가법령정보센터 판례 원문·쟁점 검색. 대조 사건: 2004다37430, 91다70, 97다32680.",
+    "보충 대조(2026-11-21, 국가법령정보센터): ② 제193조·제1005조상 상속인에게 이전되는 것은 피상속인의 점유와 기존 재산상 지위다. 상속 자체는 제249조의 양도인으로부터 동산을 양수하는 행위가 아니다."
+  ]
+}

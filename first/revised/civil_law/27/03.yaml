@@ -1,0 +1,493 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "77f687e3df2c31b83c69a81e34a7e6b2effbccfb2cfe13bddca731b801269b9b",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제58조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J58:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①이사는 법인의 사무를 집행한다.",
+      "quote_sha256": "6f0c2830af87e310bbbae4a6c28968800a82b539372e8bbf979c93a7743a4135",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제59조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J59:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①이사는 법인의 사무에 관하여 각자 법인을 대표한다. 그러나 정관에 규정한 취지에 위반할 수 없고 특히 사단법인은 총회의 의결에 의하여야 한다.",
+      "quote_sha256": "2abec38ded1564ebbd8e3ac177e85432a860f927d758f7c2d2ad3bd762943a03",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제68조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J68:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "사단법인의 사무는 정관으로 이사 또는 기타 임원에게 위임한 사항외에는 총회의 결의에 의하여야 한다.",
+      "quote_sha256": "409997420aee11db4f274a54d45a497342d5a1cfc17f37c19274cf9de16de797",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제73조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J73:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①각 사원의 결의권은 평등으로 한다.",
+      "quote_sha256": "ecec25273aaefa6435e318dff85a07b461785087715a200025babc4efc14586f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제73조제3항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J73:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③전2항의 규정은 정관에 다른 규정이 있는 때에는 적용하지 아니한다.",
+      "quote_sha256": "98b15ce7b0caba0e689f6db1072630df7c595e462d97ae52dadbf5fe151ca6f4",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제70조제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J70:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②총사원의 5분의 1 이상으로부터 회의의 목적사항을 제시하여 청구한 때에는 이사는 임시총회를 소집하여야 한다. 이 정수는 정관으로 증감할 수 있다.",
+      "quote_sha256": "9c5f63c937a8c8696d1cf58ad503d174d63f34ab26461a94636a02c1655c830c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제72조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J72:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "총회는 전조의 규정에 의하여 통지한 사항에 관하여서만 결의할 수 있다. 그러나 정관에 다른 규정이 있는 때에는 그 규정에 의한다.",
+      "quote_sha256": "f765e4923dbae831346ddff157cdfbe40cc9cc8536cbc2c439352d4e8587a345",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제42조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J42:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①사단법인의 정관은 총사원 3분의 2 이상의 동의가 있는 때에 한하여 이를 변경할 수 있다. 그러나 정수에 관하여 정관에 다른 규정이 있는 때에는 그 규정에 의한다.",
+      "quote_sha256": "a8a62e0476888b56d083950faae090d61e914dfda2bcd7d92eb072a564a16ad1",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제58조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J58:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①이사는 법인의 사무를 집행한다.",
+      "quote_sha256": "6f0c2830af87e310bbbae4a6c28968800a82b539372e8bbf979c93a7743a4135",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제59조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J59:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①이사는 법인의 사무에 관하여 각자 법인을 대표한다. 그러나 정관에 규정한 취지에 위반할 수 없고 특히 사단법인은 총회의 의결에 의하여야 한다.",
+      "quote_sha256": "2abec38ded1564ebbd8e3ac177e85432a860f927d758f7c2d2ad3bd762943a03",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제68조",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J68:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "사단법인의 사무는 정관으로 이사 또는 기타 임원에게 위임한 사항외에는 총회의 결의에 의하여야 한다.",
+      "quote_sha256": "409997420aee11db4f274a54d45a497342d5a1cfc17f37c19274cf9de16de797",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제73조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J73:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①각 사원의 결의권은 평등으로 한다.",
+      "quote_sha256": "ecec25273aaefa6435e318dff85a07b461785087715a200025babc4efc14586f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제73조제3항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J73:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③전2항의 규정은 정관에 다른 규정이 있는 때에는 적용하지 아니한다.",
+      "quote_sha256": "98b15ce7b0caba0e689f6db1072630df7c595e462d97ae52dadbf5fe151ca6f4",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제70조제2항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J70:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②총사원의 5분의 1 이상으로부터 회의의 목적사항을 제시하여 청구한 때에는 이사는 임시총회를 소집하여야 한다. 이 정수는 정관으로 증감할 수 있다.",
+      "quote_sha256": "9c5f63c937a8c8696d1cf58ad503d174d63f34ab26461a94636a02c1655c830c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제72조",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J72:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "총회는 전조의 규정에 의하여 통지한 사항에 관하여서만 결의할 수 있다. 그러나 정관에 다른 규정이 있는 때에는 그 규정에 의한다.",
+      "quote_sha256": "f765e4923dbae831346ddff157cdfbe40cc9cc8536cbc2c439352d4e8587a345",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제42조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J42:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①사단법인의 정관은 총사원 3분의 2 이상의 동의가 있는 때에 한하여 이를 변경할 수 있다. 그러나 정수에 관하여 정관에 다른 규정이 있는 때에는 그 규정에 의한다.",
+      "quote_sha256": "a8a62e0476888b56d083950faae090d61e914dfda2bcd7d92eb072a564a16ad1",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 당시: 2015-12-11 공고일 현재 시행법. 현행 판단: 2026-11-21.",
+    "사무의 결정(총회)과 집행·대표(이사)를 구분한다. 제73조제3항은 정관에 의한 결의권의 예외를 허용한다.",
+    "보기별 대조 (1·2·3·4·5 순, O 참 / X 거짓 / ? 직접 근거 미완): 공고일 O X O O O; 현행 O X O O O."
+  ],
+  "content_sha256": "3b30e6541ad36635acb38f2dfc6fbb51355ba65a179725220aa4abdb948d3559"
+}

@@ -1,0 +1,190 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "b1bcda3d1b613a7878884dd326c5029b434230d48bee05b6c818fd88215f841c",
+  "context_sha256": "a766fd5402a9b22322897e711551064d1f1092286816318257a1ccadb682170d",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "56",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이연법인세자산(부\n채)은 유동자산(부채)으로 분류하지 아니한다.",
+      "quote_sha256": "dddc66a417ccd39df81594cd9c80c5c1c35ae4c775e32f9d2c7be9d40ad6425e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "한16.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "한국채택국제회계기준을 준수하여 작성된 재무제표는 국제회계기준을\n준수하여 작성된 재무제표임을 주석으로 공시할 수 있다.",
+      "quote_sha256": "c8cb0befa5e3f7ec535bfb8e071c1f89a2e9e8cc1c66f761f106bd9d78a05e4d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "14",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "재무제표\n이외의 보고서는 한국채택국제회계기준의 적용범위에 해당하지 않는다.",
+      "quote_sha256": "5d4a414a3dc06be82e0da22c21175ed4b59819b53914b3f6a0e93cfafec724aa",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "18",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "부적절한 회계정책은 이에 대하여 공시나 주석 또는 보충 자료\n를 통해 설명하더라도 정당화될 수 없다.",
+      "quote_sha256": "ec08e237f84b2bd4fdf3a7d7f4b73abc45dc2da46f18662d6662d809c287068b",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "10A",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "당기손익 부분을 별개의 손익계산서에 표시할\n수 있다.",
+      "quote_sha256": "b355c71ab00e236bbd3445a1a639c5f64a2c7ba74fedacc8dff824266c1eeeb5",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "pending_amendments": [
+    {
+      "type": "standard",
+      "standard_number": "1118",
+      "paragraph": "C1",
+      "amendment_year": 2025,
+      "effective_on": "2027-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49992586&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이 기준서는 2027년 1월 1일 이후 최초로 시작하는 회계연도부터\n적용하며 조기 적용을 허용한다.",
+      "quote_sha256": "5a50624f05c049ef609c1b945d5146fb200cfdec4ab96e8920f3791f8851d011",
+      "supports": [],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "promulgated_on": "2025-12-19"
+    }
+  ],
+  "open_points": [
+    "비교 기준: 시험일 2024-04-06 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 ①× ②○ ③× ④× ⑤×. 2024년 부채의 결제연기권 개정은 시험 당시에도 시행 중이며 문단 56의 이연법인세 표시를 바꾸지 않았다. 1118은 미시행.",
+    "판본 대조 — 제1001호 14·한16.1·18·56·10A는 시험 전 KASB 2023년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9570&fileSeq=1)과 현행에서 확인했다. 10A는 한글 기준서의 2012년 6월 개정(139J, 2012-07-01 이후 개시연도)이고, 제1118호 C1(2027-01-01)은 별도 시행 예정이다.",
+    "판단 규범 시행일 대조 — 제1001호 10A: 2009년 말 본문 81⑵ 및 한139.1: 별개의 손익계산서 선택 가능. 139J에 따른 10A 신설은 문단 재배치·표시 개정이며 이 선택을 신설하지 않았다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "content_sha256": "dc30eebf51b364e8465ca4ac0594d7572a9dfa994faac4d1a87e6e0ef4caaf2b"
+}

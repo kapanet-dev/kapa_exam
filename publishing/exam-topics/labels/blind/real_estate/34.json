@@ -1,0 +1,339 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "real_estate",
+  "round": "34",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "real_estate/34/01",
+      "printed": 81,
+      "primary": "real-estate-concept",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "한 필지의 일부도 획지가 될 수 있는지 등 토지 분류 용어를 구별한다."
+    },
+    {
+      "id": "real_estate/34/02",
+      "printed": 82,
+      "primary": "real-estate-concept",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "필로티 주차층을 제외한 주택 층수와 면적으로 연립주택을 분류한다."
+    },
+    {
+      "id": "real_estate/34/03",
+      "printed": 83,
+      "primary": "real-estate-due-diligence",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "특수 물건과 권리의 소유권 공시방법 중 등록과 등기를 구별한다."
+    },
+    {
+      "id": "real_estate/34/04",
+      "printed": 84,
+      "primary": "real-estate-concept",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "생활숙박시설이 법령상 준주택 범위에 들어가는지 판별한다."
+    },
+    {
+      "id": "real_estate/34/05",
+      "printed": 85,
+      "primary": "real-estate-concept",
+      "secondary": [
+        "real-estate-attributes"
+      ],
+      "confidence": "medium",
+      "reason": "토지소유권의 상하 범위와 법정 한계 여부를 가르고 영속성·개별성·인접성의 효과도 판단한다."
+    },
+    {
+      "id": "real_estate/34/06",
+      "printed": 86,
+      "primary": "real-estate-public-pricing",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "표준지 보고서에 축사 이용상황과 차량통행 가능한 도로접면을 기재하는 방법을 묻는다."
+    },
+    {
+      "id": "real_estate/34/07",
+      "printed": 87,
+      "primary": "real-estate-supply",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "공급의 가격탄력도와 교차가격탄력성에 따른 보완재 여부를 각각 구한다."
+    },
+    {
+      "id": "real_estate/34/08",
+      "printed": 88,
+      "primary": "real-estate-supply",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "공급탄력성이 작을 때 수요 증가에 따른 균형가격과 수량 변화폭을 비교한다."
+    },
+    {
+      "id": "real_estate/34/09",
+      "printed": 89,
+      "primary": "real-estate-economic-measures",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "신규주택 공급량을 기간당 유량으로 주택재고 등의 저량과 구별한다."
+    },
+    {
+      "id": "real_estate/34/10",
+      "printed": 90,
+      "primary": "real-estate-market",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "완전경쟁·강성 효율과 할당 효율의 관계 및 정보 반영 범위를 판별한다."
+    },
+    {
+      "id": "real_estate/34/11",
+      "printed": 91,
+      "primary": "real-estate-supply",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "소득에서 차지하는 지출비중이 수요의 가격탄력성에 미치는 영향을 판단한다."
+    },
+    {
+      "id": "real_estate/34/12",
+      "printed": 92,
+      "primary": "real-estate-marketing",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "레일리 소매인력법칙을 이용해 B도시에 유인되는 구매인구의 증가를 구한다."
+    },
+    {
+      "id": "real_estate/34/13",
+      "printed": 93,
+      "primary": "real-estate-intervention",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "정보의 대칭성은 비대칭성과 달리 시장실패 원인이 아님을 구별한다."
+    },
+    {
+      "id": "real_estate/34/14",
+      "printed": 94,
+      "primary": "real-estate-intervention",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "정의 소비 외부효과가 사회적 편익을 사적 편익보다 크게 함을 판별한다."
+    },
+    {
+      "id": "real_estate/34/15",
+      "printed": 95,
+      "primary": "real-estate-income",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "유효총소득에서 운영경비만 공제하고 대출상환·감가상각 등은 제외하여 NOI를 산출한다."
+    },
+    {
+      "id": "real_estate/34/16",
+      "printed": 96,
+      "primary": "real-estate-portfolio",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "시장·입지·관리운영의 변동이 부동산투자의 사업위험을 구성하는지 판별한다."
+    },
+    {
+      "id": "real_estate/34/17",
+      "printed": 97,
+      "primary": "real-estate-attributes",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "부동산의 사회·경제·행정적 위치가 가변적이므로 시장변화를 살펴야 함을 판별한다."
+    },
+    {
+      "id": "real_estate/34/18",
+      "printed": 98,
+      "primary": "real-estate-discount",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "NPV·IRR·PI의 정의와 수익성지수의 투자 판단 기준을 구별한다."
+    },
+    {
+      "id": "real_estate/34/19",
+      "printed": 99,
+      "primary": "real-estate-discount",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "수익이 일정할 때 할인율의 변화가 현재가치에 미치는 방향을 가른다."
+    },
+    {
+      "id": "real_estate/34/20",
+      "printed": 100,
+      "primary": "real-estate-mortgage-repayment",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "기존 저리 저당대출과 신규 대출의 월 상환액 차를 현가로 환산하여 승계권 가치를 구한다."
+    },
+    {
+      "id": "real_estate/34/21",
+      "printed": 101,
+      "primary": "real-estate-mortgage-repayment",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "점증상환 초기에 지급액이 이자에 미달할 때 부의 상환이 발생함을 판별한다."
+    },
+    {
+      "id": "real_estate/34/22",
+      "printed": 102,
+      "primary": "real-estate-project",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "프로젝트 금융에서 사업주의 도덕적 해이를 줄이는 제한적 소구를 식별한다."
+    },
+    {
+      "id": "real_estate/34/24",
+      "printed": 104,
+      "primary": "real-estate-marketing",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "마케팅에서 시장을 상위시장으로 묶는 것이 아니라 하위 표적집단으로 세분함을 판별한다."
+    },
+    {
+      "id": "real_estate/34/25",
+      "printed": 105,
+      "primary": "real-estate-development-process",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "토지소유자가 공사대금을 완공 건물의 일부로 지급하는 대물교환개발을 식별한다."
+    },
+    {
+      "id": "real_estate/34/26",
+      "printed": 106,
+      "primary": "real-estate-development-risk",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "개발비 증가·인허가 불확실성·시장침체를 각각 비용·법률·시장위험으로 분류한다."
+    },
+    {
+      "id": "real_estate/34/27",
+      "printed": 107,
+      "primary": "real-estate-development-process",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "노후 밀집지의 정비와 기반시설 확충을 목적으로 하는 주거환경개선사업을 식별한다."
+    },
+    {
+      "id": "real_estate/34/28",
+      "printed": 108,
+      "primary": "real-estate-project",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "담보신탁과 저당권의 비용·채무불이행 시 처분절차를 비교한다."
+    },
+    {
+      "id": "real_estate/34/29",
+      "printed": 109,
+      "primary": "real-estate-brokerage",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "중개대상 건축물의 인터넷 광고에 소유자 표시가 필수인지 판별한다."
+    },
+    {
+      "id": "real_estate/34/30",
+      "printed": 110,
+      "primary": "real-estate-brokerage",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "중개로 성립한 거래계약서에 표시·권리이전·지급·인도 등 필수 기재사항을 판별한다."
+    },
+    {
+      "id": "real_estate/34/31",
+      "printed": 111,
+      "primary": "real-estate-tax-type",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "개별 부동산 관련 세목의 과세단계·징수방식·세율 구조를 판별한다."
+    },
+    {
+      "id": "real_estate/34/32",
+      "printed": 112,
+      "primary": "real-estate-due-diligence",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "폐지된 예고등기와 존속하는 환매특약등기 등 등기제도를 구별한다."
+    },
+    {
+      "id": "real_estate/34/33",
+      "printed": 113,
+      "primary": "real-estate-due-diligence",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "소유권에 관한 갑구와 근저당권을 기재하는 을구를 구별한다."
+    },
+    {
+      "id": "real_estate/34/34",
+      "printed": 114,
+      "primary": "real-estate-concept",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "토지와 함께 취득하는 부합물인지 별도의 권원이나 독립 건물에 속하는지 판단한다."
+    },
+    {
+      "id": "real_estate/34/35",
+      "printed": 115,
+      "primary": "real-estate-rent-valuation",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "임대사례비교법에서 시점수정에 적용할 임대료 변동률의 기준을 판별한다."
+    },
+    {
+      "id": "real_estate/34/36",
+      "printed": 116,
+      "primary": "real-estate-comparison",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "인근지역 거래사례에 별도의 지역요인 비교가 필요한지 판별한다."
+    },
+    {
+      "id": "real_estate/34/37",
+      "printed": 117,
+      "primary": "real-estate-cost",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "재조달원가의 뜻과 가격 상한의 의미를 구별한다."
+    },
+    {
+      "id": "real_estate/34/38",
+      "printed": 118,
+      "primary": "real-estate-returns",
+      "secondary": [
+        "real-estate-income"
+      ],
+      "confidence": "medium",
+      "reason": "순영업소득에서 원리금을 차감한 세전 지분현금흐름을 검산하고 종합환원율도 별도로 구한다."
+    },
+    {
+      "id": "real_estate/34/39",
+      "printed": 119,
+      "primary": "real-estate-land-standard",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "공시지가에 시점과 개별요인 및 그 밖의 요인을 보정해 단가를 산출한다."
+    },
+    {
+      "id": "real_estate/34/40",
+      "printed": 120,
+      "primary": "real-estate-asset-method",
+      "secondary": [
+        "real-estate-valuation-premises"
+      ],
+      "confidence": "medium",
+      "reason": "과수원에 적용할 물건별 평가방법을 판별하고 현황·개별·구분·부분 평가 기준을 구별한다."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "real_estate/34/23",
+      "tested_point": "부동산금융 일반의 기능과 필요성을 만드는 부동산 거래·생산 특성",
+      "nearest": [
+        "real-estate-housing-finance",
+        "real-estate-attributes"
+      ],
+      "why": "주택금융에 한정하지 않은 자금조달의 일반적 기능이 핵심이며 물건의 특성 자체를 열거하는 문항도 아니다."
+    }
+  ]
+}

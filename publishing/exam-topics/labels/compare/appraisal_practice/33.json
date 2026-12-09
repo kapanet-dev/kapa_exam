@@ -1,0 +1,118 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "33",
+  "rows": [
+    {
+      "id": "appraisal_practice/33/01",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/33/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-comp-objects",
+        "secondary": [
+          "appraisal-practice-comp-business",
+          "appraisal-practice-comp-land",
+          "appraisal-practice-comp-livelihood"
+        ],
+        "confidence": "low",
+        "reason": "건축물 10점과 관상수 6점은 지장물 보상 16점이다. 토지 10점, 이주·주거이전·이사 8점, 양봉·산란계 축산손실 6점은 각각 독립 요구다."
+      },
+      "blind": {
+        "id": "appraisal_practice/33/01",
+        "printed": 1,
+        "primary": "appraisal-practice-comp-objects",
+        "secondary": [
+          "appraisal-practice-comp-land",
+          "appraisal-practice-comp-livelihood",
+          "appraisal-practice-comp-business"
+        ],
+        "confidence": "high",
+        "reason": "건축물·관상수 지장물 보상이 16점으로 토지 10점, 이주·생활 8점, 축산손실 6점보다 크다."
+      }
+    },
+    {
+      "id": "appraisal_practice/33/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/33/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-comparison",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "각 10점의 세 물음 모두 사례가격 정상화가 목적이다. 공정률·저당지불액·명도비와 낙찰률은 각 사례의 보정 과정이다."
+      },
+      "blind": {
+        "id": "appraisal_practice/33/02",
+        "printed": 2,
+        "primary": "appraisal-practice-comparison",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "공사중단 건물분 공제, 우대저당 조건 및 경매 명도·낙찰률 보정으로 사례의 토지가격을 정상화한다."
+      }
+    },
+    {
+      "id": "appraisal_practice/33/03",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/33/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "overlay_proposer": "model:gpt-6.2-astra",
+        "decision_id": "appraisal-practice-multiple-appraisals--add",
+        "original_sha256": "253f044907bb64ec50c385f928858286c6bc6a4bdbe3476e8cfb76901a58043b",
+        "primary": "appraisal-practice-leasehold-rights",
+        "secondary": [
+          "appraisal-practice-multiple-appraisals",
+          "appraisal-practice-reconcile"
+        ],
+        "confidence": "low",
+        "reason": "장기임차권 가액에 관한 물음 1·2가 각 6점으로 대표, 물음 3의 시산가액 조정과 물음 4의 복수평가 장단점은 각각 4점의 보조다."
+      },
+      "blind": {
+        "id": "appraisal_practice/33/03",
+        "printed": 3,
+        "primary": "appraisal-practice-leasehold-rights",
+        "secondary": [
+          "appraisal-practice-reconcile",
+          "appraisal-practice-multiple-appraisals"
+        ],
+        "confidence": "high",
+        "reason": "매입가·권리거래 사례를 이용한 장기임차권 평가에 12점이며 시산가액 조정과 복수감정평가 장단점은 독립 각 4점이다."
+      }
+    },
+    {
+      "id": "appraisal_practice/33/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/33/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-rent-and-premium",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "명도소송의 절차가 아니라 시설·영업·바닥 권리금을 구분해 사업체 권리금을 제시한다."
+      },
+      "blind": {
+        "id": "appraisal_practice/33/04",
+        "printed": 4,
+        "primary": "appraisal-practice-rent-and-premium",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "커피숍의 시설·영업·바닥권리금을 구별하여 임차인의 회수기회 보호 대상 권리금을 산정한다."
+      }
+    }
+  ]
+}

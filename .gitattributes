@@ -4,3 +4,7 @@ LICENSE -text
 *.png binary
 *.jpg binary
 *.pdf binary
+# publishing/ keeps producer inputs moved from _orchestrator byte-for-byte (several hash-pinned
+# label/taxonomy JSON files are CRLF, a pinned report ends with a blank line), so no end-of-line
+# conversion, CR is not whitespace and blank lines at EOF are allowed.
+publishing/** -text whitespace=-blank-at-eof,cr-at-eol

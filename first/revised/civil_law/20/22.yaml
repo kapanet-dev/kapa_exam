@@ -1,0 +1,200 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "as_of": "2026-11-20",
+  "revision": 1,
+  "issue_history": [],
+  "original_sha256": "a7ee77895dcac2c229516381514d8f99b6c45fff7f8cc4b7c360ed7dba5a1be4",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "7509f0bd13c5f31d3c32661967ef3869ecc4994badd9bb6fd3dd7bd922d64636",
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "changes": [],
+  "basis": [
+    {
+      "law_name": "집합건물의 소유 및 관리에 관한 법률",
+      "mst": "249285",
+      "promulgation_number": "법률 제19282호",
+      "promulgated_on": "2023-03-28",
+      "effective_on": "2023-09-29",
+      "type": "statute",
+      "article": "제37조 제2항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=249285&efYd=20230929#J37:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "② 전유부분을 여럿이 공유하는 경우에는 공유자는 관리단집회에서 의결권을 행사할 1인을 정한다.",
+      "quote_sha256": "b885eb49c1be260ee6bfad12844eb751240f27529b2beeda2b6f4300bf98839a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-06-24",
+      "case_number": "2003다55455",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193811",
+      "retrieved_at": "2026-11-20",
+      "quote": "[5] 집합건물의소유및관리에관한법률 제47조 제3항에 의하면 재건축의 결의를 할 때에는 건물의 철거 및 신건물의 건축에 소요되는 비용의 분담에 관한 사항 등을 정하여야 한다고 규정하고 있는바, 위 재건축비용의 분담에 관한 사항은 구분소유자들로 하여금 상당한 비용을 부담하면서 재건축에 참가할 것인지, 아니면 시가에 의하여 구분소유권 등을 매도하고 재건축에 참가하지 않을 것인지를 선택하는 기준이 되는 것이므로 재건축결의에서 이를 누락하여서는 아니 되는 것이기는 하나, 이를 정하는 방법은 재건축의 실행단계에서 다시 비용 분담에 관한 합의를 하지 않아도 될 정도로 그 분담액 또는 산출기준을 정하면 족하다.",
+      "quote_sha256": "cbd8cd781aa080522faeba17bd080a22e61186d908c569aeb506fa37ab12bcfc",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "집합건물의 소유 및 관리에 관한 법률",
+      "mst": "249285",
+      "promulgation_number": "법률 제19282호",
+      "promulgated_on": "2023-03-28",
+      "effective_on": "2023-09-29",
+      "type": "statute",
+      "article": "제8조",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=249285&efYd=20230929#J8:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "대지 위에 구분소유권의 목적인 건물이 속하는 1동의 건물이 있을 때에는 그 대지의 공유자는 그 건물 사용에 필요한 범위의 대지에 대하여는 분할을 청구하지 못한다.",
+      "quote_sha256": "2fde6a3ce85354b7ab49b7c3f0dff44dbc0d181f1a580d8ca3a0375b01c192af",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "집합건물의 소유 및 관리에 관한 법률",
+      "mst": "249285",
+      "promulgation_number": "법률 제19282호",
+      "promulgated_on": "2023-03-28",
+      "effective_on": "2023-09-29",
+      "type": "statute",
+      "article": "제17조",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=249285&efYd=20230929#J17:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "각 공유자는 규약에 달리 정한 바가 없으면 그 지분의 비율에 따라 공용부분의 관리비용과 그 밖의 의무를 부담하며 공용부분에서 생기는 이익을 취득한다.",
+      "quote_sha256": "c9ce680a25562504a1a1bab1c8c101c090ed6fdf75757a946d1120ec654fe02e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2008-12-11",
+      "case_number": "2006다50420",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=124914",
+      "retrieved_at": "2026-11-20",
+      "quote": "[3] 집합건물의 소유 및 관리에 관한 법률상의 특별승계인은 관리규약에 따라 집합건물의 공용부분에 대한 유지·관리에 소요되는 비용의 부담의무를 승계한다는 점에서 채무인수인으로서의 지위를 갖는데, 위 법률의 입법 취지와 채무인수의 법리에 비추어 보면 구분소유권이 순차로 양도된 경우 각 특별승계인들은 이전 구분소유권자들의 채무를 중첩적으로 인수한다고 봄이 상당하므로, 현재 구분소유권을 보유하고 있는 최종 특별승계인뿐만 아니라 그 이전의 구분소유자들도 구분소유권의 보유 여부와 상관없이 공용부분에 관한 종전 구분소유자들의 체납관리비채무를 부담한다.",
+      "quote_sha256": "af62d8fa050333f5c0d7992f8d7bd593c2a16373c17797e6afa29d423c882a37",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1998-06-26",
+      "case_number": "98다15996",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=600811",
+      "retrieved_at": "2026-11-20",
+      "quote": "위 재건축 비용의 분담에 관한 사항은 구분소유자들로 하여금 상당한 비용을 부담하면서 재건축에 참가할 것인지, 아니면 시가에 의하여 구분소유권 등을 매도하고 재건축에 참가하지 않을 것인지를 선택하는 기준이 되는 것이고, 재건축 결의의 내용 중 가장 중요하고 본질적인 부분으로서, 재건축의 실행단계에서 다시 비용 분담에 관한 합의를 하지 않아도 될 정도로 그 분담액 또는 산출기준을 정하여야 하고 이를 정하지 아니한 재건축 결의는 특별한 사정이 없는 한 무효이다.",
+      "quote_sha256": "428396eda4d72362cb0c4a5b61348e72d5ffd5b69085484cf0b3b8bc0c1e6f21",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "보기 ①–⑤ | 2009 원문(출제 의도): × ○ ○ ○ ○ | 기준일 원문: × ○ ○ ○ ○ (○ 참, × 거짓).",
+    "① 공유자들이 의결권 행사자 한 명을 정한다. ② 분담액 자체가 아니라 산출할 기준을 정해도 되지만 아무런 기준도 정하지 않은 경우와는 다르다. ⑤ 공용부분 체납관리비는 중첩적 인수이므로 재양도만으로 면책되지 않는다. 전유부분 관리비와 연체료까지 포함한다는 뜻은 아니다.",
+    "현행성 탐색(2026-11-20): 국가법령정보센터 판례 전체검색. 검색어: 특별승계인 다시 이전 체납관리비, 재건축 비용의 분담 무효, 비용분담에 관한 사항을 정하지, 재건축결의 비용분담 무효. 검색 결과의 부재 자체를 근거로 삼지 않았다."
+  ]
+}

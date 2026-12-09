@@ -1,0 +1,62 @@
+{
+  "taxonomy_version": "0.1.0-draft.7",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "previous_taxonomy_sha256": "258d39a552257a2ab549bcf7056d040e3f9774f2db09941b423ab1b726f54b66",
+  "source_revisions": {
+    "1": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+    "2": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd"
+  },
+  "edition": "original",
+  "review_state": "proposed",
+  "author": "model:gpt-6.2-astra",
+  "independent_reviewer": null,
+  "base_resolution": {
+    "file": "draft6-gap-resolution.json",
+    "sha256": "90654d2138abe6f7fdd14eaa96f01be9204a5e930cd1027b00414898bfa8939b"
+  },
+  "scope": "draft.6 해결표에 더하는 차단 1건의 증분이다. 기존 결정은 변경하지 않는다. 경계 예시 두 쌍은 배정 변경 없이 범위 설명에만 기록한다.",
+  "counts": {
+    "covered_questions": 1,
+    "unique_decisions": {
+      "widen": 1
+    },
+    "question_actions": {
+      "widen": 1
+    },
+    "semantic_operations": {
+      "rename": 1,
+      "annotate": 3
+    },
+    "boundary_annotations_without_widening": 2
+  },
+  "action_key": {
+    "widen": "동일 ID의 범위 설명 확장."
+  },
+  "decisions": [
+    {
+      "decision_id": "real-estate-asset-method--widen",
+      "action": "widen",
+      "target_leaf": "real-estate-asset-method",
+      "rationale": "37/118의 ④는 방법 이름이 아니라 광업권 평가 시 차감하는 현존시설 가액에서 과잉유휴시설을 제외하는지를 묻는다. 31/85의 권리금 구성가액, 35/100의 구분소유, 37/117의 저촉 건물 잔여부분처럼 대상별 적용 규정과 함께 찾도록 기존 ID를 넓힌다. 별도 광업권 말단이나 방식별 보조 배정은 필요하지 않다.",
+      "question_ids": [
+        "edu/1/real_estate/37/38"
+      ]
+    }
+  ],
+  "issues": {
+    "edu/1/real_estate/37/38": {
+      "kinds": [
+        "rule"
+      ],
+      "sources": [
+        "review-draft6-sol-20261209.md#L6",
+        "coverage/real_estate/37.json#/rows/32"
+      ],
+      "decision_id": "real-estate-asset-method--widen",
+      "action": "widen",
+      "target_leaf": "real-estate-asset-method",
+      "target_role": "primary",
+      "rationale": "37/118의 ④는 방법 이름이 아니라 광업권 평가 시 차감하는 현존시설 가액에서 과잉유휴시설을 제외하는지를 묻는다. 31/85의 권리금 구성가액, 35/100의 구분소유, 37/117의 저촉 건물 잔여부분처럼 대상별 적용 규정과 함께 찾도록 기존 ID를 넓힌다. 별도 광업권 말단이나 방식별 보조 배정은 필요하지 않다."
+    }
+  }
+}

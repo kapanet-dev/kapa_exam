@@ -1,0 +1,28 @@
+{
+  "version": "0.1.1",
+  "review_state": "accepted",
+  "accepted_on": "2026-12-09",
+  "file": "releases/taxonomy-0.1.1.json",
+  "sha256": "8915efe41126ac662a694c117b0e2d1eb92176674d785da2234f5f655b7c1e1f",
+  "base": {
+    "version": "0.1.0",
+    "sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b"
+  },
+  "source_candidate": "0.1.1-draft.1",
+  "change": "4 leaves added (accounting-decision-uncertainty, appraisal-law-old-aesthetic-districts, appraisal-law-trust-registration, real-estate-finance-functions); no existing leaf changed",
+  "authors": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol",
+      "decision": "APPROVE",
+      "record": "review-0.1.1-sol-20261209.md"
+    }
+  ],
+  "note": "Bytes identical to reviewed candidate; immutable. Internal version field reads 0.1.1-draft.1; this record is the authority."
+}

@@ -1,0 +1,194 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "0103e43f380f5e696e60c03b1df55c01becc1690e8d61689fe355845f1e32c3d",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-02-28",
+      "case_number": "91다34967",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=203514",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 부동산의 표시에 관한 경정등기는 등기용지의 표제부에 등기된 부동산의 물리적 현황이 객관적 사항에 합치하지 아니하고 그 등기가 착오 또는 유루로 인하여 생긴 경우에 동일성이 인정되는 범위 내에서 이를 바로 잡는 것을 목적으로 하여 행하여지는 등기로서, 그 등기에 의하여 그 부동산에 관한 권리에 어떤 변동을 가져 오는 것도 아니며, 또한 부동산등기법 제74조에 의하여 경정등기에 준용되는 같은 법 제63조는 권리변경의 등기에 관하여 이해관계 있는 제3자가 있는 경우에 그 승낙서 또는 이에 대항할 수 있는 재판의 등본을 첨부하도록 한 것이므로, 부동산의 표시에 관한 경정등기에 있어서는 등기상 이해관계 있는 제3자의 승낙의 유무가 문제될 여지가 없다.",
+      "quote_sha256": "e6d8eb42f90575c9eff49f29de439e7f3511293d285976002f4a1027ac7f7c6a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-08-21",
+      "case_number": "2000다36484",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=80803",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 진정한 등기명의의 회복을 위한 소유권이전등기청구는 자기 명의로 소유권을 표상하는 등기가 되어 있었거나 법률에 의하여 소유권을 취득한 진정한 소유자가 그 등기명의를 회복하기 위한 방법으로 그 소유권에 기하여 현재의 등기명의인을 상대로 진정한 등기명의의 회복을 원인으로 한 소유권이전등기절차의 이행을 구하는 것이다.",
+      "quote_sha256": "ffbc12c449deb91dc56a19ec330e4e6178e5073317574287d1328b52886ccb93",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1980-07-22",
+      "case_number": "80다791",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=189065",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산 등기는 현실의 권리 관계에 부합하는 한 그 권리취득의 경위나 방법 등이 사실과 다르다고 하더라도 그 등기의 효력에는 아무런 영향이 없는 것이므로 증여에 의하여 부동산을 취득하였지만 등기원인을 매매로 기재하였다고 하더라도 그 등기의 효력에는 아무런 하자가 없다.",
+      "quote_sha256": "df6f36141af1548e5ea5cbf29dd8dafea07ae4eb7a855f046c73356ef4a6c9f6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-02-23",
+      "case_number": "2000다63974",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=80320",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산등기법 제75조 소정의 말소회복등기란 어떤 등기의 전부 또는 일부가 부적법하게 말소된 경우에 그 말소된 등기를 회복하여 말소 당시에 소급하여 말소가 없었던 것과 같은 효과를 생기게 하는 등기를 말하는 것으로서, 여기서 부적법이란 실체적 이유에 기한 것이건 절차적 하자에 기한 것임을 불문하고 말소등기나 기타의 처분이 무효인 경우를 의미하는 것이기 때문에 어떤 이유이건 당사자가 자발적으로 말소등기를 한 경우에는 말소회복등기를 할 수 없다.",
+      "quote_sha256": "9154f840d6019bd4fef186595d98ea2dc94f41501853f886c9b1401b1a3d7132",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1970-11-13",
+      "case_number": "70마538",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=155362",
+      "retrieved_at": "2026-11-21",
+      "quote": "경정등기는 이미 이루어진 등기의 일부를 보정하는 목적으로 한 것으로서 그 기존등기의 등기절차에 있어서 당초부터 착오 또는 유루가 있어 그 등기가 원시적으로 실체관계와 일치하지 아니한 경우에 이를 경정하는 등기절차를 말하는 것이다.",
+      "quote_sha256": "e1a00abcba2eedfdc98990a02b48046e8057dccd0f2ee0b41bc069b52ebddf15",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고 제2020-053호로 연기된 2020-06-13 시험 시행일 현재 시행 중인 법률을 적용한다(당초 3월 7일이 아님). 원정답 4.",
+    "경정·말소회복·진정명의회복은 별개의 등기다. 증여를 매매로 기재한 경우 실체관계 부합 여부를 본다.",
+    "판단 순서 ①②③④⑤ (O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 2020-06-13 OOOXO / 2026-11-21 OOOXO.",
+    "2026-11-21 국가법령정보센터의 공식 원문을 대조한 작성자 초안이다. 쟁점별로 확인한 범위이며 후속 판결을 망라한 독립 검증은 아니다."
+  ],
+  "content_sha256": "fc61603787942b6ddf40a9517629e91094c4665171db98268318ebc44571cf2f"
+}

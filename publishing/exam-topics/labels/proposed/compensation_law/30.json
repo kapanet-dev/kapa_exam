@@ -1,0 +1,61 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "30",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "compensation_law/30/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-remedies",
+      "secondary": [
+        "compensation-law-individual",
+        "compensation-law-acts"
+      ],
+      "confidence": "low",
+      "reason": "정정지가 불복(물음1 15점)과 처분 하자치유(물음3 15점) 동점에서 공시지가 불복이 공통 맥락·선행 물음이며 정정요건 10점도 별도다."
+    },
+    {
+      "id": "compensation_law/30/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-appeal",
+      "secondary": [
+        "compensation-law-remnant"
+      ],
+      "confidence": "low",
+      "reason": "잔여시설 가격하락의 보상청구 소송이 20점으로 대체시설비 보상요건 10점보다 크다."
+    },
+    {
+      "id": "compensation_law/30/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-indirect",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "사업구역 밖 위탁판매장의 어업매출 감소를 간접손실로 보상할 수 있는지 묻는다."
+    },
+    {
+      "id": "compensation_law/30/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-entry",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "재결 전 협의의 전치 여부와 협의성립 확인의 법적 효과다."
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

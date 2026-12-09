@@ -1,0 +1,434 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "21c81659f3f7069e98be6bac45f004736abcb68bb6720204df3290a49e631dc4",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제10조의3제1항제2호가목",
+      "promulgation_number": "대통령령 제33249호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2017-02-04",
+      "mst": "248097",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248097&efYd=20230214&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 연면적(하나의 대지에 둘 이상의 건축물을 건축하는 경우에는 각각의 건축물의 연면적을 말한다)이 10만 제곱미터 이상일 것",
+      "quote_sha256": "8809888d0a83a6599e42b37294023b5deaee3da149b3190b399b56beb3aafbb1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제10조의3제1항제2호나목",
+      "promulgation_number": "대통령령 제33249호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2017-10-24",
+      "mst": "248097",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248097&efYd=20230214&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 16층 이상일 것",
+      "quote_sha256": "cf7493f59ef812c3b5a8a3aedc52fc246a3931fde724aea2192d55d6471713b6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제13조의2제1항",
+      "promulgation_number": "법률 제18508호",
+      "promulgated_on": "2021-10-19",
+      "effective_on": "2017-02-04",
+      "mst": "236303",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=236303&efYd=20220420&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 허가권자는 초고층 건축물 등 대통령령으로 정하는 주요 건축물에 대하여 제11조에 따른 건축허가를 하기 전에 건축물의 구조, 지반 및 풍환경(風環境) 등이 건축물의 구조안전과 인접 대지의 안전에 미치는 영향 등을 평가하는 건축물 안전영향평가(이하 \"안전영향평가\"라 한다)를 안전영향평가기관에 의뢰하여 실시하여야 한다. <개정 2021.3.16>",
+      "quote_sha256": "d504bfc670ce4ae7a7fa7fbd1e81ef890c148684c0ce2e17672fcf56ddc829f6",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제10조의3제1항",
+      "promulgation_number": "대통령령 제33249호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2017-02-04",
+      "mst": "248097",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248097&efYd=20230214&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제13조의2제1항에서 \"초고층 건축물 등 대통령령으로 정하는 주요 건축물\"이란 다음 각 호의 어느 하나에 해당하는 건축물을 말한다. <개정 2017.10.24>",
+      "quote_sha256": "9134c36d8405545927911fc46425240647915fb53a5291e21597a13dbd0acceb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제10조의3제1항제1호",
+      "promulgation_number": "대통령령 제33249호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2017-02-04",
+      "mst": "248097",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248097&efYd=20230214&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 초고층 건축물",
+      "quote_sha256": "14f60a764f8ee7a16bc7081005e7b8f36ab49ce6b2e0985246c42cb072f04c31",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제10조의3제1항제2호",
+      "promulgation_number": "대통령령 제33249호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2017-10-24",
+      "mst": "248097",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248097&efYd=20230214&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 다음 각 목의 요건을 모두 충족하는 건축물",
+      "quote_sha256": "4fc239eba5f7e77faa273bc92d50b8c4d0427356329d6517f96ffb861db69997",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제10조의3제1항제2호가목",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2017-02-04",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291715&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 연면적(하나의 대지에 둘 이상의 건축물을 건축하는 경우에는 각각의 건축물의 연면적을 말한다)이 10만 제곱미터 이상일 것",
+      "quote_sha256": "8809888d0a83a6599e42b37294023b5deaee3da149b3190b399b56beb3aafbb1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제10조의3제1항제2호나목",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2017-10-24",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291715&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 16층 이상일 것",
+      "quote_sha256": "cf7493f59ef812c3b5a8a3aedc52fc246a3931fde724aea2192d55d6471713b6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제13조의2제1항",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2017-02-04",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J13:2",
+      "retrieved_at": "2026-12-08",
+      "quote": "① 허가권자는 초고층 건축물 등 대통령령으로 정하는 주요 건축물에 대하여 제11조에 따른 건축허가를 하기 전에 건축물의 구조, 지반 및 풍환경(風環境) 등이 건축물의 구조안전과 인접 대지의 안전에 미치는 영향 등을 평가하는 건축물 안전영향평가(이하 \"안전영향평가\"라 한다)를 안전영향평가기관에 의뢰하여 실시하여야 한다. <개정 2021.3.16>",
+      "quote_sha256": "d504bfc670ce4ae7a7fa7fbd1e81ef890c148684c0ce2e17672fcf56ddc829f6",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제10조의3제1항",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2017-02-04",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291715&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제13조의2제1항에서 \"초고층 건축물 등 대통령령으로 정하는 주요 건축물\"이란 다음 각 호의 어느 하나에 해당하는 건축물을 말한다. <개정 2017.10.24>",
+      "quote_sha256": "9134c36d8405545927911fc46425240647915fb53a5291e21597a13dbd0acceb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제10조의3제1항제1호",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2017-02-04",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291715&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 초고층 건축물",
+      "quote_sha256": "14f60a764f8ee7a16bc7081005e7b8f36ab49ce6b2e0985246c42cb072f04c31",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제10조의3제1항제2호",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2017-10-24",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291715&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 다음 각 목의 요건을 모두 충족하는 건축물",
+      "quote_sha256": "4fc239eba5f7e77faa273bc92d50b8c4d0427356329d6517f96ffb861db69997",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 3,
+  "issue_history": [],
+  "content_sha256": "f1fa644c51feba642233d2a25b71421fdb6b4798a7da51f553ef1f3728cccf82",
+  "open_points": [
+    "두 시점 풀이(2023-04-08 시험일 시행본 → 2026-11-21 시행본; 1·2·3·4·5 순서, O=참·해당·조건 충족, X=거짓·비해당, ?=유보): XXXXO → XXXXO.",
+    "둘째 유형의 요건은 연면적 10만㎡ 이상 및 16층 이상이다. 초고층 건축물 유형과는 별개이다.",
+    "판본 연속성 — 건축법: 종전 2026-02-27 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=273437&efYd=20260227)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "시행일 | basis[1] | 건축법 시행령 제10조의3제1항제2호가목 | choice:1:historical,choice:2:historical,choice:3:historical,choice:5:historical | 2017-02-04 | 대통령령 제27832호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=191533 | 안전영향평가 대상 초고층 건축물과 각 건축물 연면적 10만㎡ 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=002118&lsiSeq=291715&joSeq=100276627&chrClsCd=010202",
+    "시행일 | basis[2] | 건축법 시행령 제10조의3제1항제2호나목 | choice:4:historical,choice:5:historical | 2017-10-24 | 대통령령 제28397호 부칙 시행일 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=198305 | 기존 연면적 10만㎡ 기준에 16층 이상 누적 요건을 추가. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=002118&lsiSeq=291715&joSeq=100276627&chrClsCd=010202",
+    "시행일 | basis[3] | 건축법 제13조의2제1항 | choice:5:historical | 2017-02-04 | 법률 제14016호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=180796 | 주요 건축물의 허가 전 안전영향평가 의무 신설. 제17940호는 평가 요소에 구조·지반·풍환경을 명시했지만 보기의 대상은 변경하지 않음. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846491&chrClsCd=010202",
+    "시행일 | basis[4] | 건축법 시행령 제10조의3제1항 | choice:5:historical | 2017-02-04 | 대통령령 제27832호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=191533 | 안전영향평가 대상 초고층 건축물과 각 건축물 연면적 10만㎡ 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=002118&lsiSeq=291715&joSeq=100276627&chrClsCd=010202",
+    "시행일 | basis[5] | 건축법 시행령 제10조의3제1항제1호 | choice:5:historical | 2017-02-04 | 대통령령 제27832호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=191533 | 안전영향평가 대상 초고층 건축물과 각 건축물 연면적 10만㎡ 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=002118&lsiSeq=291715&joSeq=100276627&chrClsCd=010202",
+    "시행일 | basis[6] | 건축법 시행령 제10조의3제1항제2호 | choice:5:historical | 2017-10-24 | 대통령령 제28397호 부칙 시행일 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=198305 | 기존 연면적 10만㎡ 기준에 16층 이상 누적 요건을 추가. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=002118&lsiSeq=291715&joSeq=100276627&chrClsCd=010202",
+    "시행일 | basis[7] | 건축법 시행령 제10조의3제1항제2호가목 | choice:1:direct,choice:2:direct,choice:3:direct,choice:5:direct | 2017-02-04 | 대통령령 제27832호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=191533 | 안전영향평가 대상 초고층 건축물과 각 건축물 연면적 10만㎡ 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=002118&lsiSeq=291715&joSeq=100276627&chrClsCd=010202",
+    "시행일 | basis[8] | 건축법 시행령 제10조의3제1항제2호나목 | choice:4:direct,choice:5:direct | 2017-10-24 | 대통령령 제28397호 부칙 시행일 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=198305 | 기존 연면적 10만㎡ 기준에 16층 이상 누적 요건을 추가. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=002118&lsiSeq=291715&joSeq=100276627&chrClsCd=010202",
+    "시행일 | basis[9] | 건축법 제13조의2제1항 | choice:5:direct | 2017-02-04 | 법률 제14016호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=180796 | 주요 건축물의 허가 전 안전영향평가 의무 신설. 제17940호는 평가 요소에 구조·지반·풍환경을 명시했지만 보기의 대상은 변경하지 않음. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846491&chrClsCd=010202",
+    "시행일 | basis[10] | 건축법 시행령 제10조의3제1항 | choice:5:direct | 2017-02-04 | 대통령령 제27832호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=191533 | 안전영향평가 대상 초고층 건축물과 각 건축물 연면적 10만㎡ 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=002118&lsiSeq=291715&joSeq=100276627&chrClsCd=010202",
+    "시행일 | basis[11] | 건축법 시행령 제10조의3제1항제1호 | choice:5:direct | 2017-02-04 | 대통령령 제27832호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=191533 | 안전영향평가 대상 초고층 건축물과 각 건축물 연면적 10만㎡ 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=002118&lsiSeq=291715&joSeq=100276627&chrClsCd=010202",
+    "시행일 | basis[12] | 건축법 시행령 제10조의3제1항제2호 | choice:5:direct | 2017-10-24 | 대통령령 제28397호 부칙 시행일 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=198305 | 기존 연면적 10만㎡ 기준에 16층 이상 누적 요건을 추가. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=002118&lsiSeq=291715&joSeq=100276627&chrClsCd=010202",
+    "2026-12-08 독립 대조 완료 — 법령 원문·같은 계보의 부칙·경과규정 및 보기별 판단을 확인했고 기존 승인 정답을 유지한다."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "real_estate/34/05",
+      "decision": "proposed",
+      "primary": "real-estate-concept",
+      "secondary_accepted": [],
+      "reason": "⑤의 한계고도·한계심도가 법정되어 있는지가 소유권 범위에 관한 유일한 오류이고, 다른 보기의 토지 특성은 별도 답을 요구하지 않는다."
+    },
+    {
+      "id": "real_estate/34/23",
+      "decision": "hold",
+      "primary": null,
+      "secondary_accepted": [],
+      "reason": "분할거래의 곤란성과 장기 생산이 일반 부동산금융을 필요로 하는 이유를 묻는데, 주택금융으로 한정되지 않고 물건의 특성만을 분류하는 문제도 아니다."
+    },
+    {
+      "id": "real_estate/34/34",
+      "decision": "blind",
+      "primary": "real-estate-concept",
+      "secondary_accepted": [],
+      "reason": "경매는 취득의 계기이고, 낙찰 순위나 절차가 아니라 연못·무단 식재 수목이 토지에 부합하는지와 권원 있는 식재·독립 건물의 차이가 조합을 가른다."
+    },
+    {
+      "id": "real_estate/34/40",
+      "decision": "proposed",
+      "primary": "real-estate-asset-method",
+      "secondary_accepted": [],
+      "reason": "④의 과수원에 공시지가기준법을 적용한다는 주장의 정오가 답을 가르며, 부분·구분평가와 현황기준은 별개로 답할 요구가 없다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": [
+    {
+      "id": "real_estate/34/23",
+      "tested_point": "부동산 일반의 분할거래 곤란·생산 장기성과 자금·신용 조달 필요성의 관계(주택금융에 한정되지 않음)."
+    }
+  ]
+}

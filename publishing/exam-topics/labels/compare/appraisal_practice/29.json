@@ -1,0 +1,117 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "29",
+  "rows": [
+    {
+      "id": "appraisal_practice/29/01",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/29/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-comp-land",
+        "secondary": [
+          "appraisal-practice-investigation",
+          "appraisal-practice-land-standard"
+        ],
+        "confidence": "low",
+        "reason": "지하 사용 보상금·기준의 문제점(10+5점)과 그 기초 토지가격(15점) 중 공통 목적은 사용보상이다. 인근지역 판정(10점)과 표준지 기준 토지가 자체도 독립 요구다."
+      },
+      "blind": {
+        "id": "appraisal_practice/29/01",
+        "printed": 1,
+        "primary": "appraisal-practice-comp-land",
+        "secondary": [
+          "appraisal-practice-land-standard",
+          "appraisal-practice-investigation"
+        ],
+        "confidence": "medium",
+        "reason": "지하터널 사용보상 산정·기준 비판 15점과 기초 토지가 평가 15점이 동점이며 중심은 심도별 사용보상이다."
+      }
+    },
+    {
+      "id": "appraisal_practice/29/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/29/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-cost",
+        "secondary": [
+          "appraisal-practice-comparison",
+          "appraisal-practice-reconcile"
+        ],
+        "confidence": "low",
+        "reason": "적산법 임료 20점, 임대사례비교 임료와 시산가액 조정이 합계 10점이다. 뒤 10점을 분할하거나 특정 방식에 귀속하지 않는다."
+      },
+      "blind": {
+        "id": "appraisal_practice/29/02",
+        "printed": 2,
+        "primary": "appraisal-practice-cost",
+        "secondary": [
+          "appraisal-practice-comparison",
+          "appraisal-practice-reconcile"
+        ],
+        "confidence": "high",
+        "reason": "기초가액의 층·호별 배분과 기대이율·필요경비에 의한 적산 임대료가 20점이며 임대사례 비교와 조정은 혼합 10점이다."
+      }
+    },
+    {
+      "id": "appraisal_practice/29/03",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/29/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-movables",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "폐선 전체 해체와 재사용 기관·저장품 분리 시의 처분가치가 각 10점이다. 유리한 매각처는 그 가격 비교 결과다."
+      },
+      "blind": {
+        "id": "appraisal_practice/29/03",
+        "printed": 3,
+        "primary": "appraisal-practice-movables",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "비운영 폐선의 경하중량·인도비용에 따른 해체처분가와 재사용 기관·저장품 분리매각가를 견준다."
+      }
+    },
+    {
+      "id": "appraisal_practice/29/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/29/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-review",
+        "secondary": [
+          "appraisal-practice-income"
+        ],
+        "confidence": "low",
+        "reason": "조소득승수로 투자자의 산정결과를 수치 검증(5점)한 후 방 수 기준 단가 산정에 대한 검토의견(5점)을 쓴다. 검토가 공통 요구이고 별도 지정한 승수 산정은 보조다."
+      },
+      "blind": {
+        "id": "appraisal_practice/29/04",
+        "printed": 4,
+        "primary": "appraisal-practice-review",
+        "secondary": [
+          "appraisal-practice-income"
+        ],
+        "confidence": "high",
+        "reason": "투자자의 룸 단가 평가를 조소득승수로 독립 검산하고 그 평가 논리의 타당성에 대한 검토의견을 쓴다."
+      }
+    }
+  ]
+}

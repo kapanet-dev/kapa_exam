@@ -1,0 +1,818 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "real_estate",
+  "round": "37",
+  "rows": [
+    {
+      "id": "real_estate/37/01",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-concept",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/02",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "real-estate-concept",
+      "secondary": [],
+      "secondary_pending": [
+        "real-estate-due-diligence"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/03",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "real-estate-building-area",
+      "secondary": [],
+      "secondary_pending": [
+        "real-estate-concept"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        },
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/04",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-attributes",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/05",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-brokerage",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/06",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-public-pricing",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/07",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-due-diligence",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/08",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-due-diligence",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/09",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-development-density",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        },
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/10",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-development-process",
+      "secondary": [
+        "real-estate-land"
+      ],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/11",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-supply",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/12",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-four-quadrant",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/13",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-market",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/14",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-spatial",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/15",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-market",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/16",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-housing",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/17",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "real-estate-housing",
+      "secondary": [],
+      "secondary_pending": [
+        "real-estate-land"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/18",
+      "state": "pending_adjudication",
+      "classification": "disagree"
+    },
+    {
+      "id": "real_estate/37/19",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "real-estate-intervention",
+      "secondary": [
+        "real-estate-housing",
+        "real-estate-land"
+      ],
+      "secondary_pending": [
+        "real-estate-transaction-information"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/20",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-tax-type",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/21",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-discount",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/22",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-portfolio",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/23",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-portfolio",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/24",
+      "state": "pending_adjudication",
+      "classification": "disagree"
+    },
+    {
+      "id": "real_estate/37/25",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-reits",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/26",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-securities",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/27",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-mortgage-repayment",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/28",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-discount",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/29",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-reverse",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/30",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-capital-cost",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/31",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-management",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/32",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-development-process",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/33",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-renewal-infrastructure",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        },
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/34",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-land-standard",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        },
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/35",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-income",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/36",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-engagement",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        },
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/37",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "real-estate-asset-method",
+      "secondary": [],
+      "secondary_pending": [
+        "real-estate-cost"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/38",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-asset-method",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        },
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/39",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-comparison",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "real_estate/37/40",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "real-estate-project",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ]
+}

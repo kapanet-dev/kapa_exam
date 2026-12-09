@@ -1,0 +1,117 @@
+{
+  "status": "valid",
+  "answer": 1,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "부록 A 상각후원가",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "유효이자율법을 적용하여 계\n산한 상각누계액을 가감한 금액",
+      "quote_sha256": "02803501854299decfd8deef94e748c71f588d087cf92b93f9e63d97cc6a5a40",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "3.3.3",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "장부금액과 지급한 대가(양도한 비현금자산이나 부담한 부채를 포\n함)의 차액은 당기손익으로 인식한다.",
+      "quote_sha256": "5ac63ded6217bb7cafb81a2f0c419bb3d6d453939899a1e4e6748b4ad53b9955",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2011-04-29(공고일, 00.tex에서 K-IFRS 계속 적용), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1039 문단 9·39~41·47 — KASB 2010년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ①. 20×7말 10,500×1.10−1,200=10,350; 20×8말 10,350×1.10−1,200=10,185; 상환가 10,300 차감하면 115 손실. 내재 수의상환권 분리 조건을 판단할 별도 사실이 없고 제시 유효이자율을 적용한 출제점이다.",
+    "판단 규범 시행일 대조 — 제1109호 3.3.3: 구 제1039호 41 및 한103C.1에서 같은 판단 규칙을 확인했다. 분류 명칭과 현행 한국어 발췌는 제1109호 본문에 따르되, 제1109호 자체의 2018년 시행일을 이 결정 규칙의 최초 시행일로 보지 않는다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1109호 부록 A 상각후원가: 구 제1039호 9 및 한103C.1에서 같은 판단 규칙을 확인했다. 분류 명칭과 현행 한국어 발췌는 제1109호 본문에 따르되, 제1109호 자체의 2018년 시행일을 이 결정 규칙의 최초 시행일로 보지 않는다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "2fb7c520d4a64423f031ac56d89b6523ddfbd8c5003d10c854d9f2865ee85cb6",
+  "context_sha256": "2244d4af363c266bd84c416ff862bacd991152f61ce18ae2952ce7c0a24685b9",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 2,
+  "issue_history": [],
+  "content_sha256": "382c66920a86c91edac81cac1061f1c54dd9fd3e3789f90d04287a59f9925106"
+}

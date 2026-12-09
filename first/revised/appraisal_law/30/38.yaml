@@ -1,0 +1,499 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "cb04cd636892e7865565e97cdd04ae881e1c4e1f6b2935ed7a59a5996988f895",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제4조제1항",
+      "promulgation_number": "법률 제15022호",
+      "promulgated_on": "2017-10-31",
+      "effective_on": "2018-11-01",
+      "mst": "198551",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=198551&efYd=20181101&target=law&type=XML&OC=law",
+      "quote": "① 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사 또는 시장은 관할 구역에 대하여 도시ㆍ주거환경정비기본계획(이하 \"기본계획\"이라 한다)을 10년 단위로 수립하여야 한다. 다만, 도지사가 대도시가 아닌 시로서 기본계획을 수립할 필요가 없다고 인정하는 시에 대하여는 기본계획을 수립하지 아니할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "b23cf1f5f0cc5b18d3e13bd0b90338421caf0765279d9b268b37bb44a4ac3c5c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제6조제1항",
+      "promulgation_number": "법률 제15022호",
+      "promulgated_on": "2017-10-31",
+      "effective_on": "2018-11-01",
+      "mst": "198551",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=198551&efYd=20181101&target=law&type=XML&OC=law",
+      "quote": "① 기본계획의 수립권자는 기본계획을 수립하거나 변경하려는 경우에는 14일 이상 주민에게 공람하여 의견을 들어야 하며, 제시된 의견이 타당하다고 인정되면 이를 기본계획에 반영하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "499029a2db5ce0ba95ebe9486b2ec2cf7426134ea7646a935e5f0d0020905ef2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제6조제2항",
+      "promulgation_number": "법률 제15022호",
+      "promulgated_on": "2017-10-31",
+      "effective_on": "2018-11-01",
+      "mst": "198551",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=198551&efYd=20181101&target=law&type=XML&OC=law",
+      "quote": "② 기본계획의 수립권자는 제1항에 따른 공람과 함께 지방의회의 의견을 들어야 한다. 이 경우 지방의회는 기본계획의 수립권자가 기본계획을 통지한 날부터 60일 이내에 의견을 제시하여야 하며, 의견제시 없이 60일이 지난 경우 이의가 없는 것으로 본다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "03a5850de6c02fc0daa75503f3a8e2967ac05ea655f836906e9a054e59221607",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제6조제3항",
+      "promulgation_number": "법률 제15022호",
+      "promulgated_on": "2017-10-31",
+      "effective_on": "2018-11-01",
+      "mst": "198551",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=198551&efYd=20181101&target=law&type=XML&OC=law",
+      "quote": "③ 제1항 및 제2항에도 불구하고 대통령령으로 정하는 경미한 사항을 변경하는 경우에는 주민공람과 지방의회의 의견청취 절차를 거치지 아니할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "ec7a5451586384884500f405a77094786bcb73daf1d92dbd1bb9ed17853de60b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제6조제4항",
+      "promulgation_number": "대통령령 제29360호",
+      "promulgated_on": "2018-12-11",
+      "effective_on": "2018-12-13",
+      "mst": "205722",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=205722&efYd=20181213&target=eflaw&type=XML&OC=law",
+      "quote": "④ 법 제6조제3항 및 제7조제1항 단서에서 \"대통령령으로 정하는 경미한 사항을 변경하는 경우\"란 각각 다음 각 호의 경우를 말한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "e2399692387965ec8cac3ba94c2dc3c00604fb2831395a2d1f76b098f6f683ec",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제6조제4항제2호",
+      "promulgation_number": "대통령령 제29360호",
+      "promulgated_on": "2018-12-11",
+      "effective_on": "2018-12-13",
+      "mst": "205722",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=205722&efYd=20181213&target=eflaw&type=XML&OC=law",
+      "quote": "2. 정비사업의 계획기간을 단축하는 경우",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "7f552270387f1171ec78220e39151a4efe12747a34d36c931da3eccce6a516c9",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제5조제1항제12호",
+      "promulgation_number": "법률 제15022호",
+      "promulgated_on": "2017-10-31",
+      "effective_on": "2018-11-01",
+      "mst": "198551",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=198551&efYd=20181101&target=law&type=XML&OC=law",
+      "quote": "12. 세입자에 대한 주거안정대책",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "8d77ea6f64dab0b956faf20a9d8223b96e607cd750540a81b3857532d336098b",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제7조제2항",
+      "promulgation_number": "법률 제15022호",
+      "promulgated_on": "2017-10-31",
+      "effective_on": "2018-11-01",
+      "mst": "198551",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=198551&efYd=20181101&target=law&type=XML&OC=law",
+      "quote": "② 대도시의 시장이 아닌 시장은 기본계획을 수립하거나 변경하려면 도지사의 승인을 받아야 하며, 도지사가 이를 승인하려면 관계 행정기관의 장과 협의한 후 지방도시계획위원회의 심의를 거쳐야 한다. 다만, 제1항 단서에 해당하는 변경의 경우에는 도지사의 승인을 받지 아니할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "6f660d343107f445112ed5c4fb7d8f94bb3bb5a7c6ee0077c24dbe21ed38a234",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제4조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "quote": "① 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사 또는 시장은 관할 구역에 대하여 도시ㆍ주거환경정비기본계획(이하 \"기본계획\"이라 한다)을 10년 단위로 수립하여야 한다. 다만, 도지사가 대도시가 아닌 시로서 기본계획을 수립할 필요가 없다고 인정하는 시에 대하여는 기본계획을 수립하지 아니할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "b23cf1f5f0cc5b18d3e13bd0b90338421caf0765279d9b268b37bb44a4ac3c5c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제6조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "quote": "① 기본계획의 수립권자는 기본계획을 수립하거나 변경하려는 경우에는 14일 이상 주민에게 공람하여 의견을 들어야 하며, 제시된 의견이 타당하다고 인정되면 이를 기본계획에 반영하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "499029a2db5ce0ba95ebe9486b2ec2cf7426134ea7646a935e5f0d0020905ef2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제6조제2항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "quote": "② 기본계획의 수립권자는 제1항에 따른 공람과 함께 지방의회의 의견을 들어야 한다. 이 경우 지방의회는 기본계획의 수립권자가 기본계획을 통지한 날부터 60일 이내에 의견을 제시하여야 하며, 의견제시 없이 60일이 지난 경우 이의가 없는 것으로 본다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "03a5850de6c02fc0daa75503f3a8e2967ac05ea655f836906e9a054e59221607",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제6조제3항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "quote": "③ 제1항 및 제2항에도 불구하고 대통령령으로 정하는 경미한 사항을 변경하는 경우에는 주민공람과 지방의회의 의견청취 절차를 거치지 아니할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "ec7a5451586384884500f405a77094786bcb73daf1d92dbd1bb9ed17853de60b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제6조제4항",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287285",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287285&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "quote": "④ 법 제6조제3항 및 제7조제1항 단서에서 \"대통령령으로 정하는 경미한 사항을 변경하는 경우\"란 각각 다음 각 호의 경우를 말한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "e2399692387965ec8cac3ba94c2dc3c00604fb2831395a2d1f76b098f6f683ec",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제6조제4항제2호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287285",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287285&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "quote": "2. 정비사업의 계획기간을 단축하는 경우",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "7f552270387f1171ec78220e39151a4efe12747a34d36c931da3eccce6a516c9",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제5조제1항제12호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "quote": "12. 세입자에 대한 주거안정대책",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "8d77ea6f64dab0b956faf20a9d8223b96e607cd750540a81b3857532d336098b",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제7조제2항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "quote": "② 대도시의 시장이 아닌 시장은 기본계획을 수립하거나 변경하려면 도지사의 승인을 받아야 하며, 도지사가 이를 승인하려면 관계 행정기관의 장과 협의한 후 지방도시계획위원회의 심의를 거쳐야 한다. 다만, 제1항 단서에 해당하는 변경의 경우에는 도지사의 승인을 받지 아니할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "6f660d343107f445112ed5c4fb7d8f94bb3bb5a7c6ee0077c24dbe21ed38a234",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "f06dfbb81818a4b244b1593fdb51b5ded08b30c05acebc6ebb6c0ca0628b9f90",
+  "open_points": [
+    "두 시점 풀이(2019-03-02 시험일 시행본 → 2026-11-21 시행본; O=참·해당, X=거짓·비해당, ?=직접 근거 미완): OXOOO → OXOOO. 정비사업 계획기간 단축은 시행령상 경미한 변경으로 공람ㆍ의견청취를 생략할 수 있다."
+  ]
+}

@@ -1,3 +1,8 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 # Default review ownership for all repository files.
 * @kapanet-dev
+# Exam-specific and shared trees (shared/ changes require checks for both exams).
+/first/ @kapanet-dev
+/second/ @kapanet-dev
+/shared/ @kapanet-dev
+/publishing/ @kapanet-dev

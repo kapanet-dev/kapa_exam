@@ -1,0 +1,219 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "fa8009a940edf06edbd7c17641aedc05f74f41f535c183ebe61d31a2b422ab4d",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제81조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J81:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "해산한 법인은 청산의 목적범위내에서만 권리가 있고 의무를 부담한다.",
+      "quote_sha256": "1663f849c4664c01116cc18edbb77ca8536823340ba5903b61a57e948e951c77",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2007-04-19",
+      "case_number": "2004다60072, 60089",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=126247",
+      "retrieved_at": "2026-11-21",
+      "quote": "[다수의견] 민법 제275조, 제276조 제1항에서 말하는 총유물의 관리 및 처분이라 함은 총유물 그 자체에 관한 이용·개량행위나 법률적·사실적 처분행위를 의미하는 것이므로, 비법인사단이 타인 간의 금전채무를 보증하는 행위는 총유물 그 자체의 관리·처분이 따르지 아니하는 단순한 채무부담행위에 불과하여 이를 총유물의 관리·처분행위라고 볼 수는 없다. 따라서 비법인사단인 재건축조합의 조합장이 채무보증계약을 체결하면서 조합규약에서 정한 조합 임원회의 결의를 거치지 아니하였다거나 조합원총회 결의를 거치지 않았다고 하더라도 그것만으로 바로 그 보증계약이 무효라고 할 수는 없다. 다만, 이와 같은 경우에 조합 임원회의의 결의 등을 거치도록 한 조합규약은 조합장의 대표권을 제한하는 규정에 해당하는 것이므로, 거래 상대방이 그와 같은 대표권 제한 및 그 위반 사실을 알았거나 과실로 인하여 이를 알지 못한 때에는 그 거래행위가 무효로 된다고 봄이 상당하며, 이 경우 그 거래 상대방이 대표권 제한 및 그 위반 사실을 알았거나 알지 못한 데에 과실이 있다는 사정은 그 거래의 무효를 주장하는 측이 이를 주장·입증하여야 한다.",
+      "quote_sha256": "79fc43b847882d5f8fa2775a9859fc8f97a1dfa9be149b86525db22e95dc9fcb",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-09-15",
+      "case_number": "2004다44971",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193859",
+      "retrieved_at": "2026-11-21",
+      "quote": "민법 제276조 제1항은 \"총유물의 관리 및 처분은 사원총회의 결의에 의한다.\", 같은 조 제2항은 \"각 사원은 정관 기타의 규약에 좇아 총유물을 사용·수익할 수 있다.\"라고 규정하고 있을 뿐 공유나 합유의 경우처럼 보존행위는 그 구성원 각자가 할 수 있다는 민법 제265조 단서 또는 제272조 단서와 같은 규정을 두고 있지 아니한바, 이는 법인 아닌 사단의 소유형태인 총유가 공유나 합유에 비하여 단체성이 강하고 구성원 개인들의 총유재산에 대한 지분권이 인정되지 아니하는 데에서 나온 당연한 귀결이라고 할 것이므로 총유재산에 관한 소송은 법인 아닌 사단이 그 명의로 사원총회의 결의를 거쳐 하거나 또는 그 구성원 전원이 당사자가 되어 필수적 공동소송의 형태로 할 수 있을 뿐 그 사단의 구성원은 설령 그가 사단의 대표자라거나 사원총회의 결의를 거쳤다 하더라도 그 소송의 당사자가 될 수 없고, 이러한 법리는 총유재산의 보존행위로서 소를 제기하는 경우에도 마찬가지라 할 것이다.",
+      "quote_sha256": "623d4d282fabdf82c07a04ddf530675890932297ec662dd8dee58f7810b35bab",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2011-04-28",
+      "case_number": "2008다15438",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=158891",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 비법인사단에 대하여는 사단법인에 관한 민법 규정 가운데 법인격을 전제로 하는 것을 제외하고는 이를 유추적용하여야 하는데, 민법 제62조에 비추어 보면 비법인사단의 대표자는 정관 또는 총회의 결의로 금지하지 아니한 사항에 한하여 타인으로 하여금 특정한 행위를 대리하게 할 수 있을 뿐 비법인사단의 제반 업무처리를 포괄적으로 위임할 수는 없으므로 비법인사단 대표자가 행한 타인에 대한 업무의 포괄적 위임과 그에 따른 포괄적 수임인의 대행행위는 민법 제62조를 위반한 것이어서 비법인사단에 대하여 그 효력이 미치지 않는다.",
+      "quote_sha256": "c3a3de588b9d16ffd3fa94cf3d15232b0de59bc4f2b83da303d8fb6bbbf3562f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-01-30",
+      "case_number": "2006다60908",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=125305",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 사단법인의 하부조직의 하나라 하더라도 스스로 단체로서의 실체를 갖추고 독자적인 활동을 하고 있다면 사단법인과는 별개의 독립된 비법인사단으로 볼 수 있다.",
+      "quote_sha256": "e97e3e4953242c4eaf9e43c50ffeb8c051fc2f574ce3a33bd7542a8ef96f53fb",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2007-11-16",
+      "case_number": "2006다41297",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=85391",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 비법인사단에 해산사유가 발생하였다고 하더라도 곧바로 당사자능력이 소멸하는 것이 아니라 청산사무가 완료될 때까지 청산의 목적범위 내에서 권리·의무의 주체가 되고, 이 경우 청산 중의 비법인사단은 해산 전의 비법인사단과 동일한 사단이고 다만 그 목적이 청산 범위 내로 축소된 데 지나지 않는다.",
+      "quote_sha256": "d7a17585f4d93a87ca5bf3627816dc241348543e5ed300e6b78bb6714219e8b0",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2014-03-28 공고일 현재 시행법. 시험일 2014-07-05. 공식 정답 3.",
+    "①–⑤(진술이 참 또는 문두의 분류에 해당=O, 거짓·비해당=X); ?=직접 근거 미확정. 공고일 OOXOO / 2026-11-21 OOXOO.",
+    "보증은 총유물 처분이 아니다. 구성원은 단독으로 총유재산 보존소송을 제기할 수 없다. 두 전원합의체 모두 출제 전 판결이다.",
+    "2026-11-21 국가법령정보센터 판례 한글주소·사건번호 상세와 쟁점별 사이트 내 목록을 대조했다. 발췌가 적용되는 범위만 판단했다."
+  ],
+  "content_sha256": "d907fd858313305dba9e5facbf9f26f20228067590c0f3eb01addc20ca4efb65"
+}

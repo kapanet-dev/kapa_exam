@@ -1,0 +1,170 @@
+{
+  "status": "valid",
+  "answer": 1,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "7",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "투자부동산은 임대수익이나 시세차익을 얻기 위하여 보유하는 부\n동산이다.",
+      "quote_sha256": "c37df93bbc57a76998e199cd61c797a47ff57f17cd9d365df903ec7c28c6e4ea",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "8⑶",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "직접 소유하고 운용리스로 제공하는 건물",
+      "quote_sha256": "7157427f95c12c78ce260456459a19bbfb5b88a060ec7318e9566d40e64bcdf2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "8⑷",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "운용리스로 제공하기 위하여 보유하는 미사용 건물",
+      "quote_sha256": "dd790dfb2ea6a5806439c26ac25c07209385584977efe32fa86ce66465912483",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "8⑵",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "장래 용도를 결정하지 못한 채로 보유하고 있는 토지",
+      "quote_sha256": "a357bad8dab09a93edfaebca4c38515365d97a830b106591c9b9fafabc8723e6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "8⑸",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "미래에 투자부동산으로 사용하기 위하여 건설 또는 개발 중인\n부동산",
+      "quote_sha256": "61b513db106ea782529ef586ec01a998c81313d3f6b260822326d26323b7ca94",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2010-04-30(공고일, 의무 도입 전이지만 00.tex가 K-IFRS 계속 적용을 명시), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1040 문단 5·7·8·9⑵; 1001 문단 54 — KASB 2009년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ①× ②○ ③○ ④○ ⑤○. 현행 1040.9⑵는 1115 도입으로 삭제됐으나 ①은 제3자 도급의 수행 자산으로서 시세차익·임대수익용 보유 부동산이 아니라는 결론은 같다.",
+    "현행 판본 — 제1040호 85F가 문단 7·8을 개정했다(제1116호 C1: 2019-01-01 이후 개시연도). [1] 발췌의 첫 문장과 [5]의 분류는 2009년 말 통합본에도 보이며, 그 판본의 문단 9⑵에는 제3자를 위한 건설·개발이 제외되어 있다.",
+    "판단 규범 시행일 대조 — 제1040호 8⑶: 2009년 말 본문 및 한85.1에서 소유한 건물을 운용리스로 제공하면 투자부동산에 해당 확인. 현행 발췌의 사용권자산·항 번호·용어 변경은 소유 부동산 판단 규칙의 시행일과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1040호 7: 2009년 말 본문 및 한85.1에 해당 보유목적·용도 분류의 판단 규칙이 있다. 리스의 후속 개정 및 현대 한국어 표현과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1040호 8⑵: 2009년 말 본문 및 한85.1에 해당 보유목적·용도 분류의 판단 규칙이 있다. 리스의 후속 개정 및 현대 한국어 표현과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1040호 8⑷: 2009년 말 본문 및 한85.1에 해당 보유목적·용도 분류의 판단 규칙이 있다. 리스의 후속 개정 및 현대 한국어 표현과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1040호 8⑸: 2009년 말 본문 및 한85.1에 해당 보유목적·용도 분류의 판단 규칙이 있다. 리스의 후속 개정 및 현대 한국어 표현과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "b23ba7fb9494e4619203a219ac1581a9f70c1674ae437ad8ab4e37194169606e",
+  "context_sha256": "7b87891b88897d5036dcd52513d2b5cb87abe96e30981f7c255d35c5e0ac0c98",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 2,
+  "issue_history": [],
+  "content_sha256": "40a130f05c7b033dfed4e44350e5ab48eeadcb77928bd707de9d413bc938d90e"
+}

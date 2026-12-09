@@ -1,0 +1,193 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "9006703970035256fbf3fe62a9fcaec1a23218840a7fd75a4d1bcb2f43f56250",
+  "context_sha256": "a766fd5402a9b22322897e711551064d1f1092286816318257a1ccadb682170d",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1105",
+      "paragraph": "15",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990975&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "공정가치\n에서 처분부대원가를 뺀 금액과 장부금액 중 작은 금액으로 측정\n한다.",
+      "quote_sha256": "cd744d1feecef58b62170203f93810783ea4c6e9a4f0bed5fa2cac8d096f0f9a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1105",
+      "paragraph": "17",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990975&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "1년 이후에 매각될 것으로 예상된다면 처분부대원가는 현재가치",
+      "quote_sha256": "7d1e00966a884a4da15ff2fe2dc93e0165689c31d5e8aa825dccf72dd9fc3fd3",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1105",
+      "paragraph": "17",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990975&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "금융원가로서 당기손익으로 회계처리한다.",
+      "quote_sha256": "dfab011a056d111e74e2cc33b4d0725ed79dfa7db8efaa48459d43f2bf7fdf2e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1105",
+      "paragraph": "37",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990975&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "재측정하여 인식하는 평가손익은\n계속영업손익에 포함한다.",
+      "quote_sha256": "873fd0cc056ea2a36157a73c2dc5c45c7a8ea14651a14d27d6447778e452259e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1105",
+      "paragraph": "25",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990975&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 자산은 감가상각(또는 상각)하지 아니\n한다.",
+      "quote_sha256": "d21b923d03e0eced30793e91e5b836b49272edc0f8234b1bb6a8f53bbce7c724",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1105",
+      "paragraph": "25",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990975&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "매각예정으로 분류된 처분자산집단의 부채와 관련된 이자와\n기타 비용은 계속해서 인식한다.",
+      "quote_sha256": "6d5874b75f98404662a0bc310821e5bd98396d48803afd59eb9e50a36d486fe6",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2024-04-06 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 ①× ②○ ③○ ④○ ⑤○. 제1105호 측정·감가상각·표시 규칙에 해당 기간 실질 변경 없음.",
+    "판본 대조 — 시험 전 KASB 2023년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9570&fileSeq=1)과 현행의 제1105호 15·17·25·37 발췌를 확인했다. 44H와 제1113호 C1(2013-01-01)은 공정가치 정의 개정에 관한 것이다.",
+    "판본 계보 미확정 — basis[1,2](제1105호 15·17): 2014BV의 ‘순공정가치’, ‘매각부대원가’와 현행의 ‘처분부대원가를 뺀’, ‘처분부대원가’가 다르다. 44H 적용일과 해당 한국어 문언의 최초 적용일은 구분한다.",
+    "판단 규범 시행일 대조 — 제1105호 15: 2009년 말 본문 15와 한44A.1: 순공정가치(처분부대원가 차감)와 장부금액 중 작은 금액. 후속 공정가치 용어 변경은 이 규칙의 시행일과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "content_sha256": "58b1714a7dc78d9b120d90c68a93827f5484ebe9edf3dc7867056ce0f85a989d"
+}

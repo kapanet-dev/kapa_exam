@@ -1,0 +1,154 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "5bc4ca3cf8bc102812ae3a0d0209777b19cd0cf36ae255fb5c648ce6653f1293",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "99다17142",
+      "decision_on": "2001-03-13",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=191272",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 법정지상권의 경우 당사자 사이에 지료에 관한 협의가 있었다거나 법원에 의하여 지료가 결정되었다는 아무런 입증이 없다면, 법정지상권자가 지료를 지급하지 않았다고 하더라도 지료 지급을 지체한 것으로는 볼 수 없으므로 법정지상권자가 2년 이상의 지료를 지급하지 아니하였음을 이유로 하는 토지소유자의 지상권소멸청구는 이유가 없고, 지료액 또는 그 지급시기 등 지료에 관한 약정은 이를 등기하여야만 제3자에게 대항할 수 있는 것이고, 법원에 의한 지료의 결정은 당사자의 지료결정청구에 의하여 형식적 형성소송인 지료결정판결로 이루어져야 제3자에게도 그 효력이 미친다.",
+      "quote_sha256": "5f4a2b7fd948d02038104724e3820cc6f65ea53bb7fa0673341df147cf138f87",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2004다13533",
+      "decision_on": "2004-06-11",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83301",
+      "retrieved_at": "2026-11-21",
+      "quote": "[3] 토지에 관한 저당권 설정 당시 토지 소유자에 의하여 그 지상에 건물이 건축중이었던 경우, 법정지상권이 인정되기 위한 건물의 요건 및 그 건물이 미등기이더라도 법정지상권이 성립하는지 여부(적극)",
+      "quote_sha256": "f1862f54a731fe03b2916a44b90c7fd7623bd4ed309e6c46df6f5d1129633838",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "84다카1578, 1579",
+      "decision_on": "1985-02-26",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=206735",
+      "retrieved_at": "2026-11-21",
+      "quote": "건물소유를 위하여 법정지상권을 취득한 자로부터 경매에 의하여 그 건물의 소유권을 이전받은 경락인은 경락후 건물을 철거한다는 등의 매각조건하에서 경매되는 경우 등 특별한 사정이 없는 한 건물의 경락취득과 함께 위 지상권도 당연히 취득한다.",
+      "quote_sha256": "d8e72dc5950ccddf24474961590fe4db47295587d56f02d8964e09df3aeca483",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "95다52864",
+      "decision_on": "1996-04-26",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=198065",
+      "retrieved_at": "2026-11-21",
+      "quote": "기록에 의하여 살펴보면, 토지소유자인 원고가 위와 같은 특별한 사정에 대한 아무런 입증을 하지 아니하였음을 알 수 있으므로, 저당권에 기한 경매절차에서 이 사건 건물의 2층을 경락받은 소외 1이 위 건물만이 아니라 그에 종된 권리인 위 건물의 소유를 목적으로 한 법정지상권도 등기 없이 취득하였고, 또한 위 소외 1로부터 위 건물을 매수한 피고 1은 건물만이 아니라 위 법정지상권도 양수한 것이라고 한 원심의 인정판단은 모두 정당한 것으로 수긍이 가고, 거기에 소론과 같은 지상권에 관한 법리오해, 판단유탈, 이유모순, 심리미진 등의 위법이 없다.",
+      "quote_sha256": "d04ec2d5df3d677e2184a7e8923134332d591c4e9499e0454b56ea86e252bea5",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제33회 미등기건물·미확정 지료의 지체·경매매수인의 지상권 취득. 공식 정답 5. 시험일(2022-04-02) 현재 시행 법령을 적용한다.",
+    "ㄱㄴㄷ 순서, O=참·해당, X=거짓·비해당, ?=직접 판단 유보. 시험일 O O O / 2026-11-21 O O O.",
+    "ㄷ의 95다52864는 지상권 일반에 관한 문구만이 아니라 건물의 경락인이 법정지상권을 등기 없이 취득한 사안을 판시한다.",
+    "2026-11-21 국가법령정보센터 판례 상세 원문을 대조했다. 사건번호와 쟁점으로 확인한 범위이며 모든 후속 판결을 망라한 것은 아니다."
+  ],
+  "content_sha256": "62a787e5105a8ee8012044569e368001b947bbb7b02adcbcdc0fbdb4aaa673c0"
+}

@@ -1,0 +1,112 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "29",
+  "rows": [
+    {
+      "id": "compensation_law/29/01",
+      "classification": "agree",
+      "proposed": {
+        "id": "compensation_law/29/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "compensation-law-livelihood",
+        "secondary": [
+          "compensation-law-indirect"
+        ],
+        "confidence": "low",
+        "reason": "임대아파트 입주자의 주거이전비 포기각서(30점)가 중심이고 구역 밖 도로단절로 인한 영업손실(10점)은 별도다."
+      },
+      "blind": {
+        "id": "compensation_law/29/01",
+        "printed": 1,
+        "primary": "compensation-law-livelihood",
+        "secondary": [
+          "compensation-law-indirect"
+        ],
+        "confidence": "high",
+        "reason": "임시주거 제공과 포기각서에도 세입자 주거이전비를 청구할 수 있는지(30점)가 사업구역 밖 휴업보상(10점)에 앞선다."
+      }
+    },
+    {
+      "id": "compensation_law/29/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "compensation_law/29/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "compensation-law-sanctions",
+        "secondary": [
+          "compensation-law-litigation"
+        ],
+        "confidence": "low",
+        "reason": "징계절차(20점) 뒤 업무정지 취소소송에서 새로운 처분사유 추가 가능성(10점)을 묻는다."
+      },
+      "blind": {
+        "id": "compensation_law/29/02",
+        "printed": 2,
+        "primary": "compensation-law-sanctions",
+        "secondary": [
+          "compensation-law-litigation"
+        ],
+        "confidence": "high",
+        "reason": "명의대여 등을 이유로 한 법정 징계절차(20점)가 취소소송 중 처분사유 추가(10점)에 앞선다."
+      }
+    },
+    {
+      "id": "compensation_law/29/03",
+      "classification": "agree",
+      "proposed": {
+        "id": "compensation_law/29/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "compensation-law-individual",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "비준표와 다른 검증의견을 받아들인 개별지가 결정의 적법성을 판단한다."
+      },
+      "blind": {
+        "id": "compensation_law/29/03",
+        "printed": 3,
+        "primary": "compensation-law-individual",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "비준표로 산정한 가격을 인근 지가와의 균형 검증에 따라 조정할 수 있는지를 묻는다."
+      }
+    },
+    {
+      "id": "compensation_law/29/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "compensation_law/29/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "overlay_proposer": "model:gpt-6.2-astra",
+        "decision_id": "compensation-law-disclosure-committee--add",
+        "original_sha256": "6a278b4bd1ce45cfbaf7d09c5e9b63d1d91171f4433fe5c525b0c5a0835751cc",
+        "primary": "compensation-law-disclosure-committee",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "중앙·시군구 공시위원회의 설치, 구성, 심의사항과 운영을 직접 설명하는 경우다. 특정 공시가격의 결정 또는 불복 절차가 아니다."
+      },
+      "blind": {
+        "id": "compensation_law/29/04",
+        "printed": 4,
+        "primary": "compensation-law-disclosure-committee",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "중앙부동산가격공시위원회 자체의 구성·심의 기능을 직접 묻는다."
+      }
+    }
+  ]
+}

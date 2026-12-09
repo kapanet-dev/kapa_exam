@@ -1,0 +1,294 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "338ec39cd324073b63cbad2c95e71716f79c83896784109dc13e650e6aaa3fe6",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제256조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J256:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산의 소유자는 그 부동산에 부합한 물건의 소유권을 취득한다. 그러나 타인의 권원에 의하여 부속된 것은 그러하지 아니하다.",
+      "quote_sha256": "6eacac099f84baaeab1db57d3a8615fb04b7abbe1a430e716f8ec44886da3532",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제256조",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J256:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산의 소유자는 그 부동산에 부합한 물건의 소유권을 취득한다. 그러나 타인의 권원에 의하여 부속된 것은 그러하지 아니하다.",
+      "quote_sha256": "6eacac099f84baaeab1db57d3a8615fb04b7abbe1a430e716f8ec44886da3532",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제260조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J260:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①전4조의 규정에 의하여 동산의 소유권이 소멸한 때에는 그 동산을 목적으로 한 다른 권리도 소멸한다.",
+      "quote_sha256": "89912eb39bea0978998008bd0a7ae55cc019e23e1215c7a59b486c1aac43921d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제260조 제1항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J260:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①전4조의 규정에 의하여 동산의 소유권이 소멸한 때에는 그 동산을 목적으로 한 다른 권리도 소멸한다.",
+      "quote_sha256": "89912eb39bea0978998008bd0a7ae55cc019e23e1215c7a59b486c1aac43921d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제259조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J259:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①타인의 동산에 가공한 때에는 그 물건의 소유권은 원재료의 소유자에게 속한다. 그러나 가공으로 인한 가액의 증가가 원재료의 가액보다 현저히 다액인 때에는 가공자의 소유로 한다.",
+      "quote_sha256": "b5b87658ef1c2eb12a1dbf205fdd7b9b1f2ad7779a17891631e2c774c1ce1b02",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제259조 제1항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J259:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①타인의 동산에 가공한 때에는 그 물건의 소유권은 원재료의 소유자에게 속한다. 그러나 가공으로 인한 가액의 증가가 원재료의 가액보다 현저히 다액인 때에는 가공자의 소유로 한다.",
+      "quote_sha256": "b5b87658ef1c2eb12a1dbf205fdd7b9b1f2ad7779a17891631e2c774c1ce1b02",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제257조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J257:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "동산과 동산이 부합하여 훼손하지 아니하면 분리할 수 없거나 그 분리에 과다한 비용을 요할 경우에는 그 합성물의 소유권은 주된 동산의 소유자에게 속한다. 부합한 동산의 주종을 구별할 수 없는 때에는 동산의 소유자는 부합당시의 가액의 비율로 합성물을 공유한다.",
+      "quote_sha256": "b66a25677f87f801de4e21550628161c335d85a0586d054c3b0b765fd784d5cd",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제257조",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J257:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "동산과 동산이 부합하여 훼손하지 아니하면 분리할 수 없거나 그 분리에 과다한 비용을 요할 경우에는 그 합성물의 소유권은 주된 동산의 소유자에게 속한다. 부합한 동산의 주종을 구별할 수 없는 때에는 동산의 소유자는 부합당시의 가액의 비율로 합성물을 공유한다.",
+      "quote_sha256": "b66a25677f87f801de4e21550628161c335d85a0586d054c3b0b765fd784d5cd",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1985-12-24",
+      "case_number": "84다카2428",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=206064",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 부동산에 부합된 물건이 사실상 분리복구가 불가능하여 거래상 독립한 권리의 객체성을 상실하고 그 부동산과 일체를 이루는 부동산의 구성부분이 된 경우에는 타인이 권원에 의하여 이를 부합시킨 경우에도 그 물건의 소유권은 부동산의 소유자에게 귀속된다.",
+      "quote_sha256": "92a7cbdcac0179b5a18515dcca680f28c061a069482c901c6e3832c7a8ee722c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2014-03-28 공고일 현재 시행법. 시험일 2014-07-05. 공식 정답 1.",
+    "①–⑤(진술이 참 또는 문두의 분류에 해당=O, 거짓·비해당=X); ?=직접 근거 미확정. 공고일 OXXXX / 2026-11-21 OXXXX.",
+    "권원 있는 부속과 독립한 권리객체성이 소멸한 구성부분을 구별한다(84다카2428). 동산 가공·부합의 별도 귀속기준도 대조했다.",
+    "2026-11-21 국가법령정보센터 판례 한글주소·사건번호 상세와 쟁점별 사이트 내 목록을 대조했다. 발췌가 적용되는 범위만 판단했다."
+  ],
+  "content_sha256": "808e876a69b0d2b694c37f64258c40705eeb8d23f08ed32ea2799810372f27bb"
+}

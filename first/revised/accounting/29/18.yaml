@@ -1,0 +1,411 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "a47bfc38336189a93ffe6796788b92b4d5615017e1a75e938e8098b4dd757789",
+  "context_sha256": "7f2afd6cbf6085ba3ab5ee6cf9331561bb35b4b31512522a20051ddc5778ac9f",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "14",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "과거사건의 결과로 현재의무(법적의무나 의제의무)가 존재한\n다.",
+      "quote_sha256": "90ca77c4e3b2e898310d70e89ce7e85f075b881c8ed31e762275a5e1bbebc7b2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "14",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "해당 의무를 이행하기 위하여 경제적 효익이 있는 자원을 유\n출할 가능성이 높다.",
+      "quote_sha256": "2d07be637b494765acab368f434e57986ca96ee006830b4a0b35436895a84bc2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "14",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "해당 의무를 이행하기 위하여 필요한 금액을 신뢰성 있게 추\n정할 수 있다.",
+      "quote_sha256": "90ece9ca4799d9188e48f3625764e1971d2c0d6ebfe1945a9b5956bf86a9c569",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "24",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "의무 이행에 필요한 자원의 유출 가능성은 해당 의무 전체\n를 고려하여 판단한다.",
+      "quote_sha256": "397c6a6c1141ea18395a58f5a5769950bc474bed0560371fa9d5004957372788",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "18",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "미래 영업에서 생길 원가는 충당\n부채로 인식하지 아니한다.",
+      "quote_sha256": "96137c82481b69cbc1cb56a1e2421b74efa887871b898bd899c91da7bd05b9e0",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "68",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "회\n피 불가능 원가가 그 계약에서 받을 것으로 예상되는 경제적 효\n익을 초과하는 계약",
+      "quote_sha256": "c2bd581b8656c05ffdcb6edcca385a73f26d1afe2e15f9d2d1ef8bcd20d03fdf",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "10",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "기업이 전적으로 통제할 수는\n없는 하나 이상의 불확실한 미래 사건의 발생 여부로만 그 존재\n유무를 확인할 수 있는 잠재적 자산",
+      "quote_sha256": "cf6a300e653c72ad3fd15fc105b881dae278a41691b18bfe216e592e6d8dd8da",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "14",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=2025&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "과거사건의 결과로 현재의무(법적의무나 의제의무)가 존재한다.",
+      "quote_sha256": "2bb3658411c9f99408fbb1cc7396a4def5be96a741e61ced45aa88148791db76",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "14",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=2025&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "해당 의무를 이행하기 위하여 경제적 효익이 있는 자원을 유출할 가능성이 높다.",
+      "quote_sha256": "855d9e0d8b29ce98d70189a16257acc2ba1d80c8188114167055f7feba1bcec9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "14",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=2025&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "해당 의무를 이행하기 위하여 필요한 금액을 신뢰성 있게 추정할 수 있다.",
+      "quote_sha256": "af1020e34d833c2723bbf9d5f6065e0e8661f7bb0848f8e789aef45143690936",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "24",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=2025&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "의무 이행에 필요한 자원의 유출 가능성은 해당 의무 전체를 고려하여 판단한다.",
+      "quote_sha256": "4e33e38ac429899773ae2bf4d2f7faf31aee6a3bcb42f440a517fd945f27095d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "18",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=2025&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "미래 영업에서 생길 원가는 충당부채로 인식하지 아니한다.",
+      "quote_sha256": "3bfdb9721cfd2458b9d0ae63c49c419cf8811e74591e6bb922ac137912da9f8d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "68",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=2025&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "회피 불가능 원가가 그 계약에서 받을 것으로 예상되는 경제적 효익을 초과하는 계약",
+      "quote_sha256": "99e50f6bcfd6d328ca1420c5742e78169ed6ec812e948d5dd490cba123c84f79",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "10",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=2025&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "기업이 전적으로 통제할 수는 없는 하나 이상의 불확실한 미래 사건의 발생 여부로만 그 존재 유무를 확인할 수 있는 잠재적 자산",
+      "quote_sha256": "75ce3c3fd5bbdb1e7a57b98c3d327148bd3b809355a55f2bf517df5f0f6eed41",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 적용시점: 2017-11-29 (시험 공고일). 00.tex 대조: 역년, 상장기업 K-IFRS 계속 적용, 주어진 원가·수치 중요, 미제시 사항·법인세효과는 원칙적으로 배제.",
+    "양 시점 ①②④⑤ 참, ③ 거짓: 인식 요건, 유사 의무 전체, 미래 영업원가 제외, 손실부담계약 및 우발자산 정의. 2022년 시행 68A는 이행원가 범위를 명시했으나 ④의 정의는 그대로다.",
+    "당시 제1115호·제1109호·제1116호 의무 적용 전(조기 적용 가정 없음): 수익 제1011/1018호, 금융상품 제1039호, 리스 제1017호. 현행 의무 적용은 제1115호 C1, 제1109호 한7.1.1, 제1116호 C1 참조.",
+    "한국회계기준원 당시 시행중 통합본: https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=2025&fileSeq=2 (표준번호별 PDF).",
+    "구판 PDF에 텍스트층이 없는 문단은 같은 2017 시행중 HWP 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=2025&fileSeq=1의 해당 기준서로 대조.",
+    "판본 대조 — 당시 KASB HWP의 제1037호 10·14·18·24·68과 현행 본문에서 발췌를 대조했다. 105(2022-01-01)는 이행원가 68A, 경과규정 94A 및 69에 관한 개정이다.",
+    "판본 계보 미확정 — basis[1–7,8–14](제1037호 10·14·18·24·68): 2014BV의 표현(예: ‘또는 의제의무’, ‘미래영업을 위하여 발생하게 될 원가’)이 2017년 계열 HWP와 현행에서 달라졌다. 인식·정의 규범은 같으나 그 한글 문언의 최초 적용일은 확인하지 못했다."
+  ],
+  "content_sha256": "1774b87c77a98d56d1252ba759336beb1aac22d849d766d3c84d7974053c4d84"
+}

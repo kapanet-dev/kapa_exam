@@ -1,0 +1,607 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "617232fb9f0b63ba5773d1b331b96d9c82cbb958961c55f8bf6d348fa583d923",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제11조제2항",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 국유재산에는 사권을 설정하지 못한다. 다만, 일반재산에 대하여 대통령령으로 정하는 경우에는 그러하지 아니하다.",
+      "quote_sha256": "e70bf107e604a0f07af093c255c2880d6d7a0636ccfbdc7fc0a4700f035ff0d2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제6조",
+      "promulgation_number": "대통령령 제33180호",
+      "promulgated_on": "2022-12-30",
+      "effective_on": "2022-12-30",
+      "mst": "247119",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=247119&efYd=20230331&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제6조(사권 설정) 법 제11조제2항 단서에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다. <개정 2011.4.1>",
+      "quote_sha256": "1c23b1da7ba505c80729189ca1c9ae87ec546724096dd1cee386f714a2d7807a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제6조제1호",
+      "promulgation_number": "대통령령 제33180호",
+      "promulgated_on": "2022-12-30",
+      "effective_on": "2022-12-30",
+      "mst": "247119",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=247119&efYd=20230331&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 다른 법률 또는 확정판결(재판상 화해 등 확정판결과 같은 효력을 갖는 것을 포함한다)에 따라 일반재산에 사권(私權)을 설정하는 경우",
+      "quote_sha256": "0549495b121cb13cf468f2e181a9065c44e130d76b13adf7f2024f79147b9cf1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제20조제1항",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 국유재산에 관한 사무에 종사하는 직원은 그 처리하는 국유재산을 취득하거나 자기의 소유재산과 교환하지 못한다. 다만, 해당 총괄청이나 중앙관서의 장의 허가를 받은 경우에는 그러하지 아니하다. <개정 2011.3.30>",
+      "quote_sha256": "a1ed40186da35e5b3656a03d46e76974a45f63ef7a0ba02b7fd5fad8ad2ec381",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제18조제1항",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 국가 외의 자는 국유재산에 건물, 교량 등 구조물과 그 밖의 영구시설물을 축조하지 못한다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 그러하지 아니하다. <개정 2011.3.30, 2016.3.2, 2020.3.31>",
+      "quote_sha256": "c9dbd69436086030313c277adaa6fde63b89d10e3ac04993953a450d7d70c77d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제18조제1항제1호",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 기부를 조건으로 축조하는 경우",
+      "quote_sha256": "7f6bdd350f40528f5a391d86355eb0e10b864be40dd80513acb106871fb16b8d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제9조제1항",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 총괄청은 다음 연도의 국유재산의 관리ㆍ처분에 관한 계획의 작성을 위한 지침을 매년 4월 30일까지 중앙관서의 장에게 통보하여야 한다.",
+      "quote_sha256": "4488f126f78eaf5e127ba9067f14bb94b669984bef6208688e8c6ae742e59664",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제15조제1항",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 총괄청이나 중앙관서의 장등은 증권을 한국은행이나 대통령령으로 정하는 법인(이하 \"한국은행등\"이라 한다)으로 하여금 보관ㆍ취급하게 하여야 한다. <개정 2011.3.30>",
+      "quote_sha256": "d2a6858301a82a6c805bf7d22e3344b98423dfa9849c4d1ebcfa3d9e3706559a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제10조제1항",
+      "promulgation_number": "대통령령 제33180호",
+      "promulgated_on": "2022-12-30",
+      "effective_on": "2022-12-30",
+      "mst": "247119",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=247119&efYd=20230331&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제15조제1항에서 \"대통령령으로 정하는 법인\"이란 다음 각 호의 어느 하나에 해당하는 법인을 말한다. <개정 2010.11.15>",
+      "quote_sha256": "90d6fe77b89aab5000017a48d9ca5a5461a0e97455944b24e19be988591c7ec2",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제10조제1항제2호",
+      "promulgation_number": "대통령령 제33180호",
+      "promulgated_on": "2022-12-30",
+      "effective_on": "2022-12-30",
+      "mst": "247119",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=247119&efYd=20230331&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 한국예탁결제원",
+      "quote_sha256": "18fd2897aed806bedb3861af8b361c536768f32e52de5466ccb437022c38c7c4",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제11조제2항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 국유재산에는 사권을 설정하지 못한다. 다만, 일반재산에 대하여 대통령령으로 정하는 경우에는 그러하지 아니하다.",
+      "quote_sha256": "e70bf107e604a0f07af093c255c2880d6d7a0636ccfbdc7fc0a4700f035ff0d2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제6조",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288713&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제6조(사권 설정) 법 제11조제2항 단서에서 \"대통령령으로 정하는 경우\"란 다음 각 호의 어느 하나에 해당하는 경우를 말한다. <개정 2011.4.1>",
+      "quote_sha256": "1c23b1da7ba505c80729189ca1c9ae87ec546724096dd1cee386f714a2d7807a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제6조제1호",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288713&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 다른 법률 또는 확정판결(재판상 화해 등 확정판결과 같은 효력을 갖는 것을 포함한다)에 따라 일반재산에 사권(私權)을 설정하는 경우",
+      "quote_sha256": "0549495b121cb13cf468f2e181a9065c44e130d76b13adf7f2024f79147b9cf1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제20조제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 국유재산에 관한 사무에 종사하는 직원은 그 처리하는 국유재산을 취득하거나 자기의 소유재산과 교환하지 못한다. 다만, 해당 총괄청이나 중앙관서의 장의 허가를 받은 경우에는 그러하지 아니하다. <개정 2011.3.30>",
+      "quote_sha256": "a1ed40186da35e5b3656a03d46e76974a45f63ef7a0ba02b7fd5fad8ad2ec381",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제18조제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 국가 외의 자는 국유재산에 건물, 교량 등 구조물과 그 밖의 영구시설물을 축조하지 못한다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 그러하지 아니하다. <개정 2011.3.30, 2016.3.2, 2020.3.31, 2025.10.1, 2026.2.19>",
+      "quote_sha256": "2d5226c4354476fd2ab2212c9f1350f5936b6ba09a367eabae721cfbf1bac9c8",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제18조제1항제1호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 기부를 조건으로 축조하는 경우",
+      "quote_sha256": "7f6bdd350f40528f5a391d86355eb0e10b864be40dd80513acb106871fb16b8d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제9조제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 총괄청은 다음 연도의 국유재산의 관리ㆍ처분에 관한 계획의 작성을 위한 지침을 매년 4월 30일까지 중앙관서의 장에게 통보하여야 한다.",
+      "quote_sha256": "4488f126f78eaf5e127ba9067f14bb94b669984bef6208688e8c6ae742e59664",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제15조제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 총괄청이나 중앙관서의 장등은 증권을 한국은행이나 대통령령으로 정하는 법인(이하 \"한국은행등\"이라 한다)으로 하여금 보관ㆍ취급하게 하여야 한다. <개정 2011.3.30>",
+      "quote_sha256": "d2a6858301a82a6c805bf7d22e3344b98423dfa9849c4d1ebcfa3d9e3706559a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제10조제1항",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288713&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제15조제1항에서 \"대통령령으로 정하는 법인\"이란 다음 각 호의 어느 하나에 해당하는 법인을 말한다. <개정 2010.11.15>",
+      "quote_sha256": "90d6fe77b89aab5000017a48d9ca5a5461a0e97455944b24e19be988591c7ec2",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제10조제1항제2호",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288713&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 한국예탁결제원",
+      "quote_sha256": "18fd2897aed806bedb3861af8b361c536768f32e52de5466ccb437022c38c7c4",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "e008ace94e05cdee2ba25ba2b922c8589e762708489bbf6fcfc53bdbd45dba1c",
+  "open_points": [
+    "두 시점 풀이(2023-04-08 시험일 시행본 → 2026-11-21 시행본; 1·2·3·4·5 순서, O=참·해당·조건 충족, X=거짓·비해당, ?=유보): XXXXO → XXXXO."
+  ]
+}

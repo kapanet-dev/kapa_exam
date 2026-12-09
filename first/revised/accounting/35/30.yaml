@@ -1,0 +1,115 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "61cff15f4217ab1414e326e150351c39786cb1664ebf042f311f973276766c4d",
+  "context_sha256": "a766fd5402a9b22322897e711551064d1f1092286816318257a1ccadb682170d",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "26",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "취득한 자산의 공정가치가 더 명백한 경우를 제외하고\n는 취득한 자산의 원가를 제공한 자산의 공정가치로 측정한다.",
+      "quote_sha256": "c7435a3461b203274558b648c18d7abbc11e4c23d82ce6d068d8afd968c61b92",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "71",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "유형자산의 제거로 인하여 발생하는 손익은 순매각금액과 장부금\n액의 차이로 결정한다.",
+      "quote_sha256": "52cd91811b7ab3a5b7e0bd50b8954b9dc726e82bc400a20bfc693a042e35d7ba",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2024-04-06 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점: 한국 자산 가치(7,900)가 더 명백. 감평은 받은 자산 7,900+현금 3,000−장부 10,000=+900; 한국은 내준 자산 7,900−장부 8,000=−100(④). 현금 지급 3,000은 한국의 취득대가에 포함되며 한국 자기 자산의 처분손익에서 다시 빼지 않는다.",
+    "판본 대조 — 제1016호 26·71의 인용 구절은 KASB 2009년 말·2023년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9570&fileSeq=1) 및 현행에 공통된다. 81F의 26 개정은 앞부분의 공정가치 신뢰성 문구이며, 81J의 처분대가 개정은 72에 관한 것이다."
+  ],
+  "content_sha256": "58013553b24b96d4a79380b0c986197d85699ee387703adebc0754ca1dbbb61d"
+}

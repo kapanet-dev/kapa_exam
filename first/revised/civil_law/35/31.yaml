@@ -1,0 +1,278 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "426b2027d58f1bc396b110000f890390b159d5583f41371ab589b89e779fa0f4",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제264조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J264:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유자는 다른 공유자의 동의없이 공유물을 처분하거나 변경하지 못한다.",
+      "quote_sha256": "dd646d92d919f911e37d9fa85ee214dcdef333fc3466e63d65de9b904d3925d0",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제265조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J265:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유물의 관리에 관한 사항은 공유자의 지분의 과반수로써 결정한다. 그러나 보존행위는 각자가 할 수 있다.",
+      "quote_sha256": "a88868092a681bb4e8a117cdf6aaa4d7b3d8ba0f54c35d91cf284f7d917f8b71",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제266조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J266:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②공유자가 1년 이상 전항의 의무이행을 지체한 때에는 다른 공유자는 상당한 가액으로 지분을 매수할 수 있다.",
+      "quote_sha256": "3ae7b92e9b3943f01c3203e90892ba9d8d246bac72590ca2fb7e8aa085b42177",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2020-05-21",
+      "case_number": "2018다287522",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=226319",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤ 원고는 공유물을 독점적으로 점유하면서 원고의 공유지분권을 침해하고 있는 피고를 상대로 지분권에 기한 방해배제청구권을 행사함으로써 피고가 자의적으로 공유물을 독점하고 있는 위법 상태를 충분히 시정할 수 있다. 따라서 피고의 독점적 점유를 시정하기 위해 종래와 같이 피고로부터 공유물에 대한 점유를 빼앗아 원고에게 인도하는 방법, 즉 피고의 점유를 원고의 점유로 대체하는 방법을 사용하지 않더라도, 원고는 피고의 위법한 독점적 점유와 방해 상태를 제거하고 공유물이 본래의 취지에 맞게 공유자 전원의 공동 사용·수익에 제공되도록 할 수 있다.",
+      "quote_sha256": "796b65221f01d0eba592098568b8e8c2da4befe4ccfe71134cd7bfa199a956de",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2016-10-27",
+      "case_number": "2015다52978",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=183590",
+      "retrieved_at": "2026-11-21",
+      "quote": "민법 제267조는 “공유자가 그 지분을 포기하거나 상속인 없이 사망한 때에는 그 지분은 다른 공유자에게 각 지분의 비율로 귀속한다.”라고 규정하고 있다. 여기서 공유지분의 포기는 법률행위로서 상대방 있는 단독행위에 해당하므로, 부동산 공유자의 공유지분 포기의 의사표시가 다른 공유자에게 도달하더라도 이로써 곧바로 공유지분 포기에 따른 물권변동의 효력이 발생하는 것은 아니고, 다른 공유자는 자신에게 귀속될 공유지분에 관하여 소유권이전등기청구권을 취득하며, 이후 민법 제186조에 의하여 등기를 하여야 공유지분 포기에 따른 물권변동의 효력이 발생한다. 그리고 부동산 공유자의 공유지분 포기에 따른 등기는 해당 지분에 관하여 다른 공유자 앞으로 소유권이전등기를 하는 형태가 되어야 한다.",
+      "quote_sha256": "f5615be15bcdeea50b63153a1889a3a2b04cc3c8be9f7b79c2bbaab91de6f2a3",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2020-05-21",
+      "case_number": "2018다287522",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=226319",
+      "retrieved_at": "2026-11-21",
+      "quote": "원고는 공유물을 점유할 아무런 권리가 없는 제3자에 대해서는 소유자, 정확하게는 공유물에 대한 지분권자로서 공유물을 점유할 권원이 있는 자신에게 그 반환을 청구할 수 있지만, 공유자인 피고에 대해서는 소수지분권자에 불과하여 공유물을 단독으로 점유할 권원이 없다.",
+      "quote_sha256": "42c10e6e88417aa1c1505966674323912aff5b0e5cc156098bd8397527e385c5",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제264조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J264:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유자는 다른 공유자의 동의없이 공유물을 처분하거나 변경하지 못한다.",
+      "quote_sha256": "dd646d92d919f911e37d9fa85ee214dcdef333fc3466e63d65de9b904d3925d0",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제266조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J266:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②공유자가 1년 이상 전항의 의무이행을 지체한 때에는 다른 공유자는 상당한 가액으로 지분을 매수할 수 있다.",
+      "quote_sha256": "3ae7b92e9b3943f01c3203e90892ba9d8d246bac72590ca2fb7e8aa085b42177",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제35회 시험일 2024-04-06 시행법을 적용한다. 공식 정답 4.",
+    "12345 순서(O 참·해당, X 거짓·비해당, ? 직접 판단 유보). 시험일: X X X O X / 2026-11-21: X X X O X.",
+    "2018다287522 전합은 시험 전에 선고되었다. 공유자에 대한 인도와 방해배제, 외부 무단점유자에 대한 반환을 구별한다.",
+    "민법 시험일 시행본(MST 246569)과 현행본(MST 284415)의 해당 문언을 대조했다. 시행일은 인용 조항의 제정·개정법 부칙 기준이다.",
+    "2026-11-21 국가법령정보센터의 사건번호·쟁점별 조회와 상세 판결문에서 확인한 범위이다. 후속 판례의 전수 확인은 아니다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "fb2428b94d66197517cfc571eea9b638dff98b02141935e6fc732bcc389a6272"
+}

@@ -1,0 +1,335 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "economics",
+  "round": "22",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "economics/22/01",
+      "printed": 41,
+      "primary": "economics-scarcity",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "X 생산이 늘수록 생산가능곡선의 기울기 절댓값이 커지는 조합을 찾는다."
+    },
+    {
+      "id": "economics/22/02",
+      "printed": 42,
+      "primary": "economics-elasticity",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "가격 인상 후 총매출 감소에서 탄력적 수요를 판별한다."
+    },
+    {
+      "id": "economics/22/03",
+      "printed": 43,
+      "primary": "economics-gdp",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "명목 GDP를 디플레이터로 나눠 두 해의 실질 GDP 증가율을 구한다."
+    },
+    {
+      "id": "economics/22/04",
+      "printed": 44,
+      "primary": "economics-multiplier",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "저축 의욕 증가에 따른 케인즈 소득 감소와 고전학파의 조정 결과를 구별한다."
+    },
+    {
+      "id": "economics/22/05",
+      "printed": 45,
+      "primary": "economics-revealed",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "각 기 예산에서 다른 기에 고른 묶음을 구매할 수 있는지 검사해 약공리를 판별한다."
+    },
+    {
+      "id": "economics/22/06",
+      "printed": 46,
+      "primary": "economics-consumer-opt",
+      "secondary": [
+        "economics-indifference"
+      ],
+      "confidence": "high",
+      "reason": "완전대체에서 더 싼 재화를 택하는 모서리해가 정답을 가르며 무차별곡선의 성질도 독립 판단한다."
+    },
+    {
+      "id": "economics/22/07",
+      "printed": 47,
+      "primary": "economics-payments",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "자국 통화 절하 뒤 경상수지가 처음 악화되고 이후 개선되는 J곡선을 식별한다."
+    },
+    {
+      "id": "economics/22/08",
+      "printed": 48,
+      "primary": "economics-fx-parity",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "절대 구매력평가에서 실질환율은 1이지만 양국 인플레이션은 같을 필요가 없다."
+    },
+    {
+      "id": "economics/22/09",
+      "printed": 49,
+      "primary": "economics-risk-choice",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "기댓값과 확실성 등가의 차이를 위험프리미엄으로 구한다."
+    },
+    {
+      "id": "economics/22/10",
+      "printed": 50,
+      "primary": "economics-consumer-opt",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "X는 비재화이므로 예산을 Y에만 쓰는 모서리해가 최적이다."
+    },
+    {
+      "id": "economics/22/11",
+      "printed": 51,
+      "primary": "economics-multiplier",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "소득 증가분을 정부지출 증가분으로 나눠 지출승수를 구한다."
+    },
+    {
+      "id": "economics/22/12",
+      "printed": 52,
+      "primary": "economics-production",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "AK식에서 노동의 한계생산은 없고 자본의 한계생산과 산출의 자본비례성을 판단한다."
+    },
+    {
+      "id": "economics/22/13",
+      "printed": 53,
+      "primary": "economics-surplus",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "판매세로 줄어든 거래량과 세금 쐐기로 사중손실을 계산한다."
+    },
+    {
+      "id": "economics/22/14",
+      "printed": 54,
+      "primary": "economics-production",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "콥더글러스 한계생산이 요소투입 비율에 의존하며 L=K 경로에서 일정하다."
+    },
+    {
+      "id": "economics/22/15",
+      "printed": 55,
+      "primary": "economics-inflation",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "정부지출 증가의 수요견인 인플레이션을 비용인상 요인과 구별한다."
+    },
+    {
+      "id": "economics/22/16",
+      "printed": 56,
+      "primary": "economics-fiscal",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "정부지출이 일정할 때 조세와 국채 조달이 대등하다는 정리를 식별한다."
+    },
+    {
+      "id": "economics/22/17",
+      "printed": 57,
+      "primary": "economics-game",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "분배 규칙에 따라 두 참가자가 단독으로 요구액을 바꿀 유인이 없는 전략을 찾는다."
+    },
+    {
+      "id": "economics/22/18",
+      "printed": 58,
+      "primary": "economics-competition",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "자유 진입을 반영한 장기 경쟁가격이 장기평균비용 최소값과 같음을 이용한다."
+    },
+    {
+      "id": "economics/22/19",
+      "printed": 59,
+      "primary": "economics-money-supply",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "은행 초과지준을 구해 지준승수로 최대 예금통화 증가를 계산한다."
+    },
+    {
+      "id": "economics/22/20",
+      "printed": 60,
+      "primary": "economics-phillips",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "기대 형성 가정별 단기 정책효과와 자연실업률에서 수직인 장기곡선을 구별한다."
+    },
+    {
+      "id": "economics/22/21",
+      "printed": 61,
+      "primary": "economics-solow",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "1인당 저축과 감가상각이 같은 양의 균제상태 산출을 구한다."
+    },
+    {
+      "id": "economics/22/22",
+      "printed": 62,
+      "primary": "economics-monopsony",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "수요독점에서 적정 최저임금이 고용을 늘려도 평균요소비용까지 낮추지는 않는다."
+    },
+    {
+      "id": "economics/22/23",
+      "printed": 63,
+      "primary": "economics-externality",
+      "secondary": [
+        "economics-market-failure"
+      ],
+      "confidence": "medium",
+      "reason": "코즈 협상에 의한 외부효과 내부화가 판별점이며, 시장실패의 일반 정의와 정부개입 가능성도 별도다."
+    },
+    {
+      "id": "economics/22/24",
+      "printed": 64,
+      "primary": "economics-interest",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "피셔효과에 따라 기대물가상승률 증가가 명목금리를 올린다."
+    },
+    {
+      "id": "economics/22/25",
+      "printed": 65,
+      "primary": "economics-is-lm",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "IS곡선 위에서는 높은 금리로 계획지출이 감소해 재화 초과공급이 생긴다."
+    },
+    {
+      "id": "economics/22/26",
+      "printed": 66,
+      "primary": "economics-monopoly",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "독점이 MR=MC를 충족하는 탄력적 수요 구간을 판별한다."
+    },
+    {
+      "id": "economics/22/27",
+      "printed": 67,
+      "primary": "economics-cost",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "한계비용이 평균총비용보다 낮으면 평균총비용은 하락한다."
+    },
+    {
+      "id": "economics/22/28",
+      "printed": 68,
+      "primary": "economics-macro-schools",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "통화론·새고전·새케인즈·실물경기변동론의 정책 및 경기 관점을 비교한다."
+    },
+    {
+      "id": "economics/22/29",
+      "printed": 69,
+      "primary": "economics-money-demand",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "화폐수량설을 따른 중립성에서는 통화량 증가로 실업률이 하락하지 않는다."
+    },
+    {
+      "id": "economics/22/30",
+      "printed": 70,
+      "primary": "economics-ad-as",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "통화공급 증가가 총수요곡선을 우측으로 이동시키는지 판별한다."
+    },
+    {
+      "id": "economics/22/31",
+      "printed": 71,
+      "primary": "economics-monopolistic",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "독점적 경쟁의 자유 진입으로 장기 경제적 이윤이 사라진다."
+    },
+    {
+      "id": "economics/22/32",
+      "printed": 72,
+      "primary": "economics-labor-supply",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "임금 변화의 가격소비곡선으로 노동공급을 유도하고 후방굴절의 소득효과 우세를 판단한다."
+    },
+    {
+      "id": "economics/22/33",
+      "printed": 73,
+      "primary": "economics-mundell",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "완전자본이동으로 국내 금리가 세계금리에 고정되어 주어진 재화시장 균형소득은 변하지 않는다."
+    },
+    {
+      "id": "economics/22/34",
+      "printed": 74,
+      "primary": "economics-loanable",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "저축 공급과 투자 수요가 함께 증가해 거래량은 늘지만 금리 방향은 불확정이다."
+    },
+    {
+      "id": "economics/22/35",
+      "printed": 75,
+      "primary": "economics-public-goods",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "모든 가구의 공공재 한계지불의사를 수직 합산해 한계비용과 일치시킨다."
+    },
+    {
+      "id": "economics/22/36",
+      "printed": 76,
+      "primary": "economics-externality",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "피구세로 외부비용을 내부화해 자원배분을 개선할 수 있는지 판단한다."
+    },
+    {
+      "id": "economics/22/37",
+      "printed": 77,
+      "primary": "economics-intertemporal",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "두 기간의 소득·금리 변동에 따른 소비 배분을 시점 간 예산선에서 판단한다."
+    },
+    {
+      "id": "economics/22/38",
+      "printed": 78,
+      "primary": "economics-consumption",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "한계소비성향을 가처분소득 증가분에 대한 소비 증가분으로 식별한다."
+    },
+    {
+      "id": "economics/22/39",
+      "printed": 79,
+      "primary": "economics-price-discrimination",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "시장별 가격탄력성에 따른 독점 마크업을 적용해 차별가격을 구한다."
+    },
+    {
+      "id": "economics/22/40",
+      "printed": 80,
+      "primary": "economics-production",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "선형 생산기술의 완전대체성으로 요소 대체탄력성이 무한대임을 판단한다."
+    }
+  ],
+  "gaps": []
+}

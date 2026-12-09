@@ -1,0 +1,40 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "accounting/37/24",
+      "decision": "proposed",
+      "primary": "accounting-leases",
+      "secondary_accepted": [
+        "accounting-cash-flow"
+      ],
+      "reason": "리스약정일·소액리스 예외와 별도로 ㄹ은 지급액 성격별 영업·재무 현금흐름 분류를 요구한다."
+    },
+    {
+      "id": "accounting/37/26",
+      "decision": "blind",
+      "primary": "accounting-errors",
+      "secondary_accepted": [
+        "accounting-investment-property"
+      ],
+      "reason": "전기말 장부금액 차이는 정책변경으로 기초 이익잉여금에 소급 조정하고 당기 가치하락은 투자부동산 평가손익으로 별도 반영한다."
+    },
+    {
+      "id": "accounting/37/39",
+      "decision": "blind",
+      "primary": "accounting-cost-flow",
+      "secondary_accepted": [],
+      "reason": "기말재공품에 남은 재료·노무·간접원가를 합한 재공품 원가가 요구량이며 주어진 배부율은 노무원가 역산의 입력이다."
+    },
+    {
+      "id": "accounting/37/40",
+      "decision": "proposed",
+      "primary": "accounting-budget",
+      "secondary_accepted": [],
+      "reason": "판매계획에서 생산소요량과 목표재고를 반영한 원재료 구매예산을 구하며, 단계별 투입시점은 재료 소요량의 입력이다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

@@ -1,0 +1,191 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "103af581b465dd15b3525f0e199b47607728da438be8c9cca243e0e702e79857",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2016-07-07",
+      "case_number": "2014다2662",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=183029",
+      "retrieved_at": "2026-11-21",
+      "quote": "토지의 매수인이 아직 소유권이전등기를 마치지 않았더라도 매매계약의 이행으로 토지를 인도받은 때에는 매매계약의 효력으로서 이를 점유·사용할 권리가 있으므로, 매도인이 매수인에 대하여 그 점유·사용을 법률상 원인이 없는 이익이라고 하여 부당이득반환청구를 할 수는 없다. 이러한 법리는 대물변제 약정 등에 의하여 매매와 같이 부동산의 소유권을 이전받게 되는 사람이 이미 부동산을 점유·사용하고 있는 경우에도 마찬가지로 적용된다.",
+      "quote_sha256": "42d5fcbfe8295b7a2708d9a5310766f81a9ddfdae78587ec766bc4edacf15e28",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1993-10-08",
+      "case_number": "92다44503",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=201468",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 지적공부에 등록된 각 필지에 있어 그 토지의 소재, 지번, 지목, 지적,경계는 이 등록으로 특정되므로 인접한 토지 사이의 경계의 확정을 구하는 소송에서의 경계를 확정함에 있어서도 지적도가 기술적 착오로 잘못 작성되었다는 등의 특별한 사정이 없는 한 지적도상의 경계에 의하여야 한다.",
+      "quote_sha256": "eaee167bc5d30bbdebcd1d0b70f88f9119a9a670950c1d65cc20e01e78d7a962",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-08-25",
+      "case_number": "95다18659",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199058",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 토지소유권의 상실 원인이 되는 포락이라 함은 토지가 바닷물이나 하천법상의 적용 하천의 물에 개먹어 무너져 바다나 적용 하천에 떨어져 그 원상복구가 과다한 비용이 요하는 등 사회통념상 불가능한 상태에 이르렀을 때를 말하고, 그 원상회복의 불가능 여부는 포락 당시를 기준으로 결정되어야 한다.",
+      "quote_sha256": "a3f4c79f32224be10a71ad897f6b983dd4d025b200e465618b6901ea149b4d5e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2010-01-28",
+      "case_number": "2009다66990",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=215505",
+      "retrieved_at": "2026-11-21",
+      "quote": "신축건물의 소유권은 원칙적으로 자기의 노력과 재료를 들여 이를 건축한 사람이 원시적으로 취득하는 것이나, 건물신축도급계약에서 수급인이 자기의 노력과 재료를 들여 건물을 완성하더라도 도급인과 수급인 사이에 도급인 명의로 건축허가를 받아 소유권보존등기를 하기로 하는 등 완성된 건물의 소유권을 도급인에게 귀속시키기로 합의한 경우에는 그 건물의 소유권은 도급인에게 원시적으로 귀속되고, 이때 신축건물이 집합건물로서 여러 사람이 공동으로 건축주가 되어 도급계약을 체결한 것이라면, 그 집합건물의 각 전유부분 소유권이 누구에게 원시적으로 귀속되느냐는 공동 건축주들 사이의 약정에 따라야 한다.",
+      "quote_sha256": "c813f89bb510ff4e73287b2c598ca2637d42fefcf70b47b5b94f4da400a50eab",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2003-03-28",
+      "case_number": "2003다5917",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194597",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 소유권에 기한 방해배제청구권에 있어서 '방해'라 함은 현재에도 지속되고 있는 침해를 의미하고, 법익 침해가 과거에 일어나서 이미 종결된 경우에 해당하는 '손해'의 개념과는 다르다 할 것이어서, 소유권에 기한 방해배제청구권은 방해결과의 제거를 내용으로 하는 것이 되어서는 아니 되며(이는 손해배상의 영역에 해당한다 할 것이다) 현재 계속되고 있는 방해의 원인을 제거하는 것을 내용으로 한다.",
+      "quote_sha256": "ab4ea3054a8938171b4cf59c53f21b6a5a493413cf3d49937e8816da34b2ca95",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고 제2020-053호로 연기된 2020-06-13 시험 시행일 현재 시행 중인 법률을 적용한다(당초 3월 7일이 아님). 원정답 1.",
+    "②는 지적도가 기술적 착오로 잘못 작성된 경우를 제외한다는 뜻이다. ③의 포락은 단순 침수와 다르다.",
+    "판단 순서 ①②③④⑤ (O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 2020-06-13 XOOOO / 2026-11-21 XOOOO.",
+    "2026-11-21 국가법령정보센터의 공식 원문을 대조한 작성자 초안이다. 쟁점별로 확인한 범위이며 후속 판결을 망라한 독립 검증은 아니다.",
+    "다듬기 후보(선택): 지적도상의 경계를 따를 수 없는 예외를 명시한다. 철회 이유: 지적공부에 의한 경계 확정의 원칙을 묻고 지적도 작성 착오를 시사하는 사정은 없다."
+  ],
+  "content_sha256": "77405ab7e866d6a00abfa063e2c4c48a49336954f0e4cc759959fb366d4775b5"
+}

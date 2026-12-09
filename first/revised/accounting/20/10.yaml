@@ -1,0 +1,116 @@
+{
+  "status": "valid",
+  "answer": 5,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "16⑴",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9852&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "매입할인과\n리베이트를차감한구입가격",
+      "quote_sha256": "6dc474a7636fecfa56ebae7f49af7124d81a7d83367c9ad18afb72c49fb0dff1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "17⑷",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9852&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "설치원가및조립원가",
+      "quote_sha256": "be071a9559e7cb4dfbf5fba30b3dd1b2ac3c6b40df6a060eda26563136b147ae",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "당시·현행 ⑤. 일반 구입을 전제로 지급기한인 인도 후 2개월을 넘겨 현금할인을 받지 않았다. 취득원가=100,000+30,000=130,000. 정상 신용기간을 초과하는 금융거래가 따로 주어지지 않는다.",
+    "당시 처리 대조 위치: KASB 종전 제05호 11·16 — https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=870&fileSeq=2. 종전 K-GAAP 원문은 네 자리 K-IFRS 근거 필드와 구분하며, 통합 자료의 후일 수정사항은 출제기준으로 소급하지 않는다.",
+    "비교 기준: 당시 K-GAAP 2009-07-05(시험일; 원문 공통 지시문은 K-IFRS 적용 제외), 현행 K-IFRS 2026-11-21. 당시 기준서의 개별 판본이 확인되지 않은 부분은 공식 정답과 잠정 풀이를 구분해 적었다.",
+    "2026-12-07 독립 대조 완료 — ⑤. 할인기한이 지나 할인이 없고 조립·설치는 필수다. 종전 제5호 및 제1016호 16·17에 따라 130,000원이다."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "213b96f44f42d68549bf0b97229e7d9813618f343b861afe6b7a675456bbf55d",
+  "context_sha256": "2da639c81e1c5a1d1a34136d27faf7594905724e8a1950b0d92696850d925061",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "9ffe93b87ee0a3b909673466e9fdea90a1c407e7acc46f7ccf1795f9c76219b4"
+}

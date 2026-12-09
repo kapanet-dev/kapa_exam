@@ -1,0 +1,115 @@
+{
+  "status": "valid",
+  "answer": 1,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.4.4",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "금융자산 전체나 일부의 회수를 합리적으로 예상할 수 없는 경우\n에는 해당 금융자산의 총 장부금액을 직접 줄인다.",
+      "quote_sha256": "d879bef379d6d2d920a31f3819417877fb90ed60f93629b58cedef153b8020a9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.5.8",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "보고기간 말에 이 기준서에 따라 인식해야 하는 금액으로 손실충\n당금을 조정하기 위한 기대신용손실액(또는 환입액)은 손상차손\n(환입)으로 당기손익에 인식한다.",
+      "quote_sha256": "0cd6d6859ff7980361a3f067b14d1cfa920d351067d73c28da4174da67799de5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2010-04-30(공고일, 의무 도입 전이지만 00.tex가 K-IFRS 계속 적용을 명시), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1039 문단 58·63 — KASB 2009년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시 ①, 현행도 기말 손실충당금 추정치를 주면 ①. 기초 372,000−제각 325,000=47,000; 기말 255,800까지 208,800 인식, 제각채권 회수익 85,000을 빼 순이익 123,800 감소(회수액을 충당금에 먼저 복원해도 동일). 발생손실에서 기대신용손실로 바뀌나 주어진 기말 필요액을 이용하는 조정식은 유지."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "8d3cf7e2dc98d0693c5c4844f777520f511ae528330b8372e47a1297aff92e05",
+  "context_sha256": "7b87891b88897d5036dcd52513d2b5cb87abe96e30981f7c255d35c5e0ac0c98",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "023dbb8bacc86e395259cf07a4798884891aa68bd035fcfd18660d768d228ebb"
+}

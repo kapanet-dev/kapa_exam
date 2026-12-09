@@ -1,0 +1,79 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "26",
+  "rows": [
+    {
+      "id": "appraisal_practice/26/01",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "appraisal-practice-reconcile",
+      "secondary": [],
+      "secondary_pending": [
+        "appraisal-practice-buildings",
+        "appraisal-practice-mass"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "appraisal_practice/26/02",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "appraisal-practice-leasehold-rights",
+      "secondary": [
+        "appraisal-practice-reconcile"
+      ],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "appraisal_practice/26/03",
+      "state": "pending_adjudication",
+      "classification": "disagree"
+    },
+    {
+      "id": "appraisal_practice/26/04",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "appraisal-practice-auction",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ]
+}

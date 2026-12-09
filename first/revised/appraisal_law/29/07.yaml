@@ -1,0 +1,927 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "befb6e3cc962ed1a46ff3df29aee1169e019b4dbd6ddd9198fa70ee683ba8dab",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제41조제5항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J41:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "⑤법 제47조제7항 각 호 외의 부분 전단에서 “대통령령으로 정하는 건축물 또는 공작물”이란 다음 각 호의 것을 말한다. 다만, 다음 각 호에 규정된 범위에서 특별시ㆍ광역시ㆍ특별자치시ㆍ특별자치도ㆍ시 또는 군의 도시ㆍ군계획조례로 따로 허용범위를 정하는 경우에는 그에 따른다.",
+      "quote_sha256": "61ea1e069646bfd906385ef59d7c0af68e5999d08d11e542a8bfa79959773f68",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제41조제5항제2호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J41:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "2. 「건축법 시행령」 별표 1 제3호의 제1종근린생활시설로서 3층 이하인 것",
+      "quote_sha256": "166b197a9781416d2943720fdc4664524a1b7bf3ca45b1f3dda07787fe46717d",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제41조제5항제2호의2",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2009-07-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J41:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "2의2. 「건축법 시행령」 별표 1 제4호의 제2종 근린생활시설(같은 호 거목, 더목 및 러목은 제외한다)로서 3층 이하인 것",
+      "quote_sha256": "9df0cb5b34398c2b4b8835ace63684bab4d48e02d4668cd7de06bb28121fa23d",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제3호라목",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "1992-06-01",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171205713",
+      "retrieved_at": "2026-11-21",
+      "quote": "의원, 치과의원",
+      "quote_sha256": "89881eb2af64f57625b2558544f8e9c719fd0a4dfb7c930ebbbf5b2798f4b6d8",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제41조제5항",
+      "promulgation_number": "대통령령 제28326호",
+      "promulgated_on": "2017-09-19",
+      "effective_on": "2003-01-01",
+      "mst": "197563",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=197563&efYd=20170922&efGubun=Y&ancYd=20170919&ancNo=28326&nwJoYnInfo=N&ancYnChk=0#J41:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤법 제47조제7항 각 호 외의 부분 전단에서 “대통령령으로 정하는 건축물 또는 공작물”이란 다음 각 호의 것을 말한다. 다만, 다음 각 호에 규정된 범위에서 특별시ㆍ광역시ㆍ특별자치시ㆍ특별자치도ㆍ시 또는 군의 도시ㆍ군계획조례로 따로 허용범위를 정하는 경우에는 그에 따른다.",
+      "quote_sha256": "61ea1e069646bfd906385ef59d7c0af68e5999d08d11e542a8bfa79959773f68",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제41조제5항제2호",
+      "promulgation_number": "대통령령 제28326호",
+      "promulgated_on": "2017-09-19",
+      "effective_on": "2003-01-01",
+      "mst": "197563",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=197563&efYd=20170922&efGubun=Y&ancYd=20170919&ancNo=28326&nwJoYnInfo=N&ancYnChk=0#J41:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 「건축법 시행령」 별표 1 제3호의 제1종근린생활시설로서 3층 이하인 것",
+      "quote_sha256": "166b197a9781416d2943720fdc4664524a1b7bf3ca45b1f3dda07787fe46717d",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제41조제5항제2호의2",
+      "promulgation_number": "대통령령 제28326호",
+      "promulgated_on": "2017-09-19",
+      "effective_on": "2009-07-07",
+      "mst": "197563",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=197563&efYd=20170922&efGubun=Y&ancYd=20170919&ancNo=28326&nwJoYnInfo=N&ancYnChk=0#J41:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2의2. 「건축법 시행령」 별표 1 제4호의 제2종 근린생활시설(같은 호 거목, 더목 및 러목은 제외한다)로서 3층 이하인 것",
+      "quote_sha256": "9df0cb5b34398c2b4b8835ace63684bab4d48e02d4668cd7de06bb28121fa23d",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제3호라목",
+      "promulgation_number": "대통령령 제28397호",
+      "promulgated_on": "2017-10-24",
+      "effective_on": "1992-06-01",
+      "mst": "198305",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=31646865",
+      "retrieved_at": "2026-11-21",
+      "quote": "의원, 치과의원",
+      "quote_sha256": "89881eb2af64f57625b2558544f8e9c719fd0a4dfb7c930ebbbf5b2798f4b6d8",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제41조제5항제1호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J41:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "1. 「건축법 시행령」 별표 1 제1호 가목의 단독주택으로서 3층 이하인 것",
+      "quote_sha256": "945b41adae802abe0c30afbc1ef124bf6ca0db3cc376bede53c1aaeee052ac9b",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제1호다목",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "1999-05-09",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171205713",
+      "retrieved_at": "2026-11-21",
+      "quote": "다. 다가구주택:",
+      "quote_sha256": "0761e9e9f1b7d3da792db7f3a0e32a6330b69d1e59c864a74a9495c2ccb8c0f0",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제41조제5항제1호",
+      "promulgation_number": "대통령령 제28326호",
+      "promulgated_on": "2017-09-19",
+      "effective_on": "2003-01-01",
+      "mst": "197563",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=197563&efYd=20170922&efGubun=Y&ancYd=20170919&ancNo=28326&nwJoYnInfo=N&ancYnChk=0#J41:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 「건축법 시행령」 별표 1 제1호 가목의 단독주택으로서 3층 이하인 것",
+      "quote_sha256": "945b41adae802abe0c30afbc1ef124bf6ca0db3cc376bede53c1aaeee052ac9b",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제1호다목",
+      "promulgation_number": "대통령령 제28397호",
+      "promulgated_on": "2017-10-24",
+      "effective_on": "1999-05-09",
+      "mst": "198305",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=31646865",
+      "retrieved_at": "2026-11-21",
+      "quote": "다. 다가구주택:",
+      "quote_sha256": "0761e9e9f1b7d3da792db7f3a0e32a6330b69d1e59c864a74a9495c2ccb8c0f0",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제47조제7항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=N&ancYnChk=0#J47:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑦ 제1항에 따라 매수 청구를 한 토지의 소유자는 다음 각 호의 어느 하나에 해당하는 경우 제56조에 따른 허가를 받아 대통령령으로 정하는 건축물 또는 공작물을 설치할 수 있다. 이 경우 제54조, 제58조와 제64조는 적용하지 아니한다.",
+      "quote_sha256": "abdb10cf6858681fc4246c05f8cfa65cddf4f61f15291d3af7e32f70b51e650e",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제47조제7항제2호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=N&ancYnChk=0#J47:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 제6항에 따라 매수 결정을 알린 날부터 2년이 지날 때까지 해당 토지를 매수하지 아니하는 경우",
+      "quote_sha256": "ca2d907568ed05f31edb8271b51508145749eeac21fd434d7afb6575a02f8de9",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제4호차목",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2023-09-12",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171205713",
+      "retrieved_at": "2026-11-21",
+      "quote": "장의사, 동물병원, 동물미용실",
+      "quote_sha256": "9d52360e16c0a3d5830a0b48245887edca9520010d0eb25938b8817e4c73e221",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제3호카목",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2023-09-12",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171205713",
+      "retrieved_at": "2026-11-21",
+      "quote": "합계가 300제곱미터 미만인 것",
+      "quote_sha256": "d2ac39d696c243a49f126b20375eff1eb658b2f2ca55e5f2d68ede83e0405cf5",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제3호카목",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2023-09-12",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171205713",
+      "retrieved_at": "2026-11-21",
+      "quote": "카. 동물병원",
+      "quote_sha256": "db251df9b08fe1d2249d5ce76335678592706691e01e8a3ac8bbc0377aa7695a",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제4호차목",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2023-09-12",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171205713",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 밖에 이와 유사한 것(제1종 근린생활시설",
+      "quote_sha256": "7522aae4c1fdfabbc0024dc0112b58c46537935dc6ca28d13531c9fa29ad16ea",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제47조제7항",
+      "promulgation_number": "법률 제14839호",
+      "promulgated_on": "2017-07-26",
+      "effective_on": "2003-01-01",
+      "mst": "195224",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=195224&efYd=20170726&efGubun=Y&ancYd=20170726&ancNo=14839&nwJoYnInfo=N&ancYnChk=0#J47:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑦ 제1항에 따라 매수 청구를 한 토지의 소유자는 다음 각 호의 어느 하나에 해당하는 경우 제56조에 따른 허가를 받아 대통령령으로 정하는 건축물 또는 공작물을 설치할 수 있다. 이 경우 제54조, 제58조와 제64조는 적용하지 아니한다.",
+      "quote_sha256": "abdb10cf6858681fc4246c05f8cfa65cddf4f61f15291d3af7e32f70b51e650e",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제47조제7항제2호",
+      "promulgation_number": "법률 제14839호",
+      "promulgated_on": "2017-07-26",
+      "effective_on": "2003-01-01",
+      "mst": "195224",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=195224&efYd=20170726&efGubun=Y&ancYd=20170726&ancNo=14839&nwJoYnInfo=N&ancYnChk=0#J47:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 제6항에 따라 매수 결정을 알린 날부터 2년이 지날 때까지 해당 토지를 매수하지 아니하는 경우",
+      "quote_sha256": "ca2d907568ed05f31edb8271b51508145749eeac21fd434d7afb6575a02f8de9",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제4호차목",
+      "promulgation_number": "대통령령 제28397호",
+      "promulgated_on": "2017-10-24",
+      "effective_on": "1992-06-01",
+      "mst": "198305",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=31646865",
+      "retrieved_at": "2026-11-21",
+      "quote": "장의사, 동물병원, 동물미용실",
+      "quote_sha256": "9d52360e16c0a3d5830a0b48245887edca9520010d0eb25938b8817e4c73e221",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제4호러목",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "1993-08-09",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171205713",
+      "retrieved_at": "2026-11-21",
+      "quote": "러. 안마시술소, 노래연습장",
+      "quote_sha256": "e74c96b135d90666227411a637acc1fa96af1bec27fdf11df94373c494abd901",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제4호러목",
+      "promulgation_number": "대통령령 제28397호",
+      "promulgated_on": "2017-10-24",
+      "effective_on": "1993-08-09",
+      "mst": "198305",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=31646865",
+      "retrieved_at": "2026-11-21",
+      "quote": "러. 안마시술소, 노래연습장",
+      "quote_sha256": "e74c96b135d90666227411a637acc1fa96af1bec27fdf11df94373c494abd901",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제41조제5항제3호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J41:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "3. 공작물",
+      "quote_sha256": "c5df5ec4745f32489dbc184d81c69fff7c3f443c94c2568879dba742e0f36d77",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제15호가목",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2013-05-31",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=171205713",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 일반숙박시설 및 생활숙박시설",
+      "quote_sha256": "5baba2a743b6d251941eba00499825c5c8e5612dbac906e03e7d97e999b3fb11",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제41조제5항제3호",
+      "promulgation_number": "대통령령 제28326호",
+      "promulgated_on": "2017-09-19",
+      "effective_on": "2003-01-01",
+      "mst": "197563",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=197563&efYd=20170922&efGubun=Y&ancYd=20170919&ancNo=28326&nwJoYnInfo=N&ancYnChk=0#J41:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 공작물",
+      "quote_sha256": "c5df5ec4745f32489dbc184d81c69fff7c3f443c94c2568879dba742e0f36d77",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제15호가목",
+      "promulgation_number": "대통령령 제28397호",
+      "promulgated_on": "2017-10-24",
+      "effective_on": "2013-05-31",
+      "mst": "198305",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=31646865",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 일반숙박시설 및 생활숙박시설",
+      "quote_sha256": "5baba2a743b6d251941eba00499825c5c8e5612dbac906e03e7d97e999b3fb11",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 3,
+  "issue_history": [],
+  "open_points": [
+    "출제 당시(2017-11-29 시행 기준, 공식 정답 ③): ①× ②× ③○ ④× ⑤× / 기준일 원문: ①× ②× ③○ ④× ⑤×.",
+    "동물병원은 기준일에는 바닥면적 합계 300㎡ 미만이면 제1종, 그 밖에는 제2종의 해당 시설이며 두 경우 모두 3층 이하로 허용된다. 다가구주택의 용도 분류상 층수 완화는 제1호가목에 한정한 매수청구 특례를 넓히지 않는다.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "시행일 검토표 {\"ref\":\"basis:1\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제41조제5항\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"장기미집행 부지에서 허용되는 건축물·공작물의 범위 및 조례의 별도 허용 범위\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380035&chrClsCd=010202\",\"targets\":[\"choice:1\",\"choice:2\",\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:2\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제41조제5항제2호\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"3층 이하 제1종 근린생활시설\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380035&chrClsCd=010202\",\"targets\":[\"choice:1\",\"choice:3\",\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:3\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제41조제5항제2호의2\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2009-07-07\",\"citation\":\"대통령령 제21625호 부칙 제1조 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=95325&efYd=20090707\",\"note\":\"제41조제5항제2호의2: 3층 이하 제2종 근린생활시설 허용, 동물병원은 포함하고 노래연습장은 제외. 2009-07-16 개정은 파목(고시원) 제외만 추가.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380035&chrClsCd=010202\",\"classification_url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=95372&efYd=20090707\",\"targets\":[\"choice:1\",\"choice:3\",\"choice:4\",\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:4\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제3호라목\",\"mst\":\"291715\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"1992-06-01\",\"citation\":\"대통령령 제13655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8379&efYd=19920601\",\"note\":\"치과의원을 제1종 근린생활시설에 분류; 구 제4호 가목에서 이동\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8379&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152357013&bylClsCd=110201\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:5\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제41조제5항\",\"mst\":\"197563\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"장기미집행 부지에서 허용되는 건축물·공작물의 범위 및 조례의 별도 허용 범위\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=197563&joSeq=71908587&chrClsCd=010202\",\"targets\":[\"choice:1\",\"choice:2\",\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:6\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제41조제5항제2호\",\"mst\":\"197563\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"3층 이하 제1종 근린생활시설\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=197563&joSeq=71908587&chrClsCd=010202\",\"targets\":[\"choice:1\",\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:7\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제41조제5항제2호의2\",\"mst\":\"197563\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2009-07-07\",\"citation\":\"대통령령 제21625호 부칙 제1조 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=95325&efYd=20090707\",\"note\":\"제41조제5항제2호의2: 3층 이하 제2종 근린생활시설 허용, 동물병원은 포함하고 노래연습장은 제외. 2009-07-16 개정은 파목(고시원) 제외만 추가.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=197563&joSeq=71908587&chrClsCd=010202\",\"classification_url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=95372&efYd=20090707\",\"targets\":[\"choice:1\",\"choice:3\",\"choice:4\",\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:8\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제3호라목\",\"mst\":\"198305\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"1992-06-01\",\"citation\":\"대통령령 제13655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8379&efYd=19920601\",\"note\":\"치과의원을 제1종 근린생활시설에 분류; 구 제4호 가목에서 이동\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8379&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152357013&bylClsCd=110201\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:9\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제41조제5항제1호\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"3층 이하 단독주택\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380035&chrClsCd=010202\",\"targets\":[\"choice:2\",\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:10\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제1호다목\",\"mst\":\"291715\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"1999-05-09\",\"citation\":\"대통령령 제16284호 부칙 제1항 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8509&efYd=19990509\",\"note\":\"다가구주택을 별표 1의 단독주택으로 분류; 세부 요건과는 구별\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8509&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152785005&bylClsCd=110201\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:11\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제41조제5항제1호\",\"mst\":\"197563\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"3층 이하 단독주택\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=197563&joSeq=71908587&chrClsCd=010202\",\"targets\":[\"choice:2\",\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:12\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제1호다목\",\"mst\":\"198305\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"1999-05-09\",\"citation\":\"대통령령 제16284호 부칙 제1항 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8509&efYd=19990509\",\"note\":\"다가구주택을 별표 1의 단독주택으로 분류; 세부 요건과는 구별\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8509&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152785005&bylClsCd=110201\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:13\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제47조제7항\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"제정법 제47조제7항제2호의 매수 지연 시 허가를 받아 건축물·공작물을 설치할 수 있다는 근거. 2015-12-29 제13681호는 제54조 적용 제외를 추가했을 뿐 허용 규범 도입이 아니다.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835415&chrClsCd=010202\",\"targets\":[\"choice:3\"],\"later_amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=178184&chrClsCd=010202\"}",
+    "시행일 검토표 {\"ref\":\"basis:14\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제47조제7항제2호\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"매수결정 통지 후 2년 내 미매수 사유\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835415&chrClsCd=010202\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:15\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제4호차목\",\"mst\":\"291715\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2023-09-12\",\"citation\":\"대통령령 제33717호 부칙 제1조 본문·제6조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=254685&efYd=20230912\",\"note\":\"동물병원 등의 제2종 분류에서 같은 건축물 기준 300㎡ 미만인 제1종 대상을 제외\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=254685&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=133359441&bylClsCd=110201\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:16\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제3호카목\",\"mst\":\"291715\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2023-09-12\",\"citation\":\"대통령령 제33717호 부칙 제1조 본문·제6조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=254685&efYd=20230912\",\"note\":\"면적 합계 300㎡ 미만 동물병원 등을 제1종 근린생활시설로 새로 분류\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=254685&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=133359441&bylClsCd=110201\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:17\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제3호카목\",\"mst\":\"291715\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2023-09-12\",\"citation\":\"대통령령 제33717호 부칙 제1조 본문·제6조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=254685&efYd=20230912\",\"note\":\"면적 합계 300㎡ 미만 동물병원 등을 제1종 근린생활시설로 새로 분류\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=254685&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=133359441&bylClsCd=110201\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:18\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제4호차목\",\"mst\":\"291715\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2023-09-12\",\"citation\":\"대통령령 제33717호 부칙 제1조 본문·제6조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=254685&efYd=20230912\",\"note\":\"동물병원 등의 제2종 분류에서 같은 건축물 기준 300㎡ 미만인 제1종 대상을 제외\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=254685&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=133359441&bylClsCd=110201\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:19\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제47조제7항\",\"mst\":\"195224\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"제정법 제47조제7항제2호의 매수 지연 시 허가를 받아 건축물·공작물을 설치할 수 있다는 근거. 2015-12-29 제13681호는 제54조 적용 제외를 추가했을 뿐 허용 규범 도입이 아니다.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=195224&joSeq=60059765&chrClsCd=010202\",\"targets\":[\"choice:3\"],\"later_amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=178184&chrClsCd=010202\"}",
+    "시행일 검토표 {\"ref\":\"basis:20\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제47조제7항제2호\",\"mst\":\"195224\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"매수결정 통지 후 2년 내 미매수 사유\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=195224&joSeq=60059765&chrClsCd=010202\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:21\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제4호차목\",\"mst\":\"198305\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"1992-06-01\",\"citation\":\"대통령령 제13655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8379&efYd=19920601\",\"note\":\"개정 전 동물병원은 제2종 근린생활시설; 동물미용실 추가와 분류 조호 이동은 그 판단과 무관\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8379&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152357013&bylClsCd=110201\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:22\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제4호러목\",\"mst\":\"291715\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"1993-08-09\",\"citation\":\"대통령령 제13953호 부칙 제1항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8384&efYd=19930809\",\"note\":\"노래연습장을 제2종 근린생활시설에 편입; 해당 호 내 위치 이동과 구별\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8384&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152359349&bylClsCd=110201\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:23\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제4호러목\",\"mst\":\"198305\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"1993-08-09\",\"citation\":\"대통령령 제13953호 부칙 제1항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8384&efYd=19930809\",\"note\":\"노래연습장을 제2종 근린생활시설에 편입; 해당 호 내 위치 이동과 구별\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8384&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152359349&bylClsCd=110201\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:24\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제41조제5항제3호\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"공작물 허용\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380035&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:25\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제15호가목\",\"mst\":\"291715\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2013-05-31\",\"citation\":\"대통령령 제24568호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140736&efYd=20130531\",\"note\":\"생활숙박시설을 숙박시설에 명시; 신고 요건 부가와 구별\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=140736&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:26\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제41조제5항제3호\",\"mst\":\"197563\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"공작물 허용\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=197563&joSeq=71908587&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:27\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제15호가목\",\"mst\":\"198305\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2013-05-31\",\"citation\":\"대통령령 제24568호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140736&efYd=20130531\",\"note\":\"생활숙박시설을 숙박시설에 명시; 신고 요건 부가와 구별\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=140736&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "독립 검토 — model:gpt-6.2-astra가 판단 규범의 시행일, 부칙·연혁 및 정답을 대조하여 수락했다."
+  ],
+  "content_sha256": "7805e7113bb6c646168b2b76cb3ac6d30eb934b6c8bb4eb368d0dce24c4ad0c1"
+}

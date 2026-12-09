@@ -1,0 +1,161 @@
+{
+  "status": "valid",
+  "answer": 1,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.1.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "최초 \n인식시점에 금융자산이나 금융부채를 공정가치로 측정",
+      "quote_sha256": "73d27e810dc905b0a41e6e7605ed74b418721bbaefdde3c6898666438cb431e0",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "60",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "화\n폐의 시간가치가 미치는 영향을 반영하여 약속된 대가(금액)를 조\n정한다.",
+      "quote_sha256": "2b19c7842a78a7145240d9a58a47165a6289038ef8f146a1f3c2f5c7e6e8c4fd",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "64",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "약속한 대가의 명목금액을 \n할인하는 이자율을 식별하여 그 할인율을 산정할 수 있다.",
+      "quote_sha256": "d8c21a186baea852e8780db45eed4d036354c54a03d776ace840d9926f497c7f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "당시·현행 ①. 요청값은 수익이 아니라 판매 시점 장기매출채권 500,000×1.7355=867,750. 현금 200,000은 미수채권에 포함하지 않는다; 금융요소가 유의적이고 2년 회수이므로 단기 실무적 간편법 대상이 아니다.",
+    "당시 처리 대조 위치: KASB 종전 기업회계기준 장기 채권의 현재가치 — https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=842&fileSeq=1. 종전 K-GAAP 원문은 네 자리 K-IFRS 근거 필드와 구분하며, 통합 자료의 후일 수정사항은 출제기준으로 소급하지 않는다.",
+    "비교 기준: 당시 K-GAAP 2008-05-09(시행공고일; 시험 2008-07-06), 현행 K-IFRS 2026-11-21. 당시 기준서의 개별 판본이 확인되지 않은 부분은 공식 정답과 잠정 풀이를 구분해 적었다.",
+    "판단 규범 시행일 대조 — 제1109호 5.1.1: 구 제1039호 43 및 한103C.1에서 같은 판단 규칙을 확인했다. 분류 명칭과 현행 한국어 발췌는 제1109호 본문에 따르되, 제1109호 자체의 2018년 시행일을 이 결정 규칙의 최초 시행일로 보지 않는다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1115호 60·64의 보기 결정 부분은 유의적인 금융요소가 있는 이연 대가를 내재이자율로 할인하는 것이다. 구 제1018호 11(13쪽) 및 한37.1(21쪽)에서 2011-01-01 의무 적용을 확인했다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=2). 제1115호의 현행 문언과 기준서 자체의 2018-01-01 적용일은 그 규범의 시행일과 구별하며, 2008년 출제에 K-IFRS를 소급하지 않는다.",
+    "2026-12-07 독립 대조 완료 — ①. 현금 수령액 제외, 500,000×1.7355=867,750원. 종전 기업회계기준 제66조 및 제1109호 5.1.1, 제1115호 60·64 대조."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "095badfc97635cdb224344494750964acaeba024f9d767a36a1efce6eeaa6b13",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 2,
+  "issue_history": [],
+  "content_sha256": "7c20ccbb45e614d73cb10f2b93c8b5aad520d496fc0970b97a24c11cbaba0bb7"
+}

@@ -1,0 +1,435 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "bc5c04f7fc196e932be60f8150fb21f0a9291dcb5172f2ab694f63423ba9fa0a",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "e8aefdf6b737597917c48e4d09659b79ae5eab9d2d6e23af052474905d321776",
+  "revision": 3,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제85조제1항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J85:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "①법 제78조제1항 및 제2항에 따른 용적률은 다음 각 호의 범위에서 관할구역의 면적, 인구규모 및 용도지역의 특성 등을 고려하여 특별시ㆍ광역시ㆍ특별자치시ㆍ특별자치도ㆍ시 또는 군의 도시ㆍ군계획조례가 정하는 비율을 초과할 수 없다.",
+      "quote_sha256": "590dc0d06241e0b9dab1c58ceb0851e7b31d8590ac7c72980a9b8dd3df2fa54d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제85조제1항제4호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2019-11-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J85:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "4. 제2종일반주거지역 : 100퍼센트 이상 250퍼센트 이하",
+      "quote_sha256": "4da6e5aca73f3ce8a0aaf09f22a8e4499d34f685b993b8c484841012718e545d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제85조제1항",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2003-01-01",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J85:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①법 제78조제1항 및 제2항에 따른 용적률은 다음 각 호의 범위에서 관할구역의 면적, 인구규모 및 용도지역의 특성 등을 감안하여 특별시ㆍ광역시ㆍ특별자치시ㆍ특별자치도ㆍ시 또는 군의 도시ㆍ군계획조례가 정하는 비율을 초과할 수 없다.",
+      "quote_sha256": "2c8149176c56fdb2db89568573dc05d264936308a7384bee28de1b7fbf01233f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제85조제1항제4호",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2019-11-07",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J85:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 제2종일반주거지역 : 100퍼센트 이상 250퍼센트 이하",
+      "quote_sha256": "4da6e5aca73f3ce8a0aaf09f22a8e4499d34f685b993b8c484841012718e545d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제85조제1항제10호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J85:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "10. 유통상업지역 : 200퍼센트 이상 1천100퍼센트 이하",
+      "quote_sha256": "2573e7bbfa3a2e17122a95254728ef1efe575edf6593cc016840c174a15a7cde",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제85조제1항제10호",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2003-01-01",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J85:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "10. 유통상업지역 : 200퍼센트 이상 1천100퍼센트 이하",
+      "quote_sha256": "2573e7bbfa3a2e17122a95254728ef1efe575edf6593cc016840c174a15a7cde",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제85조제1항제15호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J85:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "15. 생산녹지지역 : 50퍼센트 이상 100퍼센트 이하",
+      "quote_sha256": "798a9aba2d48eba8d5aacaffafefa3e42c1d92ea3571dc0c073501aa0ad02743",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제85조제1항제15호",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2003-01-01",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J85:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "15. 생산녹지지역 : 50퍼센트 이상 100퍼센트 이하",
+      "quote_sha256": "798a9aba2d48eba8d5aacaffafefa3e42c1d92ea3571dc0c073501aa0ad02743",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제85조제1항제13호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2019-11-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J85:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "13. 준공업지역 : 150퍼센트 이상 400퍼센트 이하",
+      "quote_sha256": "9a6aca41902ec2f094924703adcd96746513bc4395282c0b1af4bd155c1b79cf",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제85조제1항제13호",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2019-11-07",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J85:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "13. 준공업지역 : 150퍼센트 이상 400퍼센트 이하",
+      "quote_sha256": "9a6aca41902ec2f094924703adcd96746513bc4395282c0b1af4bd155c1b79cf",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제85조제1항제20호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J85:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "20. 농림지역 : 50퍼센트 이상 80퍼센트 이하",
+      "quote_sha256": "bf877056504065a485ae4945fe10d08dd71f662fdc987b15a606c46c4f1ae6be",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제85조제1항제20호",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2003-01-01",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J85:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "20. 농림지역 : 50퍼센트 이상 80퍼센트 이하",
+      "quote_sha256": "bf877056504065a485ae4945fe10d08dd71f662fdc987b15a606c46c4f1ae6be",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "진위 비교(시험일 2020-06-13 → 2026-11-21, 보기 또는 개별 명제 순서): ○○○×○ → ○○○×○",
+    "준공업지역의 기본 범위는 150퍼센트 이상 400퍼센트 이하이다.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "규범 시행일 — 제85조제1항제10호, 제85조제1항제15호, 제85조제1항제20호: 2003-01-01. 제정령 제85조제1항의 동일 상·하한. 대통령령 제17816호 부칙 제1조 및 본문(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101) 대조.",
+    "시행일 | basis[1] | 국토의 계획 및 이용에 관한 법률 시행령 제85조제1항 | choice:1:direct,choice:2:direct,choice:3:direct,choice:4:direct,choice:5:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 제85조제1항의 용도지역별 범위에 따른 조례 위임 원칙. 제30031호의 숫자 변경은 각 호에 별도 기록, 제31380호의 감안→고려는 자구 정비.",
+    "시행일 | basis[2] | 국토의 계획 및 이용에 관한 법률 시행령 제85조제1항제4호 | choice:1:direct | 2019-11-07 | 대통령령 제30031호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=210076 | 제85조제1항제4호 하한을 150%에서 100%로 변경, 상한 250% 유지.",
+    "시행일 | basis[3] | 국토의 계획 및 이용에 관한 법률 시행령 제85조제1항 | choice:1:historical,choice:2:historical,choice:3:historical,choice:4:historical,choice:5:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 제85조제1항의 용도지역별 범위에 따른 조례 위임 원칙. 제30031호의 숫자 변경은 각 호에 별도 기록, 제31380호의 감안→고려는 자구 정비.",
+    "시행일 | basis[4] | 국토의 계획 및 이용에 관한 법률 시행령 제85조제1항제4호 | choice:1:historical | 2019-11-07 | 대통령령 제30031호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=210076 | 제85조제1항제4호 하한을 150%에서 100%로 변경, 상한 250% 유지.",
+    "시행일 | basis[5] | 국토의 계획 및 이용에 관한 법률 시행령 제85조제1항제10호 | choice:2:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 1차 확인 기록의 근거와 동일. 대상·범위 근거는 위 원기록 참조.",
+    "시행일 | basis[6] | 국토의 계획 및 이용에 관한 법률 시행령 제85조제1항제10호 | choice:2:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 같은 계보 조문연혁의 제정령부터 인용한 판단 문언이 이어짐. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380183&chrClsCd=010202",
+    "시행일 | basis[7] | 국토의 계획 및 이용에 관한 법률 시행령 제85조제1항제15호 | choice:3:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 1차 확인 기록의 근거와 동일. 대상·범위 근거는 위 원기록 참조.",
+    "시행일 | basis[8] | 국토의 계획 및 이용에 관한 법률 시행령 제85조제1항제15호 | choice:3:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 같은 계보 조문연혁의 제정령부터 인용한 판단 문언이 이어짐. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380183&chrClsCd=010202",
+    "시행일 | basis[9] | 국토의 계획 및 이용에 관한 법률 시행령 제85조제1항제13호 | choice:4:direct | 2019-11-07 | 대통령령 제30031호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=210076 | 제85조제1항제13호 하한을 200%에서 150%로 변경, 상한 400% 유지.",
+    "시행일 | basis[10] | 국토의 계획 및 이용에 관한 법률 시행령 제85조제1항제13호 | choice:4:historical | 2019-11-07 | 대통령령 제30031호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=210076 | 제85조제1항제13호 하한을 200%에서 150%로 변경, 상한 400% 유지.",
+    "시행일 | basis[11] | 국토의 계획 및 이용에 관한 법률 시행령 제85조제1항제20호 | choice:5:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 1차 확인 기록의 근거와 동일. 대상·범위 근거는 위 원기록 참조.",
+    "시행일 | basis[12] | 국토의 계획 및 이용에 관한 법률 시행령 제85조제1항제20호 | choice:5:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 같은 계보 조문연혁의 제정령부터 인용한 판단 문언이 이어짐. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380183&chrClsCd=010202",
+    "2026-12-08 독립 대조 완료 — 법령 원문·같은 계보의 부칙·경과규정 및 보기별 판단을 확인했고 기존 승인 정답을 유지한다."
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "36e7d4bb39acb684e02233f39e451698964426044683b6b24420fce5c1fc6b88",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-03-25",
+      "case_number": "2003다35659",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83755",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 전세권설정등기를 마친 민법상의 전세권은 그 성질상 용익물권적 성격과 담보물권적 성격을 겸비한 것으로서, 전세권의 존속기간이 만료되면 전세권의 용익물권적 권능은 전세권설정등기의 말소 없이도 당연히 소멸하고 단지 전세금반환채권을 담보하는 담보물권적 권능의 범위 내에서 전세금의 반환시까지 그 전세권설정등기의 효력이 존속하고 있다 할 것인데, 이와 같이 존속기간의 경과로서 본래의 용익물권적 권능이 소멸하고 담보물권적 권능만 남은 전세권에 대해서도 그 피담보채권인 전세금반환채권과 함께 제3자에게 이를 양도할 수 있다 할 것이지만 이 경우에는 민법 제450조 제2항 소정의 확정일자 있는 증서에 의한 채권양도절차를 거치지 않는 한 위 전세금반환채권의 압류·전부 채권자 등 제3자에게 위 전세보증금반환채권의 양도사실로써 대항할 수 없다.",
+      "quote_sha256": "b87434dc713d7556ab110c1cd73f7c226e9eabaf0613e21fc7d25ca73ea4b7cb",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-02-10",
+      "case_number": "94다18508",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199528",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 전세금의 지급은 전세권 성립의 요소가 되는 것이지만 그렇다고 하여 전세금의 지급이 반드시 현실적으로 수수되어야만 하는 것은 아니고 기존의 채권으로 전세금의 지급에 갈음할 수도 있다.",
+      "quote_sha256": "9ed3639501ff9b52e4cd6b2e73f8d6d66b04a7d5a7885937372a850881c6944a",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2018-01-25",
+      "case_number": "2017마1093",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193342",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 전세권자는 전세금을 지급하고 타인의 부동산을 점유하여 그 부동산의 용도에 좇아 사용·수익하며, 그 부동산 전부에 대하여 후순위권리자 기타 채권자보다 전세금의 우선변제를 받을 권리가 있다(민법 제303조 제1항). 이처럼 전세권이 용익물권적인 성격과 담보물권적인 성격을 모두 갖추고 있는 점에 비추어 전세권 존속기간이 시작되기 전에 마친 전세권설정등기도 특별한 사정이 없는 한 유효한 것으로 추정된다. 한편 부동산등기법 제4조 제1항은 “같은 부동산에 관하여 등기한 권리의 순위는 법률에 다른 규정이 없으면 등기한 순서에 따른다.”라고 정하고 있으므로, 전세권은 등기부상 기록된 전세권설정등기의 존속기간과 상관없이 등기된 순서에 따라 순위가 정해진다.",
+      "quote_sha256": "4a603d5d0565499f825c29d42a9de48ff0895bd880122aa03c7de31054388da6",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-02-10",
+      "case_number": "94다18508",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199528",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 전세권이 용익물권적 성격과 담보물권적 성격을 겸비하고 있다는 점 및 목적물의 인도는 전세권의 성립요건이 아닌 점 등에 비추어 볼 때, 당사자가 주로 채권담보의 목적으로 전세권을 설정하였고, 그 설정과 동시에 목적물을 인도하지 아니한 경우라 하더라도, 장차 전세권자가 목적물을 사용·수익하는 것을 완전히 배제하는 것이 아니라면, 그 전세권의 효력을 부인할 수는 없다.",
+      "quote_sha256": "94e867fa216b2fa42fe643b6c16c8a5790f9423f2b900f1253a89eb0fb4b6fa7",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제35회 시험일 2024-04-06 시행법을 적용한다. 공식 정답 2.",
+    "ㄱㄴㄷㄹ 순서(O 참·해당, X 거짓·비해당, ? 직접 판단 유보). 시험일: O X O X / 2026-11-21: O X O X.",
+    "2026-11-21 국가법령정보센터의 사건번호·쟁점별 조회와 상세 판결문에서 확인한 범위이다. 후속 판례의 전수 확인은 아니다."
+  ],
+  "content_sha256": "537c3f1c3e96c6b2829118b7cc6ce455010b90f316ca450cb1794f68425d6c15"
+}

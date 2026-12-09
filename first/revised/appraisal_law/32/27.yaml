@@ -1,0 +1,117 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "889ed5ffe84e8a13b475c2931269be2cecf9def5d69f4658f532bdefff097da4",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제17171호",
+      "promulgated_on": "2020-03-31",
+      "effective_on": "2021-04-01",
+      "mst": "216215",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=216215&efYd=20210401&target=eflaw&type=XML&OC=law",
+      "article": "제20조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 도시ㆍ군계획시설 및 도시ㆍ군계획시설예정지에서 가설건축물을 건축하려는 자는 특별자치시장ㆍ특별자치도지사 또는 시장ㆍ군수ㆍ구청장의 허가를 받아야 한다. <개정 2011.4.14, 2014.1.14>",
+      "quote_sha256": "2a855cdf22570f35fcda3272e03405d227f46dc5973f2e7013d8232e3bdafdf8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2026-11-12",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288701&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "article": "제20조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 도시ㆍ군계획시설 및 도시ㆍ군계획시설예정지에서 가설건축물을 건축하려는 자는 특별자치시장ㆍ특별자치도지사 또는 시장ㆍ군수ㆍ구청장의 허가를 받아야 한다. <개정 2011.4.14, 2014.1.14>",
+      "quote_sha256": "2a855cdf22570f35fcda3272e03405d227f46dc5973f2e7013d8232e3bdafdf8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "4d8fa5ca912d3e8c910a9c55646223c42747c7339a20071c9289cb66adddc8c7",
+  "open_points": [
+    "두 시점 풀이(2021-04-24 시험일 시행본 → 2026-11-21 시행본, O=참·해당·조건 충족, X=거짓·비해당, ?=미확정; 순서 1·2·3·4·5): OXOOO → OXOOO."
+  ]
+}

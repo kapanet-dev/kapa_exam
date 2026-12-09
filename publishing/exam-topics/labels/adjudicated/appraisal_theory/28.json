@@ -1,0 +1,26 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "appraisal_theory/28/02",
+      "decision": "blind",
+      "primary": "appraisal-theory-reconcile",
+      "secondary_accepted": [
+        "appraisal-theory-report"
+      ],
+      "reason": "조정의 근거·전제를 묻는 물음과 별도로 최종 평가액을 어떤 형태로 표시할지에 10점이 배정되어 있다."
+    },
+    {
+      "id": "appraisal_theory/28/03",
+      "decision": "proposed",
+      "primary": "appraisal-theory-purpose-app",
+      "secondary_accepted": [
+        "appraisal-theory-types"
+      ],
+      "reason": "정비사업 종후자산 평가의 방식상 성격뿐 아니라 어떤 기준가치를 적용하는지를 별도 물음으로 10점 요구한다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

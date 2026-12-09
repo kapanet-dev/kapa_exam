@@ -1,0 +1,279 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "a9fa70bed2d53f3b01d20be986809810c990d40116a219cbc4d2198a82c0c3e2",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제132조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J132:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "추인 또는 거절의 의사표시는 상대방에 대하여 하지 아니하면 그 상대방에 대항하지 못한다. 그러나 상대방이 그 사실을 안 때에는 그러하지 아니하다.",
+      "quote_sha256": "f246c8213bde084ccbbc65cde02dcf7818666223a18079cb5dc732ce36e6d535",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제132조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J132:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "추인 또는 거절의 의사표시는 상대방에 대하여 하지 아니하면 그 상대방에 대항하지 못한다. 그러나 상대방이 그 사실을 안 때에는 그러하지 아니하다.",
+      "quote_sha256": "f246c8213bde084ccbbc65cde02dcf7818666223a18079cb5dc732ce36e6d535",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1996-08-23",
+      "case_number": "94다38199",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=197398",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 증권회사 또는 그 임ㆍ직원의 부당권유행위를 금지하는 증권거래법 제52조 제1호는 공정한 증권거래질서의 확보를 위하여 제정된 강행법규로서 이에 위배되는 주식거래에 관한 투자수익보장약정은 무효이고, 투자수익보장이 강행법규에 위반되어 무효인 이상 증권회사의 지점장에게 그와 같은 약정을 체결할 권한이 수여되었는지 여부에 불구하고 그 약정은 여전히 무효이므로 표현대리의 법리가 준용될 여지가 없다.",
+      "quote_sha256": "55de5e94dbd14de9ca46b50691e22c35bbaf23f9c02a5ac624f20404a95346ea",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1981-04-14",
+      "case_number": "80다2314",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=95717",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 무권대리행위의 추인에 특별한 방식이 요구되는 것이 아니므로 명시적인 방법만 아니라 묵시적인 방법으로도 할 수 있고, 그 추인은 무권대리인, 무권대리행위의 직접의 상대방 및 그 무권대리행위로 인한 권리 또는 법률 관계의 승계인에 대하여도 할 수 있다.",
+      "quote_sha256": "39f3f52557f273806dadca42e8229af2b9873b3c3c67e68628e68afa12fa4386",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1983-12-13",
+      "case_number": "83다카1489",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=98497",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 유권대리에 있어서는 본인이 대리인에게 수여한 대리권의 효력에 의하여 법률효과가 발생하는 반면 표현대리에 있어서는 대리권이 없음에도 불구하고 법률이 특히 거래상대방 보호와 거래안전유지를 위하여 본래 무효인 무권대리행위의 효과를 본인에게 미치게 한 것으로서 표현대리가 성립된다고 하여 무권대리의 성질이 유권대리로 전환되는 것은 아니므로, 양자의 구성요건 해당사실 즉 주요사실은 다르다고 볼 수 밖에 없으니 유권대리에 관한 주장 속에 무권대리에 속하는 표현대리의 주장이 포함되어 있다고 볼 수 없다.",
+      "quote_sha256": "5741851900826799a3730273ef46345a069e68bbae95b63e5e53679ca05a3d74",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1994-09-27",
+      "case_number": "94다20617",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199947",
+      "retrieved_at": "2026-11-21",
+      "quote": "갑이 대리권 없이 을 소유 부동산을 병에게 매도하여 부동산소유권이전등기등에관한특별조치법에 의하여 소유권이전등기를 마쳐주었다면 그 매매계약은 무효이고 이에 터잡은 이전등기 역시 무효가 되나, 갑은 을의 무권대리인으로서 민법 제135조 제1항의 규정에 의하여 매수인인 병에게 부동산에 대한 소유권이전등기를 이행할 의무가 있으므로 그러한 지위에 있는 갑이 을로부터 부동산을 상속받아 그 소유자가 되어 소유권이전등기이행의무를 이행하는 것이 가능하게 된 시점에서 자신이 소유자라고 하여 자신으로부터 부동산을 전전매수한 정에게 원래 자신의 매매행위가 무권대리행위여서 무효였다는 이유로 정 앞으로 경료된 소유권이전등기가 무효의 등기라고 주장하여 그 등기의 말소를 청구하거나 부동산의 점유로 인한 부당이득금의 반환을 구하는 것은 금반언의 원칙이나 신의성실의 원칙에 반하여 허용될 수 없다.",
+      "quote_sha256": "f2ac61ce2f0bb75c4b04fe81108edbd9abca17740bd0f92cfa0091b55ed18ece",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1994-12-22",
+      "case_number": "94다24985",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199642",
+      "retrieved_at": "2026-11-21",
+      "quote": "표현대리행위가 성립하는 경우에 본인은 표현대리행위에 기하여 전적인 책임을 져야 하는 것이고 상대방에게 과실이 있다고 하더라도 과실상계의 법리를 유추적용하여 본인의 책임을 감경할 수 없는 것이다.",
+      "quote_sha256": "4ee6d7f9f98e18ce1217f320e9c0de6fb7e86e3bdf306333d6963cc788e393c2",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2013다49381",
+      "decision_on": "2016-05-12",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=182327",
+      "retrieved_at": "2026-11-21",
+      "quote": "계약체결의 요건을 규정하고 있는 강행법규에 위반한 계약은 무효이므로 그 경우에 계약상대방이 선의·무과실이더라도 민법 제107조의 비진의표시의 법리 또는 표현대리 법리가 적용될 여지는 없다.",
+      "quote_sha256": "bf42b286cf12b7e3be43ac24131b64bfcb8169ed4124c2f78bde701995addfa7",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "content_sha256": "778b8dabf642ee402973651b4c6c5f31fe414ff8bdbb4ad8a88c9e0e81bdf34e",
+  "open_points": [
+    "제29회 시험일 2018-03-03, 적용 법령은 공고일 2017-11-29 현재 시행본. 공식 정답 2.",
+    "①–⑤ 순서(O=참·가능·해당, X=거짓·불가·비해당, ?=직접 판단 유보): 공고일 XOXXX / 2026-11-21 XOXXX.",
+    "표현대리는 강행법규 위반을 치유하지 못한다. 추인의 상대방, 소송상 주장, 단독상속 후 무효 주장 및 책임 감경을 따로 판단한다.",
+    "2026-11-21 국가법령정보센터 사건번호·쟁점어 목록 및 판결 상세 원문을 대조했다. 모든 후속 판결을 망라한 것은 아니다.",
+    "83다카1489 전원합의체는 유권대리 주장에 표현대리 주장이 포함된다는 64다1082를 폐기했다. 공고일 전에 이루어진 변경이다."
+  ]
+}

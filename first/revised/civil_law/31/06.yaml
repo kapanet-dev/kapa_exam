@@ -1,0 +1,248 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "c7949e45d8afee01004f5ecc812a0e2e50a98df26dda4ffa0736077ca187fcef",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2008-09-25",
+      "case_number": "2006다37021",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=64764",
+      "retrieved_at": "2026-11-21",
+      "quote": "사단법인은 일정한 목적을 위해 결합한 사람의 단체에 법인격이 인정된 것을 말하고, 사단법인에 있어 사원 자격의 득실변경에 관한 사항은 정관의 기재사항이므로(민법 제40조 제6호), 어느 사단법인과 다른 사단법인이 동일한 것인지 여부는 그 구성원인 사원이 동일한지 여부에 따라 결정됨이 원칙이다. 다만, 사원 자격의 득실변경에 관한 정관의 기재사항이 적법한 절차를 거쳐서 변경된 경우에는 구성원이 다르더라도 그 변경 전후의 사단법인은 동일성을 유지하면서 존속하는 것이고, 이러한 법리는 법인 아닌 사단에 있어서도 마찬가지이다.",
+      "quote_sha256": "35f18a148123a108cd7cf80ee007b83fc47c9031656e3015f347bc051e526e61",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2011-04-28",
+      "case_number": "2008다15438",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=158891",
+      "retrieved_at": "2026-11-21",
+      "quote": "[3] 민법 제35조 제1항은 \"법인은 이사 기타 대표자가 그 직무에 관하여 타인에게 가한 손해를 배상할 책임이 있다\"라고 정한다. 여기서 ‘법인의 대표자’에는 그 명칭이나 직위 여하, 또는 대표자로 등기되었는지 여부를 불문하고 당해 법인을 실질적으로 운영하면서 법인을 사실상 대표하여 법인의 사무를 집행하는 사람을 포함한다고 해석함이 상당하다. 구체적인 사안에서 이러한 사람에 해당하는지는 법인과의 관계에서 그 지위와 역할, 법인의 사무 집행 절차와 방법, 대내적·대외적 명칭을 비롯하여 법인 내부자와 거래 상대방에게 법인의 대표행위로 인식되는지 여부, 공부상 대표자와의 관계 및 공부상 대표자가 법인의 사무를 집행하는지 여부 등 제반 사정을 종합적으로 고려하여 판단하여야 한다. 그리고 이러한 법리는 주택조합과 같은 비법인사단에도 마찬가지로 적용된다.",
+      "quote_sha256": "c5cf680791a40994cc12f0ed3b2d370c25acb6d28e1a70c01633867967b2b73a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2004-02-27",
+      "case_number": "2003다15280",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83104",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 법인이 그 대표자의 불법행위로 인하여 손해배상의무를 지는 것은 그 대표자의 직무에 관한 행위로 인하여 손해가 발생한 것임을 요한다 할 것이나, 그 직무에 관한 것이라는 의미는 행위의 외형상 법인의 대표자의 직무행위라고 인정할 수 있는 것이라면 설사 그것이 대표자 개인의 사리를 도모하기 위한 것이었거나 혹은 법령의 규정에 위배된 것이었다 하더라도 위의 직무에 관한 행위에 해당한다고 보아야 한다.",
+      "quote_sha256": "f66338847a8e5ad302c78189411f1fcec2aecbdb443f45fbf7eba85c35ab5cad",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2024-07-25",
+      "case_number": "2024다229343",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=241235",
+      "retrieved_at": "2026-11-21",
+      "quote": "법인의 대표자가 직무에 관하여 타인에게 손해를 가한 경우 그 법인은 민법 제35조 제1항에 의하여 그 손해를 배상할 책임이 있고, 대표자의 행위가 대표자 개인의 사리를 도모하기 위한 것이었거나 혹은 법령의 규정에 위반된 것이었다고 하더라도 외관상 객관적으로 직무에 관한 행위라고 인정할 수 있는 것이라면 민법 제35조 제1항의 직무에 관한 행위에 해당한다. 한편 그 대표자의 행위가 직무에 관한 행위에 해당하지 아니함을 피해자 자신이 알았거나 또는 중대한 과실로 인하여 알지 못한 경우에는 법인에 손해배상책임을 물을 수 없고, 여기서 중대한 과실이라 함은 거래의 상대방이 조금만 주의를 기울였더라면 대표자의 행위가 그 직무권한 내에서 적법하게 행하여진 것이 아니라는 사정을 알 수 있었음에도 만연히 이를 직무권한 내의 행위라고 믿음으로써 일반인에게 요구되는 주의의무를 현저히 위반하는 것으로 거의 고의에 가까운 정도의 주의를 결여하고, 공평의 관점에서 상대방을 구태여 보호할 필요가 없다고 봄이 상당하다고 인정되는 상태를 말한다. 법인 대표자의 행위가 직무에 관한 행위에 해당하지 아니함을 피해자 자신이 알았거나 또는 중대한 과실로 인하여 알지 못한 경우인지를 판단할 때에는 그 행위가 법령상의 제한을 위반한 것인지에 대한 상대방의 인식가능성, 상대방의 경험이나 지위, 쌍방의 종래의 거래관계, 당해 행위의 성질과 내용 등을 종합적으로 고려하여야 한다.",
+      "quote_sha256": "34cdb88594e3c31638d33e66b967d37c5bd0a624b3fe0cb812f23939dfd43e5e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2008-01-18",
+      "case_number": "2005다34711",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=85495",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 비법인사단의 대표자가 직무에 관하여 타인에게 손해를 가한 경우 그 사단은 민법 제35조 제1항의 유추적용에 의하여 그 손해를 배상할 책임이 있고, 비법인사단의 대표자의 행위가 대표자 개인의 사리를 도모하기 위한 것이었거나 혹은 법령의 규정에 위배된 것이었다 하더라도 외관상, 객관적으로 직무에 관한 행위라고 인정할 수 있다면 민법 제35조 제1항의 직무에 관한 행위에 해당한다 할 것이나, 한편 그 대표자의 행위가 직무에 관한 행위에 해당하지 아니함을 피해자 자신이 알았거나 또는 중대한 과실로 인하여 알지 못한 경우에는 비법인사단에게 손해배상책임을 물을 수 없다. 여기서 중대한 과실이라 함은, 거래의 상대방이 조금만 주의를 기울였더라면 대표자의 행위가 그 직무권한 내에서 적법하게 행하여진 것이 아니라는 사정을 알 수 있었음에도 만연히 이를 직무권한 내의 행위라고 믿음으로써 일반인에게 요구되는 주의의무에 현저히 위반하는 것으로 거의 고의에 가까운 정도의 주의를 결여하고, 공평의 관점에서 상대방을 구태여 보호할 필요가 없다고 봄이 상당하다고 인정되는 상태를 말한다.",
+      "quote_sha256": "e7659edf61b81fdadd88d8f87346156dadd1fcf64966da0219d345c1ad922157",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제33조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J33:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "법인은 그 주된 사무소의 소재지에서 설립등기를 함으로써 성립한다.",
+      "quote_sha256": "02747dc36cbd2b413595ef0e192b84a6ddaffb924fc72565e4dd97ca23bc10aa",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제33조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J33:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "법인은 그 주된 사무소의 소재지에서 설립등기를 함으로써 성립한다.",
+      "quote_sha256": "02747dc36cbd2b413595ef0e192b84a6ddaffb924fc72565e4dd97ca23bc10aa",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고 제2020-053호로 연기된 2020-06-13 시험 시행일 현재 시행 중인 법률을 적용한다(당초 3월 7일이 아님). 원정답 3.",
+    "③의 대표자 판단은 민법 제35조의 불법행위책임에서 사실상 대표자를 포함하는지의 문제다.",
+    "2005다34711의 제35조 유추적용과 2024다229343의 법인에 관한 직접 판시를 구별했다.",
+    "판단 순서 ①②③④⑤ (O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 2020-06-13 OOXOO / 2026-11-21 OOXOO.",
+    "2026-11-21 국가법령정보센터의 공식 원문을 대조한 작성자 초안이다. 쟁점별로 확인한 범위이며 후속 판결을 망라한 독립 검증은 아니다.",
+    "다듬기 후보(선택): 사실상의 대표자가 문제 되는 법인의 불법행위책임으로 적용 장면을 특정한다. 철회 이유: 사실상 대표자라는 반례만으로 등기로 엄격히 확정한다는 ③의 단정은 틀린다."
+  ],
+  "content_sha256": "e218534de653c05946885e80d27014faf7a6cd65911001f826715cf003ce2959"
+}

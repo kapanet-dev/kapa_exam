@@ -1,0 +1,94 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "36",
+  "rows": [
+    {
+      "id": "appraisal_practice/36/01",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "appraisal-practice-buildings",
+      "secondary": [
+        "appraisal-practice-income",
+        "appraisal-practice-investment"
+      ],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "appraisal_practice/36/02",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "appraisal-practice-enterprise",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "appraisal_practice/36/03",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "appraisal-practice-damage",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "appraisal_practice/36/04",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "appraisal-practice-land",
+      "secondary": [
+        "appraisal-practice-encumbrance-analysis"
+      ],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ]
+}

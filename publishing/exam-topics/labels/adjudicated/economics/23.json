@@ -1,0 +1,57 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "economics/23/06",
+      "decision": "proposed",
+      "primary": "economics-cost",
+      "secondary_accepted": [],
+      "reason": "생산량이 100으로 고정되어 손익분기가격은 그 수량의 평균비용이며 최적 생산량이나 공급은 구하지 않는다."
+    },
+    {
+      "id": "economics/23/08",
+      "decision": "blind",
+      "primary": "economics-production",
+      "secondary_accepted": [
+        "economics-cost"
+      ],
+      "reason": "노동 한계생산이 K로 일정한지와 별도로 K=1일 때 단기 총비용·평균비용·한계비용을 구해 보기를 판별한다."
+    },
+    {
+      "id": "economics/23/10",
+      "decision": "blind",
+      "primary": "economics-tax-incidence",
+      "secondary_accepted": [
+        "economics-surplus"
+      ],
+      "reason": "귀착이 협상력이 아니라 탄력성에 달렸다는 판별점 외에 완전비탄력적 수요에서 사중손실이 발생하는지도 묻는다."
+    },
+    {
+      "id": "economics/23/28",
+      "decision": "blind",
+      "primary": "economics-inflation",
+      "secondary_accepted": [],
+      "reason": "통화발행 재정조달로 기존 화폐 보유자의 실질구매력이 줄어드는 인플레이션 조세를 통상적 세율 변경과 구별한다."
+    },
+    {
+      "id": "economics/23/33",
+      "decision": "blind",
+      "primary": "economics-solow",
+      "secondary_accepted": [
+        "economics-golden-rule",
+        "economics-factor"
+      ],
+      "reason": "균제 산출량 외에 ㄴ은 요소별 소득분배율, ㄷ은 균제자본이 소비극대 황금률을 충족하는지 각각 판정한다."
+    },
+    {
+      "id": "economics/23/35",
+      "decision": "blind",
+      "primary": "economics-price-index",
+      "secondary_accepted": [],
+      "reason": "현금의 명목수익률 0을 물가상승률로 보정해 실질수익률을 구하며 예금 이자율은 비교 배경이다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

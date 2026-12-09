@@ -1,0 +1,328 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-20",
+  "original_sha256": "e87ae5bd634b949330a20f6f25c1d31762ce7ee5310303661c1fc5490cfd7a91",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 3,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제103조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J103:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제103조(반사회질서의 법률행위) 선량한 풍속 기타 사회질서에 위반한 사항을 내용으로 하는 법률행위는 무효로 한다.",
+      "quote_sha256": "f1f1f2a7f68acc3dccbbcc03f3922a1fc1ce72792a0c1f9d1189cd8bde8665f0",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제151조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J151:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제151조(불법조건, 기성조건) ①조건이 선량한 풍속 기타 사회질서에 위반한 것인 때에는 그 법률행위는 무효로 한다.",
+      "quote_sha256": "a00661fbfdbbefd09e62051568b4b08c2b7506e971ae7c00b234efd9cef134eb",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2007다3285",
+      "decision_on": "2007-06-14",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=85134",
+      "retrieved_at": "2026-11-20",
+      "quote": "[1] 소득세법령의 규정에 의하여 당해 자산의 양도 당시의 기준시가가 아닌 양도자와 양수자간에 실제로 거래한 가액을 양도가액으로 하는 경우, 양도소득세의 일부를 회피할 목적으로 매매계약서에 실제로 거래한 가액을 매매대금으로 기재하지 아니하고 그보다 낮은 금액을 매매대금으로 기재하였다 하여, 그것만으로 그 매매계약이 사회질서에 반하는 법률행위로서 무효로 된다고 할 수는 없다.",
+      "quote_sha256": "7e65872d56073e6687cb70459d790e66f03b4020132a578c4678496c70186ed1",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2000다41820",
+      "decision_on": "2002-09-06",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81868",
+      "retrieved_at": "2026-11-20",
+      "quote": "이미 매도된 부동산에 관하여 체결한 근저당권설정계약이 반사회적 법률행위로 무효가 되기 위하여는 매도인의 배임행위와 근저당권자가 매도인의 배임행위에 적극 가담한 행위로 이루어진 것으로서 그 적극 가담하는 행위는 근저당권자가 다른 사람에게 그 목적물이 매도된 것을 알고도 근저당권설정을 요청하거나 유도하여 계약에 이르는 정도가 되어야 한다고 할 것이고, 특히 아파트를 분양한 자가 부도위기에 직면하여 도피하기 직전 일부 채권자들에게 아파트 부지를 일거에 담보로 제공한 사안에 관하여 근저당권자가 매도인의 배임행위에 적극 가담하였는지의 여부를 판단함에 있어서는 근저당권자가 목적 부동산이 이미 피분양자들에게 분양된 사실을 알면서도 그와 같은 근저당권을 설정하게 된 목적, 매도인과 근저당권자 사이에 근저당권설정 전에도 금전대차관계가 있었는지의 여부와 담보제공 여부 및 만일 담보 없이 금전거래를 하여왔다면 그 경위와 이유, 매도인과 근저당권자 사이의 관계, 이러한 배임행위의 사회적 파장과 피분양자들에 대한 예상되는 피해규모에 관하여 매도인 및 근저당권자가 취한 태도 등을 더 나아가 심리하여야 한다.",
+      "quote_sha256": "b0895b48a0147fe5dbb2d99b066f3a578830bfea1b1422b5c90162d78bb4639e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "97다36996",
+      "decision_on": "1998-03-27",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196392",
+      "retrieved_at": "2026-11-20",
+      "quote": "[2] 토지거래허가 전의 거래계약이 정지조건부 계약인 경우에 있어서 그 정지조건이 토지거래허가를 받기 전에 이미 불성취로 확정되었다면 장차 토지거래허가를 받는다고 하더라도 그 거래계약의 효력이 발생될 여지는 없게 되었다고 할 것이므로, 이와 같은 경우에도 또한 허가 전 거래계약의 유동적 무효 상태가 더 이상 지속된다고 볼 수 없고 그 계약관계는 확정적으로 무효가 된다.",
+      "quote_sha256": "712bed68d69820bce954d9d0ed8e1a2af72b4b756c2e9e7cf41a3c2e036b3e61",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "89다카10514",
+      "decision_on": "1990-05-11",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/%ED%8C%90%EB%A1%80/(89%EB%8B%A4%EC%B9%B410514)",
+      "retrieved_at": "2026-11-20",
+      "quote": "원심판결 이유에 의하면, 원심은 이 사건임야의 지분에 관하여 원고로부터 피고 명의로 마쳐진 소유권이전등기는 원고와 소외 1 사이의 양도약정 및 소외 1과 피고 사이의 매매계약에 터잡아 이른바 중간생략등기의 방법으로 이루어진 것이라는 것과 원고와 김창운 사이의 위 양도약정은 변호사가 아닌 김창운이 원고가 이회용을 상대로 제소한 소유권이전등기말소 청구사건과 정 수복 등이 원고를 상대로 제소한 소유권이전등기 청구사건에 관하여 원고를 승소시켜 주고 원고로부터 그 대가를 받기로 하는 것을 내용으로 하는 것이어서 강행법규인 변호사법 제78조 제2호에 위반되는 반사회적 법률행위로서 무효라 할 것 이므로 원고와 소외 1 사이의 양도약정이 유효함을 전제로 한 피고 명의의 소유권이전등기는 무효임을 면할 수 없다고 판단하였다.",
+      "quote_sha256": "a8429f5b52cb6ab474dfdc124de706332e98cf27f7b9e2138693645eac4ff41a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "변호사법",
+      "article": "제109조",
+      "promulgation_number": "법률 제21857호",
+      "promulgated_on": "2026-08-04",
+      "effective_on": "2026-10-02",
+      "mst": "290789",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290789&efYd=20261002#J109:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "1. 변호사가 아니면서 금품ㆍ향응 또는 그 밖의 이익을 받거나 받을 것을 약속하고 또는 제3자에게 이를 공여하게 하거나 공여하게 할 것을 약속하고 다음 각 목의 사건에 관하여 감정ㆍ대리ㆍ중재ㆍ화해ㆍ청탁ㆍ법률상담 또는 법률 관계 문서 작성, 그 밖의 법률사무를 취급하거나 이러한 행위를 알선한 자",
+      "quote_sha256": "f6c7deb19a4530297b5e5ef1a2fdf6493b2f962925b2888a9b892ac962887c58",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 거래신고 등에 관한 법률",
+      "article": "제11조",
+      "promulgation_number": "법률 제20194호",
+      "promulgated_on": "2024-02-06",
+      "effective_on": "2024-05-17",
+      "mst": "259641",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=259641&efYd=20240517#J11:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "⑥ 제1항에 따른 허가를 받지 아니하고 체결한 토지거래계약은 그 효력이 발생하지 아니한다.",
+      "quote_sha256": "0718a9ace343ef6c0e81affda86305c9746fc30a5af86e2b625fdaf92cc9d44f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제118조 제6항",
+      "promulgation_number": "법률 제8820호",
+      "promulgated_on": "2007-12-27",
+      "effective_on": "2008-06-28",
+      "mst": "82302",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=82302&efYd=20080628#J118:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "⑥제1항의 규정에 의한 허가를 받지 아니하고 체결한 토지거래계약은 그 효력을 발생하지 아니한다.",
+      "quote_sha256": "350b08b70772298b86db0c1579a9334e7ef32e3a7f35b1882f14d5e3a2c208ad",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-12-22",
+      "case_number": "91다35540, 35557",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=91%EB%8B%A435540%2C+35557",
+      "retrieved_at": "2026-11-20",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "quote": "라. 양도소득세를 회피하기 위한 방법으로 매매계약을 체결하였더라도 그 때문에 매매계약이 민법 제103조의 반사회적 법률행위로서 무효라고 할 수 없다.",
+      "quote_sha256": "db7bb9bd50183be818fdde90b771a1b2768346d08dcf27555718adb4738e0e11"
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "보기 순서 ①–⑤ | 2008 원문: ○ ○ × ○ ○ | 2026-11-20 원문: ○ ○ × ○ ○ (○ 참, × 거짓).",
+    "토지거래허가의 근거는 구 국토계획법 제118조에서 부동산거래신고법 제11조로 옮겨졌다. 허가 전 계약에 대한 이 보기의 진위는 바뀌지 않는다.",
+    "③만 틀리다. 매도인의 배임에 적극 가담한 채권자와의 저당권설정계약은 무효이다. ① 비변호사의 승소 대가, ② 단순 조세회피 목적, ④ 불법조건, ⑤ 허가 전 정지조건 불성취를 각각 대조했다.",
+    "현행성 확인(2026-11-20): 국가법령정보센터 법령 연혁·시행본 및 판례 전체검색, 선고일 내림차순. 검색어 “배임행위 적극 가담 저당권” (총 22건). 검색 결과와 인용 판결의 판단 범위를 대조한 것으로, 모든 후속 판결이 없다는 뜻은 아니다.",
+    "버전 대조(MST): 민법 79107 → 284415, 변호사법 77172 → 290789, 부동산 거래신고 등에 관한 법률 현행 259641.",
+    "공포 후 미시행인 부동산거래신고법의 시행예정본(2026-12-09·12-17, 2027-06-17·09-09)도 비교했다. 이 보기에 적용하는 제11조 문언은 현행과 같다. 변호사법 2027-02-20 시행예정본 제109조도 동일하다.",
+    "작성자 조치: ④는 제151조 중 불법조건에 관한 제1항만 사용한다. ①은 승소 대가인 임야지분 약정에 관한 89다카10514의 결론과 대조했다.",
+    "해결 확인(3차) — 독립 검토(2차): ② 2007다3285는 실제 거래가액에 의하여 과세하는 경우 실제 거래가보다 낮은 금액을 매매계약서에 적은 것만으로 무효가 되지 않는다는 판시다. 양도소득세 회피 목적의 매매계약 일반에 관한 보기까지 발췌만으로 결정하지 못한다. (해결: 91다35540, 35557 요지 라.는 양도소득세 회피 목적으로 매매했다는 이유만으로 제103조 위반 무효가 되지 않는다고 판시한다. 실제 거래가액을 낮춰 적은 2007다3285는 보조로 남겼다.)",
+    "출제 기준일 미확정. 2008년 당시 법과 2026-11-20 시행법을 구분해 판단했다."
+  ],
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "626b19ad04f313959ce3b1ae9836708902238ff7cdcd394f0d935e0dcdf4df0c"
+}

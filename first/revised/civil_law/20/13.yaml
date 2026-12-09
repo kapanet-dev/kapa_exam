@@ -1,0 +1,172 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "as_of": "2026-11-20",
+  "revision": 1,
+  "issue_history": [],
+  "original_sha256": "e24d7e695923aab3b5d345bfff893df46ac16cc4dd675cb6494045cf8a810ffa",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "3b4d3d54b4d72006b4bda5da690c497d3660ee889deeb953072609635bd3bbbb",
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2025-11-20",
+      "case_number": "2025다211190",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=613195",
+      "retrieved_at": "2026-11-20",
+      "quote": "비법인사단에 대하여는 사단법인에 관한 민법 규정 중 법인격을 전제로 하는 것을 제외한 규정들이 유추적용되고,",
+      "quote_sha256": "74597c0212399164e0f21622ab732098548ee9629be7a329ed0faaec828273a9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제275조 제1항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J275:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "①법인이 아닌 사단의 사원이 집합체로서 물건을 소유할 때에는 총유로 한다.",
+      "quote_sha256": "d5a19135f88c860e3737d9a98cbd3d8fe83a995543aa8245a172346d597d92c5",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-07-21",
+      "case_number": "2002다1178",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193822",
+      "retrieved_at": "2026-11-20",
+      "quote": "[4] [다수의견] 종중이란 공동선조의 분묘수호와 제사 및 종원 상호간의 친목 등을 목적으로 하여 구성되는 자연발생적인 종족집단이므로, 종중의 이러한 목적과 본질에 비추어 볼 때 공동선조와 성과 본을 같이 하는 후손은 성별의 구별 없이 성년이 되면 당연히 그 구성원이 된다고 보는 것이 조리에 합당하다.",
+      "quote_sha256": "7a1475333c512d24788cdfe5440ab653f84d256bc641138baedc11baaa2f9d93",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "민사소송법",
+      "mst": "290113",
+      "promulgation_number": "법률 제21993호",
+      "promulgated_on": "2026-09-29",
+      "effective_on": "2026-10-02",
+      "type": "statute",
+      "article": "제52조",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290113&efYd=20261002#J52:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "법인이 아닌 사단이나 재단은 대표자 또는 관리인이 있는 경우에는 그 사단이나 재단의 이름으로 당사자가 될 수 있다.",
+      "quote_sha256": "703866341cfa54518b8c4a49af8cea04accf68ea96a72a279a84407fb1bc3030",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2006-04-20",
+      "case_number": "2004다37775",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=126700",
+      "retrieved_at": "2026-11-20",
+      "quote": "법인 아닌 사단의 구성원들의 집단적 탈퇴로써 사단이 2개로 분열되고 분열되기 전 사단의 재산이 분열된 각 사단들의 구성원들에게 각각 총유적으로 귀속되는 결과를 초래하는 형태의 법인 아닌 사단의 분열은 허용되지 않는다.",
+      "quote_sha256": "427f15b41975440e43c69c61c376e877cc01f53a244a2c9fd9d2bede24795ff0",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "보기 ①–⑤ | 2009 원문(출제 의도): ○ × × × × | 기준일 원문: ○ × × × × (○ 참, × 거짓).",
+    "법인격 전제 규정은 유추하지 않는다. 대표자나 관리인이 있는 비법인사단은 소송상 당사자가 된다. 2005년 종중 전합과 2006년 교회 전합은 모두 출제 전 판결이다. 성년 기준의 변화는 여성 배제 명제의 진위를 바꾸지 않는다.",
+    "현행성 탐색(2026-11-20): 국가법령정보센터 판례 전체검색. 검색어: 법인격을 전제로 권리능력 없는 사단, 법인격을 전제로 하는 조항, 2002다1178, 2004다37775, 법인격을 전제. 검색 결과의 부재 자체를 근거로 삼지 않았다.",
+    "민법 연혁 대조: 2008. 1. 1. 시행본과 2026. 3. 17. 시행본의 제275조 (같은 문언)."
+  ]
+}

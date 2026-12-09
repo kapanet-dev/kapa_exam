@@ -1,0 +1,51 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "27",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "appraisal_practice/27/01",
+      "printed": 1,
+      "primary": "appraisal-practice-investment",
+      "secondary": [
+        "appraisal-practice-comparison",
+        "appraisal-practice-income",
+        "appraisal-practice-land-standard",
+        "appraisal-practice-cost"
+      ],
+      "confidence": "high",
+      "reason": "세 방식별 가액의 합계 25점은 분할하지 않고, 단일 논점인 3년 보유·매각 NPV와 투자자문 15점을 우선한다."
+    },
+    {
+      "id": "appraisal_practice/27/02",
+      "printed": 2,
+      "primary": "appraisal-practice-investment",
+      "secondary": [
+        "appraisal-practice-income",
+        "appraisal-practice-leasehold-rights"
+      ],
+      "confidence": "medium",
+      "reason": "각 10점인 세 독립 요구 중 의뢰의 중심인 매수 수익률·요구수익률 충족 매입가를 대표로 둔다."
+    },
+    {
+      "id": "appraisal_practice/27/03",
+      "printed": 3,
+      "primary": "appraisal-practice-factory",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "철거·매각할 유휴 사출기와 계속 가동할 생산라인의 기계기구 가액을 각각 산정한다."
+    },
+    {
+      "id": "appraisal_practice/27/04",
+      "printed": 4,
+      "primary": "appraisal-practice-comp-business",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "일부 편입 봉제공장의 영업휴업손실을 잔여시설 보수안과 영업장 이전안으로 비교한다."
+    }
+  ],
+  "gaps": []
+}

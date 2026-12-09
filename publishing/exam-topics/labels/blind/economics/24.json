@@ -1,0 +1,344 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "economics",
+  "round": "24",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "economics/24/01",
+      "printed": 41,
+      "primary": "economics-competition",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "완전경쟁 시장가격을 공통 한계비용으로 정하고 시장수요를 대입한다."
+    },
+    {
+      "id": "economics/24/02",
+      "printed": 42,
+      "primary": "economics-equilibrium",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "더 싼 대체 연료가 공급되면 석탄 수요가 감소해 가격과 거래량이 동반 하락한다."
+    },
+    {
+      "id": "economics/24/03",
+      "printed": 43,
+      "primary": "economics-risk-choice",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "볼록 효용의 위험애호자는 확실성 등가가 기대소득보다 높아 위험프리미엄이 음수다."
+    },
+    {
+      "id": "economics/24/04",
+      "printed": 44,
+      "primary": "economics-consumer-opt",
+      "secondary": [
+        "economics-demand-effects",
+        "economics-elasticity"
+      ],
+      "confidence": "medium",
+      "reason": "완전보완의 최적 고정비율 경로에서 가격소비곡선을 판별하고 대체효과와 소득탄력성도 확인한다."
+    },
+    {
+      "id": "economics/24/05",
+      "printed": 45,
+      "primary": "economics-profit",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "고정 요소비율로 비용을 구해 경쟁기업의 가격=한계비용 공급함수를 도출한다."
+    },
+    {
+      "id": "economics/24/06",
+      "printed": 46,
+      "primary": "economics-public-goods",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "각 개인의 양의 한계지불용의를 수직 합산하여 한계비용과 비교한다."
+    },
+    {
+      "id": "economics/24/07",
+      "printed": 47,
+      "primary": "economics-tax-incidence",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "세후 소비자가격 상승분과 세후 거래량을 곱해 소비자의 총세금 부담을 구한다."
+    },
+    {
+      "id": "economics/24/08",
+      "printed": 48,
+      "primary": "economics-consumer-opt",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "한계대체율과 상대가격의 차이로 예산 내에서 구매를 옮길 방향을 판단한다."
+    },
+    {
+      "id": "economics/24/09",
+      "printed": 49,
+      "primary": "economics-monopoly",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "유형별 구매 의사로 개별판매의 독점수입을 극대화하고 일률 묶음가격과 비교한다."
+    },
+    {
+      "id": "economics/24/10",
+      "printed": 50,
+      "primary": "economics-cost",
+      "secondary": [
+        "economics-production"
+      ],
+      "confidence": "high",
+      "reason": "비용최소 요소비율은 w/r이며, 생산함수의 동차성과 대체탄력성도 별도다."
+    },
+    {
+      "id": "economics/24/11",
+      "printed": 51,
+      "primary": "economics-monopoly",
+      "secondary": [],
+      "confidence": "medium",
+      "reason": "우하향하는 기업 역수요를 이용해 가격 100에 대응하는 산출량에서 한계수입을 구한다."
+    },
+    {
+      "id": "economics/24/12",
+      "printed": 52,
+      "primary": "economics-monopoly",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "시장지배력이 있어도 우하향 수요에서 가격과 판매량을 동시에 올릴 수 없다."
+    },
+    {
+      "id": "economics/24/13",
+      "printed": 53,
+      "primary": "economics-elasticity",
+      "secondary": [
+        "economics-demand-effects",
+        "economics-consumer-opt"
+      ],
+      "confidence": "high",
+      "reason": "직선 수요의 수량 증가에 따른 점탄력성 하락이 판별점이며, 보상반응·모서리 선택도 별도다."
+    },
+    {
+      "id": "economics/24/14",
+      "printed": 54,
+      "primary": "economics-profit",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "비용을 고정·가변으로 나눠 조업 중단의 손실과 조업 지속의 손실을 비교한다."
+    },
+    {
+      "id": "economics/24/15",
+      "printed": 55,
+      "primary": "economics-elasticity",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "탄력적 수요에서 자기 가격 상승은 가격과 수량의 곱인 지출액을 줄인다."
+    },
+    {
+      "id": "economics/24/16",
+      "printed": 56,
+      "primary": "economics-game",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "광고 보수표에서 우월전략 및 상호 최적반응 조합을 찾는다."
+    },
+    {
+      "id": "economics/24/17",
+      "printed": 57,
+      "primary": "economics-cost",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "MC가 ATC보다 높으면 ATC가 상승한다는 평균·한계 관계를 묻는다."
+    },
+    {
+      "id": "economics/24/18",
+      "printed": 58,
+      "primary": "economics-indifference",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "최솟값을 결정하는 효용함수의 선형 구간에서 무차별곡선 기울기를 구한다."
+    },
+    {
+      "id": "economics/24/19",
+      "printed": 59,
+      "primary": "economics-tariff",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "소국 수입관세의 국내 소비량과 잉여 변화를 판별한다."
+    },
+    {
+      "id": "economics/24/20",
+      "printed": 60,
+      "primary": "economics-externality",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "일정한 한계 외부비용을 반영하여 최적 수량 규제와 피구세의 후생을 비교한다."
+    },
+    {
+      "id": "economics/24/21",
+      "printed": 61,
+      "primary": "economics-money-supply",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "현금비율과 법정·초과지준율을 포함한 통화승수를 본원통화에 곱한다."
+    },
+    {
+      "id": "economics/24/22",
+      "printed": 62,
+      "primary": "economics-interest",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "피셔식으로 계산한 명목금리에 과세한 후 기대 물가상승률을 뺀다."
+    },
+    {
+      "id": "economics/24/23",
+      "printed": 63,
+      "primary": "economics-is-lm",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "금리에 반응하는 통화공급이 LM 기울기와 재정·통화정책 효과를 바꾼다."
+    },
+    {
+      "id": "economics/24/24",
+      "printed": 64,
+      "primary": "economics-gdp",
+      "secondary": [
+        "economics-price-index"
+      ],
+      "confidence": "high",
+      "reason": "기준연도 가격으로 실질 GDP 성장률을 구하고 디플레이터의 변화도 별도로 계산한다."
+    },
+    {
+      "id": "economics/24/25",
+      "printed": 65,
+      "primary": "economics-phillips",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "공급충격·기대 변화의 곡선 이동과 예상 밖 정책의 곡선상 이동을 구분한다."
+    },
+    {
+      "id": "economics/24/26",
+      "printed": 66,
+      "primary": "economics-factor",
+      "secondary": [
+        "economics-production",
+        "economics-growth"
+      ],
+      "confidence": "high",
+      "reason": "총요소생산성이 요소분배율의 비를 바꾸지 않는지가 핵심이며 규모수익과 생산성의 성장기여도 별도다."
+    },
+    {
+      "id": "economics/24/27",
+      "printed": 67,
+      "primary": "economics-liquidity-trap",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "유동성함정에서 금리가 고정되어 통화정책은 약해지고 재정정책은 유효하다."
+    },
+    {
+      "id": "economics/24/28",
+      "printed": 68,
+      "primary": "economics-gdp",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "정부·민간저축을 합산하고 국민계정 항등식 S=I+NX로 투자·순수출 합을 판단한다."
+    },
+    {
+      "id": "economics/24/29",
+      "printed": 69,
+      "primary": "economics-mundell",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "완전자본이동과 변동환율에서 통화 확대가 환율 경로로 단기 소득을 높인다."
+    },
+    {
+      "id": "economics/24/30",
+      "printed": 70,
+      "primary": "economics-fx-parity",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "구매력평가 하에서 명목환율이 상대물가를 상쇄해 실질환율이 일정함을 이용한다."
+    },
+    {
+      "id": "economics/24/31",
+      "printed": 71,
+      "primary": "economics-is-lm",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "투자가 금리와 무관하면 생산물 균형소득이 고정되어 IS가 수직이다."
+    },
+    {
+      "id": "economics/24/32",
+      "printed": 72,
+      "primary": "economics-is-lm",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "소비·투자·정부지출식을 재화시장 균형에 대입해 IS를 유도한다."
+    },
+    {
+      "id": "economics/24/33",
+      "printed": 73,
+      "primary": "economics-factor",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "노동의 한계생산으로 구한 노동수요를 실질임금의 노동공급과 일치시킨다."
+    },
+    {
+      "id": "economics/24/34",
+      "printed": 74,
+      "primary": "economics-unemployment",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "참가율에서 생산가능인구를 역산해 취업자의 인구 대비 비중을 계산한다."
+    },
+    {
+      "id": "economics/24/35",
+      "printed": 75,
+      "primary": "economics-growth",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "성장회계에서 산출 증가율에서 자본·노동 증가율의 가중합을 차감한다."
+    },
+    {
+      "id": "economics/24/36",
+      "printed": 76,
+      "primary": "economics-money-demand",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "수량방정식에서 물가와 실질산출 대비 통화량 변화로 유통속도를 역산한다."
+    },
+    {
+      "id": "economics/24/37",
+      "printed": 77,
+      "primary": "economics-money-supply",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "중앙은행의 대차대조표를 통해 본원통화 창출과 지준율의 승수 효과를 구분한다."
+    },
+    {
+      "id": "economics/24/38",
+      "printed": 78,
+      "primary": "economics-asymmetry",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "운용사가 손실을 분담하지 않는 위임계약에서 운용수수료의 기댓값으로 투자안을 고른다."
+    },
+    {
+      "id": "economics/24/39",
+      "printed": 79,
+      "primary": "economics-is-lm",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "재화·화폐시장 균형을 연립해 목표 소득에 필요한 통화공급 증가를 역산한다."
+    },
+    {
+      "id": "economics/24/40",
+      "printed": 80,
+      "primary": "economics-ad-as",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "물가 하락이 실질통화·금리·투자를 거쳐 산출을 높여 총수요를 우하향시킨다."
+    }
+  ],
+  "gaps": []
+}

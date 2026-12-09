@@ -1,0 +1,120 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "27",
+  "rows": [
+    {
+      "id": "appraisal_practice/27/01",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/27/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "overlay_proposer": "model:gpt-6.2-astra",
+        "decision_id": "appraisal-practice-investment--reject",
+        "original_sha256": "661bfbda3fcc21b04e742e20f2c5dcc00b47d760784a76064319f04bb443552a",
+        "primary": "appraisal-practice-investment",
+        "secondary": [
+          "appraisal-practice-comparison",
+          "appraisal-practice-cost",
+          "appraisal-practice-income",
+          "appraisal-practice-land-standard"
+        ],
+        "confidence": "low",
+        "reason": "물음 1의 25점은 비교·수익·공시지가기준 및 건물 원가법의 복합 산출물에 대한 합계다. 단일 투자안의 NPV와 그 투자 의견(물음 2, 15점)이 대표다. 25점을 분할하거나 건물·개별 방법에 전액 귀속하지 않는다."
+      },
+      "blind": {
+        "id": "appraisal_practice/27/01",
+        "printed": 1,
+        "primary": "appraisal-practice-investment",
+        "secondary": [
+          "appraisal-practice-comparison",
+          "appraisal-practice-income",
+          "appraisal-practice-land-standard",
+          "appraisal-practice-cost"
+        ],
+        "confidence": "high",
+        "reason": "세 방식별 가액의 합계 25점은 분할하지 않고, 단일 논점인 3년 보유·매각 NPV와 투자자문 15점을 우선한다."
+      }
+    },
+    {
+      "id": "appraisal_practice/27/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/27/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-investment",
+        "secondary": [
+          "appraisal-practice-income",
+          "appraisal-practice-leasehold-rights"
+        ],
+        "confidence": "low",
+        "reason": "투자수익률·매수가, 완전소유권 직접환원가, 임차권 수익률·차이 설명이 각 10점이다. 투자상담의 첫 산출물을 대표로 한다."
+      },
+      "blind": {
+        "id": "appraisal_practice/27/02",
+        "printed": 2,
+        "primary": "appraisal-practice-investment",
+        "secondary": [
+          "appraisal-practice-income",
+          "appraisal-practice-leasehold-rights"
+        ],
+        "confidence": "medium",
+        "reason": "각 10점인 세 독립 요구 중 의뢰의 중심인 매수 수익률·요구수익률 충족 매입가를 대표로 둔다."
+      }
+    },
+    {
+      "id": "appraisal_practice/27/03",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/27/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-factory",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "유휴 사출기의 철거매각과 가동 설비의 계속사용 가격을 각 10점으로 평가한다. 기업 전체 가치는 이미 산정되었고 결정의견 서식은 작성 형식이다."
+      },
+      "blind": {
+        "id": "appraisal_practice/27/03",
+        "printed": 3,
+        "primary": "appraisal-practice-factory",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "철거·매각할 유휴 사출기와 계속 가동할 생산라인의 기계기구 가액을 각각 산정한다."
+      }
+    },
+    {
+      "id": "appraisal_practice/27/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_practice/27/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-practice-comp-business",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "잔여시설 보수와 영업장 이전을 비교해 휴업손실 보상액을 산정한다. 시설 보수비는 그 계산의 입력이다."
+      },
+      "blind": {
+        "id": "appraisal_practice/27/04",
+        "printed": 4,
+        "primary": "appraisal-practice-comp-business",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "일부 편입 봉제공장의 영업휴업손실을 잔여시설 보수안과 영업장 이전안으로 비교한다."
+      }
+    }
+  ]
+}

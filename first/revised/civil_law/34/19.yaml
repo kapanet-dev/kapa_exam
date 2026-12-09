@@ -1,0 +1,459 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "b15e5fb34482c72d7fbe16372a52d68d6d0cea2620e5c59ef4cc8e1fd9803730",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제166조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J166:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①소멸시효는 권리를 행사할 수 있는 때로부터 진행한다.",
+      "quote_sha256": "5bc897b01662550f5a24d9c8fd1c71a3f24957652efaa2681fc99d18037c57e0",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제166조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J166:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①소멸시효는 권리를 행사할 수 있는 때로부터 진행한다.",
+      "quote_sha256": "5bc897b01662550f5a24d9c8fd1c71a3f24957652efaa2681fc99d18037c57e0",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제168조제1호",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J168:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 청구",
+      "quote_sha256": "6c4f954e70a368dba8914c505ffa05d3c868afb69d71112dffb164b642c7d093",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제168조제1호",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J168:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 청구",
+      "quote_sha256": "6c4f954e70a368dba8914c505ffa05d3c868afb69d71112dffb164b642c7d093",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제168조제3호",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J168:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 승인",
+      "quote_sha256": "51237e44b19740544cd467d719dbcef724f25bb3eb226e8bbcb1a0ce887d6753",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제168조제3호",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J168:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 승인",
+      "quote_sha256": "51237e44b19740544cd467d719dbcef724f25bb3eb226e8bbcb1a0ce887d6753",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제184조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J184:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①소멸시효의 이익은 미리 포기하지 못한다.",
+      "quote_sha256": "e955e86071e748ecb458240145dbc28ff532b0f3de79c5c5df2a9c9ad3ce0f6d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제184조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J184:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①소멸시효의 이익은 미리 포기하지 못한다.",
+      "quote_sha256": "e955e86071e748ecb458240145dbc28ff532b0f3de79c5c5df2a9c9ad3ce0f6d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2012-11-15",
+      "case_number": "2011다56491",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=166491",
+      "retrieved_at": "2026-11-21",
+      "quote": "수급인의 담보책임에 기한 하자보수에 갈음하는 손해배상청구권에 대하여는 민법 제670조 또는 제671조의 제척기간이 적용되고, 이는 법률관계의 조속한 안정을 도모하고자 하는 데에 취지가 있다. 그런데 이러한 도급인의 손해배상청구권에 대하여는 권리의 내용·성질 및 취지에 비추어 민법 제162조 제1항의 채권 소멸시효의 규정 또는 도급계약이 상행위에 해당하는 경우에는 상법 제64조의 상사시효의 규정이 적용되고, 민법 제670조 또는 제671조의 제척기간 규정으로 인하여 위 각 소멸시효 규정의 적용이 배제된다고 볼 수 없다.",
+      "quote_sha256": "18472c8df8ff08eb3e8624f80b3e699e23e3c6e2830ae8559aef7d9e258618ee",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1993-12-14",
+      "case_number": "93다27314",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200778",
+      "retrieved_at": "2026-11-21",
+      "quote": "점포의 임대차 청약을 하면서 청약금을 지급하고 점포에 입주하여 점유하였으나 임대차계약의 체결이 거절된 경우 점포임대차 청약금반환채권이 점포명도의무와 동시이행 관계에 있다 하더라도 청약금반환의무자는 청약자로부터 점포명도의무의 이행제공을 받을 때까지 청약금의 지급을 거절할 수 있는데 지나지 아니하므로 청약금반환채권은 청약에 대한 거절이 확정된 때 이후부터 소멸시효가 진행한다.",
+      "quote_sha256": "c6c1ffbe81243a874de79e4621fe99619bdec1b45c4f5a154d1493cf92574181",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-11-10",
+      "case_number": "2005다41818",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193901",
+      "retrieved_at": "2026-11-21",
+      "quote": "채권양도는 구 채권자인 양도인과 신 채권자인 양수인 사이에 채권을 그 동일성을 유지하면서 전자로부터 후자에게로 이전시킬 것을 목적으로 하는 계약을 말한다 할 것이고, 채권양도에 의하여 채권은 그 동일성을 잃지 않고 양도인으로부터 양수인에게 이전되며, 이러한 법리는 채권양도의 대항요건을 갖추지 못하였다고 하더라도 마찬가지인 점, 민법 제149조의 \"조건의 성취가 미정한 권리의무는 일반규정에 의하여 처분, 상속, 보존 또는 담보로 할 수 있다.\"는 규정은 대항요건을 갖추지 못하여 채무자에게 대항하지 못한다고 하더라도 채권양도에 의하여 채권을 이전받은 양수인의 경우에도 그대로 준용될 수 있는 점, 채무자를 상대로 재판상의 청구를 한 채권의 양수인을 ‘권리 위에 잠자는 자’라고 할 수 없는 점 등에 비추어 보면, 비록 대항요건을 갖추지 못하여 채무자에게 대항하지 못한다고 하더라도 채권의 양수인이 채무자를 상대로 재판상의 청구를 하였다면 이는 소멸시효 중단사유인 재판상의 청구에 해당한다고 보아야 한다.",
+      "quote_sha256": "3d06d855bd97c88a3d3e49f39618054398a754887cc8c257d73b0b3284a30809",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-11-26",
+      "case_number": "2009다64383",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=215833",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 비법인사단이 총유물에 관한 매매계약을 체결하는 행위는 총유물 그 자체의 처분이 따르는 채무부담행위로서 총유물의 처분행위에 해당하나, 그 매매계약에 의하여 부담하고 있는 채무의 존재를 인식하고 있다는 뜻을 표시하는 데 불과한 소멸시효 중단사유로서의 승인은 총유물 그 자체의 관리·처분이 따르는 행위가 아니어서 총유물의 관리·처분행위라고 볼 수 없다.",
+      "quote_sha256": "da3e59b09f03fc5ef7e07741979397817d0eb64535957685871eccfcbe29219b",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2025-07-24",
+      "case_number": "2023다240299",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=607827",
+      "retrieved_at": "2026-11-21",
+      "quote": "[다수의견] ‘채무자가 시효완성 후 채무를 승인한 경우에는 시효완성의 사실을 알고 그 이익을 포기한 것으로 추정된다.’는 법리(이하 ‘추정 법리’라 한다)는 다음과 같은 이유로 타당하지 않다.",
+      "quote_sha256": "562603613d44d9d3cf60aec36af9d74eca48a3b0ba761f8d964e1ea205e82dcb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2015-06-11",
+      "case_number": "2015다200227",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=187667",
+      "retrieved_at": "2026-11-21",
+      "quote": "소멸시효 이익의 포기는 상대적 효과가 있을 뿐이어서 다른 사람에게는 영향을 미치지 아니함이 원칙이나, 소멸시효 이익의 포기 당시에는 권리의 소멸에 의하여 직접 이익을 받을 수 있는 이해관계를 맺은 적이 없다가 나중에 시효이익을 이미 포기한 자와의 법률관계를 통하여 비로소 시효이익을 원용할 이해관계를 형성한 자는 이미 이루어진 시효이익 포기의 효력을 부정할 수 없다. 왜냐하면, 시효이익의 포기에 대하여 상대적인 효과만을 부여하는 이유는 포기 당시에 시효이익을 원용할 다수의 이해관계인이 존재하는 경우 그들의 의사와는 무관하게 채무자 등 어느 일방의 포기 의사만으로 시효이익을 원용할 권리를 박탈당하게 되는 부당한 결과의 발생을 막으려는 데 있는 것이지, 시효이익을 이미 포기한 자와의 법률관계를 통하여 비로소 시효이익을 원용할 이해관계를 형성한 자에게 이미 이루어진 시효이익 포기의 효력을 부정할 수 있게 하여 시효완성을 둘러싼 법률관계를 사후에 불안정하게 만들자는 데 있는 것은 아니기 때문이다.",
+      "quote_sha256": "b0e1b3a78938daeaadd1747fb6a338a79b549d7b990e66242771610885dfa49d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2023-04-08 시험일 현재 시행본. 공식 정답 2번.",
+    "두 시점 판단(①부터 보기순; O=참·해당, X=거짓·비해당, ?=직접 근거 미완): 시험일 OXOOO / 2026-11-21 OXOOO.",
+    "⑤는 담보설정만으로 포기를 추정하라는 지문이 아니라 이미 포기하였다면 그 후의 취득자에게 효력이 미치는지를 묻는다. 2023다240299 전원합의체가 폐기한 것은 완성 후 채무승인만으로 포기를 추정하는 법리이다. 사후 취득자에게 미치는 효력은 2015다200227에서 따로 확인했다.",
+    "현행성 점검(2026-11-21): 국가법령정보센터의 시행본 및 사건번호 상세화면을 직접 대조했다. 판례 확인은 해당 쟁점·조회 사건 범위이며, 전체 후속 판례의 부존재를 뜻하지 않는다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "b3951b7d2535944b235c0a8edd353df92dc8c019067534db07aa4e09e15edfab"
+}

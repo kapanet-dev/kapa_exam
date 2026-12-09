@@ -1,0 +1,203 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "836bfa87075e2bfa7b82ff0311a234d3d777ac20c1d24b755dcb7b5802cd4cbd",
+  "context_sha256": "a766fd5402a9b22322897e711551064d1f1092286816318257a1ccadb682170d",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "3.2.12",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "금융자산 전체를 제거하는 경우에는 다음 ⑴과 ⑵의 차액을 당기\n        손익으로 인식한다.",
+      "quote_sha256": "41925c7a4698ed3d02b5a9544f0a9a35394fa51d4e41c43b1e5b116889cc809f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "3.2.12⑴",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "금융자산의 장부금액(제거일에 측정)",
+      "quote_sha256": "3f98405d3140e3668fc6a06e411d025ee0afbf07a67c8e6d015a4d8cf7a6d13b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "3.2.12⑵",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "수취한 대가(새로 획득한 모든 자산에서 새로 부담하게 된 모\n든 부채를 차감한 금액 포함)",
+      "quote_sha256": "58938c26e4ecf5df6f1d3277a57cdd5b7ea84de55f20078ca1f06ee942b39574",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "공정가치로 측정하는 금융자산이나 금융부채의 손익은 다음의 경\n우를 제외하고는 당기손익으로 인식한다.",
+      "quote_sha256": "a96fb5248d6103f0508849b0b2bbdb772ef705575767124fac334d16c10a363d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 2,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2024-04-06 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 +220(⑤): 기초 90×10=900. 순처분대가=120×5×(1−0.03−0.02)=570; 처분분 기초 450 → +120, 잔여분 5×(110−90)=+100. 취득수수료는 전기 사항. 2026 분류·측정 개정의 SPPI·전자결제 제외는 관계없음.",
+    "판본 대조 — 시험 전 KASB 2023년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9570&fileSeq=1)과 현행 제1109호 3.2.12·5.7.1을 대조했다. 인용 문언을 담은 제1109호의 시행일(7.1.1: 2018-01-01)은 선행 판단 규범의 시행일과 구별한다.",
+    "판단 규범 시행일 대조 — 제1109호 5.7.1: 구 제1039호 55⑴ 및 한103C.1에서 같은 판단 규칙을 확인했다. 분류 명칭과 현행 한국어 발췌는 제1109호 본문에 따르되, 제1109호 자체의 2018년 시행일을 이 결정 규칙의 최초 시행일로 보지 않는다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 당기손익-공정가치 측정 주식의 완전 제거 손익(제거일 장부금액과 수취 대가의 차액)은 구 제1039호 26·26⑴·26⑵㈎ 및 한103C.1에 따라 이미 2011-01-01 의무 적용되었다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1). 구 26⑵㈏의 기타포괄손익 누계는 이 주식에 없으므로 제1109호 3.2.12 및 각 호의 현행 문언과 처리 결과가 같다."
+  ],
+  "content_sha256": "f566c96b594e0932cf8e40e499d6eeeff9c9ee23082c0d6984cd9ceb3ba98368"
+}

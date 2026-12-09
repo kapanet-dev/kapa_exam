@@ -1,0 +1,60 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "37",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "appraisal_theory/37/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-region",
+      "secondary": [
+        "appraisal-theory-disclosure"
+      ],
+      "confidence": "low",
+      "reason": "지역분석과 표준지 평가기준 검토가 각 20점, 먼저 나온 지역분석 대표"
+    },
+    {
+      "id": "appraisal_theory/37/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-cycles",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "시장 변화에 대한 평가액 평활·지연 원인과 신뢰성"
+    },
+    {
+      "id": "appraisal_theory/37/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-formation",
+      "secondary": [
+        "appraisal-theory-statistics"
+      ],
+      "confidence": "low",
+      "reason": "가치형성요인과 회귀분석 비판이 각 10점, 먼저 나온 가치형성요인 대표"
+    },
+    {
+      "id": "appraisal_theory/37/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-terms",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "물적 불일치의 개념·사례와 처리"
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

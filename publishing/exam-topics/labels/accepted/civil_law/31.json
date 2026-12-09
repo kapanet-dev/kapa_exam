@@ -1,0 +1,771 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "civil_law",
+  "round": "31",
+  "rows": [
+    {
+      "id": "civil_law/31/01",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-sources",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/02",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-capacity",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/03",
+      "state": "pending_adjudication",
+      "classification": "disagree"
+    },
+    {
+      "id": "civil_law/31/04",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-domicile",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/05",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "civil-law-unincorporated-association",
+      "secondary": [],
+      "secondary_pending": [
+        "civil-law-corporation"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/06",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-corporation",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/07",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-objects",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/08",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "civil-law-juristic",
+      "secondary": [],
+      "secondary_pending": [
+        "civil-law-corporation"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/09",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-social",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/10",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "civil-law-agency",
+      "secondary": [],
+      "secondary_pending": [
+        "civil-law-unauthorized"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/11",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-unauthorized",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/12",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-mistake",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/13",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-mistake",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/14",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-notice",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/15",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-social",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/16",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-rights-types",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/17",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-conditions",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/18",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "civil-law-limitation",
+      "secondary": [],
+      "secondary_pending": [
+        "civil-law-tolling"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/19",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "civil-law-prescription",
+      "secondary": [],
+      "secondary_pending": [
+        "civil-law-tolling"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/20",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-tolling",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/21",
+      "state": "pending_adjudication",
+      "classification": "disagree"
+    },
+    {
+      "id": "civil_law/31/22",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "civil-law-registration",
+      "secondary": [],
+      "secondary_pending": [
+        "civil-law-mortgage",
+        "civil-law-superficies"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/23",
+      "state": "pending_adjudication",
+      "classification": "disagree"
+    },
+    {
+      "id": "civil_law/31/24",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-registration",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/25",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-registration",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/26",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-delivery",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/27",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-possession",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/28",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-possessor",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/29",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "civil-law-ownership",
+      "secondary": [],
+      "secondary_pending": [
+        "civil-law-sectional-ownership",
+        "civil-law-vindication"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/30",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-prescription",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/31",
+      "state": "pending_adjudication",
+      "classification": "disagree"
+    },
+    {
+      "id": "civil_law/31/32",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-title-trust",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/33",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-accession",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/34",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-superficies",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/35",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-servitude",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/36",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "civil-law-jeonse",
+      "secondary": [],
+      "secondary_pending": [
+        "civil-law-mortgage"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/37",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-lien",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/38",
+      "state": "accepted",
+      "classification": "agree",
+      "primary": "civil-law-pledge",
+      "secondary": [],
+      "secondary_pending": [],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/39",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "civil-law-mortgage",
+      "secondary": [],
+      "secondary_pending": [
+        "civil-law-joint-mortgage"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "id": "civil_law/31/40",
+      "state": "accepted",
+      "classification": "agree_primary_secondary_diff",
+      "primary": "civil-law-mortgage",
+      "secondary": [],
+      "secondary_pending": [
+        "civil-law-joint-mortgage"
+      ],
+      "authors": [
+        {
+          "role": "author",
+          "id": "model:gpt-6-luna"
+        }
+      ],
+      "reviewers": [
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ]
+}

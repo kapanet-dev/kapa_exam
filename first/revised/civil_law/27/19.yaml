@@ -1,0 +1,270 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "c5aae2dc808d3335280311a689d430a4957e9d29b40f53596b353d61787d3f7b",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제148조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J148:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "조건있는 법률행위의 당사자는 조건의 성부가 미정한 동안에 조건의 성취로 인하여 생길 상대방의 이익을 해하지 못한다.",
+      "quote_sha256": "f0949c3c855e72217f662994742049f285730bf4b2efa1b085ebe70becf5faf9",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제151조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J151:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①조건이 선량한 풍속 기타 사회질서에 위반한 것인 때에는 그 법률행위는 무효로 한다.",
+      "quote_sha256": "285a954f81b10e5a1ecb3a329306ef19ac6583c6ca023ac68d616a78aebb4b88",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제148조",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J148:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "조건있는 법률행위의 당사자는 조건의 성부가 미정한 동안에 조건의 성취로 인하여 생길 상대방의 이익을 해하지 못한다.",
+      "quote_sha256": "f0949c3c855e72217f662994742049f285730bf4b2efa1b085ebe70becf5faf9",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제151조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J151:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①조건이 선량한 풍속 기타 사회질서에 위반한 것인 때에는 그 법률행위는 무효로 한다.",
+      "quote_sha256": "285a954f81b10e5a1ecb3a329306ef19ac6583c6ca023ac68d616a78aebb4b88",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2020-07-09",
+      "case_number": "2020다202821",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=211749",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 당사자가 표시한 문언에 의하여 객관적인 의미가 명확하게 드러나지 않는 경우, 법률행위의 해석 방법 / 조건을 붙이고자 하는 의사는 외부에 표시되어야 하는지 여부(적극) 및 이를 인정하기 위한 요건",
+      "quote_sha256": "d1352afe959b4884cec20de9b122156bda4de5b4be3bb4e113153e18b1881524",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2006-11-24",
+      "case_number": "2006다35766",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=68329",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 법률행위에 조건이 붙어 있는지 여부에 대한 법적 판단의 성질(=사실인정) 및 그 증명책임자(=조건의 존재를 주장하는 자)",
+      "quote_sha256": "4e18d665e265ebba16b741477ebc2c5cc570fb82f5dbe70c63afd9d02769526d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2003-08-19",
+      "case_number": "2003다24215",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194479",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 부관이 붙은 법률행위에 있어서 부관에 표시된 사실이 발생하지 아니하면 채무를 이행하지 아니하여도 된다고 보는 것이 상당한 경우에는 조건으로 보아야 하고, 표시된 사실이 발생한 때에는 물론이고 반대로 발생하지 아니하는 것이 확정된 때에도 그 채무를 이행하여야 한다고 보는 것이 상당한 경우에는 표시된 사실의 발생 여부가 확정되는 것을 불확정기한으로 정한 것으로 보아야 한다.",
+      "quote_sha256": "43c096e7de011019d085a342fb7c112efba3ef6b3cd226170230d537d29b45ab",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2003-05-13",
+      "case_number": "2003다10797",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=82551",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 조건은 법률행위의 효력의 발생 또는 소멸을 장래의 불확실한 사실의 성부에 의존케 하는 법률행위의 부관으로서 당해 법률행위를 구성하는 의사표시의 일체적인 내용을 이루는 것이므로, 의사표시의 일반원칙에 따라 조건을 붙이고자 하는 의사 즉 조건의사와 그 표시가 필요하며, 조건의사가 있더라도 그것이 외부에 표시되지 않으면 법률행위의 동기에 불과할 뿐이고 그것만으로는 법률행위의 부관으로서의 조건이 되는 것은 아니다.",
+      "quote_sha256": "20b2cd01b13ca6d0bebc1c8faac2a667a51594fa6fa68d5d17fc48c3f9729f45",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 당시: 2015-12-11 공고일 현재 시행법. 현행 판단: 2026-11-21.",
+    "외부에 표시된 조건의 존재와 조건의 성부가 미정인 동안의 효력을 구별한다. 사실이 발생하지 않아도 이행해야 하면 불확정기한이다.",
+    "보기별 대조 (1·2·3·4·5 순, O 참 / X 거짓 / ? 직접 근거 미완): 공고일 O O O O X; 현행 O O O O X.",
+    "후속 확인(2026-11-21): 국가법령정보센터 precSc.do의 인용 사건번호별 목록을 확인했다. 목록 조회는 후속 판결 전체의 부존재를 증명하지 않는다."
+  ],
+  "content_sha256": "59147a8e3c3912bfed6552690d3fe875d9e4c87af1644f64f9fe0c1fba27b4d2"
+}

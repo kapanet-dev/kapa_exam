@@ -1,0 +1,158 @@
+{
+  "status": "valid",
+  "answer": 2,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "39",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 수행의무 완료까지의 진행률(이하 ‘수행의무의 진행률’이라 한\n다)을 측정하여 기간에 걸쳐 수익을 인식한다.",
+      "quote_sha256": "b36c66dfe34e8841e1961c5a5c63d63fd8f559de293e1dd65a4bf509a302f173",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "B18",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "투입법은 해당 수행의무의 이행에 예상되는 총 투입물 대비 수행\n의무를 이행하기 위한 기업의 노력이나 투입물",
+      "quote_sha256": "68f00188fcd805d7f653feda82f286245a58e3f9ecf7f484f693025e0f1cca29",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "98⑶",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이미 이행한 (또는 부분적으로 이미 이행한) 계약상 수행의무\n와 관련된 원가",
+      "quote_sha256": "db68354a2a0ef2caec09faf05bc29ac494e68cd2846f82e9072f731aeddb3895",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2012-03-30(공고일, 00.tex에서 K-IFRS 계속 적용), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1011 문단 22·25~26·30~31 — KASB 2011년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=587&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ②. 기간 인식·원가투입이 적절하다는 문두 전제. 20×1 200,000/500,000=40%, 누적 수익 240,000. 20×2 390,000/520,000=75%, 누적 수익 450,000; 당기 수익 210,000−190,000=20,000. 사후 확정 원가 540,000을 추정에 소급하지 않는다."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "d22b9e043916b716b3aa470945b3b290118239ae2173e50b2c945a00e47b39d0",
+  "context_sha256": "2b4a0f1f0fff5da2fd4b0dd7cf0796b6df85977e95bfbf2ba1c918ecb6aba515",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "a99f3bbae829531d68fbca954c1caa9fe1b6f151a3221941e539e05f982c532f"
+}

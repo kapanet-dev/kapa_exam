@@ -1,0 +1,470 @@
+{
+  "status": "valid",
+  "answer": 5,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "11",
+      "amendment_year": 2007,
+      "effective_on": "2009-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "금융자산은 다음의 자산을 말한다. ⑴ 현금",
+      "quote_sha256": "82ec0b3403acff503720b257e3a917c308ef029c17d8dd5cee39c79e85adef0b",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "11",
+      "amendment_year": 2007,
+      "effective_on": "2009-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "금융자산은 다음의 자산을 말한다. ⑴ 현금",
+      "quote_sha256": "82ec0b3403acff503720b257e3a917c308ef029c17d8dd5cee39c79e85adef0b",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG4",
+      "amendment_year": 2007,
+      "effective_on": "2009-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "매출채권과 매입채무",
+      "quote_sha256": "44b08adf430f95260f3e94b0569e3d597a55a609cc1a0036df3e8f1f937aeb3e",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG4",
+      "amendment_year": 2007,
+      "effective_on": "2009-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "매출채권과 매입채무",
+      "quote_sha256": "44b08adf430f95260f3e94b0569e3d597a55a609cc1a0036df3e8f1f937aeb3e",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG4",
+      "amendment_year": 2007,
+      "effective_on": "2009-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "대여금과 차입금",
+      "quote_sha256": "e6b826472f258147e4fc6f6966f51c2af7c01336ed13eeec3cac0d1360aa26c1",
+      "supports": [
+        {
+          "target": "statement:ㅂ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG4",
+      "amendment_year": 2007,
+      "effective_on": "2009-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "대여금과 차입금",
+      "quote_sha256": "e6b826472f258147e4fc6f6966f51c2af7c01336ed13eeec3cac0d1360aa26c1",
+      "supports": [
+        {
+          "target": "statement:ㅂ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG4",
+      "amendment_year": 2007,
+      "effective_on": "2009-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "투자사채와 사채",
+      "quote_sha256": "e4a175dd8afbd6477590203165b79b18a2a8e08fe158fb59d683f83966094db1",
+      "supports": [
+        {
+          "target": "statement:ㅅ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG4",
+      "amendment_year": 2007,
+      "effective_on": "2009-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "투자사채와 사채",
+      "quote_sha256": "e4a175dd8afbd6477590203165b79b18a2a8e08fe158fb59d683f83966094db1",
+      "supports": [
+        {
+          "target": "statement:ㅅ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG11",
+      "amendment_year": 2007,
+      "effective_on": "2009-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "그 자산(예: 선급비용)은 금융자산이 아니다.",
+      "quote_sha256": "3f07d813389dcedd734dd1989562d5a6fc19fd09343b1263245ee2b753c2730f",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG11",
+      "amendment_year": 2007,
+      "effective_on": "2009-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "재화나 용역의 수취인 자산(예: 선급비용)은 금융자산이 아니다.",
+      "quote_sha256": "a7fa216a04840aa986ceddb39cd5dcb2131c3f4cbcc9ac6385dab687ed6bd399",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG11",
+      "amendment_year": 2007,
+      "effective_on": "2009-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "선수수익과 대부분의 품질보증의무와 같은 항목도 현금 등 금융자산을 지급할 계약상 의무가 아니라",
+      "quote_sha256": "6fd6240c246cd8ad0dc3f15e1cc9cc3bacbbc4fb470a880ff242f8d71bb1c53f",
+      "supports": [
+        {
+          "target": "statement:ㅇ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG11",
+      "amendment_year": 2007,
+      "effective_on": "2009-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "선수수익과 대부분의 품질보증의무와 같은 항목도 현금 등 금융자산을 지급할 계약상 의무가 아니라",
+      "quote_sha256": "6fd6240c246cd8ad0dc3f15e1cc9cc3bacbbc4fb470a880ff242f8d71bb1c53f",
+      "supports": [
+        {
+          "target": "statement:ㅇ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG12",
+      "amendment_year": 2007,
+      "effective_on": "2009-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "정부가 부과하는 법적 요구에 따라 발생하는 법인세와 관련된 부채",
+      "quote_sha256": "4172d3070f5548d891f1b2bb5b70b7579ad00039075070eed4051dd58ecbad9c",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG12",
+      "amendment_year": 2007,
+      "effective_on": "2009-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "정부가 부과하는 법적 요구사항에 따라 발생하는 법인세와 관련된 부채",
+      "quote_sha256": "0c497cc6190ed97ffd1b6a999614034e2c2fcc977c1767a913ecedc3aaf5d72e",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "한97A.1",
+      "amendment_year": 2007,
+      "effective_on": "2009-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "다만, 2009년 1월 1일 이후 개시하는 회계연도부터 적용할 수 있다.",
+      "quote_sha256": "f0d98bf7f2cac925d07ea0b98edaaf2daa4585d849b4315cdbd94a8138bb3ce5",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "auxiliary"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "auxiliary"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "auxiliary"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "auxiliary"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "auxiliary"
+        },
+        {
+          "target": "statement:ㅂ",
+          "role": "auxiliary"
+        },
+        {
+          "target": "statement:ㅅ",
+          "role": "auxiliary"
+        },
+        {
+          "target": "statement:ㅇ",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2010-04-30(공고일, 의무 도입 전이지만 00.tex가 K-IFRS 계속 적용을 명시), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 근거: KASB 2010년 말 통합본의 제1032호 HWP(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1), 문단 11·AG4·AG11·AG12 및 한97A.1을 대조했다. 2007-11-23 제정 기준의 2009-01-01 이후 개시 회계연도 조기 적용과 2011-01-01 이후 개시 회계연도 의무 적용을 구별한다. 2010년의 주주우선 주식인수권리와 연차개선(사업결합) 변경은 이 문항의 판단 문언에 적용되지 않는다. 현행 문언은 KASB PDF와 대조했다. AG11·AG12의 번역 자구 차이는 선급비용·현물수리보증·법인세부채의 분류를 바꾸지 않으며, 인용한 현행 한국어 표현의 최초 적용일은 확인하지 않았다.",
+    "당시·현행 ㄱㄴㅁㅂㅅ 금융상품, ㄷㄹㅇ 비금융. 따라서 ① ㄷ, ② ㅇ, ③ ㄹ, ④ ㄹ·ㅇ로 탈락, ⑤만 충족. 정의는 1109 분류가 아닌 1032."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "8016a64f28b1a215381625360e6e23b6fd32229b617a264f157ad53d20c0be67",
+  "context_sha256": "7b87891b88897d5036dcd52513d2b5cb87abe96e30981f7c255d35c5e0ac0c98",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "f6e4030173c26fd2609241a4f48e34dd17f5973e385fa72aef648b8426304e88"
+}

@@ -1,0 +1,126 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "39031f49dfc8be006a04341451dc3c00f93d41f56aad8db97e5178e0757ba4a4",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "94다42129",
+      "decision_on": "1995-12-22",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=112987",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 신의성실의 원칙에 반하는 것 또는 권리남용은 강행규정에 위배되는 것이므로 당사자의 주장이 없더라도 법원은 직권으로 판단할 수 있다.",
+      "quote_sha256": "1efd4c65f2b0788cba645ecc4478681a84b51df7b2f7239f9069e029714bae87",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2004다48515",
+      "decision_on": "2006-10-12",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=68186",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산 거래에 있어 거래 상대방이 일정한 사정에 관한 고지를 받았더라면 그 거래를 하지 않았을 것임이 경험칙상 명백한 경우에는 신의성실의 원칙상 사전에 상대방에게 그와 같은 사정을 고지할 의무가 있으며, 그와 같은 고지의무의 대상이 되는 것은 직접적인 법령의 규정뿐 아니라 널리 계약상, 관습상 또는 조리상의 일반원칙에 의하여도 인정될 수 있다.",
+      "quote_sha256": "93799db3d512e070fca37d1cab932445640d31de14c95172d4e401059d7ddb0d",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "94다20617",
+      "decision_on": "1994-09-27",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199947",
+      "retrieved_at": "2026-11-21",
+      "quote": "갑이 대리권 없이 을 소유 부동산을 병에게 매도하여 부동산소유권이전등기등에관한특별조치법에 의하여 소유권이전등기를 마쳐주었다면 그 매매계약은 무효이고 이에 터잡은 이전등기 역시 무효가 되나, 갑은 을의 무권대리인으로서 민법 제135조 제1항의 규정에 의하여 매수인인 병에게 부동산에 대한 소유권이전등기를 이행할 의무가 있으므로 그러한 지위에 있는 갑이 을로부터 부동산을 상속받아 그 소유자가 되어 소유권이전등기이행의무를 이행하는 것이 가능하게 된 시점에서 자신이 소유자라고 하여 자신으로부터 부동산을 전전매수한 정에게 원래 자신의 매매행위가 무권대리행위여서 무효였다는 이유로 정 앞으로 경료된 소유권이전등기가 무효의 등기라고 주장하여 그 등기의 말소를 청구하거나 부동산의 점유로 인한 부당이득금의 반환을 구하는 것은 금반언의 원칙이나 신의성실의 원칙에 반하여 허용될 수 없다.",
+      "quote_sha256": "f2ac61ce2f0bb75c4b04fe81108edbd9abca17740bd0f92cfa0091b55ed18ece",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제33회 신의칙의 직권판단·단독상속·부동산거래의 고지의무. 공식 정답 4. 시험일(2022-04-02) 현재 시행 법령을 적용한다.",
+    "ㄱㄴㄷ 순서, O=참·해당, X=거짓·비해당, ?=직접 판단 유보. 시험일 X O O / 2026-11-21 X O O.",
+    "무권한 처분 후 본인 지위를 상속한 자가 스스로 무효를 주장한 사안이다. 본인이 무권대리인을 상속하는 반대 경우가 아니다.",
+    "2026-11-21 국가법령정보센터 판례 상세 원문을 대조했다. 사건번호와 쟁점으로 확인한 범위이며 모든 후속 판결을 망라한 것은 아니다."
+  ],
+  "content_sha256": "331261c8996f54b43fdc2b45141827fda48811b878c62ce4dc6b44a4d9d286e7"
+}

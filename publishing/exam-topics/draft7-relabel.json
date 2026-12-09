@@ -1,0 +1,27 @@
+{
+  "taxonomy_version": "0.1.0-draft.7",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "previous_taxonomy_sha256": "258d39a552257a2ab549bcf7056d040e3f9774f2db09941b423ab1b726f54b66",
+  "source_revisions": {
+    "1": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+    "2": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd"
+  },
+  "edition": "original",
+  "review_state": "proposed",
+  "author": "model:gpt-6.2-astra",
+  "independent_reviewer": null,
+  "base_relabel": {
+    "file": "draft6-relabel.json",
+    "sha256": "7e38723bbbf68cc15299e1a6a6e79d99e0716b4e99d89f82083145644fa68124"
+  },
+  "scope": "draft.6 제안 덮어쓰기에 더하는 증분. 기출 샤드의 대표 ID를 유지하며 확장된 범위에 다시 대조했다. 미수록 배정은 변경하지 않는다.",
+  "assignments": {
+    "edu/1/real_estate/37/38": {
+      "printed_number": 118,
+      "original_sha256": "811a5f2e77c67aecd938bce6bd9b9aeb2b4d847e9404a98b8145053d11b9cbfa",
+      "primary": "real-estate-asset-method",
+      "secondary": [],
+      "decision_id": "real-estate-asset-method--widen"
+    }
+  }
+}

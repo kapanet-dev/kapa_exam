@@ -1,0 +1,452 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "b1ecca31dbf0e9cdd7e8e791a6106334a80cc0782e3423972fc6405c2358e20d",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제17171호",
+      "promulgated_on": "2020-03-31",
+      "effective_on": "1992-06-01",
+      "mst": "216215",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=216215&efYd=20210401&target=eflaw&type=XML&OC=law",
+      "article": "제80조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 허가권자는 제79조제1항에 따라 시정명령을 받은 후 시정기간 내에 시정명령을 이행하지 아니한 건축주등에 대하여는 그 시정명령의 이행에 필요한 상당한 이행기한을 정하여 그 기한까지 시정명령을 이행하지 아니하면 다음 각 호의 이행강제금을 부과한다. 다만, 연면적(공동주택의 경우에는 세대 면적을 기준으로 한다)이 60제곱미터 이하인 주거용 건축물과 제2호 중 주거용 건축물로서 대통령령으로 정하는 경우에는 다음 각 호의 어느 하나에 해당하는 금액의 2분의 1의 범위에서 해당 지방자치단체의 조례로 정하는 금액을 부과한다. <개정 2011.5.30, 2015.8.11, 2019.4.23>",
+      "quote_sha256": "056a7e3d7a6bf30fb1db3172cbe3a0b3a5e78f10ec5fa4cee318be1b877c509e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "1992-06-01",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288701&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "article": "제80조제1항",
+      "retrieved_at": "2026-12-08",
+      "quote": "① 허가권자는 제79조제1항에 따라 시정명령을 받은 후 시정기간 내에 시정명령을 이행하지 아니한 건축주등에 대하여는 그 시정명령의 이행에 필요한 상당한 이행기한을 정하여 그 기한까지 시정명령을 이행하지 아니하면 다음 각 호의 이행강제금을 부과한다. 다만, 연면적(공동주택의 경우에는 세대 면적을 기준으로 한다)이 60제곱미터 이하인 주거용 건축물과 제2호 중 주거용 건축물로서 대통령령으로 정하는 경우에는 다음 각 호의 어느 하나에 해당하는 금액의 2분의 1의 범위에서 해당 지방자치단체의 조례로 정하는 금액을 부과한다. <개정 2011.5.30, 2015.8.11, 2019.4.23>",
+      "quote_sha256": "056a7e3d7a6bf30fb1db3172cbe3a0b3a5e78f10ec5fa4cee318be1b877c509e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제17171호",
+      "promulgated_on": "2020-03-31",
+      "effective_on": "1992-06-01",
+      "mst": "216215",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=216215&efYd=20210401&target=eflaw&type=XML&OC=law",
+      "article": "제80조제1항제1호",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 건축물이 제55조와 제56조에 따른 건폐율이나 용적률을 초과하여 건축된 경우 또는 허가를 받지 아니하거나 신고를 하지 아니하고 건축된 경우에는 「지방세법」에 따라 해당 건축물에 적용되는 1제곱미터의 시가표준액의 100분의 50에 해당하는 금액에 위반면적을 곱한 금액 이하의 범위에서 위반 내용에 따라 대통령령으로 정하는 비율을 곱한 금액",
+      "quote_sha256": "52827219bb532923e3708de00c1f5b6a6633e16c2ed549a2c420653ee0118eee",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "1992-06-01",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288701&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "article": "제80조제1항제1호",
+      "retrieved_at": "2026-12-08",
+      "quote": "1. 건축물이 제55조와 제56조에 따른 건폐율이나 용적률을 초과하여 건축된 경우 또는 허가를 받지 아니하거나 신고를 하지 아니하고 건축된 경우에는 「지방세법」에 따라 해당 건축물에 적용되는 1제곱미터의 시가표준액의 100분의 50에 해당하는 금액에 위반면적을 곱한 금액 이하의 범위에서 위반 내용에 따라 대통령령으로 정하는 비율을 곱한 금액",
+      "quote_sha256": "52827219bb532923e3708de00c1f5b6a6633e16c2ed549a2c420653ee0118eee",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제17171호",
+      "promulgated_on": "2020-03-31",
+      "effective_on": "2014-08-07",
+      "mst": "216215",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=216215&efYd=20210401&target=eflaw&type=XML&OC=law",
+      "article": "제80조제7항",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑦ 허가권자는 제4항에 따라 이행강제금 부과처분을 받은 자가 이행강제금을 납부기한까지 내지 아니하면 「지방행정제재ㆍ부과금의 징수 등에 관한 법률」에 따라 징수한다. <개정 2013.8.6, 2015.8.11, 2020.3.24>",
+      "quote_sha256": "cfe79ac3bebe541a3051b1cd4be23aa632ebbb806a0d34c9835d8a7450f11d28",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2014-08-07",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288701&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "article": "제80조제7항",
+      "retrieved_at": "2026-12-08",
+      "quote": "⑦ 허가권자는 제4항에 따라 이행강제금 부과처분을 받은 자가 이행강제금을 납부기한까지 내지 아니하면 「지방행정제재ㆍ부과금의 징수 등에 관한 법률」에 따라 징수한다. <개정 2013.8.6, 2015.8.11, 2020.3.24>",
+      "quote_sha256": "cfe79ac3bebe541a3051b1cd4be23aa632ebbb806a0d34c9835d8a7450f11d28",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제17171호",
+      "promulgated_on": "2020-03-31",
+      "effective_on": "1992-06-01",
+      "mst": "216215",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=216215&efYd=20210401&target=eflaw&type=XML&OC=law",
+      "article": "제80조제3항",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 허가권자는 제1항 및 제2항에 따른 이행강제금을 부과하기 전에 제1항 및 제2항에 따른 이행강제금을 부과ㆍ징수한다는 뜻을 미리 문서로써 계고(戒告)하여야 한다. <개정 2015.8.11>",
+      "quote_sha256": "0d4ed05fde642b413cf6c6ed5cc9a0a1282aa664c9a5a4be390087b0c82416ef",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "1992-06-01",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288701&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "article": "제80조제3항",
+      "retrieved_at": "2026-12-08",
+      "quote": "③ 허가권자는 제1항 및 제2항에 따른 이행강제금을 부과하기 전에 제1항 및 제2항에 따른 이행강제금을 부과ㆍ징수한다는 뜻을 미리 문서로써 계고(戒告)하여야 한다. <개정 2015.8.11>",
+      "quote_sha256": "0d4ed05fde642b413cf6c6ed5cc9a0a1282aa664c9a5a4be390087b0c82416ef",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제17171호",
+      "promulgated_on": "2020-03-31",
+      "effective_on": "1996-01-06",
+      "mst": "216215",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=216215&efYd=20210401&target=eflaw&type=XML&OC=law",
+      "article": "제80조제6항",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑥ 허가권자는 제79조제1항에 따라 시정명령을 받은 자가 이를 이행하면 새로운 이행강제금의 부과를 즉시 중지하되, 이미 부과된 이행강제금은 징수하여야 한다. <개정 2015.8.11>",
+      "quote_sha256": "222b26dc4e110c565bfd2bd4076f2bc0951e2a03da0c9b7519e1e1a72dca8708",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "1996-01-06",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288701&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "article": "제80조제6항",
+      "retrieved_at": "2026-12-08",
+      "quote": "⑥ 허가권자는 제79조제1항에 따라 시정명령을 받은 자가 이를 이행하면 새로운 이행강제금의 부과를 즉시 중지하되, 이미 부과된 이행강제금은 징수하여야 한다. <개정 2015.8.11>",
+      "quote_sha256": "222b26dc4e110c565bfd2bd4076f2bc0951e2a03da0c9b7519e1e1a72dca8708",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제17171호",
+      "promulgated_on": "2020-03-31",
+      "effective_on": "1992-06-01",
+      "mst": "216215",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=216215&efYd=20210401&target=eflaw&type=XML&OC=law",
+      "article": "제80조제5항",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤ 허가권자는 최초의 시정명령이 있었던 날을 기준으로 하여 1년에 2회 이내의 범위에서 해당 지방자치단체의 조례로 정하는 횟수만큼 그 시정명령이 이행될 때까지 반복하여 제1항 및 제2항에 따른 이행강제금을 부과ㆍ징수할 수 있다. <개정 2014.5.28, 2015.8.11, 2019.4.23>",
+      "quote_sha256": "54231b742346a7e55d19c51e60f3a6cbc30d3996f1dad30863b5fda4189188f5",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "1992-06-01",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288701&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "article": "제80조제5항",
+      "retrieved_at": "2026-12-08",
+      "quote": "⑤ 허가권자는 최초의 시정명령이 있었던 날을 기준으로 하여 1년에 2회 이내의 범위에서 해당 지방자치단체의 조례로 정하는 횟수만큼 그 시정명령이 이행될 때까지 반복하여 제1항 및 제2항에 따른 이행강제금을 부과ㆍ징수할 수 있다. <개정 2014.5.28, 2015.8.11, 2019.4.23>",
+      "quote_sha256": "54231b742346a7e55d19c51e60f3a6cbc30d3996f1dad30863b5fda4189188f5",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 3,
+  "issue_history": [],
+  "content_sha256": "53bc928256f4203a6b331a09ab2294c0ecbcaba910e3c45cc730f39d2dc6e9b0",
+  "pending_amendments": [
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2027-02-12",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288701&efYd=20270212&target=eflaw&type=XML&OC=law",
+      "article": "제80조제5항",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤ 허가권자는 최초의 시정명령이 있었던 날을 기준으로 하여 1년에 2회 이내의 범위에서 해당 지방자치단체의 조례로 정하는 횟수만큼 그 시정명령이 이행될 때까지 반복하여 제1항 및 제2항에 따른 이행강제금을 부과ㆍ징수하여야 한다. 이 경우 최초로 부과한 연도의 다음 연도부터는 제1항 및 제2항에 따른 금액을 대통령령으로 정하는 바에 따라 가중하여야 한다. <개정 2014.5.28, 2015.8.11, 2019.4.23, 2026.8.11>",
+      "quote_sha256": "dc2271a9c8def6e1ac2b018bc527aa699f5e2d458222c24c4593cd3f12157b50",
+      "supports": [],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2027-02-12",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288701&efYd=20270212&target=eflaw&type=XML&OC=law",
+      "article": "제80조제2항",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 허가권자는 영리목적을 위한 위반이나 상습적 위반 등 대통령령으로 정하는 경우에 제1항에 따른 금액을 100분의 50 이상 100분의 100 이하의 범위에서 해당 지방자치단체의 조례로 정하는 바에 따라 가중하여야 한다. <신설 2015.8.11, 2019.4.23, 2020.12.8, 2026.8.11>",
+      "quote_sha256": "e22f7c4ddeb9ad8ce0496dad99f291e819d49042b06d4840bf4e8884b9c0f7b9",
+      "supports": [],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "두 시점 풀이(2021-04-24 시험일 시행본 → 2026-11-21 시행본, O=참·해당·조건 충족, X=거짓·비해당, ?=미확정; 순서 1·2·3·4·5): XXOXX → XXOXX.",
+    "법률 제21880호 부칙 제1조 단서의 2026-11-12 시행은 제61조제1항에 한정된다. 제80조제5항 개정은 2027-02-12 시행이며, 부칙 제5조의 경과조치가 있다.",
+    "판본 연속성 — 건축법: 종전 2026-02-27 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=273437&efYd=20260227)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "시행일 | basis[1] | 건축법 제80조제1항 | choice:1:historical | 1992-06-01 | 법률 제4381호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=3371&efYd=19920601 | 구 제83조제1항제1호부터 미신고 건축물의 시정명령 불이행이 이행강제금 대상이었다. 2019-04-23의 산정규정 개정과 반복 부과의 임의·의무 여부는 이 판단과 구별한다.",
+    "시행일 | basis[2] | 건축법 제80조제1항 | choice:1:direct | 1992-06-01 | 법률 제4381호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=3371&efYd=19920601 | 구 제83조제1항제1호부터 미신고 건축물의 시정명령 불이행이 이행강제금 대상이었다. 2019-04-23의 산정규정 개정과 반복 부과의 임의·의무 여부는 이 판단과 구별한다.",
+    "시행일 | basis[3] | 건축법 제80조제1항제1호 | choice:1:historical | 1992-06-01 | 법률 제4381호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=3371 | 구 제83조제1항제1호의 미신고 건축물 포함 및 제2항의 부과 전 문서 계고. 제13471호는 금액산정 비율·가중을 추가하고 항 번호를 이동시켰으나 미신고 포함과 문서계고 원칙은 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846717&chrClsCd=010202",
+    "시행일 | basis[4] | 건축법 제80조제1항제1호 | choice:1:direct | 1992-06-01 | 법률 제4381호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=3371 | 구 제83조제1항제1호의 미신고 건축물 포함 및 제2항의 부과 전 문서 계고. 제13471호는 금액산정 비율·가중을 추가하고 항 번호를 이동시켰으나 미신고 포함과 문서계고 원칙은 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846717&chrClsCd=010202",
+    "시행일 | basis[5] | 건축법 제80조제7항 | choice:2:historical | 2014-08-07 | 법률 제11998호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=142592 | 종전 지방세 체납처분의 예에서 지방세외수입금 징수법에 따른 징수로 전환. 제17091호는 인용 법률의 제명을 변경. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846717&chrClsCd=010202",
+    "시행일 | basis[6] | 건축법 제80조제7항 | choice:2:direct | 2014-08-07 | 법률 제11998호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=142592 | 종전 지방세 체납처분의 예에서 지방세외수입금 징수법에 따른 징수로 전환. 제17091호는 인용 법률의 제명을 변경. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846717&chrClsCd=010202",
+    "시행일 | basis[7] | 건축법 제80조제3항 | choice:3:historical | 1992-06-01 | 법률 제4381호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=3371 | 구 제83조제1항제1호의 미신고 건축물 포함 및 제2항의 부과 전 문서 계고. 제13471호는 금액산정 비율·가중을 추가하고 항 번호를 이동시켰으나 미신고 포함과 문서계고 원칙은 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846717&chrClsCd=010202",
+    "시행일 | basis[8] | 건축법 제80조제3항 | choice:3:direct | 1992-06-01 | 법률 제4381호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=3371 | 구 제83조제1항제1호의 미신고 건축물 포함 및 제2항의 부과 전 문서 계고. 제13471호는 금액산정 비율·가중을 추가하고 항 번호를 이동시켰으나 미신고 포함과 문서계고 원칙은 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846717&chrClsCd=010202",
+    "시행일 | basis[9] | 건축법 제80조제6항 | choice:4:historical | 1996-01-06 | 법률 제4919호 부칙 제1조 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=56235 | 구 제83조제5항을 개정해 새 부과만 중지하고 이미 부과한 강제금은 징수하도록 변경. 제13471호의 항 이동과 구별. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846717&chrClsCd=010202",
+    "시행일 | basis[10] | 건축법 제80조제6항 | choice:4:direct | 1996-01-06 | 법률 제4919호 부칙 제1조 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=56235 | 구 제83조제5항을 개정해 새 부과만 중지하고 이미 부과한 강제금은 징수하도록 변경. 제13471호의 항 이동과 구별. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846717&chrClsCd=010202",
+    "시행일 | basis[11] | 건축법 제80조제5항 | choice:5:historical | 1992-06-01 | 법률 제4381호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=3371&efYd=19920601 | 구 제83조제4항부터 연 2회 한도로 이행강제금을 반복 부과·징수할 수 있었다. 법률 제16380호(https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=208473)는 제80조제5항의 단서를 삭제했을 뿐, “할 수 있다”를 “하여야 한다”로 바꾼 것은 아니다. 반복 부과 의무는 법률 제21880호(https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=288701) 부칙 제1조 본문에 따라 2027-02-12 시행하며, 시행 전에 이미 내려진 시정명령은 부칙 제5조의 경과조치에 따른다.",
+    "시행일 | basis[12] | 건축법 제80조제5항 | choice:5:direct | 1992-06-01 | 법률 제4381호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=3371&efYd=19920601 | 구 제83조제4항부터 연 2회 한도로 이행강제금을 반복 부과·징수할 수 있었다. 법률 제16380호(https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=208473)는 제80조제5항의 단서를 삭제했을 뿐, “할 수 있다”를 “하여야 한다”로 바꾼 것은 아니다. 반복 부과 의무는 법률 제21880호(https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=288701) 부칙 제1조 본문에 따라 2027-02-12 시행하며, 시행 전에 이미 내려진 시정명령은 부칙 제5조의 경과조치에 따른다.",
+    "독립 검토 — model:gpt-6.2-astra가 판단 규범의 시행일, 부칙·연혁 및 정답을 대조하여 수락했다."
+  ]
+}

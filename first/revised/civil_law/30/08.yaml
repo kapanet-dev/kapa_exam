@@ -1,0 +1,279 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "48c66cce6b4d9f8195219cfd96f8671ac8d63457f97e6868c8782c880057ac93",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제275조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J275:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①법인이 아닌 사단의 사원이 집합체로서 물건을 소유할 때에는 총유로 한다.",
+      "quote_sha256": "d5a19135f88c860e3737d9a98cbd3d8fe83a995543aa8245a172346d597d92c5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제276조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J276:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①총유물의 관리 및 처분은 사원총회의 결의에 의한다.",
+      "quote_sha256": "ba3606ff22f456a6d63409673b6344f2faa64fba4acf4800aaa7be7b050fe319",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제275조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J275:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①법인이 아닌 사단의 사원이 집합체로서 물건을 소유할 때에는 총유로 한다.",
+      "quote_sha256": "d5a19135f88c860e3737d9a98cbd3d8fe83a995543aa8245a172346d597d92c5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2007-04-19",
+      "case_number": "2004다60072, 60089",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=126247",
+      "retrieved_at": "2026-11-21",
+      "quote": "[다수의견] 민법 제275조, 제276조 제1항에서 말하는 총유물의 관리 및 처분이라 함은 총유물 그 자체에 관한 이용·개량행위나 법률적·사실적 처분행위를 의미하는 것이므로, 비법인사단이 타인 간의 금전채무를 보증하는 행위는 총유물 그 자체의 관리·처분이 따르지 아니하는 단순한 채무부담행위에 불과하여 이를 총유물의 관리·처분행위라고 볼 수는 없다.",
+      "quote_sha256": "efd7faa6f4524594de69b0b3bd82363a0f8ac618fec3f030be10a8126f6c497d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2014-02-13",
+      "case_number": "2012다112299,112305",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=205580",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 민법 제275조, 제276조 제1항은 총유물의 관리 및 처분에 관하여는 정관이나 규약에 정한 바가 있으면 그에 의하되 정관이나 규약에서 정한 바가 없으면 사원총회의 결의에 의하도록 규정하고 있으므로, 이러한 절차를 거치지 아니한 총유물의 관리·처분행위는 무효라 할 것이고, 이 법리는 민법 제278조에 의하여 소유권 이외의 재산권에 대하여 준용되고 있다.",
+      "quote_sha256": "1b7fa42082facf3aa4a046415384769a039bb65e4fd3ad8a2ec627004e71e8f7",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제26조제1항",
+      "promulgation_number": "법률 제536호",
+      "promulgated_on": "1960-01-01",
+      "effective_on": "1960-01-01",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J26:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 종중(宗中), 문중(門中), 그 밖에 대표자나 관리인이 있는 법인 아닌 사단(社團)이나 재단(財團)에 속하는 부동산의 등기에 관하여는 그 사단이나 재단을 등기권리자 또는 등기의무자로 한다.",
+      "quote_sha256": "a44f1db2ba55830d5d80c21a9ed840c4602a4c596d57d5944e8a630796faec8a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=59914&efYd=19600101#J30:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제26조제1항",
+      "promulgation_number": "법률 제536호",
+      "promulgated_on": "1960-01-01",
+      "effective_on": "1960-01-01",
+      "mst": "197881",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=197881&efYd=20171013#J26:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 종중(宗中), 문중(門中), 그 밖에 대표자나 관리인이 있는 법인 아닌 사단(社團)이나 재단(財團)에 속하는 부동산의 등기에 관하여는 그 사단이나 재단을 등기권리자 또는 등기의무자로 한다.",
+      "quote_sha256": "a44f1db2ba55830d5d80c21a9ed840c4602a4c596d57d5944e8a630796faec8a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=59914&efYd=19600101#J30:0"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2006-04-20",
+      "case_number": "2004다37775",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=126700",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] [다수의견] 특정 교단에 가입한 지교회가 교단이 정한 헌법을 지교회 자신의 자치규범으로 받아들였다고 인정되는 경우에는 소속 교단의 변경은 실질적으로 지교회 자신의 규약에 해당하는 자치규범을 변경하는 결과를 초래하고, 만약 지교회 자신의 규약을 갖춘 경우에는 교단변경으로 인하여 지교회의 명칭이나 목적 등 지교회의 규약에 포함된 사항의 변경까지 수반하기 때문에, 소속 교단에서의 탈퇴 내지 소속 교단의 변경은 사단법인 정관변경에 준하여 의결권을 가진 교인 2/3 이상의 찬성에 의한 결의를 필요로 하고, 그 결의요건을 갖추어 소속 교단을 탈퇴하거나 다른 교단으로 변경한 경우에 종전 교회의 실체는 이와 같이 교단을 탈퇴한 교회로서 존속하고 종전 교회 재산은 위 탈퇴한 교회 소속 교인들의 총유로 귀속된다.",
+      "quote_sha256": "838ec7b83dac45ccdb235acb7e24f0662401d84668f7882c6a8d4ccc33d5075d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2019-03-02 시험일 현재 시행 법령(공고 제2018-167호). 공식 정답 5.",
+    "보기 ①–⑤ 순서. O=참·해당, X=거짓·비해당, ?=직접 근거 미완. 시험일 OOOOX / 2026-11-21 OOOOX.",
+    "2026-11-21 국가법령정보센터 판본별 본문·사건별 상세 원문 중 basis 기재 범위를 대조했다. 후속 판례 전수조사 및 독립 검토 전이다.",
+    "단순 채무부담과 총유물 자체의 관리·처분은 다르다. 사단 명의의 등기는 가능하다.",
+    "제정 부동산등기법 제30조는 대표자나 관리인이 있는 비법인 사단·재단을 등기권리자 또는 등기의무자로 하고 그 명의로 신청하도록 했다. 2011년 전부개정 후의 제26조도 이 규칙을 유지한다."
+  ],
+  "content_sha256": "0b357f42f193f3d9bc12aa0cf8f6fcf51bad6d4cc3f6b4f582ea8fb47bfbcb13"
+}

@@ -1,0 +1,26 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "appraisal_theory/27/02",
+      "decision": "proposed",
+      "primary": "appraisal-theory-income",
+      "secondary_accepted": [
+        "appraisal-theory-types"
+      ],
+      "reason": "재무보고는 배경이지만 기준가치의 개념과 시장가치 원칙의 관계는 할인율이나 공시지가 보정과 구별되는 10점의 독립 요구다."
+    },
+    {
+      "id": "appraisal_theory/27/03",
+      "decision": "blind",
+      "primary": "appraisal-theory-damages",
+      "secondary_accepted": [
+        "appraisal-theory-formation"
+      ],
+      "reason": "가치하락분의 산정·포함범위에 답한 뒤에도 그 산정이 부동산가격 제원칙과 어떻게 연결되는지 별도로 논해야 한다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

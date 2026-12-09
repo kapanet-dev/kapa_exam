@@ -1,0 +1,459 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "935ef723e3e632f082f213c6a163dec740c38cec37d5e37666231e290ed93b3d",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제268조제3항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J268:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③전2항의 규정은 제215조, 제239조의 공유물에는 적용하지 아니한다.",
+      "quote_sha256": "1094655102bf658922e45b954a50deb9d36a9344bbd2d7304d94601036171563",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제239조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J239:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "경계에 설치된 경계표, 담, 구거 등은 상린자의 공유로 추정한다. 그러나 경계표, 담, 구거 등이 상린자일방의 단독비용으로 설치되었거나 담이 건물의 일부인 경우에는 그러하지 아니하다.",
+      "quote_sha256": "d1c1df712a99ae869e8a209c5b488fc56c42902f2010decb3f5f4f709b802973",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제237조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J237:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①인접하여 토지를 소유한 자는 공동비용으로 통상의 경계표나 담을 설치할 수 있다.",
+      "quote_sha256": "b68e5c3336355b3dad42f0915430edc4a27b56c3aa0fe077cf5231fc659f84b5",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제237조제3항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J237:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③전2항의 규정은 다른 관습이 있으면 그 관습에 의한다.",
+      "quote_sha256": "e15e3b5242549c5e28c84cd4f564a1be648d815d591438cf722dfdbdb491e723",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제237조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J237:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 비용은 쌍방이 절반하여 부담한다. 그러나 측량비용은 토지의 면적에 비례하여 부담한다.",
+      "quote_sha256": "6b548ef577e735ce49400936b458d38efb3bf855c7b3837c8a3d648fa3dfdd1f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제240조제3항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J240:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③인접지의 수목뿌리가 경계를 넘은 때에는 임의로 제거할 수 있다.",
+      "quote_sha256": "6d2278a0021572c3365df7ef72a9d20511583d77646e2ef9e88fb3061b4952b5",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제242조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J242:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①건물을 축조함에는 특별한 관습이 없으면 경계로부터 반미터 이상의 거리를 두어야 한다.",
+      "quote_sha256": "7c1c6424464d77f0949790824bdd15c62bd5c7e8e24abdd392608134f19dca0f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제268조제3항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J268:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③전2항의 규정은 제215조, 제239조의 공유물에는 적용하지 아니한다.",
+      "quote_sha256": "1094655102bf658922e45b954a50deb9d36a9344bbd2d7304d94601036171563",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제239조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J239:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "경계에 설치된 경계표, 담, 구거 등은 상린자의 공유로 추정한다. 그러나 경계표, 담, 구거 등이 상린자일방의 단독비용으로 설치되었거나 담이 건물의 일부인 경우에는 그러하지 아니하다.",
+      "quote_sha256": "d1c1df712a99ae869e8a209c5b488fc56c42902f2010decb3f5f4f709b802973",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제237조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J237:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①인접하여 토지를 소유한 자는 공동비용으로 통상의 경계표나 담을 설치할 수 있다.",
+      "quote_sha256": "b68e5c3336355b3dad42f0915430edc4a27b56c3aa0fe077cf5231fc659f84b5",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제237조제3항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J237:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③전2항의 규정은 다른 관습이 있으면 그 관습에 의한다.",
+      "quote_sha256": "e15e3b5242549c5e28c84cd4f564a1be648d815d591438cf722dfdbdb491e723",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제237조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J237:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 비용은 쌍방이 절반하여 부담한다. 그러나 측량비용은 토지의 면적에 비례하여 부담한다.",
+      "quote_sha256": "6b548ef577e735ce49400936b458d38efb3bf855c7b3837c8a3d648fa3dfdd1f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제240조제3항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J240:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③인접지의 수목뿌리가 경계를 넘은 때에는 임의로 제거할 수 있다.",
+      "quote_sha256": "6d2278a0021572c3365df7ef72a9d20511583d77646e2ef9e88fb3061b4952b5",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제242조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J242:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①건물을 축조함에는 특별한 관습이 없으면 경계로부터 반미터 이상의 거리를 두어야 한다.",
+      "quote_sha256": "7c1c6424464d77f0949790824bdd15c62bd5c7e8e24abdd392608134f19dca0f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제35회 시험일 2024-04-06 시행법을 적용한다. 공식 정답 1.",
+    "12345 순서(O 참·해당, X 거짓·비해당, ? 직접 판단 유보). 시험일: X O O O O / 2026-11-21: X O O O O.",
+    "공유인 경계 담은 제268조제3항이 가리키는 제239조의 공유물이다. 소유권 공유 자체와 분할청구 가능성을 구별한다.",
+    "민법 시험일 시행본(MST 246569)과 현행본(MST 284415)의 해당 문언을 대조했다. 시행일은 인용 조항의 제정·개정법 부칙 기준이다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "d52fbf2900b15e47642933edfedf5725d1ff842dd57b11696e35e4c965acec6a"
+}

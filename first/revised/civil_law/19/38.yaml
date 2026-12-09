@@ -1,0 +1,229 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-20",
+  "original_sha256": "eaaada88eb01967d94314bcca5784507f066c6881bf339904772d51e426b1f20",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 5,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제249조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J249:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제249조(선의취득) 평온, 공연하게 동산을 양수한 자가 선의이며 과실없이 그 동산을 점유한 경우에는 양도인이 정당한 소유자가 아닌 때에도 즉시 그 동산의 소유권을 취득한다.",
+      "quote_sha256": "e2eb30c3aea7dc67878766d989dec6478fd51fe467905db86145a89c9c1b1ac3",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제189조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J189:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제189조(점유개정) 동산에 관한 물권을 양도하는 경우에 당사자의 계약으로 양도인이 그 동산의 점유를 계속하는 때에는 양수인이 인도받은 것으로 본다.",
+      "quote_sha256": "0c764c3bb19dc9c4b50b02a517b6393a33d7e7bad276ab3c9849dc0c6241e24c",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2001다40213",
+      "decision_on": "2001-12-11",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=191802",
+      "retrieved_at": "2026-11-20",
+      "quote": "일반적으로 부동산을 채권담보의 목적으로 양도한 경우 특별한 사정이 없는 한 목적부동산에 대한 사용수익권은 채무자인 양도담보 설정자에게 있는 것이므로 설정자와 양도담보권자 사이에 양도담보권자가 목적물을 사용·수익하기로 하는 약정이 없는 이상 목적부동산을 임대할 권한은 양도담보 설정자에게 있다.",
+      "quote_sha256": "cc16ee652c109c6debc5b00d61dcf0a39e7e2d7ee6e7b33c8a54e4154042ba96",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "75다1608",
+      "decision_on": "1976-02-24",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=207340",
+      "retrieved_at": "2026-11-20",
+      "quote": "나. 부동산에 양도담보권 설정자는 부동산의 등기명의가 양도담보권자 앞으로 되어있다 할지라도 그 부동산의 불법점유자인 제3자에 대하여는 실질적 소유자임을 주장하여 불법점유상태의 배제권을 행사할 수 있다.",
+      "quote_sha256": "76b49600e6d513a9c58efa125138d83bb304247dfb0bc2f26315e9791fc8004e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2004다37430",
+      "decision_on": "2005-02-18",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83703",
+      "retrieved_at": "2026-11-20",
+      "quote": "[1] 금전채무를 담보하기 위하여 채무자가 그 소유의 동산을 채권자에게 양도하되 점유개정의 방법으로 인도하고 채무자가 이를 계속 점유하기로 약정한 경우 특별한 사정이 없는 한 그 동산의 소유권은 신탁적으로 이전되는 것에 불과하여, 채권자와 채무자 사이의 대내적 관계에서는 채무자가 소유권을 보유하나 대외적인 관계에서의 채무자는 동산의 소유권을 이미 채권자에게 양도한 무권리자가 되는 것이어서 다시 다른 채권자와 사이에 양도담보설정계약을 체결하고 점유개정의 방법으로 인도하더라도 선의취득이 인정되지 않는 한 나중에 설정계약을 체결한 채권자로서는 양도담보권을 취득할 수 없는데, 현실의 인도가 아닌 점유개정의 방법으로는 선의취득이 인정되지 아니하므로 결국 뒤의 채권자는 적법하게 양도담보권을 취득할 수 없다.",
+      "quote_sha256": "63363794c6e0f92ffc26ff4c82e4bc62bfa8a0c9447c73517839394f8975b7cc",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "87다카2555",
+      "decision_on": "1988-11-22",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/%ED%8C%90%EB%A1%80/(87%EB%8B%A4%EC%B9%B42555)",
+      "retrieved_at": "2026-11-20",
+      "quote": "일반적으로 부동산을 채권담보의 목적으로 양도한 경우 특별한 사정이 없는 한 목적부동산에 대한 사용수익권은 채무자인 양도담보설정자에게 있는 것이므로 양도담보권자는 사용수익할 수 있는 정당한 권한이 있는 채무자나 채무자로부터 그 사용수익할 수 있는 권한을 승계한 자에 대하여는 사용수익을 하지 못한 것을 이유로 임료상당의 손해배상이나 부당이득반환청구는 할 수 없다.",
+      "quote_sha256": "895f682d40674676d7ec2449f6374b971ef42f134097380933d55dd8306a5988",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "90다9780",
+      "decision_on": "1991-10-08",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/%ED%8C%90%EB%A1%80/(90%EB%8B%A49780)",
+      "retrieved_at": "2026-11-20",
+      "quote": "양도담보권자는 담보권의 실행을 위하여 담보채무자가 아닌 제3자에 대하여도 담보물의 인도를 구할 수 있고, 인도를 거부하는 경우에는 담보권 실행이 방해된 것을 이유로 하는 손해배상을 구할 수는 있으나, 그러한 경우에도 양도담보권자에게는 목적 부동산에 대한 사용수익권이 없으므로 임료 상당의 손해배상을 구할 수는 없다.",
+      "quote_sha256": "84ff8c2a965d0b31a8387b5485615992a54b6372e4fc77750c0812988348b319",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "보기 순서 ①–⑤ | 2008 원문: ○ ○ ○ ○ × | 2026-11-20 원문: ○ ○ ○ ○ × (○ 참, × 거짓).",
+    "⑤만 틀리다. 점유개정만으로 후순위자가 선의취득하지 못한다. ①② 설정자의 사용수익권과 승계인의 지위, ③ 설정자의 불법점유 배제권, ④ 실행 목적 인도청구는 서로 다르다. 배임죄 성부에 관한 형사판례로 물권 순위를 뒤집지 않는다.",
+    "현행성 확인(2026-11-20): 국가법령정보센터 법령 연혁·시행본 및 판례 전체검색, 선고일 내림차순. 검색어 “양도담보 설정자 사용수익” (총 27건). 검색 결과와 인용 판결의 판단 범위를 대조한 것으로, 모든 후속 판결이 없다는 뜻은 아니다.",
+    "버전 대조(MST): 민법 79107 → 284415.",
+    "작성자 조치: ② 담보 설정자의 사용·수익권을 승계한 자에 대한 임료상당 청구와 ④ 담보 실행을 위한 인도청구를 구별했다. 기존 직접 판시와 정답을 유지한다."
+  ],
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "838caca5176cbdc3d49a7a8583bc1f4340ea49f6518c7d999e6476f2bf1c2e88"
+}

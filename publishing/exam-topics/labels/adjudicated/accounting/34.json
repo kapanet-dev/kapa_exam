@@ -1,0 +1,38 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "accounting/34/25",
+      "decision": "proposed",
+      "primary": "accounting-ppe",
+      "secondary_accepted": [],
+      "reason": "복구의무 현재가치는 시설 장부가산액을 산출하는 입력이며 부채 잔액이나 이자비용과 별개로 요구되는 것은 감가상각비뿐이다."
+    },
+    {
+      "id": "accounting/34/26",
+      "decision": "proposed",
+      "primary": "accounting-investment-property",
+      "secondary_accepted": [
+        "accounting-ppe"
+      ],
+      "reason": "대체일까지 투자부동산 공정가치 하락을 손익 처리한 뒤 자가사용 기간의 감가상각과 재평가손실을 따로 합산한다."
+    },
+    {
+      "id": "accounting/34/29",
+      "decision": "proposed",
+      "primary": "accounting-inventory",
+      "secondary_accepted": [],
+      "reason": "현금유출은 주어진 입력이고 매입채무·재고 변동으로 매출원가를 복원해 매출총이익을 구하며 현금흐름표 작성은 없다."
+    },
+    {
+      "id": "accounting/34/38",
+      "decision": "proposed",
+      "primary": "accounting-job",
+      "secondary_accepted": [],
+      "reason": "재료·재공품·제품 계정은 조정 전 매출원가를 복원하는 단계이며 최종적으로 정상배부액과 배부차이에서 실제 간접원가 하나를 구한다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

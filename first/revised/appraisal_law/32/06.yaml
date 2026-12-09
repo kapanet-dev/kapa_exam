@@ -1,0 +1,649 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "107537f6bdc6c6e9d9bcb4e654c134fba12242ef520d2c5ecae40709b6362d78",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제16902호",
+      "promulgated_on": "2020-01-29",
+      "effective_on": "2003-01-01",
+      "mst": "213591",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=213591&efYd=20200730&target=eflaw&type=XML&OC=law",
+      "article": "제47조제3항",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 도시ㆍ군계획시설채권의 상환기간은 10년 이내로 하며, 그 이율은 채권 발행 당시 「은행법」에 따른 인가를 받은 은행 중 전국을 영업으로 하는 은행이 적용하는 1년 만기 정기예금금리의 평균 이상이어야 하며, 구체적인 상환기간과 이율은 특별시ㆍ광역시ㆍ특별자치시ㆍ특별자치도ㆍ시 또는 군의 조례로 정한다. <개정 2010.5.17, 2011.4.14>",
+      "quote_sha256": "9b02435e5e585a9922b9b3802550c2d4dee40e3307c7f92974637471c48ab15f",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "article": "제47조제3항",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 도시ㆍ군계획시설채권의 상환기간은 10년 이내로 하며, 그 이율은 채권 발행 당시 「은행법」에 따른 인가를 받은 은행 중 전국을 영업으로 하는 은행이 적용하는 1년 만기 정기예금금리의 평균 이상이어야 하며, 구체적인 상환기간과 이율은 특별시ㆍ광역시ㆍ특별자치시ㆍ특별자치도ㆍ시 또는 군의 조례로 정한다. <개정 2010.5.17, 2011.4.14>",
+      "quote_sha256": "9b02435e5e585a9922b9b3802550c2d4dee40e3307c7f92974637471c48ab15f",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제16902호",
+      "promulgated_on": "2020-01-29",
+      "effective_on": "2003-01-01",
+      "mst": "213591",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=213591&efYd=20200730&target=eflaw&type=XML&OC=law",
+      "article": "제47조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 도시ㆍ군계획시설에 대한 도시ㆍ군관리계획의 결정(이하 \"도시ㆍ군계획시설결정\"이라 한다)의 고시일부터 10년 이내에 그 도시ㆍ군계획시설의 설치에 관한 도시ㆍ군계획시설사업이 시행되지 아니하는 경우(제88조에 따른 실시계획의 인가나 그에 상당하는 절차가 진행된 경우는 제외한다. 이하 같다) 그 도시ㆍ군계획시설의 부지로 되어 있는 토지 중 지목(地目)이 대(垈)인 토지(그 토지에 있는 건축물 및 정착물을 포함한다. 이하 이 조에서 같다)의 소유자는 대통령령으로 정하는 바에 따라 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수에게 그 토지의 매수를 청구할 수 있다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 그에 해당하는 자(특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수를 포함한다. 이하 이 조에서 \"매수의무자\"라 한다)에게 그 토지의 매수를 청구할 수 있다. <개정 2011.4.14>",
+      "quote_sha256": "560d89dbd68999ee020d8cd63e6d60d80bb2888daedef40d3566be8cb1b1721d",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "article": "제47조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 도시ㆍ군계획시설에 대한 도시ㆍ군관리계획의 결정(이하 \"도시ㆍ군계획시설결정\"이라 한다)의 고시일부터 10년 이내에 그 도시ㆍ군계획시설의 설치에 관한 도시ㆍ군계획시설사업이 시행되지 아니하는 경우(제88조에 따른 실시계획의 인가나 그에 상당하는 절차가 진행된 경우는 제외한다. 이하 같다) 그 도시ㆍ군계획시설의 부지로 되어 있는 토지 중 지목(地目)이 대(垈)인 토지(그 토지에 있는 건축물 및 정착물을 포함한다. 이하 이 조에서 같다)의 소유자는 대통령령으로 정하는 바에 따라 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수에게 그 토지의 매수를 청구할 수 있다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 그에 해당하는 자(특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수를 포함한다. 이하 이 조에서 \"매수의무자\"라 한다)에게 그 토지의 매수를 청구할 수 있다. <개정 2011.4.14>",
+      "quote_sha256": "560d89dbd68999ee020d8cd63e6d60d80bb2888daedef40d3566be8cb1b1721d",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제16902호",
+      "promulgated_on": "2020-01-29",
+      "effective_on": "2003-01-01",
+      "mst": "213591",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=213591&efYd=20200730&target=eflaw&type=XML&OC=law",
+      "article": "제47조제1항제1호",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 이 법에 따라 해당 도시ㆍ군계획시설사업의 시행자가 정하여진 경우에는 그 시행자",
+      "quote_sha256": "5b772d0a35e06c619cc3204f3adddd3c02787f7b3aa6ecdb2da0b0ab6912f932",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "article": "제47조제1항제1호",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 이 법에 따라 해당 도시ㆍ군계획시설사업의 시행자가 정하여진 경우에는 그 시행자",
+      "quote_sha256": "5b772d0a35e06c619cc3204f3adddd3c02787f7b3aa6ecdb2da0b0ab6912f932",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제16902호",
+      "promulgated_on": "2020-01-29",
+      "effective_on": "2003-01-01",
+      "mst": "213591",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=213591&efYd=20200730&target=eflaw&type=XML&OC=law",
+      "article": "제47조제6항",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑥ 매수의무자는 제1항에 따른 매수 청구를 받은 날부터 6개월 이내에 매수 여부를 결정하여 토지 소유자와 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수(매수의무자가 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수인 경우는 제외한다)에게 알려야 하며, 매수하기로 결정한 토지는 매수 결정을 알린 날부터 2년 이내에 매수하여야 한다. <개정 2011.4.14>",
+      "quote_sha256": "935435fb09771275bd9b5ba453fb9953cf91d6e90b25632442b3968e62f11333",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "article": "제47조제6항",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑥ 매수의무자는 제1항에 따른 매수 청구를 받은 날부터 6개월 이내에 매수 여부를 결정하여 토지 소유자와 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수(매수의무자가 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수인 경우는 제외한다)에게 알려야 하며, 매수하기로 결정한 토지는 매수 결정을 알린 날부터 2년 이내에 매수하여야 한다. <개정 2011.4.14>",
+      "quote_sha256": "935435fb09771275bd9b5ba453fb9953cf91d6e90b25632442b3968e62f11333",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제16902호",
+      "promulgated_on": "2020-01-29",
+      "effective_on": "2003-01-01",
+      "mst": "213591",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=213591&efYd=20200730&target=eflaw&type=XML&OC=law",
+      "article": "제47조제7항",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑦ 제1항에 따라 매수 청구를 한 토지의 소유자는 다음 각 호의 어느 하나에 해당하는 경우 제56조에 따른 허가를 받아 대통령령으로 정하는 건축물 또는 공작물을 설치할 수 있다. 이 경우 제54조, 제58조와 제64조는 적용하지 아니한다. <개정 2015.12.29>",
+      "quote_sha256": "63fc56810115aaef9f97124edb5c7d4b5b8ecdd46eee7603e7ac85aee0c44d3c",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "article": "제47조제7항",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑦ 제1항에 따라 매수 청구를 한 토지의 소유자는 다음 각 호의 어느 하나에 해당하는 경우 제56조에 따른 허가를 받아 대통령령으로 정하는 건축물 또는 공작물을 설치할 수 있다. 이 경우 제54조, 제58조와 제64조는 적용하지 아니한다. <개정 2015.12.29>",
+      "quote_sha256": "63fc56810115aaef9f97124edb5c7d4b5b8ecdd46eee7603e7ac85aee0c44d3c",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제16902호",
+      "promulgated_on": "2020-01-29",
+      "effective_on": "2003-01-01",
+      "mst": "213591",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=213591&efYd=20200730&target=eflaw&type=XML&OC=law",
+      "article": "제47조제7항제1호",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 제6항에 따라 매수하지 아니하기로 결정한 경우",
+      "quote_sha256": "912cdc06b36955f5cc0744997f8726746f244724296e3df108df3afccf0d233e",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "article": "제47조제7항제1호",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 제6항에 따라 매수하지 아니하기로 결정한 경우",
+      "quote_sha256": "912cdc06b36955f5cc0744997f8726746f244724296e3df108df3afccf0d233e",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제31417호",
+      "promulgated_on": "2021-01-26",
+      "effective_on": "2003-01-01",
+      "mst": "228857",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=228857&efYd=20210126&target=eflaw&type=XML&OC=law",
+      "article": "제41조제5항",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤법 제47조제7항 각 호 외의 부분 전단에서 \"대통령령으로 정하는 건축물 또는 공작물\"이란 다음 각 호의 것을 말한다. 다만, 다음 각 호에 규정된 범위에서 특별시ㆍ광역시ㆍ특별자치시ㆍ특별자치도ㆍ시 또는 군의 도시ㆍ군계획조례로 따로 허용범위를 정하는 경우에는 그에 따른다. <개정 2005.9.8, 2009.7.7, 2009.7.16, 2012.4.10, 2014.3.24>",
+      "quote_sha256": "df7f02e4ece5864be15cebaac9d80fe2ee903fa056f9363db2cb0798ceda16e0",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J41:0",
+      "article": "제41조제5항",
+      "retrieved_at": "2026-12-08",
+      "quote": "⑤법 제47조제7항 각 호 외의 부분 전단에서 \"대통령령으로 정하는 건축물 또는 공작물\"이란 다음 각 호의 것을 말한다. 다만, 다음 각 호에 규정된 범위에서 특별시ㆍ광역시ㆍ특별자치시ㆍ특별자치도ㆍ시 또는 군의 도시ㆍ군계획조례로 따로 허용범위를 정하는 경우에는 그에 따른다. <개정 2005.9.8, 2009.7.7, 2009.7.16, 2012.4.10, 2014.3.24>",
+      "quote_sha256": "df7f02e4ece5864be15cebaac9d80fe2ee903fa056f9363db2cb0798ceda16e0",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제31417호",
+      "promulgated_on": "2021-01-26",
+      "effective_on": "2003-01-01",
+      "mst": "228857",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=228857&efYd=20210126&target=eflaw&type=XML&OC=law",
+      "article": "제41조제5항제1호",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 「건축법 시행령」 별표 1 제1호 가목의 단독주택으로서 3층 이하인 것",
+      "quote_sha256": "945b41adae802abe0c30afbc1ef124bf6ca0db3cc376bede53c1aaeee052ac9b",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J41:0",
+      "article": "제41조제5항제1호",
+      "retrieved_at": "2026-12-08",
+      "quote": "1. 「건축법 시행령」 별표 1 제1호 가목의 단독주택으로서 3층 이하인 것",
+      "quote_sha256": "945b41adae802abe0c30afbc1ef124bf6ca0db3cc376bede53c1aaeee052ac9b",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제31417호",
+      "promulgated_on": "2021-01-26",
+      "effective_on": "2003-01-01",
+      "mst": "228857",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=228857&efYd=20210126&target=eflaw&type=XML&OC=law",
+      "article": "제41조제5항제2호",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 「건축법 시행령」 별표 1 제3호의 제1종근린생활시설로서 3층 이하인 것",
+      "quote_sha256": "166b197a9781416d2943720fdc4664524a1b7bf3ca45b1f3dda07787fe46717d",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J41:0",
+      "article": "제41조제5항제2호",
+      "retrieved_at": "2026-12-08",
+      "quote": "2. 「건축법 시행령」 별표 1 제3호의 제1종근린생활시설로서 3층 이하인 것",
+      "quote_sha256": "166b197a9781416d2943720fdc4664524a1b7bf3ca45b1f3dda07787fe46717d",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제31417호",
+      "promulgated_on": "2021-01-26",
+      "effective_on": "2009-07-07",
+      "mst": "228857",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=228857&efYd=20210126&target=eflaw&type=XML&OC=law",
+      "article": "제41조제5항제2호의2",
+      "retrieved_at": "2026-11-21",
+      "quote": "2의2. 「건축법 시행령」 별표 1 제4호의 제2종 근린생활시설(같은 호 거목, 더목 및 러목은 제외한다)로서 3층 이하인 것",
+      "quote_sha256": "9df0cb5b34398c2b4b8835ace63684bab4d48e02d4668cd7de06bb28121fa23d",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2009-07-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J41:0",
+      "article": "제41조제5항제2호의2",
+      "retrieved_at": "2026-12-08",
+      "quote": "2의2. 「건축법 시행령」 별표 1 제4호의 제2종 근린생활시설(같은 호 거목, 더목 및 러목은 제외한다)로서 3층 이하인 것",
+      "quote_sha256": "9df0cb5b34398c2b4b8835ace63684bab4d48e02d4668cd7de06bb28121fa23d",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 3,
+  "issue_history": [],
+  "content_sha256": "df46fb7a1270407f9d122baa89e5d78fce4366164dc50ef3291c6f8dccb3aa15",
+  "open_points": [
+    "두 시점 풀이(2021-04-24 시험일 시행본 → 2026-11-21 시행본, O=참·해당·조건 충족, X=거짓·비해당, ?=미확정; 순서 ㄱ·ㄴ·ㄷ·ㄹ): OOXO → OOXO.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "시행일 | basis[1] | 국토의 계획 및 이용에 관한 법률 제47조제3항 | statement:ㄱ:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 채권 10년 이내, 사업시행자가 정해진 때 그 자의 매수의무, 매수 거절 시 개발행위허가를 받아 설치할 수 있는 권능은 제정법부터 존재. 제13681호는 제54조 적용배제를 추가했을 뿐 보기가 묻는 권능은 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835415&chrClsCd=010202",
+    "시행일 | basis[2] | 국토의 계획 및 이용에 관한 법률 제47조제3항 | statement:ㄱ:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 채권 10년 이내, 사업시행자가 정해진 때 그 자의 매수의무, 매수 거절 시 개발행위허가를 받아 설치할 수 있는 권능은 제정법부터 존재. 제13681호는 제54조 적용배제를 추가했을 뿐 보기가 묻는 권능은 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835415&chrClsCd=010202",
+    "시행일 | basis[3] | 국토의 계획 및 이용에 관한 법률 제47조제1항 | statement:ㄴ:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 채권 10년 이내, 사업시행자가 정해진 때 그 자의 매수의무, 매수 거절 시 개발행위허가를 받아 설치할 수 있는 권능은 제정법부터 존재. 제13681호는 제54조 적용배제를 추가했을 뿐 보기가 묻는 권능은 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835415&chrClsCd=010202",
+    "시행일 | basis[4] | 국토의 계획 및 이용에 관한 법률 제47조제1항 | statement:ㄴ:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 채권 10년 이내, 사업시행자가 정해진 때 그 자의 매수의무, 매수 거절 시 개발행위허가를 받아 설치할 수 있는 권능은 제정법부터 존재. 제13681호는 제54조 적용배제를 추가했을 뿐 보기가 묻는 권능은 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835415&chrClsCd=010202",
+    "시행일 | basis[5] | 국토의 계획 및 이용에 관한 법률 제47조제1항제1호 | statement:ㄴ:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 채권 10년 이내, 사업시행자가 정해진 때 그 자의 매수의무, 매수 거절 시 개발행위허가를 받아 설치할 수 있는 권능은 제정법부터 존재. 제13681호는 제54조 적용배제를 추가했을 뿐 보기가 묻는 권능은 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835415&chrClsCd=010202",
+    "시행일 | basis[6] | 국토의 계획 및 이용에 관한 법률 제47조제1항제1호 | statement:ㄴ:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 채권 10년 이내, 사업시행자가 정해진 때 그 자의 매수의무, 매수 거절 시 개발행위허가를 받아 설치할 수 있는 권능은 제정법부터 존재. 제13681호는 제54조 적용배제를 추가했을 뿐 보기가 묻는 권능은 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835415&chrClsCd=010202",
+    "시행일 | basis[7] | 국토의 계획 및 이용에 관한 법률 제47조제6항 | statement:ㄷ:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 매수하기로 통지한 날부터 2년 이내 매수는 제정법과 동일. 제8250호는 그 앞 단계인 매수 여부 결정기한을 6개월로 단축했으나 매수기한을 바꾸지 않음. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835415&chrClsCd=010202",
+    "시행일 | basis[8] | 국토의 계획 및 이용에 관한 법률 제47조제6항 | statement:ㄷ:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 매수하기로 통지한 날부터 2년 이내 매수는 제정법과 동일. 제8250호는 그 앞 단계인 매수 여부 결정기한을 6개월로 단축했으나 매수기한을 바꾸지 않음. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835415&chrClsCd=010202",
+    "시행일 | basis[9] | 국토의 계획 및 이용에 관한 법률 제47조제7항 | statement:ㄹ:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 채권 10년 이내, 사업시행자가 정해진 때 그 자의 매수의무, 매수 거절 시 개발행위허가를 받아 설치할 수 있는 권능은 제정법부터 존재. 제13681호는 제54조 적용배제를 추가했을 뿐 보기가 묻는 권능은 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835415&chrClsCd=010202",
+    "시행일 | basis[10] | 국토의 계획 및 이용에 관한 법률 제47조제7항 | statement:ㄹ:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 채권 10년 이내, 사업시행자가 정해진 때 그 자의 매수의무, 매수 거절 시 개발행위허가를 받아 설치할 수 있는 권능은 제정법부터 존재. 제13681호는 제54조 적용배제를 추가했을 뿐 보기가 묻는 권능은 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835415&chrClsCd=010202",
+    "시행일 | basis[11] | 국토의 계획 및 이용에 관한 법률 제47조제7항제1호 | statement:ㄹ:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 채권 10년 이내, 사업시행자가 정해진 때 그 자의 매수의무, 매수 거절 시 개발행위허가를 받아 설치할 수 있는 권능은 제정법부터 존재. 제13681호는 제54조 적용배제를 추가했을 뿐 보기가 묻는 권능은 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835415&chrClsCd=010202",
+    "시행일 | basis[12] | 국토의 계획 및 이용에 관한 법률 제47조제7항제1호 | statement:ㄹ:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 채권 10년 이내, 사업시행자가 정해진 때 그 자의 매수의무, 매수 거절 시 개발행위허가를 받아 설치할 수 있는 권능은 제정법부터 존재. 제13681호는 제54조 적용배제를 추가했을 뿐 보기가 묻는 권능은 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835415&chrClsCd=010202",
+    "시행일 | basis[13] | 국토의 계획 및 이용에 관한 법률 시행령 제41조제5항 | statement:ㄹ:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 매수거절시 허용 건축물의 대통령령 목록·조례 선택과 3층 이하 단독주택 및 제1종 근린생활시설은 제정령에서 규정. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380035&chrClsCd=010202",
+    "시행일 | basis[14] | 국토의 계획 및 이용에 관한 법률 시행령 제41조제5항 | statement:ㄹ:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 매수거절시 허용 건축물의 대통령령 목록·조례 선택과 3층 이하 단독주택 및 제1종 근린생활시설은 제정령에서 규정. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380035&chrClsCd=010202",
+    "시행일 | basis[15] | 국토의 계획 및 이용에 관한 법률 시행령 제41조제5항제1호 | statement:ㄹ:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 매수거절시 허용 건축물의 대통령령 목록·조례 선택과 3층 이하 단독주택 및 제1종 근린생활시설은 제정령에서 규정. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380035&chrClsCd=010202",
+    "시행일 | basis[16] | 국토의 계획 및 이용에 관한 법률 시행령 제41조제5항제1호 | statement:ㄹ:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 매수거절시 허용 건축물의 대통령령 목록·조례 선택과 3층 이하 단독주택 및 제1종 근린생활시설은 제정령에서 규정. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380035&chrClsCd=010202",
+    "시행일 | basis[17] | 국토의 계획 및 이용에 관한 법률 시행령 제41조제5항제2호 | statement:ㄹ:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 매수거절시 허용 건축물의 대통령령 목록·조례 선택과 3층 이하 단독주택 및 제1종 근린생활시설은 제정령에서 규정. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380035&chrClsCd=010202",
+    "시행일 | basis[18] | 국토의 계획 및 이용에 관한 법률 시행령 제41조제5항제2호 | statement:ㄹ:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 매수거절시 허용 건축물의 대통령령 목록·조례 선택과 3층 이하 단독주택 및 제1종 근린생활시설은 제정령에서 규정. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380035&chrClsCd=010202",
+    "시행일 | basis[19] | 국토의 계획 및 이용에 관한 법률 시행령 제41조제5항제2호의2 | statement:ㄹ:historical | 2009-07-07 | 대통령령 제21625호 부칙 제1조 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=95325 | 매수 거절 후 3층 이하 제2종 근린생활시설을 허가 대상 유형으로 신설. 제21629호는 별표 1 파목을 제외 대상으로 추가했고 제25273호는 인용 목을 거·더·러목으로 바꾸었다. 보기 ㄹ은 해당 업종들의 범위가 아니라 건축물 설치 가능성을 묻는다. 제21629호 https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=95476, 제25273호 https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=152355 | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380035&chrClsCd=010202",
+    "시행일 | basis[20] | 국토의 계획 및 이용에 관한 법률 시행령 제41조제5항제2호의2 | statement:ㄹ:direct | 2009-07-07 | 대통령령 제21625호 부칙 제1조 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=95325 | 매수 거절 후 3층 이하 제2종 근린생활시설을 허가 대상 유형으로 신설. 제21629호는 별표 1 파목을 제외 대상으로 추가했고 제25273호는 인용 목을 거·더·러목으로 바꾸었다. 보기 ㄹ은 해당 업종들의 범위가 아니라 건축물 설치 가능성을 묻는다. 제21629호 https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=95476, 제25273호 https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=152355 | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380035&chrClsCd=010202",
+    "독립 검토 — model:gpt-6.2-astra가 판단 규범의 시행일, 부칙·연혁 및 정답을 대조하여 수락했다."
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "46c96cc59f7548256dc4cfec1b7dadc521e1301c67bec72e4d6906bd19070c45",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제4조의4제2항",
+      "promulgation_number": "대통령령 제33339호",
+      "promulgated_on": "2023-03-21",
+      "effective_on": "2016-06-30",
+      "mst": "248871",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248871&efYd=20230321&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 국토교통부장관은 법 제3조의2제1항에 따른 평가를 실시하려는 경우 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수에게 해당 지방자치단체의 자체평가를 실시하여 그 결과를 제출하도록 하여야 하며, 제출받은 자체평가 결과를 바탕으로 최종평가를 실시한다. <개정 2016.5.17>",
+      "quote_sha256": "1549b9ed766fcf53fa2d6d87017c3e743123e5226358a6f5182173d29a3655cf",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제3조의2제1항",
+      "promulgation_number": "법률 제18310호",
+      "promulgated_on": "2021-07-20",
+      "effective_on": "2016-06-30",
+      "mst": "234143",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=234143&efYd=20220721&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 국토교통부장관은 도시의 지속가능하고 균형 있는 발전과 주민의 편리하고 쾌적한 삶을 위하여 도시의 지속가능성 및 생활인프라(교육시설, 문화ㆍ체육시설, 교통시설 등의 시설로서 국토교통부장관이 정하는 것을 말한다) 수준을 평가할 수 있다. <개정 2015.12.29>",
+      "quote_sha256": "dd2e0d57b3dd944685167727eb894749276d9b95e14343ef68c64a597296804a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제4조의4제1항",
+      "promulgation_number": "대통령령 제33339호",
+      "promulgated_on": "2023-03-21",
+      "effective_on": "2016-06-30",
+      "mst": "248871",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248871&efYd=20230321&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 국토교통부장관은 법 제3조의2제2항에 따른 도시의 지속가능성 및 생활인프라 수준의 평가기준을 정할 때에는 다음 각 호의 구분에 따른 사항을 종합적으로 고려하여야 한다. <개정 2016.5.17>",
+      "quote_sha256": "3447ba5dbbe7a419ec78a86b6c12bc367ad56284efaac205320059e5db5faabb",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제4조의4제1항제1호",
+      "promulgation_number": "대통령령 제33339호",
+      "promulgated_on": "2023-03-21",
+      "effective_on": "2014-01-17",
+      "mst": "248871",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248871&efYd=20230321&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 지속가능성 평가기준: 토지이용의 효율성, 환경친화성, 생활공간의 안전성ㆍ쾌적성ㆍ편의성 등에 관한 사항",
+      "quote_sha256": "522768590bdac6fd0cbc8a12b98bd0cc4469a1489b11a69ad01130c111ec1d62",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제3조의2제3항",
+      "promulgation_number": "법률 제18310호",
+      "promulgated_on": "2021-07-20",
+      "effective_on": "2016-06-30",
+      "mst": "234143",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=234143&efYd=20220721&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 국가와 지방자치단체는 제1항에 따른 평가 결과를 도시ㆍ군계획의 수립 및 집행에 반영하여야 한다. <개정 2011.4.14>",
+      "quote_sha256": "879b99b59773a23580af66bc671efda9789bd1b3742bbd7823b6a84b907495df",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제4조의4제1항제2호",
+      "promulgation_number": "대통령령 제33339호",
+      "promulgated_on": "2023-03-21",
+      "effective_on": "2016-06-30",
+      "mst": "248871",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248871&efYd=20230321&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 생활인프라 평가기준: 보급률 등을 고려한 생활인프라 설치의 적정성, 이용의 용이성ㆍ접근성ㆍ편리성 등에 관한 사항",
+      "quote_sha256": "cda636abcc3a4e8ce85ca41e577dc14ad0defb489dd31998bbe31777032f1248",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제4조의4제3항",
+      "promulgation_number": "대통령령 제33339호",
+      "promulgated_on": "2023-03-21",
+      "effective_on": "2016-06-30",
+      "mst": "248871",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248871&efYd=20230321&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 국토교통부장관은 제2항에 따른 평가결과의 일부 또는 전부를 공개할 수 있으며, 「도시재생 활성화 및 지원에 관한 특별법」 제27조에 따른 도시재생 활성화를 위한 비용의 보조 또는 융자, 「국가균형발전 특별법」 제40조에 따른 포괄보조금의 지원 등에 평가결과를 활용하도록 할 수 있다. <개정 2016.5.17>",
+      "quote_sha256": "d19fd6b5d2bc63ab08827213e7b37f9490464708404efb4f730bf76110986d7e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제4조의4제2항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2016-06-30",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J4:4",
+      "retrieved_at": "2026-12-08",
+      "quote": "② 국토교통부장관은 법 제3조의2제1항에 따른 평가를 실시하려는 경우 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수에게 해당 지방자치단체의 자체평가를 실시하여 그 결과를 제출하도록 하여야 하며, 제출받은 자체평가 결과를 바탕으로 최종평가를 실시한다. <개정 2016.5.17>",
+      "quote_sha256": "1549b9ed766fcf53fa2d6d87017c3e743123e5226358a6f5182173d29a3655cf",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제3조의2제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2016-06-30",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 국토교통부장관은 도시의 지속가능하고 균형 있는 발전과 주민의 편리하고 쾌적한 삶을 위하여 도시의 지속가능성 및 생활인프라(교육시설, 문화ㆍ체육시설, 교통시설 등의 시설로서 국토교통부장관이 정하는 것을 말한다) 수준을 평가할 수 있다. <개정 2015.12.29>",
+      "quote_sha256": "dd2e0d57b3dd944685167727eb894749276d9b95e14343ef68c64a597296804a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제4조의4제1항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2016-06-30",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J4:4",
+      "retrieved_at": "2026-12-08",
+      "quote": "① 국토교통부장관은 법 제3조의2제2항에 따른 도시의 지속가능성 및 생활인프라 수준의 평가기준을 정할 때에는 다음 각 호의 구분에 따른 사항을 종합적으로 고려하여야 한다. <개정 2016.5.17>",
+      "quote_sha256": "3447ba5dbbe7a419ec78a86b6c12bc367ad56284efaac205320059e5db5faabb",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제4조의4제1항제1호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2014-01-17",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J4:4",
+      "retrieved_at": "2026-12-08",
+      "quote": "1. 지속가능성 평가기준: 토지이용의 효율성, 환경친화성, 생활공간의 안전성ㆍ쾌적성ㆍ편의성 등에 관한 사항",
+      "quote_sha256": "522768590bdac6fd0cbc8a12b98bd0cc4469a1489b11a69ad01130c111ec1d62",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제3조의2제3항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2016-06-30",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 국가와 지방자치단체는 제1항에 따른 평가 결과를 도시ㆍ군계획의 수립 및 집행에 반영하여야 한다. <개정 2011.4.14>",
+      "quote_sha256": "879b99b59773a23580af66bc671efda9789bd1b3742bbd7823b6a84b907495df",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제4조의4제1항제2호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2016-06-30",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J4:4",
+      "retrieved_at": "2026-12-08",
+      "quote": "2. 생활인프라 평가기준: 보급률 등을 고려한 생활인프라 설치의 적정성, 이용의 용이성ㆍ접근성ㆍ편리성 등에 관한 사항",
+      "quote_sha256": "cda636abcc3a4e8ce85ca41e577dc14ad0defb489dd31998bbe31777032f1248",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제4조의4제3항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2016-06-30",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J4:4",
+      "retrieved_at": "2026-12-08",
+      "quote": "③ 국토교통부장관은 제2항에 따른 평가결과의 일부 또는 전부를 공개할 수 있으며, 「도시재생 활성화 및 지원에 관한 특별법」 제27조에 따른 도시재생 활성화를 위한 비용의 보조 또는 융자, 「지방자치분권 및 균형성장에 관한 특별법」 제86조에 따른 포괄보조금의 지원 등에 평가결과를 활용하도록 할 수 있다. <개정 2016.5.17, 2023.7.7, 2026.12.1>",
+      "quote_sha256": "3a8f2b68d6d9af3d8752a2972ea4419d670b62c59f39d72494c2d1cbb605bd07",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 3,
+  "issue_history": [],
+  "content_sha256": "b7ff958ac2dbe4605e20354d40c5080f348944a96d76caf8e8e8c322ba1b01cd",
+  "open_points": [
+    "두 시점 풀이(2023-04-08 시험일 시행본 → 2026-11-21 시행본; 1·2·3·4·5 순서, O=참·해당·조건 충족, X=거짓·비해당, ?=유보): XOOOO → XOOOO.",
+    "영 제4조의4제3항 중 다른 지원 사업의 인용법만 바뀌었고 도시재생 비용 보조·융자에는 변화가 없다.",
+    "2026-12-08 독립 풀이: ① 거짓, ②–⑤ 참. 대통령령 제25090호 부칙 제1조(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=149889&efYd=20140117#J4:4)에 따라 제4조의4제1항제1호의 지속가능성 평가 요소는 2014-01-17 시행. 제27172호 부칙 제1조 단서(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=183201&efYd=20160630#J4:4)에 따라 생활인프라를 포함한 제1항·제1항제2호·제2항·제3항의 평가 및 활용 규범은 2016-06-30 시행.",
+    "대통령령 제36878호 부칙 제1조·제2조제10항(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#ar13177501): 2026-12-03부터 제4조의4제3항의 포괄보조금 인용 법률명만 바뀌었다. 보기 ⑤를 결정하는 도시재생 비용 보조·융자 규범의 시행일은 2016-06-30로 유지한다.",
+    "시행일 | basis[1] | 국토의 계획 및 이용에 관한 법률 시행령 제4조의4제2항 | choice:1:historical | 2016-06-30 | 대통령령 제27172호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=183201 | 생활인프라 평가를 포함한 제4조의4의 평가기준·최종평가 주체·도시재생 지원 활용 규범.",
+    "시행일 | basis[2] | 국토의 계획 및 이용에 관한 법률 제3조의2제1항 | choice:1:historical | 2016-06-30 | 법률 제13681호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=178184 | 제3조의2제1항의 평가대상에 생활인프라를 추가하고 국토교통부장관이 평가할 수 있도록 함.",
+    "시행일 | basis[3] | 국토의 계획 및 이용에 관한 법률 시행령 제4조의4제1항 | choice:2:historical,choice:4:historical | 2016-06-30 | 대통령령 제27172호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=183201 | 생활인프라 평가를 포함한 제4조의4의 평가기준·최종평가 주체·도시재생 지원 활용 규범.",
+    "시행일 | basis[4] | 국토의 계획 및 이용에 관한 법률 시행령 제4조의4제1항제1호 | choice:2:historical | 2014-01-17 | 대통령령 제25090호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=149889 | 제정 당시 제4조의4제1항의 지속가능성 평가 요소; 후속 제27172호로 제1호에 배치.",
+    "시행일 | basis[5] | 국토의 계획 및 이용에 관한 법률 제3조의2제3항 | choice:3:historical | 2016-06-30 | 법률 제13681호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=178184 | 제3항의 반영의무는 제8123호에서 신설, 제10599호에서 도시ㆍ군계획으로 정비. 보기 ③이 특정한 생활인프라 평가결과까지 반영의무에 포함된 것은 제1항의 평가대상이 확대되면서부터임.",
+    "시행일 | basis[6] | 국토의 계획 및 이용에 관한 법률 시행령 제4조의4제1항제2호 | choice:4:historical | 2016-06-30 | 대통령령 제27172호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=183201 | 생활인프라 평가를 포함한 제4조의4의 평가기준·최종평가 주체·도시재생 지원 활용 규범.",
+    "시행일 | basis[7] | 국토의 계획 및 이용에 관한 법률 시행령 제4조의4제3항 | choice:5:historical | 2016-06-30 | 대통령령 제27172호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=183201 | 생활인프라 평가를 포함한 제4조의4의 평가기준·최종평가 주체·도시재생 지원 활용 규범.",
+    "시행일 | basis[8] | 국토의 계획 및 이용에 관한 법률 시행령 제4조의4제2항 | choice:1:direct | 2016-06-30 | 대통령령 제27172호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=183201 | 생활인프라까지 포함한 평가 및 활용 규범.",
+    "시행일 | basis[9] | 국토의 계획 및 이용에 관한 법률 제3조의2제1항 | choice:1:direct | 2016-06-30 | 법률 제13681호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=178184 | 제3조의2제1항의 평가대상에 생활인프라를 추가하고 국토교통부장관이 평가할 수 있도록 함.",
+    "시행일 | basis[10] | 국토의 계획 및 이용에 관한 법률 시행령 제4조의4제1항 | choice:2:direct,choice:4:direct | 2016-06-30 | 대통령령 제27172호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=183201 | 생활인프라까지 포함한 평가 및 활용 규범.",
+    "시행일 | basis[11] | 국토의 계획 및 이용에 관한 법률 시행령 제4조의4제1항제1호 | choice:2:direct | 2014-01-17 | 대통령령 제25090호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=149889 | 제정 당시 지속가능성 평가 요소.",
+    "시행일 | basis[12] | 국토의 계획 및 이용에 관한 법률 제3조의2제3항 | choice:3:direct | 2016-06-30 | 법률 제13681호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=178184 | 제3항의 반영의무는 제8123호에서 신설, 제10599호에서 도시ㆍ군계획으로 정비. 보기 ③이 특정한 생활인프라 평가결과까지 반영의무에 포함된 것은 제1항의 평가대상이 확대되면서부터임.",
+    "시행일 | basis[13] | 국토의 계획 및 이용에 관한 법률 시행령 제4조의4제1항제2호 | choice:4:direct | 2016-06-30 | 대통령령 제27172호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=183201 | 생활인프라까지 포함한 평가 및 활용 규범.",
+    "시행일 | basis[14] | 국토의 계획 및 이용에 관한 법률 시행령 제4조의4제3항 | choice:5:direct | 2016-06-30 | 대통령령 제27172호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=183201 | 생활인프라까지 포함한 평가 및 활용 규범.",
+    "2026-12-08 독립 대조 완료 — 법령 원문·같은 계보의 부칙·경과규정 및 보기별 판단을 확인했고 기존 승인 정답을 유지한다."
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "e2922b9e1a5bd8c7e71207b035ec67d3d7614254cd15e9cb6f13ef408849d6e9",
+  "context_sha256": "ab6a7032f428962a621c8a9e02680e5e6208355bb2270a130f29fa4be8c38836",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "B21⑴",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "반품이 예상되\n는 제품에 대해서는 수익을 인식하지 않을 것이다",
+      "quote_sha256": "6f311041205af959ed76117108c3d17c3bd8347ed8e2e878e6fb9d4934dd58a0",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "B21⑶",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "자산(과 이에 상응하는 매출원가 조정)을 인식",
+      "quote_sha256": "5248ae81e42315ae498c244b4b339b16402a0a0881e66e8931a6a609fe941b55",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "B25",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "장부금액에서 그 제품 회수에 예상되는 원가(반품된 제품이 기업\n에 주는 가치의 잠재적인 감소를 포함)를 차감한다.",
+      "quote_sha256": "1103d6243b989fedff2d866c9c4d41fdc2a1de2b0ed5632a510c7e8e6718f801",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2026-04-04 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 +287,000(④). 매출 1,300,000×98%=1,274,000, 환불부채 26,000. 반환 자산 1,000,000×2%×90%−5,000=13,000, 순매출원가 987,000. 1,274,000−987,000=287,000.",
+    "판본 대조 — 제1115호 B21⑴·⑶ 및 B25의 반품 관련 발췌는 시험 전 KASB 2022년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1)과 현행에 있다. C1(2018-01-01) 적용 문언으로 후속 개정 대상과 구분한다."
+  ],
+  "content_sha256": "c73ee549560429314c75f33eb8bfd6ff9ab957d4caa06ba53cf0bfaaa43798cb"
+}

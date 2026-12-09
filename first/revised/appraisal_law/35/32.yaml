@@ -1,0 +1,434 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "7e314a1ad4e0748870d3ce9faf187b9567355589e3ff6d757cda3d9d2430f6a0",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "promulgation_number": "법률 제16912호",
+      "promulgated_on": "2020-02-04",
+      "effective_on": "2020-08-05",
+      "mst": "213783",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=213783&efYd=20200805&target=law&type=XML&OC=law",
+      "article": "제26조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 종중(宗中), 문중(門中), 그 밖에 대표자나 관리인이 있는 법인 아닌 사단(社團)이나 재단(財團)에 속하는 부동산의 등기에 관하여는 그 사단이나 재단을 등기권리자 또는 등기의무자로 한다.",
+      "quote_sha256": "a44f1db2ba55830d5d80c21a9ed840c4602a4c596d57d5944e8a630796faec8a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265377&efYd=20250131&target=law&type=XML&OC=law",
+      "article": "제26조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 종중(宗中), 문중(門中), 그 밖에 대표자나 관리인이 있는 법인 아닌 사단(社團)이나 재단(財團)에 속하는 부동산의 등기에 관하여는 그 사단이나 재단을 등기권리자 또는 등기의무자로 한다.",
+      "quote_sha256": "a44f1db2ba55830d5d80c21a9ed840c4602a4c596d57d5944e8a630796faec8a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "promulgation_number": "법률 제16912호",
+      "promulgated_on": "2020-02-04",
+      "effective_on": "2020-08-05",
+      "mst": "213783",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=213783&efYd=20200805&target=law&type=XML&OC=law",
+      "article": "제49조제1항제3호",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 법인 아닌 사단이나 재단 및 국내에 영업소나 사무소의 설치 등기를 하지 아니한 외국법인의 등록번호는 시장(「제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법」 제10조제2항에 따른 행정시의 시장을 포함하며, 「지방자치법」 제3조제3항에 따라 자치구가 아닌 구를 두는 시의 시장은 제외한다), 군수 또는 구청장(자치구가 아닌 구의 구청장을 포함한다)이 부여한다.",
+      "quote_sha256": "6f763d53a7377b46f634ae6c55bb6fa20b7cebf2c0ba0fae91e8d6073ed839cc",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265377&efYd=20250131&target=law&type=XML&OC=law",
+      "article": "제49조제1항제3호",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 법인 아닌 사단이나 재단 및 국내에 영업소나 사무소의 설치 등기를 하지 아니한 외국법인의 등록번호는 시장(「제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법」 제10조제2항에 따른 행정시의 시장을 포함하며, 「지방자치법」 제3조제3항에 따라 자치구가 아닌 구를 두는 시의 시장은 제외한다), 군수 또는 구청장(자치구가 아닌 구의 구청장을 포함한다)이 부여한다.",
+      "quote_sha256": "6f763d53a7377b46f634ae6c55bb6fa20b7cebf2c0ba0fae91e8d6073ed839cc",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "promulgation_number": "법률 제16912호",
+      "promulgated_on": "2020-02-04",
+      "effective_on": "2020-08-05",
+      "mst": "213783",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=213783&efYd=20200805&target=law&type=XML&OC=law",
+      "article": "제48조제3항",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 제26조에 따라 법인 아닌 사단이나 재단 명의의 등기를 할 때에는 그 대표자나 관리인의 성명, 주소 및 주민등록번호를 함께 기록하여야 한다.",
+      "quote_sha256": "37fa66daa5c09cbb2d853d2faa3f8579c502feda41c7893d7fe09152ef40fdd2",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265377&efYd=20250131&target=law&type=XML&OC=law",
+      "article": "제48조제3항",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 제26조에 따라 법인 아닌 사단이나 재단 명의의 등기를 할 때에는 그 대표자나 관리인의 성명, 주소 및 주민등록번호를 함께 기록하여야 한다.",
+      "quote_sha256": "37fa66daa5c09cbb2d853d2faa3f8579c502feda41c7893d7fe09152ef40fdd2",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기규칙",
+      "promulgation_number": "대법원규칙 제3043호",
+      "promulgated_on": "2022-02-25",
+      "effective_on": "2022-07-01",
+      "mst": "241069",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=241069&efYd=20220701&target=law&type=XML&OC=law",
+      "article": "제67조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 전자신청은 당사자가 직접 하거나 자격자대리인이 당사자를 대리하여 한다. 다만, 법인 아닌 사단이나 재단은 전자신청을 할 수 없으며, 외국인의 경우에는 다음 각 호의 어느 하나에 해당하는 요건을 갖추어야 한다.",
+      "quote_sha256": "153f3eece8dd126202a88f223be5d6b04ffac4a3b98c02ded6aa3c8aea9de4a6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기규칙",
+      "promulgation_number": "대법원규칙 제3298호",
+      "promulgated_on": "2026-11-03",
+      "effective_on": "2026-11-03",
+      "mst": "291555",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291555&efYd=20261103&target=law&type=XML&OC=law",
+      "article": "제67조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 전자신청은 당사자가 직접 하거나 자격자대리인이 당사자를 대리하여 한다. 다만, 법인 아닌 사단이나 재단은 전자신청을 할 수 없으며, 외국인의 경우에는 다음 각 호의 어느 하나에 해당하는 요건을 갖추어야 한다.",
+      "quote_sha256": "153f3eece8dd126202a88f223be5d6b04ffac4a3b98c02ded6aa3c8aea9de4a6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "promulgation_number": "법률 제16912호",
+      "promulgated_on": "2020-02-04",
+      "effective_on": "2020-08-05",
+      "mst": "213783",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=213783&efYd=20200805&target=law&type=XML&OC=law",
+      "article": "제26조제2항",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 제1항의 등기는 그 사단이나 재단의 명의로 그 대표자나 관리인이 신청한다.",
+      "quote_sha256": "a4c1344f8772ab7a179d1db6a71aa120fdcc55141e2a722b3eb93e30a1e984ad",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265377&efYd=20250131&target=law&type=XML&OC=law",
+      "article": "제26조제2항",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 제1항의 등기는 그 사단이나 재단의 명의로 그 대표자나 관리인이 신청한다.",
+      "quote_sha256": "a4c1344f8772ab7a179d1db6a71aa120fdcc55141e2a722b3eb93e30a1e984ad",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "promulgation_number": "법률 제16912호",
+      "promulgated_on": "2020-02-04",
+      "effective_on": "2020-08-05",
+      "mst": "213783",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=213783&efYd=20200805&target=law&type=XML&OC=law",
+      "article": "제50조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 등기관이 새로운 권리에 관한 등기를 마쳤을 때에는 등기필정보를 작성하여 등기권리자에게 통지하여야 한다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 그러하지 아니하다.",
+      "quote_sha256": "1bfdc93b53a846d98b781e41b5460af7d7d714a245e7a3a2e36798b12ab96fdb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265377&efYd=20250131&target=law&type=XML&OC=law",
+      "article": "제50조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 등기관이 새로운 권리에 관한 등기를 마쳤을 때에는 등기필정보를 작성하여 등기권리자에게 통지하여야 한다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 그러하지 아니하다.",
+      "quote_sha256": "1bfdc93b53a846d98b781e41b5460af7d7d714a245e7a3a2e36798b12ab96fdb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기규칙",
+      "promulgation_number": "대법원규칙 제3043호",
+      "promulgated_on": "2022-02-25",
+      "effective_on": "2022-07-01",
+      "mst": "241069",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=241069&efYd=20220701&target=law&type=XML&OC=law",
+      "article": "제108조제2항",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 법정대리인이 등기를 신청한 경우에는 그 법정대리인에게, 법인의 대표자나 지배인이 신청한 경우에는 그 대표자나 지배인에게, 법인 아닌 사단이나 재단의 대표자나 관리인이 신청한 경우에는 그 대표자나 관리인에게 등기필정보를 통지한다.",
+      "quote_sha256": "80ae99aca829d2a17b84d3caebe88f6f7589d49923b0517c880a9608d0f06761",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기규칙",
+      "promulgation_number": "대법원규칙 제3298호",
+      "promulgated_on": "2026-11-03",
+      "effective_on": "2026-11-03",
+      "mst": "291555",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291555&efYd=20261103&target=law&type=XML&OC=law",
+      "article": "제108조제2항",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 법정대리인이 등기를 신청한 경우에는 그 법정대리인에게, 법인의 대표자나 지배인이 신청한 경우에는 그 대표자나 지배인에게, 법인 아닌 사단이나 재단의 대표자나 관리인이 신청한 경우에는 그 대표자나 관리인에게 등기필정보를 통지한다.",
+      "quote_sha256": "80ae99aca829d2a17b84d3caebe88f6f7589d49923b0517c880a9608d0f06761",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2024-04-06 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5; O=참ㆍ해당, X=거짓ㆍ비해당, ?=미확정, -=현행 일반 근거 폐지): XXXXO → XXXXO.",
+    "전자신청 관련 개정에도 부동산등기규칙 제67조제1항의 비법인사단 전자신청 제한은 유지된다."
+  ],
+  "content_sha256": "b9d1cbfba4da7d38e44b3500a28a74b91eb2ac3b992ab856d33c71f15f997209"
+}

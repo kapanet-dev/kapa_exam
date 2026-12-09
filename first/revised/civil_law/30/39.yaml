@@ -1,0 +1,394 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "91dc0bd4681b17c155a47d2c30581fb8ced7c52f17bd98ef2ca7d19d2043b00d",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제358조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J358:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당권의 효력은 저당부동산에 부합된 물건과 종물에 미친다. 그러나 법률에 특별한 규정 또는 설정행위에 다른 약정이 있으면 그러하지 아니하다.",
+      "quote_sha256": "136fc2a0cb2807a6670a60a91cbb73986727b86f758c9e007afc837adf7e0fcf",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제370조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J370:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제214조, 제321조, 제333조, 제340조, 제341조 및 제342조의 규정은 저당권에 준용한다.",
+      "quote_sha256": "7752d1eddf73aa8b82bf2a4a7a2b2570fdce80201c253dd7d6f618cd29f5dfe0",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제214조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J214:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "소유자는 소유권을 방해하는 자에 대하여 방해의 제거를 청구할 수 있고 소유권을 방해할 염려있는 행위를 하는 자에 대하여 그 예방이나 손해배상의 담보를 청구할 수 있다.",
+      "quote_sha256": "bb133ae820671feb7c173efec05cf69eaed5086fa66a6707ed6c65c71f8ebad0",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제367조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J367:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당물의 제삼취득자가 그 부동산의 보존, 개량을 위하여 필요비 또는 유익비를 지출한 때에는 제203조제1항, 제2항의 규정에 의하여 저당물의 경매대가에서 우선상환을 받을 수 있다.",
+      "quote_sha256": "faca8964879d0ad18041bba44a11be00ef41ddfa8650e6bccf9bb18a604d3749",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제203조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J203:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②점유자가 점유물을 개량하기 위하여 지출한 금액 기타 유익비에 관하여는 그 가액의 증가가 현존한 경우에 한하여 회복자의 선택에 좇아 그 지출금액이나 증가액의 상환을 청구할 수 있다.",
+      "quote_sha256": "4c0c9ba6a82b759dbdc8877e14cb9ed82a3558d78f90caff537ddede65261c5d",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제358조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J358:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당권의 효력은 저당부동산에 부합된 물건과 종물에 미친다. 그러나 법률에 특별한 규정 또는 설정행위에 다른 약정이 있으면 그러하지 아니하다.",
+      "quote_sha256": "136fc2a0cb2807a6670a60a91cbb73986727b86f758c9e007afc837adf7e0fcf",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제370조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J370:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제214조, 제321조, 제333조, 제340조, 제341조 및 제342조의 규정은 저당권에 준용한다.",
+      "quote_sha256": "7752d1eddf73aa8b82bf2a4a7a2b2570fdce80201c253dd7d6f618cd29f5dfe0",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제214조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J214:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "소유자는 소유권을 방해하는 자에 대하여 방해의 제거를 청구할 수 있고 소유권을 방해할 염려있는 행위를 하는 자에 대하여 그 예방이나 손해배상의 담보를 청구할 수 있다.",
+      "quote_sha256": "bb133ae820671feb7c173efec05cf69eaed5086fa66a6707ed6c65c71f8ebad0",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제367조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J367:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당물의 제삼취득자가 그 부동산의 보존, 개량을 위하여 필요비 또는 유익비를 지출한 때에는 제203조제1항, 제2항의 규정에 의하여 저당물의 경매대가에서 우선상환을 받을 수 있다.",
+      "quote_sha256": "faca8964879d0ad18041bba44a11be00ef41ddfa8650e6bccf9bb18a604d3749",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제203조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J203:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②점유자가 점유물을 개량하기 위하여 지출한 금액 기타 유익비에 관하여는 그 가액의 증가가 현존한 경우에 한하여 회복자의 선택에 좇아 그 지출금액이나 증가액의 상환을 청구할 수 있다.",
+      "quote_sha256": "4c0c9ba6a82b759dbdc8877e14cb9ed82a3558d78f90caff537ddede65261c5d",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2006-01-27",
+      "case_number": "2003다58454",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193949",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 저당권자는 저당권 설정 이후 환가에 이르기까지 저당물의 교환가치에 대한 지배권능을 보유하고 있으므로 저당목적물의 소유자 또는 제3자가 저당목적물을 물리적으로 멸실·훼손하는 경우는 물론 그 밖의 행위로 저당부동산의 교환가치가 하락할 우려가 있는 등 저당권자의 우선변제청구권의 행사가 방해되는 결과가 발생한다면 저당권자는 저당권에 기한 방해배제청구권을 행사하여 방해행위의 제거를 청구할 수 있다.",
+      "quote_sha256": "ffb5f1cea8eca44bdffab7e0a1a82ff1fcf652542cbf43ab51a2c93d8019665c",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2011-01-13",
+      "case_number": "2010다69940",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=147813",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 제3자를 근저당권 명의인으로 하는 근저당권을 설정하는 경우 그 점에 대하여 채권자와 채무자 및 제3자 사이에 합의가 있고, 채권양도, 제3자를 위한 계약, 불가분적 채권관계의 형성 등 방법으로 채권이 그 제3자에게 실질적으로 귀속되었다고 볼 수 있는 특별한 사정이 있는 경우에는 제3자 명의의 근저당권설정등기도 유효하다고 보아야 할 것이지만, 위와 같은 경우에 있어서도 당사자들의 일련의 행위가 가지는 법률적 의미가 분명하지 아니하다면 채권자와 근저당권자 사이에 형성된 법률관계의 실체를 밝히는 것은 단순한 사실인정의 문제가 아니라 의사표시 해석의 영역에 속하는 것일 수밖에 없고, 따라서 그 행위가 가지는 법률적 의미는 채권자와 근저당권자의 관계, 근저당권설정의 동기 및 경위, 당사자들의 진정한 의사와 목적 등을 종합적으로 고찰하여 논리와 경험칙에 따라 합리적으로 해석하여야 한다.",
+      "quote_sha256": "4ec9f66295f2323617f57c643b92871679b395b4e579f344d897aeb302aebd4a",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2019-03-02 시험일 현재 시행 법령(공고 제2018-167호). 공식 정답 1.",
+    "명제 ㄱ·ㄴ·ㄷ·ㄹ 순서. O=참·해당, X=거짓·비해당, ?=직접 근거 미완. 시험일 OXXX / 2026-11-21 OXXX.",
+    "2026-11-21 국가법령정보센터 판본별 본문·사건별 상세 원문 중 basis 기재 범위를 대조했다. 후속 판례 전수조사 및 독립 검토 전이다.",
+    "채권자 아닌 자에게도 채권이 실질적으로 귀속되는 특별한 사정이 있으면 그 명의의 담보 설정은 유효할 수 있다."
+  ],
+  "content_sha256": "ccf8b467ec00e943c0b13c31195ae2ece1760100a175761bd3a58d8bd1b743bf"
+}

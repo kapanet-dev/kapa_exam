@@ -1,0 +1,297 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "932bd74614603e5846de7e362ab20876df7d470b10755e5680a9017a96deaaf9",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 4,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제258조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J258:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "전조의 규정은 동산과 동산이 혼화하여 식별할 수 없는 경우에 준용한다.",
+      "quote_sha256": "764116357ae0fb2de099e3f99cfb1a91661f0ae72395eff580414ca328570cc9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제258조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J258:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "전조의 규정은 동산과 동산이 혼화하여 식별할 수 없는 경우에 준용한다.",
+      "quote_sha256": "764116357ae0fb2de099e3f99cfb1a91661f0ae72395eff580414ca328570cc9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제257조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J257:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "동산과 동산이 부합하여 훼손하지 아니하면 분리할 수 없거나 그 분리에 과다한 비용을 요할 경우에는 그 합성물의 소유권은 주된 동산의 소유자에게 속한다. 부합한 동산의 주종을 구별할 수 없는 때에는 동산의 소유자는 부합당시의 가액의 비율로 합성물을 공유한다.",
+      "quote_sha256": "b66a25677f87f801de4e21550628161c335d85a0586d054c3b0b765fd784d5cd",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제257조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J257:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "동산과 동산이 부합하여 훼손하지 아니하면 분리할 수 없거나 그분리에 과다한 비용을 요할 경우에는 그 합성물의 소유권은 주된 동산의 소유자에게 속한다. 부합한 동산의 주종을 구별할 수 없는 때에는 동산의 소유자는 부합당시의 가액의 비율로 합성물을 공유한다.",
+      "quote_sha256": "57bce82ee88b17a304da836e3c31f659889889bb14e0a3242fc48e13fea8cc7d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제259조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J259:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①타인의 동산에 가공한 때에는 그 물건의 소유권은 원재료의 소유자에게 속한다. 그러나 가공으로 인한 가액의 증가가 원재료의 가액보다 현저히 다액인 때에는 가공자의 소유로 한다.",
+      "quote_sha256": "b5b87658ef1c2eb12a1dbf205fdd7b9b1f2ad7779a17891631e2c774c1ce1b02",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제259조 제1항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J259:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①타인의 동산에 가공한 때에는 그 물건의 소유권은 원재료의 소유자에게 속한다. 그러나 가공으로 인한 가액의 증가가 원재료의 가액보다 현저히 다액인 때에는 가공자의 소유로 한다.",
+      "quote_sha256": "b5b87658ef1c2eb12a1dbf205fdd7b9b1f2ad7779a17891631e2c774c1ce1b02",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제256조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J256:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산의 소유자는 그 부동산에 부합한 물건의 소유권을 취득한다. 그러나 타인의 권원에 의하여 부속된 것은 그러하지 아니하다.",
+      "quote_sha256": "6eacac099f84baaeab1db57d3a8615fb04b7abbe1a430e716f8ec44886da3532",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제256조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J256:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산의 소유자는 그 부동산에 부합한 물건의 소유권을 취득한다. 그러나 타인의 권원에 의하여 부속된 것은 그러하지 아니하다.",
+      "quote_sha256": "6eacac099f84baaeab1db57d3a8615fb04b7abbe1a430e716f8ec44886da3532",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1993-11-10",
+      "case_number": "93마929",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200859",
+      "retrieved_at": "2026-11-21",
+      "quote": "경매대상 건물이 인접한 다른 건물과 합동됨으로 인하여 건물로서의 독립성을 상실하게 되었다면 경매대상 건물만을 독립하여 양도하거나 경매의 대상으로 삼을 수는 없고, 이러한 경우 경매대상 건물에 대한 채권자의 근저당권은 위 합동으로 인하여 생겨난 새로운 건물 중에서 위 경매대상 건물이 차지하는 비율에 상응하는 공유지분 위에 존속하게 되므로 근저당권자인 채권자로서는 경매대상 건물 대신 위 공유지분에 관하여 경매신청을 할 수밖에 없게 되었고 경매대상 건물에 관하여 생긴 위와 같은 사유는 민사소송법 제728조에 의하여 준용되는 같은 법 제635조 제2항 단서, 제633조 제1호 소정의 경매한 부동산이 양도할 수 없는 것으로서 강제집행을 허가할 수 없는 때에 해당하게 될 것이므로 경매법원으로서는 직권으로 위 건물에 대한 경락을 허가하지 아니하였어야 한다.",
+      "quote_sha256": "2559651fa0c860c6b1e0463bb5a1dc926901669f430848432d50d8e77e87eef1",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "content_sha256": "3e76c01c30b85dd0d5f54ca83b0636f2adab2555c0f7d4ea344b2f8fb1feca64",
+  "open_points": [
+    "원문 판단(①–⑤) | 출제 당시: 참 · 참 · 참 · 거짓 · 참 | 2026-11-21: 참 · 참 · 참 · 거짓 · 참.",
+    "④는 합동 건물 전부와 종전 건물의 가치에 해당하는 공유지분을 구별한다.",
+    "확인 경로(2026-11-21): 국가법령정보센터 판례 원문·쟁점 검색. 대조 사건: 93마929."
+  ]
+}

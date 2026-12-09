@@ -1,0 +1,929 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
+  "subject": "appraisal_law",
+  "round": "28",
+  "rows": [
+    {
+      "id": "appraisal_law/28/01",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-management",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "도시·군관리계획의 입안·결정에 해당하는지 “도시ㆍ군관리계획으로 입안하려는 지구단위계획구역이 상업지역에 위치하는 경우에는 재해취약성분석을 실시하여야 한다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/01",
+        "printed": 1,
+        "primary": "appraisal-law-management",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "입안 시 지구단위계획구역의 재해취약성분석 예외를 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-zoning",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "용도지역·용도지구·용도구역과 지정의제에 해당하는지 “개발제한구역안의 취락을 정비하기 위하여 필요한 지구는 자연취락지구이다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/02",
+        "printed": 2,
+        "primary": "appraisal-law-zoning",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "개발제한구역 취락의 정비를 위한 취락지구 유형을 구별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/03",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-zoning",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "용도지역·용도지구·용도구역과 지정의제에 해당하는지 “제3종일반주거지역 - 중고층주택을 중심으로 편리한 주거환경을 조성하기 위하여 필요한 지역” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/03",
+        "printed": 3,
+        "primary": "appraisal-law-zoning",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "세분된 용도지역별 지정 목적을 연결한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-facilities",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "구역 밖에서 관리계획의 시설결정 없이 설치할 수 있는 시설과 없는 시설을 가른다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/04",
+        "printed": 4,
+        "primary": "appraisal-law-facilities",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "관리계획 결정 없이 설치할 수 있는 기반시설 예외를 판별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/05",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/05",
+        "printed": 5,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-zoning",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "용도지역·용도지구·용도구역과 지정의제에 해당하는지 “도시자연공원구역” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/05",
+        "printed": 5,
+        "primary": "appraisal-law-zoning",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "도시 산지 경관 보호에 맞는 용도구역을 식별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/06",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/06",
+        "printed": 6,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-infrastructure-types",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "기반시설의 종류·공동구에 해당하는지 “보건위생시설 - 수질오염방지시설” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/06",
+        "printed": 6,
+        "primary": "appraisal-law-infrastructure-types",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "수질오염방지시설의 기반시설 분류를 판별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/07",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/07",
+        "printed": 7,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-district",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "지구단위계획·공간재구조화계획에 해당하는지 “용도지구로 지정된 지역에 대하여는 지구단위계획구역을 지정할 수 없다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/07",
+        "printed": 7,
+        "primary": "appraisal-law-district",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "용도지구도 지구단위계획구역 지정 대상이 되는지 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/08",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/08",
+        "printed": 8,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-infrastructure-types",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "기반시설의 종류·공동구에 해당하는지 “공동구의 설치에 필요한 비용은 공동구 점용예정자가 부담하되, 그 부담액은 사업 시행자와 협의하여 정한다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/08",
+        "printed": 8,
+        "primary": "appraisal-law-infrastructure-types",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "공동구 설치비 부담 주체와 결정 기준을 판별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/09",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/09",
+        "printed": 9,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-old-minimum-regulation-zone",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "구 입지규제최소구역에 해당하는지 “시ㆍ도지사는 도시ㆍ군기본계획에 따른 도심ㆍ부도심 또는 생활권의 중심지역을 입지규제최소구역으로 지정할 수 있다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/09",
+        "printed": 9,
+        "primary": "appraisal-law-old-minimum-regulation-zone",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "구 입지규제최소구역의 지정권자와 대상지를 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/10",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/10",
+        "printed": 10,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-density",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "제3종일반주거지역에서 허용되는 건축물 용도를 선별한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/10",
+        "printed": 10,
+        "primary": "appraisal-law-density",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "제3종일반주거지역에서 조례 없이 건축할 수 있는 용도를 판별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/11",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/11",
+        "printed": 11,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-density",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "법정 용적률 최대한도를 용도지역별로 비교해 순위를 정한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/11",
+        "printed": 11,
+        "primary": "appraisal-law-density",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "용도지역별 용적률 상한을 비교한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/12",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/12",
+        "printed": 12,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-density",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "건축 제한·건폐율·용적률에 해당하는지 “「노인복지법」에 따른 노인복지관” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/12",
+        "printed": 12,
+        "primary": "appraisal-law-density",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "기부채납을 통한 용적률 완화 대상 시설을 식별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/13",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/13",
+        "printed": 13,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-density",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "용도지역 미지정 토지에 적용되는 건폐율 상한을 고른다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/13",
+        "printed": 13,
+        "primary": "appraisal-law-density",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "용도지역 미지정 지역의 건폐율 상한을 구한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/14",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/14",
+        "printed": 14,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-appraisal-report",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "감정평가서 작성·발급·보존에 해당하는지 “감정평가업자는 감정평가서의 관련 서류를 발급일로부터 5년 이상 보존하여야 한다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/14",
+        "printed": 14,
+        "primary": "appraisal-law-appraisal-report",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "감정평가서 원본과 관련 서류의 보존기간을 구별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/15",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/15",
+        "printed": 15,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-firm",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "사무소·법인·협회에 해당하는지 “감정평가사가 감정평가업을 하려는 경우에는 감정평가사무소 개설에 대하여 국토교통부장관의 인가를 받아야 한다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/15",
+        "printed": 15,
+        "primary": "appraisal-law-firm",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "감정평가사무소 개설의 신고와 인가를 구별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/16",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/16",
+        "printed": 16,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-discipline",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "감독·타당성조사·징계·벌칙에 해당하는지 “경고” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/16",
+        "printed": 16,
+        "primary": "appraisal-law-discipline",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "경고가 법정 징계 종류에 포함되는지 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/17",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/17",
+        "printed": 17,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-standard-land",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "표준지공시지가가 지가정보·일반거래 및 감정평가 기준으로 갖는 효력을 선별한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/17",
+        "printed": 17,
+        "primary": "appraisal-law-standard-land",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "지가 정보·산정 기준 등 표준지공시지가의 효력을 판별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/18",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/18",
+        "printed": 18,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-housing",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "단독주택·공동주택 가격공시에 해당하는지 “국토교통부장관은 개별주택가격의 산정을 위하여 필요하다고 인정하는 경우에는 주택가격비준표를 작성하여 시ㆍ도지사 또는 대도시 시장에게 제공하여야 한다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/18",
+        "printed": 18,
+        "primary": "appraisal-law-housing",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "표준주택가격 조사와 주택가격비준표 제공 상대를 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/19",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/19",
+        "printed": 19,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-standard-land",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "표준지공시지가에 해당하는지 “표준지에 지상권이 설정되어 있을 때에는 그 권리의 가액을 반영하여 표준지공시지가를 평가하여야 한다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/19",
+        "printed": 19,
+        "primary": "appraisal-law-standard-land",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "지상권을 표준지공시지가에 반영하는지 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/20",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/20",
+        "printed": 20,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-administrative",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "행정재산의 사용허가·사용료에 해당하는지 “행정재산을 사용허가하려는 경우 수의(隨意)의 방법으로는 사용허가를 받을 자를 결정할 수 없다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/20",
+        "printed": 20,
+        "primary": "appraisal-law-administrative",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "행정재산 사용허가 상대방의 수의 결정 가능 여부를 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/21",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/21",
+        "printed": 21,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-general-assets",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "일반재산의 대부·처분·교환에 해당하는지 “일반재산을 주거용으로 대부계약을 하는 경우에는 수의(隨意)의 방법으로 대부계약의 상대방을 결정할 수 있다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/21",
+        "printed": 21,
+        "primary": "appraisal-law-general-assets",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "일반재산의 주거용 대부에 수의계약이 가능한지 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/22",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/22",
+        "printed": 22,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-general-assets",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "일반재산의 대부·처분·교환에 해당하는지 “대장가격이 3천만원인 부동산을 공공기관에 처분할 때의 예정가격은 하나의 감정평가업자의 평가액으로 결정한다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/22",
+        "printed": 22,
+        "primary": "appraisal-law-general-assets",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "일반재산을 공공기관에 처분할 때 처분예정가격을 정하는 방법을 판별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/23",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/23",
+        "printed": 23,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-administrative",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "행정재산의 사용허가·사용료에 해당하는지 “중앙관서의 장이 사용허가 외의 방법으로 해당 재산을 관리ㆍ처분할 필요가 있다고 인정되는 경우” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/23",
+        "printed": 23,
+        "primary": "appraisal-law-administrative",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "행정재산 사용허가의 법정 취소·철회 사유를 판별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/24",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/24",
+        "printed": 24,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-building-permit",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "건축허가·신고와 사용승인에 해당하는지 “광역시에 연면적의 합계가 20만 제곱미터인 공장을 건축하려면 광역시장의 허가를 받아야 한다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/24",
+        "printed": 24,
+        "primary": "appraisal-law-building-permit",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "광역시 대규모 공장 건축의 허가권자를 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/25",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/25",
+        "printed": 25,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-lot",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "대지와 도로·건축선에 해당하는지 “주민이 오랫동안 통행로로 이용하고 있는 사실상의 통로로서 해당 지방자치단체의 조례로 정하는 것인 경우의「건축법」상 도로는 이해관계인의 동의를 받지 아니하고 건축위원회의 심의를 거쳐 그 도로를 폐지할…” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/25",
+        "printed": 25,
+        "primary": "appraisal-law-lot",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "사실상 통로의 동의 없는 도로 지정과 폐지 요건을 구별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/26",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/26",
+        "printed": 26,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-lot",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "대지와 도로·건축선에 해당하는지 “공개공지등의 면적은 건축면적의 100분의 10 이하로 한다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/26",
+        "printed": 26,
+        "primary": "appraisal-law-lot",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "공개공지 면적 상한의 기준이 대지면적인지 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/27",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/27",
+        "printed": 27,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-building-permit",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "원래 허가 대상이나 신고로 허가를 갈음하는 건축행위를 선별한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/27",
+        "printed": 27,
+        "primary": "appraisal-law-building-permit",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "대수선 등 건축신고로 허가를 갈음하는 범위를 판별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/28",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/28",
+        "printed": 28,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-parcel",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "필지·지목·경계·면적에 해당하는지 “영구적 건축물 중 미술관의 부지” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/28",
+        "printed": 28,
+        "primary": "appraisal-law-parcel",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "미술관 부지의 법정 지목을 판별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/29",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/29",
+        "printed": 29,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-mutation",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "토지이동과 등록사항 정정에 해당하는지 “등록전환은 토지대장 및 지적도에 등록된 임야를 임야대장 및 임야도에 옮겨 등록하는 것을 말한다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/29",
+        "printed": 29,
+        "primary": "appraisal-law-mutation",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "등록전환이 어느 지적공부에서 어느 쪽으로 이동하는지 구별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/30",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/30",
+        "printed": 30,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-mutation",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "토지이동과 등록사항 정정에 해당하는지 “토지소유자는 신규등록할 토지가 있으면 그 사유가 발생한 날부터 60일 이내에 지적소관청에 신규등록을 신청하여야 한다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/30",
+        "printed": 30,
+        "primary": "appraisal-law-mutation",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "신규등록 등 토지이동에 따른 신청 요건과 기한을 판별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/31",
+      "classification": "disagree",
+      "proposed": {
+        "id": "appraisal_law/28/31",
+        "printed": 31,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-mutation",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "토지이동과 등록사항 정정에 해당하는지 “지적공부에 등록하는 경계 또는 좌표는 토지의 이동이 있을 때 토지소유자의 신청이 없는 경우 지적소관청이 직권으로 조사ㆍ측량하여 결정할 수는 없다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/31",
+        "printed": 31,
+        "primary": "appraisal-law-parcel",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "경계·좌표의 직권 결정과 지번·지목의 필지별 등록 원칙을 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/32",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/32",
+        "printed": 32,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-register",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "등기부·등기기관과 순위에 해당하는지 “등기관이 등기를 마쳤을 때에는 신청인에게 그 사실을 알려야 하며, 신청인이 등기완료의 통지를 받은 때부터 그 등기의 효력이 발생한다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/32",
+        "printed": 32,
+        "primary": "appraisal-law-register",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "등기의 순위와 등기 효력의 기준이 접수인지 통지인지 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/33",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/33",
+        "printed": 33,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-register",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "등기부·등기기관과 순위에 해당하는지 “등기관의 중복등기기록 정리는 실체의 권리관계에 영향을 미친다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/33",
+        "printed": 33,
+        "primary": "appraisal-law-register",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "등기부 보존·열람과 중복등기기록 정리의 효력을 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/34",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/34",
+        "printed": 34,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-encumbrance",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "소유권 외 권리의 등기에 해당하는지 “등기관이 전세권설정의 등기를 할 때 위약금 또는 배상금은 등기원인에 그 약정이 있는 경우에만 기록한다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/34",
+        "printed": 34,
+        "primary": "appraisal-law-encumbrance",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "전세권 등기에서 약정이 있을 때 기재하는 사항을 구별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/35",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/35",
+        "printed": 35,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-rectification",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "등기관 처분에 대한 이의 제기의 제출처와 주장 가능 사유 등을 구분한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/35",
+        "printed": 35,
+        "primary": "appraisal-law-rectification",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "등기관의 처분에 대한 이의신청 방식과 정지 효력을 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/36",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/36",
+        "printed": 36,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-filing",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "담보등기·실행·청산에 해당하는지 “담보권자는「민사집행법」에서 정한 집행방법으로는 채권담보권을 실행할 수 없다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/36",
+        "printed": 36,
+        "primary": "appraisal-law-filing",
+        "secondary": [],
+        "confidence": "medium",
+        "reason": "민사집행법상 집행으로 채권담보권을 실행할 수 있는지 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/37",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/37",
+        "printed": 37,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-association",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "추진위원회·조합 설립에 해당하는지 “도시환경정비사업의 경우 토지등소유자가 정비구역 지정 후에 정비사업을 목적으로 토지를 추가로 취득하여 1인이 다수 필지의 토지를 소유하게 된 경우에는 필지의 수에 관계없이 토지등소유자를 1인으로 산정…” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/37",
+        "printed": 37,
+        "primary": "appraisal-law-association",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "조합설립 동의자수 산정 시 정비구역 지정 후 추가 취득의 취급을 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/38",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/38",
+        "printed": 38,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-allocation",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "관리처분계획·분양신청에 해당하는지 “주택재건축사업에서 주택분양에 관한 권리를 포기하는 토지등소유자에 대한 임대 주택의 공급에 따라 관리처분계획을 변경하는 때에는 시장ㆍ군수에게 신고하여야 한다.” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/38",
+        "printed": 38,
+        "primary": "appraisal-law-allocation",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "관리처분계획의 변경 신고와 분양·평가 기준을 판단한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/39",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/39",
+        "printed": 39,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-renewal-plan",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "기본계획·정비계획·구역 지정에 해당하는지 “도시 및 주거환경 정비를 위한 국가 정책방향” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/39",
+        "printed": 39,
+        "primary": "appraisal-law-renewal-plan",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "도시·주거환경정비기본계획의 법정 포함 사항을 판별한다."
+      }
+    },
+    {
+      "id": "appraisal_law/28/40",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_law/28/40",
+        "printed": 40,
+        "proposer": "model:gpt-6.2-astra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-law-old-renewal-types",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "구 도시정비법의 정비사업 유형에 해당하는지 “가로주택정비사업” 선지를 검토한다."
+      },
+      "blind": {
+        "id": "appraisal_law/28/40",
+        "printed": 40,
+        "primary": "appraisal-law-old-renewal-types",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "구 도시정비법상 가로주택정비사업에 정비계획·정비구역 지정이 필요한지 판단한다."
+      }
+    }
+  ]
+}

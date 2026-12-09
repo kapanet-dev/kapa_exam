@@ -1,0 +1,182 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "45f485e70b30909e4c3a3ce93542887e0ddc23ef7fd85298f773285ebb361973",
+  "context_sha256": "a766fd5402a9b22322897e711551064d1f1092286816318257a1ccadb682170d",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1036",
+      "paragraph": "18",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993098&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "공정가\n치에서 처분부대원가를 뺀 금액과 자산의 사용가치 중 더 많은\n금액",
+      "quote_sha256": "96c8993444eb23dedde8ef5a384b7559c966e305a510dd1b21657053c108130e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1036",
+      "paragraph": "59",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993098&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "자산의 장부\n금액을 회수가능액으로 감액한다. 해당 감소금액은 손상차손이다.",
+      "quote_sha256": "10322e19f871bfcf2f4468788b2505dabb0e245c65f9e36fb1c05def922c221c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1036",
+      "paragraph": "63",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993098&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "수정된 장부금액에서 잔존가치를 뺀 금\n액을 자산의 남은 내용연수에 걸쳐 체계적인 방법으로 배분하기\n위하여",
+      "quote_sha256": "d657369856efa588a985fd19e8aa4fcc397377523db73800c43dc0395e3d588d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1036",
+      "paragraph": "117",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993098&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "손상차손을 인식하기 전 장부금액의 감가상각 또는 상각 후\n남은 금액을 초과할 수 없다.",
+      "quote_sha256": "a2dd42116ba1e5c7f2a02b6f2448ba7cb15f84475f5ef04de0e4474a70bf9deb",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2024-04-06 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점: 2년 말 감가 후 30,000 대 회수가능액 max(15,000,18,000)=18,000 → A 12,000. 3년 말 감가 후 18,000−18,000/3=12,000, 회수가능액 21,000이나 손상 없었을 장부 20,000 상한 → B 8,000(①).",
+    "판본 대조 — 시험 전 KASB 2023년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9570&fileSeq=1)의 제1036호 18·59·63·117을 확인했다. 59·63·117의 현행 한국어 표현은 2015-09-11 의결 및 KASB 2016-02-05 시행 중 번역개선 공표본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=1404&fileSeq=1)에 있다.",
+    "현행 판본 계보 미확정 — basis[1](제1036호 18): 2016-02-05 번역개선본의 ‘처분부대원가를 뺀 공정가치’와 현행의 ‘공정가치에서 처분부대원가를 뺀 금액’은 어순이 다르다. 140I 및 제1113호 C1(2013-01-01)은 공정가치 정의의 규범 적용을 정하지만 이 후속 표현의 최초 적용일은 미확인이다.",
+    "판단 규범 시행일 대조 — 제1036호 18: 2009년 말 본문 6·18 및 한140A.1: 순공정가치(처분부대원가 차감)와 사용가치 중 큰 금액이라는 규칙. 140I·제1113호 C1은 공정가치 정의 개정의 날짜이며, 후속 한국어 용어·어순은 판단 규칙의 시행일과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1036호 59: 2009년 말 본문 59 및 한140A.1에서 결정 규범을 확인했다. 2016-02-05는 번역 개선 공표일이며 인용 문구의 한국어 표현과 결정 규범의 시행일을 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1036호 63: 2009년 말 본문 63 및 한140A.1에서 결정 규범을 확인했다. 2016-02-05는 번역 개선 공표일이며 인용 문구의 한국어 표현과 결정 규범의 시행일을 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1036호 117: 2009년 말 본문 117 및 한140A.1에서 결정 규범을 확인했다. 2016-02-05는 번역 개선 공표일이며 인용 문구의 한국어 표현과 결정 규범의 시행일을 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "content_sha256": "315df60c9a7b29627201256e08b7d7ff177db7462b37a15f3531ecb254e924da"
+}

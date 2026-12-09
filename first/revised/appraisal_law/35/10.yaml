@@ -1,0 +1,176 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "8b1b75dce6c409b84b81279275e8883fab7b9c79e3babef17e6b03d1572a879b",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제19117호",
+      "promulgated_on": "2022-12-27",
+      "effective_on": "2023-06-28",
+      "mst": "246675",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=246675&efYd=20230628&target=law&type=XML&OC=law",
+      "article": "제75조의3제2항제1호",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 계획관리지역: 50퍼센트 이하",
+      "quote_sha256": "e8c3402a76d646f0f5a2c5a22fdd00d98723287f54dfa12c228eae0e6af27f30",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제75조의3제2항제1호",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 계획관리지역: 50퍼센트 이하",
+      "quote_sha256": "e8c3402a76d646f0f5a2c5a22fdd00d98723287f54dfa12c228eae0e6af27f30",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제19117호",
+      "promulgated_on": "2022-12-27",
+      "effective_on": "2023-06-28",
+      "mst": "246675",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=246675&efYd=20230628&target=law&type=XML&OC=law",
+      "article": "제75조의3제2항제2호",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 생산관리지역ㆍ농림지역 및 대통령령으로 정하는 녹지지역: 30퍼센트 이하",
+      "quote_sha256": "1a85285d3e517ca1b4fac949efa02c8c5d9607d67151567a542a1b19ca5f317b",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제75조의3제2항제2호",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 생산관리지역ㆍ농림지역 및 대통령령으로 정하는 녹지지역: 30퍼센트 이하",
+      "quote_sha256": "1a85285d3e517ca1b4fac949efa02c8c5d9607d67151567a542a1b19ca5f317b",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2024-04-06 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5; O=참ㆍ해당, X=거짓ㆍ비해당, ?=미확정, -=현행 일반 근거 폐지): XXOXX → XXOXX.",
+    "두 빈칸은 ㄱ 50%, ㄴ 30%."
+  ],
+  "content_sha256": "a619e9ce3bf4586738ae2fc1cc916a43705754e9cfc1bfdbc1c6677b8d6ec94e"
+}

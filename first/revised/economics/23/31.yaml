@@ -1,0 +1,29 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "as_of": "2026-11-21",
+  "original_sha256": "532ba156236be645d3be2e12d2173949de627e8ff04236cee20c43a1593d6ea0",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "f3cd80762fc0673fe4cc35b4fa2af9aa30dee295cc0e387a1a1f67223ecb7bd1",
+  "changes": [],
+  "basis": [],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "no_external_dependency": true,
+  "no_external_dependency_reason": "실업률이 5%에서 6%가 되면 변화폭은 +1%p이며 GDP 증가율은 1%이다. 실업률 불변이면 GDP 증가율은 3%이다. 단위만 명확히 하고 식의 계수와 다섯 보기는 그대로 둔다.",
+  "open_points": [
+    "다듬기 후보(선택): 변화율을 나타내는 수치의 단위와 실업률 변화폭의 단위(%p)를 식에서 구분. 철회 이유: 실업률 자체의 변화를 묻는다. 변화가 0이면 단위 표기와 관계없이 성장률은 3%다.",
+    "문구 재선별: model:gpt-6.2-astra (원작성자 유지)."
+  ]
+}

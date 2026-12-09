@@ -1,0 +1,29 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "as_of": "2026-11-21",
+  "original_sha256": "f7fd8ec1b48fe9448bf7f3b4ef8fe54e090135d85d6a8e30b56bee3b35810756",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "dedb882ebb2b02de0519b1b7d18fea06bfc0490e9120f30845f8be7d9ab2aa4d",
+  "changes": [],
+  "basis": [],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "no_external_dependency": true,
+  "no_external_dependency_reason": "사전적 실질이자율은 같은 기간의 기대인플레이션율을 사용한다. 정확한 계산은 1.05÷1.02−1≈2.94%이고, 보기 중 3%가 가장 가깝다.",
+  "open_points": [
+    "다듬기 후보(선택): 만기가 아니라 금리 산정 기간에 대응하는 기대물가와 보기의 정밀도를 명시. 철회 이유: 사전적이라는 말이 기대물가를 지정하며 복리값 2.94%도 보기의 정밀도에서 3%다.",
+    "문구 재선별: model:gpt-6.2-astra (원작성자 유지)."
+  ]
+}

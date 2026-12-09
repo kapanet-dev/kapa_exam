@@ -1,0 +1,33 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "accounting/28/13",
+      "decision": "blind",
+      "primary": "accounting-errors",
+      "secondary_accepted": [
+        "accounting-ppe"
+      ],
+      "reason": "변경 후 잔여연수·상각법을 전진 적용한 상각비 외에도 건물 도색비는 별도 당기비용으로 합산해야 한다."
+    },
+    {
+      "id": "accounting/28/14",
+      "decision": "blind",
+      "primary": "accounting-impairment",
+      "secondary_accepted": [
+        "accounting-intangible"
+      ],
+      "reason": "회수가능액 대비 손상차손 외에 유한 특허권은 상각하고 비한정 상표권은 상각하지 않은 당기상각비를 합산한다."
+    },
+    {
+      "id": "accounting/28/36",
+      "decision": "blind",
+      "primary": "accounting-absorption",
+      "secondary_accepted": [],
+      "reason": "요구 이익은 미판매 수량에 고정제조원가를 이연한 전부원가 기준이며 고저점 추정치는 해당 계산의 입력이다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

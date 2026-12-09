@@ -1,0 +1,189 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "ee60210273a797c23ceaf478b319e621c3bd2aad04ae85083a1a3534aca93044",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1994-04-26",
+      "case_number": "93다51591",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=602085",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 총유물의 보존에 있어서는 공유물의 보존에 관한 민법 제265조의 규정이 적용될 수 없고, 특별한 사정이 없는 한 민법 제276조 제1항 소정의 사원총회의 결의를 거쳐야 하는 것인바, 이러한 법리는 비법인사단인 주택조합이 대표자의 이름으로 소송행위를 하는 경우에도 마찬가지이다.",
+      "quote_sha256": "4540a453d90bbb1c78f4f36e699c2afb513b26898fbc36766dcdc3ac2106e348",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2012-03-15",
+      "case_number": "2010다88781",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=165219",
+      "retrieved_at": "2026-11-21",
+      "quote": "주택조합이 신축하여 일반에게 분양하는 아파트의 소유관계(=조합원 전원의 총유) 및 그 관리·처분 방법",
+      "quote_sha256": "f800aebc93fddaa13f3aefd20d39d530df375520006e2a5e02cfaa40af929647",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2007-04-19",
+      "case_number": "2004다60072, 60089",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=126247",
+      "retrieved_at": "2026-11-21",
+      "quote": "[다수의견] 민법 제275조, 제276조 제1항에서 말하는 총유물의 관리 및 처분이라 함은 총유물 그 자체에 관한 이용·개량행위나 법률적·사실적 처분행위를 의미하는 것이므로, 비법인사단이 타인 간의 금전채무를 보증하는 행위는 총유물 그 자체의 관리·처분이 따르지 아니하는 단순한 채무부담행위에 불과하여 이를 총유물의 관리·처분행위라고 볼 수는 없다. 따라서 비법인사단인 재건축조합의 조합장이 채무보증계약을 체결하면서 조합규약에서 정한 조합 임원회의 결의를 거치지 아니하였다거나 조합원총회 결의를 거치지 않았다고 하더라도 그것만으로 바로 그 보증계약이 무효라고 할 수는 없다. 다만, 이와 같은 경우에 조합 임원회의의 결의 등을 거치도록 한 조합규약은 조합장의 대표권을 제한하는 규정에 해당하는 것이므로, 거래 상대방이 그와 같은 대표권 제한 및 그 위반 사실을 알았거나 과실로 인하여 이를 알지 못한 때에는 그 거래행위가 무효로 된다고 봄이 상당하며, 이 경우 그 거래 상대방이 대표권 제한 및 그 위반 사실을 알았거나 알지 못한 데에 과실이 있다는 사정은 그 거래의 무효를 주장하는 측이 이를 주장·입증하여야 한다.",
+      "quote_sha256": "79fc43b847882d5f8fa2775a9859fc8f97a1dfa9be149b86525db22e95dc9fcb",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-11-26",
+      "case_number": "2009다64383",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=215833",
+      "retrieved_at": "2026-11-21",
+      "quote": "또한, 민법 제275조, 제276조 제1항에서 말하는 총유물의 관리 및 처분이란 총유물 그 자체에 관한 이용·개량행위나 법률적·사실적 처분행위를 의미하므로(대법원 2007. 4. 19. 선고 2004다60072, 60089 전원합의체 판결 참조), 비법인사단이 총유물에 관한 매매계약을 체결하는 행위는 총유물 그 자체의 처분이 따르는 채무부담행위로서 총유물의 처분행위에 해당하나, 그 매매계약에 의하여 부담하고 있는 채무의 존재를 인식하고 있다는 뜻을 표시하는 데 불과한 소멸시효 중단사유로서의 승인은 총유물 그 자체의 관리·처분이 따르는 행위가 아니어서 총유물의 관리·처분행위라고 볼 수 없다. 따라서 피고의 대표자가 이 사건 매매계약에 따른 소유권이전등기의무에 대하여 소멸시효 중단의 효력이 있는 승인을 하는 경우에 있어 주민총회의 결의를 거치지 않았다고 하더라도 그것만으로 그 승인이 무효라고 할 수는 없다.",
+      "quote_sha256": "d3bf9073dbdcdf060a0d171b686e42c3bb1b804388cad6b718b993ca4aa52b51",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-09-15",
+      "case_number": "2004다44971",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193859",
+      "retrieved_at": "2026-11-21",
+      "quote": "민법 제276조 제1항은 \"총유물의 관리 및 처분은 사원총회의 결의에 의한다.\", 같은 조 제2항은 \"각 사원은 정관 기타의 규약에 좇아 총유물을 사용·수익할 수 있다.\"라고 규정하고 있을 뿐 공유나 합유의 경우처럼 보존행위는 그 구성원 각자가 할 수 있다는 민법 제265조 단서 또는 제272조 단서와 같은 규정을 두고 있지 아니한바, 이는 법인 아닌 사단의 소유형태인 총유가 공유나 합유에 비하여 단체성이 강하고 구성원 개인들의 총유재산에 대한 지분권이 인정되지 아니하는 데에서 나온 당연한 귀결이라고 할 것이므로 총유재산에 관한 소송은 법인 아닌 사단이 그 명의로 사원총회의 결의를 거쳐 하거나 또는 그 구성원 전원이 당사자가 되어 필수적 공동소송의 형태로 할 수 있을 뿐 그 사단의 구성원은 설령 그가 사단의 대표자라거나 사원총회의 결의를 거쳤다 하더라도 그 소송의 당사자가 될 수 없고, 이러한 법리는 총유재산의 보존행위로서 소를 제기하는 경우에도 마찬가지라 할 것이다.",
+      "quote_sha256": "623d4d282fabdf82c07a04ddf530675890932297ec662dd8dee58f7810b35bab",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 1번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 XOOOO / 2026-11-21 XOOOO.",
+    "총유물 매매는 처분을 수반하지만 남의 금전채무에 대한 보증은 단순한 채무부담이다. 대표자 개인 명의의 보존소송도 허용되지 않는다."
+  ],
+  "content_sha256": "285aec9ec50c6f0f4edffe18bbb5954fd0d1c626acc4efb018c3fcd71626de28"
+}

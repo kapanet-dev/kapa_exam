@@ -1,0 +1,192 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "c2d170f38122148c54e5f0d487e2193c8d66b1f3842cbe3f06bcf0a165dbc6da",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제116조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J116:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①의사표시의 효력이 의사의 흠결, 사기, 강박 또는 어느 사정을 알았거나 과실로 알지 못한 것으로 인하여 영향을 받을 경우에 그 사실의 유무는 대리인을 표준하여 결정한다.",
+      "quote_sha256": "fa872f973c5dbcc069e3a648449e6236dbfe9e9a5247c4dcd24bf2e122cb995d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1980-08-26",
+      "case_number": "80다76",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=95269",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 민사소송법상의 소송행위에는 특별한 규정이나 특별한 사정이 없는 한 민법상의 법률행위에 관한 규정이 적용될 수 없는 것이므로 사기, 강박 또는 착오 등 의사표시의 하자를 이유로 그 무효나 취소를 주장할 수 없다.",
+      "quote_sha256": "b09bafd30bdead415943d4fba48372f569d1a3d917e96e3b0c69d5e64e5d9dad",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1996-12-06",
+      "case_number": "95다24982, 24999",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=114510",
+      "retrieved_at": "2026-11-21",
+      "quote": "매도인이 매매계약을 적법하게 해제한 후에도 매수인이 착오를 이유로 매매계약을 취소할 수 있는지 여부(적극)",
+      "quote_sha256": "5a0d4538c1a3a92c3a5cae3bc5960c8c8fa4b73213a4e325c0c7da37c4cfd086",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1999-02-23",
+      "case_number": "98다47924",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=117422",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 착오로 인하여 표의자가 경제적 불이익을 입지 아니한 경우, 법률행위 내용의 중요 부분의 착오라고 볼 수 있는지 여부(소극)",
+      "quote_sha256": "bd7890d377e970ff5584d3dee43f4f231b7c7c316281e2c21b90a2d1fadb4968",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2018-09-13",
+      "case_number": "2015다78703",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=203030",
+      "retrieved_at": "2026-11-21",
+      "quote": "매매계약 내용의 중요 부분에 착오가 있는 경우, 매수인이 매도인의 하자담보책임이 성립하는지와 상관없이 착오를 이유로 매매계약을 취소할 수 있는지 여부(적극)",
+      "quote_sha256": "4c766c7207ffee79b772dcda235ca40b7c7b97f9e7979be1b978ede119f30894",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제37회 공고에 따라 시험일 2026-04-04 시행법을 적용한다. 원정답 3.",
+    "①②③④⑤ 순서(O 참·해당, X 거짓·비해당, ? 직접 근거 미완): 시험일 O O X O O / 2026-11-21 O O X O O.",
+    "민법 연혁·개정이유와 시행본 확인: 두 시점 모두 MST 284415(2026-03-17 시행). 후속 판례는 2026-11-21 국가법령정보센터 precSc.do에서 선고일 2026-04-05부터 기준일까지 “착오 취소”로 조회한 범위이며 전수조사는 아니다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "124495c9a7f8900afa34925e11c7e5bed87df7c39127e0dd1257bc666bd0aa0c"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "as_of": "2026-11-21",
+  "original_sha256": "60b61daab83ae7c8932da5a405ca90108d8fc9ed94882d84d844fbce5746f427",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "5eac309212e5fb5f9eb364edb8d872c2f28491dc0b1a2202760fb59aa04b8a1a",
+  "changes": [],
+  "basis": [],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "no_external_dependency": true,
+  "no_external_dependency_reason": "문항의 이자율평가식에서 1,212×1.01÷1.02≈1,200.12이며, 제시된 값 중 1,200원에 가장 가깝다. 두 금리의 만기와 기대환율의 시점을 대응시킨다.",
+  "open_points": [
+    "다듬기 후보(선택): 금리와 기대환율의 만기를 맞추고, 현재 환율의 표시 단위와 선택지의 반올림 기준을 명시. 철회 이유: 평가식은 같은 기간의 금리와 예상환율을 대응시키며 계산값은 원 단위로 1,200원이다.",
+    "문구 재선별: model:gpt-6.2-astra (원작성자 유지)."
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "ad6c5cd27f5f999ecfa2bb004829d163356f6fee11a18b9163fe72fac8191dc9",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2004-11-12",
+      "case_number": "2004다22858",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83555",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 돈사에서 대량으로 사육되는 돼지를 집합물에 대한 양도담보의 목적물로 삼은 경우, 그 돼지는 번식, 사망, 판매, 구입 등의 요인에 의하여 증감 변동하기 마련이므로 양도담보권자가 그 때마다 별도의 양도담보권설정계약을 맺거나 점유개정의 표시를 하지 않더라도 하나의 집합물로서 동일성을 잃지 아니한 채 양도담보권의 효력은 항상 현재의 집합물 위에 미치게 되고, 양도담보설정자로부터 위 목적물을 양수한 자가 이를 선의취득하지 못하였다면 위 양도담보권의 부담을 그대로 인수하게 된다는 원심의 판단을 수긍한 사례.",
+      "quote_sha256": "476e21fd848c1aa8fd700b44a025e28c388a209e6433f3505bb1251908f80b77",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-11-26",
+      "case_number": "2006다37106",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=141338",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 양도담보 목적물의 소실로 양도담보 설정자가 취득한 화재보험금청구권에 대하여 양도담보권에 기한 물상대위권을 행사할 수 있는지 여부(적극)",
+      "quote_sha256": "79efd907ebe4a2c2ffa2649ad33946e34be50157376ec1e1cd424d021d89183e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-02-18",
+      "case_number": "2004다37430",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83703",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 금전채무를 담보하기 위하여 채무자가 그 소유의 동산을 채권자에게 양도하되 점유개정의 방법으로 인도하고 채무자가 이를 계속 점유하기로 약정한 경우 특별한 사정이 없는 한 그 동산의 소유권은 신탁적으로 이전되는 것에 불과하여, 채권자와 채무자 사이의 대내적 관계에서는 채무자가 소유권을 보유하나 대외적인 관계에서의 채무자는 동산의 소유권을 이미 채권자에게 양도한 무권리자가 되는 것이어서 다시 다른 채권자와 사이에 양도담보설정계약을 체결하고 점유개정의 방법으로 인도하더라도 선의취득이 인정되지 않는 한 나중에 설정계약을 체결한 채권자로서는 양도담보권을 취득할 수 없는데, 현실의 인도가 아닌 점유개정의 방법으로는 선의취득이 인정되지 아니하므로 결국 뒤의 채권자는 적법하게 양도담보권을 취득할 수 없다.",
+      "quote_sha256": "63363794c6e0f92ffc26ff4c82e4bc62bfa8a0c9447c73517839394f8975b7cc",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2004-11-12",
+      "case_number": "2004다22858",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83555",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 돈사에서 대량으로 사육되는 돼지를 집합물에 대한 양도담보의 목적물로 삼은 경우, 위 양도담보권의 효력은 양도담보설정자로부터 이를 양수한 자가 별도의 자금을 투입하여 반입한 돼지에까지는 미치지 않는다고 한 사례",
+      "quote_sha256": "125d87349facfe37b8883cdc978660e717664d7fbffea205797b1fa27ca9ceab",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2004-11-12",
+      "case_number": "2004다22858",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83555",
+      "retrieved_at": "2026-11-21",
+      "quote": "[3] 유동집합물에 대한 양도담보계약의 목적물을 선의취득하지 못한 양수인이 위 목적물에 자기 소유인 동종의 물건을 섞어 관리한 경우, 양도담보의 효력이 미치지 않는 물건의 존재와 범위에 대한 증명책임의 소재(=양수인)",
+      "quote_sha256": "b3126567a552c89697bfa9d0720715240a60074fa97c2a01436ab94a6b89dd56",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2004-11-12",
+      "case_number": "2004다22858",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83555",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 돈사에서 대량으로 사육되는 돼지를 집합물에 대한 양도담보의 목적물로 삼은 경우, 위 양도담보권의 효력은 양도담보설정자로부터 이를 양수한 양수인이 당초 양수한 돈사 내에 있던 돼지들 및 통상적인 양돈방식에 따라 그 돼지들을 사육·관리하면서 돼지를 출하하여 얻은 수익으로 새로 구입하거나 그 돼지와 교환한 돼지 또는 그 돼지로부터 출산시켜 얻은 새끼돼지에 한하여 미치는 것이지 양수인이 별도의 자금을 투입하여 반입한 돼지에까지는 미치지 않는다고 한 사례.",
+      "quote_sha256": "e919688f80708214abd8dd884550a9d7327a85a0cb021d20230d2577d0f1ae89",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 당시: 2015-12-11 공고일 현재 시행법. 현행 판단: 2026-11-21.",
+    "특정 돼지 개체에 관한 양도담보와 달리 문두는 유동집합물이므로 번식에 따라 변동하는 현재의 집합물이 대상이다. 별도 자금으로 들인 동물과 집합물에서 출산한 새끼를 구별한다.",
+    "보기별 대조 (1·2·3·4·5 순, O 참 / X 거짓 / ? 직접 근거 미완): 공고일 O O O O X; 현행 O O O O X.",
+    "후속 확인(2026-11-21): 국가법령정보센터 precSc.do의 인용 사건번호별 목록을 확인했다. 목록 조회는 후속 판결 전체의 부존재를 증명하지 않는다."
+  ],
+  "content_sha256": "4f269268585676864b2dc04a591761b3dc8fde698879a9fe33607cf9429a5670"
+}

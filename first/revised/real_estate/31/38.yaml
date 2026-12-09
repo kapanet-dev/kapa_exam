@@ -1,0 +1,383 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "3f05a6ce116c210501e331b5ae527c53c7a195bc4916f0c32fa93ff901171223",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "부동산 거래신고 등에 관한 법률",
+      "article": "제3조제1항",
+      "promulgation_number": "법률 제20194호",
+      "promulgated_on": "2024-02-06",
+      "effective_on": "2024-05-17",
+      "mst": "259641",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=259641&efYd=20240517#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 거래당사자는 다음 각 호의 어느 하나에 해당하는 계약을 체결한 경우 그 실제 거래가격 등 대통령령으로 정하는 사항을 거래계약의 체결일부터 30일 이내에 그 권리의 대상인 부동산등(권리에 관한 계약의 경우에는 그 권리의 대상인 부동산을 말한다)의 소재지를 관할하는 시장(구가 설치되지 아니한 시의 시장 및 특별자치시장과 특별자치도 행정시의 시장을 말한다)ㆍ군수 또는 구청장(이하 “신고관청”이라 한다)에게 공동으로 신고하여야 한다. 다만, 거래당사자 중 일방이 국가, 지방자치단체, 대통령령으로 정하는 자의 경우(이하 “국가등”이라 한다)에는 국가등이 신고를 하여야 한다.",
+      "quote_sha256": "30ed5b4aca85cb76c43813b7c122a4f66f8696377b3b865869ee9f6616b510ee",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 거래신고 등에 관한 법률",
+      "article": "제3조제1항",
+      "promulgation_number": "법률 제16596호",
+      "promulgated_on": "2019-11-26",
+      "effective_on": "2020-05-27",
+      "mst": "211501",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=211501&efYd=20200527#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 거래당사자는 다음 각 호의 어느 하나에 해당하는 계약을 체결한 경우 그 실제 거래가격 등 대통령령으로 정하는 사항을 거래계약의 체결일부터 30일 이내에 그 권리의 대상인 부동산등(권리에 관한 계약의 경우에는 그 권리의 대상인 부동산을 말한다)의 소재지를 관할하는 시장(구가 설치되지 아니한 시의 시장 및 특별자치시장과 특별자치도 행정시의 시장을 말한다)ㆍ군수 또는 구청장(이하 “신고관청”이라 한다)에게 공동으로 신고하여야 한다. 다만, 거래당사자 중 일방이 국가, 지방자치단체, 대통령령으로 정하는 자의 경우(이하 “국가등”이라 한다)에는 국가등이 신고를 하여야 한다.",
+      "quote_sha256": "30ed5b4aca85cb76c43813b7c122a4f66f8696377b3b865869ee9f6616b510ee",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 거래신고 등에 관한 법률",
+      "article": "제3조제2항",
+      "promulgation_number": "법률 제20194호",
+      "promulgated_on": "2024-02-06",
+      "effective_on": "2024-05-17",
+      "mst": "259641",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=259641&efYd=20240517#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 제1항에도 불구하고 거래당사자 중 일방이 신고를 거부하는 경우에는 국토교통부령으로 정하는 바에 따라 단독으로 신고할 수 있다.",
+      "quote_sha256": "cf9621a9a0cefc2845ee29faa93c6f976121bb39874b5721b4d44c06bcce2542",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 거래신고 등에 관한 법률",
+      "article": "제3조제2항",
+      "promulgation_number": "법률 제16596호",
+      "promulgated_on": "2019-11-26",
+      "effective_on": "2020-05-27",
+      "mst": "211501",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=211501&efYd=20200527#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 제1항에도 불구하고 거래당사자 중 일방이 신고를 거부하는 경우에는 국토교통부령으로 정하는 바에 따라 단독으로 신고할 수 있다.",
+      "quote_sha256": "cf9621a9a0cefc2845ee29faa93c6f976121bb39874b5721b4d44c06bcce2542",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 거래신고 등에 관한 법률",
+      "article": "제3조제3항",
+      "promulgation_number": "법률 제20194호",
+      "promulgated_on": "2024-02-06",
+      "effective_on": "2024-05-17",
+      "mst": "259641",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=259641&efYd=20240517#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 「공인중개사법」 제2조제4호에 따른 개업공인중개사(이하 “개업공인중개사”라 한다)가 같은 법 제26조제1항에 따라 거래계약서를 작성ㆍ교부한 경우에는 제1항에도 불구하고 해당 개업공인중개사가 같은 항에 따른 신고를 하여야 한다. 이 경우 공동으로 중개를 한 경우에는 해당 개업공인중개사가 공동으로 신고하여야 한다.",
+      "quote_sha256": "ac770888ec22b9cdfc0fbd16625e65f8eb129800e641be45f1871e04661b5664",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 거래신고 등에 관한 법률",
+      "article": "제3조제3항",
+      "promulgation_number": "법률 제16596호",
+      "promulgated_on": "2019-11-26",
+      "effective_on": "2020-05-27",
+      "mst": "211501",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=211501&efYd=20200527#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 「공인중개사법」 제2조제4호에 따른 개업공인중개사(이하 “개업공인중개사”라 한다)가 같은 법 제26조제1항에 따라 거래계약서를 작성ㆍ교부한 경우에는 제1항에도 불구하고 해당 개업공인중개사가 같은 항에 따른 신고를 하여야 한다. 이 경우 공동으로 중개를 한 경우에는 해당 개업공인중개사가 공동으로 신고하여야 한다.",
+      "quote_sha256": "ac770888ec22b9cdfc0fbd16625e65f8eb129800e641be45f1871e04661b5664",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 거래신고 등에 관한 법률",
+      "article": "제3조제4항",
+      "promulgation_number": "법률 제20194호",
+      "promulgated_on": "2024-02-06",
+      "effective_on": "2024-05-17",
+      "mst": "259641",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=259641&efYd=20240517#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 제3항에도 불구하고 개업공인중개사 중 일방이 신고를 거부한 경우에는 제2항을 준용한다.",
+      "quote_sha256": "d2ea739bcf4da9bc7cf89257644fbbf19123b8224dc3211fac8d6f717cade1a2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 거래신고 등에 관한 법률",
+      "article": "제3조제4항",
+      "promulgation_number": "법률 제16596호",
+      "promulgated_on": "2019-11-26",
+      "effective_on": "2020-05-27",
+      "mst": "211501",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=211501&efYd=20200527#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 제3항에도 불구하고 개업공인중개사 중 일방이 신고를 거부한 경우에는 제2항을 준용한다.",
+      "quote_sha256": "d2ea739bcf4da9bc7cf89257644fbbf19123b8224dc3211fac8d6f717cade1a2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 거래신고 등에 관한 법률",
+      "article": "제4조제1호",
+      "promulgation_number": "법률 제20194호",
+      "promulgated_on": "2024-02-06",
+      "effective_on": "2024-05-17",
+      "mst": "259641",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=259641&efYd=20240517#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 개업공인중개사에게 제3조에 따른 신고를 하지 아니하게 하거나 거짓으로 신고하도록 요구하는 행위",
+      "quote_sha256": "36717de3f68fa770398278e205f1726fc38a9c136b7a4590ef4faa22f6d8227d",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 거래신고 등에 관한 법률",
+      "article": "제4조제1호",
+      "promulgation_number": "법률 제16596호",
+      "promulgated_on": "2019-11-26",
+      "effective_on": "2020-05-27",
+      "mst": "211501",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=211501&efYd=20200527#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 개업공인중개사에게 제3조에 따른 신고를 하지 아니하게 하거나 거짓으로 신고하도록 요구하는 행위",
+      "quote_sha256": "36717de3f68fa770398278e205f1726fc38a9c136b7a4590ef4faa22f6d8227d",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 거래신고 등에 관한 법률",
+      "article": "제3조의2제1항",
+      "promulgation_number": "법률 제20194호",
+      "promulgated_on": "2024-02-06",
+      "effective_on": "2024-05-17",
+      "mst": "259641",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=259641&efYd=20240517#J3:2",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 거래당사자는 제3조에 따라 신고한 후 해당 거래계약이 해제, 무효 또는 취소(이하 “해제등”이라 한다)된 경우 해제등이 확정된 날부터 30일 이내에 해당 신고관청에 공동으로 신고하여야 한다. 다만, 거래당사자 중 일방이 신고를 거부하는 경우에는 국토교통부령으로 정하는 바에 따라 단독으로 신고할 수 있다.",
+      "quote_sha256": "c046175f72845529447bfb8eded1188f21370e1663c6a0e6e6e9910128a89171",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 거래신고 등에 관한 법률",
+      "article": "제3조의2제1항",
+      "promulgation_number": "법률 제16596호",
+      "promulgated_on": "2019-11-26",
+      "effective_on": "2020-05-27",
+      "mst": "211501",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=211501&efYd=20200527#J3:2",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 거래당사자는 제3조에 따라 신고한 후 해당 거래계약이 해제, 무효 또는 취소(이하 “해제등”이라 한다)된 경우 해제등이 확정된 날부터 30일 이내에 해당 신고관청에 공동으로 신고하여야 한다. 다만, 거래당사자 중 일방이 신고를 거부하는 경우에는 국토교통부령으로 정하는 바에 따라 단독으로 신고할 수 있다.",
+      "quote_sha256": "c046175f72845529447bfb8eded1188f21370e1663c6a0e6e6e9910128a89171",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "content_sha256": "2f2b2901a975e16faa0badf75aa2b98e1c69d2f7e378d0ad1eea389ec0172007",
+  "open_points": [
+    "시험일과 기준일 양시점 진위: ○○○○×. 해제ㆍ무효ㆍ취소 확정일부터 30일은 2020년 시험일에도 적용되었다."
+  ]
+}

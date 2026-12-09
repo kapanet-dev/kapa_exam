@@ -1,0 +1,51 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "28",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "compensation_law/28/01",
+      "printed": 1,
+      "primary": "compensation-law-acts",
+      "secondary": [
+        "compensation-law-adjudication",
+        "compensation-law-land"
+      ],
+      "confidence": "high",
+      "reason": "의견청취 누락의 후행 재결 하자승계가 20점이고 재결 당시 시행능력 및 보상평가의 용도지역 기준은 각 10점이다."
+    },
+    {
+      "id": "compensation_law/28/02",
+      "printed": 2,
+      "primary": "compensation-law-rulemaking",
+      "secondary": [
+        "compensation-law-litigation"
+      ],
+      "confidence": "medium",
+      "reason": "동점 중 훈령으로 법정 이주대책 요건을 가중할 수 있는지를 우선하고, 분양대상 구분에 대한 소송형식을 별도로 둔다."
+    },
+    {
+      "id": "compensation_law/28/03",
+      "printed": 3,
+      "primary": "compensation-law-renewal-sale-claim",
+      "secondary": [
+        "compensation-law-appeal",
+        "compensation-law-land"
+      ],
+      "confidence": "medium",
+      "reason": "두 물음의 중심은 정비법상 매도청구가 수용과 달리 바꾸는 쟁송절차와 사실상 도로 평가기준이다."
+    },
+    {
+      "id": "compensation_law/28/04",
+      "printed": 4,
+      "primary": "compensation-law-land",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "수용사업과 다른 인근 사업으로 생긴 개발이익까지 토지보상에서 배제하는지가 판별점이다."
+    }
+  ],
+  "gaps": []
+}

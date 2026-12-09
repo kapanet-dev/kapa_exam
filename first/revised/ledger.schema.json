@@ -1,0 +1,395 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "SPDX-License-Identifier: AGPL-3.0-only",
+  "title": "KAPA revised-edition ledger",
+  "type": "object",
+  "properties": {
+    "status": {"enum": ["valid", "revised", "answer-changed", "obsolete", "unreviewed"]},
+    "as_of": {"$ref": "#/$defs/date"},
+    "original_sha256": {"$ref": "#/$defs/sha256"},
+    "changes": {"type": "array", "items": {"$ref": "#/$defs/change"}},
+    "basis": {"type": "array", "items": {"$ref": "#/$defs/evidence"}},
+    "answer": {
+      "anyOf": [
+        {"type": "integer", "minimum": 1, "maximum": 5},
+        {"type": "string", "pattern": "^[1-5](\\|[1-5]){1,4}(?![\\s\\S])"},
+        {"type": "null"}
+      ]
+    },
+    "reviewers": {"$ref": "#/$defs/reviewers"},
+    "unreviewed_reason": {"$ref": "#/$defs/text"},
+    "no_external_dependency": {"enum": [true]},
+    "no_external_dependency_reason": {"$ref": "#/$defs/text"},
+    "theory_targets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "target": {
+            "anyOf": [
+              {"enum": ["choice:1", "choice:2", "choice:3", "choice:4", "choice:5"]},
+              {"$ref": "#/$defs/statementTarget"}
+            ]
+          },
+          "reason": {"$ref": "#/$defs/text"}
+        },
+        "required": ["target", "reason"],
+        "additionalProperties": false
+      }
+    },
+    "pending_amendments": {"type": "array", "items": {"$ref": "#/$defs/evidence"}},
+    "knowledge_ids": {"type": "array", "items": {"$ref": "#/$defs/text"}, "uniqueItems": true},
+    "review_state": {"enum": ["draft", "proposed", "accepted"]},
+    "issue": {"type": "integer", "minimum": 1},
+    "open_points": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+    "revision": {"type": "integer", "minimum": 1},
+    "content_sha256": {"$ref": "#/$defs/sha256"},
+    "issue_history": {"type": "array", "items": {"type": "integer", "minimum": 1}, "uniqueItems": true},
+    "context_sha256": {"$ref": "#/$defs/sha256"}
+  },
+  "required": [
+    "status",
+    "as_of",
+    "original_sha256",
+    "changes",
+    "basis",
+    "answer",
+    "reviewers",
+    "review_state",
+    "revision",
+    "content_sha256",
+    "issue_history",
+    "context_sha256"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {"required": ["status"], "properties": {"status": {"enum": ["valid"]}}},
+      "then": {"properties": {"changes": {"maxItems": 0}}}
+    },
+    {
+      "if": {"required": ["status"], "properties": {"status": {"enum": ["unreviewed"]}}},
+      "then": {"required": ["unreviewed_reason"], "properties": {"answer": {"type": "null"}}}
+    },
+    {
+      "if": {"required": ["status"], "properties": {"status": {"enum": ["obsolete"]}}},
+      "then": {"properties": {"answer": {"type": "null"}, "changes": {"minItems": 1}, "basis": {"minItems": 1}}}
+    },
+    {
+      "if": {"required": ["status"], "properties": {"status": {"enum": ["revised"]}}},
+      "then": {"properties": {"changes": {"minItems": 1}}}
+    },
+    {
+      "if": {"required": ["status"], "properties": {"status": {"enum": ["answer-changed"]}}},
+      "then": {"properties": {"changes": {"minItems": 1}, "basis": {"minItems": 1}}}
+    },
+    {
+      "if": {"properties": {"status": {"enum": ["valid", "revised", "answer-changed"]}}},
+      "then": {"properties": {"answer": {"not": {"type": "null"}}}}
+    },
+    {
+      "if": {"properties": {"status": {"enum": ["valid", "revised", "answer-changed", "obsolete"]}}},
+      "then": {"not": {"required": ["unreviewed_reason"]}}
+    },
+    {
+      "if": {"required": ["no_external_dependency"]},
+      "then": {
+        "required": ["no_external_dependency_reason"],
+        "properties": {"status": {"enum": ["valid", "revised", "answer-changed", "obsolete"]}}
+      }
+    },
+    {
+      "if": {"required": ["no_external_dependency_reason"]},
+      "then": {"required": ["no_external_dependency"]}
+    },
+    {
+      "if": {"required": ["theory_targets"]},
+      "then": {
+        "properties": {"status": {"enum": ["valid", "revised", "unreviewed"]}},
+        "not": {"required": ["no_external_dependency"]}
+      }
+    },
+    {
+      "if": {
+        "required": ["changes"],
+        "properties": {
+          "changes": {
+            "type": "array",
+            "contains": {"type": "object", "required": ["target"], "properties": {"target": {"enum": ["answer"]}}}
+          }
+        }
+      },
+      "then": {"not": {"required": ["theory_targets"]}}
+    },
+    {
+      "if": {
+        "allOf": [
+          {"not": {"properties": {"status": {"enum": ["valid"]}}}},
+          {"properties": {"review_state": {"enum": ["proposed", "accepted"]}}}
+        ]
+      },
+      "then": {"required": ["issue"]}
+    },
+    {
+      "if": {"properties": {"review_state": {"enum": ["draft"]}}},
+      "then": {"not": {"required": ["issue"]}}
+    },
+    {
+      "if": {"properties": {"status": {"enum": ["unreviewed"]}}},
+      "then": {"properties": {"review_state": {"enum": ["draft"]}}}
+    },
+    {
+      "if": {"properties": {"review_state": {"enum": ["proposed", "accepted"]}}},
+      "then": {"properties": {"reviewers": {"minItems": 2}}}
+    }
+  ],
+  "$defs": {
+    "text": {"type": "string", "pattern": "\\S"},
+    "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}(?![\\s\\S])", "format": "date"},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}(?![\\s\\S])"},
+    "reviewers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {"role": {"enum": ["author", "independent"]}, "id": {"$ref": "#/$defs/text"}},
+        "required": ["role", "id"],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "change": {
+      "type": "object",
+      "properties": {
+        "kind": {"enum": ["law-amendment", "precedent", "institution", "ifrs", "terminology", "clarification", "original-error"]},
+        "target": {
+          "anyOf": [
+            {
+              "enum": ["stem", "answer", "question", "choice:1", "choice:2", "choice:3", "choice:4", "choice:5"]
+            },
+            {"$ref": "#/$defs/statementTarget"}
+          ]
+        },
+        "summary": {"$ref": "#/$defs/text"}
+      },
+      "required": ["kind", "target", "summary"],
+      "additionalProperties": false
+    },
+    "evidence": {
+      "anyOf": [
+        {"$ref": "#/$defs/statute"},
+        {"$ref": "#/$defs/case"},
+        {"$ref": "#/$defs/rule"},
+        {"$ref": "#/$defs/standard"},
+        {"$ref": "#/$defs/reference"},
+        {"$ref": "#/$defs/interpretation"}
+      ]
+    },
+    "statute": {
+      "type": "object",
+      "properties": {
+        "type": {"enum": ["statute"]},
+        "law_name": {"$ref": "#/$defs/text"},
+        "article": {"$ref": "#/$defs/text"},
+        "promulgation_number": {"$ref": "#/$defs/text"},
+        "promulgated_on": {"$ref": "#/$defs/date"},
+        "effective_on": {"$ref": "#/$defs/date"},
+        "effective_on_basis": {"enum": ["provision", "version"]},
+        "mst": {"type": "string", "pattern": "^[0-9]+(?![\\s\\S])"},
+        "permalink": {"$ref": "#/$defs/text"},
+        "laws_id": {"$ref": "#/$defs/text"},
+        "verified": {"$ref": "#/$defs/verified"},
+        "source_url": {"$ref": "#/$defs/source_url"},
+        "retrieved_at": {"$ref": "#/$defs/retrieved_at"},
+        "quote": {"$ref": "#/$defs/text"},
+        "quote_sha256": {"$ref": "#/$defs/quote_sha256"},
+        "supports": {"$ref": "#/$defs/supports"},
+        "verified_by": {"$ref": "#/$defs/verified_by"},
+        "knowledge_ids": {"$ref": "#/$defs/knowledge_ids"}
+      },
+      "required": [
+        "type",
+        "supports",
+        "law_name",
+        "article",
+        "promulgation_number",
+        "promulgated_on",
+        "effective_on"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {"$ref": "#/$defs/sourceOrMemory"},
+        {"anyOf": [{"required": ["mst"]}, {"required": ["permalink"]}]}
+      ]
+    },
+    "case": {
+      "type": "object",
+      "properties": {
+        "type": {"enum": ["case"]},
+        "court": {"$ref": "#/$defs/text"},
+        "decision_on": {"$ref": "#/$defs/date"},
+        "case_form": {"enum": ["판결", "결정"]},
+        "case_number": {"$ref": "#/$defs/text"},
+        "en_banc": {"type": "boolean"},
+        "overrules": {"type": "boolean"},
+        "verified": {"$ref": "#/$defs/verified"},
+        "source_url": {"$ref": "#/$defs/source_url"},
+        "retrieved_at": {"$ref": "#/$defs/retrieved_at"},
+        "quote": {"$ref": "#/$defs/text"},
+        "quote_sha256": {"$ref": "#/$defs/quote_sha256"},
+        "supports": {"$ref": "#/$defs/supports"},
+        "verified_by": {"$ref": "#/$defs/verified_by"},
+        "knowledge_ids": {"$ref": "#/$defs/knowledge_ids"}
+      },
+      "required": ["type", "supports", "court", "decision_on", "case_number", "en_banc", "overrules"],
+      "additionalProperties": false,
+      "allOf": [{"$ref": "#/$defs/sourceOrMemory"}]
+    },
+    "rule": {
+      "type": "object",
+      "properties": {
+        "type": {"enum": ["rule"]},
+        "notice_number": {"$ref": "#/$defs/text"},
+        "effective_on": {"$ref": "#/$defs/date"},
+        "promulgated_on": {"$ref": "#/$defs/date"},
+        "agency": {"$ref": "#/$defs/text"},
+        "verified": {"$ref": "#/$defs/verified"},
+        "source_url": {"$ref": "#/$defs/source_url"},
+        "retrieved_at": {"$ref": "#/$defs/retrieved_at"},
+        "quote": {"$ref": "#/$defs/text"},
+        "quote_sha256": {"$ref": "#/$defs/quote_sha256"},
+        "supports": {"$ref": "#/$defs/supports"},
+        "verified_by": {"$ref": "#/$defs/verified_by"},
+        "knowledge_ids": {"$ref": "#/$defs/knowledge_ids"}
+      },
+      "required": ["type", "supports", "notice_number", "effective_on", "agency"],
+      "additionalProperties": false,
+      "allOf": [{"$ref": "#/$defs/sourceOrMemory"}]
+    },
+    "standard": {
+      "type": "object",
+      "properties": {
+        "type": {"enum": ["standard"]},
+        "standard_number": {
+          "$comment": "CF is accounting-only; the validator determines the subject from the ledger path.",
+          "type": "string",
+          "pattern": "^(?:[0-9]{4}|CF)(?![\\s\\S])"
+        },
+        "paragraph": {"$ref": "#/$defs/text"},
+        "amendment_year": {"type": "integer", "minimum": 1900, "maximum": 9999},
+        "effective_on": {"$ref": "#/$defs/date"},
+        "promulgated_on": {"$ref": "#/$defs/date"},
+        "verified": {"$ref": "#/$defs/verified"},
+        "source_url": {"$ref": "#/$defs/source_url"},
+        "retrieved_at": {"$ref": "#/$defs/retrieved_at"},
+        "quote": {"type": "string", "pattern": "\\S", "maxLength": 120},
+        "quote_sha256": {"$ref": "#/$defs/quote_sha256"},
+        "supports": {"$ref": "#/$defs/supports"},
+        "verified_by": {"$ref": "#/$defs/verified_by"},
+        "knowledge_ids": {"$ref": "#/$defs/knowledge_ids"}
+      },
+      "required": ["type", "supports", "standard_number", "paragraph", "amendment_year", "effective_on"],
+      "additionalProperties": false,
+      "allOf": [
+        {"$ref": "#/$defs/sourceOrMemory"},
+        {
+          "if": {"required": ["standard_number"], "properties": {"standard_number": {"enum": ["CF"]}}},
+          "then": {
+            "properties": {
+              "paragraph": {
+                "pattern": "^(?:(?:SP|BC)?[0-9]+\\.[0-9]+|(?:QC|OB)[0-9]+)(?:[⑴-⒇]|\\([1-9][0-9]*\\))?(?:[ \\t]*[,·–][ \\t]*(?:(?:SP|BC)?[0-9]+\\.[0-9]+|(?:QC|OB)[0-9]+)(?:[⑴-⒇]|\\([1-9][0-9]*\\))?)*(?![\\s\\S])"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "sourceFields": {"required": ["source_url", "retrieved_at", "quote", "quote_sha256", "verified_by"]},
+    "memory": {"required": ["verified"], "properties": {"verified": {"enum": ["memory"]}}},
+    "memoryLead": {
+      "allOf": [
+        {"$ref": "#/$defs/memory"},
+        {
+          "not": {
+            "anyOf": [
+              {"required": ["source_url"]},
+              {"required": ["retrieved_at"]},
+              {"required": ["quote"]},
+              {"required": ["quote_sha256"]},
+              {"required": ["verified_by"]}
+            ]
+          }
+        }
+      ]
+    },
+    "sourceOrMemory": {
+      "anyOf": [
+        {"allOf": [{"$ref": "#/$defs/sourceFields"}, {"not": {"$ref": "#/$defs/memory"}}]},
+        {"$ref": "#/$defs/memoryLead"}
+      ]
+    },
+    "verified": {"enum": ["source", "memory"]},
+    "source_url": {"$ref": "#/$defs/text"},
+    "retrieved_at": {"$ref": "#/$defs/date"},
+    "quote_sha256": {"$ref": "#/$defs/sha256"},
+    "supports": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "target": {
+            "type": "string",
+            "pattern": "^(change:[1-9][0-9]*|choice:[1-5]|statement:[ㄱ-ㅎ가나다라마바사아자차카타파하])(?![\\s\\S])"
+          },
+          "role": {"enum": ["direct", "change-reason", "auxiliary", "historical"]}
+        },
+        "required": ["target", "role"],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "verified_by": {"$ref": "#/$defs/reviewers"},
+    "knowledge_ids": {"type": "array", "items": {"$ref": "#/$defs/text"}, "uniqueItems": true},
+    "reference": {
+      "type": "object",
+      "properties": {
+        "type": {"enum": ["reference"]},
+        "agency": {"$ref": "#/$defs/text"},
+        "document_title": {"$ref": "#/$defs/text"},
+        "section": {"$ref": "#/$defs/text"},
+        "published_on": {"$ref": "#/$defs/date"},
+        "verified": {"$ref": "#/$defs/verified"},
+        "source_url": {"$ref": "#/$defs/source_url"},
+        "retrieved_at": {"$ref": "#/$defs/retrieved_at"},
+        "quote": {"$ref": "#/$defs/text"},
+        "quote_sha256": {"$ref": "#/$defs/quote_sha256"},
+        "supports": {"$ref": "#/$defs/supports"},
+        "verified_by": {"$ref": "#/$defs/verified_by"},
+        "knowledge_ids": {"$ref": "#/$defs/knowledge_ids"}
+      },
+      "required": ["type", "supports", "agency", "document_title", "section", "published_on"],
+      "additionalProperties": false,
+      "allOf": [{"$ref": "#/$defs/sourceOrMemory"}]
+    },
+    "interpretation": {
+      "type": "object",
+      "properties": {
+        "type": {"enum": ["interpretation"]},
+        "agency": {"$ref": "#/$defs/text"},
+        "case_number": {"$ref": "#/$defs/text"},
+        "reply_on": {"$ref": "#/$defs/date"},
+        "verified": {"$ref": "#/$defs/verified"},
+        "source_url": {"$ref": "#/$defs/source_url"},
+        "retrieved_at": {"$ref": "#/$defs/retrieved_at"},
+        "quote": {"$ref": "#/$defs/text"},
+        "quote_sha256": {"$ref": "#/$defs/quote_sha256"},
+        "supports": {"$ref": "#/$defs/supports"},
+        "verified_by": {"$ref": "#/$defs/verified_by"},
+        "knowledge_ids": {"$ref": "#/$defs/knowledge_ids"}
+      },
+      "required": ["type", "supports", "agency", "case_number", "reply_on"],
+      "additionalProperties": false,
+      "allOf": [{"$ref": "#/$defs/sourceOrMemory"}]
+    },
+    "statementTarget": {"type": "string", "pattern": "^statement:[ㄱ-ㅎ가나다라마바사아자차카타파하](?![\\s\\S])"}
+  }
+}

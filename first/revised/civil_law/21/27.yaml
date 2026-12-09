@@ -1,0 +1,203 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "ea571f45139b3686c98d7636aa6f329c06e0d4bb53003d8ff2fd41e71a09a86c",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 1,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제104조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J104:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "당사자의 궁박, 경솔 또는 무경험으로 인하여 현저하게 공정을 잃은 법률행위는 무효로 한다.",
+      "quote_sha256": "827242bf7b35af661a262810c099ea2aed00c04771a7741112b7d9b77d105844",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제104조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J104:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "당사자의 궁박, 경솔 또는 무경험으로 인하여 현저하게 공정을 잃은 법률행위는 무효로 한다.",
+      "quote_sha256": "827242bf7b35af661a262810c099ea2aed00c04771a7741112b7d9b77d105844",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1994-06-24",
+      "case_number": "94다10900",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200129",
+      "retrieved_at": "2026-11-21",
+      "quote": "불공정한 법률행위로서 무효인 경우에는 추인에 의하여 무효인 법률행위가 유효로 될 수 없다.",
+      "quote_sha256": "82af14fe9443c0c1d7e1ffa7a5832c01edced6ccd95fde821f71c4efcea73d7a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1996-11-12",
+      "case_number": "96다34061",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=197210",
+      "retrieved_at": "2026-11-21",
+      "quote": "민법 제104조에 규정된 불공정한 법률행위는 객관적으로 급부와 반대급부 사이에 현저한 불균형이 존재하고, 주관적으로 그와 같이 균형을 잃은 거래가 피해 당사자의 궁박, 경솔 또는 무경험을 이용하여 이루어진 경우에 성립하는 것으로서, 약자적 지위에 있는 자의 궁박, 경솔 또는 무경험을 이용한 폭리행위를 규제하려는 데 그 목적이 있고, 불공정한 법률행위가 성립하기 위한 요건인 궁박, 경솔, 무경험은 모두 구비되어야 하는 요건이 아니고 그 중 일부만 갖추어져도 충분한데, 여기에서 '궁박'이라 함은 '급박한 곤궁'을 의미하는 것으로서 경제적 원인에 기인할 수도 있고, 정신적 또는 심리적 원인에 기인할 수도 있으며, 당사자가 궁박의 상태에 있었는지 여부는 그의 신분과 재산 상태 및 그가 처한 상황의 절박성의 정도 등 제반 상황을 종합하여 구체적으로 판단하여야 하며, 한편 피해 당사자가 궁박, 경솔 또는 무경험의 상태에 있었다고 하더라도 그 상대방 당사자에게 그와 같은 피해 당사자측의 사정을 알면서 이를 이용하려는 의사, 즉 폭리행위의 악의가 없었다면 불공정 법률행위는 성립하지 않는다.",
+      "quote_sha256": "a06a3bc016a0a452ddd991339e9ede49f8cbf9664a7e10341091a44ac1f0883a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2002-10-22",
+      "case_number": "2002다38927",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=82026",
+      "retrieved_at": "2026-11-21",
+      "quote": "대리인에 의하여 법률행위가 이루어진 경우 그 법률행위가 민법 제104조의 불공정한 법률행위에 해당하는지 여부를 판단함에 있어서 경솔과 무경험은 대리인을 기준으로 하여 판단하고, 궁박은 본인의 입장에서 판단하여야 한다.",
+      "quote_sha256": "40585d31309656c70d8e74ad7f191e468dd873e7fd4eff33de76652e957c0e16",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1970-11-24",
+      "case_number": "70다2065",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=155357",
+      "retrieved_at": "2026-11-21",
+      "quote": "불공정한 법률행위로서 매매계약의 무효를 주장하려면 주장자측에서 매도인에게 궁박, 경솔, 무경험 등의 상태에 있었을 것, 매수인측에서 위와 같은 사실을 인식하고 있었을 것, 대가가 시가에 비하여 헐값이어서 매매가격이 현저하게 불공정한 것을 주장 입증해야 한다.",
+      "quote_sha256": "42a57b8633bde2f8a0d7ec32652c26df165edcf718abdb0a04e67617ef8822f6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "content_sha256": "2a5793a0b5c60d48f95257fa54300bd9fa86952f7eaad63ef7ef642d7035be2a",
+  "open_points": [
+    "원문 판단(①–⑤) | 출제 당시: 거짓 · 참 · 참 · 참 · 참 | 2026-11-21: 거짓 · 참 · 참 · 참 · 참.",
+    "①은 기존 무효행위를 유효로 만드는 추인을 뜻하며 새 법률행위와 다르다.",
+    "확인 경로(2026-11-21): 국가법령정보센터 판례 원문·쟁점 검색. 대조 사건: 94다10900, 96다34061, 2002다38927, 70다2065."
+  ]
+}

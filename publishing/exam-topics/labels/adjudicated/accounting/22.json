@@ -1,0 +1,49 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "accounting/22/14",
+      "decision": "blind",
+      "primary": "accounting-ratios",
+      "secondary_accepted": [
+        "accounting-ppe",
+        "accounting-revenue",
+        "accounting-financial-instruments"
+      ],
+      "reason": "하나의 합산비율이 아니라 거래마다 상승 여부를 고르므로 비화폐성 교환의 손익, 재매입약정의 매출 여부, 어음 할인·주식 매입수수료의 손익효과를 각각 판단해야 한다."
+    },
+    {
+      "id": "accounting/22/20",
+      "decision": "proposed",
+      "primary": "accounting-grants",
+      "secondary_accepted": [
+        "accounting-ppe"
+      ],
+      "reason": "보조금을 차감한 취득원가를 정한 뒤에도 잔존가액을 제외한 3년치 감가상각과 매각 시 처분손익을 따로 산출해야 한다."
+    },
+    {
+      "id": "accounting/22/22",
+      "decision": "blind",
+      "primary": "accounting-ppe",
+      "secondary_accepted": [
+        "accounting-investment-property"
+      ],
+      "reason": "당기이익이 15만원인 보기끼리는 토지 재평가증가 중 전기손실 환입을 넘는 부분의 기타포괄손익 부호로 갈리며, 건물의 공정가치 하락 손익도 별도로 합산한다."
+    },
+    {
+      "id": "accounting/22/38",
+      "decision": "hold",
+      "primary": null,
+      "secondary_accepted": [],
+      "reason": "불확실성하 의사결정에서 상태별 기대이익·기대기회손실과 예측정보의 가치(완전정보의 최대 구입가격)를 비교하며, 관련원가·자본예산 어느 말단도 이를 직접 다루지 않는다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": [
+    {
+      "id": "accounting/22/38",
+      "tested_point": "불확실성하 의사결정에서 상태별 기대이익·기대기회손실과 예측정보의 가치(완전정보의 최대 구입가격)를 비교하며, 관련원가·자본예산 어느 말단도 이를 직접 다루지 않는다."
+    }
+  ]
+}

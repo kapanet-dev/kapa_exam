@@ -1,0 +1,649 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "fca756b9a95550a364c3051d9dfcf18bfdab4833f2d83e107e4d23a842f01ef5",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제66조제3항",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2003-01-01",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수는 제1항에 따라 개발밀도관리구역을 지정하거나 변경하려면 다음 각 호의 사항을 포함하여 해당 지방자치단체에 설치된 지방도시계획위원회의 심의를 거쳐야 한다. <개정 2011.4.14>",
+      "quote_sha256": "b9227a5049379a8bb8883304b48c3df8afb4e693b06b4f33071eb51df2abd51c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제66조제3항제2호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2003-01-01",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 개발밀도관리구역의 범위",
+      "quote_sha256": "79006f694f9ad7d526dc4656d160edcd518ad6ef55f751678ab688dc8405dbee",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제66조제2항",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2003-01-01",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수는 개발밀도관리구역에서는 대통령령으로 정하는 범위에서 제77조나 제78조에 따른 건폐율 또는 용적률을 강화하여 적용한다. <개정 2011.4.14>",
+      "quote_sha256": "e0b8e5da54f526ce16ca7103fb252fe532ae9f19e0331ec9193eb17090a04755",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제68조제1항",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2008-09-29",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 기반시설부담구역에서 기반시설설치비용의 부과대상인 건축행위는 제2조제20호에 따른 시설로서 200제곱미터(기존 건축물의 연면적을 포함한다)를 초과하는 건축물의 신축ㆍ증축 행위로 한다. 다만, 기존 건축물을 철거하고 신축하는 경우에는 기존 건축물의 건축연면적을 초과하는 건축행위만 부과대상으로 한다.",
+      "quote_sha256": "e0a5366b379bb6a6bee8f0246585a49843f22c5ae14dfa55b08fba3367eaf3fa",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제2조제20호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2008-09-29",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "20. \"기반시설설치비용\"이란 단독주택 및 숙박시설 등 대통령령으로 정하는 시설의 신ㆍ증축 행위로 인하여 유발되는 기반시설을 설치하거나 그에 필요한 용지를 확보하기 위하여 제69조에 따라 부과ㆍ징수하는 금액을 말한다.",
+      "quote_sha256": "04fc68075cd007791b273fe59e427a0bedf7e1448540a7552b0e619eca01f5be",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제4조의3",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2008-09-29",
+      "mst": "284689",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284689&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제4조의3(기반시설을 유발하는 시설의 종류) 법 제2조제20호에서 \"단독주택 및 숙박시설 등 대통령령으로 정하는 시설\"이란 「건축법 시행령」 별표 1에 따른 용도별 건축물을 말한다. 다만, 별표 1의 건축물은 제외한다.",
+      "quote_sha256": "80434bf1f287fc4b4134075cdebd52dba1d172297a4c185c3583d2f7712bacdf",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제68조제3항",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2008-09-29",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 제2항에 따른 기반시설 표준시설비용은 기반시설 조성을 위하여 사용되는 단위당 시설비로서 해당 연도의 생산자물가상승률 등을 고려하여 대통령령으로 정하는 바에 따라 국토교통부장관이 고시한다. <개정 2013.3.23>",
+      "quote_sha256": "2e2e238ee1e3b4765ddd38085741d33fdcd7b442a2e737887c44597c29654c7f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제68조",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2008-09-29",
+      "mst": "284689",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284689&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제68조(기반시설 표준시설비용의 고시) 국토교통부장관은 법 제68조제3항에 따라 매년 1월 1일을 기준으로 한 기반시설 표준시설비용을 매년 6월 10일까지 고시하여야 한다. <개정 2013.3.23>",
+      "quote_sha256": "abf53cc50aa3b85af19d35e1999b5abd402dc2b8cb7504ed3f3031f981145215",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제69조제1항",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2008-09-29",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 제68조제1항에 따른 건축행위를 하는 자(건축행위의 위탁자 또는 지위의 승계자 등 대통령령으로 정하는 자를 포함한다. 이하 \"납부의무자\"라 한다)는 기반시설설치비용을 내야 한다.",
+      "quote_sha256": "c9fae122f7884f2d45e68ae09727f4a67744771984de76d2b8059a2b06690830",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제70조의2제1호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2008-09-29",
+      "mst": "284689",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284689&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 건축행위를 위탁 또는 도급한 경우에는 그 위탁이나 도급을 한 자",
+      "quote_sha256": "c9a5c11dc73a130e81e6119ac49ade7806cabc4b3ef2a4daf2ad2df7e71054fb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제66조제3항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수는 제1항에 따라 개발밀도관리구역을 지정하거나 변경하려면 다음 각 호의 사항을 포함하여 해당 지방자치단체에 설치된 지방도시계획위원회의 심의를 거쳐야 한다. <개정 2011.4.14>",
+      "quote_sha256": "b9227a5049379a8bb8883304b48c3df8afb4e693b06b4f33071eb51df2abd51c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제66조제3항제2호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 개발밀도관리구역의 범위",
+      "quote_sha256": "79006f694f9ad7d526dc4656d160edcd518ad6ef55f751678ab688dc8405dbee",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제66조제2항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수는 개발밀도관리구역에서는 대통령령으로 정하는 범위에서 제77조나 제78조에 따른 건폐율 또는 용적률을 강화하여 적용한다. <개정 2011.4.14>",
+      "quote_sha256": "e0b8e5da54f526ce16ca7103fb252fe532ae9f19e0331ec9193eb17090a04755",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제68조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2008-09-29",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 기반시설부담구역에서 기반시설설치비용의 부과대상인 건축행위는 제2조제20호에 따른 시설로서 200제곱미터(기존 건축물의 연면적을 포함한다)를 초과하는 건축물의 신축ㆍ증축 행위로 한다. 다만, 기존 건축물을 철거하고 신축하는 경우에는 기존 건축물의 건축연면적을 초과하는 건축행위만 부과대상으로 한다.",
+      "quote_sha256": "e0a5366b379bb6a6bee8f0246585a49843f22c5ae14dfa55b08fba3367eaf3fa",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제2조제20호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2008-09-29",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "20. \"기반시설설치비용\"이란 단독주택 및 숙박시설 등 대통령령으로 정하는 시설의 신ㆍ증축 행위로 인하여 유발되는 기반시설을 설치하거나 그에 필요한 용지를 확보하기 위하여 제69조에 따라 부과ㆍ징수하는 금액을 말한다.",
+      "quote_sha256": "04fc68075cd007791b273fe59e427a0bedf7e1448540a7552b0e619eca01f5be",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제4조의3",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2008-09-29",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J4:3",
+      "retrieved_at": "2026-12-08",
+      "quote": "제4조의3(기반시설을 유발하는 시설의 종류) 법 제2조제20호에서 \"단독주택 및 숙박시설 등 대통령령으로 정하는 시설\"이란 「건축법 시행령」 별표 1에 따른 용도별 건축물을 말한다. 다만, 별표 1의 건축물은 제외한다.",
+      "quote_sha256": "80434bf1f287fc4b4134075cdebd52dba1d172297a4c185c3583d2f7712bacdf",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제68조제3항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2008-09-29",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 제2항에 따른 기반시설 표준시설비용은 기반시설 조성을 위하여 사용되는 단위당 시설비로서 해당 연도의 생산자물가상승률 등을 고려하여 대통령령으로 정하는 바에 따라 국토교통부장관이 고시한다. <개정 2013.3.23>",
+      "quote_sha256": "2e2e238ee1e3b4765ddd38085741d33fdcd7b442a2e737887c44597c29654c7f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제68조",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2008-09-29",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J68:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "제68조(기반시설 표준시설비용의 고시) 국토교통부장관은 법 제68조제3항에 따라 매년 1월 1일을 기준으로 한 기반시설 표준시설비용을 매년 6월 10일까지 고시하여야 한다. <개정 2013.3.23>",
+      "quote_sha256": "abf53cc50aa3b85af19d35e1999b5abd402dc2b8cb7504ed3f3031f981145215",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제69조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2008-09-29",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 제68조제1항에 따른 건축행위를 하는 자(건축행위의 위탁자 또는 지위의 승계자 등 대통령령으로 정하는 자를 포함한다. 이하 \"납부의무자\"라 한다)는 기반시설설치비용을 내야 한다.",
+      "quote_sha256": "c9fae122f7884f2d45e68ae09727f4a67744771984de76d2b8059a2b06690830",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제70조의2제1호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2008-09-29",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J70:2",
+      "retrieved_at": "2026-12-08",
+      "quote": "1. 건축행위를 위탁 또는 도급한 경우에는 그 위탁이나 도급을 한 자",
+      "quote_sha256": "c9a5c11dc73a130e81e6119ac49ade7806cabc4b3ef2a4daf2ad2df7e71054fb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 3,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2026-04-04 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5 순서, O=참·해당·일치, X=거짓·비해당·불일치, ?=유보): OXOOO → OXOOO.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "시행일 | basis[1] | 국토의 계획 및 이용에 관한 법률 제66조제3항 | choice:1:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 개발밀도관리구역에서 건폐율·용적률 강화 및 범위 변경시 지방도시계획위원회 심의 규칙은 제정문과 동일. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835467&chrClsCd=010202",
+    "시행일 | basis[2] | 국토의 계획 및 이용에 관한 법률 제66조제3항제2호 | choice:1:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 같은 계보 조문연혁의 제정법부터 인용한 판단 문언이 이어짐. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835467&chrClsCd=010202",
+    "시행일 | basis[3] | 국토의 계획 및 이용에 관한 법률 제66조제2항 | choice:2:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 개발밀도관리구역에서 건폐율·용적률 강화 및 범위 변경시 지방도시계획위원회 심의 규칙은 제정문과 동일. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835467&chrClsCd=010202",
+    "시행일 | basis[4] | 국토의 계획 및 이용에 관한 법률 제68조제1항 | choice:3:historical | 2008-09-29 | 법률 제9043호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=86554 | 기반시설부담구역과 시설설치비용 제도를 재정비하면서 도입된 정의·지정 절차·부담 기준·고시·납부·특별회계 규칙. 제9442호의 자구 정비나 제11690호의 부처명 변경은 보기의 규칙을 바꾸지 않음. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835471&chrClsCd=010202",
+    "시행일 | basis[5] | 국토의 계획 및 이용에 관한 법률 제2조제20호 | choice:3:historical | 2008-09-29 | 법률 제9043호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=86554 | 기반시설부담구역과 시설설치비용 제도를 재정비하면서 도입된 정의·지정 절차·부담 기준·고시·납부·특별회계 규칙. 제9442호의 자구 정비나 제11690호의 부처명 변경은 보기의 규칙을 바꾸지 않음. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835273&chrClsCd=010202",
+    "시행일 | basis[6] | 국토의 계획 및 이용에 관한 법률 시행령 제4조의3 | choice:3:historical | 2008-09-29 | 대통령령 제21038호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=88974 | 개편한 기반시설부담구역의 공원·유발시설·1년 내 설치계획·6월 10일 표준시설비용 고시·위탁자 납부에 관한 세부 조항. 옛 기반시설부담구역 체계와 구분.",
+    "시행일 | basis[7] | 국토의 계획 및 이용에 관한 법률 제68조제3항 | choice:4:historical | 2008-09-29 | 법률 제9043호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=86554 | 기반시설부담구역과 시설설치비용 제도를 재정비하면서 도입된 정의·지정 절차·부담 기준·고시·납부·특별회계 규칙. 제9442호의 자구 정비나 제11690호의 부처명 변경은 보기의 규칙을 바꾸지 않음. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835471&chrClsCd=010202",
+    "시행일 | basis[8] | 국토의 계획 및 이용에 관한 법률 시행령 제68조 | choice:4:historical | 2008-09-29 | 대통령령 제21038호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=88974 | 개편한 기반시설부담구역의 공원·유발시설·1년 내 설치계획·6월 10일 표준시설비용 고시·위탁자 납부에 관한 세부 조항. 옛 기반시설부담구역 체계와 구분. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380113&chrClsCd=010202",
+    "시행일 | basis[9] | 국토의 계획 및 이용에 관한 법률 제69조제1항 | choice:5:historical | 2008-09-29 | 법률 제9043호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=86554 | 기반시설부담구역과 시설설치비용 제도를 재정비하면서 도입된 정의·지정 절차·부담 기준·고시·납부·특별회계 규칙. 제9442호의 자구 정비나 제11690호의 부처명 변경은 보기의 규칙을 바꾸지 않음. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835473&chrClsCd=010202",
+    "시행일 | basis[10] | 국토의 계획 및 이용에 관한 법률 시행령 제70조의2제1호 | choice:5:historical | 2008-09-29 | 대통령령 제21038호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=88974 | 개편한 기반시설부담구역의 공원·유발시설·1년 내 설치계획·6월 10일 표준시설비용 고시·위탁자 납부에 관한 세부 조항. 옛 기반시설부담구역 체계와 구분.",
+    "시행일 | basis[11] | 국토의 계획 및 이용에 관한 법률 제66조제3항 | choice:1:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 개발밀도관리구역에서 건폐율·용적률 강화 및 범위 변경시 지방도시계획위원회 심의 규칙은 제정문과 동일. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835467&chrClsCd=010202",
+    "시행일 | basis[12] | 국토의 계획 및 이용에 관한 법률 제66조제3항제2호 | choice:1:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 같은 계보 조문연혁의 제정법부터 인용한 판단 문언이 이어짐. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835467&chrClsCd=010202",
+    "시행일 | basis[13] | 국토의 계획 및 이용에 관한 법률 제66조제2항 | choice:2:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 개발밀도관리구역에서 건폐율·용적률 강화 및 범위 변경시 지방도시계획위원회 심의 규칙은 제정문과 동일. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835467&chrClsCd=010202",
+    "시행일 | basis[14] | 국토의 계획 및 이용에 관한 법률 제68조제1항 | choice:3:direct | 2008-09-29 | 법률 제9043호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=86554 | 기반시설부담구역과 시설설치비용 제도를 재정비하면서 도입된 정의·지정 절차·부담 기준·고시·납부·특별회계 규칙. 제9442호의 자구 정비나 제11690호의 부처명 변경은 보기의 규칙을 바꾸지 않음. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835471&chrClsCd=010202",
+    "시행일 | basis[15] | 국토의 계획 및 이용에 관한 법률 제2조제20호 | choice:3:direct | 2008-09-29 | 법률 제9043호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=86554 | 기반시설부담구역과 시설설치비용 제도를 재정비하면서 도입된 정의·지정 절차·부담 기준·고시·납부·특별회계 규칙. 제9442호의 자구 정비나 제11690호의 부처명 변경은 보기의 규칙을 바꾸지 않음. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835273&chrClsCd=010202",
+    "시행일 | basis[16] | 국토의 계획 및 이용에 관한 법률 시행령 제4조의3 | choice:3:direct | 2008-09-29 | 대통령령 제21038호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=88974 | 개편한 기반시설부담구역의 공원·유발시설·1년 내 설치계획·6월 10일 표준시설비용 고시·위탁자 납부에 관한 세부 조항. 옛 기반시설부담구역 체계와 구분.",
+    "시행일 | basis[17] | 국토의 계획 및 이용에 관한 법률 제68조제3항 | choice:4:direct | 2008-09-29 | 법률 제9043호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=86554 | 기반시설부담구역과 시설설치비용 제도를 재정비하면서 도입된 정의·지정 절차·부담 기준·고시·납부·특별회계 규칙. 제9442호의 자구 정비나 제11690호의 부처명 변경은 보기의 규칙을 바꾸지 않음. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835471&chrClsCd=010202",
+    "시행일 | basis[18] | 국토의 계획 및 이용에 관한 법률 시행령 제68조 | choice:4:direct | 2008-09-29 | 대통령령 제21038호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=88974 | 개편한 기반시설부담구역의 공원·유발시설·1년 내 설치계획·6월 10일 표준시설비용 고시·위탁자 납부에 관한 세부 조항. 옛 기반시설부담구역 체계와 구분. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380113&chrClsCd=010202",
+    "시행일 | basis[19] | 국토의 계획 및 이용에 관한 법률 제69조제1항 | choice:5:direct | 2008-09-29 | 법률 제9043호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=86554 | 기반시설부담구역과 시설설치비용 제도를 재정비하면서 도입된 정의·지정 절차·부담 기준·고시·납부·특별회계 규칙. 제9442호의 자구 정비나 제11690호의 부처명 변경은 보기의 규칙을 바꾸지 않음. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835473&chrClsCd=010202",
+    "시행일 | basis[20] | 국토의 계획 및 이용에 관한 법률 시행령 제70조의2제1호 | choice:5:direct | 2008-09-29 | 대통령령 제21038호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=88974 | 개편한 기반시설부담구역의 공원·유발시설·1년 내 설치계획·6월 10일 표준시설비용 고시·위탁자 납부에 관한 세부 조항. 옛 기반시설부담구역 체계와 구분.",
+    "2026-12-08 독립 대조 완료 — 법령 원문·같은 계보의 부칙·경과규정 및 보기별 판단을 확인했고 기존 승인 정답을 유지한다."
+  ],
+  "content_sha256": "0c2c76ca3e24de6bfc9685c980916a8301d9af4e43bad420c3a761da46c3f5e0"
+}

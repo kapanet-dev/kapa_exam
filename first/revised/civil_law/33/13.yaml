@@ -1,0 +1,274 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "7fcf49d8153c0afb8f76a6d79daf019bf73fcc64f4134548555bebb058ac1b94",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제112조",
+      "promulgation_number": "법률 제10429호",
+      "promulgated_on": "2011-03-07",
+      "effective_on": "2013-07-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J112:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "의사표시의 상대방이 의사표시를 받은 때에 제한능력자인 경우에는 의사표시자는 그 의사표시로써 대항할 수 없다. 다만, 그 상대방의 법정대리인이 의사표시가 도달한 사실을 안 후에는 그러하지 아니하다.",
+      "quote_sha256": "be8f6ee41495e486ae2b1ac32849a3973805a440d3105ea8af990674be022b2f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제112조",
+      "promulgation_number": "법률 제10429호",
+      "promulgated_on": "2011-03-07",
+      "effective_on": "2013-07-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J112:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "의사표시의 상대방이 의사표시를 받은 때에 제한능력자인 경우에는 의사표시자는 그 의사표시로써 대항할 수 없다. 다만, 그 상대방의 법정대리인이 의사표시가 도달한 사실을 안 후에는 그러하지 아니하다.",
+      "quote_sha256": "be8f6ee41495e486ae2b1ac32849a3973805a440d3105ea8af990674be022b2f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제111조제2항",
+      "promulgation_number": "법률 제10429호",
+      "promulgated_on": "2011-03-07",
+      "effective_on": "2013-07-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J111:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "의사표시자가 그 통지를 발송한 후 사망하거나 제한능력자가 되어도 의사표시의 효력에 영향을 미치지 아니한다.",
+      "quote_sha256": "361551989288c42de503372ba6fddd5f30a4f580e55aaba21e132ad1734bbe4b",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제111조제2항",
+      "promulgation_number": "법률 제10429호",
+      "promulgated_on": "2011-03-07",
+      "effective_on": "2013-07-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J111:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "의사표시자가 그 통지를 발송한 후 사망하거나 제한능력자가 되어도 의사표시의 효력에 영향을 미치지 아니한다.",
+      "quote_sha256": "361551989288c42de503372ba6fddd5f30a4f580e55aaba21e132ad1734bbe4b",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제113조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J113:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "표의자가 과실없이 상대방을 알지 못하거나 상대방의 소재를 알지 못하는 경우에는 의사표시는 민사소송법 공시송달의 규정에 의하여 송달할 수 있다.",
+      "quote_sha256": "01ef61a92d735e08565b3a70955da9717ddbc263ec3c0a9ba46e696d0f24ba3f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제113조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J113:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "표의자가 과실없이 상대방을 알지 못하거나 상대방의 소재를 알지 못하는 경우에는 의사표시는 민사소송법 공시송달의 규정에 의하여 송달할 수 있다.",
+      "quote_sha256": "01ef61a92d735e08565b3a70955da9717ddbc263ec3c0a9ba46e696d0f24ba3f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2008다19973",
+      "decision_on": "2008-06-12",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=65101",
+      "retrieved_at": "2026-11-21",
+      "quote": "계약의 해제와 같은 상대방 있는 의사표시는 그 통지가 상대방에게 도달한 때 효력이 생기는 것이고( 민법 제111조 제1항), 여기서 도달이라 함은 사회통념상 상대방이 통지의 내용을 알 수 있는 객관적 상태에 놓여 있는 경우를 가리키는 것으로서, 상대방이 통지를 현실적으로 수령하거나 통지의 내용을 알 것까지는 필요로 하지 않는 것이므로 ( 대법원 1983. 8. 23. 선고 82다카439 판결 등 참조), 상대방이 정당한 사유 없이 통지의 수령을 거절한 경우에는 상대방이 그 통지의 내용을 알 수 있는 객관적 상태에 놓여 있는 때에 의사표시의 효력이 생기는 것으로 보아야 한다.",
+      "quote_sha256": "43fc5d4eb478f1e53c59dcf04d1c3bbb1cdf3a0b0dd7aa6991082afd03704ee2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2000다25002",
+      "decision_on": "2002-07-26",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=209911",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 보통우편의 방법으로 우편물을 발송한 경우, 그 송달을 추정할 수 있는지 여부(소극)",
+      "quote_sha256": "f5409452e2df55c288ef96c547314d7adc256d777bddc66969794794ac0fd442",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제33회 도달의 의미·수령능력·보통우편·발송 후 사망·공시송달. 공식 정답 2. 시험일(2022-04-02) 현재 시행 법령을 적용한다.",
+    "①②③④⑤ 순서, O=참·해당, X=거짓·비해당, ?=직접 판단 유보. 시험일 X O X X X / 2026-11-21 X O X X X.",
+    "2026-11-21 국가법령정보센터 판례 상세 원문을 대조했다. 사건번호와 쟁점으로 확인한 범위이며 모든 후속 판결을 망라한 것은 아니다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "b56bbd0da3e41c70f3787ae37a92765b1460a1cbe0e52270946af0740edf4b10"
+}

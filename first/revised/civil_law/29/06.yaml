@@ -1,0 +1,449 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "a8b1ea993a201382008b028d432f041d80c702851828ae3b996e42e45e41687c",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제42조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J42:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②정관의 변경은 주무관청의 허가를 얻지 아니하면 그 효력이 없다.",
+      "quote_sha256": "48aa914433b0672fc7fe334c9bb076efb0be53a9732a64897199650bc7d92557",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제42조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J42:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②정관의 변경은 주무관청의 허가를 얻지 아니하면 그 효력이 없다.",
+      "quote_sha256": "48aa914433b0672fc7fe334c9bb076efb0be53a9732a64897199650bc7d92557",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제41조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J41:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "이사의 대표권에 대한 제한은 이를 정관에 기재하지 아니하면 그 효력이 없다.",
+      "quote_sha256": "58d69b65d912afb3b081e7ba347d4f14b5ac7f9804845656c49e532762a0c86a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제41조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J41:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "이사의 대표권에 대한 제한은 이를 정관에 기재하지 아니하면 그 효력이 없다.",
+      "quote_sha256": "58d69b65d912afb3b081e7ba347d4f14b5ac7f9804845656c49e532762a0c86a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제43조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J43:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "재단법인의 설립자는 일정한 재산을 출연하고 제40조제1호 내지 제5호의 사항을 기재한 정관을 작성하여 기명날인하여야 한다.",
+      "quote_sha256": "d02c59321f4ffa6a27c008852094df0ef8b0a541c0e9dc39758d9aa09b00e405",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제43조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J43:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "재단법인의 설립자는 일정한 재산을 출연하고 제40조제1호 내지 제5호의 사항을 기재한 정관을 작성하여 기명날인하여야 한다.",
+      "quote_sha256": "d02c59321f4ffa6a27c008852094df0ef8b0a541c0e9dc39758d9aa09b00e405",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제40조제7호",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J40:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. 존립시기나 해산사유를 정하는 때에는 그 시기 또는 사유",
+      "quote_sha256": "eb79cadcb419a83ec762fb9f179ece55015dd1c2d99f0c51c1ba447a8075c432",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제40조제7호",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J40:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. 존립시기나 해산사유를 정하는 때에는 그 시기 또는 사유",
+      "quote_sha256": "eb79cadcb419a83ec762fb9f179ece55015dd1c2d99f0c51c1ba447a8075c432",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제44조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J44:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "재단법인의 설립자가 그 명칭, 사무소소재지 또는 이사임면의 방법을 정하지 아니하고 사망한 때에는 이해관계인 또는 검사의 청구에 의하여 법원이 이를 정한다.",
+      "quote_sha256": "848b6b7999e71448390df19ee86b97bed41d445bd1597a8720c2937273b5c96c",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제44조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J44:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "재단법인의 설립자가 그 명칭, 사무소소재지 또는 이사임면의 방법을 정하지 아니하고 사망한 때에는 이해관계인 또는 검사의 청구에 의하여 법원이 이를 정한다.",
+      "quote_sha256": "848b6b7999e71448390df19ee86b97bed41d445bd1597a8720c2937273b5c96c",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제45조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J45:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①재단법인의 정관은 그 변경방법을 정관에 정한 때에 한하여 변경할 수 있다.",
+      "quote_sha256": "87b60521b51adeb0e37ec18971fee4b82ad6f2e78c0ecda611168676bd349e09",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제45조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J45:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①재단법인의 정관은 그 변경방법을 정관에 정한 때에 한하여 변경할 수 있다.",
+      "quote_sha256": "87b60521b51adeb0e37ec18971fee4b82ad6f2e78c0ecda611168676bd349e09",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제45조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J45:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②재단법인의 목적달성 또는 그 재산의 보전을 위하여 적당한 때에는 전항의 규정에 불구하고 명칭 또는 사무소의 소재지를 변경할 수 있다.",
+      "quote_sha256": "d40b6918f6282038a39c3c5b92cbae2970861831c37c7e78738baf3a7a3f2b3a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제45조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J45:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②재단법인의 목적달성 또는 그 재산의 보전을 위하여 적당한 때에는 전항의 규정에 불구하고 명칭 또는 사무소의 소재지를 변경할 수 있다.",
+      "quote_sha256": "d40b6918f6282038a39c3c5b92cbae2970861831c37c7e78738baf3a7a3f2b3a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "content_sha256": "575bf3be0ebf1f58b184a89cc9fd9ad71f8512cf735d9e2e93eb50397df3299e",
+  "open_points": [
+    "제29회 시험일 2018-03-03, 적용 법령은 공고일 2017-11-29 현재 시행본. 공식 정답 5.",
+    "①–⑤ 순서(O=참·가능·해당, X=거짓·불가·비해당, ?=직접 판단 유보): 공고일 XXXXO / 2026-11-21 XXXXO.",
+    "정관변경 허가권자는 주무관청이고 설립자 사망 후 재단 정관의 보충은 법원이 한다. 제43조는 제40조제1호부터 제5호까지만 원용한다."
+  ]
+}

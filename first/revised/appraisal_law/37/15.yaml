@@ -1,0 +1,346 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "d0f069e869db47105b2b06b568272a4bf973db4a48eb604aef1fba4176d8718b",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제5조제5호",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 그 밖에 대통령령으로 정하는 사항",
+      "quote_sha256": "c4b31e31ea945c9ed80bdcd0414678cca7e5d8fea1eac7462a61855ea0c8e708",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제10조제2항",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 법 제5조제5호에서 \"대통령령으로 정하는 사항\"이란 표준지에 대한 다음 각 호의 사항을 말한다.",
+      "quote_sha256": "b0def7f520fc04feff1b069a66ef6a27575a4c62715dd8361d48207689477b78",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제10조제2항제3호",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 도로 상황",
+      "quote_sha256": "df8ded0bb58d9bfd2186742667d35836e5a6712934700f6ea333dd78c46ae736",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제7조제1항",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 표준지공시지가에 이의가 있는 자는 그 공시일부터 30일 이내에 서면(전자문서를 포함한다. 이하 같다)으로 국토교통부장관에게 이의를 신청할 수 있다.",
+      "quote_sha256": "924107186e008ac76bb9725878fd05d042cab002dca29bdd7856c15a1224ab19",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제8조제4항",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 표준지공시지가는 제1항에 따라 제출된 보고서에 따른 조사ㆍ평가액의 산술평균치를 기준으로 한다.",
+      "quote_sha256": "9a05829ec41823d9f9bfba575bb34b57cb7cb1e506c2ae52c09d2ca0e0872118",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제6조제2항",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 표준지에 건물 또는 그 밖의 정착물이 있거나 지상권 또는 그 밖의 토지의 사용ㆍ수익을 제한하는 권리가 설정되어 있을 때에는 그 정착물 또는 권리가 존재하지 아니하는 것으로 보고 표준지공시지가를 평가하여야 한다.",
+      "quote_sha256": "2b451cc46b5c446d1572f2ea1b147a7ea8c6ed16a670746d093cab953c3b20f6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제8조제1항",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제3조제5항에 따라 표준지공시지가 조사ㆍ평가를 의뢰받은 감정평가법인등은 표준지공시지가 및 그 밖에 국토교통부령으로 정하는 사항을 조사ㆍ평가한 후 국토교통부령으로 정하는 바에 따라 조사ㆍ평가보고서를 작성하여 국토교통부장관에게 제출해야 한다. <개정 2020.10.8>",
+      "quote_sha256": "f908d2eef76512a7c63b8a6e1301d6796e96d5b8e6259a642d958051ef0e8505",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행규칙",
+      "article": "제3조제1항",
+      "promulgation_number": "국토교통부령 제1118호",
+      "promulgated_on": "2022-03-30",
+      "effective_on": "2022-03-30",
+      "mst": "241621",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=241621&efYd=20220330&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 영 제8조제1항에서 \"국토교통부령으로 정하는 사항\"이란 다음 각 호의 사항을 말한다.",
+      "quote_sha256": "2dd878d0348fddcee9e466a600f1ee2ebd33ea447a67d1543dc109c1fce811e6",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행규칙",
+      "article": "제3조제1항제7호",
+      "promulgation_number": "국토교통부령 제1118호",
+      "promulgated_on": "2022-03-30",
+      "effective_on": "2022-03-30",
+      "mst": "241621",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=241621&efYd=20220330&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. 토지 형상 및 지세(地勢)",
+      "quote_sha256": "fc4170069e2603c67f72ffde131a6a030fe7c3ee14b6c1144b346da86d3c409e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행규칙",
+      "article": "제3조제2항",
+      "promulgation_number": "국토교통부령 제1118호",
+      "promulgated_on": "2022-03-30",
+      "effective_on": "2022-03-30",
+      "mst": "241621",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=241621&efYd=20220330&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 「부동산 가격공시에 관한 법률」(이하 \"법\"이라 한다) 제3조제5항에 따라 표준지공시지가 조사ㆍ평가를 의뢰받은 감정평가법인등(「감정평가 및 감정평가사에 관한 법률」 제2조제4호에 따른 감정평가법인등을 말한다)은 영 제8조제1항에 따라 별지 제2호서식의 조사ㆍ평가보고서에 다음 각 호의 서류를 첨부하여 국토교통부장관에게 제출해야 한다. <개정 2020.6.24>",
+      "quote_sha256": "b7f9e3f5cdc17401589d57ef04d355919143fc39eb6e86b22dddee40890c4b66",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행규칙",
+      "article": "별지 제2호서식(표준지공시지가 조사ㆍ평가보고서)",
+      "promulgation_number": "국토교통부령 제1118호",
+      "promulgated_on": "2022-03-30",
+      "effective_on": "2022-03-30",
+      "mst": "241621",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=241621&efYd=20220330&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "┃일련번호│소재지│면적│공부상│지리적│이용│용도지역│주위환경│도로교통│형상 및 │평가가격                                    ┃\n┃        │      │(㎡)│지목  │위치  │상황│        │        │        │지세    ├──────┬─┬─────────────┨",
+      "quote_sha256": "9bd44ae70317fde7d29d82e8727dc5e37ba5596dcb7858d85ebf4d0d83fd5a3b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2026-04-04 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5 순서, O=참·해당·일치, X=거짓·비해당·불일치, ?=유보): XXXXO → XXXXO."
+  ],
+  "content_sha256": "37e849533a7f70c12a6051b88eca863dcb0ce86837f0c19e0c4f2c24918939b6"
+}

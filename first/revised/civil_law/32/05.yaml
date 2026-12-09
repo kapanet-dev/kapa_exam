@@ -1,0 +1,337 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "26e27b7922f7ef35c90091624b1af2cf80caf89d35ea9d40760959e418056b23",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-02-14",
+      "case_number": "91다24564",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=121562",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 법인의 정관에 법인 대표권의 제한에 관한 규정이 있으나 그와 같은 취지가 등기되어 있지 않다면 법인은 그와 같은 정관의 규정에 대하여 선의냐 악의냐에 관계없이 제3자에 대하여 대항할 수 없다.",
+      "quote_sha256": "f799a680e0477ac499f3fddcecce71f667fc0b7f16931a9df1b40a2a2cf6693e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1978-07-25",
+      "case_number": "78다783",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=93918",
+      "retrieved_at": "2026-11-21",
+      "quote": "재단법인의 기본재산을 증가시키는 것은 기부행위의 변경이 되므로 주무관청의 인가를 받아야만 효력이 발생한다.",
+      "quote_sha256": "39c87b546b8003969dd31e7264f92faa3535c24d29bac230ef07839641e52ddc",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제45조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J45:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①재단법인의 정관은 그 변경방법을 정관에 정한 때에 한하여 변경할 수 있다.",
+      "quote_sha256": "87b60521b51adeb0e37ec18971fee4b82ad6f2e78c0ecda611168676bd349e09",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제45조제3항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J45:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③제42조제2항의 규정은 전2항의 경우에 준용한다.",
+      "quote_sha256": "1ae779b42f456e172f8291dc9de1b65cb15f097ec98c54110f69b9131ccbbd4f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제42조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J42:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②정관의 변경은 주무관청의 허가를 얻지 아니하면 그 효력이 없다.",
+      "quote_sha256": "48aa914433b0672fc7fe334c9bb076efb0be53a9732a64897199650bc7d92557",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제45조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J45:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①재단법인의 정관은 그 변경방법을 정관에 정한 때에 한하여 변경할 수 있다.",
+      "quote_sha256": "87b60521b51adeb0e37ec18971fee4b82ad6f2e78c0ecda611168676bd349e09",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제45조제3항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J45:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③제42조제2항의 규정은 전2항의 경우에 준용한다.",
+      "quote_sha256": "1ae779b42f456e172f8291dc9de1b65cb15f097ec98c54110f69b9131ccbbd4f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제42조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J42:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②정관의 변경은 주무관청의 허가를 얻지 아니하면 그 효력이 없다.",
+      "quote_sha256": "48aa914433b0672fc7fe334c9bb076efb0be53a9732a64897199650bc7d92557",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2018-07-20",
+      "case_number": "2017마1565",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202623",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 민법상 재단법인의 기본재산에 관한 저당권 설정행위는 특별한 사정이 없는 한 정관의 기재사항을 변경하여야 하는 경우에 해당하지 않으므로, 그에 관하여는 주무관청의 허가를 얻을 필요가 없다.",
+      "quote_sha256": "6ec6f16a2fef10be8316f241b185b7e89a2ed5511d98bb81972a9bfa8d7da8b3",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1980-04-08",
+      "case_number": "79다2036",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=94964",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 청산종결등기가 경료된 경우에도 청산사무가 종료되었다 할수 없는 경우에는 청산법인으로 존속한다.",
+      "quote_sha256": "5038386b357ea01c38205a096fcc2a36f15100220faee99c04ddfd85b184ab5b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 4번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 OOOXO / 2026-11-21 OOOXO.",
+    "기본재산 증가는 정관변경이나 저당권 설정 자체는 원칙적으로 정관변경이 아니다. 청산종결등기와 실제 청산 완료도 구분한다."
+  ],
+  "content_sha256": "ff522ca25782eb1c65f191d649781e9588eb0b708667f6adbdf7133f3365d3ec"
+}

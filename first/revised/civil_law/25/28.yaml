@@ -1,0 +1,216 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "4cf11bafd154c8f59c0ca11ea252a8e7de770280999b9b3e59729bedb19b0c6e",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제245조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J245:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①20년간 소유의 의사로 평온, 공연하게 부동산을 점유하는 자는 등기함으로써 그 소유권을 취득한다.",
+      "quote_sha256": "8d97d3ecd88f2bde8a87727018b7b70721be7d61358374260cf78d346322eebd",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제245조 제1항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J245:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①20년간 소유의 의사로 평온, 공연하게 부동산을 점유하는 자는 등기함으로써 그 소유권을 취득한다.",
+      "quote_sha256": "8d97d3ecd88f2bde8a87727018b7b70721be7d61358374260cf78d346322eebd",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-07-13",
+      "case_number": "2001다17572",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=191538",
+      "retrieved_at": "2026-11-21",
+      "quote": "취득시효는 당해 부동산을 오랫동안 계속하여 점유한다는 사실상태를 일정한 경우에 권리관계로 높이려고 하는 데에 그 존재이유가 있는 점에 비추어 보면, 시효취득의 목적물은 타인의 부동산임을 요하지 않고 자기 소유의 부동산이라도 시효취득의 목적물이 될 수 있다고 할 것이고, 취득시효를 규정한 민법 제245조가 '타인의 물건인 점'을 규정에서 빼놓은 것도 같은 취지에서라고 할 것이다.",
+      "quote_sha256": "4ba420fbba18cafea3d04f506f00734c8abd5d4ec90c4d73190af6d9f80378f7",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-07-16",
+      "case_number": "2007다15172, 15189",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=138128",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] [다수의견] 취득시효기간이 경과하기 전에 등기부상의 소유명의자가 변경된다고 하더라도 그 사유만으로는 점유자의 종래의 사실상태의 계속을 파괴한 것이라고 볼 수 없어 취득시효를 중단할 사유가 되지 못하므로, 새로운 소유명의자는 취득시효 완성 당시 권리의무 변동의 당사자로서 취득시효 완성으로 인한 불이익을 받게 된다 할 것이어서 시효완성자는 그 소유명의자에게 시효취득을 주장할 수 있는바, 이러한 법리는 새로이 2차의 취득시효가 개시되어 그 취득시효기간이 경과하기 전에 등기부상의 소유명의자가 다시 변경된 경우에도 마찬가지로 적용된다고 봄이 상당하다.",
+      "quote_sha256": "4b9d3292cd495ad4337c1cfd51e706285d5d2dbecb1d9370d2d7f93fe3fdc235",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-11-10",
+      "case_number": "92다29740",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=602833",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 부동산의 점유자는 소급하여 20년 이상 점유한 사실만 입증하면 다른 반대의 사정이 없는 한 20년 이전의 기산점을 선택하여 취득시효의 완성을 주장할 수 있다고 보아야 하고, 반드시 점유의 최초 개시일이 구체적으로 언제라고 확정되어야 된다고 할 필요는 없다.",
+      "quote_sha256": "34b86476b6ddd8a046c4b136727975c118107a50ecabf96d2d94ca39597cc95e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-11-10",
+      "case_number": "92다29740",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=602833",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 부동산 소유권의 취득시효기간이 만료되었다 하더라도 등기를 하지 아니한 경우에는 당해 부동산을 취득하여 등기를 마치거나 법률의 규정에 의하여 당해 부동산을 취득한 제3자에 대하여는 이를 주장할 수 없는 것이므로, 점유기간 중에는 취득시효를 주장하는 자가 임의로 기산점을 선택하거나 소급하여 20년 이상 점유한 사실만 내세워 시효완성을 주장할 수 없고, 이와 같은 경우에는 법원이 당사자의 주장에 구애됨이 없이 소송자료에 의하여 인정되는 바에 따라 진정한 점유의 개시시기를 인정하고 그에 터잡아 취득시효 주장의 당부를 판단하여야 한다.",
+      "quote_sha256": "16756280ed52282177d8b675f52cb833459858789a666ee923d154673f445de8",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2014-03-28 공고일 현재 시행법. 시험일 2014-07-05. 공식 정답 2.",
+    "①–⑤(진술이 참 또는 문두의 분류에 해당=O, 거짓·비해당=X); ?=직접 근거 미확정. 공고일 XOXXX / 2026-11-21 XOXXX.",
+    "자기 소유 부동산도 취득시효의 대상이 될 수 있다. 시효진행 중의 소유자 변경과 완성 후 등기 전 제3취득을 구별한다.",
+    "2026-11-21 국가법령정보센터 판례 한글주소·사건번호 상세와 쟁점별 사이트 내 목록을 대조했다. 발췌가 적용되는 범위만 판단했다."
+  ],
+  "content_sha256": "385fdc6d2495fa31b54ead3645bacbc9889cb0435d24422756fe0337ca5b9200"
+}

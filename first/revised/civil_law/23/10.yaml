@@ -1,0 +1,279 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "e0f165bd73788db0740801d0980dc427366979cf3d93e1dfff4b8fe37f7993bb",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제191조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J191:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①동일한 물건에 대한 소유권과 다른 물권이 동일한 사람에게 귀속한 때에는 다른 물권은 소멸한다. 그러나 그 물권이 제삼자의 권리의 목적이 된 때에는 소멸하지 아니한다.",
+      "quote_sha256": "18bf0eaaa8e9c0fceaa7e0b273dc540a839141fd8976e2e298e3edac44a11617",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제191조 제1항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J191:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①동일한 물건에 대한 소유권과 다른 물권이 동일한 사람에게 귀속한 때에는 다른 물권은 소멸한다. 그러나 그 물권이 제삼자의 권리의 목적이 된때에는 소멸하지 아니한다.",
+      "quote_sha256": "3af1c2cbaf21dae705a6ce4349cfb4e2ee50be7f8f1e124f78e3ac3d93a8355c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제191조 제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J191:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 규정은 소유권이외의 물권과 그를 목적으로 하는 다른 권리가 동일한 사람에게 귀속한 경우에 준용한다.",
+      "quote_sha256": "e8c87a449950db30f08b659b8c8fac63c6178925d3c95006604dd0051a85f847",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제191조 제2항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J191:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 규정은 소유권이외의 물권과 그를 목적으로 하는 다른 권리가 동일한 사람에게 귀속한 경우에 준용한다.",
+      "quote_sha256": "e8c87a449950db30f08b659b8c8fac63c6178925d3c95006604dd0051a85f847",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2000다12693",
+      "decision_on": "2001-05-15",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=2000%EB%8B%A412693",
+      "quote": "부동산에 대한 소유권과 임차권이 동일인에게 귀속하게 되는 경우 임차권은 혼동에 의하여 소멸하는 것이 원칙이지만, 그 임차권이 대항요건을 갖추고 있고 또한 그 대항요건을 갖춘 후에 저당권이 설정된 때에는 혼동으로 인한 물권소멸 원칙의 예외 규정인 민법 제191조 제1항 단서를 준용하여 임차권은 소멸하지 않는다.",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "a86724e0d169a05586f8516102b5bc6b46fb615cada8add818676537b73d2527",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "71다1386",
+      "decision_on": "1971-08-31",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=155056",
+      "retrieved_at": "2026-11-21",
+      "quote": "근저당권자가 소유권을 취득하면 그 근저당권은 혼동에 의하여 소멸하지만 그뒤 그 소유권취득이 무효인 것이 밝혀지면 소멸하였던 근저당권은 당연히 부활한다.",
+      "quote_sha256": "86400e4decfeed979445ff9889ce360b0171360853f44940894e3e711bc519c2",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2025다213466",
+      "decision_on": "2026-01-08",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=615767",
+      "retrieved_at": "2026-11-21",
+      "quote": "따라서 대항력을 갖춘 임차인이 해당 임차주택을 양수함으로써 임차주택의 소유자가 된 경우에, 그 임차인의 주민등록은 임차주택에 관하여 임차인의 소유권이전등기가 마쳐진 이후에는 주택임대차의 대항력 인정요건이 되는 유효한 공시방법이 될 수 없고, 그 대항력은 소유권 취득 시에 소멸한다.",
+      "quote_sha256": "2ae864b71d1b6ffbaf9f25df0a7552f315fee09e1ee535bd41b83979ca015ad1",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "98도4022",
+      "decision_on": "1999-04-13",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=117590",
+      "retrieved_at": "2026-11-21",
+      "quote": "한 물건에 대한 소유권과 제한물권이 한 사람에게 돌아갔을 때는 제한물권은 소멸하는 것이 원칙이나 그 물건이 제3자의 권리 목적으로 되어 있고 또한 제3자의 권리가 혼동된 제한물권보다 아래순위에 있을 때에는 혼동된 제한물권이 소멸하지 아니한다.",
+      "quote_sha256": "ad1bc78f1161b7f97cfdd92e6f2db5931972aa0c22443eeaffc86a5f2ee17e34",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "출제 적용일 2012-03-30(공고일), 시험일 2012-07-01. 공식 정답 4.",
+    "국가법령정보센터 민법 연혁: 공고일 시행본(법률 제9650호, 2009-08-09 시행)과 기준일 시행본(법률 제21454호, 2026-03-17 시행)의 해당 항을 대조. 판본 시행일과 각 규정의 신설일을 구분한다.",
+    "①–⑤ 공고일 OOOXO / 현행 원문 OOOXO (O=참·해당, X=거짓·비해당, ?=미확정).",
+    "98도4022 판결요지 [4]는 제3자의 권리가 혼동된 제한물권보다 후순위인 경우를 명시한다. ④에서 甲의 저당권이 남으므로 乙이 1순위가 되지 않는다. ③의 혼동과 양수 후 주민등록의 대항력 공시는 별개다.",
+    "2026-11-21 국가법령정보센터 판례 상세·precSc: 98도4022 [4]와 2012마745 [1]을 대조했다. 2025다213466은 임차권 자체의 혼동이 아니라 주택 소유권 취득 후 주민등록의 공시를 판단했다."
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "content_sha256": "2ec767ae0d24c8e0644d9a8986c797f9b4d73b341274964a92a72b8e48a2d8b8",
+  "issue_history": []
+}

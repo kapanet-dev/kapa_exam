@@ -1,0 +1,115 @@
+{
+  "status": "valid",
+  "answer": 3,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "60",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "화\n폐의 시간가치가 미치는 영향을 반영하여 약속된 대가(금액)를 조\n정한다.",
+      "quote_sha256": "2b19c7842a78a7145240d9a58a47165a6289038ef8f146a1f3c2f5c7e6e8c4fd",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.4.1",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이자수익은 금융자산의 총 장부금액에 유효이자율을 적용하는 유\n효이자율법으로(부록 A와 문단 B5.4.1~B5.4.7 참조) 계산한다.",
+      "quote_sha256": "c26a90b0d0d032bbe1dc4def75b4b49f7dd2b12bcdd58c2c25fdebb0dae93048",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2012-03-30(공고일, 00.tex에서 K-IFRS 계속 적용), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1018 문단 11·30⑴; 1039 유효이자율법 — KASB 2011년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=587&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ③, 당해 이자 257,710×8%=20,616.8→20,617. 100,000 중 원금 회수 79,383.2. 유효이자율·현금판매가격이 주어져 1115 금융요소 분리와 1109 이자 적용의 결과 동일."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "3870e902d8e13170fdb2f83ed72c63132ac39403e65a8145357994ecdd7e8f60",
+  "context_sha256": "2b4a0f1f0fff5da2fd4b0dd7cf0796b6df85977e95bfbf2ba1c918ecb6aba515",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "f84201f896e6607524519898636ca3aafc9b48e81145d66854da0a2971b964d0"
+}

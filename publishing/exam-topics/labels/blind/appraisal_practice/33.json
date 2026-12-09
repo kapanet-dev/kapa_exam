@@ -1,0 +1,50 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "33",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "appraisal_practice/33/01",
+      "printed": 1,
+      "primary": "appraisal-practice-comp-objects",
+      "secondary": [
+        "appraisal-practice-comp-land",
+        "appraisal-practice-comp-livelihood",
+        "appraisal-practice-comp-business"
+      ],
+      "confidence": "high",
+      "reason": "건축물·관상수 지장물 보상이 16점으로 토지 10점, 이주·생활 8점, 축산손실 6점보다 크다."
+    },
+    {
+      "id": "appraisal_practice/33/02",
+      "printed": 2,
+      "primary": "appraisal-practice-comparison",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "공사중단 건물분 공제, 우대저당 조건 및 경매 명도·낙찰률 보정으로 사례의 토지가격을 정상화한다."
+    },
+    {
+      "id": "appraisal_practice/33/03",
+      "printed": 3,
+      "primary": "appraisal-practice-leasehold-rights",
+      "secondary": [
+        "appraisal-practice-reconcile",
+        "appraisal-practice-multiple-appraisals"
+      ],
+      "confidence": "high",
+      "reason": "매입가·권리거래 사례를 이용한 장기임차권 평가에 12점이며 시산가액 조정과 복수감정평가 장단점은 독립 각 4점이다."
+    },
+    {
+      "id": "appraisal_practice/33/04",
+      "printed": 4,
+      "primary": "appraisal-practice-rent-and-premium",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "커피숍의 시설·영업·바닥권리금을 구별하여 임차인의 회수기회 보호 대상 권리금을 산정한다."
+    }
+  ],
+  "gaps": []
+}

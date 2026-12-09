@@ -1,0 +1,61 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "26",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "appraisal_theory/26/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-asset",
+      "secondary": [
+        "appraisal-theory-terms",
+        "appraisal-theory-purpose-app"
+      ],
+      "confidence": "low",
+      "reason": "토지·건물의 원칙적 평가방법 15점과 부분평가 10점은 대상 확정에 속하며 조건부평가와 경매평가는 독립 요구다."
+    },
+    {
+      "id": "appraisal_theory/26/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-purpose-app",
+      "secondary": [
+        "appraisal-theory-other-methods"
+      ],
+      "confidence": "low",
+      "reason": "평가목적별 방법과 금액 격차가 20점이고 개발 중 토지에 대한 방법 비교도 독립적으로 요구된다."
+    },
+    {
+      "id": "appraisal_theory/26/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-rights",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "국공유 토지의 장기사용권 가치를 세 방식으로 평가한다."
+    },
+    {
+      "id": "appraisal_theory/26/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-market-regulation",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "보유세 상승이 부동산시장에 미치는 영향을 묻는다."
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

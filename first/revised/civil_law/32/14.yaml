@@ -1,0 +1,281 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "3dee04adec83aee76ed227b3e76e06b15e584786ca2869ef888c5d0b43a9c49f",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2008-06-12",
+      "case_number": "2008다19973",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=65101",
+      "retrieved_at": "2026-11-21",
+      "quote": "계약의 해제와 같은 상대방 있는 의사표시는 그 통지가 상대방에게 도달한 때 효력이 생기는 것이고( 민법 제111조 제1항), 여기서 도달이라 함은 사회통념상 상대방이 통지의 내용을 알 수 있는 객관적 상태에 놓여 있는 경우를 가리키는 것으로서, 상대방이 통지를 현실적으로 수령하거나 통지의 내용을 알 것까지는 필요로 하지 않는 것이므로 ( 대법원 1983. 8. 23. 선고 82다카439 판결 등 참조), 상대방이 정당한 사유 없이 통지의 수령을 거절한 경우에는 상대방이 그 통지의 내용을 알 수 있는 객관적 상태에 놓여 있는 때에 의사표시의 효력이 생기는 것으로 보아야 한다.",
+      "quote_sha256": "43fc5d4eb478f1e53c59dcf04d1c3bbb1cdf3a0b0dd7aa6991082afd03704ee2",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제111조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J111:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 상대방이 있는 의사표시는 상대방에게 도달한 때에 그 효력이 생긴다.",
+      "quote_sha256": "9118040600386af15100153189cfd346f4d057a5d4371b49ecd12fad6fa2f48c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58431&efYd=19600101#J111:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제111조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J111:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 의사표시자가 그 통지를 발송한 후 사망하거나 제한능력자가 되어도 의사표시의 효력에 영향을 미치지 아니한다.",
+      "quote_sha256": "25ea0fd3e810e62281099879182281689c9b7b48e6fe75b1dc4447e165a455df",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58431&efYd=19600101#J111:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제112조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J112:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "의사표시의 상대방이 의사표시를 받은 때에 제한능력자인 경우에는 의사표시자는 그 의사표시로써 대항할 수 없다. 다만, 그 상대방의 법정대리인이 의사표시가 도달한 사실을 안 후에는 그러하지 아니하다.",
+      "quote_sha256": "be8f6ee41495e486ae2b1ac32849a3973805a440d3105ea8af990674be022b2f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58431&efYd=19600101#J112:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제111조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J111:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 상대방이 있는 의사표시는 상대방에게 도달한 때에 그 효력이 생긴다.",
+      "quote_sha256": "9118040600386af15100153189cfd346f4d057a5d4371b49ecd12fad6fa2f48c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58431&efYd=19600101#J111:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제111조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J111:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 의사표시자가 그 통지를 발송한 후 사망하거나 제한능력자가 되어도 의사표시의 효력에 영향을 미치지 아니한다.",
+      "quote_sha256": "25ea0fd3e810e62281099879182281689c9b7b48e6fe75b1dc4447e165a455df",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58431&efYd=19600101#J111:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제112조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J112:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "의사표시의 상대방이 의사표시를 받은 때에 제한능력자인 경우에는 의사표시자는 그 의사표시로써 대항할 수 없다. 다만, 그 상대방의 법정대리인이 의사표시가 도달한 사실을 안 후에는 그러하지 아니하다.",
+      "quote_sha256": "be8f6ee41495e486ae2b1ac32849a3973805a440d3105ea8af990674be022b2f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58431&efYd=19600101#J112:0"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1960-12-15",
+      "case_number": "4293민상455",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=86572",
+      "retrieved_at": "2026-11-21",
+      "quote": "채권양도의 통지는 양도인(구채권자)이 채무자에 대하여 당해 채권을 양수인(신채권자)에게 양도하였다는 사실을 통지는 양도인(관념통지)하는 것으로서 이가 채무자에게 도달됨으로써 그 효력을 발생하는 것이고 위 소위 도달은 사회통념상 채무자가 요지할 수 있었다고 인정되는 상태를 지칭하는 것이라고 해석할 것이다",
+      "quote_sha256": "d47f55a7cf5484026fc5030dbf41888d3ab2060e549e11959a8d7a2376946af9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 3번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 OOXOO / 2026-11-21 OOXOO.",
+    "채권양도 통지에도 도달이 필요하다. 발송 후의 제한능력과 수령 당시 상대방의 제한능력은 효과가 다르다.",
+    "제정 제111조제1항은 도달 시 효력 발생을, 제2항은 발송 뒤 사망·행위능력 상실이 효력에 영향을 주지 않음을 정했다. 2013년 ‘행위능력을 상실’이 ‘제한능력자가 되어도’로 바뀌었지만 ②·③의 결론은 같다.",
+    "④: 제정 제112조도 수령 당시 상대방이 무능력자이면 그 의사표시로 대항하지 못하고, 법정대리인이 도달을 안 뒤에는 예외로 했다. 2013-07-01 시행 문언은 ‘제한능력자’로 표현하지만 ④의 대항 제한과 예외는 바뀌지 않았다."
+  ],
+  "content_sha256": "8e65e417cae894ec0e1e83d155d9460a48a496a434e0e2b425d520686f3ef141"
+}

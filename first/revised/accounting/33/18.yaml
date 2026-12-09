@@ -1,0 +1,463 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "b60f490886b79d6812025bbf47607e18d6fcfd1317d381c828a7d96924edc3bd",
+  "context_sha256": "0fabfd8d3dcd798c41c6cbe4301761ed9e0b39058db0af53c83def830992776c",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "50",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 대가로 받을 권리를 갖게 될 금\n액을 추정한다.",
+      "quote_sha256": "d0258e4fe815a3ff16e5be9c02acc353c63ad6a26d2071c86ca5505e1ff3c793",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "62⑴",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 재화나 용역의\n이전 시점은 고객의 재량에 따른다.",
+      "quote_sha256": "62316c9b02818b7cf781d182e1f2de7ca3e18162148591cefc532c538c941ab2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "62",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "유의적인 금융요소가 없을 것이다.",
+      "quote_sha256": "768268722a1583f7cb9a00a25abe4fbee06a3a4a138c53ad781e5b2d12960cbe",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "41",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "산출법과 투입법이 포함된다.",
+      "quote_sha256": "2748974600e70d54d9cd27ccc6281c1a3a21b45b315fd5421d06ce5cefdcedaf",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "42",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "고객에게 통제를 이전하지 않은 재\n화나 용역은 진행률 측정에서 제외한다.",
+      "quote_sha256": "9d852b22d868800b8a23a16a42218cd82a3b3f7e1721c91faa70855c30d30d1a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "91",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "고객과의 계약체결 증분원가가 회수될 것으로 예상된다면 이를\n자산으로 인식한다.",
+      "quote_sha256": "bf0f25da849f89ad88124dd445a192632f5efd77dc75a3a8a95722d2447105d6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "35⑴",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "동시에 얻고 소비한다",
+      "quote_sha256": "71d6b48fc36ebe02c57792fed4dc2a499ef6f6e3dd618d53e37fe336bfd8ad4d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "35",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "기간에 걸쳐 수행의무를 이행하\n는 것이고 기간에 걸쳐 수익을 인식한다.",
+      "quote_sha256": "af6a35af2c3482a76712c0e4f31253913be5fd9691f00d3d8b1bfe2504827c4e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "50",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 대가로 받을 권리를 갖게 될 금\n액을 추정한다.",
+      "quote_sha256": "d0258e4fe815a3ff16e5be9c02acc353c63ad6a26d2071c86ca5505e1ff3c793",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "62⑴",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 재화나 용역의\n이전 시점은 고객의 재량에 따른다.",
+      "quote_sha256": "62316c9b02818b7cf781d182e1f2de7ca3e18162148591cefc532c538c941ab2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "62",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "유의적인 금융요소가 없을 것이다.",
+      "quote_sha256": "768268722a1583f7cb9a00a25abe4fbee06a3a4a138c53ad781e5b2d12960cbe",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "41",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "산출법과 투입법이 포함된다.",
+      "quote_sha256": "2748974600e70d54d9cd27ccc6281c1a3a21b45b315fd5421d06ce5cefdcedaf",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "42",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "고객에게 통제를 이전하지 않은 재\n화나 용역은 진행률 측정에서 제외한다.",
+      "quote_sha256": "9d852b22d868800b8a23a16a42218cd82a3b3f7e1721c91faa70855c30d30d1a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "91",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "고객과의 계약체결 증분원가가 회수될 것으로 예상된다면 이를\n자산으로 인식한다.",
+      "quote_sha256": "bf0f25da849f89ad88124dd445a192632f5efd77dc75a3a8a95722d2447105d6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "35⑴",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "동시에 얻고 소비한다",
+      "quote_sha256": "71d6b48fc36ebe02c57792fed4dc2a499ef6f6e3dd618d53e37fe336bfd8ad4d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "35",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "기간에 걸쳐 수행의무를 이행하\n는 것이고 기간에 걸쳐 수익을 인식한다.",
+      "quote_sha256": "af6a35af2c3482a76712c0e4f31253913be5fd9691f00d3d8b1bfe2504827c4e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 적용시점: 2022-04-02 (시험일). 00.tex 대조: 역년, 상장기업 K-IFRS 계속 적용, 주어진 원가·수치 중요, 미제시 사항·법인세효과는 원칙적으로 배제.",
+    "양 시점 ①③④⑤ 참(④는 일반원칙), ② 거짓. 고객 재량으로 이전 시기를 결정하는 선급은 유의적 금융요소가 아니다. 산출/투입 및 이전 안 된 항목 제외, 회수 가능한 증분원가 자산, 동시 소비 수익 기간 인식.",
+    "당시부터 제1115호·제1109호·제1116호 시행(각각 C1, 한7.1.1, C1). 개정 개념체계 적용.",
+    "한국회계기준원 당시 시행중 통합본: https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1 (표준번호별 PDF).",
+    "판본 대조 — 제1115호 35·41·42·50·62·91 발췌를 시험 전 2022년 KASB 통합본과 현행에서 대조했다. C1(2018-01-01) 적용 문언이며 C1A~C1C의 개정 대상이 아니다."
+  ],
+  "content_sha256": "b27b1074ece4e116bb6b670364da8d1f3bd18877b984d8ffe44661f47687eac7"
+}

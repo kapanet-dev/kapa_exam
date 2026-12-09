@@ -1,0 +1,49 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "economics/21/22",
+      "decision": "proposed",
+      "primary": "economics-phillips",
+      "secondary_accepted": [],
+      "reason": "정답은 기대인플레이션 상승이 실제 인플레이션을 높인다는 명제이지 메뉴비용이나 재분배의 크기가 아니다."
+    },
+    {
+      "id": "economics/21/26",
+      "decision": "blind",
+      "primary": "economics-elasticity",
+      "secondary_accepted": [
+        "economics-tax-incidence"
+      ],
+      "reason": "고정 수량과 고정 지출의 탄력성을 구한 뒤 ㄷ은 과세 후 두 소비자의 부담을 별도로 비교한다."
+    },
+    {
+      "id": "economics/21/27",
+      "decision": "blind",
+      "primary": "economics-fx",
+      "secondary_accepted": [
+        "economics-fx-parity"
+      ],
+      "reason": "실질절하가 국내 상품을 싸게 한다는 판별점과 별개로 ④·⑤는 구매력평가가 요구하는 가격·환율 관계를 판단한다."
+    },
+    {
+      "id": "economics/21/28",
+      "decision": "blind",
+      "primary": "economics-game",
+      "secondary_accepted": [
+        "economics-pareto"
+      ],
+      "reason": "상대방 선택별 최적반응과 달리 ㄴ은 공동 자유무역의 보수쌍을 파레토 개선할 수 있는지 묻는다."
+    },
+    {
+      "id": "economics/21/31",
+      "decision": "proposed",
+      "primary": "economics-cost",
+      "secondary_accepted": [],
+      "reason": "정답은 AC=1+100/Y의 하락으로 보이는 규모의 경제이며 생산함수는 비용 도출의 입력이다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

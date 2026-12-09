@@ -1,0 +1,191 @@
+{
+  "status": "valid",
+  "answer": 5,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "25",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "청산 또는 경영활동의 중단\n외에 다른 현실적 대안이 없는 경우가 아니면 계속기업을 전제\n로 재무제표를 작성한다.",
+      "quote_sha256": "e7840dad02150063a9a8fa740b3cd0671b71f25b7db26edff6ff3695e9578350",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "29",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "상이한 성격이나 기능을 가진 항목은 구분하여 표시한다.\n다만 중요하지 않은 항목은 성격이나 기능이 유사한 항목과 통\n합하여 표시할 수 있다.",
+      "quote_sha256": "490e809a6a3ce695a2d6dd6551720b1a2c8e0780e8715e2a39d205c6d316d549",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "37",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "실무적인 이유로 어떤 기업은 예를 들어 52주의 보고기간을 선호\n한다.",
+      "quote_sha256": "8c0dffd21b957feaaf16b5de149b86d442f863f94b250b128df0ce1fe2680cb7",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "38",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "당기 재무제표에 보고되는 모든 금액에 대해 전기 비\n교정보를 표시한다.",
+      "quote_sha256": "f9b1da650c9db519ae6dc5d80eeed6cd2ec2f3a9ff177666e94dd2f186f6a78c",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "26",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "향후 12개월 기간에 대하여 이용가능한 모\n든 정보를 고려한다.",
+      "quote_sha256": "99541964a79fa4145e021835095d91c3fb0b8baa661f99c8b17569207f313646",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2011-04-29(공고일, 00.tex에서 K-IFRS 계속 적용), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1001 문단 25~26·29·37~38 — KASB 2010년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ①○ ②○ ③○ ④○ ⑤×. 평가기간 하한은 보고기간 말부터 12개월, 6개월이 아니다. 전기 비교정보는 기준이 달리 정하는 예외가 있다. 제1118호 시행 전이므로 현행 판단에 쓰지 않는다.",
+    "현행 판본 — 제1001호 139L의 2012년 연차개선으로 문단 38을 개정하여 2013-01-01 이후 개시연도부터 적용한다. 2010년 말 통합본 문단 38은 ‘비교정보를 공시한다’, 2012BV·현행은 ‘비교정보를 표시한다’. 나머지 문단 25·26·29·37의 발췌는 2010년 말 통합본과 같다.",
+    "판단 규범 시행일 대조 — 제1001호 38: 2009년 말 본문 38과 한139.1: 당기 재무제표의 모든 금액에 대해 전기 비교정보를 공시한다. 후속 비교정보 표시 개정 및 ‘공시/표시’ 문언은 이 판단과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "47f5cf750fc9cf45d428bc602f5d8677ab00ca4337827828dfc8ef5b4d43fc17",
+  "context_sha256": "2244d4af363c266bd84c416ff862bacd991152f61ce18ae2952ce7c0a24685b9",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 2,
+  "issue_history": [],
+  "pending_amendments": [
+    {
+      "type": "standard",
+      "standard_number": "1118",
+      "paragraph": "C1",
+      "amendment_year": 2025,
+      "effective_on": "2027-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49992586&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이 기준서는 2027년 1월 1일 이후 최초로 시작하는 회계연도부터\n적용하며 조기 적용을 허용한다.",
+      "quote_sha256": "5a50624f05c049ef609c1b945d5146fb200cfdec4ab96e8920f3791f8851d011",
+      "supports": [],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "promulgated_on": "2025-11-21"
+    }
+  ],
+  "content_sha256": "65a97f6d13646e50cb01902a64d872bbea0e805708f4c6ca16c5008a3ad6db89"
+}

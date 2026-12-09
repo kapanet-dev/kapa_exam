@@ -1,0 +1,351 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "cc36f1c41e6b629159710522e6dc3f03e1116f59b62f7a64b4bfa9f3eb385ded",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제364조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J364:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당부동산에 대하여 소유권, 지상권 또는 전세권을 취득한 제삼자는 저당권자에게 그 부동산으로 담보된 채권을 변제하고 저당권의 소멸을 청구할 수 있다.",
+      "quote_sha256": "4fd32816855c996d8642e41d83042636f461750153b7b37a34fb4cb777689738",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2002-05-24",
+      "case_number": "2002다7176",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81561",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 근저당권이라 함은 그 담보할 채권의 최고액만을 정하고 채무의 확정을 장래에 유보하여 설정하는 저당권을 말하고, 이 경우 그 피담보채무가 확정될 때까지의 채무의 소멸 또는 이전은 근저당권에 영향을 미치지 아니하므로, 근저당부동산에 대하여 소유권을 취득한 제3자는 피담보채무가 확정된 이후에 그 확정된 피담보채무를 채권최고액의 범위 내에서 변제하고 근저당권의 소멸을 청구할 수 있다고 할 것이며, 피담보채무는 근저당권설정계약에서 근저당권의 존속기간을 정하거나 근저당권으로 담보되는 기본적인 거래계약에서 결산기를 정한 경우에는 원칙적으로 존속기간이나 결산기가 도래한 때에 확정되지만, 이 경우에도 근저당권에 의하여 담보되는 채권이 전부 소멸하고 채무자가 채권자로부터 새로이 금원을 차용하는 등 거래를 계속할 의사가 없는 경우에는, 그 존속기간 또는 결산기가 경과하기 전이라 하더라도 근저당권설정자는 계약을 해지하고 근저당권설정등기의 말소를 구할 수 있고, 한편 존속기간이나 결산기의 정함이 없는 때에는 근저당권의 피담보채무의 확정방법에 관한 다른 약정이 있으면 그에 따르되 이러한 약정이 없는 경우라면 근저당권설정자가 근저당권자를 상대로 언제든지 해지의 의사표시를 함으로써 피담보채무를 확정시킬 수 있다.",
+      "quote_sha256": "67093a9a3f5d8ea864e72ed22cfe8691535cd2fc9ee71eb821c2d84be09debda",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2002-11-26",
+      "case_number": "2001다73022",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194729",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 근저당권자가 피담보채무의 불이행을 이유로 경매신청을 한 경우, 근저당권의 피담보채무액의 확정 시기(=경매신청시) 및 경매개시결정이 있은 후 경매신청이 취하되면 채무확정의 효과가 번복되는지 여부(소극)",
+      "quote_sha256": "41266ffb95a8a5c75a15dad86625e0b6969a9f8840c207ad983f297c27e49fe3",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제75조제2항",
+      "promulgation_number": "법률 제536호",
+      "promulgated_on": "1960-01-01",
+      "effective_on": "1960-01-01",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J75:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 등기관은 제1항의 저당권의 내용이 근저당권(根抵當權)인 경우에는 제48조에서 규정한 사항 외에 다음 각 호의 사항을 기록하여야 한다. 다만, 제3호 및 제4호는 등기원인에 그 약정이 있는 경우에만 기록한다.",
+      "quote_sha256": "46baa0b261672d0b5f31e585c7f4d660dfec5b9c114503fe0990703daec872a3",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=59914&efYd=19600101#J140:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제75조제2항제1호",
+      "promulgation_number": "법률 제536호",
+      "promulgated_on": "1960-01-01",
+      "effective_on": "1960-01-01",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J75:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 채권의 최고액",
+      "quote_sha256": "b193478a481530699f0e00abad9ffcb31eb79c47e3cd1bfe8740f48ebadfb936",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=59914&efYd=19600101#J140:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제75조제2항제4호",
+      "promulgation_number": "법률 제536호",
+      "promulgated_on": "1960-01-01",
+      "effective_on": "1960-01-01",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J75:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 존속기간",
+      "quote_sha256": "f484ccfe9b163bfae0fcfa005e3c7a7bd32599088ff7d8380677354c09634609",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=59914&efYd=19600101#J140:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제75조제2항",
+      "promulgation_number": "법률 제536호",
+      "promulgated_on": "1960-01-01",
+      "effective_on": "1960-01-01",
+      "mst": "197881",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=197881&efYd=20171013#J75:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 등기관은 제1항의 저당권의 내용이 근저당권(根抵當權)인 경우에는 제48조에서 규정한 사항 외에 다음 각 호의 사항을 기록하여야 한다. 다만, 제3호 및 제4호는 등기원인에 그 약정이 있는 경우에만 기록한다.",
+      "quote_sha256": "46baa0b261672d0b5f31e585c7f4d660dfec5b9c114503fe0990703daec872a3",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=59914&efYd=19600101#J140:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제75조제2항제1호",
+      "promulgation_number": "법률 제536호",
+      "promulgated_on": "1960-01-01",
+      "effective_on": "1960-01-01",
+      "mst": "197881",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=197881&efYd=20171013#J75:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 채권의 최고액",
+      "quote_sha256": "b193478a481530699f0e00abad9ffcb31eb79c47e3cd1bfe8740f48ebadfb936",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=59914&efYd=19600101#J140:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제75조제2항제4호",
+      "promulgation_number": "법률 제536호",
+      "promulgated_on": "1960-01-01",
+      "effective_on": "1960-01-01",
+      "mst": "197881",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=197881&efYd=20171013#J75:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 존속기간",
+      "quote_sha256": "f484ccfe9b163bfae0fcfa005e3c7a7bd32599088ff7d8380677354c09634609",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=59914&efYd=19600101#J140:0"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1996-10-25",
+      "case_number": "96도1531",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=114358",
+      "retrieved_at": "2026-11-21",
+      "quote": "피고인이 장래에 발생할 특정의 조건부채권을 담보하기 위한 방편으로 부동산에 대하여 근저당권을 설정한 것이라면, 특별한 사정이 없는 한 이는 장래 발생할 진실한 채무를 담보하기 위한 것으로서, 피고인의 위 행위를 가리켜 강제집행면탈죄 소정의 '허위의 채무를 부담'하는 경우에 해당한다고 할 수 없다.",
+      "quote_sha256": "aa032650a45d1cd8e4eea9f18df7985cc5dae1a559af16e1d82e84b77dbbc214",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2019-03-02 시험일 현재 시행 법령(공고 제2018-167호). 공식 정답 2.",
+    "보기 ①–⑤ 순서. O=참·해당, X=거짓·비해당, ?=직접 근거 미완. 시험일 OXOOO / 2026-11-21 OXOOO.",
+    "2026-11-21 국가법령정보센터 판본별 본문·사건별 상세 원문 중 basis 기재 범위를 대조했다. 후속 판례 전수조사 및 독립 검토 전이다.",
+    "장래 특정 조건부채권도 담보할 수 있다. 채권최고액과 존속기간은 등기 요건이 다르다.",
+    "제정 부동산등기법 제140조제2항은 근저당권설정등기 신청서에 채권최고액을 반드시 적도록 했고 존속기간은 필수사항으로 열거하지 않았다. ⑤에 기록한 시행일은 이 구별의 시행일이지 현행 제75조제2항제4호의 약정 기재 문구가 생긴 날이 아니다."
+  ],
+  "content_sha256": "c3c3ac3a081dbeabbdb4b3d2bf4d6d5e79375fe8644dfca671e023180e14b94c"
+}

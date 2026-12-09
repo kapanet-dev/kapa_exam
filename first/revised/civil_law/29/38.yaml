@@ -1,0 +1,246 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "e26e18350a3b0b756241799fef5e3712a58133d525fee600995413a1a4c016d7",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제282조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J282:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "지상권자는 타인에게 그 권리를 양도하거나 그 권리의 존속기간 내에서 그 토지를 임대할 수 있다.",
+      "quote_sha256": "d26b61aea2039fe564f5e89a0158f6d53a5db360cc6a9b493a85ed3f3a828dfc",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제282조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J282:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "지상권자는 타인에게 그 권리를 양도하거나 그 권리의 존속기간 내에서 그 토지를 임대할 수 있다.",
+      "quote_sha256": "d26b61aea2039fe564f5e89a0158f6d53a5db360cc6a9b493a85ed3f3a828dfc",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제285조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J285:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①지상권이 소멸한 때에는 지상권자는 건물 기타 공작물이나 수목을 수거하여 토지를 원상에 회복하여야 한다.",
+      "quote_sha256": "8c19294433e054deb53ddd899366d0d8e98aba0b4ad69435783fbd739cba99c1",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제285조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J285:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①지상권이 소멸한 때에는 지상권자는 건물 기타 공작물이나 수목을 수거하여 토지를 원상에 회복하여야 한다.",
+      "quote_sha256": "8c19294433e054deb53ddd899366d0d8e98aba0b4ad69435783fbd739cba99c1",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-03-13",
+      "case_number": "99다17142",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=191272",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 민법 제287조가 토지소유자에게 지상권소멸청구권을 부여하고 있는 이유는 지상권은 성질상 그 존속기간 동안은 당연히 존속하는 것을 원칙으로 하는 것이나, 지상권자가 2년 이상의 지료를 연체하는 때에는 토지소유자로 하여금 지상권의 소멸을 청구할 수 있도록 함으로써 토지소유자의 이익을 보호하려는 취지에서 나온 것이라고 할 것이므로, 지상권자가 그 권리의 목적이 된 토지의 특정한 소유자에 대하여 2년분 이상의 지료를 지불하지 아니한 경우에 그 특정의 소유자는 선택에 따라 지상권의 소멸을 청구할 수 있으나, 지상권자의 지료 지급 연체가 토지소유권의 양도 전후에 걸쳐 이루어진 경우 토지양수인에 대한 연체기간이 2년이 되지 않는다면 양수인은 지상권소멸청구를 할 수 없다.",
+      "quote_sha256": "6c8d3bb7ebd3bc9cc2d27153057fde04401ad24d8e9e82dc6366fd6cae1d0185",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2011-04-14",
+      "case_number": "2011다6342",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=149530",
+      "retrieved_at": "2026-11-21",
+      "quote": "근저당권 등 담보권 설정의 당사자들이 그 목적이 된 토지 위에 차후 용익권이 설정되거나 건물 또는 공작물이 축조·설치되는 등으로써 그 목적물의 담보가치가 저감하는 것을 막는 것을 주요한 목적으로 하여 채권자 앞으로 아울러 지상권을 설정하였다면, 그 피담보채권이 변제 등으로 만족을 얻어 소멸한 경우는 물론이고 시효소멸한 경우에도 그 지상권은 피담보채권에 부종하여 소멸한다.",
+      "quote_sha256": "28cfd78c9deddafd26ec8306f3a456c6afc92de906268c73f4ad3ff67740b991",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2014-12-24",
+      "case_number": "2012다73158",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=192581",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 동일인의 소유에 속하고 있던 토지와 지상 건물이 매매 등으로 인하여 소유자가 다르게 된 경우에 건물을 철거한다는 특약이 없는 한 건물소유자는 건물의 소유를 위한 관습상 법정지상권을 취득한다. 그런데 민법 제406조의 채권자취소권의 행사로 인한 사해행위의 취소와 일탈재산의 원상회복은 채권자와 수익자 또는 전득자에 대한 관계에 있어서만 효력이 발생할 뿐이고 채무자가 직접 권리를 취득하는 것이 아니므로, 토지와 지상 건물이 함께 양도되었다가 채권자취소권의 행사에 따라 그중 건물에 관하여만 양도가 취소되고 수익자와 전득자 명의의 소유권이전등기가 말소되었다고 하더라도, 이는 관습상 법정지상권의 성립요건인 ‘동일인의 소유에 속하고 있던 토지와 지상 건물이 매매 등으로 인하여 소유자가 다르게 된 경우’에 해당한다고 할 수 없다.",
+      "quote_sha256": "7cd7996dc468b90ed6a4ecacadd97bdb7adc58bfa41ff52a5d268ed785e5123e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "content_sha256": "56d7e720236f29cb26c6ab20073ac2f7d559ed8dfd59b53a2f12fa5d61e0333f",
+  "open_points": [
+    "제29회 시험일 2018-03-03, 적용 법령은 공고일 2017-11-29 현재 시행본. 공식 정답 3.",
+    "①–⑤ 순서(O=참·가능·해당, X=거짓·불가·비해당, ?=직접 판단 유보): 공고일 OOXOO / 2026-11-21 OOXOO.",
+    "양수인에게 연체한 기간이 2년에 달해야 한다. 담보가치 보전을 위한 지상권의 부종성과 사해행위취소의 상대적 효력도 따로 판단한다.",
+    "2026-11-21 국가법령정보센터 사건번호·쟁점어 목록 및 판결 상세 원문을 대조했다. 모든 후속 판결을 망라한 것은 아니다."
+  ]
+}

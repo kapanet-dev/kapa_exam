@@ -1,0 +1,584 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "2009940d37a9c01832ca8536eed04e6a861d19c21a20512e40c7a81892a759bc",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제263조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J263:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유자는 그 지분을 처분할 수 있고 공유물 전부를 지분의 비율로 사용, 수익할 수 있다.",
+      "quote_sha256": "62034f7740c9f0cdbc81b74eed5f96fc6f51be2c56caa1a93115447d902cc4f2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제263조",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J263:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유자는 그 지분을 처분할 수 있고 공유물 전부를 지분의 비율로 사용, 수익할 수 있다.",
+      "quote_sha256": "62034f7740c9f0cdbc81b74eed5f96fc6f51be2c56caa1a93115447d902cc4f2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제273조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J273:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①합유자는 전원의 동의없이 합유물에 대한 지분을 처분하지 못한다.",
+      "quote_sha256": "dc7d1c7e3b989a3891048f927da0c16cffe9d440fa036a82a302c68c97487781",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제273조 제1항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J273:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①합유자는 전원의 동의없이 합유물에 대한 지분을 처분하지 못한다.",
+      "quote_sha256": "dc7d1c7e3b989a3891048f927da0c16cffe9d440fa036a82a302c68c97487781",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제273조 제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J273:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②합유자는 합유물의 분할을 청구하지 못한다.",
+      "quote_sha256": "0079da74197f7a7d1910f999517888f06711cef57e4d58b2ccb79c7e81830e4d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제273조 제2항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J273:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②합유자는 합유물의 분할을 청구하지 못한다.",
+      "quote_sha256": "0079da74197f7a7d1910f999517888f06711cef57e4d58b2ccb79c7e81830e4d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제274조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J274:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①합유는 조합체의 해산 또는 합유물의 양도로 인하여 종료한다.",
+      "quote_sha256": "5f75e05d742ba54f803ebd1bad9596edec7b12ddb762a14cc8e972471875d431",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제274조 제1항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J274:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①합유는 조합체의 해산 또는 합유물의 양도로 인하여 종료한다.",
+      "quote_sha256": "5f75e05d742ba54f803ebd1bad9596edec7b12ddb762a14cc8e972471875d431",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제274조 제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J274:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 경우에 합유물의 분할에 관하여는 공유물의 분할에 관한 규정을 준용한다.",
+      "quote_sha256": "ce3bc701732694e17e78fba2a835d3982d06ba4809bd952c36e92cc342eb5782",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제274조 제2항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J274:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 경우에 합유물의 분할에 관하여는 공유물의 분할에 관한 규정을 준용한다.",
+      "quote_sha256": "ce3bc701732694e17e78fba2a835d3982d06ba4809bd952c36e92cc342eb5782",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제265조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J265:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유물의 관리에 관한 사항은 공유자의 지분의 과반수로써 결정한다. 그러나 보존행위는 각자가 할 수 있다.",
+      "quote_sha256": "a88868092a681bb4e8a117cdf6aaa4d7b3d8ba0f54c35d91cf284f7d917f8b71",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제265조",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J265:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유물의 관리에 관한 사항은 공유자의 지분의 과반수로써 결정한다. 그러나 보존행위는 각자가 할 수 있다.",
+      "quote_sha256": "a88868092a681bb4e8a117cdf6aaa4d7b3d8ba0f54c35d91cf284f7d917f8b71",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제275조 제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J275:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②총유에 관하여는 사단의 정관 기타 계약에 의하는 외에 다음 2조의 규정에 의한다.",
+      "quote_sha256": "7bc7f4e14a3025bc07dc3e2cd6418e49189bf6f11f55e6f7e1ff38df6ae111da",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제275조 제2항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J275:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②총유에 관하여는 사단의 정관 기타 계약에 의하는 외에 다음 2조의 규정에 의한다.",
+      "quote_sha256": "7bc7f4e14a3025bc07dc3e2cd6418e49189bf6f11f55e6f7e1ff38df6ae111da",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제277조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J277:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "총유물에 관한 사원의 권리의무는 사원의 지위를 취득상실함으로써 취득상실된다.",
+      "quote_sha256": "41373e82c48e081647c1b9fdc18a2e7bc3cb72d0c77dae8da3884d9056910627",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제277조",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J277:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "총유물에 관한 사원의 권리의무는 사원의 지위를 취득상실함으로써 취득상실된다.",
+      "quote_sha256": "41373e82c48e081647c1b9fdc18a2e7bc3cb72d0c77dae8da3884d9056910627",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제275조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J275:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①법인이 아닌 사단의 사원이 집합체로서 물건을 소유할 때에는 총유로 한다.",
+      "quote_sha256": "d5a19135f88c860e3737d9a98cbd3d8fe83a995543aa8245a172346d597d92c5",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제275조 제1항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J275:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①법인이 아닌 사단의 사원이 집합체로서 물건을 소유할 때에는 총유로 한다.",
+      "quote_sha256": "d5a19135f88c860e3737d9a98cbd3d8fe83a995543aa8245a172346d597d92c5",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2006-04-20",
+      "case_number": "2004다37775",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=126700",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] [다수의견] 우리 민법이 사단법인에 있어서 구성원의 탈퇴나 해산은 인정하지만 사단법인의 구성원들이 2개의 법인으로 나뉘어 각각 독립한 법인으로 존속하면서 종전 사단법인에게 귀속되었던 재산을 소유하는 방식의 사단법인의 분열은 인정하지 아니한다. 그 법리는 법인 아닌 사단에 대하여도 동일하게 적용되며, 법인 아닌 사단의 구성원들의 집단적 탈퇴로써 사단이 2개로 분열되고 분열되기 전 사단의 재산이 분열된 각 사단들의 구성원들에게 각각 총유적으로 귀속되는 결과를 초래하는 형태의 법인 아닌 사단의 분열은 허용되지 않는다. 교회가 법인 아닌 사단으로서 존재하는 이상, 그 법률관계를 둘러싼 분쟁을 소송적인 방법으로 해결함에 있어서는 법인 아닌 사단에 관한 민법의 일반 이론에 따라 교회의 실체를 파악하고 교회의 재산 귀속에 대하여 판단하여야 하고, 이에 따라 법인 아닌 사단의 재산관계와 그 재산에 대한 구성원의 권리 및 구성원 탈퇴, 특히 집단적인 탈퇴의 효과 등에 관한 법리는 교회에 대하여도 동일하게 적용되어야 한다. 따라서 교인들은 교회 재산을 총유의 형태로 소유하면서 사용·수익할 것인데, 일부 교인들이 교회를 탈퇴하여 그 교회 교인으로서의 지위를 상실하게 되면 탈퇴가 개별적인 것이든 집단적인 것이든 이와 더불어 종전 교회의 총유 재산의 관리처분에 관한 의결에 참가할 수 있는 지위나 그 재산에 대한 사용·수익권을 상실하고, 종전 교회는 잔존 교인들을 구성원으로 하여 실체의 동일성을 유지하면서 존속하며 종전 교회의 재산은 그 교회에 소속된 잔존 교인들의 총유로 귀속됨이 원칙이다. 그리고 교단에 소속되어 있던 지교회의 교인들의 일부가 소속 교단을 탈퇴하기로 결의한 다음 종전 교회를 나가 별도의 교회를 설립하여 별도의 대표자를 선정하고 나아가 다른 교단에 가입한 경우, 그 교회는 종전 교회에서 집단적으로 이탈한 교인들에 의하여 새로이 법인 아닌 사단의 요건을 갖추어 설립된 신설 교회라 할 것이어서, 그 교회 소속 교인들은 더 이상 종전 교회의 재산에 대한 권리를 보유할 수 없게 된다.",
+      "quote_sha256": "e18db61ae5fb375d5e756507ced9d4e392a8567dbed867bbb91e2105503a38bb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2014-03-28 공고일 현재 시행법. 시험일 2014-07-05. 공식 정답 5.",
+    "①–⑤(진술이 참 또는 문두의 분류에 해당=O, 거짓·비해당=X); ?=직접 근거 미확정. 공고일 OOOOX / 2026-11-21 OOOOX.",
+    "합유 중 분할금지와 해산 후 분할을 구별한다. 교회재산은 총유여서 개별 지분권이 없다. 2018다287522는 소수지분권자 사이 인도청구에 관한 변경이지 지분 과반수의 관리 원칙 변경이 아니다.",
+    "2026-11-21 국가법령정보센터 판례 한글주소·사건번호 상세와 쟁점별 사이트 내 목록을 대조했다. 발췌가 적용되는 범위만 판단했다."
+  ],
+  "content_sha256": "5bbac82739c075682b37628732ea234d574aa151f41773e4de0acafe05609f5d"
+}

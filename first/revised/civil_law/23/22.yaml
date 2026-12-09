@@ -1,0 +1,225 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "3556f3810da69db67e72148f9d2933317233bfcc5fc3b18cd648d2188143749f",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제107조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J107:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①의사표시는 표의자가 진의아님을 알고 한 것이라도 그 효력이 있다. 그러나 상대방이 표의자의 진의아님을 알았거나 이를 알 수 있었을 경우에는 무효로 한다.",
+      "quote_sha256": "6e24812c36df632ab1c9d572d6bd28ac72309e8c33ddc214aa2106224b57ce26",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제107조 제1항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J107:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①의사표시는 표의자가 진의아님을 알고한 것이라도 그 효력이 있다. 그러나 상대방이 표의자의 진의아님을 알았거나 이를 알 수 있었을 경우에는 무효로 한다.",
+      "quote_sha256": "2cf330809966522101add70d02499b6e6e9ddd33ea843d2198c00224acac7aa6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2002-12-27",
+      "case_number": "2000다47361",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=2000%EB%8B%A447361",
+      "retrieved_at": "2026-11-21",
+      "quote": "비진의의사표시에 있어서의 진의란 특정한 내용의 의사표시를 하고자 하는 표의자의 생각을 말하는 것이지 표의자가 진정으로 마음속에서 바라는 사항을 뜻하는 것은 아니라고 할 것이므로",
+      "quote_sha256": "eed541b1a80d61f276f03535abcd08cf1f65c05104300858bc4193b5bde79edc",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2000다40858",
+      "decision_on": "2001-03-23",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=2000%EB%8B%A440858",
+      "retrieved_at": "2026-11-21",
+      "quote": "법률행위의 해석은 당사자가 그 표시행위에 부여한 객관적인 의미를 명백하게 확정하는 것으로서, 사용된 문언에만 구애받는 것은 아니지만, 어디까지나 당사자의 내심의 의사가 어떤지에 관계없이 그 문언의 내용에 의하여 당사자가 그 표시행위에 부여한 객관적 의미를 합리적으로 해석하여야 하는 것이고",
+      "quote_sha256": "1a4bde47d4baf524e3523d005bd35c8d5ebb7b838be8f5f6e503714a3cbf66f2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "97다36989",
+      "decision_on": "1998-05-12",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=97%EB%8B%A436989",
+      "retrieved_at": "2026-11-21",
+      "quote": "계약을 체결하는 행위자가 타인의 이름으로 법률행위를 한 경우에 행위자 또는 명의인 가운데 누구를 계약의 당사자로 볼 것인가에 관하여는, 우선 행위자와 상대방의 의사가 일치하는 경우에는 그 일치한 의사대로 행위자 또는 명의인을 계약의 당사자로 확정하여야 하고, 행위자와 상대방의 의사가 일치하지 아니하는 경우에는 그 계약의 성질·내용·목적·체결 경위 등 그 계약 체결 전후의 구체적인 제반 사정을 토대로 상대방이 합리적인 사람이라면 행위자와 명의자 중 누구를 계약의 당사자로 이해할 것인가에 의하여 당사자를 결정하여야 한다.",
+      "quote_sha256": "42389daa2c569ca229e497263f91218515fc949817c28ec6d017fa393ea8d24c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2005다13288",
+      "decision_on": "2006-11-23",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=2005%EB%8B%A413288",
+      "retrieved_at": "2026-11-21",
+      "quote": "여기서 보충되는 당사자의 의사는 당사자의 실제 의사 또는 주관적 의사가 아니라 계약의 목적, 거래관행, 적용법규, 신의칙 등에 비추어 객관적으로 추인되는 정당한 이익조정 의사를 말한다.",
+      "quote_sha256": "8ce4031b71e01688e8619c289dac0f99eee49d47a525b51ab3278b8589089761",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "출제 적용일 2012-03-30(공고일), 시험일 2012-07-01. 공식 정답 3.",
+    "표시행위의 객관적 의미, 타인 명의 계약당사자의 확정, 보충적 해석과 진정으로 바라던 결과를 구별한다.",
+    "①∼⑤ 순서. 공고일 적용 판단 OOXOO / 현행 원문 OOXOO. O=해당·참, X=비해당·거짓, ?=직접 근거 미확정.",
+    "국가법령정보센터 민법 연혁: 공고일 시행본(법률 제9650호, 2009-08-09 시행)과 기준일 시행본(법률 제21454호, 2026-03-17 시행)의 해당 항을 대조. 판본 시행일과 각 규정의 신설일을 구분한다.",
+    "2026-11-21 국가법령정보센터 판례 상세에서 대장의 사건번호·관련 쟁점으로 원문과 후속 관계를 점검했다. 확인된 사건의 판시 범위만 반영하였다."
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "content_sha256": "077ff12bd0be7749efcc5c096e9f48ebbaa7f670a4e85bf12a010da4d1a413f9",
+  "issue_history": []
+}

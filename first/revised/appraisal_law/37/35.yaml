@@ -1,0 +1,173 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "f94a6e5dc1245f03556b3f92c4d934934531a71e8e0db427926b92d617af68f9",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제35조",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265377&efYd=20250131&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제35조(변경등기의 신청) 토지의 분할, 합병이 있는 경우와 제34조의 등기사항에 변경이 있는 경우에는 그 토지 소유권의 등기명의인은 그 사실이 있는 때부터 1개월 이내에 그 등기를 신청하여야 한다.",
+      "quote_sha256": "1449739b297614b5d78e9e8de2a7b02fcb00383bfb7fd8d8c1673e5f7587893a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제23조제7항",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265377&efYd=20250131&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑦ 신탁재산에 속하는 부동산의 신탁등기는 수탁자(受託者)가 단독으로 신청한다. <신설 2013.5.28>",
+      "quote_sha256": "551a7f5ba76df1990b15773dd10b1a3897a58945ec59ea3571625792951d5e76",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제32조제1항",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265377&efYd=20250131&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 등기관이 등기를 마친 후 그 등기에 착오(錯誤)나 빠진 부분이 있음을 발견하였을 때에는 지체 없이 그 사실을 등기권리자와 등기의무자에게 알려야 하고, 등기권리자와 등기의무자가 없는 경우에는 등기명의인에게 알려야 한다. 다만, 등기권리자, 등기의무자 또는 등기명의인이 각 2인 이상인 경우에는 그 중 1인에게 통지하면 된다.",
+      "quote_sha256": "4c7a7c9311203337f576b12a716c85abb85529dc33c840ff94d5be43bca8484f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제32조제2항",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265377&efYd=20250131&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 등기관이 등기의 착오나 빠진 부분이 등기관의 잘못으로 인한 것임을 발견한 경우에는 지체 없이 그 등기를 직권으로 경정하여야 한다. 다만, 등기상 이해관계 있는 제3자가 있는 경우에는 제3자의 승낙이 있어야 한다.",
+      "quote_sha256": "1930a7ef4a96908345858abe8f94f05e2b337d598dd99226f27227b09079dcd0",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제26조제1항",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265377&efYd=20250131&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 종중(宗中), 문중(門中), 그 밖에 대표자나 관리인이 있는 법인 아닌 사단(社團)이나 재단(財團)에 속하는 부동산의 등기에 관하여는 그 사단이나 재단을 등기권리자 또는 등기의무자로 한다.",
+      "quote_sha256": "a44f1db2ba55830d5d80c21a9ed840c4602a4c596d57d5944e8a630796faec8a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2026-04-04 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5 순서, O=참·해당·일치, X=거짓·비해당·불일치, ?=유보): OOXOO → OOXOO.",
+    "2026-11-03 부동산등기규칙 제32조의 공시제한 개정은 이 문제에서 묻는 부동산등기법 제32조의 경정 통지와 별개다."
+  ],
+  "content_sha256": "38a645ad40f86c448adfcd2ed0e2ed5660340c186b8b47298534937b84ff22aa"
+}

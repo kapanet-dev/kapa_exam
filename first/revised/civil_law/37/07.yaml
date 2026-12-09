@@ -1,0 +1,126 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "5047dfe8089bf8001888d23ce91df0b9f6f060346ae92b43e1edef0a3a58d0f0",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-11-26",
+      "case_number": "2009다64383",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=215833",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 매매계약에 의하여 부담하고 있는 채무의 존재를 인식하고 있다는 뜻을 표시하는 데 불과한 소멸시효 중단사유로서의 승인이 총유물의 관리·처분행위인지 여부(소극)",
+      "quote_sha256": "eb7e8db8ecd6537b29960deb8fc314f8c31fee669c2a40b3cee0d04a956408b5",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2003-07-22",
+      "case_number": "2002다64780",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194487",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 비법인사단의 경우에는 대표자의 대표권 제한에 관하여 등기할 방법이 없어 민법 제60조의 규정을 준용할 수 없고, 비법인사단의 대표자가 정관에서 사원총회의 결의를 거쳐야 하도록 규정한 대외적 거래행위에 관하여 이를 거치지 아니한 경우라도, 이와 같은 사원총회 결의사항은 비법인사단의 내부적 의사결정에 불과하다 할 것이므로, 그 거래 상대방이 그와 같은 대표권 제한 사실을 알았거나 알 수 있었을 경우가 아니라면 그 거래행위는 유효하다고 봄이 상당하고, 이 경우 거래의 상대방이 대표권 제한 사실을 알았거나 알 수 있었음은 이를 주장하는 비법인사단측이 주장·입증하여야 한다.",
+      "quote_sha256": "85b5121c7e5094c55c791cef9bcdfbdc1d716ef7c471ea0daf5d6ea60cd82584",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2011-04-28",
+      "case_number": "2008다15438",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=158891",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 비법인사단의 대표자가 사단의 제반 업무처리를 타인에게 포괄적으로 위임할 수 있는지 여부(소극) 및 위 대표자가 타인에게 한 포괄적 위임과 그에 따른 포괄적 수임인의 대행행위가 비법인사단에 효력이 미치는지 여부(소극)",
+      "quote_sha256": "4a60767d0196089c8c6acfab1599aeee83a3876d5d20191ec2b9005aa2d3bdf1",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제37회 공고에 따라 시험일 2026-04-04 시행법을 적용한다. 원정답 4.",
+    "ㄱㄴㄷ 순서(O 참·해당, X 거짓·비해당, ? 직접 근거 미완): 시험일 X O O / 2026-11-21 X O O.",
+    "ㄱ은 총유물 매매 자체가 아니라 매매 후 채무승인이다. ㄴ의 상대방 악의·과실과 ㄷ의 포괄위임은 별개이다.",
+    "민법 연혁·개정이유와 시행본 확인: 두 시점 모두 MST 284415(2026-03-17 시행). 후속 판례는 2026-11-21 국가법령정보센터 precSc.do에서 선고일 2026-04-05부터 기준일까지 “비법인사단”로 조회한 범위이며 전수조사는 아니다."
+  ],
+  "content_sha256": "b8284023eb57eb5d935e7cc128146f7af319e28ba393ca705499a852bb47bcb8"
+}

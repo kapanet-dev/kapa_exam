@@ -1,0 +1,65 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "28",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "compensation_law/28/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-acts",
+      "secondary": [
+        "compensation-law-taking",
+        "compensation-law-land"
+      ],
+      "confidence": "low",
+      "reason": "선행 승인 하자의 재결 승계(20점), 시행능력 상실(10점), 용도변경 미실현과 보상평가(10점)를 구별한다."
+    },
+    {
+      "id": "compensation_law/28/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-livelihood",
+      "secondary": [
+        "compensation-law-rulemaking",
+        "compensation-law-litigation"
+      ],
+      "confidence": "low",
+      "reason": "법정 이주대상 배제와 분양대상 구분이 공통이고 훈령으로 요건을 추가할 수 있는지와 쟁송형태도 묻는다."
+    },
+    {
+      "id": "compensation_law/28/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-renewal-sale-claim",
+      "secondary": [
+        "compensation-law-appeal",
+        "compensation-law-land"
+      ],
+      "confidence": "low",
+      "reason": "정비법상 매도청구와 수용보상을 절차와 사실상 도로 평가 양면에서 비교한다."
+    },
+    {
+      "id": "compensation_law/28/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-land",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "비축사업과 다른 도로공사에서 생긴 개발이익도 배제하는지 판단한다."
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

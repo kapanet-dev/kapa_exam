@@ -1,0 +1,205 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "6f3c6f5e7dfba32269380f60366490104a1b40f73c3ea2997e7e97163475e069",
+  "context_sha256": "0fabfd8d3dcd798c41c6cbe4301761ed9e0b39058db0af53c83def830992776c",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "당기손익으로 인식한다.",
+      "quote_sha256": "438bb990ce3cbaf5f22f117629a16f2ac2bd15d747afc47022ab38dd6f3dd86f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.1.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "최초\n인식시점에 금융자산이나 금융부채를 공정가치로 측정하며",
+      "quote_sha256": "738cff7648371f521f4d64fee678508cb22aaf37966b9d8a9231786c8cacb061",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "당기손익으로 인식한다.",
+      "quote_sha256": "438bb990ce3cbaf5f22f117629a16f2ac2bd15d747afc47022ab38dd6f3dd86f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.1.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "최초\n인식시점에 금융자산이나 금융부채를 공정가치로 측정하며",
+      "quote_sha256": "738cff7648371f521f4d64fee678508cb22aaf37966b9d8a9231786c8cacb061",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 적용시점: 2022-04-02 (시험일). 00.tex 대조: 역년, 상장기업 K-IFRS 계속 적용, 주어진 원가·수치 중요, 미제시 사항·법인세효과는 원칙적으로 배제.",
+    "양 시점 FVPL 당기손익=수취 이자 500,000×10%+기말 510,000−취득 475,982=84,018 증가(①); 내부 이자·평가손익 배분에 관계없이 총액 동일. 현행 분류 명칭과 원문 동일.",
+    "당시부터 제1115호·제1109호·제1116호 시행(각각 C1, 한7.1.1, C1). 개정 개념체계 적용.",
+    "한국회계기준원 당시 시행중 통합본: https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1 (표준번호별 PDF).",
+    "판본 대조 — 제1109호 5.1.1·5.7.1 발췌는 시험 전 2022년 KASB 통합본과 현행에 있다. 7.1.1(2018-01-01) 적용 기준이며 2026년 개정된 5.1.3과 구분한다.",
+    "판단 규범 시행일 대조 — 제1109호 5.1.1: 구 제1039호 43 및 한103C.1에 해당 판단 규칙이 이미 있다. 현행 발췌의 분류 명칭·문구와 제1109호 자체의 2018년 시행일은 선행 규칙의 시행일과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1109호 5.7.1: 구 제1039호 55⑴ 및 한103C.1에 해당 판단 규칙이 이미 있다. 현행 발췌의 분류 명칭·문구와 제1109호 자체의 2018년 시행일은 선행 규칙의 시행일과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "content_sha256": "bcc3c261a4f61e881e371763baa90be58a1ac04af10c49927e30ea497b038899"
+}

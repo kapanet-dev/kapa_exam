@@ -1,0 +1,724 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "855e74b9d463c3e11e369c6bcf45fce38e428732252f995e471a661a9b71791c",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제8조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수(광역시의 군수는 제외하며, 이하 \"정비구역의 지정권자\"라 한다)는 기본계획에 적합한 범위에서 노후ㆍ불량건축물이 밀집하는 등 대통령령으로 정하는 요건에 해당하는 구역에 대하여 제16조에 따라 정비계획을 결정하여 정비구역을 지정(변경지정을 포함한다)할 수 있다.",
+      "quote_sha256": "72e90a02cbdfc5a09d04523f93273186ece0a5f170c80eaf861b646873db17d9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제8조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수(광역시의 군수는 제외하며, 이하 \"정비구역의 지정권자\"라 한다)는 기본계획에 적합한 범위에서 노후ㆍ불량건축물이 밀집하는 등 대통령령으로 정하는 요건에 해당하는 구역에 대하여 제16조에 따라 정비계획을 결정하여 정비구역을 지정(변경지정을 포함한다)할 수 있다.",
+      "quote_sha256": "72e90a02cbdfc5a09d04523f93273186ece0a5f170c80eaf861b646873db17d9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제8조제5항",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤ 자치구의 구청장 또는 광역시의 군수(이하 제9조, 제11조 및 제20조에서 \"구청장등\"이라 한다)는 제9조에 따른 정비계획을 입안하여 특별시장ㆍ광역시장에게 정비구역 지정을 신청하여야 한다. 이 경우 제15조제2항에 따른 지방의회의 의견을 첨부하여야 한다.",
+      "quote_sha256": "ece4f97b5e88cfec34122ad7796fcc1b0e250f9c65c8eb721ae5d09b0529d417",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제8조제5항",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤ 자치구의 구청장 또는 광역시의 군수(이하 제9조, 제11조 및 제20조에서 \"구청장등\"이라 한다)는 제9조에 따른 정비계획을 입안하여 특별시장ㆍ광역시장에게 정비구역 지정을 신청하여야 한다. 이 경우 제15조제2항에 따른 지방의회의 의견을 첨부하여야 한다.",
+      "quote_sha256": "ece4f97b5e88cfec34122ad7796fcc1b0e250f9c65c8eb721ae5d09b0529d417",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제19조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 정비구역에서 다음 각 호의 어느 하나에 해당하는 행위를 하려는 자는 시장ㆍ군수등의 허가를 받아야 한다. 허가받은 사항을 변경하려는 때에도 또한 같다.",
+      "quote_sha256": "8919db28b57c5a58d7bcccd87259eed51d2ed5b93bf2a423660786fdd8593cbf",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제19조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 정비구역에서 다음 각 호의 어느 하나에 해당하는 행위를 하려는 자는 시장ㆍ군수등의 허가를 받아야 한다. 허가받은 사항을 변경하려는 때에도 또한 같다.",
+      "quote_sha256": "8919db28b57c5a58d7bcccd87259eed51d2ed5b93bf2a423660786fdd8593cbf",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제19조제1항제7호",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. 그 밖에 대통령령으로 정하는 행위",
+      "quote_sha256": "025e1fde086838c06cfe17c743ae4f7bd115e8c5291208b23d3d7c7c60be381e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제19조제1항제7호",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. 그 밖에 대통령령으로 정하는 행위",
+      "quote_sha256": "025e1fde086838c06cfe17c743ae4f7bd115e8c5291208b23d3d7c7c60be381e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "promulgation_number": "대통령령 제34321호",
+      "promulgated_on": "2024-03-19",
+      "effective_on": "2024-03-19",
+      "mst": "261123",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=261123&efYd=20240319&target=law&type=XML&OC=law",
+      "article": "제15조제1항제1호",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 건축물의 건축 등: 「건축법」 제2조제1항제2호에 따른 건축물(가설건축물을 포함한다)의 건축, 용도변경",
+      "quote_sha256": "e5c3c2a5ce7dffd5300acb9a981c0a0fbce163fc3147b73e2f869ed4a0953711",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287285",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287285&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제15조제1항제1호",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 건축물의 건축 등: 「건축법」 제2조제1항제2호에 따른 건축물(가설건축물을 포함한다)의 건축, 용도변경",
+      "quote_sha256": "e5c3c2a5ce7dffd5300acb9a981c0a0fbce163fc3147b73e2f869ed4a0953711",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제20조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 정비구역의 지정권자는 다음 각 호의 어느 하나에 해당하는 경우에는 정비구역등을 해제하여야 한다. <개정 2018.6.12>",
+      "quote_sha256": "7a50346d1f214e0f837c827a14598245b37a5e80c2e78833da2ab2c4048aa75b",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제20조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 정비구역의 지정권자는 다음 각 호의 어느 하나에 해당하는 경우에는 정비구역등을 해제하여야 한다. <개정 2018.6.12, 2024.12.3>",
+      "quote_sha256": "9bc90b7a145fdb7a87eae2a4e8b87124188334a29178636868a8fa8d6ee2fb0f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제20조제1항제2호",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 재개발사업ㆍ재건축사업[제35조에 따른 조합(이하 \"조합\"이라 한다)이 시행하는 경우로 한정한다]이 다음 각 목의 어느 하나에 해당하는 경우",
+      "quote_sha256": "c2fe4453493551f5d3b4aff6ed2d927ab492864784bcbb4da82275bfa4d8d0e6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제20조제1항제2호",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 재개발사업ㆍ재건축사업[제35조에 따른 조합(이하 \"조합\"이라 한다)이 시행하는 경우로 한정한다]이 다음 각 목의 어느 하나에 해당하는 경우",
+      "quote_sha256": "c2fe4453493551f5d3b4aff6ed2d927ab492864784bcbb4da82275bfa4d8d0e6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제20조제1항제2호라목",
+      "retrieved_at": "2026-11-21",
+      "quote": "라. 조합이 조합설립인가를 받은 날부터 3년이 되는 날까지 제50조에 따른 사업시행계획인가(이하 \"사업시행계획인가\"라 한다)를 신청하지 아니하는 경우",
+      "quote_sha256": "37cb5e6edec9898a45c1394e83d3c580acf94ee207683cd9c2dbbb11dec19a2b",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제20조제1항제2호라목",
+      "retrieved_at": "2026-11-21",
+      "quote": "라. 조합이 조합설립인가를 받은 날부터 3년이 되는 날까지 사업시행계획인가를 신청하지 아니하는 경우",
+      "quote_sha256": "13e678d9dc6d674a9053d0de18a829d9d00a937b7581ff9070dc4f56a53b9129",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제20조제1항제3호",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 토지등소유자가 시행하는 재개발사업으로서 토지등소유자가 정비구역으로 지정ㆍ고시된 날부터 5년이 되는 날까지 사업시행계획인가를 신청하지 아니하는 경우",
+      "quote_sha256": "4c81aa75c39ea3d3357b30b06bdcd8214656a3d57148ca7818f22dae167cd731",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제20조제1항제3호",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 토지등소유자가 시행하는 재개발사업으로서 토지등소유자가 정비구역으로 지정ㆍ고시된 날부터 5년이 되는 날까지 사업시행계획인가를 신청하지 아니하는 경우",
+      "quote_sha256": "4c81aa75c39ea3d3357b30b06bdcd8214656a3d57148ca7818f22dae167cd731",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제14조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 토지등소유자(제5호의 경우에는 제26조제1항제1호 및 제27조제1항제1호에 따라 사업시행자가 되려는 자를 말한다)는 다음 각 호의 어느 하나에 해당하는 경우에는 정비계획의 입안권자에게 정비계획의 입안을 제안할 수 있다. <개정 2018.1.16, 2021.4.13>",
+      "quote_sha256": "6baccf5537e43f5455bac88b043e919fe5485310377b825df40b866ebdd44a85",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제14조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 토지등소유자(제5호의 경우에는 제26조제1항제1호 및 제27조제1항제1호에 따라 사업시행자가 되려는 자를 말한다) 또는 추진위원회는 다음 각 호의 어느 하나에 해당하는 경우에는 정비계획의 입안권자에게 정비계획의 입안을 제안할 수 있다. <개정 2018.1.16, 2021.4.13, 2024.12.3>",
+      "quote_sha256": "973ed4c91a2e51f1d90597caed0213e8725110d6a3892ff4287d4be4852861c0",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제14조제1항제7호",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. 토지등소유자가 공공재개발사업 또는 공공재건축사업을 추진하려는 경우",
+      "quote_sha256": "54059c2d71c83281fa81b83964c98deaad6698e1d69757de2b52a4b450c3df23",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제14조제1항제7호",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. 토지등소유자가 공공재개발사업 또는 공공재건축사업을 추진하려는 경우",
+      "quote_sha256": "54059c2d71c83281fa81b83964c98deaad6698e1d69757de2b52a4b450c3df23",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제22조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 제20조 및 제21조에 따라 정비구역등이 해제된 경우에는 정비계획으로 변경된 용도지역, 정비기반시설 등은 정비구역 지정 이전의 상태로 환원된 것으로 본다. 다만, 제21조제1항제4호의 경우 정비구역의 지정권자는 정비기반시설의 설치 등 해당 정비사업의 추진 상황에 따라 환원되는 범위를 제한할 수 있다.",
+      "quote_sha256": "853675e3cf72ce885e00245a71c425021b060429c97d8d250bdafc171905927b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제22조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 제20조 및 제21조에 따라 정비구역등이 해제된 경우에는 정비계획으로 변경된 용도지역, 정비기반시설 등은 정비구역 지정 이전의 상태로 환원된 것으로 본다. 다만, 제21조제1항제4호의 경우 정비구역의 지정권자는 정비기반시설의 설치 등 해당 정비사업의 추진 상황에 따라 환원되는 범위를 제한할 수 있다.",
+      "quote_sha256": "853675e3cf72ce885e00245a71c425021b060429c97d8d250bdafc171905927b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2024-04-06 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5; O=참ㆍ해당, X=거짓ㆍ비해당, ?=미확정, -=현행 일반 근거 폐지): XXXOX → XXXOX.",
+    "제14조제1항에 추진위원회가 추가됐으나 ④의 공공재개발사업 추진 토지등소유자의 입안 제안은 유지된다."
+  ],
+  "content_sha256": "c9404cb15ed513907cb95fdcc7a4136ff1acfbe68242bf09bc39f97a3a500861"
+}

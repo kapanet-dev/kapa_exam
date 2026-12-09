@@ -1,0 +1,1 @@
+- 이행 2단계 그림자 구축: kapa_edu_1·kapa_edu_2 자료를 `first/`·`second/`·`shared/`로 바이트 그대로 옮기고, `shared/manifest.json`(구 `tools/shared_tools.json` 대체), 배정표·구 경로 대응(`shared/provenance/`), 관문 1 검증기(`shared/tools/verify_legacy_map.py`)와 CI 오프라인 검사를 추가했습니다.

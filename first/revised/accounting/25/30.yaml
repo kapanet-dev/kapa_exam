@@ -1,0 +1,202 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "4f0867538dfad4537259229ce6726e2410c3c29062cbcfc10f015b20107cea25",
+  "context_sha256": "7ab15dd7bbb7e7f73a9dabd6cda2a192accea1ccdfeb4b653cfa0eea5397b99a",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1012",
+      "paragraph": "24",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993095&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "발생 가능성이 높\n은 경우에, 모든 차감할 일시적차이에 대하여 이연법인세자산을 인\n식한다. 다만, 다음에 모두 해당하는 거래에서",
+      "quote_sha256": "6ac746f52b2a00c61a6e3db35738566476650237ca76c9d45aaccfa8174014fd",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1012",
+      "paragraph": "24",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=628&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "모든 차감할 일시적차이에 대하여 이연법인세자산을 인식한다",
+      "quote_sha256": "925b5d830579582b496832c907c9ca7b996ed9ad55f2ffd8835c294bfceff9b2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1012",
+      "paragraph": "47",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993095&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "당해 자산이 실현되거나 부채\n가 결제될 회계기간에 적용될 것으로 기대되는 세율을 사용하여 측\n정한다",
+      "quote_sha256": "0d8218e10ac23320f09f7866beaccb5cf398aff59ac98a4f61fe8d997f60525b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1012",
+      "paragraph": "47",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=628&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "당해 자산이 실현되거나 부채가 결제될 회계기간에 적용될 것으로 기대되는 세율을 사용하여 측정한다",
+      "quote_sha256": "67df3a46d6126e3c38c159aeb0816dd80f48fe37401838e7b636193ba21049b5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "당시·현행: 과세소득이 현재 400,000 더 크고 향후 공제되므로 차감할 일시적차이. 20×2년 200,000×40%=80,000, 20×3년 200,000×35%=70,000. 이연법인세자산 150,000(③). 거래 최초 인식 예외의 개정과 무관.",
+    "비교일: 시행공고일 2014-03-28 / 현행 2026-11-21. KASB 연혁의 연말 통합본은 해당 문단의 시행시점·경과규정과 구분하였다.",
+    "판본 대조 — 당시 제1012호 24·47은 공고일 전 2012BV 해당 본문에 있다. 현행 24의 변경된 최초인식 예외 문언은 98J~98L(2021년 공표, 2023-01-01 이후 개시연도 및 거래 경과규정)을 적용한다. 98A의 공동약정 후속 개정 및 98J의 최초인식 예외 개정과 문단 47의 세율 측정 문구는 구분한다.",
+    "판단 규범 시행일 대조 — 제1012호 24: 2009년 말 본문 24 및 한92.1. 과세소득 발생가능성을 전제로 한 이연법인세자산 인식이 판단 근거다. 발췌 끝부분의 최초인식 예외 문언은 98J의 2023년 개정에 속하나 이 문항의 계산에 적용하지 않는다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "content_sha256": "9676c6c57b745be2b22c3b8a6bc285fe651afaec2bc1cf07d204d27fd92382b2"
+}

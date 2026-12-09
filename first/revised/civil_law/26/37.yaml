@@ -1,0 +1,509 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "ce1fbd5b395880df5dfdc6e6a81aecd401ca57b728145f63441af78142c8bf62",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제280조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J280:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①계약으로 지상권의 존속기간을 정하는 경우에는 그 기간은 다음 연한보다 단축하지 못한다.",
+      "quote_sha256": "1ba90cedcc7e5ab9484b1e7b7acec92f69e9202e17f90ee9f8590f1586591227",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제280조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J280:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①계약으로 지상권의 존속기간을 정하는 경우에는 그 기간은 다음 연한보다 단축하지 못한다.",
+      "quote_sha256": "1ba90cedcc7e5ab9484b1e7b7acec92f69e9202e17f90ee9f8590f1586591227",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제280조제1항제1호",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J280:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 석조, 석회조, 연와조 또는 이와 유사한 견고한 건물이나 수목의 소유를 목적으로 하는 때에는 30년",
+      "quote_sha256": "d83a10b993d238c501f2d597173fefb2a6c41b357490ff360ce9a66ae5f4ea18",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제280조제1항제1호",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J280:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 석조, 석회조, 연와조 또는 이와 유사한 견고한 건물이나 수목의 소유를 목적으로 하는 때에는 30년",
+      "quote_sha256": "d83a10b993d238c501f2d597173fefb2a6c41b357490ff360ce9a66ae5f4ea18",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제282조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J282:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "지상권자는 타인에게 그 권리를 양도하거나 그 권리의 존속기간 내에서 그 토지를 임대할 수 있다.",
+      "quote_sha256": "d26b61aea2039fe564f5e89a0158f6d53a5db360cc6a9b493a85ed3f3a828dfc",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제282조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J282:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "지상권자는 타인에게 그 권리를 양도하거나 그 권리의 존속기간 내에서 그 토지를 임대할 수 있다.",
+      "quote_sha256": "d26b61aea2039fe564f5e89a0158f6d53a5db360cc6a9b493a85ed3f3a828dfc",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제285조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J285:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 경우에 지상권설정자가 상당한 가액을 제공하여 그 공작물이나 수목의 매수를 청구한 때에는 지상권자는 정당한 이유없이 이를 거절하지 못한다.",
+      "quote_sha256": "f365709a552db2990b3d05e4102d2d9bf448c5bf87084548bbecc339fc6dfa75",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제285조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J285:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 경우에 지상권설정자가 상당한 가액을 제공하여 그 공작물이나 수목의 매수를 청구한 때에는 지상권자는 정당한 이유없이 이를 거절하지 못한다.",
+      "quote_sha256": "f365709a552db2990b3d05e4102d2d9bf448c5bf87084548bbecc339fc6dfa75",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제289조의2제1항",
+      "promulgation_number": "법률 제3723호",
+      "promulgated_on": "1984-04-10",
+      "effective_on": "1984-09-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J289:2",
+      "retrieved_at": "2026-11-21",
+      "quote": "①지하 또는 지상의 공간은 상하의 범위를 정하여 건물 기타 공작물을 소유하기 위한 지상권의 목적으로 할 수 있다. 이 경우 설정행위로써 지상권의 행사를 위하여 토지의 사용을 제한할 수 있다.",
+      "quote_sha256": "3281deba24cb7409207b87ba9cf2939bfb15ac866d02d8947516a6c0d8e3b1f1",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제289조의2제1항",
+      "promulgation_number": "법률 제3723호",
+      "promulgated_on": "1984-04-10",
+      "effective_on": "1984-09-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J289:2",
+      "retrieved_at": "2026-11-21",
+      "quote": "①지하 또는 지상의 공간은 상하의 범위를 정하여 건물 기타 공작물을 소유하기 위한 지상권의 목적으로 할 수 있다. 이 경우 설정행위로써 지상권의 행사를 위하여 토지의 사용을 제한할 수 있다.",
+      "quote_sha256": "3281deba24cb7409207b87ba9cf2939bfb15ac866d02d8947516a6c0d8e3b1f1",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제287조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J287:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "지상권자가 2년 이상의 지료를 지급하지 아니한 때에는 지상권설정자는 지상권의 소멸을 청구할 수 있다.",
+      "quote_sha256": "421831e52b286f503bc00771f6948a2f9b583a96070a11558ecefecc9e9be04d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제287조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J287:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "지상권자가 2년 이상의 지료를 지급하지 아니한 때에는 지상권설정자는 지상권의 소멸을 청구할 수 있다.",
+      "quote_sha256": "421831e52b286f503bc00771f6948a2f9b583a96070a11558ecefecc9e9be04d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제289조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J289:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제280조 내지 제287조의 규정에 위반되는 계약으로 지상권자에게 불리한 것은 그 효력이 없다.",
+      "quote_sha256": "213499f6e286fa69643d61da2fdd2912c466fba0d1a3a271ed33502954e0fd3e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제289조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J289:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제280조 내지 제287조의 규정에 위반되는 계약으로 지상권자에게 불리한 것은 그 효력이 없다.",
+      "quote_sha256": "213499f6e286fa69643d61da2fdd2912c466fba0d1a3a271ed33502954e0fd3e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제285조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J285:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①지상권이 소멸한 때에는 지상권자는 건물 기타 공작물이나 수목을 수거하여 토지를 원상에 회복하여야 한다.",
+      "quote_sha256": "8c19294433e054deb53ddd899366d0d8e98aba0b4ad69435783fbd739cba99c1",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제285조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J285:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①지상권이 소멸한 때에는 지상권자는 건물 기타 공작물이나 수목을 수거하여 토지를 원상에 회복하여야 한다.",
+      "quote_sha256": "8c19294433e054deb53ddd899366d0d8e98aba0b4ad69435783fbd739cba99c1",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고일 2015-03-27 현재 시행법. 시험일 2015-06-27. 공식 정답 5.",
+    "①–⑤ 순 (O=참·해당, X=거짓·비해당, ?=직접 판단 유보). 공고일 원문 OOOOX / 기준일 원문 OOOOX.",
+    "수목 소유 최단기간, 양도·임대, 소멸 후 매수, 구분지상권, 지료 연체기간 단축의 효력."
+  ],
+  "content_sha256": "6da15e9076d37e9c2a3094ac7e9cfcd6698a4dc4a1863ec58bc35c7b0ff8eda8"
+}

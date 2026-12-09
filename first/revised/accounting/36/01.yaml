@@ -1,0 +1,164 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "6455066a5fd28cefc054f44bd0c6c11d852d47ccdb4ddc99c1e7fa16cd91bbb1",
+  "context_sha256": "a5964916aa84751322a5db7e83b2b53c56df94dc5cd4f0e6b988d6f23567ef1a",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "2.13",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "서술은 완전하고, 중립적이며, 오류가 없어야 할 것이\n다.",
+      "quote_sha256": "a643e31f2752f972a688c2463e45bab66dafe2042b91b753395d8217e27546f2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "2.8",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "재무정보가 예측가치를 갖기 위해서 그 자체가 예측치 또는\n예상치일 필요는 없다.",
+      "quote_sha256": "a8825e475bbe81124232bf677152249d22dd8560e6703cd5d86ae4bb4afba3ef",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "2.17",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "나타내고자 하는 바를 충실하게 표현하는 가장\n목적적합한 정보를 선택하려는 결정의 결과가 비대칭성이라면, 특\n정 회계기준에서 비대칭적인 요구사항을 포함할 수도 있다.",
+      "quote_sha256": "76e0baace00fb5f5eb6f817a97ef6e088615e4c767c10769d1cde3942fb0f673",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "2.18",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이 맥락에서 오류가 없다는 것은 모든 면에서 완\n벽하게 정확하다는 것을 의미하지는 않는다.",
+      "quote_sha256": "b8982572632595355be0c61110aa9064bcf34c884b8e5c8993fd096cea0f3302",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "2.19",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "합\n리적인 추정치의 사용은 재무정보의 작성에 필수적인 부분이며,\n추정치가 명확하고 정확하게 기술되고 설명되는 한 정보의 유용\n성을 저해하지 않는다.",
+      "quote_sha256": "2650b13e4631bcbf065ff4b7cbc62838e91b3ee0afc05e7c3df68518487fb3fd",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "출제 기준 2025-04-05(시험일): 2024-07-05 게시 수정목록 24-1 반영본으로 현행과 동일. 현행 기준 2026-11-21: 2018년 개정 개념체계(2020-01-01 적용; 제1008호 54F 대조).",
+    "두 시점 ①× ②× ③× ④× ⑤○. 비대칭 요구는 2.17이 허용하는 경우가 있으며, 무오류는 추정값의 완벽한 정확성을 뜻하지 않는다.",
+    "판본 대조 — 시험 전 KASB 수정목록 23-1 반영본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9839&fileSeq=2) 및 현행 개념체계 2.8·2.13·2.17~2.19를 확인했다. 2020-01-01은 제1008호 54F에 따른 작성자 적용일이다."
+  ],
+  "content_sha256": "d790e16cb7aedfcc3273ebd96f0208a9cf7f95dda3a60e8129696bcfd6bc4f27"
+}

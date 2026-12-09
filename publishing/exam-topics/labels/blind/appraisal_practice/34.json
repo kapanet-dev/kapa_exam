@@ -1,0 +1,49 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "34",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "appraisal_practice/34/01",
+      "printed": 1,
+      "primary": "appraisal-practice-income",
+      "secondary": [
+        "appraisal-practice-land-standard",
+        "appraisal-practice-cost",
+        "appraisal-practice-comparison",
+        "appraisal-practice-reconcile",
+        "appraisal-practice-feasibility"
+      ],
+      "confidence": "high",
+      "reason": "현황 직접환원 5점과 최유효이용 상정안 DCF 15점을 합산하며 공시지가·원가의 혼합 5점은 배분하지 않는다."
+    },
+    {
+      "id": "appraisal_practice/34/02",
+      "printed": 2,
+      "primary": "appraisal-practice-renewal",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "가로주택정비의 종전자산 기준시점을 판단하고 종후자산·비례율을 이용해 조합원 분담금을 산정한다."
+    },
+    {
+      "id": "appraisal_practice/34/03",
+      "printed": 3,
+      "primary": "appraisal-practice-feasibility",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "개발가능 임대료와 시장임대료를 비교해 현재 타당성과 조건을 충족하는 착수 시점을 판단한다."
+    },
+    {
+      "id": "appraisal_practice/34/04",
+      "printed": 4,
+      "primary": "appraisal-practice-comp-land",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "도로 사업으로 남은 토지의 접근성 등 하락과 필요한 통로 설치비를 잔여지 보상 기준으로 검토한다."
+    }
+  ],
+  "gaps": []
+}

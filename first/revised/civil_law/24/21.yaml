@@ -1,0 +1,321 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "c0f65f161a1f8b9bd4bf7cc19e643ec3d841f2b0d4761dd2a31b6f5e84b68831",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "69c6be267b6206f42d64139eb0337fa85af87968f4d2df03234265bd8213f928",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 2,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J219:0",
+      "article": "제219조제1항",
+      "quote": "①어느 토지와 공로사이에 그 토지의 용도에 필요한 통로가 없는 경우에 그 토지소유자는 주위의 토지를 통행 또는 통로로 하지 아니하면 공로에 출입할 수 없거나 과다한 비용을 요하는 때에는 그 주위의 토지를 통행할 수 있고 필요한 경우에는 통로를 개설할 수 있다. 그러나 이로 인한 손해가 가장 적은 장소와 방법을 선택하여야 한다.",
+      "quote_sha256": "952d28b10bbf5d95cbcbd55a7c8572442bde8a62f3af214cae345abeb2daf504",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J219:0",
+      "article": "제219조제1항",
+      "quote": "①어느 토지와 공로사이에 그 토지의 용도에 필요한 통로가 없는경우에 그 토지소유자는 주위의 토지를 통행 또는 통로로 하지 아니하면 공로에 출입할 수 없거나 과다한 비용을 요하는 때에는 그 주위의 토지를 통행할 수 있고 필요한 경우에는 통로를 개설할 수 있다. 그러나 이로 인한 손해가 가장 적은 장소와 방법을 선택하여야 한다.",
+      "quote_sha256": "d168018f6dc95a4e475c496add8ab7fccf104bbe0298f77b47e8abcf0c74379a",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J220:0",
+      "article": "제220조제1항",
+      "quote": "①분할로 인하여 공로에 통하지 못하는 토지가 있는 때에는 그 토지소유자는 공로에 출입하기 위하여 다른 분할자의 토지를 통행할 수 있다. 이 경우에는 보상의 의무가 없다.",
+      "quote_sha256": "928c5bdaed0247921efe69ca6e29e7bde8821517268dd825edd9b30eb9444b72",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J220:0",
+      "article": "제220조제1항",
+      "quote": "①분할로 인하여 공로에 통하지 못하는 토지가 있는 때에는 그 토지소유자는 공로에 출입하기 위하여 다른 분할자의 토지를 통행할 수 있다. 이 경우에는 보상의 의무가 없다.",
+      "quote_sha256": "928c5bdaed0247921efe69ca6e29e7bde8821517268dd825edd9b30eb9444b72",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2006-06-02",
+      "case_number": "2005다70144",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=215905",
+      "quote": "［1］ 민법 제219조에 규정된 주위토지통행권은 공로와의 사이에 그 용도에 필요한 통로가 없는 토지의 이용이라는 공익목적을 위하여 피통행지 소유자의 손해를 무릅쓰고 특별히 인정되는 것이므로, 그 통행로의 폭이나 위치 등을 정함에 있어서는 피통행지의 소유자에게 가장 손해가 적게 되는 방법이 고려되어야 할 것이고, 어느 정도를 필요한 범위로 볼 것인가는 구체적인 사안에서 사회통념에 따라 쌍방 토지의 지형적·위치적 형상 및 이용관계, 부근의 지리상황, 상린지 이용자의 이해득실 기타 제반 사정을 기초로 판단하여야 하며, 토지의 이용방법에 따라서는 자동차 등이 통과할 수 있는 통로의 개설도 허용되지만 단지 토지이용의 편의를 위해 다소 필요한 상태라고 여겨지는 정도에 그치는 경우까지 자동차의 통행을 허용할 것은 아니다.",
+      "quote_sha256": "b71083dc7aac882c1d2ae392f49204b645bcb27818ea6200ea2e7e79e15dbba4",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-06-13",
+      "case_number": "95다1088, 95다1095",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199255",
+      "quote": "주위토지통행권은 그 소유 토지와 공로 사이에 그 토지의 용도에 필요한 통로가 없는 경우에 한하여 인정되는 것이므로, 이미 그 소유 토지의 용도에 필요한 통로가 있는 경우에는 그 통로를 사용하는 것보다 더 편리하다는 이유만으로 다른 장소로 통행할 권리를 인정할 수 없다.",
+      "quote_sha256": "2dc52ac9eab10b4169113d9919ac457845402dc4f5afa449f993d1301d734f0d",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1990-11-13",
+      "case_number": "90다5238, 90다카27761(병합)",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=107598",
+      "quote": "주위토지통행권의 본래적 기능발휘를 위하여는 그 통행에 방해가 되는 담장과 같은 축조물도 위 통행권의 행사에 의하여 철거되어야 하는 것이고, 그 담장이 비록 당초에는 적법하게 설치되었던 것이라 하더라도 그 철거의 의무에는 영향이 없다.",
+      "quote_sha256": "57b32041fb043eed1fe7de77316b8a91d723a5c1c0fe38dfa26f132dc356b9d0",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1972-01-31",
+      "case_number": "71다2113",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=154501",
+      "quote": "토지소유자 자신이 그 토지와 공로사이의 통로를 막는 건물을 축조한 경우에는 타인소유의 주위토지를 통행할 권리가 생긴다고 할 수 없다.",
+      "quote_sha256": "db53be16dd2cc2a05df3a88e30f93b4a1adcb1d5adf6e4851598670e4f8173f1",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1991-09-10",
+      "case_number": "91다19623",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=205084",
+      "quote": "민법 제219조는 어느 토지와 공로 사이에 그 토지의 용도에 필요한 통로가 없는 경우에 그 토지소유자에게 그 주위의 토지통행권을 인정하면서 그 통행권자로 하여금 통행지 소유자의 손해를 보상하도록 규정하고 있는 것이므로 통행권자의 허락을 얻어 사실상 통행하고 있는 자에게는 그 손해의 보상을 청구할 수 없다.",
+      "quote_sha256": "19a96840b52ab9f0ac32e5200b0eb4af3cade2b767aaed13d9749fb7408914c5",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-08-20",
+      "case_number": "2009다38247,38254",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=142297",
+      "quote": "무상주위통행권에 관한 민법 제220조의 규정은 토지의 직접 분할자 또는 일부 양도의 당사자 사이에만 적용되고 포위된 토지 또는 피통행지의 특정승계인에게는 적용되지 않는다",
+      "quote_sha256": "76db3b3416002fd8365799f4fda49b75afc85c04917f1439087d42eaae7b793c",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "보기 ①–⑤ | 2013-06-29 원문: ○ × ○ ○ ○ | 2026-11-21 원문: ○ × ○ ○ ○",
+    "① 필요한 기존 통로와 단순한 편의, ② 당초 적법한 담장의 철거, ③ 특정승계인에 대한 무상통행, ④ 스스로 막은 통로, ⑤ 허락받은 통행자의 보상책임을 각각 대조했다. 철거의무와 철거비 최종 부담은 별개이다.",
+    "2026-11-21 국가법령정보센터의 사건번호·쟁점어 판례 검색 및 수록 판본 대조. 후속 판례 전수조사는 아니며, 초안으로 독립 검토 전이다."
+  ]
+}

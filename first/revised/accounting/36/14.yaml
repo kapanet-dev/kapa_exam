@@ -1,0 +1,158 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "0929d5e3ab282d5af0345e124948a2d789d99fa4562e131b8efa53945a8fcfb2",
+  "context_sha256": "a5964916aa84751322a5db7e83b2b53c56df94dc5cd4f0e6b988d6f23567ef1a",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.4.1",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "이자수익은 금융자산의 총 장부금액에 유효이자율을 적용하는 유\n        효이자율법으로",
+      "quote_sha256": "714f2f89e1ebb5e315ce0f371190faf33aa7bab6d7aa0976dfca37469e147836",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.10",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "금융자산을 제거할 때에는 인식\n한 기타포괄손익누계액을 재분류조정으로 자본에서 당기손익으로\n재분류한다",
+      "quote_sha256": "19512e3803885411d72df697b2ff1cec3bf75533e0591d506438b289d030738c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.10",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "유효이자율법을 사용하여 계산한 이자\n         는 당기손익으로 인식한다.",
+      "quote_sha256": "5783d5fcbc23fc6e78bfafaffe1d356be5f38b2a6cab8a90432aae6adf6d14b4",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2025-04-05 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점: 1년 말 상각후원가 105,151×1.08−10,000=103,563.08; 2년 말 101,848.13. 처분가가 기초 공정가치 95,000과 같아 새 평가손익은 없고, 누적 OCI 95,000−101,848.13=−6,848.13 전액 당기 재분류(④). 1109 7.1.12 등의 2026 개정은 이 채무상품 재분류손익을 바꾸지 않음.",
+    "판본 대조 — 제1109호 5.4.1·5.7.10의 이자수익과 처분 시 재분류 발췌는 시험 전 KASB 2023년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9570&fileSeq=1) 및 현행에 있다. 7.1.1(2018-01-01) 적용 문언이다."
+  ],
+  "content_sha256": "18bb995fba924990bdf97a1bc6901c56fea75b970a0b0e7f08fdc908f3e1a0a8"
+}

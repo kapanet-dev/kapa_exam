@@ -1,0 +1,282 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "19f7aed37cc5977fc804dcf394c16707389782de24e9e856e768e393d70b4c16",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제220조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J220:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①분할로 인하여 공로에 통하지 못하는 토지가 있는 때에는 그 토지소유자는 공로에 출입하기 위하여 다른 분할자의 토지를 통행할 수 있다. 이 경우에는 보상의 의무가 없다.",
+      "quote_sha256": "928c5bdaed0247921efe69ca6e29e7bde8821517268dd825edd9b30eb9444b72",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제220조제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J220:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 규정은 토지소유자가 그 토지의 일부를 양도한 경우에 준용한다.",
+      "quote_sha256": "c14a7a8793539e0de4e28bfb090ac0ece110cba3f1286267cd7c2e9991482205",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제220조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J220:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①분할로 인하여 공로에 통하지 못하는 토지가 있는 때에는 그 토지소유자는 공로에 출입하기 위하여 다른 분할자의 토지를 통행할 수 있다. 이 경우에는 보상의 의무가 없다.",
+      "quote_sha256": "928c5bdaed0247921efe69ca6e29e7bde8821517268dd825edd9b30eb9444b72",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제220조제2항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J220:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 규정은 토지소유자가 그 토지의 일부를 양도한 경우에 준용한다.",
+      "quote_sha256": "c14a7a8793539e0de4e28bfb090ac0ece110cba3f1286267cd7c2e9991482205",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-08-20",
+      "case_number": "2009다38247,38254",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=142297",
+      "retrieved_at": "2026-11-21",
+      "quote": "무상주위통행권에 관한 민법 제220조의 규정은 토지의 직접 분할자 또는 일부 양도의 당사자 사이에만 적용되고 포위된 토지 또는 피통행지의 특정승계인에게는 적용되지 않는다 ( 대법원 2002. 5. 31. 선고 2002다9202 판결 등 참조).",
+      "quote_sha256": "310e2d7c159df670ed28b45670c28b9e27fd026143097cc98c0f5e623dbde27b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1998-03-10",
+      "case_number": "97다47118",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196450",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 주위토지통행권은 어느 토지와 공로 사이에 그 토지의 용도에 필요한 통로가 없어서 주위의 토지를 통행하거나 통로를 개설하지 않고서는 공로에 출입할 수 없는 경우 또는 통로가 있더라도 당해 토지의 이용에 부적합하여 실제로 통로로서의 충분한 기능을 하지 못하는 경우에 인정되는 것이므로, 일단 주위토지통행권이 발생하였다고 하더라도 나중에 그 토지에 접하는 공로가 개설됨으로써 주위토지통행권을 인정할 필요성이 없어진 때에는 그 통행권은 소멸한다.",
+      "quote_sha256": "eb1c3ad01ba124eaedc8344691eb596bc06e13fe7e87742af5a1e48da8507054",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1991-09-10",
+      "case_number": "91다19623",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=205084",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 민법 제219조는 어느 토지와 공로 사이에 그 토지의 용도에 필요한 통로가 없는 경우에 그 토지소유자에게 그 주위의 토지통행권을 인정하면서 그 통행권자로 하여금 통행지 소유자의 손해를 보상하도록 규정하고 있는 것이므로 통행권자의 허락을 얻어 사실상 통행하고 있는 자에게는 그 손해의 보상을 청구할 수 없다.",
+      "quote_sha256": "5bd3ea57c8ff401ba253a4ccd0e4d2754084d38023675d4323b660c20a1ff353",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1994-02-25",
+      "case_number": "93누20498",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200389",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 건축법에 건축과 관련하여 도로에 관한 폭 등의 제한규정이 있다 하더라도 이는 건물 신축이나 증 개축 허가시 그와 같은 범위의 도로가 필요하다는 행정법규에 불과할 뿐 위 규정만으로 당연히 포위된 토지 소유자에게 그 반사적 이익으로서 건축법에서 정하는 도로의 폭이나 면적 등과 일치하는 주위토지통행권이 바로 생긴다고 할 수 없다.",
+      "quote_sha256": "48505e888ddd7158a2bbebc03112b9601666a99fed037c0fb05d422648375775",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 당시: 2015-12-11 공고일 현재 시행법. 현행 판단: 2026-11-21.",
+    "제220조의 무상통행 특례와 일반 주위토지통행권의 범위를 구별한다. 건축허가에 필요한 도로 폭은 그대로 민법상의 통행 범위가 되지 않는다.",
+    "보기별 대조 (1·2·3·4·5 순, O 참 / X 거짓 / ? 직접 근거 미완): 공고일 O O O O X; 현행 O O O O X.",
+    "후속 확인(2026-11-21): 국가법령정보센터 precSc.do의 인용 사건번호별 목록을 확인했다. 목록 조회는 후속 판결 전체의 부존재를 증명하지 않는다."
+  ],
+  "content_sha256": "97bb7e80cf7900be813b5b8051aca5908e000dbb02ce30299cc8a2a1d907afd5"
+}

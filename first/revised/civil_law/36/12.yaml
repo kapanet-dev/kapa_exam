@@ -1,0 +1,124 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "a7552b477fe3b95b54e0c4670551982d49ce56ae82032bf64fa5dc3789cbb911",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "87다카2372",
+      "decision_on": "1989-03-28",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=105002",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 양도인이 부동산 양도가 이중양도로서 배임행위이고 양수인이 이에 적극 가담한 것에 해당되어 그 이행으로 이루어진 소유권이전등기가 무효라고 본 사례",
+      "quote_sha256": "f7879ca29f00662acbef379cc7b6d0c7533c9aba9109dfe69e94e5bc9aeb09c8",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "96다29151",
+      "decision_on": "1996-10-25",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=114324",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산의 이중매매가 반사회적 법률행위에 해당하여 무효인 경우, 그에 터잡은 선의의 전득자 명의의 소유권이전등기의 효력(무효)",
+      "quote_sha256": "6ba33d65b2cd58b1053563898575a77befb95eb8a81c333b2babb9ffb09d0267",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2015다11281",
+      "decision_on": "2016-03-24",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=181696",
+      "retrieved_at": "2026-11-21",
+      "quote": "따라서 반사회질서 법률행위를 원인으로 하여 부동산에 관한 소유권이전등기를 마쳤더라도 그 등기는 원인무효로서 말소될 운명에 있으므로 등기명의자가 소유권에 기한 물권적 청구권을 행사하는 경우에, 권리 행사의 상대방은 법률행위의 무효를 항변으로서 주장할 수 있다.",
+      "quote_sha256": "bdbcd87088c96cd37c12d75615a4f49d546435986fad7b678f0d33c3fb277d79",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제36회 공식 정답 3. 시행계획에 따라 2025-04-05 현재 시행 법령을 적용했다. ㄱㄴㄷ 순서(O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 시험일 O X O / 2026-11-21 O X O.",
+    "2026-11-21 국가법령정보센터에서 사건번호·쟁점별로 판례 원문을 대조했다. 후속 판결 전수 확인을 뜻하지 않는다."
+  ],
+  "content_sha256": "fe6c4651747fa54ca2ff8059bcb5cf1cac6c18448c122009cc426091a3b7627b"
+}

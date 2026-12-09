@@ -1,0 +1,388 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "4a4eecd8309ea0ba5c83b3cce749eef47bf56d3eff7e54e0433bf70a70e6842d",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제4조제1항",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2026-11-12",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J4:0",
+      "quote": "① 국토교통부장관, 시ㆍ도지사 및 시장ㆍ군수ㆍ구청장은 다음 각 호의 사항을 조사ㆍ심의ㆍ조정 또는 재정(이하 이 조에서 “심의등”이라 한다)하기 위하여 각각 건축위원회를 두어야 한다.",
+      "quote_sha256": "d292a9ee31196b8b49e9a0d3333eb3ea33636399415ca3f5354b0f142e0ed9a1",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제4조제1항",
+      "promulgation_number": "법률 제11763호",
+      "promulgated_on": "2013-05-10",
+      "effective_on": "2013-05-10",
+      "mst": "140073",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140073&efYd=20130510#J4:0",
+      "quote": "① 국토교통부장관, 시ㆍ도지사 및 시장ㆍ군수ㆍ구청장은 다음 각 호의 사항을 조사ㆍ심의ㆍ조정 또는 재정(이하 이 조에서 “심의등”이라 한다)하기 위하여 각각 건축위원회를 두어야 한다.",
+      "quote_sha256": "d292a9ee31196b8b49e9a0d3333eb3ea33636399415ca3f5354b0f142e0ed9a1",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제4조제2항",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2026-11-12",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J4:0",
+      "quote": "② 국토교통부장관, 시ㆍ도지사 및 시장ㆍ군수ㆍ구청장은 건축위원회의 심의등을 효율적으로 수행하기 위하여 필요하면 자신이 설치하는 건축위원회에 다음 각 호의 전문위원회를 두어 운영할 수 있다.",
+      "quote_sha256": "492f4797f7a8ef01558b6eb174258013dab87aeff8c2fbe2888554adae63adf2",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제4조제2항제1호",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2026-11-12",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J4:0",
+      "quote": "1. 건축분쟁전문위원회(국토교통부에 설치하는 건축위원회에 한정한다)",
+      "quote_sha256": "5719fa529cb3b4483226ddf05213fc50bf3bcc487d6374616958745e37150a36",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제4조제5항",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2026-11-12",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J4:0",
+      "quote": "⑤ 제1항에 따른 각 건축위원회의 조직ㆍ운영, 그 밖에 필요한 사항은 대통령령으로 정하는 바에 따라 국토교통부령이나 해당 지방자치단체의 조례(자치구의 경우에는 특별시나 광역시의 조례를 말한다. 이하 같다)로 정한다.",
+      "quote_sha256": "7cb0f81d5e7832d1e8c2cbda96ced063767131a9d13b3f18e8740d3f12beeaef",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제4조제2항제3호",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2026-11-12",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J4:0",
+      "quote": "3. 건축계획ㆍ건축구조ㆍ건축설비 등 분야별 전문위원회",
+      "quote_sha256": "b9985c85714629c78d9565e2b7889a45657539c84cc11ff3c1dcdbfdd5cd09b1",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제4조제4항",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2026-11-12",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J4:0",
+      "quote": "④ 제3항에 따라 전문위원회의 심의등을 거친 사항은 건축위원회의 심의등을 거친 것으로 본다.",
+      "quote_sha256": "58bbac9d756a76284c43bddee9cbe0b2e2edc07186f7861f84befe23a2172817",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제4조제3항",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2026-11-12",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J4:0",
+      "quote": "③ 제2항에 따른 전문위원회는 건축위원회가 정하는 사항에 대하여 심의등을 한다.",
+      "quote_sha256": "e4fd15c5f994fcc92c841d9a3dff87204b273ac160691ffa0ccff298f1e5b3e9",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제4조제2항",
+      "promulgation_number": "법률 제11763호",
+      "promulgated_on": "2013-05-10",
+      "effective_on": "2013-05-10",
+      "mst": "140073",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140073&efYd=20130510#J4:0",
+      "quote": "② 국토교통부장관, 시ㆍ도지사 및 시장ㆍ군수ㆍ구청장은 건축위원회의 심의등을 효율적으로 수행하기 위하여 필요하면 자신이 설치하는 건축위원회에 건축분쟁전문위원회(국토교통부장관 및 시ㆍ도지사가 설치하는 건축위원회에 한한다)와 분야별 전문위원회를 두어 운영할 수 있다.",
+      "quote_sha256": "03c6feace3e130c58a0391fdba7c390410eca91391d7deb380e525f1eb6b6932",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제4조제5항",
+      "promulgation_number": "법률 제11763호",
+      "promulgated_on": "2013-05-10",
+      "effective_on": "2013-05-10",
+      "mst": "140073",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140073&efYd=20130510#J4:0",
+      "quote": "⑤ 제1항에 따른 각 건축위원회의 조직ㆍ운영, 그 밖에 필요한 사항은 대통령령으로 정하는 바에 따라 국토교통부령이나 해당 지방자치단체의 조례(자치구의 경우에는 특별시나 광역시의 조례를 말한다. 이하 같다)로 정한다.",
+      "quote_sha256": "7cb0f81d5e7832d1e8c2cbda96ced063767131a9d13b3f18e8740d3f12beeaef",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제4조제4항",
+      "promulgation_number": "법률 제11763호",
+      "promulgated_on": "2013-05-10",
+      "effective_on": "2013-05-10",
+      "mst": "140073",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140073&efYd=20130510#J4:0",
+      "quote": "④ 제3항에 따라 건축분쟁전문위원회와 분야별 전문위원회의 심의등을 거친 사항은 건축위원회의 심의등을 거친 것으로 본다.",
+      "quote_sha256": "5e5475ad7e852a07ea8c9a5e8055602ae2f4a3aea8244d34f4ab7d74802d168c",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제4조제3항",
+      "promulgation_number": "법률 제11763호",
+      "promulgated_on": "2013-05-10",
+      "effective_on": "2013-05-10",
+      "mst": "140073",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140073&efYd=20130510#J4:0",
+      "quote": "③ 제2항에 따른 건축분쟁전문위원회와 분야별 전문위원회는 건축위원회가 정하는 사항에 대하여 심의등을 한다.",
+      "quote_sha256": "fe6854e261ffd2c25e6e4d43c4bd23ce34b0381a7357891a7c486a70b6d42cbf",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "보기별 진위(①–⑤ 또는 상자 명제 순서): 2013-06-29 원문 OOXOO / 2026-11-21 원문 OOXOO (O 참, X 거짓). 시ㆍ도 설치 분쟁전문위가 제외되었어도 ②는 여전히 참이다. 자치구는 특별시ㆍ광역시 조례를 따른다.",
+    "건축법 제12701호 부칙 제1조 단서의 제4조ㆍ제88조 관련 개정은 공포일이 아니라 공포 후 6개월 경과일부터 시행한다."
+  ],
+  "content_sha256": "f2e130646ed811a43b40830a8ac76e6be90fb4a594de8ca02dd70892f1d60c9b"
+}

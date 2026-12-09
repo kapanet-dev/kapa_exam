@@ -1,0 +1,158 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "49761c86608d27dfaeda38cb2808fb882f8e9e1f0f667b14857bc5b8a288ed6b",
+  "context_sha256": "9d8e516d6e203bebd54548bc766b166c60302e5663ae2d2ae202669222afbc9b",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "14",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "과거사건의 결과로 현재의무(법적의무나 의제의무)가 존재한\n다",
+      "quote_sha256": "ae68b3fb95cbd08a9581ef59adf8bd465ee2f030c8ce846a7024dff57b3e5f46",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "19",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "기업의 미래 행위(미래 사업행위)와 관계없이 존재하는 과거사건\n에서 생긴 의무만을 충당부채로 인식한다",
+      "quote_sha256": "2856967fec2d04e6c017879a83338584e11d7f29db87b9f3a1c4c899a0350a6d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "18",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "미래 영업에서 생길 원가는 충당\n부채로 인식하지 아니한다",
+      "quote_sha256": "273d5b4226abdcfd43ca7795b453dd1b1c5a701cd803870814a327c6544395d3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "당시·현행: 복구 의무는 계약에 따라 이미 존재하므로 500,000, 교육훈련과 수리는 향후 영업 선택에 의존하여 현재의무 없음(각 0). 합계 500,000(②); 할인 미고려는 문두에 명시되어 있다.",
+    "비교일: 시행공고일 2016-12-02 / 현행 2026-11-21. KASB 연혁의 연말 통합본은 해당 문단의 시행시점·경과규정과 구분하였다.",
+    "현행 판본 계보 미확정 — basis[1–3](제1037호 14⑴·19·18): 2014BV의 ‘또는 의제의무’, ‘미래행위와 독립적’, ‘미래영업을 위하여 발생하게 될 원가’와 현행의 표현이 다르다. 동일한 현재의무·미래영업원가 규범을 유지하며, 경과규정에서 현행 한글 문언의 전환일은 확인하지 못했다."
+  ],
+  "content_sha256": "41ec37e641e5aee66ad9a4255fae0196706b6b977c6f6a0f54c0297be22dc866"
+}

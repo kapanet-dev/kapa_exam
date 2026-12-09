@@ -1,0 +1,317 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "445db39aa7c717c0a6ba6583c56a558bbcc2d9f352f1099d0de36e0348f0342a",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행규칙",
+      "article": "제5조제3항",
+      "promulgation_number": "국토교통부령 제1569호",
+      "promulgated_on": "2026-03-12",
+      "effective_on": "2026-03-12",
+      "mst": "284523",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284523&efYd=20260312&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 법 제9조제2항에 따라 감정평가법인등은 감정평가서 발급일부터 40일 이내에 감정평가 결과를 감정평가 정보체계에 등록해야 한다. <개정 2022.1.21>",
+      "quote_sha256": "9e42fd3272a8950a0a67acdff6c0bc2f06f7c9dd2fc7b71f41f747ef2dbc451f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행령",
+      "article": "제6조제1항",
+      "promulgation_number": "대통령령 제34921호",
+      "promulgated_on": "2024-09-26",
+      "effective_on": "2024-09-26",
+      "mst": "265547",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265547&efYd=20240926&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 감정평가법인등은 해산하거나 폐업하는 경우 법 제6조제3항에 따른 보존을 위하여 감정평가서의 원본과 그 관련 서류를 국토교통부장관에게 제출해야 한다. 이 경우 법 제6조제3항 후단에 따라 감정평가서의 원본과 관련 서류를 전자적 기록매체에 수록하여 보존하고 있으면 감정평가서의 원본과 관련 서류의 제출을 갈음하여 그 전자적 기록매체를 제출할 수 있다. <개정 2022.1.21>",
+      "quote_sha256": "9b3de0380fbacc1da03985b46cf42fdacad095f15c7b0e3d0bdbe663aaf1d30b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행령",
+      "article": "제6조제2항",
+      "promulgation_number": "대통령령 제34921호",
+      "promulgated_on": "2024-09-26",
+      "effective_on": "2024-09-26",
+      "mst": "265547",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265547&efYd=20240926&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 감정평가법인등은 제1항 전단에 따른 감정평가서의 원본과 관련 서류(같은 항 후단에 따라 전자적 기록매체를 제출하는 경우에는 전자적 기록매체로 한다. 이하 이 조에서 같다)를 해산하거나 폐업한 날부터 30일 이내에 제출해야 한다. <신설 2022.1.21>",
+      "quote_sha256": "1988f5c7392e3d6c110f452e06ecbac9d67a731665b2f292d40229034e3af6a1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행령",
+      "article": "제7조의3제3항",
+      "promulgation_number": "대통령령 제34921호",
+      "promulgated_on": "2024-09-26",
+      "effective_on": "2024-09-26",
+      "mst": "265547",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265547&efYd=20240926&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 제2항에 따라 검토업무를 수행할 감정평가사는 5년 이상 감정평가 업무를 수행한 사람으로서 감정평가실적이 100건 이상인 사람이어야 한다.",
+      "quote_sha256": "e4e97b618fa8f00691b6df9806c435e92ede97c2ed7c65f45637cef71892b232",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률",
+      "article": "제5조제1항",
+      "promulgation_number": "법률 제19403호",
+      "promulgated_on": "2023-05-09",
+      "effective_on": "2023-08-10",
+      "mst": "250715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=250715&efYd=20230810&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 국가, 지방자치단체, 「공공기관의 운영에 관한 법률」에 따른 공공기관 또는 그 밖에 대통령령으로 정하는 공공단체(이하 \"국가등\"이라 한다)가 토지등의 관리ㆍ매입ㆍ매각ㆍ경매ㆍ재평가 등을 위하여 토지등을 감정평가하려는 경우에는 감정평가법인등에 의뢰하여야 한다. <개정 2020.4.7>",
+      "quote_sha256": "a05a00ee56a3894f1ced56c6b4932249184a0dec4d4a60cc44e94b981f1e2b3a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률",
+      "article": "제9조제2항",
+      "promulgation_number": "법률 제19403호",
+      "promulgated_on": "2023-05-09",
+      "effective_on": "2023-08-10",
+      "mst": "250715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=250715&efYd=20230810&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」에 따른 감정평가 등 국토교통부령으로 정하는 감정평가를 의뢰받은 감정평가법인등은 감정평가 결과를 감정평가 정보체계에 등록하여야 한다. 다만, 개인정보 보호 등 국토교통부장관이 정하는 정당한 사유가 있는 경우에는 그러하지 아니하다. <개정 2020.4.7>",
+      "quote_sha256": "81765aae03b5622c6280d646177f140f3bdc85c9253b8649ee286b76ab6ebf96",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행규칙",
+      "article": "제5조제3항",
+      "promulgation_number": "국토교통부령 제1621호",
+      "promulgated_on": "2026-09-15",
+      "effective_on": "2026-09-15",
+      "mst": "289841",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=289841&efYd=20260915&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 법 제9조제2항에 따라 감정평가법인등은 감정평가서 발급일부터 40일 이내에 감정평가 결과를 감정평가 정보체계에 등록해야 한다. <개정 2022.1.21>",
+      "quote_sha256": "9e42fd3272a8950a0a67acdff6c0bc2f06f7c9dd2fc7b71f41f747ef2dbc451f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행령",
+      "article": "제8조의2제1항",
+      "promulgation_number": "대통령령 제34921호",
+      "promulgated_on": "2024-09-26",
+      "effective_on": "2024-09-26",
+      "mst": "265547",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265547&efYd=20240926&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 국토교통부장관은 법 제8조제4항에 따라 다음 각 호의 표본조사를 할 수 있다.",
+      "quote_sha256": "d2f689a3da2de2ecaecdd8f7313af320f654aed0a8d2448048c8819359428863",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행령",
+      "article": "제8조의2제1항제2호",
+      "promulgation_number": "대통령령 제34921호",
+      "promulgated_on": "2024-09-26",
+      "effective_on": "2024-09-26",
+      "mst": "265547",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265547&efYd=20240926&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 우선추출방식의 표본조사",
+      "quote_sha256": "d44c13992468eace802ca03d4f04b31e4622ba4852fe98f10140e9122f79ed52",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행령",
+      "article": "제8조의2제2항",
+      "promulgation_number": "대통령령 제34921호",
+      "promulgated_on": "2024-09-26",
+      "effective_on": "2024-09-26",
+      "mst": "265547",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265547&efYd=20240926&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 제1항제2호의 표본조사는 다음 각 호의 분야에 대해 국토교통부장관이 정하는 바에 따라 실시한다.",
+      "quote_sha256": "de78f53daabaaea7b398deb5c913806a01007a7574501a8269d50f22f22996cd",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2026-04-04 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5 순서, O=참·해당·일치, X=거짓·비해당·불일치, ?=유보): XOXXX → XOXXX."
+  ],
+  "content_sha256": "a4adeb5382daa2b2e1482a63d35d96c1580b1bcdf5d14e579dac368821eb7d2b"
+}

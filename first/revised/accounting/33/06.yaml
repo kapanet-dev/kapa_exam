@@ -1,0 +1,547 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "0e4d2b3d799e51ad1bd29883e8185df9ded952eb2fd6dc2e76201d234a603fbd",
+  "context_sha256": "0fabfd8d3dcd798c41c6cbe4301761ed9e0b39058db0af53c83def830992776c",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "6",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "예상 판매가격에서 예상되\n는 추가 완성원가와 판매비용을 차감한 금액",
+      "quote_sha256": "c600c3f95224b94d8fa4d0ef2cec8186bb6a7a843dd1ad634d8821189f512496",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "9",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "재고자산은 취득원가와 순실현가능가치 중 낮은 금액으로 측정한\n다.",
+      "quote_sha256": "ff1e0b3ebae4a4a351c3b217ba9d5ca5a54b380817715ce260375eb5077639b0",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "31",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "보유하는 재고자산의 순실현가능가치는 계약가격에 기초한다.",
+      "quote_sha256": "3642fd4fbafd5acbbf20362b0d599ec54d63040c5b607bbc936a61b4f3f43586",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "31",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 초과 수량의 순실현가능가치\n는 일반 판매가격에 기초한다.",
+      "quote_sha256": "86c720ee1be9bac5f9778729f82b1214d080469ad646e6e572421e2723257a51",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "34",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "감\n액한 평가손실과 모든 감모손실은 감액이나 감모가 발생한 기간\n에 비용으로 인식한다.",
+      "quote_sha256": "ad9a87ff3ae15b0f92d6a9ccb7de15b2610177111267ddb8ef4eeb9ed6238925",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "29",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "재고자산을 순실현가능가치로 감액하는 저가법은 항목별로 적용\n한다.",
+      "quote_sha256": "8ae47ff6cb8d4004ebd87cd9811f570855a3d67869c47b20b0bb79734b359c19",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "6",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "예상 판매가격에서 예상되\n는 추가 완성원가와 판매비용을 차감한 금액",
+      "quote_sha256": "c600c3f95224b94d8fa4d0ef2cec8186bb6a7a843dd1ad634d8821189f512496",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "9",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "재고자산은 취득원가와 순실현가능가치 중 낮은 금액으로 측정한\n다.",
+      "quote_sha256": "ff1e0b3ebae4a4a351c3b217ba9d5ca5a54b380817715ce260375eb5077639b0",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "31",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "보유하는 재고자산의 순실현가능가치는 계약가격에 기초한다.",
+      "quote_sha256": "3642fd4fbafd5acbbf20362b0d599ec54d63040c5b607bbc936a61b4f3f43586",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "31",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 초과 수량의 순실현가능가치\n는 일반 판매가격에 기초한다.",
+      "quote_sha256": "86c720ee1be9bac5f9778729f82b1214d080469ad646e6e572421e2723257a51",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "34",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "감\n액한 평가손실과 모든 감모손실은 감액이나 감모가 발생한 기간\n에 비용으로 인식한다.",
+      "quote_sha256": "ad9a87ff3ae15b0f92d6a9ccb7de15b2610177111267ddb8ef4eeb9ed6238925",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "29",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "재고자산을 순실현가능가치로 감액하는 저가법은 항목별로 적용\n한다.",
+      "quote_sha256": "8ae47ff6cb8d4004ebd87cd9811f570855a3d67869c47b20b0bb79734b359c19",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 적용시점: 2022-04-02 (시험일). 00.tex 대조: 역년, 상장기업 K-IFRS 계속 적용, 주어진 원가·수치 중요, 미제시 사항·법인세효과는 원칙적으로 배제.",
+    "양 시점 A 100×min(300,350−30)−30,000=0, B 계약분 70×(190−200)=−700 및 일반 30×[min(200,220)−200]=0, C 200×(90−100)=−2,000. 총 손실 2,700(①). 판매비용 30은 문두에서 모두 발생한다고 하므로 비용범위 해석의 차이 없음.",
+    "당시부터 제1115호·제1109호·제1116호 시행(각각 C1, 한7.1.1, C1). 개정 개념체계 적용.",
+    "한국회계기준원 당시 시행중 통합본: https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1 (표준번호별 PDF).",
+    "판본 대조 — 제1002호 6·9·29·31·34 인용은 2009년 말 및 시험 전 2022년 통합본과 현행에 있다. 40C는 문단 6의 공정가치 정의만을, 40E는 문단 29의 계약수익 관련 참조를 바꾸었으며 인용한 순실현가능가치·항목별 적용 문언을 바꾸지 않았다."
+  ],
+  "content_sha256": "4dc8b50175d9f926aa3e0d8356d4a03dacd967bc0b057f9981708cf89d91d7b4"
+}

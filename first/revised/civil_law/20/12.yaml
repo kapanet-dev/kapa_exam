@@ -1,0 +1,197 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "as_of": "2026-11-20",
+  "revision": 1,
+  "issue_history": [],
+  "original_sha256": "085db19351a109aa3240f6dfec4b8a3c3b61f13fc7b1393f5f01f5cf384ea5dc",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "29bada3211b667004c5f2cca57f691ed279ed50020e877fd9c02c513f63ed83f",
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1982-12-28",
+      "case_number": "81다카870",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=165810",
+      "retrieved_at": "2026-11-20",
+      "quote": "가. 등기는 물권의 효력발생 요건이고 그 존속요건은 아니므로 물권에 관한 등기가 원인없이 말소된 경우에는 그 물권의 효력에는 아무런 변동이 없는 것이므로, 등기공무원이 관할지방법원의 명령에 의하여 소유권이전등기를 직권으로 말소하였으나 그 후 동 명령이 취소확정된 경우에는 위 말소등기는 결국 원인없이 경료된 등기와 같이 되어 말소된 소유권이전등기는 회복되어야 하고, 회복등기를 마치기 전이라도 등기명의인으로서의 권리를 그대로 보유하고 있다고 할 것이므로 그는 말소된 소유권이전등기의 최종명의인으로서 적법한 권리자로 추정된다.",
+      "quote_sha256": "a7c5b4a30cb2db2ebec3791e7161fd3cc2ea01eb6fef354c90e83c68796828b9",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-02-26",
+      "case_number": "2006다72802",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=134325",
+      "retrieved_at": "2026-11-20",
+      "quote": "실질관계의 소멸로 무효로 된 등기의 유용은 그 등기를 유용하기로 하는 합의가 이루어지기 전에 등기상 이해관계가 있는 제3자가 생기지 않은 경우에 한하여 허용된다( 대법원 1963. 10. 10. 선고 63다583 판결, 대법원 2002. 12. 6. 선고 2001다2846 판결 등 참조).",
+      "quote_sha256": "e9e31b0d25d4274087da8bd3935d6df98ba313cd8dd02bb99562b6da6bf36eb1",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1993-05-25",
+      "case_number": "92다15574",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=201909",
+      "retrieved_at": "2026-11-20",
+      "quote": "가. 구건물 멸실 후에 신건물이 신축되었고 구건물과 신건물 사이에 동일성이 없는 경우 멸실된 구건물에 대한 근저당권설정등기는 무효이며 이에 기하여 진행된 임의경매절차에서 신건물을 경락받았다 하더라도 그 소유권을 취득할 수 없다.",
+      "quote_sha256": "d1c333dae9ef2270592a220b8c747307a721f74156eb693a2a51b639faac58bb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1982-08-24",
+      "case_number": "82다카416",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=96748",
+      "retrieved_at": "2026-11-20",
+      "quote": "나. 수탁자 명의로 경료된 등기부가 멸실된 경우에도 그 멸실로 부동산에 대한 수탁자의 권리는 소멸하지 아니하며 그 회복등기기간이 경과하였다고 하여도 마찬가지이다.",
+      "quote_sha256": "1f0e114baf0c5bb7af87f812356ad71805f6036c922fe764082a47bce411e304",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1990-11-27",
+      "case_number": "89다카12398",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=601587",
+      "retrieved_at": "2026-11-20",
+      "quote": "이미 자기 앞으로 소유권을 표상하는 등기가 되어 있었거나 법률에 의하여 소유권을 취득한 자가 진정한 등기명의를 회복하기 위한 방법으로는 현재의 등기명의인을 상대로 그 등기의 말소를 구하는 외에 \"진정한 등기명의의 회복\"을 원인으로 한 소유권이전등기절차의 이행을 직접 구하는 것도 허용되어야한다.",
+      "quote_sha256": "5d1b7e188f526c1ad2a1dcf27b817b2498b4156c3bb0909b3cc04014c61ff5f8",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1976-10-26",
+      "case_number": "75다2211",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=207306",
+      "retrieved_at": "2026-11-20",
+      "quote": "기존건물이 멸실된 후 그곳에 새로이 건축한 건물의 물권변동에 관한 등기를 멸실된 건물의 등기부에 하여도 이는 진실에 부합하지 아니하는 것이고 비록 당사자가 멸실건물의 등기로서 신축된 건물의 등기에 갈음할 의사를 가졌다 하여도 그 등기는 무효이니 이미 멸실된 건물에 대한 근저당권설정등기에 신축된 건물에 대한 근저당권이 설정되었다고는 할 수 없으며 그 등기에 기하여 진행된 경매에서 신축된 건물을 경락받았다 하더라도 그로써 소유권취득을 내세울 수는 없다.",
+      "quote_sha256": "6742ac53e4b5ca4d5fceaafdc4f471c8da27a0ed172a7fa120963490ea20c6ef",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "보기 ①–⑤ | 2009 원문(출제 의도): ○ ○ ○ ○ × | 기준일 원문: ○ ○ ○ ○ × (○ 참, × 거짓).",
+    "① 멸실된 것은 등기부이지 권리가 아니다. ② 위법한 말소 역시 물권을 소멸시키지 않는다. ③ 진정한 소유자는 말소 대신 이전등기를 구할 수 있다. ④ 같은 등기의 유용에 관한 제3자 제한으로 ⑤ 동일성이 없는 새 건물의 등기까지 유용할 수는 없다.",
+    "현행성 탐색(2026-11-20): 국가법령정보센터 판례 전체검색. 검색어: 건물 멸실 신축 등기 유용, 멸실 신축 보존등기 동일성, 진정명의회복 갈음 소유권이전등기. 검색 결과의 부재 자체를 근거로 삼지 않았다."
+  ]
+}

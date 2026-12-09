@@ -1,4 +1,9 @@
 # SPDX-License-Identifier: AGPL-3.0-only
+# Required check: `validate` (main-protection). It aggregates every job below and fails
+# unless each one succeeded (first-pr-impact may be skipped outside pull requests).
+# Path selection never skips a job: each exam job always runs and reports, and its
+# tools/ci_changes.py only narrows which steps run. shared/tools and shared/latex map to
+# the old tools/ and latex/ paths, so a shared/ change selects every check in both exams.
 name: CI
 
 on:
@@ -11,19 +16,229 @@ permissions:
   contents: read
 
 concurrency:
+  # Only PRs share a group; GitHub can also replace pending runs in a group.
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || format('{0}-{1}-{2}', github.ref, github.run_id, github.run_attempt) }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  validate:
+  # Former kapa_edu_1 `changes` job: ledger-only PR detection from the exact merge tree.
+  first-pr-impact:
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    outputs:
+      ledger_only: ${{ steps.select.outcome == 'success' && steps.select.outputs.ledger_only || '' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        id: checkout
+        continue-on-error: true
+        with:
+          fetch-depth: 2
+          sparse-checkout: /first/tools/ci_changes.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Select checks for the PR merge tree
+        id: select
+        if: steps.checkout.outcome == 'success'
+        continue-on-error: true
+        env:
+          CI_EVENT: ${{ github.event_name }}
+          CI_BASE: ${{ github.event.pull_request.base.sha }}
+          CI_PR_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: python -I -B first/tools/ci_changes.py --pr-impact
+
+  # Repository-level and shared/ checks; always run in full (offline, seconds).
+  shared:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          fetch-depth: 0
           persist-credentials: false
-      # Use the runner's Python; validation requires no downloads or dependencies.
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
       - name: Check SPDX headers
         run: python3 -I -B tools/validate.py
       - name: Check changelog fragments
         run: python3 -I -B tools/changelog_fragments.py --check
+      # Offline gate 1 check: mapped legacy blobs, intentional changes, declared new files and
+      # shared/manifest.json hashes, read from Git objects. The full old-repository comparison
+      # (--old ...) is a recorded local gate step; see shared/manifest.json verification.note.
+      - name: Check legacy map and shared manifest (offline)
+        run: python3 -I -B shared/tools/verify_legacy_map.py --new-only
+      - name: Root tool unit tests
+        run: python -I -B -m unittest discover -s tools -p 'test_*.py'
+      - name: Shared unit tests and package layout (build preflight, layout adapters, CI helpers)
+        working-directory: shared
+        run: bash tools/ci_tests.sh
+      - name: Check build and adapter Python syntax (no TeX)
+        run: python -I -B -c "from pathlib import Path; [compile(Path(p).read_bytes(), p, 'exec') for p in ('shared/tools/build.py', 'shared/tools/exam_layout.py', 'shared/tools/build_exam.py', 'first/tools/build.py', 'second/tools/build.py', 'first/tools/build_revised.py', 'first/tools/revised_build.py')]"
+      - name: Check diff whitespace outside first/ and second/
+        env:
+          CI_EVENT: ${{ github.event_name }}
+          CI_BASE: ${{ github.event.pull_request.base.sha }}
+          CI_BEFORE: ${{ github.event.before }}
+        run: |
+          base=$(bash shared/tools/ci_base.sh | sed -n 's/^whitespace_base=//p')
+          if [ "$base" = "$(git rev-parse HEAD)" ]; then
+            echo 'Whitespace check skipped: no new commits (rewind or unchanged HEAD).'
+          else
+            # Files the legacy migration preserved byte for byte are exempt (see the helper).
+            python -I -B shared/tools/migration_exempt.py check-whitespace "$base" -- . ':(exclude)first' ':(exclude)second'
+          fi
+      - name: Check whole working tree
+        run: python -I -B first/tools/ci_integrity.py
+
+  # Former kapa_edu_1 `offline-checks`, run from first/ (the old repository root).
+  first:
+    needs: first-pr-impact
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    defaults:
+      run:
+        working-directory: first
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Reject tracked symlinks
+        run: python -I -B tools/ci_integrity.py --symlinks-only
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Select checks from changed paths
+        id: changes
+        env:
+          CI_EVENT: ${{ github.event_name }}
+          CI_BASE: ${{ github.event.pull_request.base.sha }}
+          CI_BEFORE: ${{ github.event.before }}
+          CI_PR_HEAD: ${{ github.event.pull_request.head.sha }}
+          CI_DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          CI_LEDGER_ONLY: ${{ needs.first-pr-impact.result == 'success' && needs.first-pr-impact.outputs.ledger_only }}
+          CI_TARGET_BRANCH: ${{ github.base_ref || github.ref_name }}
+        run: python -I -B tools/ci_changes.py
+      - name: Check first/changes fragments
+        run: python -I -B ../shared/tools/exam_layout.py --exam first --check-fragments
+      # No exam-source downloads or TeX installation; validators use the checkout only.
+      - name: Validate structure, answers and Markdown prose
+        if: steps.changes.outputs.validate == 'true'
+        run: python -I -B tools/validate.py --write-status
+      - name: Validate revised index generation in memory
+        if: steps.changes.outputs.validate == 'true'
+        run: python -I -B tools/revised_index.py --check
+      - name: Check generated status is current
+        if: steps.changes.outputs.validate == 'true'
+        run: |
+          git cat-file -e HEAD:first/docs/STATUS.md
+          git cat-file -e HEAD:first/docs/status.json
+          STATUS=$(git status --porcelain --untracked-files=all --ignored -- docs/STATUS.md docs/status.json)
+          if [ -n "$STATUS" ]; then
+            echo "$STATUS"
+            exit 1
+          fi
+      - name: Check answer synchronization
+        if: steps.changes.outputs.answers == 'true'
+        run: python -I -B tools/apply_answers.py --check
+      - name: Discover unit tests and check package layout
+        if: steps.changes.outputs.tests == 'true'
+        run: bash ../shared/tools/ci_tests.sh
+      - name: Check build script Python syntax (no TeX)
+        if: steps.changes.outputs.build == 'true'
+        run: python -I -B -c "from pathlib import Path; [compile(Path(p).read_bytes(), p, 'exec') for p in ('tools/build.py', '../shared/tools/build.py', '../shared/tools/exam_layout.py', 'tools/build_revised.py', 'tools/revised_build.py')]"
+      - name: Check generated blobs and whole working tree
+        working-directory: .
+        run: python -I -B first/tools/ci_integrity.py first/docs/STATUS.md first/docs/status.json
+      - name: Check diff whitespace
+        env:
+          BASE_SHA: ${{ steps.changes.outputs.whitespace_base }}
+        run: bash tools/ci_whitespace.sh "$BASE_SHA"
+
+  # Former kapa_edu_2 `offline-checks`, run from second/ (the old repository root).
+  second:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    defaults:
+      run:
+        working-directory: second
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Reject tracked symlinks
+        run: python -I -B tools/ci_integrity.py --symlinks-only
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Select checks from changed paths
+        id: changes
+        env:
+          CI_EVENT: ${{ github.event_name }}
+          CI_BASE: ${{ github.event.pull_request.base.sha }}
+          CI_BEFORE: ${{ github.event.before }}
+        run: python -I -B tools/ci_changes.py
+      - name: Check second/changes fragments
+        run: python -I -B ../shared/tools/exam_layout.py --exam second --check-fragments
+      - name: Validate structure and Markdown prose
+        if: steps.changes.outputs.validate == 'true'
+        run: python -I -B tools/validate.py --write-status
+      - name: Check generated status is current
+        if: steps.changes.outputs.validate == 'true'
+        run: |
+          git cat-file -e HEAD:second/docs/STATUS.md
+          git cat-file -e HEAD:second/docs/status.json
+          STATUS=$(git status --porcelain --untracked-files=all --ignored -- docs/STATUS.md docs/status.json)
+          if [ -n "$STATUS" ]; then
+            echo "$STATUS"
+            exit 1
+          fi
+      - name: Discover unit tests and check package layout
+        if: steps.changes.outputs.tests == 'true'
+        run: bash ../shared/tools/ci_tests.sh
+      - name: Check build script Python syntax (no TeX)
+        if: steps.changes.outputs.build == 'true'
+        run: python -I -B -c "from pathlib import Path; [compile(Path(p).read_bytes(), p, 'exec') for p in ('tools/build.py', '../shared/tools/build.py', '../shared/tools/exam_layout.py')]"
+      - name: Check generated blobs and whole working tree
+        working-directory: .
+        run: python -I -B second/tools/ci_integrity.py second/docs/STATUS.md second/docs/status.json
+      - name: Check diff whitespace
+        env:
+          BASE_SHA: ${{ steps.changes.outputs.whitespace_base }}
+        run: bash tools/ci_whitespace.sh "$BASE_SHA"
+
+  # Required status for main-protection. Always reports, even when a needed job failed,
+  # was cancelled or was skipped unexpectedly.
+  validate:
+    needs: [first-pr-impact, shared, first, second]
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Require every check job
+        env:
+          IMPACT: ${{ needs.first-pr-impact.result }}
+          SHARED: ${{ needs.shared.result }}
+          FIRST: ${{ needs.first.result }}
+          SECOND: ${{ needs.second.result }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          echo "first-pr-impact=$IMPACT shared=$SHARED first=$FIRST second=$SECOND"
+          for result in "$SHARED" "$FIRST" "$SECOND"; do
+            [ "$result" = success ] || exit 1
+          done
+          # The impact job is advisory (continue-on-error steps) and runs only for PRs.
+          if [ "$EVENT" = pull_request ]; then
+            [ "$IMPACT" = success ] || exit 1
+          else
+            [ "$IMPACT" = skipped ] || [ "$IMPACT" = success ] || exit 1
+          fi

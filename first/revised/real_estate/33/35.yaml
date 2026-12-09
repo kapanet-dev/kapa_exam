@@ -1,0 +1,375 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "638a9b9fb458fc4f5572e1ef0c05a567bd89d33b88056a7ca63204b10b1b963e",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "감정평가에 관한 규칙",
+      "article": "제11조제1호",
+      "promulgation_number": "국토교통부령 제1253호",
+      "promulgated_on": "2023-09-14",
+      "effective_on": "2023-09-14",
+      "mst": "254883",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=254883&efYd=20230914#J11:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 원가방식: 원가법 및 적산법 등 비용성의 원리에 기초한 감정평가방식",
+      "quote_sha256": "711d231157b905239c731cb4b5c3cafd7df32748529497dd345508e86ca8ca9f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가에 관한 규칙",
+      "article": "제11조제1호",
+      "promulgation_number": "국토교통부령 제1100호",
+      "promulgated_on": "2022-01-21",
+      "effective_on": "2022-01-21",
+      "mst": "239765",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=239765&efYd=20220121#J11:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 원가방식: 원가법 및 적산법 등 비용성의 원리에 기초한 감정평가방식",
+      "quote_sha256": "711d231157b905239c731cb4b5c3cafd7df32748529497dd345508e86ca8ca9f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가에 관한 규칙",
+      "article": "제2조제6호",
+      "promulgation_number": "국토교통부령 제1253호",
+      "promulgated_on": "2023-09-14",
+      "effective_on": "2023-09-14",
+      "mst": "254883",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=254883&efYd=20230914#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "6. “적산법(積算法)”이란 대상물건의 기초가액에 기대이율을 곱하여 산정된 기대수익에 대상물건을 계속하여 임대하는 데에 필요한 경비를 더하여 대상물건의 임대료[(賃貸料), 사용료를 포함한다. 이하 같다]를 산정하는 감정평가방법을 말한다.",
+      "quote_sha256": "67d187d884f62e18c769a15b76ebac83a58a00b0d792b2b7ef7bc8cd2c87916d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가에 관한 규칙",
+      "article": "제2조제6호",
+      "promulgation_number": "국토교통부령 제1100호",
+      "promulgated_on": "2022-01-21",
+      "effective_on": "2022-01-21",
+      "mst": "239765",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=239765&efYd=20220121#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "6. “적산법(積算法)”이란 대상물건의 기초가액에 기대이율을 곱하여 산정된 기대수익에 대상물건을 계속하여 임대하는 데에 필요한 경비를 더하여 대상물건의 임대료[(賃貸料), 사용료를 포함한다. 이하 같다]를 산정하는 감정평가방법을 말한다.",
+      "quote_sha256": "67d187d884f62e18c769a15b76ebac83a58a00b0d792b2b7ef7bc8cd2c87916d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가에 관한 규칙",
+      "article": "제13조제3항",
+      "promulgation_number": "국토교통부령 제1253호",
+      "promulgated_on": "2023-09-14",
+      "effective_on": "2023-09-14",
+      "mst": "254883",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=254883&efYd=20230914#J13:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 제2항제11호의 내용에는 다음 각 호의 사항을 포함해야 한다. 다만, 부득이한 경우에는 그 이유를 적고 일부를 포함하지 아니할 수 있다.",
+      "quote_sha256": "7b19bedf5950c98dcac2939a3fe0a024abd8599d5e403dd07ac74aef614fd58c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가에 관한 규칙",
+      "article": "제13조제3항",
+      "promulgation_number": "국토교통부령 제1100호",
+      "promulgated_on": "2022-01-21",
+      "effective_on": "2022-01-21",
+      "mst": "239765",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=239765&efYd=20220121#J13:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 제2항제11호의 내용에는 다음 각 호의 사항을 포함해야 한다. 다만, 부득이한 경우에는 그 이유를 적고 일부를 포함하지 아니할 수 있다.",
+      "quote_sha256": "7b19bedf5950c98dcac2939a3fe0a024abd8599d5e403dd07ac74aef614fd58c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가에 관한 규칙",
+      "article": "제17조제1항",
+      "promulgation_number": "국토교통부령 제1253호",
+      "promulgated_on": "2023-09-14",
+      "effective_on": "2023-09-14",
+      "mst": "254883",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=254883&efYd=20230914#J17:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 감정평가법인등은 산림을 감정평가할 때에 산지와 입목(立木)을 구분하여 감정평가해야 한다. 이 경우 입목은 거래사례비교법을 적용하되, 소경목림(小徑木林: 지름이 작은 나무ㆍ숲)인 경우에는 원가법을 적용할 수 있다.",
+      "quote_sha256": "0d94c07bf9f8eacb628efed518ed6f8084e597eb7fdd10a789877fd71d49e663",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가에 관한 규칙",
+      "article": "제17조제1항",
+      "promulgation_number": "국토교통부령 제1100호",
+      "promulgated_on": "2022-01-21",
+      "effective_on": "2022-01-21",
+      "mst": "239765",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=239765&efYd=20220121#J17:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 감정평가법인등은 산림을 감정평가할 때에 산지와 입목(立木)을 구분하여 감정평가해야 한다. 이 경우 입목은 거래사례비교법을 적용하되, 소경목림(小徑木林: 지름이 작은 나무ㆍ숲)인 경우에는 원가법을 적용할 수 있다.",
+      "quote_sha256": "0d94c07bf9f8eacb628efed518ed6f8084e597eb7fdd10a789877fd71d49e663",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가에 관한 규칙",
+      "article": "제20조제3항",
+      "promulgation_number": "국토교통부령 제1253호",
+      "promulgated_on": "2023-09-14",
+      "effective_on": "2023-09-14",
+      "mst": "254883",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=254883&efYd=20230914#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 감정평가법인등은 선박을 감정평가할 때에 선체ㆍ기관ㆍ의장(艤裝)별로 구분하여 감정평가하되, 각각 원가법을 적용해야 한다.",
+      "quote_sha256": "0edfea360a2b78e1fcedbf6408f5e3b59ef51c94741961ae4585ec84fabfc872",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가에 관한 규칙",
+      "article": "제20조제3항",
+      "promulgation_number": "국토교통부령 제1100호",
+      "promulgated_on": "2022-01-21",
+      "effective_on": "2022-01-21",
+      "mst": "239765",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=239765&efYd=20220121#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 감정평가법인등은 선박을 감정평가할 때에 선체ㆍ기관ㆍ의장(艤裝)별로 구분하여 감정평가하되, 각각 원가법을 적용해야 한다.",
+      "quote_sha256": "0edfea360a2b78e1fcedbf6408f5e3b59ef51c94741961ae4585ec84fabfc872",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가에 관한 규칙",
+      "article": "제13조제3항제3호",
+      "promulgation_number": "국토교통부령 제1253호",
+      "promulgated_on": "2023-09-14",
+      "effective_on": "2023-09-14",
+      "mst": "254883",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=254883&efYd=20230914#J13:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 재조달원가 산정 및 감가수정 등의 내용",
+      "quote_sha256": "33287cbef44fed9e8c5894b5f6ada639b73378caf46a5f217a0f76a0dcb491f2",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가에 관한 규칙",
+      "article": "제13조제3항제3호",
+      "promulgation_number": "국토교통부령 제1100호",
+      "promulgated_on": "2022-01-21",
+      "effective_on": "2022-01-21",
+      "mst": "239765",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=239765&efYd=20220121#J13:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 재조달원가 산정 및 감가수정 등의 내용",
+      "quote_sha256": "33287cbef44fed9e8c5894b5f6ada639b73378caf46a5f217a0f76a0dcb491f2",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "content_sha256": "688f98b21e631bde0839fe42cdd244a10e39a03508739dbc85d8f4a600493550",
+  "open_points": [
+    "시험일과 2026-11-21 양시점 진위(개정은 적용 후): ○×○○○. 적산법은 재조달원가가 아니라 기초가액에 기대이율을 곱한다."
+  ]
+}

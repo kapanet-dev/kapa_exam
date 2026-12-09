@@ -1,0 +1,160 @@
+{
+  "status": "valid",
+  "answer": 3,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1041",
+      "paragraph": "12",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993102&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "생물자산은 최초 인식시점과 매 보고기간말에 공정가치에서 처분\n부대원가를 뺀 금액으로 측정하여야 한다.",
+      "quote_sha256": "6c74722cbb3fe85c84eda6469ae63fab20eb2e275208a849b10036a9a4babad5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1041",
+      "paragraph": "26",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993102&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "최초 인식시점에 공정가치에서 처분부대원가를 뺀 금\n액으로 인식하여 발생하는 평가손익",
+      "quote_sha256": "c8cae5bab85e6488acf71f4bc7b85a8312c310e0279854d767910504c75d5e83",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1041",
+      "paragraph": "26",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993102&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "공정가치에서\n처분부대원가를 뺀 금액의 변동으로 발생하는 평가손익은 발생한\n기간의 당기손익에 반영한다.",
+      "quote_sha256": "a8f3fe3d46912d387a25a4c103634ceaa3ded9ead8e86c74079529fbae7551bf",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2011-04-29(공고일, 00.tex에서 K-IFRS 계속 적용), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1041 문단 12·26~28 — KASB 2010년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ③. 성축 기존 10마리×(130,000−80,000)=500,000, 매입 5마리×(130,000−100,000)=150,000, 새끼 최초 6×50,000=300,000 및 성장 6×20,000=120,000, 합계 1,070,000 당기손익. 생산용 식물 개정은 돼지에 적용되지 않는다.",
+    "판본 대조 — 2010년 말 통합본 제1041호 12는 ‘추정 매각부대원가를 차감한 금액’, 26은 ‘순공정가치’를 써서 최초 인식과 변동 손익을 정한다. 현행 발췌의 ‘처분부대원가’ 문언은 수정목록 16-1 반영본과 다르고 수정목록 20-1 반영본에서 확인된다.",
+    "현행 판본 계보 미확정 — basis[1–3](제1041호 12·26): 문단 61·62의 개정 열거에는 12·26이 없으며, 해당 번역 문언을 처음 적용한 날짜는 미확인; 기존 연도·일자로 확정하지 않는다."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "1fb5ceff59b23de2cf2cad01f399c25b76cc8ab9352d006ed202867a3629d0f6",
+  "context_sha256": "2244d4af363c266bd84c416ff862bacd991152f61ce18ae2952ce7c0a24685b9",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "15da2c3064c467f99d94faa0e2cd69989074c71b07cd8a138b826a4239f039bd"
+}

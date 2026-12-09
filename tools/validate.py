@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 """Check SPDX headers on the Git-tracked own files."""
 
+import json
 import os
 from pathlib import Path
 import subprocess
@@ -12,10 +13,44 @@ SPDX = b"SPDX-License-Identifier: AGPL-3.0-only"
 # (tools/changelog_fragments.py), so only changes/README.md carries a header.
 HEADER_EXEMPT = {"LICENSE"}
 BINARY = {".png", ".jpg", ".pdf"}
+# Standard JSON has no comment syntax (see CONTRIBUTING.md). Only these new JSON files
+# are exempt; legacy-mapped JSON is exempt through LEGACY below. Any other new JSON
+# file must be added here explicitly.
+NO_COMMENT = {"shared/manifest.json", "shared/provenance/legacy-map.json", "shared/provenance/gate1-full.json",
+              "shared/provenance/publishing-origin.json", "shared/provenance/gate3.json"}
+# Files moved byte-for-byte from kapa_edu_1/2 keep their original bytes and header policy.
+LEGACY_MAP = ROOT / "shared" / "provenance" / "legacy-map.json"
+
+
+def legacy_paths() -> set[str]:
+    try:
+        data = json.loads(LEGACY_MAP.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return set()
+    return {row["new_path"] for row in data["mapped"]}
+
+
+LEGACY = legacy_paths()
+# Producer files moved byte-for-byte from _orchestrator into publishing/ likewise keep their bytes;
+# a row with intentional_change was edited here and must carry a header.
+PUBLISHING_ORIGIN = ROOT / "shared" / "provenance" / "publishing-origin.json"
+
+
+def moved_publishing_paths() -> set[str]:
+    try:
+        data = json.loads(PUBLISHING_ORIGIN.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return set()
+    return {row["new_path"] for row in data["files"] if "intentional_change" not in row}
+
+
+MOVED = moved_publishing_paths()
 
 
 def exempt(relative: Path) -> bool:
-    if relative.as_posix() in HEADER_EXEMPT or relative.suffix.lower() in BINARY:
+    if relative.as_posix() in HEADER_EXEMPT or relative.suffix.lower() in BINARY or relative.as_posix() in NO_COMMENT:
+        return True
+    if relative.as_posix() in LEGACY or relative.as_posix() in MOVED:
         return True
     return relative.parts[0] == "changes" and relative.name != "README.md"
 
@@ -43,6 +78,9 @@ def main() -> int:
                 first = stream.readline()
                 if first.startswith(b"#!"):
                     first = stream.readline()
+                elif suffix == ".md" and first.rstrip(b"\r\n") == b"---":
+                    # YAML front matter (e.g. SKILL.md) must stay first; header is a YAML comment.
+                    first, header = stream.readline(), b"# " + SPDX
             if first.rstrip(b"\r\n") != header:
                 raise ValueError("missing or incorrect SPDX header")
             headers += 1

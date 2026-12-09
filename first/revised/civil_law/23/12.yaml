@@ -1,0 +1,331 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "9cd1726fe9c9d5cd9513ab16b45d2e8175e6af852c787594f3e8d36ab2930e59",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제2조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①권리의 행사와 의무의 이행은 신의에 좇아 성실히 하여야 한다.",
+      "quote_sha256": "1b2cc0393fabf63c1a45420344420fdbf3e73ce735147abe3d01fd075fc24259",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제2조 제1항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①권리의 행사와 의무의 이행은 신의에 좇아 성실히 하여야 한다.",
+      "quote_sha256": "1b2cc0393fabf63c1a45420344420fdbf3e73ce735147abe3d01fd075fc24259",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제2조 제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②권리는 남용하지 못한다.",
+      "quote_sha256": "4f817667efe7df094ae21c80a79660e2d2254313eaf07b013a2ae3e3ba9d99b7",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제2조 제2항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②권리는 남용하지 못한다.",
+      "quote_sha256": "4f817667efe7df094ae21c80a79660e2d2254313eaf07b013a2ae3e3ba9d99b7",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "94다27069",
+      "decision_on": "1995-08-25",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=94%EB%8B%A427069",
+      "retrieved_at": "2026-11-21",
+      "quote": "실효의 원칙이라 함은 권리자가 장기간에 걸쳐 그 권리를 행사하지 아니함에 따라 그 의무자인 상대방이 더 이상 권리자가 그 권리를 행사하지 아니할 것으로 신뢰할 만한 정당한 기대를 가지게 되는 경우에 새삼스럽게 권리자가 그 권리를 행사하는 것은 법질서 전체를 지배하는 신의성실의 원칙에 위반되어 허용되지 않는다는 것을 의미하는 것이므로",
+      "quote_sha256": "5668f4617a4f9d04cf9b2735e6f3bd6695b678381ea61621a25c3184c324ce12",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2003다1601",
+      "decision_on": "2004-06-11",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=2003%EB%8B%A41601",
+      "quote": "강행법규에 위반한 자가 스스로 그 약정의 무효를 주장하는 것이 신의칙에 위반되는 권리의 행사라는 이유로 그 주장을 배척한다면, 이는 오히려 강행법규에 의하여 배제하려는 결과를 실현시키는 셈이 되어 입법 취지를 완전히 몰각하게 되므로 달리 특별한 사정이 없는 한 위와 같은 주장은 신의칙에 반하는 것이라고 할 수 없고",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "9a0cdd6c22aa1a8804c0f439fa437d992c5a0a23d593d9e7582483868b6f8275",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2008-05-29",
+      "case_number": "2004다33469",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=2004%EB%8B%A433469",
+      "retrieved_at": "2026-11-21",
+      "quote": "채무자의 소멸시효에 기한 항변권의 행사도 우리 민법의 대원칙인 신의성실의 원칙과 권리남용금지의 원칙의 지배를 받는 것이어서, 채무자가 시효완성 전에 채권자의 권리행사나 시효중단을 불가능 또는 현저히 곤란하게 하였거나, 그러한 조치가 불필요하다고 믿게 하는 행동을 하였거나, 객관적으로 채권자가 권리를 행사할 수 없는 장애사유가 있었거나, 또는 일단 시효완성 후에 채무자가 시효를 원용하지 아니할 것 같은 태도를 보여 권리자로 하여금 그와 같이 신뢰하게 하였거나, 채권자보호의 필요성이 크고, 같은 조건의 다른 채권자가 채무의 변제를 수령하는 등의 사정이 있어 채무이행의 거절을 인정함이 현저히 부당하거나 불공평하게 되는 등의 특별한 사정이 있는 경우에는 채무자가 소멸시효의 완성을 주장하는 것이 신의성실의 원칙에 반하여 권리남용으로서 허용될 수 없다.",
+      "quote_sha256": "6ff26dcc43ee66d4d1c95aca3fb42936e2136bb90a64121cf57d1e2ce56aee43",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1988-09-27",
+      "case_number": "87다카279",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=87%EB%8B%A4%EC%B9%B4279",
+      "retrieved_at": "2026-11-21",
+      "quote": "법정지상권을 가진 건물소유자로부터 건물을 양수하면서 지상권까지 양도받기로 한 사람에 대하여 대지소유자가 소유권에 기하여 건물철거 및 대지의 인도를 구하는 것은 지상권의 부담을 용인하고 그 설정등기절차를 이행할 의무있는 자가 그 권리자를 상대로 한 청구라 할 것이어서 신의성실의 원칙상 허용될 수 없다.",
+      "quote_sha256": "bce3598ca0dc9370c4702d1e07e42ca4c373f9215c77bfe30c3b4661b101458b",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-12-22",
+      "case_number": "94다42129",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=94%EB%8B%A442129",
+      "retrieved_at": "2026-11-21",
+      "quote": "신의성실의 원칙에 반하는 것 또는 권리남용은 강행규정에 위배되는 것이므로 당사자의 주장이 없더라도 법원은 직권으로 판단할 수 있다.",
+      "quote_sha256": "d1949689d4e3bd7935c4435f528f927e56956fc1479c98e5aa53bd8f35e96484",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "출제 적용일 2012-03-30(공고일), 시험일 2012-07-01. 공식 정답 1.",
+    "③은 시효중단을 현저히 곤란하게 한 경우이다. 2023다240299가 변경한 완성 후 승인에 의한 시효이익 포기 추정과 다르다.",
+    "①∼⑤ 순서. 공고일 적용 판단 XOOOO / 현행 원문 XOOOO. O=해당·참, X=비해당·거짓, ?=직접 근거 미확정.",
+    "국가법령정보센터 민법 연혁: 공고일 시행본(법률 제9650호, 2009-08-09 시행)과 기준일 시행본(법률 제21454호, 2026-03-17 시행)의 해당 항을 대조. 판본 시행일과 각 규정의 신설일을 구분한다.",
+    "2026-11-21 국가법령정보센터 판례 상세에서 대장의 사건번호·관련 쟁점으로 원문과 후속 관계를 점검했다. 확인된 사건의 판시 범위만 반영하였다."
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "content_sha256": "93d2ab6683c1054b229d6b726421edb16acf9bbea884092cb1798d70aae9007c",
+  "issue_history": []
+}

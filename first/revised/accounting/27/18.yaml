@@ -1,0 +1,300 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "6978d7515de6d9c57bb651ab10fca67bb1020249912ccfd617682bcdafacba68",
+  "context_sha256": "65924b53acc64b6d853d0fbc3231ada40c141f199e75d54468e8af2e0f628cee",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "16",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990980&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "자산이나 부채의 주된 시장",
+      "quote_sha256": "ba39beaac67ef35e444e64db87d35f9d8b1b2b7ffc1ae6e787f4a7450b69455c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "16",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "자산이나 부채의 주된 시장",
+      "quote_sha256": "ba39beaac67ef35e444e64db87d35f9d8b1b2b7ffc1ae6e787f4a7450b69455c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "16",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990980&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "자산이나 부채의 주된 시장이 없는 경우에는 가장 유리한 시\n장",
+      "quote_sha256": "d35d372a62afd173246c6bcf74fc13c9e1bd2d308e24e15d989047ee41911833",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "16",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "자산이나 부채의 주된 시장이 없는 경우에는 가장 유리한\n시장",
+      "quote_sha256": "9e73d5a4acc27710eec88083012d398e4cb6534fb6a3afa0f3e2018ca2f16903",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "42",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990980&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "부채의 공정가치는 불이행위험의 영향을 반영한다",
+      "quote_sha256": "32e5d38a1857583bbdbae19a84cc05d8855e412a248a4781f0270486facfe9e2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "25",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990980&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "시장의 가격에는 거래원가를 조정하지 않는다",
+      "quote_sha256": "a045688a2f9ee41bd54e26f192e48b1bcbe63e58c2d66f5c5b32ae9caa02545e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "47",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990980&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "지급하여야 하는 첫날부터 할인한 금액 이상이어야 한다",
+      "quote_sha256": "3b6c227d7c7ad025b11987e7f1cc9dbfd357c450aeaeb356568caf0ff446cd54",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "24",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990980&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "전할 때 지급하게 될 가격(유출가격)이다",
+      "quote_sha256": "c6e38b3b5bfd497eb482877bbb193525a2b1a215fe7395bc18f7170ad62ede6a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "16",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990980&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "다\n음 중 어느 하나의 시장에서 이루어지는 것으로 가정한다",
+      "quote_sha256": "a12445047c10504b526989902f271f59a9294b9e0acf1925e95df0f7b6703702",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "16",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "다\n음 중 어느 하나의 시장에서 이루어지는 것으로 가정한다",
+      "quote_sha256": "a12445047c10504b526989902f271f59a9294b9e0acf1925e95df0f7b6703702",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "당시·현행 ①②④⑤ 참, ③ 거짓: 제1113호가 출제 당시 이미 시행, 주된 시장 가격에서 거래원가를 조정하지 않는다.",
+    "비교일: 시행공고일 2015-12-11 / 현행 2026-11-21. KASB 연혁의 연말 통합본은 해당 문단의 시행시점·경과규정과 구분하였다.",
+    "판본 대조 — 제1113호 16⑴·⑵는 공고일 전 2014BV와 현행 본문에 있으며, C1의 적용일은 2013-01-01이다. 문단 16⑵의 줄바꿈은 각 PDF 텍스트층의 읽기 순서로 재확인했다.",
+    "현행 판본 계보 미확정 — basis[5–8](제1113호 42·25·47·24): 2014BV의 ‘효과’, ‘가격에서 거래원가는’, ‘지급요구가 가능한 최초일로부터’, ‘즉 유출가격’과 달리 2019-01-28 통합본에는 현행 인용 표현이 확인된다. C4~C6은 이 문단들을 열거하지 않아 현재 발췌 문언의 최초 적용일은 확인하지 못했다."
+  ],
+  "content_sha256": "e8b25b4d9e5bab9331cc764dbe0af3aaed1a60916cfc32878aead00dd1fe8b36"
+}

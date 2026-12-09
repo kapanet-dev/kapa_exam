@@ -1,0 +1,62 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "34",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "appraisal_practice/34/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-income",
+      "secondary": [
+        "appraisal-practice-comparison",
+        "appraisal-practice-cost",
+        "appraisal-practice-feasibility",
+        "appraisal-practice-land-standard",
+        "appraisal-practice-reconcile"
+      ],
+      "confidence": "low",
+      "reason": "현황 직접환원 5점과 최유효이용 상정 DCF 15점이 수익방식이다. 토지·건물 혼합 5점은 배분하지 않는다. 사례비교·조정·최유효이용 미달가치도 각각 별도로 묻는다."
+    },
+    {
+      "id": "appraisal_practice/34/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-renewal",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "가로주택정비사업의 종전자산 20점, 조합원 분담·환급 5점, 종전·종후 평가 유의사항 5점이 모두 관리처분 평가다."
+    },
+    {
+      "id": "appraisal_practice/34/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-feasibility",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "개발가능임료와 시장임료를 비교해 현재 타당성 10점, 공사기간을 감안한 착수 시기 10점을 판단한다."
+    },
+    {
+      "id": "appraisal_practice/34/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-comp-land",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "마을과 단절된 잔여지의 가격감소 및 통로개설비를 고려한 보상기준·보상액이 단일 요구다."
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

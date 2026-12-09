@@ -1,0 +1,250 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-20",
+  "original_sha256": "59871455320501c4b72ff827974bddc2df17230d4e27c39b7e69123c869c76d9",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 5,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제103조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J103:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제103조(반사회질서의 법률행위) 선량한 풍속 기타 사회질서에 위반한 사항을 내용으로 하는 법률행위는 무효로 한다.",
+      "quote_sha256": "f1f1f2a7f68acc3dccbbcc03f3922a1fc1ce72792a0c1f9d1189cd8bde8665f0",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제746조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J746:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제746조(불법원인급여) 불법의 원인으로 인하여 재산을 급여하거나 노무를 제공한 때에는 그 이익의 반환을 청구하지 못한다. 그러나 그 불법원인이 수익자에게만 있는 때에는 그러하지 아니하다.",
+      "quote_sha256": "5a4784cb5b8c59080c86c59a2b77860b81fe4b880cc9f747c204d31d3e9f6c65",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제114조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J114:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제114조(대리행위의 효력) ①대리인이 그 권한내에서 본인을 위한 것임을 표시한 의사표시는 직접 본인에게 대하여 효력이 생긴다.",
+      "quote_sha256": "265b45f50bc7cc1ecb263cd0db7832e4bc309dad6aec7b2cc54738d7d4b4a886",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "94다54108",
+      "decision_on": "1995-08-11",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=112335",
+      "retrieved_at": "2026-11-20",
+      "quote": "나. 도박자금으로 금원을 대여함으로 인하여 발생한 채권을 담보하기 위한 근저당권설정등기가 경료되었을 뿐인 경우와 같이 수령자가 그 이익을 향수하려면 경매신청을 하는 등 별도의 조치를 취하여야 하는 경우에는, 그 불법원인급여로 인한 이익이 종국적인 것이 아니므로 등기설정자는 무효인 근저당권설정등기의 말소를 구할 수 있다.",
+      "quote_sha256": "543fea129f99dee79d3e802219319bbb6affa4c74734d72554e6f510bd2e331e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "94다40147",
+      "decision_on": "1995-07-14",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=112198",
+      "retrieved_at": "2026-11-20",
+      "quote": "그러나, 사실관계가 위와 같다면, 원고와 소외 1 사이의 위 도박채무 부담행위 및 그 변제약정이 민법 제103조의 선량한 풍속 기타 사회질서에 위반되어 무효라 하더라도 그 무효는 위 변제약정의 이행행위에 해당하는 이 사건 부동산을 소외 최유성에게 처분한 대금으로 도박채무의 변제에 충당한 부분에 한정된다 할 것이고, 위 변제약정의 이행행위에 직접 해당하지 아니하는 이 사건 부동산 처분에 관한 대리권을 소외 김천수에게 수여한 행위 부분까지 무효라고 볼 수는 없으므로( 대법원 1987.4.28. 선고 86다카1802 판결 참조), 위와 같은 사정을 알지 못하는 거래 상대방인 위 최유성이 원고로부터 그 대리인인 위 김천수를 통하여 위 부동산을 매수한 행위까지 무효가 된다고 할 수는 없을 것이다.",
+      "quote_sha256": "ee57585c45ae889b7c68b9d2754b225f4cce5e616c80e574d27f0604fcd990e6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "94다54108",
+      "decision_on": "1995-08-11",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=112335",
+      "retrieved_at": "2026-11-20",
+      "quote": "원심은, 그 거시 증거에 의하여 원고가 판시 소외인들과 도박을 하던 중 그 도박장소에서 장소료를 징수하거나 고리로 돈을 빌려주던 소외 1로부터 도박자금으로 합계 금 3억원을 차용하고, 그 차용금 채무의 담보를 위하여 원고 소유의 이 사건 부동산에 관하여 피고를 근저당권자로 한 채권최고액 금 4억원의 판시 근저당권설정등기를 마친 사실을 확정한 다음, 소외 1이 원고에게 도박자금을 대여하고 또한 원고가 그 차용금의 담보를 위하여 근저당권을 설정한 행위는 모두 반사회질서의 법률행위로서 무효라고 판단하고, 원고는 사업자금이 필요하다고 하여 소외 1을 속이고 도박장으로 유인하여 위 금원을 차용하였으니 급여자의 불법성보다 수령자인 원고의 불법성이 현저히 커서 위 대차계약과 등기는 유효하다는 피고의 주장에 대하여, 이를 인정할 증거가 없다는 등의 이유로 배척하고 있는 바, 관계증거와 기록에 의하여 살펴보면 원심의 위와 같은 사실인정과 판단은 모두 수긍이 가고, 거기에 소론과 같이 채증법칙 위반이나 심리미진으로 인한 사실오인, 이유불비, 반사회질서 행위에 관한 법리오해 등의 위법이 있다고 할 수 없으므로 이점들에 관한 논지는 이유 없다.",
+      "quote_sha256": "de5faba09b78828b396d0f0c14a69fb118a3c680c2e602d2c109b58707a0a838",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1964-07-21",
+      "case_number": "64다389",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=151264",
+      "retrieved_at": "2026-11-20",
+      "quote": "생각하건대 민법 제746조는 자기의 반사회적인 법률행위를 이유로 하여 법률의 보호를 구할 수 없다는 취지의 규정이므로 불법원인 급여자가 수익자 또는 제3자와의 약정에 의하여 그 급여의 대상으로서 급여물이 아닌 다른 물품의 지급을 받기로 하였을 경우라 할지라도 그 지급을 청구하는 원인으로서 당초의 불법원인 급여사실을 주장하게 되는 한 그 청구를 불법원인 급여의 반환청구의 범주에 속한다고 할 것이다. 그리고 원고의 본소 청구는 대부정조 12석으로 되어 있으나 원판결이 증거에 의하여 확정한 사실에 의하면 그 정조 12석은 소론에 적시될 바와 같이 원고가 피고 2에 대하여 도박자금으로서 대여하였던 금 15만원의 대상으로서 피고 2의 연대보증하에 피고 1로 부터 지급을 받기로 한 것이었은즉 원고가 피고 1에 대하여 위 정조의 지급을 청구함에는 의당 피고 2에 대한 도박자금의 대여사실을 주장하여야 할 것(원고는 본소에서 피고 1에 대하여 정조를 대부하였던 것이라고 주장하였을 뿐이 었다)이니만큼 본소의 청구 원인 사실이 원판시와 같은 것이라면 그 청구를 불법원인 급여의 반환을 구하는 것이라고 아니할 수 없다. 그런데 원판결이 피고 1이 원고에 대하여 위 도박자금의 대여사실과는 관계없이 원인없는 위 정조 12석의 반환을 약정하였던것 같은 판시로서 원고의 본소 청구를 인용하였음은 불법원인 급여에 관한 법리의 오해로 인한 이유불비의 위법을 면치 못할 것이니 위 논지는 이유 있다.",
+      "quote_sha256": "10d81e3c12164ad2d31e060b509a2a13e22ac61f6026b8aaacf666a5f0cc4411",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "보기 순서 ①–⑤ | 2008 원문: ○ ○ ○ ○ × | 2026-11-20 원문: ○ ○ ○ ○ × (○ 참, × 거짓).",
+    "⑤만 틀리다. 도박자금 대여의 무효와 불법원인급여, 제3자에 대한 처분 효력은 별개다. 94다40147은 도박채무 변제에 충당하는 부분과 처분대리권 수여를 구별했다. 명의신탁에 관한 2019년 전합 사안이 아니다.",
+    "현행성 확인(2026-11-20): 국가법령정보센터 법령 연혁·시행본 및 판례 전체검색, 선고일 내림차순. 검색어 “도박자금 불법원인급여 대여” (총 7건). 검색 결과와 인용 판결의 판단 범위를 대조한 것으로, 모든 후속 판결이 없다는 뜻은 아니다.",
+    "버전 대조(MST): 민법 79107 → 284415.",
+    "작성자 조치: 94다40147에 따라 ⑤ 처분수권의 유효를 유지한다. ②는 대주가 도박자금으로 내준 대여 원금의 대체급부조차 불법원인급여의 반환으로 본 64다389의 적용 문단을 추가하고 제746조만의 연결은 보조로 내렸다."
+  ],
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "23ba89a069ea5837eefa3169373080ea610debbf6249422d6aa86c96a6ebc922"
+}

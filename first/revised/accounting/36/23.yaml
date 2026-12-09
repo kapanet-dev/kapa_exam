@@ -1,0 +1,158 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "2d96fd8d6d58cf30e522f0d670d9da19b862becb9ac9161c66f33261dda7d152",
+  "context_sha256": "a5964916aa84751322a5db7e83b2b53c56df94dc5cd4f0e6b988d6f23567ef1a",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1033",
+      "paragraph": "31",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9874&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "당기순손익 및 가중평균유통보통주\n식수를 조정한다.",
+      "quote_sha256": "34f61cfde2bead2f3975cdcbaf2ca39c502143876dff08e23f8dcabfa4f87e8f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1033",
+      "paragraph": "44",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9874&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "기본주\n당이익을 최대한 희석할 수 있도록 희석효과가 가장 큰 잠재적보\n통주부터 순차적으로 고려한다.",
+      "quote_sha256": "a28cf47d793c938e45bdb442b8f18e42aa2392dbe47757f04b7062a0cc7f9119",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1033",
+      "paragraph": "43",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9874&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "반희석성 잠재적보통주는 전환, 행사 또는 기타의 발행이 이루어\n지지 않는다고 가정한다.",
+      "quote_sha256": "33902771cf4ba398880c020f7e6885a9d113ca4ce1226664b670a6b5e4754eeb",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2025-04-05 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점: 증분 EPS 옵션 0, 신주인수권부사채 50, 전환우선주 1,900, 전환사채 2,833.33. 순서대로 1,000,000/200=5,000 → 1,010,000/400=2,525 → 1,200,000/500=2,400. 전환사채 포함 시 1,625,000/650=2,500 증가로 제외. ①.",
+    "판본 대조 — 제1033호 31·43·44의 발췌는 2009년 말·시험 전 KASB 2023년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9570&fileSeq=1) 및 현행에 있다. 제1115호에 따른 후속 개정은 인용한 희석·반희석 계산 문언을 바꾸지 않았다."
+  ],
+  "content_sha256": "d8fddaae13ad2cd56105739afe27513abeb4f3fd485a421fa709b8eb160d8180"
+}

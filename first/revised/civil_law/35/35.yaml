@@ -1,0 +1,279 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "627b93e8d45b75da06f68e77bf7e83529b4ca5b72e03e9ca147236d8347571ac",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제320조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J320:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①타인의 물건 또는 유가증권을 점유한 자는 그 물건이나 유가증권에 관하여 생긴 채권이 변제기에 있는 경우에는 변제를 받을 때까지 그 물건 또는 유가증권을 유치할 권리가 있다.",
+      "quote_sha256": "73c7506a870388939b90e1be31f26b886155d4de98df1b2ecb4878a49da705e5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제320조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J320:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 규정은 그 점유가 불법행위로 인한 경우에 적용하지 아니한다.",
+      "quote_sha256": "f8ed4717457f3984502434aad9552ecfdc67197c5814aadb0ae8dfcc213decca",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2023-08-31",
+      "case_number": "2019다295278",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=238633",
+      "retrieved_at": "2026-11-21",
+      "quote": "유치권은 점유하는 물건으로써 유치권자의 피담보채권에 대한 우선적 만족을 확보하여 주는 법정담보물권이다(민법 제320조 제1항, 상법 제58조). 한편 유치권자가 민법 제324조 제2항을 위반하여 유치물 소유자의 승낙 없이 유치물을 임대한 경우 유치물의 소유자는 이를 이유로 민법 제324조 제3항에 의하여 유치권의 소멸을 청구할 수 있다. 민법 제324조에서 정한 유치권소멸청구는 유치권자의 선량한 관리자의 주의의무 위반에 대한 제재로서 채무자 또는 유치물의 소유자를 보호하기 위한 규정이므로, 특별한 사정이 없는 한 민법 제324조 제2항을 위반한 임대행위가 있은 뒤에 유치물의 소유권을 취득한 제3자도 유치권소멸청구를 할 수 있다.",
+      "quote_sha256": "0845808a5ea4dde68a66749776ccb24b0f5066e26b865e4fed96252be4d9f300",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2012-02-09",
+      "case_number": "2011다72189",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=160681",
+      "retrieved_at": "2026-11-21",
+      "quote": "甲 주식회사가 건물신축 공사대금 일부를 지급받지 못하자 건물을 점유하면서 유치권을 행사해 왔는데, 그 후 乙이 경매절차에서 건물 중 일부 상가를 매수하여 소유권이전등기를 마친 다음 甲 회사의 점유를 침탈하여 丙에게 임대한 사안에서, 乙의 점유침탈로 甲 회사가 점유를 상실한 이상 유치권은 소멸하고, 甲 회사가 점유회수의 소를 제기하여 승소판결을 받아 점유를 회복하면 점유를 상실하지 않았던 것으로 되어 유치권이 되살아나지만, 위와 같은 방법으로 점유를 회복하기 전에는 유치권이 되살아나는 것이 아님에도, 甲 회사가 상가에 대한 점유를 회복하였는지를 심리하지 아니한 채 점유회수의 소를 제기하여 점유를 회복할 수 있다는 사정만으로 甲 회사의 유치권이 소멸하지 않았다고 본 원심판결에 점유상실로 인한 유치권 소멸에 관한 법리오해의 위법이 있다고 한 사례.",
+      "quote_sha256": "73f8f042cb2bc5ec1b33d5d521b022fde3b44d6d27719479e1df67d1778b6c0d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2023-07-13",
+      "case_number": "2022다265093",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=235935",
+      "retrieved_at": "2026-11-21",
+      "quote": "위와 같이 민법 제367조에 의한 우선상환은 제3취득자가 경매절차에서 배당받는 방법으로 민법 제203조 제1항, 제2항에서 규정한 비용에 관하여 경매절차의 매각대금에서 우선변제받을 수 있다는 것이지 이를 근거로 제3취득자가 직접 저당권설정자, 저당권자 또는 경매절차 매수인 등에 대하여 비용상환을 청구할 수 있는 권리가 인정될 수 없다. 따라서 제3취득자는 민법 제367조에 의한 비용상환청구권을 피담보채권으로 주장하면서 유치권을 행사할 수 없다.",
+      "quote_sha256": "6c4e40e5f92bfcfd5a7966522584dd397eb045c79615a4c00103d6211357651e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2008-04-11",
+      "case_number": "2007다27236",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=69376",
+      "retrieved_at": "2026-11-21",
+      "quote": "채무자를 직접점유자로 하여 채권자가 간접점유하는 경우에도 유치권이 성립하는지 여부(소극)",
+      "quote_sha256": "0a4e5e8b6a6dddf44bc4adfd7cfe5c4f679ade2c5c19db543e076f3b3dac062e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제320조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J320:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①타인의 물건 또는 유가증권을 점유한 자는 그 물건이나 유가증권에 관하여 생긴 채권이 변제기에 있는 경우에는 변제를 받을 때까지 그 물건 또는 유가증권을 유치할 권리가 있다.",
+      "quote_sha256": "73c7506a870388939b90e1be31f26b886155d4de98df1b2ecb4878a49da705e5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제320조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J320:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 규정은 그 점유가 불법행위로 인한 경우에 적용하지 아니한다.",
+      "quote_sha256": "f8ed4717457f3984502434aad9552ecfdc67197c5814aadb0ae8dfcc213decca",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제35회 시험일 2024-04-06 시행법을 적용한다. 공식 정답 3.",
+    "12345 순서(O 참·해당, X 거짓·비해당, ? 직접 판단 유보). 시험일: X X O X X / 2026-11-21: X X O X X.",
+    "민법 시험일 시행본(MST 246569)과 현행본(MST 284415)의 해당 문언을 대조했다. 시행일은 인용 조항의 제정·개정법 부칙 기준이다.",
+    "2026-11-21 국가법령정보센터의 사건번호·쟁점별 조회와 상세 판결문에서 확인한 범위이다. 후속 판례의 전수 확인은 아니다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "46449c837f7d331036ad287f2d6954369e96627c5a0ed56c8f7697db90af386b"
+}

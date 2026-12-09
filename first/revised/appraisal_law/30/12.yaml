@@ -1,0 +1,507 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "02e3a01f79b06252d5a785b6ee03d035df391bea7c3302407486730d29baa3e6",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제71조제1항제3호",
+      "promulgation_number": "대통령령 제29284호",
+      "promulgated_on": "2018-11-13",
+      "effective_on": "2003-01-01",
+      "mst": "205158",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=205158&efYd=20190222&target=eflaw&type=XML&OC=law",
+      "quote": "3. 제1종일반주거지역안에서 건축할 수 있는 건축물 : 별표 4에 규정된 건축물",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "e7e7705a99157ff038a82024227e8d413862e669e17414e913d7c6093ea5f9f1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제71조제1항제3호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J71:0",
+      "quote": "3. 제1종일반주거지역안에서 건축할 수 있는 건축물 : 별표 4에 규정된 건축물",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "e7e7705a99157ff038a82024227e8d413862e669e17414e913d7c6093ea5f9f1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "별표 4 제1호가목",
+      "promulgation_number": "대통령령 제29284호",
+      "promulgated_on": "2018-11-13",
+      "effective_on": "2003-01-01",
+      "mst": "205158",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=205158&efYd=20190222&target=eflaw&type=XML&OC=law",
+      "quote": "가. 「건축법 시행령」 별표 1 제1호의 단독주택",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "d4ac00a503da1d7c4b901fb39ec45d69e275c1f339b550cc03c67868e1d86baf",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "별표 4 제1호나목",
+      "promulgation_number": "대통령령 제29284호",
+      "promulgated_on": "2018-11-13",
+      "effective_on": "2003-01-01",
+      "mst": "205158",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=205158&efYd=20190222&target=eflaw&type=XML&OC=law",
+      "quote": "나. 「건축법 시행령」 별표 1 제2호의 공동주택(아파트를 제외한다)",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "290b2125e1bba43325c575823afe2f8396474e6c0d6379aac43ba932beaea76e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "별표 4 제1호다목",
+      "promulgation_number": "대통령령 제29284호",
+      "promulgated_on": "2018-11-13",
+      "effective_on": "2003-01-01",
+      "mst": "205158",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=205158&efYd=20190222&target=eflaw&type=XML&OC=law",
+      "quote": "다. 「건축법 시행령」 별표 1 제3호의 제1종 근린생활시설",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "c753c3fdc0e6090ec9b98f666ed54caa898cdc254fe4af6319e748842feb362c",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "별표 4 제1호마목",
+      "promulgation_number": "대통령령 제29284호",
+      "promulgated_on": "2018-11-13",
+      "effective_on": "2003-01-01",
+      "mst": "205158",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=205158&efYd=20190222&target=eflaw&type=XML&OC=law",
+      "quote": "마. 「건축법 시행령」 별표 1 제11호의 노유자시설",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "a3debb39b32223e74bbd6be9a5b3eb11006b5b5cb6f2e0095ee6740780526aca",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제1호다목",
+      "promulgation_number": "대통령령 제29548호",
+      "promulgated_on": "2019-02-12",
+      "effective_on": "1999-05-09",
+      "mst": "207830",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=207830&efYd=20190215&target=eflaw&type=XML&OC=law",
+      "quote": "다. 다가구주택: 다음의 요건을 모두 갖춘 주택으로서 공동주택에 해당하지 아",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "b52bef2ac6f223ce37f52748cc7bc8e21509accee9f27ed9706414b5a2b23ec3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제2호다목",
+      "promulgation_number": "대통령령 제29548호",
+      "promulgated_on": "2019-02-12",
+      "effective_on": "1988-03-01",
+      "mst": "207830",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=207830&efYd=20190215&target=eflaw&type=XML&OC=law",
+      "quote": "다. 다세대주택: 주택으로 쓰는 1개 동의 바닥면적 합계가 660제곱미터 이하",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "5c75bc0ec346f1238d9859e0a2549fe6130e97e697ae3decd34982fd3ae2b4b6",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "별표 4 제1호가목",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J18650959",
+      "quote": "가. 「건축법 시행령」 별표 1 제1호의 단독주택",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "d4ac00a503da1d7c4b901fb39ec45d69e275c1f339b550cc03c67868e1d86baf",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "별표 4 제1호나목",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J18650959",
+      "quote": "나. 「건축법 시행령」 별표 1 제2호의 공동주택(아파트를 제외한다)",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "290b2125e1bba43325c575823afe2f8396474e6c0d6379aac43ba932beaea76e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "별표 4 제1호다목",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J18650959",
+      "quote": "다. 「건축법 시행령」 별표 1 제3호의 제1종 근린생활시설",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "c753c3fdc0e6090ec9b98f666ed54caa898cdc254fe4af6319e748842feb362c",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "별표 4 제1호마목",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J18650959",
+      "quote": "마. 「건축법 시행령」 별표 1 제11호의 노유자시설",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "a3debb39b32223e74bbd6be9a5b3eb11006b5b5cb6f2e0095ee6740780526aca",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제1호다목",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "1999-05-09",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291715&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "quote": "다. 다가구주택: 다음의 요건을 모두 갖춘 주택으로서 공동주택에 해당하지 아",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "b52bef2ac6f223ce37f52748cc7bc8e21509accee9f27ed9706414b5a2b23ec3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "별표 1 제2호다목",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "1988-03-01",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291715&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "quote": "다. 다세대주택: 주택으로 쓰는 1개 동의 바닥면적 합계가 1천제곱미터 미만이",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "ad719371e204ac752465775b83a5cbf9db6196c375a2ce73b461c74b9f5e7995",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 3,
+  "issue_history": [],
+  "content_sha256": "1eeb4a12165544053290e9d43ed264b389fc5dc735480ec312345bf3dcea3518",
+  "open_points": [
+    "두 시점 풀이(2019-03-02 시험일 시행본 → 2026-11-21 시행본; O=참·해당, X=거짓·비해당, ?=직접 근거 미완): OOXOO → OOXOO. 건축법 시행령 제36817호 별표 1 개정은 부칙 제1조ㆍ제3조에 따라 2026-11-12 이후 신청ㆍ신고분에 적용된다. 다가구ㆍ다세대의 세부 규모 기준은 바뀌었으나 용도 분류와 국토계획법 시행령 별표 4의 허용 여부는 그대로이다. 인용한 건축법 시행령 별표 1은 각 분류 행의 시작 부분이다.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "규범 시행일 — 제71조제1항제3호: 2003-01-01. 제정령 제71조 및 별표 연결. 대통령령 제17816호 부칙 제1조 및 본문(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101) 대조.",
+    "규범 시행일 — 별표 4 제1호가목, 별표 4 제1호나목, 별표 4 제1호다목: 2003-01-01. 제정령 별표 4·6 제1호의 해당 주택·근린생활시설 또는 고등학교 허용 여부; 인용 조호·다른 대상의 추가는 이 판단과 무관. 대통령령 제17816호 부칙 제1조 및 본문(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945271) 대조.",
+    "규범 시행일 — 별표 4 제1호마목: 2003-01-01. 제정령 별표 제1호에서 당시 건축법 시행령 별표 1 제8호사목의 아동·노인 및 그 밖의 복지시설을 허용. 대통령령 제17816호 부칙 제1조 및 본문(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945271) 대조.",
+    "별표 연혁 — 제19647호 부칙은 공포일인 2006-08-17부터 시행한다. 이 판본(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=75244&efYd=20060817#J14678649)에서 별표 4 제1호마목과 별표 6 제1호바목에 ‘노유자시설’을 별도로 열거했다. 직전 판본(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=75132&efYd=20060805#J14672743)과 제정령은 교육연구 및 복지시설의 세목을 인용했다. 제정 당시 건축법 시행령 별표 1 제8호사목(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58267&efYd=20030101#J17305847)은 아동·노인 및 그 밖의 복지시설을 열거한다. 제19466호의 별표 1 제11호(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=73934&efYd=20060509#J8207458)로 분리된 분류를 제19647호가 인용한 것으로, 보기의 해당 용도군 허용은 이미 제정령에 있었다.",
+    "시행일 | basis[1] | 국토의 계획 및 이용에 관한 법률 시행령 제71조제1항제3호 | choice:1:historical,choice:2:historical,choice:3:historical,choice:4:historical,choice:5:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 같은 계보 조문연혁의 제정령부터 인용한 판단 문언이 이어짐. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380151&chrClsCd=010202",
+    "시행일 | basis[2] | 국토의 계획 및 이용에 관한 법률 시행령 제71조제1항제3호 | choice:1:direct,choice:2:direct,choice:3:direct,choice:4:direct,choice:5:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 1차 확인 기록의 근거와 동일. 대상·범위 근거는 위 원기록 참조.",
+    "시행일 | basis[3] | 국토의 계획 및 이용에 관한 법률 시행령 별표 4 제1호가목 | choice:1:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945271 | 같은 대장 내 다른 시점 발췌의 조문 및 판단 문언이 일치함; 1차 확인 근거를 동일하게 적용.",
+    "시행일 | basis[4] | 국토의 계획 및 이용에 관한 법률 시행령 별표 4 제1호나목 | choice:2:historical,choice:3:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945271 | 같은 대장 내 다른 시점 발췌의 조문 및 판단 문언이 일치함; 1차 확인 근거를 동일하게 적용.",
+    "시행일 | basis[5] | 국토의 계획 및 이용에 관한 법률 시행령 별표 4 제1호다목 | choice:4:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945271 | 같은 대장 내 다른 시점 발췌의 조문 및 판단 문언이 일치함; 1차 확인 근거를 동일하게 적용.",
+    "시행일 | basis[6] | 국토의 계획 및 이용에 관한 법률 시행령 별표 4 제1호마목 | choice:5:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945271 | 같은 대장 내 다른 시점 발췌의 조문 및 판단 문언이 일치함; 1차 확인 근거를 동일하게 적용.",
+    "시행일 | basis[7] | 건축법 시행령 별표 1 제1호다목 | choice:1:historical | 1999-05-09 | 대통령령 제16284호 부칙 제1항 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8509 | 제15802호 1998-05-23 시행판 별표 1과 신구대조: 종전 별표 단독주택 항목에 없던 다가구주택을 단독주택의 하위 유형으로 수록. 제36817호가 층수·면적을 완화했으나 유형 분류는 유지. 직전 별표 https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=86446321&bylClsCd=110201",
+    "시행일 | basis[8] | 건축법 시행령 별표 1 제2호다목 | choice:2:historical | 1988-03-01 | 대통령령 제12403호 부칙 제1항 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8367 | 구 부표의 공동주택에 다세대주택을 독립 항목으로 신설. 제12022호 시행판 부표 1쪽에는 연립주택·아파트만 열거; 제13655호의 별표 1에서 분류 유지. 제36817호는 2026-11-12부터 면적 기준을 바꿨지만 공동주택 소속은 유지. 종전 부표 https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=140604103&bylClsCd=110201",
+    "시행일 | basis[9] | 국토의 계획 및 이용에 관한 법률 시행령 별표 4 제1호가목 | choice:1:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945271 | 1차 확인 기록의 근거와 동일. 대상·범위 근거는 위 원기록 참조.",
+    "시행일 | basis[10] | 국토의 계획 및 이용에 관한 법률 시행령 별표 4 제1호나목 | choice:2:direct,choice:3:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945271 | 1차 확인 기록의 근거와 동일. 대상·범위 근거는 위 원기록 참조.",
+    "시행일 | basis[11] | 국토의 계획 및 이용에 관한 법률 시행령 별표 4 제1호다목 | choice:4:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945271 | 1차 확인 기록의 근거와 동일. 대상·범위 근거는 위 원기록 참조.",
+    "시행일 | basis[12] | 국토의 계획 및 이용에 관한 법률 시행령 별표 4 제1호마목 | choice:5:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945271 | 1차 확인 기록의 근거와 동일. 대상·범위 근거는 위 원기록 참조.",
+    "시행일 | basis[13] | 건축법 시행령 별표 1 제1호다목 | choice:1:direct | 1999-05-09 | 대통령령 제16284호 부칙 제1항 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8509 | 제15802호 1998-05-23 시행판 별표 1과 신구대조: 종전 별표 단독주택 항목에 없던 다가구주택을 단독주택의 하위 유형으로 수록. 제36817호가 층수·면적을 완화했으나 유형 분류는 유지. 직전 별표 https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=86446321&bylClsCd=110201",
+    "시행일 | basis[14] | 건축법 시행령 별표 1 제2호다목 | choice:2:direct | 1988-03-01 | 대통령령 제12403호 부칙 제1항 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8367 | 구 부표의 공동주택에 다세대주택을 독립 항목으로 신설. 제12022호 시행판 부표 1쪽에는 연립주택·아파트만 열거; 제13655호의 별표 1에서 분류 유지. 제36817호는 2026-11-12부터 면적 기준을 바꿨지만 공동주택 소속은 유지. 종전 부표 https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=140604103&bylClsCd=110201",
+    "독립 검토 — model:gpt-6.2-astra가 판단 규범의 시행일, 부칙·연혁 및 정답을 대조하여 수락했다."
+  ]
+}

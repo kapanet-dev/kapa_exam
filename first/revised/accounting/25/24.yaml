@@ -1,0 +1,160 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "7f87baa3b3967b1706862182d3f6966c1829808eec6d659b537cded71f16c5c0",
+  "context_sha256": "7ab15dd7bbb7e7f73a9dabd6cda2a192accea1ccdfeb4b653cfa0eea5397b99a",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "32",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "복합금융상품 전체의 공정가치에서 금융부채의 공정가치를\n차감하여 결정한다",
+      "quote_sha256": "ea7802d4e3a49620f2a2a20f9e11fba07949deca37fe944a3025e335828034c9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "32",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=628&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "복합금융상품 전체의 공정가치에서 금융부채의 공정가치를 차감하여 결정한다",
+      "quote_sha256": "f42b92b63976895a0ee1aa342a06dac4a6dd652cb7adbb79919a562bfb6cf535",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG31",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "전환권이 없는 채무상품에 적용되는 그 시점의 시장이자\n율로 할인한다",
+      "quote_sha256": "d2425e63a2d6bcc973dbecd198eb343d1ebc146a034614daa9d4d80c44ee071e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "당시·현행: 계약상 확정 채무 1,000,000과 쿠폰 60,000을 9%로 할인: 708,430+194,383.2=902,813.2. 확정 수량 자기주식 전환권(잔여)은 1,000,000−902,813.2=97,186.8(④).",
+    "비교일: 시행공고일 2014-03-28 / 현행 2026-11-21. KASB 연혁의 연말 통합본은 해당 문단의 시행시점·경과규정과 구분하였다.",
+    "판본 대조 — 제1032호 32는 공고일 전 2012BV 본문과 현행에서 같다. AG31의 후속 공정가치 관련 개정은 97J 및 제1113호 C1(2013-01-01 이후 개시연도)에 따른다.",
+    "현행 판본 계보 미확정 — basis[3](제1032호 AG31): 97J는 규범 개정일을 정하지만 2012·2014 통합본과 현행의 한국어 어순이 달라 그 인용 문언의 최초 적용일은 별도로 확인하지 못했다.",
+    "판단 규범 시행일 대조 — 제1032호 AG31: 2010년 말 본문 AG31⑴부터 전환권 없는 비교채무의 시장이자율로 계약현금흐름을 할인한다. 한97A.1의 의무 적용일을 기록했으며, 97J·제1113호 C1은 이후 공정가치 관련 개정이다. 어순이 바뀐 현행 한글 발췌의 최초 적용일은 미확인 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1)."
+  ],
+  "content_sha256": "dc15521e263ef0c52338f3230e3d946a16b7348dba3666a37a1027c954710b6d"
+}

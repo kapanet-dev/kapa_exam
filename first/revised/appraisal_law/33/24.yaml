@@ -1,0 +1,183 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "69389b3f4b085f2b759ccc834d8f877000108e8c684a8e6b43cac0ee0b745ff2",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제2조제1항제19호",
+      "promulgation_number": "법률 제18825호",
+      "promulgated_on": "2022-02-03",
+      "effective_on": "2022-02-03",
+      "mst": "239991",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=239991&efYd=20220203&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "19. \"고층건축물\"이란 층수가 30층 이상이거나 높이가 120미터 이상인 건축물을 말한다.",
+      "quote_sha256": "87c7dde66e7c702da783d037b1f88bbbe68795f3ff46795a12e3a9ec14a00cf9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제2조제1항제19호",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2026-11-12",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288701&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "19. \"고층건축물\"이란 층수가 30층 이상이거나 높이가 120미터 이상인 건축물을 말한다.",
+      "quote_sha256": "87c7dde66e7c702da783d037b1f88bbbe68795f3ff46795a12e3a9ec14a00cf9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제2조제1항제5호",
+      "promulgation_number": "법률 제18825호",
+      "promulgated_on": "2022-02-03",
+      "effective_on": "2022-02-03",
+      "mst": "239991",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=239991&efYd=20220203&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. \"지하층\"이란 건축물의 바닥이 지표면 아래에 있는 층으로서 바닥에서 지표면까지 평균높이가 해당 층 높이의 2분의 1 이상인 것을 말한다.",
+      "quote_sha256": "1c0eda22b81fb1f4d9e56148544b64149d9d3a0dc7efa296001de46fb12382e1",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제2조제1항제5호",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2026-11-12",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288701&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. \"지하층\"이란 건축물의 바닥이 지표면 아래에 있는 층으로서 바닥에서 지표면까지 평균높이가 해당 층 높이의 2분의 1 이상인 것을 말한다.",
+      "quote_sha256": "1c0eda22b81fb1f4d9e56148544b64149d9d3a0dc7efa296001de46fb12382e1",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(판단 대상 진위): 시험일 2022-04-02 1 X / 2 X / 3 O / 4 X / 5 X; 현행 2026-11-21 1 X / 2 X / 3 O / 4 X / 5 X. 정답 3번 유지."
+  ],
+  "content_sha256": "15c25fdace1ff63f047f1e75ca2f0e02e460623c228a80277cd465cdb10f631b"
+}

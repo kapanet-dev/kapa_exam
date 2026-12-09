@@ -1,0 +1,60 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "28",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "appraisal_theory/28/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-highest",
+      "secondary": [
+        "appraisal-theory-cost"
+      ],
+      "confidence": "low",
+      "reason": "최유효이용 분석 20점과 분석 유형 비교 10점이 중심이고 원가방식 적용은 독립 요구다."
+    },
+    {
+      "id": "appraisal_theory/28/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-reconcile",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "시산가액 조정의 근거·전제·결과 표시를 묻는다."
+    },
+    {
+      "id": "appraisal_theory/28/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-purpose-app",
+      "secondary": [
+        "appraisal-theory-types"
+      ],
+      "confidence": "low",
+      "reason": "관리처분계획 종후자산 평가의 기준가치와 평가방식상 성격을 동점으로 묻는다."
+    },
+    {
+      "id": "appraisal_theory/28/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.1-terra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-theory-intangible",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "영업권과 상가권리금을 비교한다."
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

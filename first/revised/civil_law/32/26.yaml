@@ -1,0 +1,189 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "1134cd4e43c41c9cf2361466d2c4daaf245aa9f97693770a50dd096748a5205b",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2010-05-27",
+      "case_number": "2006다84171",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=144233",
+      "retrieved_at": "2026-11-21",
+      "quote": "[3] 건물 각 층의 구분소유자들은 다른 층 소유자들과 사이에 상호명의신탁을 해지하는 한편으로, 건물에 대하여 구분건물로 건축물대장의 전환등록절차 및 등기부의 구분등기절차를 마치고 각 층별로 상호간에 자기가 신탁받은 공유지분 전부를 이전하는 방식으로 건물에 대한 구분소유적 공유관계를 해소할 수 있다.",
+      "quote_sha256": "19feeb6181b55c5d54ab341a1790d91ac7b74de81cadc272308044a1550a826d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1994-01-28",
+      "case_number": "93다49871",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200438",
+      "retrieved_at": "2026-11-21",
+      "quote": "갑과 을이 대지를 각자 특정하여 매수하여 배타적으로 점유하여 왔으나 분필이 되어 있지 아니한 탓으로 그 특정부분에 상응하는 지분소유권이전등기만을 경료하였다면 그 대지의 소유관계는 처음부터 구분소유적 공유관계에 있다 할 것이고, 또한 구분소유적 공유관계에 있어서는 통상적인 공유관계와는 달리 당사자 내부에 있어서는 각자가 특정매수한 부분은 각자의 단독 소유로 되었다 할 것이므로, 을은 위 대지 중 그가 매수하지 아니한 부분에 관하여는 갑에게 그 소유권을 주장할 수 없어 위 대지 중 을이 매수하지 아니한 부분지상에 있는 을 소유의 건물부분은 당초부터 건물과 토지의 소유자가 서로 다른 경우에 해당되어 그에 관하여는 관습상의 법정지상권이 성립될 여지가 없다.",
+      "quote_sha256": "bb0b5d5092356952af5ed3ba6c9f4f028f71fe572c5548d846b671b502c2a72c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2008-02-15",
+      "case_number": "2006다68810, 68827",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=85543",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 1필지의 토지의 위치와 면적을 특정하여 2인 이상이 구분소유하기로 하는 약정을 하고 그 구분소유자의 공유로 등기하는 이른바 구분소유적 공유관계에 있어서, 각 구분소유적 공유자가 자신의 권리를 타인에게 처분하는 경우 중에는 구분소유의 목적인 특정 부분을 처분하면서 등기부상의 공유지분을 그 특정 부분에 대한 표상으로서 이전하는 경우와 등기부의 기재대로 1필지 전체에 대한 진정한 공유지분으로서 처분하는 경우가 있을 수 있고, 이 중 전자의 경우에는 그 제3자에 대하여 구분소유적 공유관계가 승계되나, 후자의 경우에는 제3자가 그 부동산 전체에 대한 공유지분을 취득하고 구분소유적 공유관계는 소멸한다.",
+      "quote_sha256": "b2d0a9ca014127f0baf2db1a93ceadf7a7129a965cb12944512b2a7e1b6aa90f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1994-02-08",
+      "case_number": "93다42986",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199763",
+      "retrieved_at": "2026-11-21",
+      "quote": "1필지의 토지 중 일부를 특정하여 매수하고 다만 그 소유권이전등기는 그 필지 전체에 관하여 공유지분권이전등기를 한 경우에는 그 특정부분 이외의 부분에 관한 등기는 상호 명의신탁을 하고 있는 것으로서, 그 지분권자는 내부관계에 있어서는 특정부분에 한하여 소유권을 취득하고 이를 배타적으로 사용, 수익할 수 있고, 다른 구분소유자의 방해행위에 대하여는 소유권에 터잡아 그 배제를 구할 수 있으나, 외부관계에 있어서는 1필지 전체에 관하여 공유관계가 성립되고 공유자로서의 권리만을 주장할 수 있는 것이므로, 제3자의 방해행위가 있는 경우에는 자기의 구분소유 부분뿐 아니라 전체토지에 대하여 공유물의 보존행위로서 그 배제를 구할 수 있다.",
+      "quote_sha256": "d6b5c00ae4ff4cd4fb61f4fae1f609644cba9171c4fccfd06bc0546e23a54ac3",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2008-02-15",
+      "case_number": "2006다68810, 68827",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=85543",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 1필지의 토지의 위치와 면적을 특정하여 2인 이상이 구분소유하기로 하는 약정을 하고 그 구분소유자의 공유로 등기하는 이른바 구분소유적 공유관계에 있어서, 각 구분소유적 공유자가 자신의 권리를 타인에게 처분하는 경우 중에는 구분소유의 목적인 특정 부분을 처분하면서 등기부상의 공유지분을 그 특정 부분에 대한 표상으로서 이전하는 경우와 등기부의 기재대로 1필지 전체에 대한 진정한 공유지분으로서 처분하는 경우가 있을 수 있고, 이 중 전자의 경우에는 그 제3자에 대하여 구분소유적 공유관계가 승계되나, 후자의 경우에는 제3자가 그 부동산 전체에 대한 공유지분을 취득하고 구분소유적 공유관계는 소멸한다. 이는 경매에서도 마찬가지이므로, 전자에 해당하기 위하여는 집행법원이 공유지분이 아닌 특정 구분소유 목적물에 대한 평가를 하게 하고 그에 따라 최저경매가격을 정한 후 경매를 실시하여야 하며, 그러한 사정이 없는 경우에는 1필지에 관한 공유자의 지분에 대한 경매목적물은 원칙적으로 1필지 전체에 대한 공유지분이라고 봄이 상당하다.",
+      "quote_sha256": "427973e15744e628ee5d72f0d999524a3cd15af67098b14f535ceee47741181a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 3번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 OOXOO / 2026-11-21 OOXOO.",
+    "특정 부분을 표상하는 지분과 진정한 공유지분의 승계 효과가 다르다. 제3자 방해의 배제는 전체 토지에 가능하다."
+  ],
+  "content_sha256": "28b317cdd73dc5f0c6d254c6b161fcd5c88ebf3bdec1cb91479f4c91a02f37c9"
+}

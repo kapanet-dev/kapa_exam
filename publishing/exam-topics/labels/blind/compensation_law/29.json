@@ -1,0 +1,47 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "29",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "compensation_law/29/01",
+      "printed": 1,
+      "primary": "compensation-law-livelihood",
+      "secondary": [
+        "compensation-law-indirect"
+      ],
+      "confidence": "high",
+      "reason": "임시주거 제공과 포기각서에도 세입자 주거이전비를 청구할 수 있는지(30점)가 사업구역 밖 휴업보상(10점)에 앞선다."
+    },
+    {
+      "id": "compensation_law/29/02",
+      "printed": 2,
+      "primary": "compensation-law-sanctions",
+      "secondary": [
+        "compensation-law-litigation"
+      ],
+      "confidence": "high",
+      "reason": "명의대여 등을 이유로 한 법정 징계절차(20점)가 취소소송 중 처분사유 추가(10점)에 앞선다."
+    },
+    {
+      "id": "compensation_law/29/03",
+      "printed": 3,
+      "primary": "compensation-law-individual",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "비준표로 산정한 가격을 인근 지가와의 균형 검증에 따라 조정할 수 있는지를 묻는다."
+    },
+    {
+      "id": "compensation_law/29/04",
+      "printed": 4,
+      "primary": "compensation-law-disclosure-committee",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "중앙부동산가격공시위원회 자체의 구성·심의 기능을 직접 묻는다."
+    }
+  ],
+  "gaps": []
+}

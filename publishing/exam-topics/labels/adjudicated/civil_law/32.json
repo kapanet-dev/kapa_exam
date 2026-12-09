@@ -1,0 +1,73 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "civil_law/32/01",
+      "decision": "blind",
+      "primary": "civil-law-real-right",
+      "secondary_accepted": [
+        "civil-law-sources",
+        "civil-law-unincorporated-association"
+      ],
+      "reason": "⑤는 미등기 양수인에게 관습물권이 인정되는지, ①·③·④는 관습의 효력, ②는 종중의 구성원 자격을 묻는다."
+    },
+    {
+      "id": "civil_law/32/03",
+      "decision": "blind",
+      "primary": "civil-law-protected",
+      "secondary_accepted": [],
+      "reason": "①은 한정후견을 개시할 때 법원이 보호 대상자 본인의 의사를 고려해야 하는지 묻는다."
+    },
+    {
+      "id": "civil_law/32/05",
+      "decision": "blind",
+      "primary": "civil-law-corporation",
+      "secondary_accepted": [
+        "civil-law-liquidation"
+      ],
+      "reason": "④는 기본재산 편입에 대한 허가, ⑤는 청산종결등기 후에도 잔무 범위에서 청산법인이 존속하는지 묻는다."
+    },
+    {
+      "id": "civil_law/32/08",
+      "decision": "blind",
+      "primary": "civil-law-objects",
+      "secondary_accepted": [
+        "civil-law-mortgage"
+      ],
+      "reason": "④의 미분필 토지 일부의 독립성과 달리 ⑤는 저당권의 효력이 종물에 미쳐 경매로 함께 이전되는지 묻는다."
+    },
+    {
+      "id": "civil_law/32/13",
+      "decision": "blind",
+      "primary": "civil-law-mistake",
+      "secondary_accepted": [
+        "civil-law-invalid"
+      ],
+      "reason": "③의 정오는 사기뿐 아니라 허가 전 계약의 유동적 무효가 취소를 배제하는지에 달려 있고 ②는 강박에 의한 무효를 묻는다."
+    },
+    {
+      "id": "civil_law/32/17",
+      "decision": "blind",
+      "primary": "civil-law-conditions",
+      "secondary_accepted": [
+        "civil-law-invalid",
+        "civil-law-tolling",
+        "civil-law-unauthorized"
+      ],
+      "reason": "②의 기한도래와 대조해 무권대리 추인·토지거래 허가·시효완성·취소 각 효과의 소급 여부를 따로 판별한다."
+    },
+    {
+      "id": "civil_law/32/24",
+      "decision": "blind",
+      "primary": "civil-law-possession",
+      "secondary_accepted": [
+        "civil-law-possessory-return",
+        "civil-law-prescription"
+      ],
+      "reason": "④는 간접점유의 성립 근거, ①과 ②는 간접점유에 의한 시효취득과 사기 인도 후 점유회수를 묻는다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

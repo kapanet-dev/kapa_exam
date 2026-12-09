@@ -1,0 +1,47 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "34",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "appraisal_theory/34/01",
+      "printed": 1,
+      "primary": "appraisal-theory-income",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "직접환원과 DCF의 가정·원금회수 차이 및 확률적 DCF의 보완을 묻는다."
+    },
+    {
+      "id": "appraisal_theory/34/02",
+      "printed": 2,
+      "primary": "appraisal-theory-region",
+      "secondary": [
+        "appraisal-theory-purpose-app"
+      ],
+      "confidence": "medium",
+      "reason": "지역요인의 구획·비교 적정성에만 15점을 명시하고 기준가치 일반론과 택지비 기준가치의 합산 15점은 나누지 않는다."
+    },
+    {
+      "id": "appraisal_theory/34/03",
+      "printed": 3,
+      "primary": "appraisal-theory-ethics",
+      "secondary": [
+        "appraisal-theory-report"
+      ],
+      "confidence": "medium",
+      "reason": "동점 중 담보평가 독립성과 확보수단을 먼저 묻고 내부 심사자의 역할을 별도로 묻는다."
+    },
+    {
+      "id": "appraisal_theory/34/04",
+      "printed": 4,
+      "primary": "appraisal-theory-data",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "비교법 자체보다 다세대주택 거래사례 자료의 적격 요건을 직접 묻는다."
+    }
+  ],
+  "gaps": []
+}

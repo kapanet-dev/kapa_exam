@@ -1,0 +1,422 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "b1cab974341c42d4b251f6bf2106aaafcde59ab493f7a166c0f066cc616c0cdc",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1994-01-25",
+      "case_number": "93다16338",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200454",
+      "retrieved_at": "2026-11-21",
+      "quote": "근저당권이 설정된 후에 그 부동산의 소유권이 제3자에게 이전된 경우에는 현재의 소유자가 자신의 소유권에 기하여 피담보채무의 소멸을 원인으로 그 근저당권설정등기의 말소를 청구할 수 있음은 물론이지만, 근저당권설정자인 종전의 소유자도 근저당권설정계약의 당사자로서 근저당권소멸에 따른 원상회복으로 근저당권자에게 근저당권설정등기의 말소를 구할 수 있는 계약상 권리가 있으므로 이러한 계약상 권리에 터잡아 근저당권자에게 피담보채무의 소멸을 이유로 하여 그 근저당권설정등기의 말소를 청구할 수 있다고 봄이 상당하고, 목적물의 소유권을 상실하였다는 이유만으로 그러한 권리를 행사할 수 없다고 볼 것은 아니다.",
+      "quote_sha256": "1f4944104719d55f84edf99845eaec0d3803b12b1aa987b4403ab466075f64f7",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2016-06-28",
+      "case_number": "2015다38170",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=183466",
+      "retrieved_at": "2026-11-21",
+      "quote": "물상보증인이 하나의 특정채권 중 일부를 담보하기 위하여 자기 소유 부동산에 근저당권을 설정한 후 채무자가 일부 변제한 경우, 특정채권의 일부가 변제에 따라 소멸하는지 여부(원칙적 적극) 및 이때 일부 변제로 인하여 소멸하고 남은 채권이 근저당권의 피담보채권 부분을 초과하면 물상보증인의 책임 범위는 감축되지 않는지 여부(적극)",
+      "quote_sha256": "4143831bc2b6e3cf9bdc280941367e8fbdc2954e9c747a34331d2db65dab7575",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2022-03-31",
+      "case_number": "2017다276631",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=233031",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 압류채권자 이외의 채권자에 의한 배당요구의 종기를 제3채무자가 공탁의 사유를 신고한 때까지로 제한하고 있는 민사집행법 제247조 제1항 제1호의 취지 및 위 규정이 물상대위권 행사에도 적용되는지 여부(적극)",
+      "quote_sha256": "846e4df571242725d1e62791e1347ba3ea6aca35ca55b0b6d628541ade16aa13",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제356조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J356:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당권자는 채무자 또는 제삼자가 점유를 이전하지 아니하고 채무의 담보로 제공한 부동산에 대하여 다른 채권자보다 자기채권의 우선변제를 받을 권리가 있다.",
+      "quote_sha256": "5dadcc42e09215a4604727d54f26c3548a35555c6f219b4590032a65ec896c53",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제356조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J356:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당권자는 채무자 또는 제삼자가 점유를 이전하지 아니하고 채무의 담보로 제공한 부동산에 대하여 다른 채권자보다 자기채권의 우선변제를 받을 권리가 있다.",
+      "quote_sha256": "5dadcc42e09215a4604727d54f26c3548a35555c6f219b4590032a65ec896c53",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제360조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J360:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당권은 원본, 이자, 위약금, 채무불이행으로 인한 손해배상 및 저당권의 실행비용을 담보한다. 그러나 지연배상에 대하여는 원본의 이행기일을 경과한 후의 1년분에 한하여 저당권을 행사할 수 있다.",
+      "quote_sha256": "9e310f77dd0558bc0c5c812a26332e9729825d700d6fb957da634bfb84bb1e9f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제360조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J360:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당권은 원본, 이자, 위약금, 채무불이행으로 인한 손해배상 및 저당권의 실행비용을 담보한다. 그러나 지연배상에 대하여는 원본의 이행기일을 경과한 후의 1년분에 한하여 저당권을 행사할 수 있다.",
+      "quote_sha256": "9e310f77dd0558bc0c5c812a26332e9729825d700d6fb957da634bfb84bb1e9f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제357조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J357:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①저당권은 그 담보할 채무의 최고액만을 정하고 채무의 확정을 장래에 보류하여 이를 설정할 수 있다. 이 경우에는 그 확정될 때까지의 채무의 소멸 또는 이전은 저당권에 영향을 미치지 아니한다.",
+      "quote_sha256": "17ed56cbc5e1933e60e6d43a8beacfb754316229f43316aeeb3b409d39f7a842",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제357조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J357:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①저당권은 그 담보할 채무의 최고액만을 정하고 채무의 확정을 장래에 보류하여 이를 설정할 수 있다. 이 경우에는 그 확정될 때까지의 채무의 소멸 또는 이전은 저당권에 영향을 미치지 아니한다.",
+      "quote_sha256": "17ed56cbc5e1933e60e6d43a8beacfb754316229f43316aeeb3b409d39f7a842",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제77조",
+      "promulgation_number": "법률 제536호",
+      "promulgated_on": "1960-01-01",
+      "effective_on": "1960-01-01",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J77:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "등기관이 일정한 금액을 목적으로 하지 아니하는 채권을 담보하기 위한 저당권설정의 등기를 할 때에는 그 채권의 평가액을 기록하여야 한다.",
+      "quote_sha256": "be73079acaee2e3a882477705787ca74203629260d9c3814e2af86f76f885a0e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=59914&efYd=19600101#J143:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제77조",
+      "promulgation_number": "법률 제536호",
+      "promulgated_on": "1960-01-01",
+      "effective_on": "1960-01-01",
+      "mst": "197881",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=197881&efYd=20171013#J77:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "등기관이 일정한 금액을 목적으로 하지 아니하는 채권을 담보하기 위한 저당권설정의 등기를 할 때에는 그 채권의 평가액을 기록하여야 한다.",
+      "quote_sha256": "be73079acaee2e3a882477705787ca74203629260d9c3814e2af86f76f885a0e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=59914&efYd=19600101#J143:0"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-05-12",
+      "case_number": "90다8855",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=203256",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 저당권의 피담보채무의 범위에 관하여 민법 제360조가 지연배상에 대하여는 원본의 이행기일을 경과한 후의 1년분에 한하여 저당권을 행사할 수 있다고 규정하고 있는 것은 저당권자의 제3자에 대한 관계에서의 제한이며 채무자나 저당권설정자가 저당권자에 대하여 대항할 수 있는 것이 아니고, 민법 제360조가 양도담보의 경우에 준용된다고 하여도 마찬가지로 해석하여야 할 것인 만큼, 양도담보의 채무자가 양도담보권자에 대하여 민법 제360조에 따른 피담보채권의 제한을 주장할 수는 없는 것이다.",
+      "quote_sha256": "33e65b0de46d7ee2c0ef458dadfb8838c9006f7ddf14654a8a8782e09d79c488",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1999-05-14",
+      "case_number": "98다62688",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=195100",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 민법 제370조, 제342조에 의한 저당권자의 물상대위권의 행사는 민사소송법 제733조에 의하여 담보권의 존재를 증명하는 서류를 집행법원에 제출하여 채권압류 및 전부명령을 신청하거나, 민사소송법 제580조에 의하여 배당요구를 하는 방법에 의하여 하는 것인바, 이는 늦어도 민사소송법 제580조 제1항에서 규정하고 있는 배당요구의 종기까지 하여야 하는 것이고, 저당권자의 물상대위권은 어디까지나 그 권리실행의사를 저당권자 스스로 법원에 명확하게 표시하는 방법으로 저당권자 자신에 의하여 행사되어야 하는 것이지, 저당권자 아닌 다른 채권자나 제3채무자의 태도나 인식만으로 저당권자의 권리행사를 의제할 수는 없으므로, 저당권자 아닌 다른 채권자나 제3채무자가 저당권의 존재와 피담보채무액을 인정하고 있고, 나아가 제3채무자가 채무액을 공탁하고 공탁사유를 신고하면서 저당권자를 피공탁자로 기재하는 한편 저당권의 존재를 증명하는 서류까지 제출하고 있다 하더라도 그것을 저당권자 자신의 권리행사와 같이 보아 저당권자가 그 배당절차에서 다른 채권자들에 우선하여 배당 받을 수 있는 것으로 볼 수 없으며, 저당권자로서는 제3채무자가 공탁사유신고를 하기 이전에 스스로 담보권의 존재를 증명하는 서류를 제출하여 물상대위권의 목적채권을 압류하거나 법원에 배당요구를 한 경우에 한하여 공탁금으로부터 우선배당을 받을 수 있을 뿐이다.",
+      "quote_sha256": "959ecc9190dc762f55d3a3d9246f46a9fb761d7fc92ec0df4ecc0dc61fa97a9e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고 제2020-053호로 연기된 2020-06-13 시험 시행일 현재 시행 중인 법률을 적용한다(당초 3월 7일이 아님). 원정답 1.",
+    "지연배상 1년분은 저당권 행사의 범위에 관한 제한이다. 물상보증인이 채무자처럼 인적 변제의무를 진다는 뜻이 아니다.",
+    "⑤는 설정등기 시의 평가액을 기록하는 부동산등기법 제77조에 반한다. 배당기일과 배당요구 종기도 구별한다.",
+    "판단 순서 ①②③④⑤ (O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 2020-06-13 OXXXX / 2026-11-21 OXXXX.",
+    "2026-11-21 국가법령정보센터의 공식 원문을 대조한 작성자 초안이다. 쟁점별로 확인한 범위이며 후속 판결을 망라한 독립 검증은 아니다.",
+    "⑤: 제정 부동산등기법 제143조는 일정한 금액을 목적으로 하지 않는 채권을 담보할 때 저당권설정등기 신청서에 채권의 가격을 적도록 했다. 2011-10-13 시행된 제77조는 등기관이 설정등기 때 평가액을 기록한다고 표현한다. 이행할 때의 시가가 아니라 설정등기 단계에서 가액을 정한다는 점은 같다."
+  ],
+  "content_sha256": "9cde1816afbc0e86796ef131f31ff7bb1123d3575c87f546f33511f3c541fc6b"
+}

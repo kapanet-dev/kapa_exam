@@ -1,0 +1,60 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "30",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "appraisal_practice/30/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-enterprise",
+      "secondary": [
+        "appraisal-practice-rights"
+      ],
+      "confidence": "low",
+      "reason": "기업가치 25점과 영업권 5점은 같은 말단이고 특허권 유효잔존수명·기술기여도에 의한 특허권 가치는 별도 10점이다."
+    },
+    {
+      "id": "appraisal_practice/30/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-comp-land",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "공원조성 편입 토지에 대한 보상액 하나를 산정한다. 사업 영향·공원 저촉과 표준지 공시연도 판단은 보상 산출의 조건이다."
+    },
+    {
+      "id": "appraisal_practice/30/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-feasibility",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "기존 상가 취득·철거부터 신축·임대·처분까지 개발계획이 타당한지 판단한다. 각 시점 가치는 비용편익 검토의 입력이다."
+    },
+    {
+      "id": "appraisal_practice/30/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-comparison",
+      "secondary": [
+        "appraisal-practice-income"
+      ],
+      "confidence": "low",
+      "reason": "임대차 승계 사례의 사정보정률과 계약·시장임료에 의한 환원율 차이가 각 5점이다. 첫 요구를 대표로 한다."
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

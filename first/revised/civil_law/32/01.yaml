@@ -1,0 +1,217 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "f6786c74577ae0952cf63eca270739d8e7383113462e9fabbea06fc2daf3c068",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-07-21",
+      "case_number": "2002다1178",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193822",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 사회의 거듭된 관행으로 생성된 사회생활규범이 관습법으로 승인되었다고 하더라도 사회 구성원들이 그러한 관행의 법적 구속력에 대하여 확신을 갖지 않게 되었다거나, 사회를 지배하는 기본적 이념이나 사회질서의 변화로 인하여 그러한 관습법을 적용하여야 할 시점에 있어서의 전체 법질서에 부합하지 않게 되었다면 그러한 관습법은 법적 규범으로서의 효력이 부정될 수밖에 없다.",
+      "quote_sha256": "7e50ce3c43ad28ceeee1c2058ed7d5a4ccc62073cbb02e502cc57966b0baf30e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2016-07-29",
+      "case_number": "2016다214483, 214490",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=183056",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 미등기 무허가건물의 양수인이라도 소유권이전등기를 마치지 않는 한 건물의 소유권을 취득할 수 없고, 소유권에 준하는 관습상의 물권이 있다고도 할 수 없으므로, 미등기 무허가건물의 양수인은 소유권에 기한 방해제거청구를 할 수 없다.",
+      "quote_sha256": "75153f354632eb04a99b662c776e9f4727f99023fa7e9867f3331ef2e580a6c1",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제1조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J1:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "민사에 관하여 법률에 규정이 없으면 관습법에 의하고 관습법이 없으면 조리에 의한다.",
+      "quote_sha256": "510baaa2fced2943b71de3e207297694342e8f866db08653b46a2a733de9bc79",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제1조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J1:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "민사에 관하여 법률에 규정이 없으면 관습법에 의하고 관습법이 없으면 조리에 의한다.",
+      "quote_sha256": "510baaa2fced2943b71de3e207297694342e8f866db08653b46a2a733de9bc79",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-07-21",
+      "case_number": "2002다1178",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193822",
+      "retrieved_at": "2026-11-21",
+      "quote": "[4] [다수의견] 종중이란 공동선조의 분묘수호와 제사 및 종원 상호간의 친목 등을 목적으로 하여 구성되는 자연발생적인 종족집단이므로, 종중의 이러한 목적과 본질에 비추어 볼 때 공동선조와 성과 본을 같이 하는 후손은 성별의 구별 없이 성년이 되면 당연히 그 구성원이 된다고 보는 것이 조리에 합당하다.",
+      "quote_sha256": "7a1475333c512d24788cdfe5440ab653f84d256bc641138baedc11baaa2f9d93",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1983-06-14",
+      "case_number": "80다3231",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=97725",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 관습법이란 사회의 거듭된 관행으로 생성한 사회생활규범이 사회의 법적 확신과 인식에 의하여 법적 규범으로 승인·강행되기에 이르른 것을 말하고, 사실인 관습은 사회의 관행에 의하여 발생한 사회생활규범인 점에서 관습법과 같으나 사회의 법적 확신이나 인식에 의하여 법적 규범으로서 승인된 정도에 이르지 않은 것을 말하는 바, 관습법은 바로 법원으로서 법령과 같은 효력을 갖는 관습으로서 법령에 저촉되지 않는 한 법칙으로서의 효력이 있는 것이며, 이에 반하여 사실인 관습은 법령으로서의 효력이 없는 단순한 관행으로서 법률행위의 당사자의 의사를 보충함에 그치는 것이다.",
+      "quote_sha256": "92ed62bc3c4bcf4b9729845dac5a7918d2729302af0b20b17ec551ecf03ae030",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 5번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 OOOOX / 2026-11-21 OOOOX.",
+    "고유 종중은 성별을 가리지 않고 성년 후손으로 구성된다. 사실인 관습은 법원이 아니라 당사자의 의사를 보충한다."
+  ],
+  "content_sha256": "4461f1f5501a388ca9a6902dbbc41053dee0da00593c966beb80922fce46169a"
+}

@@ -1,0 +1,250 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "c61b4d0834e197bb66160fc3f2a232437970724c5d0e529d4c8aee7afd5f0ad6",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제30조제1호가목(2)",
+      "promulgation_number": "대통령령 제23502호",
+      "promulgated_on": "2012-01-06",
+      "effective_on": "2003-01-01",
+      "mst": "121615",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=121615&efYd=20120201#J30:0",
+      "quote": "(2) 제2종전용주거지역 : 공동주택 중심의 양호한 주거환경을 보호하기 위하여 필요한 지역",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "40eb524d45f55ca25e88f6ec5fbe11556e861b5b1641b4536e6bf970ab54cffb",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제30조제2호다목",
+      "promulgation_number": "대통령령 제23502호",
+      "promulgated_on": "2012-01-06",
+      "effective_on": "2003-01-01",
+      "mst": "121615",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=121615&efYd=20120201#J30:0",
+      "quote": "다. 근린상업지역 : 근린지역에서의 일용품 및 서비스의 공급을 위하여 필요한 지역",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "338bfd57eb1fe7fe666d0306dbb8ea147b49ded09e95e37c3713a79842de78d5",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제30조제4호나목",
+      "promulgation_number": "대통령령 제23502호",
+      "promulgated_on": "2012-01-06",
+      "effective_on": "2003-01-01",
+      "mst": "121615",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=121615&efYd=20120201#J30:0",
+      "quote": "나. 생산녹지지역 : 주로 농업적 생산을 위하여 개발을 유보할 필요가 있는 지역",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "a1ae4ce6c6308553cfd124ffb01bd254d8c2c616f7a3fdee32c52756c428d955",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제30조제1항제1호가목(2)",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J30:0",
+      "quote": "(2) 제2종전용주거지역 : 공동주택 중심의 양호한 주거환경을 보호하기 위하여 필요한 지역",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "40eb524d45f55ca25e88f6ec5fbe11556e861b5b1641b4536e6bf970ab54cffb",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제30조제1항제2호다목",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J30:0",
+      "quote": "다. 근린상업지역 : 근린지역에서의 일용품 및 서비스의 공급을 위하여 필요한 지역",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "338bfd57eb1fe7fe666d0306dbb8ea147b49ded09e95e37c3713a79842de78d5",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제30조제1항제4호나목",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J30:0",
+      "quote": "나. 생산녹지지역 : 주로 농업적 생산을 위하여 개발을 유보할 필요가 있는 지역",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "a1ae4ce6c6308553cfd124ffb01bd254d8c2c616f7a3fdee32c52756c428d955",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "open_points": [
+    "진위(보기 순서): 출제 당시 X X X O X / 현행 원문 X X X O X.",
+    "출제 당시 기준: 제23회 공고일 2012-03-30 현재 시행 법령(시험일 2012-07-01).",
+    "정답 행의 ㉠ㆍ㉡ㆍ㉢을 모두 확인. 그 외 행은 일치하지 않는 칸의 정의로 배제.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "규범 시행일 — 제30조제1항제1호가목(2), 제30조제1항제2호다목, 제30조제1항제4호나목: 2003-01-01. 제정령 제30조의 동일 용도지역 정의; 현행 제1항으로 번호 정리. 대통령령 제17816호 부칙 제1조 및 본문(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101) 대조.",
+    "시행일 검토표 {\"ref\":\"basis:1\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제30조제1호가목(2)\",\"mst\":\"121615\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"해당 용도지역 정의; 현행은 제1항 아래로 번호 정리\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=121615&joSeq=83718577&chrClsCd=010202\",\"targets\":[\"choice:1\",\"choice:2\",\"choice:3\",\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:2\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제30조제2호다목\",\"mst\":\"121615\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"해당 용도지역 정의; 현행은 제1항 아래로 번호 정리\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=121615&joSeq=83718577&chrClsCd=010202\",\"targets\":[\"choice:4\",\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:3\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제30조제4호나목\",\"mst\":\"121615\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"해당 용도지역 정의; 현행은 제1항 아래로 번호 정리\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=121615&joSeq=83718577&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:4\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제30조제1항제1호가목(2)\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"선행 대장의 제정령 대조 기록 보존\",\"targets\":[\"choice:1\",\"choice:2\",\"choice:3\",\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:5\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제30조제1항제2호다목\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"선행 대장의 제정령 대조 기록 보존\",\"targets\":[\"choice:4\",\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:6\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제30조제1항제4호나목\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"선행 대장의 제정령 대조 기록 보존\",\"targets\":[\"choice:4\"]}",
+    "독립 검토 — model:gpt-6.2-astra가 판단 규범의 시행일, 부칙·연혁 및 정답을 대조하여 수락했다."
+  ],
+  "content_sha256": "ff09712bdce9243ae11cf410ad32a405bad397aa4c5353f1615abad51f305a54",
+  "review_state": "accepted",
+  "revision": 3,
+  "issue_history": []
+}

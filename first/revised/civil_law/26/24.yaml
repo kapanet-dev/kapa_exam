@@ -1,0 +1,214 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "e464f98c75a2e75992aefcb2d170d7f8c9888237ef65bf0ef4842fe69f87d9ba",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제204조제3항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J204:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③제1항의 청구권은 침탈을 당한 날로부터 1년내에 행사하여야 한다.",
+      "quote_sha256": "ef8e46aa8991762163af9acc35c7cab4213c4b53ddd2666a5215530ead33a16e",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제204조제3항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J204:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③제1항의 청구권은 침탈을 당한 날로부터 1년내에 행사하여야 한다.",
+      "quote_sha256": "ef8e46aa8991762163af9acc35c7cab4213c4b53ddd2666a5215530ead33a16e",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1999-03-18",
+      "case_number": "98다32175",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=165031",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] [다수의견] 부동산의 매수인이 그 부동산을 인도받은 이상 이를 사용·수익하다가 그 부동산에 대한 보다 적극적인 권리 행사의 일환으로 다른 사람에게 그 부동산을 처분하고 그 점유를 승계하여 준 경우에도 그 이전등기청구권의 행사 여부에 관하여 그가 그 부동산을 스스로 계속 사용·수익만 하고 있는 경우와 특별히 다를 바 없으므로 위 두 어느 경우에나 이전등기청구권의 소멸시효는 진행되지 않는다고 보아야 한다.",
+      "quote_sha256": "3dd89dfb4b937f31d37be4a71e02368baf53ee04660866146f4d7abafe92c418",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1999-03-18",
+      "case_number": "98다32175",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=165031",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 시효제도는 일정 기간 계속된 사회질서를 유지하고 시간의 경과로 인하여 곤란해지는 증거보전으로부터의 구제를 꾀하며 자기 권리를 행사하지 않고 소위 권리 위에 잠자는 자는 법적 보호에서 이를 제외하기 위하여 규정된 제도라 할 것인바, 부동산에 관하여 인도, 등기 등의 어느 한 쪽만에 대하여서라도 권리를 행사하는 자는 전체적으로 보아 그 부동산에 관하여 권리 위에 잠자는 자라고 할 수 없다 할 것이므로, 매수인이 목적 부동산을 인도받아 계속 점유하는 경우에는 그 소유권이전등기청구권의 소멸시효가 진행하지 않는다.",
+      "quote_sha256": "38cf4af128f55228e971f3d67ea7526229a3802be107deb8cc2f0828a9b3df5a",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-07-24",
+      "case_number": "91다40924",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=203054",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 부동산의 매수인이 매매목적물을 인도받아 사용수익하고 있는 경우에는 그 매수인의 이전등기청구권은 소멸시효에 걸리지 아니하나, 매수인이 그 목적물의 점유를 상실하여 더 이상 사용수익하고 있는 상태가 아니라면 그 점유상실시점으로부터 매수인의 이전등기청구권에 관한 소멸시효는 진행한다.",
+      "quote_sha256": "d09fc5c6a5b24668eca3272662883e4a30dda81536e75e9f3bdec10825d43b1b",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2023-09-21",
+      "case_number": "2023다249876",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=240309",
+      "retrieved_at": "2026-11-21",
+      "quote": "1.  부동산의 매수인이 매매목적물을 인도 받아 사용·수익하고 있는 경우 매수인의 이전등기청구권은 소멸시효에 걸리지 아니하나, 매수인이 그 목적물의 점유를 상실하여 더 이상 사용·수익하고 있는 상태가 아니라면 점유상실 시부터 매수인의 이전등기청구권에 관한 소멸시효가 진행함이 원칙이다(대법원 1992. 7. 24. 선고 91다40924 판결 참조). 다만 부동산의 매수인이 그 부동산을 인도받아 사용·수익하다가 이에 대한 보다 적극적인 권리 행사의 일환으로 다른 사람에게 그 부동산을 처분하고 점유를 승계하여 준 경우에는 그 이전등기청구권의 행사 여부에 관하여 그 부동산을 자신이 계속 사용·수익하고 있는 경우와 특별히 다르지 않으므로 이전등기청구권의 소멸시효는 진행되지 않는다고 보아야 한다(대법원 1999. 3. 18. 선고 98다32175 전원합의체 판결 참조).",
+      "quote_sha256": "9f5ee39315df1b5b0a6d6c9ca3c25ef9ede0a1ec248f1ab6caacdd9541a730d8",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고일 2015-03-27 현재 시행법. 시험일 2015-06-27. 공식 정답 1.",
+    "ㄱ부터 명제 순 (O=참·해당, X=거짓·비해당, ?=직접 판단 유보). 공고일 원문 OOXX / 기준일 원문 OOXX.",
+    "매수인의 자발적 점유승계와 침탈을 구별한다. ㄹ은 침탈일부터 1년을 경과했다.",
+    "2026-11-21 국가법령정보센터 사건번호·쟁점별 판례 목록과 개별 판결 원문을 대조했다. 후속 선례 전수조사 및 독립 검토는 별개다."
+  ],
+  "content_sha256": "d030cea0f54219f8dce880aff5b0a47746a8962dd68ffe8fe760939db30cfa62"
+}

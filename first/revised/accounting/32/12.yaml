@@ -1,0 +1,330 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "6a58802c534226e6d1bbdec6982c481343ed984263becfe9d2faf7aa9e3085b0",
+  "context_sha256": "7fd37d7a7016ac6705aa6b995b9754209bd8fd70b605ed006f45b47011ea0cdd",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "20",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "소유 투자부동산은 최초 인식시점에 원가로 측정한다.",
+      "quote_sha256": "fc54a971dd2d34b44e036f043f3f064464054675c649e80d4269fac91bf50d19",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "24",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "취득시점의\n현금가격상당액으로 한다.",
+      "quote_sha256": "af094b6c615d79261e85c8f675624a39c8d474feb347c06eb8ffee2e642173e9",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "33",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "모든 투자부동산을 공정가치로 측정한다.",
+      "quote_sha256": "fd3ad1868aa1a5e31120816235625d4aee3c81de5aad01d4d0f1616c669c7c7e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "35",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "투자부동산의 공정가치 변동으로 발생하는 손익은 발생한 기간의 당\n기손익에 반영한다",
+      "quote_sha256": "f514c82109b5d07f15243f900292c5f9f1a99936b72c0cc252de61f735329a2a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "65",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "해당일의 공정가치와 기존 장부금액의 차액은 당기손익으\n       로 인식한다.",
+      "quote_sha256": "a366a8ecee4a5faed335d33a05a22e11a49a494e7a2e27b27cf958fa00769a5e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "63",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "재\n       고자산의 장부금액과 대체시점의 공정가치의 차액은 당기손익으로\n       인식한다.",
+      "quote_sha256": "a39cc4917d655240a513b9f5a3313d246a4189865d05a0c8062c6412c85db3d5",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "20",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "소유 투자부동산은 최초 인식시점에 원가로 측정한다.",
+      "quote_sha256": "fc54a971dd2d34b44e036f043f3f064464054675c649e80d4269fac91bf50d19",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "24",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "취득시점의 현금가격상당액으로 한다.",
+      "quote_sha256": "35983f295a054be6653758cc2d149ae032617638aa2a6a4c0c70c5d9a02863ac",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "33",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "모든 투자부동산을 공정가치로 측정한다.",
+      "quote_sha256": "fd3ad1868aa1a5e31120816235625d4aee3c81de5aad01d4d0f1616c669c7c7e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "35",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "투자부동산의 공정가치 변동으로 발생하는 손익은 발생한\n기간의 당기손익에 반영한다.",
+      "quote_sha256": "eb1df729a746243cd56f490a01fbd88d310423f42cdbeda548d898908a29a8f6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "65",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "해당일의 공정가치와 기존 장부금액의 차액은 당기손익으로 인식한다.",
+      "quote_sha256": "789fd7c6fa51178f74e612d6a7d9509972d099060d916ace1eb1300e6b0d233f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 적용시점: 2021-04-24 (시험일). 00.tex 대조: 역년, 상장기업 K-IFRS 계속 적용, 주어진 원가·수치 중요, 미제시 사항·법인세효과는 원칙적으로 배제.",
+    "양 시점 ①②③⑤ 참, ④ 거짓. 소유분 최초 원가, 후불 원가=현금가격, FV모형 비상각, 완성일 차이는 당기손익, 재고→FV 투자부동산 차이도 당기손익.",
+    "당시부터 제1115호·제1109호·제1116호 시행(각각 C1, 한7.1.1, C1). 개정 개념체계 적용.",
+    "출제 당시 적용 문단 대조: 시험 전 KASB 2020년 5월 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1).",
+    "판본 대조 — 제1040호 20·24·33·35·65는 시험 전 2020년 5월 KASB 통합본과 현행에서 대조했다. 20의 ‘소유 투자부동산’ 문언은 85F와 제1116호 C1(2019-01-01)에 따른 것이다.",
+    "판본 계보 미확정 — basis[5,11](제1040호 65): 2009년 말의 ‘대체시점’과 달리 2012·2014 통합본부터 ‘해당일’ 표현이 있다. 85C·85F에는 65가 열거되지 않아 최초 문언 적용일은 미확인이다.",
+    "판단 규범 시행일 대조 — 제1040호 20: 2009년 말 본문 및 한85.1에서 투자부동산의 최초 원가 측정 확인. 현행 발췌의 사용권자산·항 번호·용어 변경은 소유 부동산 판단 규칙의 시행일과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "content_sha256": "d88b1ef097cf0bf5a7e1fe216f3f35d1fec3b1b81ff636f80f7c53c055842d9e"
+}

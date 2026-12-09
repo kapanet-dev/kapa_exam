@@ -1,0 +1,376 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "47a8d2eb5f00e8a4f804ee2c6f92f9b314233bded5eebdea4720385257ec2793",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제101조",
+      "promulgation_number": "법률 제13435호",
+      "promulgated_on": "2015-07-24",
+      "effective_on": "2015-07-24",
+      "mst": "173292",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=173292&efYd=20150724&target=law&type=XML&OC=law",
+      "quote": "제101조(이의절차) 이의의 신청은 대법원규칙으로 정하는 바에 따라 등기소에 이의신청서를 제출하는 방법으로 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "fdb43a37749e48518e773b8dea6a43e44109f5dedf7d9a81a9f7c139f2ca33aa",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제102조",
+      "promulgation_number": "법률 제13435호",
+      "promulgated_on": "2015-07-24",
+      "effective_on": "2015-07-24",
+      "mst": "173292",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=173292&efYd=20150724&target=law&type=XML&OC=law",
+      "quote": "제102조(새로운 사실에 의한 이의 금지) 새로운 사실이나 새로운 증거방법을 근거로 이의신청을 할 수는 없다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "2be890aff99f7dd30c2e0f8dc746a0629af31ef21e1afe02f7a6ddac70bd486a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제103조제1항",
+      "promulgation_number": "법률 제13435호",
+      "promulgated_on": "2015-07-24",
+      "effective_on": "2015-07-24",
+      "mst": "173292",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=173292&efYd=20150724&target=law&type=XML&OC=law",
+      "quote": "① 등기관은 이의가 이유 있다고 인정하면 그에 해당하는 처분을 하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "b5f526103fa7f6f5d9ae807885daaedd6078ea17fc2cb38d782f4f79b587b95d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제104조",
+      "promulgation_number": "법률 제13435호",
+      "promulgated_on": "2015-07-24",
+      "effective_on": "2015-07-24",
+      "mst": "173292",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=173292&efYd=20150724&target=law&type=XML&OC=law",
+      "quote": "제104조(집행 부정지) 이의에는 집행정지(執行停止)의 효력이 없다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "c2de0289ba02b4b4eec04ba2ae9bd5168928a29f2fa00a65bdcf4a7527a826fe",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제105조제2항",
+      "promulgation_number": "법률 제13435호",
+      "promulgated_on": "2015-07-24",
+      "effective_on": "2015-07-24",
+      "mst": "173292",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=173292&efYd=20150724&target=law&type=XML&OC=law",
+      "quote": "② 제1항의 결정에 대하여는 「비송사건절차법」에 따라 항고할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "66df07afce1eaaeb7ca382bc0b1ca4d0e015a4eaf8aa49257f7d64c8a58fa1cc",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제101조",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265377&efYd=20250131&target=law&type=XML&OC=law",
+      "quote": "제101조(이의신청의 방법) 제100조에 따른 이의신청(이하 이 장에서 \"이의신청\"이라 한다)은 대법원규칙으로 정하는 바에 따라 결정 또는 처분을 한 등기관이 속한 등기소에 이의신청서를 제출하거나 전산정보처리조직을 이용하여 이의신청정보를 보내는 방법으로 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "a2d585c36d7730b6f47bdaf05f1eb80d6fd1a236d29d81c49c45bb1946abec27",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기규칙",
+      "article": "제158조제1항",
+      "promulgation_number": "대법원규칙 제3298호",
+      "promulgated_on": "2026-11-03",
+      "effective_on": "2026-11-03",
+      "mst": "291555",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291555&efYd=20261103&target=law&type=XML&OC=law",
+      "quote": "① 법 제101조에 따라 등기소에 제출하는 이의신청서에는 이의신청인의 성명과 주소, 이의신청의 대상인 등기관의 결정 또는 처분, 이의신청의 취지와 이유, 그 밖에 대법원예규로 정하는 사항을 적고 신청인이 기명날인 또는 서명하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "83d093cfc138f8db96252ac8582c221a03ea1e637fb260cb8d9faf1045cfef22",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기규칙",
+      "article": "제158조제2항",
+      "promulgation_number": "대법원규칙 제3298호",
+      "promulgated_on": "2026-11-03",
+      "effective_on": "2026-11-03",
+      "mst": "291555",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291555&efYd=20261103&target=law&type=XML&OC=law",
+      "quote": "② 법 제101조에 따라 전산정보처리조직을 이용하여 이의신청을 하는 경우에는 제1항에서 정하는 사항을 작성하고 이의신청인의 인증서등을 함께 송신하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "bbdbfb42dbcd3936dda302fc6321d420163dd8d4670ebb3ef4372969f36f4c51",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제102조",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265377&efYd=20250131&target=law&type=XML&OC=law",
+      "quote": "제102조(새로운 사실에 의한 이의 금지) 새로운 사실이나 새로운 증거방법을 근거로 이의신청을 할 수는 없다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "2be890aff99f7dd30c2e0f8dc746a0629af31ef21e1afe02f7a6ddac70bd486a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제103조제1항",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265377&efYd=20250131&target=law&type=XML&OC=law",
+      "quote": "① 등기관은 이의가 이유 있다고 인정하면 그에 해당하는 처분을 하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "b5f526103fa7f6f5d9ae807885daaedd6078ea17fc2cb38d782f4f79b587b95d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제104조",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265377&efYd=20250131&target=law&type=XML&OC=law",
+      "quote": "제104조(집행 부정지) 이의에는 집행정지(執行停止)의 효력이 없다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "c2de0289ba02b4b4eec04ba2ae9bd5168928a29f2fa00a65bdcf4a7527a826fe",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제105조제2항",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265377&efYd=20250131&target=law&type=XML&OC=law",
+      "quote": "② 제1항의 결정에 대하여는 「비송사건절차법」에 따라 항고할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "66df07afce1eaaeb7ca382bc0b1ca4d0e015a4eaf8aa49257f7d64c8a58fa1cc",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "957482b92015a58ce7707dbe8dc4f5cffbd0dacdad0f2ed240b931af2596bebb",
+  "open_points": [
+    "두 시점 풀이(공고일 2015-12-11 현재 시행 법령 → 2026-11-21 현재 시행 법령; O=참·해당, X=거짓·비해당, ?=미확정): XXXOX → XXXOX.",
+    "①에 적힌 민사소송법에 따른 법원 직접 제출은 두 시점 모두 틀리다. 2025-01-31 이후 전산정보처리조직을 통한 신청 방법도 법률에 명시됐다."
+  ]
+}

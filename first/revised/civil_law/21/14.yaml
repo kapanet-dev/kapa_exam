@@ -1,0 +1,375 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "a49968488253ac4ba7e596403df07d6600dda5ad61316ee34fec71827e0aab77",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 3,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제18조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J18:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①생활의 근거되는 곳을 주소로 한다.",
+      "quote_sha256": "47579a367dca82590287ea54281ed0708ba06ee01f7904e4a6804d043b7bafcf",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제18조 제1항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J18:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①생활의 근거되는 곳을 주소로 한다.",
+      "quote_sha256": "47579a367dca82590287ea54281ed0708ba06ee01f7904e4a6804d043b7bafcf",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제18조 제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J18:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②주소는 동시에 두 곳 이상 있을 수 있다.",
+      "quote_sha256": "292d8fe9e42b0447bfb4d8015055335a54af9527dc51b9d91eb7062f9737f897",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제18조 제2항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J18:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②주소는 동시에 두곳이상 있을 수 있다.",
+      "quote_sha256": "d844ab9905753bb17b85a06f42e281f30a310fe627f49cd0873e4541b6cb6229",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제22조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J22:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①종래의 주소나 거소를 떠난 자가 재산관리인을 정하지 아니한 때에는 법원은 이해관계인이나 검사의 청구에 의하여 재산관리에 관하여 필요한 처분을 명하여야 한다. 본인의 부재 중 재산관리인의 권한이 소멸한 때에도 같다.",
+      "quote_sha256": "6cb6db7bf5ae1bcce53184e1283de482829c3d281b8e520c7efa7d47045bec49",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제22조 제1항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J22:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①종래의 주소나 거소를 떠난 자가 재산관리인을 정하지 아니한 때에는 법원은 이해관계인이나 검사의 청구에 의하여 재산관리에 관하여 필요한 처분을 명하여야 한다. 본인의 부재중 재산관리인의 권한이 소멸한 때에도 같다.",
+      "quote_sha256": "903b2501b1d529005799c573e1f37a4f6d92eaf517625ec129213ae302f5dea2",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제27조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J27:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①부재자의 생사가 5년간 분명하지 아니한 때에는 법원은 이해관계인이나 검사의 청구에 의하여 실종선고를 하여야 한다.",
+      "quote_sha256": "dedb2218f7cc62480c757a373bfc397658981338d4fbb4966838015aa0685284",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제27조 제1항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J27:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①부재자의 생사가 5년간 분명하지 아니한 때에는 법원은 이해관계인이나 검사의 청구에 의하여 실종선고를 하여야 한다.",
+      "quote_sha256": "dedb2218f7cc62480c757a373bfc397658981338d4fbb4966838015aa0685284",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제36조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J36:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "법인의 주소는 그 주된 사무소의 소재지에 있는 것으로 한다.",
+      "quote_sha256": "f9b20f72fce90e014fb16c6715552155c078bb6994d9651aed1fffc5dc49ba5f",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제36조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J36:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "법인의 주소는 그 주된 사무소의 소재지에 있는 것으로 한다.",
+      "quote_sha256": "f9b20f72fce90e014fb16c6715552155c078bb6994d9651aed1fffc5dc49ba5f",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "서울고등법원",
+      "decision_on": "2023-07-11",
+      "case_number": "2022누54278",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=238667",
+      "retrieved_at": "2026-11-21",
+      "quote": "민법 제18조 제1항은 ‘주소’를 ‘생활의 근거되는 곳’으로 정의하고 있는데, 여기서 ‘생활의 근거되는 곳’이란 생활관계의 중심이 되는 장소로서, 생계를 같이하는 가족 및 소재하는 자산의 유무 등 생활관계의 객관적 사실에 따라 판정함이 원칙이다",
+      "quote_sha256": "9543ee658226d156c9efb892edb9bd3bd59c39a2a667954d4138660f2d330a7a",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1984-03-27",
+      "case_number": "83누548",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=99063",
+      "retrieved_at": "2026-11-21",
+      "quote": "주소는 생활의 근거가 되는 곳으로 국내에서 생계를 같이하는 가족 및 국내에 소재하는 자산의 유무 등 생활관계의 객관적 사실에 따라 판정할 것이며",
+      "quote_sha256": "308d0c95de022494c5347ed84156c8fc0b691539afa48d7bdb7e3106728871cf",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "content_sha256": "5d1e5cd6a51fff834a0e20c27b21b2872b00c58f98e49ae2c33c7fc55c5711fd",
+  "open_points": [
+    "원문 판단(ㄱ–ㄹ) | 2010-04-30(공고일): 거짓 · 참 · 참 · 거짓 | 2026-11-21: 거짓 · 참 · 참 · 거짓.",
+    "확인 경로(2026-11-21): 국가법령정보센터 법령 연혁·현행 조문 대조.",
+    "보충 대조(2026-11-21, 국가법령정보센터): ㄱ은 민법 제18조의 객관적 생활근거 기준(2022누54278), ㄴ은 제22조의 종래 주소·거소 이탈과 제27조의 부재자 생사불명을 함께 읽는다. 주소 이탈만으로 실종을 선고하는 것은 아니다."
+  ]
+}

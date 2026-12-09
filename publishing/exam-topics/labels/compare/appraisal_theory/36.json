@@ -1,0 +1,118 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "36",
+  "rows": [
+    {
+      "id": "appraisal_theory/36/01",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "appraisal_theory/36/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-asset",
+        "secondary": [
+          "appraisal-theory-highest",
+          "appraisal-theory-comparison"
+        ],
+        "confidence": "low",
+        "reason": "일단지와 최유효이용 각 15점이므로 선행 일단지 대표; 거래사례 분석도 독립"
+      },
+      "blind": {
+        "id": "appraisal_theory/36/01",
+        "printed": 1,
+        "primary": "appraisal-theory-asset",
+        "secondary": [
+          "appraisal-theory-highest",
+          "appraisal-theory-data"
+        ],
+        "confidence": "medium",
+        "reason": "동점인 일단지 및 최유효이용 중 먼저 나온 일단지 성립을 대표로 두고 경제성 판정과 거래사례 검토를 따로 둔다."
+      }
+    },
+    {
+      "id": "appraisal_theory/36/02",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/36/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "overlay_proposer": "model:gpt-6.2-astra",
+        "decision_id": "appraisal-theory-purpose-app--reject",
+        "original_sha256": "73345214c8c5f2b7228fddf6b8652249035b17b7acbb8d097b35b1162d17b47d",
+        "primary": "appraisal-theory-purpose-app",
+        "secondary": [
+          "appraisal-theory-purpose"
+        ],
+        "confidence": "low",
+        "reason": "물음 2의 20점은 공시·보상·종전자산평가에서 각각 유의할 가치판정 기준이다. 복수평가는 전제이지 장단점이나 평가자 간 조정의 독립 요구가 아니다. 정의의 ‘경제적 가치’와 ‘판정’(물음 1, 10점)은 purpose 보조다."
+      },
+      "blind": {
+        "id": "appraisal_theory/36/02",
+        "printed": 2,
+        "primary": "appraisal-theory-purpose-app",
+        "secondary": [
+          "appraisal-theory-purpose"
+        ],
+        "confidence": "high",
+        "reason": "공시·보상·종전자산 평가의 목적별 가치판정 유의점(20점)이 정의상 경제적 가치·판정(10점)에 앞선다."
+      }
+    },
+    {
+      "id": "appraisal_theory/36/03",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "appraisal_theory/36/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-market-finance",
+        "secondary": [
+          "appraisal-theory-cycles"
+        ],
+        "confidence": "low",
+        "reason": "PF 부실위험과 침체기 거래사례 적용 각 10점, 먼저 나온 PF 대표"
+      },
+      "blind": {
+        "id": "appraisal_theory/36/03",
+        "printed": 3,
+        "primary": "appraisal-theory-market-finance",
+        "secondary": [
+          "appraisal-theory-comparison"
+        ],
+        "confidence": "medium",
+        "reason": "동점 중 PF 구조·침체기 부실위험을 먼저 묻고 거래사례비교법의 문제와 대응을 별도로 묻는다."
+      }
+    },
+    {
+      "id": "appraisal_theory/36/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/36/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-market-regulation",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "토지거래허가제의 시장 영향"
+      },
+      "blind": {
+        "id": "appraisal_theory/36/04",
+        "printed": 4,
+        "primary": "appraisal-theory-market-regulation",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "허가 요건이 아니라 토지거래허가제가 시장에 미치는 영향을 묻는다."
+      }
+    }
+  ]
+}

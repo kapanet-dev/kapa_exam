@@ -1,0 +1,198 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "6f07767439f2b9f0cde6df8213a132668d5b45359af4ba2947db90a000a96576",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제185조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J185:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "물권은 법률 또는 관습법에 의하는 외에는 임의로 창설하지 못한다.",
+      "quote_sha256": "d1a899aa17124b7ca1dae120517839e0f0590caca5917748f82a6679bd97b604",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제185조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J185:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "물권은 법률 또는 관습법에 의하는 외에는 임의로 창설하지 못한다.",
+      "quote_sha256": "d1a899aa17124b7ca1dae120517839e0f0590caca5917748f82a6679bd97b604",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2002-02-26",
+      "case_number": "2001다64165",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81312",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 민법 제185조는, \"물권은 법률 또는 관습법에 의하는 외에는 임의로 창설하지 못한다.\"고 규정하여 이른바 물권법정주의를 선언하고 있고, 물권법의 강행법규성은 이를 중핵으로 하고 있으므로, 법률(성문법과 관습법)이 인정하지 않는 새로운 종류의 물권을 창설하는 것은 허용되지 아니한다.",
+      "quote_sha256": "8d739c733893af7936f86207ac1bc98b20c19922b791cff0fda71a4a651a4672",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2002-02-26",
+      "case_number": "2001다64165",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81312",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 관습상의 사도통행권 인정이 물권법정주의에 위배된다고 본 사례.",
+      "quote_sha256": "c16550bb19fd8f78e7439b4c95540e5e417428fa537299d1eec4af31536210ba",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2006-10-27",
+      "case_number": "2006다49000",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194058",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 미등기 무허가건물의 양수인이라도 그 소유권이전등기를 경료하지 않는 한 그 건물의 소유권을 취득할 수 없고, 소유권에 준하는 관습상의 물권이 있다고도 할 수 없으며, 현행법상 사실상의 소유권이라고 하는 포괄적인 권리 또는 법률상의 지위를 인정하기도 어렵다.",
+      "quote_sha256": "e0317fcc7566a569459a981e1d7e080b8a50c4c0f38d92adb80ae4a52e7e1a82",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2019-03-02 시험일 현재 시행 법령(공고 제2018-167호). 공식 정답 3.",
+    "보기 ①–⑤ 순서. O=참·해당, X=거짓·비해당, ?=직접 근거 미완. 시험일 XXOXX / 2026-11-21 XXOXX.",
+    "2026-11-21 국가법령정보센터 판본별 본문·사건별 상세 원문 중 basis 기재 범위를 대조했다. 후속 판례 전수조사 및 독립 검토 전이다.",
+    "제185조는 관습법상 물권을 허용하지만 사도통행권 및 미등기 무허가건물 양수인의 소유권에 준하는 물권은 부정된다."
+  ],
+  "content_sha256": "2e4dfbf5fbfd5c75a28e5284afff82658513ec05b6431e938f85e93cc753d4b1"
+}

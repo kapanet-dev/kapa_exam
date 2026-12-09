@@ -1,0 +1,248 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "2e7ef9a3e4a4b52621882eec9a8a543ce0085bbe5bf4c7b335301df823a8a38b",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "80다2968",
+      "decision_on": "1982-07-27",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=96692",
+      "retrieved_at": "2026-11-21",
+      "quote": "매매계약이 합의해제된 경우에도 매수인에게 이전되었던 소유권은 당연히 매도인에게 복귀하는 것이므로 합의해제에 따른 매도인의 원상회복청구권은 소유권에 기한 물권적 청구권이라고 할 것이고 이는 소멸시효의 대상이 되지 아니한다.",
+      "quote_sha256": "961f40f8cc4a26414b2e1b59e917c24f117d5d5d94e1a47939ce8493b34ee13b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "80다2626",
+      "decision_on": "1982-01-19",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=207018",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 소멸시효의 기산점인 “권리를 행사할 수 있는 때”라 함은 권리를 행사함에 있어서 법률상의 장애(예, 이행기 미도래, 정지조건 미성취)가 없는 경우를 말하며, 권리자의 개인적 사정이나 법률지식의 부족, 권리존재의 부지 또는 채무자의 부재등 사실상 장애로 권리를 행사하지 못하였다 하여 시효가 진행하지 아니하는 것이 아니며, 이행기가 정해진 채권은 그 기한이 도래한 때부터 소멸시효가 진행한다.",
+      "quote_sha256": "62279755abd5850f144a7f78da92c4098321493056a459eebb27bb8137ee0db0",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2013다20571",
+      "decision_on": "2013-07-12",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=170617",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 민법 제163조 제1호에서 3년의 단기소멸시효에 걸리는 것으로 규정한 ‘1년 이내의 기간으로 정한 채권’이란 1년 이내의 정기로 지급되는 채권을 말한다.",
+      "quote_sha256": "2ac217395c93202254d512a062a9133a5b0e0ba6a6944d688998a0e1712254d1",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "92다40211",
+      "decision_on": "1992-12-22",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=603061",
+      "retrieved_at": "2026-11-21",
+      "quote": "채권의 소멸시효는 이행기가 도래한 때로부터 진행되지만 이행기일이 도래한 후에 채권자가 채무자에 대하여 기한을 유예한 경우에는 유예시까지 진행된 시효는 포기한 것으로서 유예한 이행기일로부터 다시 시효가 진행된다.",
+      "quote_sha256": "351fb11e3d122a5ff6e3fdeda71bd953e58fecd44d1ce93e44af87ccf7d2f157",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2009다39530",
+      "decision_on": "2009-09-24",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=139642",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 민사소송법 제474조, 민법 제165조 제2항에 의하면, 지급명령에서 확정된 채권은 단기의 소멸시효에 해당하는 것이라도 그 소멸시효기간이 10년으로 연장된다.",
+      "quote_sha256": "fca993e249fb12254757a677ba2e770945d8778c1fa4d17c46646c453c896f36",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제165조제3항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J165:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③전2항의 규정은 판결확정당시에 변제기가 도래하지 아니한 채권에 적용하지 아니한다.",
+      "quote_sha256": "56c116cc6c3b3b0d89fa5ff6d99b540ff46f6cb8aff6040b16a36de30824b010",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제165조제3항",
+      "promulgation_number": "법률 제20432호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265307",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265307&efYd=20250131#J165:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③전2항의 규정은 판결확정당시에 변제기가 도래하지 아니한 채권에 적용하지 아니한다.",
+      "quote_sha256": "56c116cc6c3b3b0d89fa5ff6d99b540ff46f6cb8aff6040b16a36de30824b010",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제36회 공식 정답 2. 시행계획에 따라 2025-04-05 현재 시행 법령을 적용했다. ①②③④⑤ 순서(O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 시험일 O X O O O / 2026-11-21 O X O O O.",
+    "민법 시험일 시행본(법률 제20432호, 2025-01-31 시행)과 기준일 시행본(법률 제21454호, 2026-03-17 시행)의 해당 조문을 대조했다. 제20432호 부칙 중 상속권 상실 선고 시행 특례는 인용 조문에 적용되지 않는다.",
+    "2026-11-21 국가법령정보센터에서 사건번호·쟁점별로 판례 원문을 대조했다. 후속 판결 전수 확인을 뜻하지 않는다.",
+    "시험 후 2025-07-24 선고된 2023다240299 전합은 완성 후 승인에 따른 포기 추정만 변경했다. 정지조건·이행기와 확정 지급명령의 시효기간은 변경 범위 밖이다."
+  ],
+  "content_sha256": "45c6fc61916bf8dfa0c519f9ffb8c080c027bcbfa7484e3f7c8bbc4b064e8d45"
+}

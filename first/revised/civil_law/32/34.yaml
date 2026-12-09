@@ -1,0 +1,277 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "0830e69057080574609dbd69afc95d231209ae1a6aa1c2894742e855d0e17103",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2000-06-09",
+      "case_number": "99다15122",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=229389",
+      "retrieved_at": "2026-11-21",
+      "quote": "전세권이 성립한 후 목적물의 소유권이 이전되는 경우에 있어서 전세권 관계가 전세권자와 전세권설정자인 종전 소유자와 사이에 계속 존속되는 것인지 아니면 전세권자와 목적물의 소유권을 취득한 신 소유자와 사이에 동일한 내용으로 존속되는지에 관하여 민법에 명시적인 규정은 없으나, 전세목적물의 소유권이 이전된 경우 민법이 전세권 관계로부터 생기는 상환청구, 소멸청구, 갱신청구, 전세금증감청구, 원상회복, 매수청구 등의 법률관계의 당사자로 규정하고 있는 전세권설정자 또는 소유자는 모두 목적물의 소유권을 취득한 신 소유자로 새길 수밖에 없다고 할 것이므로, 전세권은 전세권자와 목적물의 소유권을 취득한 신 소유자 사이에서 계속 동일한 내용으로 존속하게 된다고 보아야 할 것이고, 따라서 목적물의 신 소유자는 구 소유자와 전세권자 사이에 성립한 전세권의 내용에 따른 권리의무의 직접적인 당사자가 되어 전세권이 소멸하는 때에 전세권자에 대하여 전세권설정자의 지위에서 전세금반환의무를 부담하게 되고, 구 소유자는 전세권설정자의 지위를 상실하여 전세금반환의무를 면하게 된다고 보아야 하고, 전세권이 전세금 채권을 담보하는 담보물권적 성질을 가지고 있다고 하여도 전세권은 전세금이 존재하지 않으면 독립하여 존재할 수 없는 용익물권으로서 전세금은 전세권과 분리될 수 없는 요소이므로 전세권 관계로 생기는 위와 같은 법률관계가 신 소유자에게 이전되었다고 보는 이상, 전세금 채권 관계만이 따로 분리되어 전 소유자와 사이에 남아 있다고 할 수는 없을 것이고, 당연히 신 소유자에게 이전되었다고 보는 것이 옳다.",
+      "quote_sha256": "e941c277dcd88b593047c56b520b23e87fe103743e5a88b3f3e1d740cea6488b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-02-10",
+      "case_number": "94다18508",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199528",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 전세금의 지급은 전세권 성립의 요소가 되는 것이지만 그렇다고 하여 전세금의 지급이 반드시 현실적으로 수수되어야만 하는 것은 아니고 기존의 채권으로 전세금의 지급에 갈음할 수도 있다.",
+      "quote_sha256": "9ed3639501ff9b52e4cd6b2e73f8d6d66b04a7d5a7885937372a850881c6944a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-07-02",
+      "case_number": "2001마212",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=191549",
+      "retrieved_at": "2026-11-21",
+      "quote": "건물의 일부에 대하여 전세권이 설정되어 있는 경우 그 전세권자는 민법 제303조 제1항의 규정에 의하여 그 건물 전부에 대하여 후순위권리자 기타 채권자보다 전세금의 우선변제를 받을 권리가 있고, 민법 제318조의 규정에 의하여 전세권설정자가 전세금의 반환을 지체한 때에는 전세권의 목적물의 경매를 청구할 수 있는 것이나, 전세권의 목적물이 아닌 나머지 건물부분에 대하여는 우선변제권은 별론으로 하고 경매신청권은 없으므로, 위와 같은 경우 전세권자는 전세권의 목적이 된 부분을 초과하여 건물 전부의 경매를 청구할 수 없다고 할 것이고, 그 전세권의 목적이 된 부분이 구조상 또는 이용상 독립성이 없어 독립한 소유권의 객체로 분할할 수 없고 따라서 그 부분만의 경매신청이 불가능하다고 하여 달리 볼 것은 아니다.",
+      "quote_sha256": "b7572d662cf8a40ea3633b5f2dcaa5968e6422c5e75a45d65464c374d43708b3",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제309조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J309:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "전세권자는 목적물의 현상을 유지하고 그 통상의 관리에 속한 수선을 하여야 한다.",
+      "quote_sha256": "980bce730ead2d599ce1ac7fafdbdc1b4777b97b9c1b8c9cac53fa3f36e54bdb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제310조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J310:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①전세권자가 목적물을 개량하기 위하여 지출한 금액 기타 유익비에 관하여는 그 가액의 증가가 현존한 경우에 한하여 소유자의 선택에 좇아 그 지출액이나 증가액의 상환을 청구할 수 있다.",
+      "quote_sha256": "dc82e9059d074bbcc2631e489909673aa903dd72c34e54b233547acbb4428e6d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제309조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J309:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "전세권자는 목적물의 현상을 유지하고 그 통상의 관리에 속한 수선을 하여야 한다.",
+      "quote_sha256": "980bce730ead2d599ce1ac7fafdbdc1b4777b97b9c1b8c9cac53fa3f36e54bdb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제310조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J310:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①전세권자가 목적물을 개량하기 위하여 지출한 금액 기타 유익비에 관하여는 그 가액의 증가가 현존한 경우에 한하여 소유자의 선택에 좇아 그 지출액이나 증가액의 상환을 청구할 수 있다.",
+      "quote_sha256": "dc82e9059d074bbcc2631e489909673aa903dd72c34e54b233547acbb4428e6d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2018-01-25",
+      "case_number": "2017마1093",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193342",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 전세권 존속기간이 시작되기 전에 마친 전세권설정등기가 유효한 것으로 추정되는지 여부(원칙적 적극) 및 전세권의 순위를 결정하는 기준(=등기된 순서)",
+      "quote_sha256": "17d0b380cfa63b4ff827be4bcf0b71f6fb6927726a8b3dd06355ba54a4075bc2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 5번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 XXXXO / 2026-11-21 XXXXO.",
+    "존속기간 전에 마친 전세권설정등기도 원칙적으로 유효성이 추정된다. 일부 전세권의 우선변제와 경매신청의 범위도 다르다."
+  ],
+  "content_sha256": "e831955b0518dfb9e2893d407463d4eb08b2badd1c5399d8e4c43d0c1c92e122"
+}

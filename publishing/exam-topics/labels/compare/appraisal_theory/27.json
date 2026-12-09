@@ -1,0 +1,113 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_theory",
+  "round": "27",
+  "rows": [
+    {
+      "id": "appraisal_theory/27/01",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/27/01",
+        "printed": 1,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-intangible",
+        "secondary": [
+          "appraisal-theory-reconcile"
+        ],
+        "confidence": "low",
+        "reason": "계속기업가치 구성과 평가방법이 중심이며 시산가액 조정은 독립적으로 묻는다."
+      },
+      "blind": {
+        "id": "appraisal_theory/27/01",
+        "printed": 1,
+        "primary": "appraisal-theory-intangible",
+        "secondary": [
+          "appraisal-theory-reconcile"
+        ],
+        "confidence": "high",
+        "reason": "계속기업의 구성과 기업가치 평가방법이 중심이며 시산가액 조정은 별도로 묻는다."
+      }
+    },
+    {
+      "id": "appraisal_theory/27/02",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "appraisal_theory/27/02",
+        "printed": 2,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-income",
+        "secondary": [
+          "appraisal-theory-types",
+          "appraisal-theory-comparison"
+        ],
+        "confidence": "low",
+        "reason": "할인율과 최종환원율의 관계가 명시 15점, 기준가치 10점과 공시지가 보정 5점은 독립 요구다."
+      },
+      "blind": {
+        "id": "appraisal_theory/27/02",
+        "printed": 2,
+        "primary": "appraisal-theory-income",
+        "secondary": [
+          "appraisal-theory-purpose-app",
+          "appraisal-theory-comparison"
+        ],
+        "confidence": "high",
+        "reason": "DCF 할인율·최종환원율과 경기의 관계(15점)가 재무보고 기준가치(10점)와 공시지가 보정(5점)에 앞선다."
+      }
+    },
+    {
+      "id": "appraisal_theory/27/03",
+      "classification": "agree_primary_secondary_diff",
+      "proposed": {
+        "id": "appraisal_theory/27/03",
+        "printed": 3,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-damages",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "소음·환경오염에 따른 가치하락분 평가와 스티그마를 묻는다."
+      },
+      "blind": {
+        "id": "appraisal_theory/27/03",
+        "printed": 3,
+        "primary": "appraisal-theory-damages",
+        "secondary": [
+          "appraisal-theory-formation"
+        ],
+        "confidence": "high",
+        "reason": "소음·오염으로 인한 가치하락분에서 손해의 포함·제외 범위를 정하는 것이 중심이고 낙인효과도 별도로 묻는다."
+      }
+    },
+    {
+      "id": "appraisal_theory/27/04",
+      "classification": "agree",
+      "proposed": {
+        "id": "appraisal_theory/27/04",
+        "printed": 4,
+        "proposer": "model:gpt-6.1-terra",
+        "state": "proposed",
+        "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+        "primary": "appraisal-theory-market-finance",
+        "secondary": [],
+        "confidence": "low",
+        "reason": "금리인하가 부동산시장에 미치는 영향을 묻는다."
+      },
+      "blind": {
+        "id": "appraisal_theory/27/04",
+        "printed": 4,
+        "primary": "appraisal-theory-market-finance",
+        "secondary": [],
+        "confidence": "high",
+        "reason": "기준금리 인하가 부동산시장에 전달되는 경로와 효과를 묻는다."
+      }
+    }
+  ]
+}

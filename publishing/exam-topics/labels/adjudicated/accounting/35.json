@@ -1,0 +1,22 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "accounting/35/06",
+      "decision": "proposed",
+      "primary": "accounting-ratios",
+      "secondary_accepted": [],
+      "reason": "자본거래는 ROA 분자인 당기순이익을 역산하기 위해 주어졌으며 자본잔액이나 분개를 별도로 요구하지 않는다."
+    },
+    {
+      "id": "accounting/35/31",
+      "decision": "proposed",
+      "primary": "accounting-job",
+      "secondary_accepted": [],
+      "reason": "재고 흐름은 배부간접원가 복원의 입력이며 유일한 요구치는 직접노무시간당 예정배부율이다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

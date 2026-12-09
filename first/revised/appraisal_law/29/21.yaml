@@ -1,0 +1,665 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "86dc2bfc0cdbec0ade280d9ab4e4b0e96170e85686506dc8a18e2af83da5e09e",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제41조제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820&efGubun=Y&ancYd=20260219&ancNo=21344&nwJoYnInfo=N&ancYnChk=0#J41:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 일반재산은 대부 또는 처분할 수 있다.",
+      "quote_sha256": "9e5b9742eda331a1ec17d1679ffd7a01ff7d082190423d9b39269223facd5d1e",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제41조제1항",
+      "promulgation_number": "법률 제14841호",
+      "promulgated_on": "2017-08-09",
+      "effective_on": "2017-08-09",
+      "mst": "196490",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=196490&efYd=20170809&efGubun=Y&ancYd=20170809&ancNo=14841&nwJoYnInfo=N&ancYnChk=0#J41:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 일반재산은 대부 또는 처분할 수 있다.",
+      "quote_sha256": "9e5b9742eda331a1ec17d1679ffd7a01ff7d082190423d9b39269223facd5d1e",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제2조제11호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820&efGubun=Y&ancYd=20260219&ancNo=21344&nwJoYnInfo=N&ancYnChk=0#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "11. “중앙관서의 장등”이란 「국가재정법」 제6조에 따른 중앙관서의 장(이하 “중앙관서의 장”이라 한다)과 제42조제1항에 따라 일반재산의 관리ㆍ처분에 관한 사무를 위임ㆍ위탁받은 자를 말한다.",
+      "quote_sha256": "5ff8d841a66720b8a5608ac1ce0edc31323fa12eb491d4d5944cce8a5aeae664",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제41조제2항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820&efGubun=Y&ancYd=20260219&ancNo=21344&nwJoYnInfo=N&ancYnChk=0#J41:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 중앙관서의 장등은 국가의 활용계획이 없는 건물이나 그 밖의 시설물이 다음 각 호의 어느 하나에 해당하는 경우에는 철거할 수 있다.",
+      "quote_sha256": "a12907faeab78b898383d8682158269f59a5354b9454f396e743c865522c5d72",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제41조제2항제2호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820&efGubun=Y&ancYd=20260219&ancNo=21344&nwJoYnInfo=N&ancYnChk=0#J41:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 재산가액에 비하여 유지ㆍ보수 비용이 과다한 경우",
+      "quote_sha256": "57e770abac7cf512560e1377c5a6dd2c25ae6a8a9f21fdbc273f827cafdabbc0",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제2조제11호",
+      "promulgation_number": "법률 제14841호",
+      "promulgated_on": "2017-08-09",
+      "effective_on": "2017-08-09",
+      "mst": "196490",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=196490&efYd=20170809&efGubun=Y&ancYd=20170809&ancNo=14841&nwJoYnInfo=N&ancYnChk=0#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "11. “중앙관서의 장등”이란 「국가재정법」 제6조에 따른 중앙관서의 장(이하 “중앙관서의 장”이라 한다)과 제42조제1항에 따라 일반재산의 관리ㆍ처분에 관한 사무를 위임ㆍ위탁받은 자를 말한다.",
+      "quote_sha256": "5ff8d841a66720b8a5608ac1ce0edc31323fa12eb491d4d5944cce8a5aeae664",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제41조제2항",
+      "promulgation_number": "법률 제14841호",
+      "promulgated_on": "2017-08-09",
+      "effective_on": "2017-08-09",
+      "mst": "196490",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=196490&efYd=20170809&efGubun=Y&ancYd=20170809&ancNo=14841&nwJoYnInfo=N&ancYnChk=0#J41:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 중앙관서의 장등은 국가의 활용계획이 없는 건물이나 그 밖의 시설물이 다음 각 호의 어느 하나에 해당하는 경우에는 철거할 수 있다.",
+      "quote_sha256": "a12907faeab78b898383d8682158269f59a5354b9454f396e743c865522c5d72",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제41조제2항제2호",
+      "promulgation_number": "법률 제14841호",
+      "promulgated_on": "2017-08-09",
+      "effective_on": "2017-08-09",
+      "mst": "196490",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=196490&efYd=20170809&efGubun=Y&ancYd=20170809&ancNo=14841&nwJoYnInfo=N&ancYnChk=0#J41:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 재산가액에 비하여 유지ㆍ보수 비용이 과다한 경우",
+      "quote_sha256": "57e770abac7cf512560e1377c5a6dd2c25ae6a8a9f21fdbc273f827cafdabbc0",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제45조제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820&efGubun=Y&ancYd=20260219&ancNo=21344&nwJoYnInfo=N&ancYnChk=0#J45:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 일반재산은 개척ㆍ매립ㆍ간척 또는 조림 사업을 시행하기 위하여 그 사업의 완성을 조건으로 대통령령으로 정하는 바에 따라 대부ㆍ매각 또는 양여를 예약할 수 있다.",
+      "quote_sha256": "e87f5ce6c3378b4708081875041e7469236c98cd3ee67678e0270022199c022a",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제45조제5항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820&efGubun=Y&ancYd=20260219&ancNo=21344&nwJoYnInfo=N&ancYnChk=0#J45:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤ 중앙관서의 장등이 제1항에 따라 그 재산의 매각이나 양여를 예약하려는 경우에는 총괄청과 협의하여야 한다.",
+      "quote_sha256": "3cf4a2d87ec91254b6585c6f54dbf93b0078262e36361369aad98850b6e9647b",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제48조제1항",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288713&efYd=20260820&efGubun=Y&ancYd=20260818&ancNo=36578&nwJoYnInfo=N&ancYnChk=0#J48:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제45조제1항에 따른 예약기간은 계약일부터 10년 이내로 정하여야 한다. 다만, 해당 중앙관서의 장은 천재지변이나 그 밖의 부득이한 사유가 있는 경우에만 총괄청과 협의하여 5년의 범위에서 예약기간을 연장할 수 있다.",
+      "quote_sha256": "fac91f8baa0bbea9a6970fc27464ad23980fa8de33399f85f963aec2eab802cb",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제48조제2항",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288713&efYd=20260820&efGubun=Y&ancYd=20260818&ancNo=36578&nwJoYnInfo=N&ancYnChk=0#J48:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 법 제45조제1항에 따라 예약을 한 자는 계약일부터 1년 이내에 그 사업을 시작하여야 한다.",
+      "quote_sha256": "e6ec23335f10f91f62a6eed26947f3e6e4cf056c16637e4c55de777efcbd41e7",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제45조제1항",
+      "promulgation_number": "법률 제14841호",
+      "promulgated_on": "2017-08-09",
+      "effective_on": "2017-08-09",
+      "mst": "196490",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=196490&efYd=20170809&efGubun=Y&ancYd=20170809&ancNo=14841&nwJoYnInfo=N&ancYnChk=0#J45:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 일반재산은 개척ㆍ매립ㆍ간척 또는 조림 사업을 시행하기 위하여 그 사업의 완성을 조건으로 대통령령으로 정하는 바에 따라 대부ㆍ매각 또는 양여를 예약할 수 있다.",
+      "quote_sha256": "e87f5ce6c3378b4708081875041e7469236c98cd3ee67678e0270022199c022a",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제45조제5항",
+      "promulgation_number": "법률 제14841호",
+      "promulgated_on": "2017-08-09",
+      "effective_on": "2017-08-09",
+      "mst": "196490",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=196490&efYd=20170809&efGubun=Y&ancYd=20170809&ancNo=14841&nwJoYnInfo=N&ancYnChk=0#J45:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤ 중앙관서의 장등이 제1항에 따라 그 재산의 매각이나 양여를 예약하려는 경우에는 총괄청과 협의하여야 한다.",
+      "quote_sha256": "3cf4a2d87ec91254b6585c6f54dbf93b0078262e36361369aad98850b6e9647b",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제48조제1항",
+      "promulgation_number": "대통령령 제28211호",
+      "promulgated_on": "2017-07-26",
+      "effective_on": "2017-07-26",
+      "mst": "195486",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=195486&efYd=20170726&efGubun=Y&ancYd=20170726&ancNo=28211&nwJoYnInfo=N&ancYnChk=0#J48:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제45조제1항에 따른 예약기간은 계약일부터 10년 이내로 정하여야 한다. 다만, 해당 중앙관서의 장은 천재지변이나 그 밖의 부득이한 사유가 있는 경우에만 총괄청과 협의하여 5년의 범위에서 예약기간을 연장할 수 있다.",
+      "quote_sha256": "fac91f8baa0bbea9a6970fc27464ad23980fa8de33399f85f963aec2eab802cb",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제48조제2항",
+      "promulgation_number": "대통령령 제28211호",
+      "promulgated_on": "2017-07-26",
+      "effective_on": "2017-07-26",
+      "mst": "195486",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=195486&efYd=20170726&efGubun=Y&ancYd=20170726&ancNo=28211&nwJoYnInfo=N&ancYnChk=0#J48:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 법 제45조제1항에 따라 예약을 한 자는 계약일부터 1년 이내에 그 사업을 시작하여야 한다.",
+      "quote_sha256": "e6ec23335f10f91f62a6eed26947f3e6e4cf056c16637e4c55de777efcbd41e7",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제49조",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820&efGubun=Y&ancYd=20260219&ancNo=21344&nwJoYnInfo=N&ancYnChk=0#J49:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "일반재산을 매각하는 경우에는 대통령령으로 정하는 바에 따라 매수자에게 그 재산의 용도와 그 용도에 사용하여야 할 기간을 정하여 매각할 수 있다.",
+      "quote_sha256": "4264a6b5c1deecbfde2b29badf002c30b6316c12f0eba4fd55c55ada0765ef5d",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제53조제1항",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288713&efYd=20260820&efGubun=Y&ancYd=20260818&ancNo=36578&nwJoYnInfo=N&ancYnChk=0#J53:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제49조에 따라 용도를 지정하여 매각하는 경우에는 그 재산의 매각일부터 10년 이상 지정된 용도로 활용하여야 한다.",
+      "quote_sha256": "41f22c021dd4d06e772e182e31dedaf4131c653dfc8bcfa0e76a0ca710ac303a",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제49조",
+      "promulgation_number": "법률 제14841호",
+      "promulgated_on": "2017-08-09",
+      "effective_on": "2017-08-09",
+      "mst": "196490",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=196490&efYd=20170809&efGubun=Y&ancYd=20170809&ancNo=14841&nwJoYnInfo=N&ancYnChk=0#J49:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "일반재산을 매각하는 경우에는 대통령령으로 정하는 바에 따라 매수자에게 그 재산의 용도와 그 용도에 사용하여야 할 기간을 정하여 매각할 수 있다.",
+      "quote_sha256": "4264a6b5c1deecbfde2b29badf002c30b6316c12f0eba4fd55c55ada0765ef5d",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제53조제1항",
+      "promulgation_number": "대통령령 제28211호",
+      "promulgated_on": "2017-07-26",
+      "effective_on": "2017-07-26",
+      "mst": "195486",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=195486&efYd=20170726&efGubun=Y&ancYd=20170726&ancNo=28211&nwJoYnInfo=N&ancYnChk=0#J53:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제49조에 따라 용도를 지정하여 매각하는 경우에는 그 재산의 매각일부터 10년 이상 지정된 용도로 활용하여야 한다.",
+      "quote_sha256": "41f22c021dd4d06e772e182e31dedaf4131c653dfc8bcfa0e76a0ca710ac303a",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제8조제2항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820&efGubun=Y&ancYd=20260219&ancNo=21344&nwJoYnInfo=N&ancYnChk=0#J8:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 총괄청은 일반재산을 보존용재산으로 전환하여 관리할 수 있다.",
+      "quote_sha256": "970cb0199351d641c46854eb05e77e687e79b1475222c47ee25e57b97eee6058",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제8조제2항",
+      "promulgation_number": "법률 제14841호",
+      "promulgated_on": "2017-08-09",
+      "effective_on": "2017-08-09",
+      "mst": "196490",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=196490&efYd=20170809&efGubun=Y&ancYd=20170809&ancNo=14841&nwJoYnInfo=N&ancYnChk=0#J8:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 총괄청은 일반재산을 보존용재산으로 전환하여 관리할 수 있다.",
+      "quote_sha256": "970cb0199351d641c46854eb05e77e687e79b1475222c47ee25e57b97eee6058",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "출제 당시(2017-11-29 시행 기준, 공식 정답 ⑤): ①○ ②○ ③○ ④○ ⑤× / 기준일 원문: ①○ ②○ ③○ ④○ ⑤×."
+  ],
+  "content_sha256": "c168df947f10d3e79ba7eb4d01e2f5c09d2e3451930f32aade82314a33452423"
+}

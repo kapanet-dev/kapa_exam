@@ -1,0 +1,60 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "25",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "appraisal_practice/25/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-renewal",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "재개발구역 공유지 처분 시 사업인가 당시 주차장과 착공 후 일단 사업부지·개량비를 어떻게 다룰지가 판별점이다. 표준지 보정은 수단이다."
+    },
+    {
+      "id": "appraisal_practice/25/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-damage",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "환매권 상실 손해액을 내기 위해 상실시점 토지가액(표준지 포함 5+5점)과 반환할 환매금액(15점)을 따로 산정한 후 차이를 묻는다(5점). 모두 같은 손해액 평가의 구성이다."
+    },
+    {
+      "id": "appraisal_practice/25/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-land",
+      "secondary": [
+        "appraisal-practice-cost"
+      ],
+      "confidence": "low",
+      "reason": "합병증분의 기여도별 배분과 B토지 매입가 10점, 공장설비 재조달원가·정률감가 10점이다. 공통 방법이 없어 첫 요구를 대표로 한다."
+    },
+    {
+      "id": "appraisal_practice/25/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-mass",
+      "secondary": [
+        "appraisal-practice-leasehold-rights"
+      ],
+      "confidence": "low",
+      "reason": "평균수익률 지표의 선택과 평가액·거래가 시계열의 분산·상관 차이 해석 10점, 임차권 수익률 및 권리가치 합산 한계 각 5점이다. 동점이므로 첫 요구인 통계 해석을 대표로 한다."
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

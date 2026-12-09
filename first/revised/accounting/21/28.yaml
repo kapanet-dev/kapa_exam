@@ -1,0 +1,141 @@
+{
+  "status": "valid",
+  "answer": 2,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "39",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 증가액은\n기타포괄손익으로 인식하고 재평가잉여금의 과목으로 자본에 가\n산한다.",
+      "quote_sha256": "981e664f0c0c4f32fe44698f29b2ac69efcc21fd52ae6a6c3f7ac06f1cb25d95",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "40",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 감소액은\n당기손익으로 인식한다. 그러나 그 자산에 대한 재평가잉여금의\n잔액이 있다면 그 금액을 한도로 재평가감소액을 기타포괄손익으\n로 인식한다.",
+      "quote_sha256": "27057624c81c084a82d164581e1707d0784b3f7d08a86993a180c087062a79dc",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2010-04-30(공고일, 의무 도입 전이지만 00.tex가 K-IFRS 계속 적용을 명시), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1016 문단 31·39~40 — KASB 2009년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ②. 전년 500,000 재평가잉여금; 올해 700,000 감소 중 500,000 기타포괄손익, 나머지 200,000만 당기손실.",
+    "시행 예정 1016 한79.1은 원가모형 토지의 공시만 추가하므로 이 문항의 재평가손익에는 영향이 없다."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "17298b8507086aa43bed4dac3b93ab93a4ab069745d9f98c3f55aa155c658452",
+  "context_sha256": "7b87891b88897d5036dcd52513d2b5cb87abe96e30981f7c255d35c5e0ac0c98",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "pending_amendments": [
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "한79.1",
+      "amendment_year": 2026,
+      "effective_on": "2026-12-31",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "원가모형을 적용하는 토지의 경우,         「부동산 가격공시에 관한 법\n률 」에 따른 공시지가를 공시하고",
+      "quote_sha256": "3a864788ebb06e554b2b8040800b82d6b5699bb5e3a036f6b762782b3108e4fd",
+      "supports": [],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "promulgated_on": "2026-09-04"
+    }
+  ],
+  "content_sha256": "d210ac38a6260eac3fbdfdc007700e51a9b774d4c438ea0f005704814bb6a770"
+}

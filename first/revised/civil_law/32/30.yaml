@@ -1,0 +1,217 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "47da3e0f6127abc9ad16ae807e8c163f8af7e56c1a466442ef7fe6976d0752db",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1981-03-24",
+      "case_number": "80다1888",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=95691",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 공유물분할청구권은 공유관계에서 수반되는 형성권이므로 공유관계가 존속하는 한 그 분할청구권만이 독립하여 시효소멸될 수 없다.",
+      "quote_sha256": "f2b4ac8568b0d9629468575e8b343d363e1c975c541f673b11a4c9166149125c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2003-11-14",
+      "case_number": "2003다2024",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=68313",
+      "retrieved_at": "2026-11-21",
+      "quote": "분할부분의 면적을 조정하거나 금전으로 경제적 가치의 과부족을 조정하게 하는 방법으로 경제적 가치가 지분비율에 상응하도록 분할을 명하지 아니한 공유물분할방법의 적법성(소극)",
+      "quote_sha256": "55535b4527dd6f9e76b41a08296a0f9676a11f25f5ac465756b40ae7aac56e61",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제269조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J269:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②현물로 분할할 수 없거나 분할로 인하여 현저히 그 가액이 감손될 염려가 있는 때에는 법원은 물건의 경매를 명할 수 있다.",
+      "quote_sha256": "5745707a7c74b8140f275428850107b7274c6379fdab3633822955b067613a2d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제269조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J269:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②현물로 분할할 수 없거나 분할로 인하여 현저히 그 가액이 감손될 염려가 있는 때에는 법원은 물건의 경매를 명할 수 있다.",
+      "quote_sha256": "5745707a7c74b8140f275428850107b7274c6379fdab3633822955b067613a2d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1993-07-13",
+      "case_number": "92다17501",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=201768",
+      "retrieved_at": "2026-11-21",
+      "quote": "갑은 이 사건 임야 중 망 을이 소유하고 있던 2,250분의 1,435지분을 상속재산의 협의분할에 의하여 취득한 후 다시 공유물분할에 의하여 그 나머지 2,250분의 815지분을 취득함으로써 이 사건 임야 전체의 단독소유자가 되었고 망 을은 망 병에게 이 사건 임야에 관하여 매매를 원인으로 한 소유권이전등기의무가 있었던 경우 위 임야 중 망 을이 소유하고 있던 2,250분의 1,435지분에 관하여는 갑이 이를 상속재산의 협의분할에 의하여 취득함으로써 위 지분에 대한 망 을의 소유권이전등기의무를 승계하였다 할 것이어서 그 소유권이전등기의무를 이행할 의무가 있다고 하겠으나 그 나머지 2,250분의 815지분에 관하여는 갑이 공유물분할에 의하여 이를 취득하였다고 하더라도 공유물분할에는 소급효가 없는 것이므로 그 지분전체에 대한 망 을의 소유권이전등기의무를 그대로 승계하였다고 할 수 없으므로 결국 갑은 상속재산의 협의분할에 의하여 취득한 위 지분에다가 위 공유물분할로 취득한 지분 중 망 을의 공동상속인의 한 사람으로서의 법정상속분에 해당하는 부분을 합한 지분을 넘는 부분에 관하여는 소유권이전등기의무가 없다.",
+      "quote_sha256": "c69c8b710f01f3337a9743895fea3d5f4499593f763ea8664eeb5e14ce82ce57",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2013-11-21",
+      "case_number": "2011두1917",
+      "en_banc": true,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=187434",
+      "retrieved_at": "2026-11-21",
+      "quote": "[다수의견] 공유물분할의 소송절차 또는 조정절차에서 공유자 사이에 공유토지에 관한 현물분할의 협의가 성립하여 그 합의사항을 조서에 기재함으로써 조정이 성립하였다고 하더라도, 그와 같은 사정만으로 재판에 의한 공유물분할의 경우와 마찬가지로 그 즉시 공유관계가 소멸하고 각 공유자에게 그 협의에 따른 새로운 법률관계가 창설되는 것은 아니고, 공유자들이 협의한 바에 따라 토지의 분필절차를 마친 후 각 단독소유로 하기로 한 부분에 관하여 다른 공유자의 공유지분을 이전받아 등기를 마침으로써 비로소 그 부분에 대한 대세적 권리로서의 소유권을 취득하게 된다고 보아야 한다.",
+      "quote_sha256": "12c0d56f321c9ee923c76ba1543704cb275fe8317ea7c81bb917f42ed41a5d3a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 5번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 OOOOX / 2026-11-21 OOOOX.",
+    "조정조서에 현물분할 합의를 적었다는 것만으로 물권은 변동하지 않는다. 형성판결과 달리 협의에 따른 등기가 필요하다."
+  ],
+  "content_sha256": "11c1097fc7de5315ffcde757dc723642731d588c3ec9cfe71861e58439161367"
+}

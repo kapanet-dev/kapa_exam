@@ -1,0 +1,399 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "3298f0bdf28ba25266958b51f2cf5ae2d2bd0cce7100e5d1e71217085e732ba2",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률",
+      "promulgation_number": "법률 제19403호",
+      "promulgated_on": "2023-05-09",
+      "effective_on": "2023-08-10",
+      "mst": "250715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=250715&efYd=20230810&target=law&type=XML&OC=law",
+      "article": "제29조제2항",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 감정평가법인은 전체 사원 또는 이사의 100분의 70이 넘는 범위에서 대통령령으로 정하는 비율 이상을 감정평가사로 두어야 한다. 이 경우 감정평가사가 아닌 사원 또는 이사는 토지등에 대한 전문성 등 대통령령으로 정하는 자격을 갖춘 자로서 제18조제1항제1호 또는 제5호에 해당하는 사람이 아니어야 한다. <개정 2021.7.20>",
+      "quote_sha256": "55905bb07cd7b39d1616d76b3b1d5b24a81af1eb72973326159b211329a238ac",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제32352호",
+      "promulgated_on": "2022-01-21",
+      "effective_on": "2022-01-21",
+      "mst": "239579",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=239579&efYd=20220121&target=law&type=XML&OC=law",
+      "article": "제24조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제29조제2항 전단에서 \"대통령령으로 정하는 비율\"이란 100분의 90을 말한다. <신설 2022.1.21>",
+      "quote_sha256": "a2672725ecab1934d66c82f41b04cffe0ec30c28d69e46a7ef68c8659597c268",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제34921호",
+      "promulgated_on": "2024-09-26",
+      "effective_on": "2024-09-26",
+      "mst": "265547",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265547&efYd=20240926&target=law&type=XML&OC=law",
+      "article": "제24조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제29조제2항 전단에서 \"대통령령으로 정하는 비율\"이란 100분의 90을 말한다. <신설 2022.1.21>",
+      "quote_sha256": "a2672725ecab1934d66c82f41b04cffe0ec30c28d69e46a7ef68c8659597c268",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률",
+      "promulgation_number": "법률 제19403호",
+      "promulgated_on": "2023-05-09",
+      "effective_on": "2023-08-10",
+      "mst": "250715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=250715&efYd=20230810&target=law&type=XML&OC=law",
+      "article": "제32조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 국토교통부장관은 감정평가법인등이 다음 각 호의 어느 하나에 해당하는 경우에는 그 설립인가를 취소(제29조에 따른 감정평가법인에 한정한다)하거나 2년 이내의 범위에서 기간을 정하여 업무의 정지를 명할 수 있다. 다만, 제2호 또는 제7호에 해당하는 경우에는 그 설립인가를 취소하여야 한다. <개정 2018.3.20, 2019.8.20, 2020.4.7, 2021.7.20>",
+      "quote_sha256": "f6243982102844b2a0a68a32aa3534f6ee59cd1d9b3eab9fd55d8bd642281571",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률",
+      "promulgation_number": "법률 제19403호",
+      "promulgated_on": "2023-05-09",
+      "effective_on": "2023-08-10",
+      "mst": "250715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=250715&efYd=20230810&target=law&type=XML&OC=law",
+      "article": "제32조제1항제16호나목",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 장부나 서류 등의 검사를 거부, 방해 또는 기피한 경우",
+      "quote_sha256": "99970b4f1b82e0fcb31b6cd1be9ae8da4eed90dc57e6a24c7b8b5541e159dd7a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제32352호",
+      "promulgated_on": "2022-01-21",
+      "effective_on": "2022-01-21",
+      "mst": "239579",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=239579&efYd=20220121&target=law&type=XML&OC=law",
+      "article": "제29조",
+      "retrieved_at": "2026-11-21",
+      "quote": "제29조(인가취소 등의 기준) 법 제32조제1항에 따른 감정평가업자의 설립인가 취소와 업무정지의 기준은 별표 3과 같다.",
+      "quote_sha256": "4c3ee65a7cd1dc4e52055e2029760841512cd3a5aac0361f28e676c51ee77817",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제34921호",
+      "promulgated_on": "2024-09-26",
+      "effective_on": "2024-09-26",
+      "mst": "265547",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265547&efYd=20240926&target=law&type=XML&OC=law",
+      "article": "제29조",
+      "retrieved_at": "2026-11-21",
+      "quote": "제29조(인가취소 등의 기준) 법 제32조제1항에 따른 감정평가법인등의 설립인가 취소와 업무정지의 기준은 별표 3과 같다. <개정 2024.8.20>",
+      "quote_sha256": "cb3e0f373441d841e4457ee3990a3392bcd09da732e8fc6d7b6e364d6ffeda4a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률",
+      "promulgation_number": "법률 제19403호",
+      "promulgated_on": "2023-05-09",
+      "effective_on": "2023-08-10",
+      "mst": "250715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=250715&efYd=20230810&target=law&type=XML&OC=law",
+      "article": "제25조제3항",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 감정평가법인등은 토지등의 매매업을 직접 하여서는 아니 된다. <개정 2020.4.7>",
+      "quote_sha256": "7b13e16465017b11aa02c52023cbcb46012861c1e1bdc017c399881600b0ddf2",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률",
+      "promulgation_number": "법률 제19403호",
+      "promulgated_on": "2023-05-09",
+      "effective_on": "2023-08-10",
+      "mst": "250715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=250715&efYd=20230810&target=law&type=XML&OC=law",
+      "article": "제31조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 감정평가법인의 자본금은 2억원 이상이어야 한다.",
+      "quote_sha256": "b3ba9069f0d4f3ff9d135b0382e46ce82ac3078df8cc9d73962a67b29516b058",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률",
+      "promulgation_number": "법률 제19403호",
+      "promulgated_on": "2023-05-09",
+      "effective_on": "2023-08-10",
+      "mst": "250715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=250715&efYd=20230810&target=law&type=XML&OC=law",
+      "article": "제29조제3항",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 감정평가법인의 대표사원 또는 대표이사는 감정평가사여야 한다. <신설 2021.7.20>",
+      "quote_sha256": "2d7ded5efd2d86386991ca96c4ef1391dea3a70f412d313875b46716ffda52f4",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제32352호",
+      "promulgated_on": "2022-01-21",
+      "effective_on": "2022-01-21",
+      "mst": "239579",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=239579&efYd=20220121&target=law&type=XML&OC=law",
+      "article": "별표 3 제2호너목2) 행",
+      "retrieved_at": "2026-11-21",
+      "quote": "│  2) 장부나 서류 등의 검사를 거부,  │법 제32조   │업무정지│업무정지│업무정지  │",
+      "quote_sha256": "76b0845e296504aa06ad606fadfe6618a55a5489b79a0883d1a407aed024dea7",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제34921호",
+      "promulgated_on": "2024-09-26",
+      "effective_on": "2024-09-26",
+      "mst": "265547",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265547&efYd=20240926&target=law&type=XML&OC=law",
+      "article": "별표 3 제2호너목2) 행",
+      "retrieved_at": "2026-11-21",
+      "quote": "│  2) 장부나 서류 등의 검사를 거부,  │법 제32조   │업무정지│업무정지│업무정지  │",
+      "quote_sha256": "76b0845e296504aa06ad606fadfe6618a55a5489b79a0883d1a407aed024dea7",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2024-04-06 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5; O=참ㆍ해당, X=거짓ㆍ비해당, ?=미확정, -=현행 일반 근거 폐지): OXOOO → OXOOO."
+  ],
+  "content_sha256": "4f248213fa6d4dd2710bbcd682487595c9212db55f6ee69c91db255d38dceefb"
+}

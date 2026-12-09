@@ -10,16 +10,19 @@
 
 ## 이행 중
 
-이 저장소는 감정평가사 제1차·제2차 시험 자료의 통합 저장소가 될 예정입니다. 1차·2차 시험 자료는 [kapa_edu_1](https://github.com/kapanet-dev/kapa_edu_1)과 [kapa_edu_2](https://github.com/kapanet-dev/kapa_edu_2)에서 이곳으로 옮길 계획이며, 전환이 끝나기 전까지는 두 저장소가 현재의 원본입니다. 지금은 뼈대만 있고 시험 자료는 아직 옮겨지지 않았습니다.
+이 저장소는 감정평가사 제1차·제2차 시험 자료의 통합 저장소입니다. 지금은 이행 2단계 그림자 구축 중으로, [kapa_edu_1](https://github.com/kapanet-dev/kapa_edu_1)과 [kapa_edu_2](https://github.com/kapanet-dev/kapa_edu_2)의 자료를 바이트 그대로 옮겨 두었습니다. 조판·MCP 재현(관문 2)과 Hugging Face 출력 동일성(관문 3)을 통과하고 전환이 끝나기 전까지는 두 구 저장소가 원본입니다.
 
-## 계획된 구성
+## 구성
 
 | 경로 | 용도 |
 | --- | --- |
-| [`first/`](first/README.md) | 1차 시험 문항·정답·개정 대장 |
-| [`second/`](second/README.md) | 2차 시험 문항 (공식 모범답안 없음) |
-| [`shared/`](shared/README.md) | 1차·2차 공통 도구·LaTeX 스타일·출처 기록 |
-| [`publishing/`](publishing/README.md) | 주제 분류·통계·Hugging Face 게시 도구 |
+| [`first/`](first/README.md) | 1차 시험 문항·최종 정답·개정 대장과 1차 전용 도구 |
+| [`second/`](second/README.md) | 2차 시험 문항과 2차 전용 도구 (공식 모범답안 없음) |
+| [`shared/`](shared/README.md) | 1차·2차 공통 도구·LaTeX 스타일·[manifest](shared/manifest.json)·[이동 기록](shared/provenance/ASSIGNMENT.md) |
+| [`publishing/`](publishing/README.md) | 주제 분류·통계·Hugging Face 게시 도구 (이행 2단계 후속) |
+| [`skills/`](skills/) | 공용 진입 스킬 `kapa-past-exam`, 1차 연습 문제지 스킬 `kapa-practice-set` |
+
+`first/README.md`와 `second/README.md`는 구 저장소 README를 그대로 옮긴 것이라 그 안의 배지·상대 경로는 구 저장소 기준입니다.
 
 [기여 안내](CONTRIBUTING.md) · [보안 신고](SECURITY.md) · [이용 조건·출처 (NOTICE)](NOTICE.md)
 
@@ -29,4 +32,4 @@
 
 ## English summary
 
-**Migration in progress.** This repository will become the merged home of the 1st- and 2nd-stage appraiser exam materials, with planned directories `first/`, `second/`, `shared/` and `publishing/`. Until the switch, [kapa_edu_1](https://github.com/kapanet-dev/kapa_edu_1) and [kapa_edu_2](https://github.com/kapanet-dev/kapa_edu_2) remain the current source. No exam content has been moved yet.
+**Migration in progress (step 2 shadow build).** This repository is the merged home of the 1st- and 2nd-stage appraiser exam materials: `first/`, `second/`, `shared/` and `publishing/`. The content of [kapa_edu_1](https://github.com/kapanet-dev/kapa_edu_1) and [kapa_edu_2](https://github.com/kapanet-dev/kapa_edu_2) has been copied byte-for-byte; those repositories remain the source until the switch.

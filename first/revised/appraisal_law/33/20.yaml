@@ -1,0 +1,557 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "0bfb863866289894a35f23a3c4a0cd30caf671834164db11c14d4155f3ab693f",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제6조제2항제1호",
+      "promulgation_number": "법률 제17758호",
+      "promulgated_on": "2020-12-29",
+      "effective_on": "2021-01-01",
+      "mst": "224823",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=224823&efYd=20210101&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 공용재산: 국가가 직접 사무용ㆍ사업용 또는 공무원의 주거용(직무 수행을 위하여 필요한 경우로서 대통령령으로 정하는 경우로 한정한다)으로 사용하거나 대통령령으로 정하는 기한까지 사용하기로 결정한 재산",
+      "quote_sha256": "ef350e82cd9003dae392957cb9bccefbe974844d97637f706114826abe347b63",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제6조제2항제1호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 공용재산: 국가가 직접 사무용ㆍ사업용 또는 공무원의 주거용(직무 수행을 위하여 필요한 경우로서 대통령령으로 정하는 경우로 한정한다)으로 사용하거나 대통령령으로 정하는 기한까지 사용하기로 결정한 재산",
+      "quote_sha256": "ef350e82cd9003dae392957cb9bccefbe974844d97637f706114826abe347b63",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제6조제2항제2호",
+      "promulgation_number": "법률 제17758호",
+      "promulgated_on": "2020-12-29",
+      "effective_on": "2021-01-01",
+      "mst": "224823",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=224823&efYd=20210101&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 공공용재산: 국가가 직접 공공용으로 사용하거나 대통령령으로 정하는 기한까지 사용하기로 결정한 재산",
+      "quote_sha256": "56dff6d17e4c9cc44a7f2212be31118291feba694d727536263d642fc2e5c696",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제6조제2항제2호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 공공용재산: 국가가 직접 공공용으로 사용하거나 대통령령으로 정하는 기한까지 사용하기로 결정한 재산",
+      "quote_sha256": "56dff6d17e4c9cc44a7f2212be31118291feba694d727536263d642fc2e5c696",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제8조제2항",
+      "promulgation_number": "법률 제17758호",
+      "promulgated_on": "2020-12-29",
+      "effective_on": "2021-01-01",
+      "mst": "224823",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=224823&efYd=20210101&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 총괄청은 일반재산을 보존용재산으로 전환하여 관리할 수 있다.",
+      "quote_sha256": "970cb0199351d641c46854eb05e77e687e79b1475222c47ee25e57b97eee6058",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제8조제2항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 총괄청은 일반재산을 보존용재산으로 전환하여 관리할 수 있다.",
+      "quote_sha256": "970cb0199351d641c46854eb05e77e687e79b1475222c47ee25e57b97eee6058",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제6조제2항제4호",
+      "promulgation_number": "법률 제17758호",
+      "promulgated_on": "2020-12-29",
+      "effective_on": "2021-01-01",
+      "mst": "224823",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=224823&efYd=20210101&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 보존용재산: 법령이나 그 밖의 필요에 따라 국가가 보존하는 재산",
+      "quote_sha256": "db9fa492a96e2bdf2b1f3003aadb784dd351d133917437a4f594eb0cad4c0e54",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제6조제2항제4호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 보존용재산: 법령이나 그 밖의 필요에 따라 국가가 보존하는 재산",
+      "quote_sha256": "db9fa492a96e2bdf2b1f3003aadb784dd351d133917437a4f594eb0cad4c0e54",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제11조제2항",
+      "promulgation_number": "법률 제17758호",
+      "promulgated_on": "2020-12-29",
+      "effective_on": "2021-01-01",
+      "mst": "224823",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=224823&efYd=20210101&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 국유재산에는 사권을 설정하지 못한다. 다만, 일반재산에 대하여 대통령령으로 정하는 경우에는 그러하지 아니하다.",
+      "quote_sha256": "e70bf107e604a0f07af093c255c2880d6d7a0636ccfbdc7fc0a4700f035ff0d2",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제11조제2항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 국유재산에는 사권을 설정하지 못한다. 다만, 일반재산에 대하여 대통령령으로 정하는 경우에는 그러하지 아니하다.",
+      "quote_sha256": "e70bf107e604a0f07af093c255c2880d6d7a0636ccfbdc7fc0a4700f035ff0d2",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제7조제2항",
+      "promulgation_number": "법률 제17758호",
+      "promulgated_on": "2020-12-29",
+      "effective_on": "2021-01-01",
+      "mst": "224823",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=224823&efYd=20210101&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 행정재산은 「민법」 제245조에도 불구하고 시효취득(時效取得)의 대상이 되지 아니한다.",
+      "quote_sha256": "32233621949823bd11b055a073ea069b9299318bf672cdee4b4e6da3e794b85c",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제7조제2항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 행정재산은 「민법」 제245조에도 불구하고 시효취득(時效取得)의 대상이 되지 아니한다.",
+      "quote_sha256": "32233621949823bd11b055a073ea069b9299318bf672cdee4b4e6da3e794b85c",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제46조제1항",
+      "promulgation_number": "법률 제17758호",
+      "promulgated_on": "2020-12-29",
+      "effective_on": "2021-01-01",
+      "mst": "224823",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=224823&efYd=20210101&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 일반재산의 대부기간은 다음 각 호의 기간 이내로 한다. 다만, 제18조제1항 단서에 따라 영구시설물을 축조하는 경우에는 10년 이내로 한다. <개정 2017.12.26>",
+      "quote_sha256": "343f0db844a76fdd065380a5f463df1e7404c54751ecfdde7817899a5689b6d1",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제46조제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 일반재산의 대부기간은 다음 각 호의 기간 이내로 한다. 다만, 제18조제1항 단서에 따라 영구시설물을 축조하는 경우에는 10년 이내로 한다. <개정 2017.12.26>",
+      "quote_sha256": "343f0db844a76fdd065380a5f463df1e7404c54751ecfdde7817899a5689b6d1",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제46조제1항제1호",
+      "promulgation_number": "법률 제17758호",
+      "promulgated_on": "2020-12-29",
+      "effective_on": "2021-01-01",
+      "mst": "224823",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=224823&efYd=20210101&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 조림을 목적으로 하는 토지와 그 정착물: 20년",
+      "quote_sha256": "fa6b7a1374736a26e28a9eb349b8e0939c51660f71fd3fe5c7054a0b1047bffb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제46조제1항제1호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 조림을 목적으로 하는 토지와 그 정착물: 20년",
+      "quote_sha256": "fa6b7a1374736a26e28a9eb349b8e0939c51660f71fd3fe5c7054a0b1047bffb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제46조제1항제3호",
+      "promulgation_number": "법률 제17758호",
+      "promulgated_on": "2020-12-29",
+      "effective_on": "2021-01-01",
+      "mst": "224823",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=224823&efYd=20210101&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 제1호 및 제2호 외의 토지와 그 정착물: 5년",
+      "quote_sha256": "bf49baacf2a80fb501b9e5b0a59476c4b4856a1895358df7cb89d0f40bdbb424",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제46조제1항제3호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 제1호 및 제2호 외의 토지와 그 정착물: 5년",
+      "quote_sha256": "bf49baacf2a80fb501b9e5b0a59476c4b4856a1895358df7cb89d0f40bdbb424",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(판단 대상 진위): 시험일 2022-04-02 1 X / 2 O / 3 X / 4 X / 5 X; 현행 2026-11-21 1 X / 2 O / 3 X / 4 X / 5 X. 정답 2번 유지."
+  ],
+  "content_sha256": "dcd1b00e4d9bf5259369adbe8a2eebb95678c77d109312fb513495ae315036cf"
+}

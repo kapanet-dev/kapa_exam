@@ -1,0 +1,17 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "accounting/33/10",
+      "decision": "blind",
+      "primary": "accounting-errors",
+      "secondary_accepted": [
+        "accounting-inventory"
+      ],
+      "reason": "저가법으로 누락된 손실 480원을 측정한 뒤 다음 해 기초재고 과대가 차기 이익 과소로 반전됨을 별도로 판별한다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

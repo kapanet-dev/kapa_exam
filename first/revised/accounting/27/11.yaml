@@ -1,0 +1,325 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "1255c541a5ca0928c99345b0ed83782cb51120fdcb358574db9d4714cdbf6aaa",
+  "context_sha256": "65924b53acc64b6d853d0fbc3231ada40c141f199e75d54468e8af2e0f628cee",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "26",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "적어\n도 보고기간말로부터 향후 12개월 기간에 대하여 이용가능한 모\n든 정보를 고려한다",
+      "quote_sha256": "4f57c4853343505e560e7a5a32e54056eb816ecc942e00bbfc06077c2fbcd368",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "26",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "적어\n도 보고기간말로부터 향후 12개월 기간에 대하여 이용가능한 모\n든 정보를 고려한다",
+      "quote_sha256": "4f57c4853343505e560e7a5a32e54056eb816ecc942e00bbfc06077c2fbcd368",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "56",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이연법인세자산(부\n채)은 유동자산(부채)으로 분류하지 아니한다",
+      "quote_sha256": "790e5b1c56e86ee2c5d914a5d9189a12c10cd91c72a8453cf64f0137fdf4f9b6",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "56",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "이연법인세자산(부\n채)은 유동자산(부채)으로 분류하지 아니한다",
+      "quote_sha256": "790e5b1c56e86ee2c5d914a5d9189a12c10cd91c72a8453cf64f0137fdf4f9b6",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "70",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이러한 항목은 보고기간 후 12개월 후에 결제일이\n도래한다 하더라도 유동부채로 분류한다",
+      "quote_sha256": "c86add8ea46499b0647747c3ffaf56a6fe24c0d308b948ed903c02ba5504f9ea",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "70",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "이러한 항목은 보고기간 후 12개월 후에 결제일이\n도래한다 하더라도 유동부채로 분류한다",
+      "quote_sha256": "c86add8ea46499b0647747c3ffaf56a6fe24c0d308b948ed903c02ba5504f9ea",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "73",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "적어도 12개월 이상 부채를 연장할 권리가 있다면, 보고기간 후\n12개월 이내에 만기가 도래한다 하더라도 비유동부채로 분류한다.",
+      "quote_sha256": "a491e6f6ee0310be552a7b697e61f14ca8947c615b9e23e5335f029b6b4510ab",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "73",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "보고기간 후 12개월 이내에 만기가 도래한다 하더라\n도 비유동부채로 분류한다",
+      "quote_sha256": "865747769ce69c20e29fad457e15876540c9cc654fa5bbde9f29f1f0cdda194a",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "104",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "종업원급여비용을 포함하여 비용의 성격에 대한 추가 정보를\n공시한다",
+      "quote_sha256": "cf1f73e3492ea10d4eea6411d59b017e55a0634cacb4e65b8078729088f14290",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "104",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "종업원급여비용을 포함하여 비용의 성격에 대한 추가 정보를\n공시한다",
+      "quote_sha256": "cf1f73e3492ea10d4eea6411d59b017e55a0634cacb4e65b8078729088f14290",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 2,
+  "issue_history": [],
+  "open_points": [
+    "당시·현행 ①②③⑤ 참, ④ 거짓. 보고기간말 현재 연장 권리가 있으면 비유동(1001.73). 이전의 재량권 및 연장 기대 문구와 달리 현행 권리 기준은 차환 의도와 무관하나, 원문에 적힌 조건을 적용하면 여전히 ④가 틀리다.",
+    "비교일: 시행공고일 2015-12-11 / 현행 2026-11-21. KASB 연혁의 연말 통합본은 해당 문단의 시행시점·경과규정과 구분하였다.",
+    "판본 대조 — 당시 2014BV 제1001호 26·56·70·73·104와 현행 본문을 대조했다. 73의 보고기간말 연장 권리 문언은 2020년 개정과 139U·139W의 2024-01-01 적용에 따른다. 제1118호 B101은 C1(2027-01-01)에 따른 시행 예정 근거이다.",
+    "판단 규범 시행일 대조 — 제1001호 73: 2009년 말 본문 73 및 한139.1. 차환·연장에 대한 기대와 재량이 모두 주어진 ④에서는 기존에도 비유동으로 분류했다. 현행 권리 기준의 개정 범위 및 표현은 이 사실관계의 판단을 바꾸지 않는다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "pending_amendments": [
+    {
+      "type": "standard",
+      "standard_number": "1118",
+      "paragraph": "B101",
+      "amendment_year": 2025,
+      "effective_on": "2027-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49992586&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "보고기간\n후 적어도 12개월 이상 부채를 연장할 권리가 있다면",
+      "quote_sha256": "f576fdc1a50558950aa3932ba1e768708bdfc3fd678fe51c9921bfda71fd57f4",
+      "supports": [],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "promulgated_on": "2025-12-19"
+    }
+  ],
+  "content_sha256": "856653d88bd8e853cf668623451ed0daa2b37a44a696f44acece0612fe91fc80"
+}

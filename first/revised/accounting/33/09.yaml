@@ -1,0 +1,356 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "ed93fac7b879af0c1e532c831aa2ae3c7573d6bc5f20ab9773caa5887b67cf1e",
+  "context_sha256": "0fabfd8d3dcd798c41c6cbe4301761ed9e0b39058db0af53c83def830992776c",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "32",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "제품의 원가가\n순실현가능가치를 초과할 것으로 예상된다면 해당 원재료를 순실\n현가능가치로 감액한다.",
+      "quote_sha256": "a1b350babcd255dc6dd43d16c0bbd3242dd75e31b2c9cd697cc48e4f1c3ce27e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "20",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "금\n액으로 측정하여 수확시점에 최초로 인식한다.",
+      "quote_sha256": "439e7023577d6ce6b705eb8c1a2dc59414ba82cf9b31d09711394c50ec248f2f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "16⑶",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "기여하지 않은 관리간접원가",
+      "quote_sha256": "f5fc92443917b3eb7c60ff9ae261a976e0b9dd16908cfcbbca47116b1f139faf",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "16",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "재고자산의 취득원가에 포함할 수 없으며 발생기간의 비용으로\n인식하여야 하는 원가의 예",
+      "quote_sha256": "decca94794fc7e5cb7e0036be51d81efb987c15debeadca37a0a32eb3edf0630",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "11",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "매입할인, 리베이트 및 기타 유사한 항목\n은 매입원가를 결정할 때 차감한다.",
+      "quote_sha256": "bdc1c08173d0e7d8898efe097027dada91f090ebe7b82ae1b7b1071f18cf9dcb",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "25",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "단위원가는 선입선출법이나\n가중평균법을 사용하여 결정한다.",
+      "quote_sha256": "4f8caf2e76c91cd4170ec8591654ffd30522ed229f6cbf0c3cd6455667b1af6f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "32",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "제품의 원가가\n순실현가능가치를 초과할 것으로 예상된다면 해당 원재료를 순실\n현가능가치로 감액한다.",
+      "quote_sha256": "a1b350babcd255dc6dd43d16c0bbd3242dd75e31b2c9cd697cc48e4f1c3ce27e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "20",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "금\n액으로 측정하여 수확시점에 최초로 인식한다.",
+      "quote_sha256": "439e7023577d6ce6b705eb8c1a2dc59414ba82cf9b31d09711394c50ec248f2f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "16⑶",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "기여하지 않은 관리간접원가",
+      "quote_sha256": "f5fc92443917b3eb7c60ff9ae261a976e0b9dd16908cfcbbca47116b1f139faf",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "16",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "재고자산의 취득원가에 포함할 수 없으며 발생기간의 비용으로\n인식하여야 하는 원가의 예",
+      "quote_sha256": "decca94794fc7e5cb7e0036be51d81efb987c15debeadca37a0a32eb3edf0630",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "11",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "매입할인, 리베이트 및 기타 유사한 항목\n은 매입원가를 결정할 때 차감한다.",
+      "quote_sha256": "bdc1c08173d0e7d8898efe097027dada91f090ebe7b82ae1b7b1071f18cf9dcb",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "25",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "단위원가는 선입선출법이나\n가중평균법을 사용하여 결정한다.",
+      "quote_sha256": "4f8caf2e76c91cd4170ec8591654ffd30522ed229f6cbf0c3cd6455667b1af6f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 적용시점: 2022-04-02 (시험일). 00.tex 대조: 역년, 상장기업 K-IFRS 계속 적용, 주어진 원가·수치 중요, 미제시 사항·법인세효과는 원칙적으로 배제.",
+    "양 시점 ① 거짓(원재료 하락으로 제품 원가가 순실현가능가치 초과 예상이면 원재료 감액), ②~⑤ 참: 수확물 공정가치 순액, 기여 없는 관리간접원가 제외, 할인·리베이트 차감, 개별법 외 FIFO/평균.",
+    "당시부터 제1115호·제1109호·제1116호 시행(각각 C1, 한7.1.1, C1). 개정 개념체계 적용.",
+    "한국회계기준원 당시 시행중 통합본: https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1 (표준번호별 PDF).",
+    "판본 대조 — 제1002호 11·16·25·32는 2009년 말 및 시험 전 2022년 통합본과 현행에서 확인했다. 현행 16⑶의 연속 인용은 같은 판본의 공식 HWP 본문에 따른다.",
+    "판본 계보 미확정 — basis[2,8](제1002호 20): 2014BV와 2019-01-28 통합본의 ‘순공정가치’가 2022년 통합본 및 현행에서 ‘공정가치에서 처분부대원가를 뺀 금액’으로 풀렸다. 수확시점 최초 인식 원칙은 유지되며 40C·40E~40G에서 이 한글 문언의 최초 적용일은 확인되지 않는다."
+  ],
+  "content_sha256": "0fcde1f10034d95e85ed751543ffc6a8e9207fdcff99179f255db9f28c583440"
+}

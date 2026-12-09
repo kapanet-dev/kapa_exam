@@ -1,0 +1,400 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "b9b936b4257aa1f08948518b70d508193aaa29e8425de6bb6b933fde16bb5c0e",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1999-03-18",
+      "case_number": "98다32175",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=165031",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] [다수의견] 부동산의 매수인이 그 부동산을 인도받은 이상 이를 사용·수익하다가 그 부동산에 대한 보다 적극적인 권리 행사의 일환으로 다른 사람에게 그 부동산을 처분하고 그 점유를 승계하여 준 경우에도 그 이전등기청구권의 행사 여부에 관하여 그가 그 부동산을 스스로 계속 사용·수익만 하고 있는 경우와 특별히 다를 바 없으므로 위 두 어느 경우에나 이전등기청구권의 소멸시효는 진행되지 않는다고 보아야 한다.",
+      "quote_sha256": "3dd89dfb4b937f31d37be4a71e02368baf53ee04660866146f4d7abafe92c418",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2018-11-09",
+      "case_number": "2018다240462",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=206338",
+      "retrieved_at": "2026-11-21",
+      "quote": "채무불이행으로 인한 손해배상청구권의 소멸시효의 기산점(=현실적으로 손해가 발생한 때) 및 이때 현실적으로 손해가 발생하였는지 판단하는 방법 / 변호사가 소송위임계약상 채무를 불이행한 경우, 손해배상청구권의 소멸시효 기산점(=대상소송이 의뢰인에게 불리하게 확정되거나 이에 준하는 상태가 된 때)",
+      "quote_sha256": "ddb5a445b9f9dea15bdf386e9c05b63cbdac31c928bee0a46b828fc5fc2ce445",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1991-03-22",
+      "case_number": "90다9797",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=108314",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 부동산에 대한 매매대금 채권이 소유권이전등기청구권과 동시이행의 관계에 있다고 할지라도 매도인은 매매대금의 지급기일 이후 언제라도 그 대금의 지급을 청구할 수 있는 것이며, 다만 매수인은 매도인으로부터 그 이전등기에 관한 이행의 제공을 받기까지 그 지급을 거절할 수 있는 데 지나지 아니하므로 매매대금 청구권은 그 지급기일 이후 시효의 진행에 걸린다.",
+      "quote_sha256": "1564b02e9cfa446e04b9a5e55300554b867011b71c298e098e180596cba997fc",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-12-05",
+      "case_number": "95다24241",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=197965",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산에 대한 점유취득시효 완성을 원인으로 하는 소유권이전등기청구권은 채권적 청구권으로서, 취득시효가 완성된 점유자가 그 부동산에 대한 점유를 상실한 때로부터 10년간 이를 행사하지 아니하면 소멸시효가 완성한다.",
+      "quote_sha256": "421f0f898c003a19225c2c408a3a1882350a06a3bf0e3ef36d34423e09f2b9d4",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제433조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J433:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①보증인은 주채무자의 항변으로 채권자에게 대항할 수 있다.",
+      "quote_sha256": "da44fc358e90b2377faa64fec0a9447239467979e9019c87983ce2768d3849ed",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제433조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J433:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①보증인은 주채무자의 항변으로 채권자에게 대항할 수 있다.",
+      "quote_sha256": "da44fc358e90b2377faa64fec0a9447239467979e9019c87983ce2768d3849ed",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제169조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J169:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "시효의 중단은 당사자 및 그 승계인간에만 효력이 있다.",
+      "quote_sha256": "fba4048d6d889ad0bf06d9896687bd71f3b3928dec5aaa69ab98fe9862715b54",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제169조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J169:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "시효의 중단은 당사자 및 그 승계인간에만 효력이 있다.",
+      "quote_sha256": "fba4048d6d889ad0bf06d9896687bd71f3b3928dec5aaa69ab98fe9862715b54",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제440조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J440:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "주채무자에 대한 시효의 중단은 보증인에 대하여 그 효력이 있다.",
+      "quote_sha256": "c750e1cda9e31bcdfa5e4ea2bbe3e1b9ba536498b87ab9a1f8588b80ab7462ec",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제440조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J440:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "주채무자에 대한 시효의 중단은 보증인에 대하여 그 효력이 있다.",
+      "quote_sha256": "c750e1cda9e31bcdfa5e4ea2bbe3e1b9ba536498b87ab9a1f8588b80ab7462ec",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제168조제1호",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J168:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 청구",
+      "quote_sha256": "6c4f954e70a368dba8914c505ffa05d3c868afb69d71112dffb164b642c7d093",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제168조제1호",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J168:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 청구",
+      "quote_sha256": "6c4f954e70a368dba8914c505ffa05d3c868afb69d71112dffb164b642c7d093",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고 제2020-053호로 연기된 2020-06-13 시험 시행일 현재 시행 중인 법률을 적용한다(당초 3월 7일이 아님). 원정답 2.",
+    "매수인의 점유승계와 취득시효 완성자의 점유상실은 다르다. 주채무에 대한 시효 완성과 보증채무에 대한 이행청구를 나누어 본다.",
+    "보증인에 대한 소제기는 제169조에 따라 주채무자에게 시효중단 효과를 미치지 않는다. 제440조는 반대 방향이고, 보증인은 제433조에 따라 주채무자의 항변을 할 수 있다.",
+    "판단 순서 ①②③④⑤ (O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 2020-06-13 OXOOO / 2026-11-21 OXOOO.",
+    "2026-11-21 국가법령정보센터의 공식 원문을 대조한 작성자 초안이다. 쟁점별로 확인한 범위이며 후속 판결을 망라한 독립 검증은 아니다.",
+    "다듬기 후보(선택): 점유상실만으로 소멸하지 않고 10년간의 불행사가 필요함을 밝힌다. 철회 이유: 소멸시효 문제에서 10년 경과는 불행사 기간이다. 중간에 권리를 행사했다는 사실은 주어지지 않았다."
+  ],
+  "content_sha256": "3b2e6470d161cf4924257ea399084d05a73350ae24d2341cba4e4e75bc3324c8"
+}

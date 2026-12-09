@@ -1,0 +1,48 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "33",
+  "labeler": "model:gpt-6.2-sol",
+  "rows": [
+    {
+      "id": "compensation_law/33/01",
+      "printed": 1,
+      "primary": "compensation-law-appeal",
+      "secondary": [
+        "compensation-law-renewal-cash-settlement",
+        "compensation-law-land"
+      ],
+      "confidence": "high",
+      "reason": "재결 유무에 따른 주거이전비 소송 선택(20점)이 분양신청 통지 하자와 사실상 사도 보상기준(각 10점)에 앞선다."
+    },
+    {
+      "id": "compensation_law/33/02",
+      "printed": 2,
+      "primary": "compensation-law-rulemaking",
+      "secondary": [
+        "compensation-law-remedies"
+      ],
+      "confidence": "high",
+      "reason": "표준지 평가 훈령의 법적 성질과 대외효(20점)가 개별공시지가 이의신청 뒤 심판 가능성(10점)에 앞선다."
+    },
+    {
+      "id": "compensation_law/33/03",
+      "printed": 3,
+      "primary": "compensation-law-procedure",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "명의대여 징계로 자격을 취소할 때 당사자가 신청한 청문을 생략할 수 있는지를 묻는다."
+    },
+    {
+      "id": "compensation_law/33/04",
+      "printed": 4,
+      "primary": "compensation-law-duty",
+      "secondary": [],
+      "confidence": "high",
+      "reason": "감정평가법인 등의 법정 손해배상책임 성립 요건을 묻는다."
+    }
+  ],
+  "gaps": []
+}

@@ -1,0 +1,166 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "55f609549d4e675cba61e2a1576cbccf78dce0898de5ce0f593f9e5afed4296b",
+  "context_sha256": "a5964916aa84751322a5db7e83b2b53c56df94dc5cd4f0e6b988d6f23567ef1a",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "8⑵",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "장래 용도를 결정하지 못한 채로 보유하고 있는 토지.",
+      "quote_sha256": "ae3a4676cb086b766aa390c5cd252ade595937a44492d47b4e07d8d4e84b1b5c",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "9⑸",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "금융리스로 제공한 부동산",
+      "quote_sha256": "bbcb9ecc27b845a2f708dcb0487453d5edfe42c6312b2780c95c7a35eec518ca",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "8⑶",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "직접 소유하고 운용리스로 제공하는 건물",
+      "quote_sha256": "7157427f95c12c78ce260456459a19bbfb5b88a060ec7318e9566d40e64bcdf2",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "9⑶",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "종업원이 사용하고 있는 부동산",
+      "quote_sha256": "a456433c620b24a2e6ec9f548084e08e4a58e1096e9a5082c6455d3449c53cef",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "8⑷",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "운용리스로 제공하기 위하여 보유하는 미사용 건물",
+      "quote_sha256": "dd790dfb2ea6a5806439c26ac25c07209385584977efe32fa86ce66465912483",
+      "supports": [
+        {
+          "target": "statement:ㅁ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2025-04-05 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 ㄱ○ ㄴ× ㄷ○ ㄹ× ㅁ○(④); 주된 분류 근거는 선별 메모의 1116이 아니라 1040 문단 8–9.",
+    "판본 대조 — 제1040호 8⑵~⑷·9⑶·⑸를 시험 전 KASB 2023년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9570&fileSeq=1)에서 확인했다. 8⑶의 직접 소유 건물 및 리스이용자 사용권자산 표현은 85F와 제1116호 C1(2019-01-01)의 적용 문언이다.",
+    "현행 판본 계보 미확정 — basis[1,5](제1040호 8⑵·⑷): 종전 HWP의 ‘장래 사용목적’과 ‘보유하고 있는 미사용 건물’은 현행의 ‘장래 용도’와 ‘보유하는 미사용 건물’로 바뀌었다. 85F는 리스에 따른 범위 개정이고 이 두 예의 규범은 같아, 한글 표현 적용일과 구분한다.",
+    "판단 규범 시행일 대조 — 제1040호 8⑶: 2009년 말 본문 및 한85.1에서 소유한 건물을 운용리스로 제공하면 투자부동산에 해당 확인. 현행 발췌의 사용권자산·항 번호·용어 변경은 소유 부동산 판단 규칙의 시행일과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "content_sha256": "56cd61601a0db89846d627ce66836adecf2b25b9276474ea3c259a69da2b0ad2"
+}

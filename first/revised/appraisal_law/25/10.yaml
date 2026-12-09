@@ -1,0 +1,608 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "ab25f231872a794990d3cda91de8d7b3ca6908035a9315d21a04a504d5d87864",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "35cf2c268ff9bada0ed7625663255943cbbc5b7d705705e105b50a026ab7c45d",
+  "revision": 2,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제51조제1항제8호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2005-10-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J51:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "8. 개발제한구역ㆍ도시자연공원구역ㆍ시가화조정구역 또는 공원에서 해제되는 구역, 녹지지역에서 주거ㆍ상업ㆍ공업지역으로 변경되는 구역과 새로 도시지역으로 편입되는 구역 중 계획적인 개발 또는 관리가 필요한 지역",
+      "quote_sha256": "e19260f1a1aac1314d53db84f64b0d36a3b13ae20c8658d557364d1a5cbb1c74",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제51조제1항제8호",
+      "promulgation_number": "법률 제11922호",
+      "promulgated_on": "2013-07-16",
+      "effective_on": "2005-10-01",
+      "mst": "142040",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=142040&efYd=20140117#J51:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "8. 개발제한구역ㆍ도시자연공원구역ㆍ시가화조정구역 또는 공원에서 해제되는 구역, 녹지지역에서 주거ㆍ상업ㆍ공업지역으로 변경되는 구역과 새로 도시지역으로 편입되는 구역 중 계획적인 개발 또는 관리가 필요한 지역",
+      "quote_sha256": "e19260f1a1aac1314d53db84f64b0d36a3b13ae20c8658d557364d1a5cbb1c74",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제51조제2항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J51:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 국토교통부장관, 시ㆍ도지사, 시장 또는 군수는 다음 각 호의 어느 하나에 해당하는 지역은 지구단위계획구역으로 지정하여야 한다. 다만, 관계 법률에 따라 그 지역에 토지 이용과 건축에 관한 계획이 수립되어 있는 경우에는 그러하지 아니하다.",
+      "quote_sha256": "9b7910ace939f02298dab307b0e4d699aa182b11e39e639f1b6c2849e956e53e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제51조제2항",
+      "promulgation_number": "법률 제11922호",
+      "promulgated_on": "2013-07-16",
+      "effective_on": "2003-01-01",
+      "mst": "142040",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=142040&efYd=20140117#J51:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 국토교통부장관, 시ㆍ도지사, 시장 또는 군수는 다음 각 호의 어느 하나에 해당하는 지역은 지구단위계획구역으로 지정하여야 한다. 다만, 관계 법률에 따라 그 지역에 토지 이용과 건축에 관한 계획이 수립되어 있는 경우에는 그러하지 아니하다.",
+      "quote_sha256": "9b7910ace939f02298dab307b0e4d699aa182b11e39e639f1b6c2849e956e53e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제43조제5항 각 호 외의 부분",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J43:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "⑤법 제51조제2항제2호에서 “대통령령으로 정하는 지역”이란 다음 각호의 지역으로서 그 면적이 30만제곱미터 이상인 지역을 말한다.",
+      "quote_sha256": "d23b9866108ad2133a8afc929a3485aede55986e9923782a0c3ae2c799657c20",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제43조제5항제1호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J43:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "1. 시가화조정구역 또는 공원에서 해제되는 지역. 다만, 녹지지역으로 지정 또는 존치되거나 법 또는 다른 법령에 의하여 도시ㆍ군계획사업 등 개발계획이 수립되지 아니하는 경우를 제외한다.",
+      "quote_sha256": "ab770eab7f0eeb7f5727a812689efb1b0ed60880ac50e419e5b3d2c7ab3a7217",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제43조제5항제1호",
+      "promulgation_number": "대통령령 제25279호",
+      "promulgated_on": "2014-03-24",
+      "effective_on": "2003-01-01",
+      "mst": "152390",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=152390&efYd=20140324#J43:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 시가화조정구역 또는 공원에서 해제되는 지역. 다만, 녹지지역으로 지정 또는 존치되거나 법 또는 다른 법령에 의하여 도시ㆍ군계획사업 등 개발계획이 수립되지 아니하는 경우를 제외한다.",
+      "quote_sha256": "ab770eab7f0eeb7f5727a812689efb1b0ed60880ac50e419e5b3d2c7ab3a7217",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제51조제1항제4호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J51:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 「택지개발촉진법」 제3조에 따라 지정된 택지개발지구",
+      "quote_sha256": "c15635a835846325033e8e4f5d9136c31b8afadc65963065b19d4b96740ca405",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제51조제1항제4호",
+      "promulgation_number": "법률 제11922호",
+      "promulgated_on": "2013-07-16",
+      "effective_on": "2003-01-01",
+      "mst": "142040",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=142040&efYd=20140117#J51:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 「택지개발촉진법」 제3조에 따라 지정된 택지개발지구",
+      "quote_sha256": "c15635a835846325033e8e4f5d9136c31b8afadc65963065b19d4b96740ca405",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제51조제2항제1호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J51:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 제1항제3호 및 제4호의 지역에서 시행되는 사업이 끝난 후 10년이 지난 지역",
+      "quote_sha256": "df6c4bd08cae8690180c871d31a7ecae9c45c0581211953bdc2c80a10680c60c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제51조제2항제1호",
+      "promulgation_number": "법률 제11922호",
+      "promulgated_on": "2013-07-16",
+      "effective_on": "2003-01-01",
+      "mst": "142040",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=142040&efYd=20140117#J51:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 제1항제3호 및 제4호의 지역에서 시행되는 사업이 끝난 후 10년이 지난 지역",
+      "quote_sha256": "df6c4bd08cae8690180c871d31a7ecae9c45c0581211953bdc2c80a10680c60c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제43조제5항제2호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J43:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "2. 녹지지역에서 주거지역ㆍ상업지역 또는 공업지역으로 변경되는 지역",
+      "quote_sha256": "6f3932fdd29943e54584ca445babde44faf435ed7b57550b1fa85efb96652f4a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제43조제5항제2호",
+      "promulgation_number": "대통령령 제25279호",
+      "promulgated_on": "2014-03-24",
+      "effective_on": "2003-01-01",
+      "mst": "152390",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=152390&efYd=20140324#J43:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 녹지지역에서 주거지역ㆍ상업지역 또는 공업지역으로 변경되는 지역",
+      "quote_sha256": "6f3932fdd29943e54584ca445babde44faf435ed7b57550b1fa85efb96652f4a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제43조제5항 각 호 외의 부분",
+      "promulgation_number": "대통령령 제25279호",
+      "promulgated_on": "2014-03-24",
+      "effective_on": "2003-01-01",
+      "mst": "152390",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=152390&efYd=20140324#J43:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤법 제51조제2항제2호에서 “대통령령이 정하는 지역”이라 함은 다음 각호의 지역으로서 그 면적이 30만제곱미터 이상인 지역을 말한다.",
+      "quote_sha256": "ab69bfc396b025ec2ae9db46b969b73b913fe1a50151b910f6d97e309e315ab5",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제51조제1항제3호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J51:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 「도시 및 주거환경정비법」 제8조에 따라 지정된 정비구역",
+      "quote_sha256": "272a3adc9939e491045324915b8f38b3881326a5bcc6a222948c02dc66e9d67c",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제51조제1항제3호",
+      "promulgation_number": "법률 제11922호",
+      "promulgated_on": "2013-07-16",
+      "effective_on": "2003-07-01",
+      "mst": "142040",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=142040&efYd=20140117#J51:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 「도시 및 주거환경정비법」 제4조에 따라 지정된 정비구역",
+      "quote_sha256": "5afc09f3311aa30028fa11f5569a4e67b7e6a43e28194dadeee84117b8df2a3c",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제51조제2항제1호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J51:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 제1항제3호 및 제4호의 지역에서 시행되는 사업이 끝난 후 10년이 지난 지역",
+      "quote_sha256": "df6c4bd08cae8690180c871d31a7ecae9c45c0581211953bdc2c80a10680c60c",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제51조제2항제1호",
+      "promulgation_number": "법률 제11922호",
+      "promulgated_on": "2013-07-16",
+      "effective_on": "2003-07-01",
+      "mst": "142040",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=142040&efYd=20140117#J51:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 제1항제3호 및 제4호의 지역에서 시행되는 사업이 끝난 후 10년이 지난 지역",
+      "quote_sha256": "df6c4bd08cae8690180c871d31a7ecae9c45c0581211953bdc2c80a10680c60c",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "두 시점 풀이(2014-03-28 시행법 / 2026-11-21 시행법; O=참, X=거짓): X O O O O / X O O O O.",
+    "①은 그 문구만으로 반드시 지정해야 할 지역을 특정하지 않는다. 시가화조정구역·공원 해제지 일부는 영 제43조제5항제1호의 30만㎡와 단서 요건을 충족할 때 의무 대상이다.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "시행일 검토표 {\"ref\":\"basis:1\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제51조제1항제8호\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2005-10-01\",\"citation\":\"법률 제7470호 부칙 제1항 단서\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=67802&efYd=20050701\",\"note\":\"공원 등 해제 시 임의지정 대상에 도시자연공원구역 해제 추가; 제1항제10호에서 이동\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835427&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:2\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제51조제1항제8호\",\"mst\":\"142040\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2005-10-01\",\"citation\":\"법률 제7470호 부칙 제1항 단서\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=67802&efYd=20050701\",\"note\":\"공원 등 해제 시 임의지정 대상에 도시자연공원구역 해제 추가; 제1항제10호에서 이동\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=142040&joSeq=60029421&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:3\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제51조제2항\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"해당 지역의 의무지정과 이미 토지이용·건축계획이 수립된 경우의 예외; 입안권한 개편과 구별\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835427&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:4\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제51조제2항\",\"mst\":\"142040\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"해당 지역의 의무지정과 이미 토지이용·건축계획이 수립된 경우의 예외; 입안권한 개편과 구별\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=142040&joSeq=60029421&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:5\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제43조제5항 각 호 외의 부분\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"법 제51조제2항제2호 위임을 받아 30만㎡ 이상으로 정한 절차; 종전 제2항에서 이동\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380045&chrClsCd=010202\",\"targets\":[\"choice:1\",\"choice:3\",\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:6\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제43조제5항제1호\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"시가화조정구역·공원 해제 지역과 제외 대상; 종전 항에서 이동\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380045&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:7\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제43조제5항제1호\",\"mst\":\"152390\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"시가화조정구역·공원 해제 지역과 제외 대상; 종전 항에서 이동\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=152390&joSeq=71785823&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:8\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제51조제1항제4호\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"택지개발촉진법에 따른 지정 지역을 지구단위계획구역으로 지정 가능; 이후 택지개발지구로 명칭 변경\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835427&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:9\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제51조제1항제4호\",\"mst\":\"142040\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"택지개발촉진법에 따른 지정 지역을 지구단위계획구역으로 지정 가능; 이후 택지개발지구로 명칭 변경\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=142040&joSeq=60029421&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:10\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제51조제2항제1호\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"제정법 제51조제2항제1호 및 제1항제5호: 택지개발예정지구의 사업 종료 후 10년 경과 시 의무지정.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835427&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:11\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제51조제2항제1호\",\"mst\":\"142040\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"제정법 제51조제2항제1호 및 제1항제5호: 택지개발예정지구의 사업 종료 후 10년 경과 시 의무지정.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=142040&joSeq=60029421&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:12\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제43조제5항제2호\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"녹지지역에서 주거·상업·공업지역으로 변경되면 지정 대상; 종전 항에서 이동\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380045&chrClsCd=010202\",\"targets\":[\"choice:3\",\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:13\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제43조제5항제2호\",\"mst\":\"152390\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"녹지지역에서 주거·상업·공업지역으로 변경되면 지정 대상; 종전 항에서 이동\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=152390&joSeq=71785823&chrClsCd=010202\",\"targets\":[\"choice:3\",\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:14\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제43조제5항 각 호 외의 부분\",\"mst\":\"152390\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"법 제51조제2항제2호 위임을 받아 30만㎡ 이상으로 정한 절차; 종전 제2항에서 이동\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=152390&joSeq=71785823&chrClsCd=010202\",\"targets\":[\"choice:3\",\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:15\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제51조제1항제3호\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-07-01\",\"citation\":\"법률 제6852호 부칙 제1조·제18조제2항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=53866&efYd=20030701\",\"note\":\"도시정비법상 지정 정비구역을 지정대상으로 함; 법률 인용 조호의 이동과 구별\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835427&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:16\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제51조제1항제3호\",\"mst\":\"142040\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-07-01\",\"citation\":\"법률 제6852호 부칙 제1조·제18조제2항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=53866&efYd=20030701\",\"note\":\"도시정비법상 지정 정비구역을 지정대상으로 함; 법률 인용 조호의 이동과 구별\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=142040&joSeq=60029421&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:17\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제51조제2항제1호\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-07-01\",\"citation\":\"법률 제6852호 부칙 제1조·제18조제2항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=53866&efYd=20030701\",\"note\":\"정비구역이 제51조제1항제4호에 편입됨에 따라 제2항제1호의 사업 종료 후 10년 의무지정이 적용.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835427&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:18\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제51조제2항제1호\",\"mst\":\"142040\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-07-01\",\"citation\":\"법률 제6852호 부칙 제1조·제18조제2항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=53866&efYd=20030701\",\"note\":\"정비구역이 제51조제1항제4호에 편입됨에 따라 제2항제1호의 사업 종료 후 10년 의무지정이 적용.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=142040&joSeq=60029421&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "독립 검토 — model:gpt-6.2-astra가 판단 규범의 시행일, 부칙·연혁 및 정답을 대조하여 수락했다."
+  ]
+}

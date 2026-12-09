@@ -1,0 +1,493 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "c61deedd93d856250b5ba7920fb8c0b33d73d313ff57d9fc6d6a9e244efbd4fc",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제242조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J242:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①건물을 축조함에는 특별한 관습이 없으면 경계로부터 반미터 이상의 거리를 두어야 한다.",
+      "quote_sha256": "7c1c6424464d77f0949790824bdd15c62bd5c7e8e24abdd392608134f19dca0f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제242조 제1항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J242:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①건물을 축조함에는 특별한 관습이 없으면 경계로부터 반미터 이상의 거리를 두어야 한다.",
+      "quote_sha256": "7c1c6424464d77f0949790824bdd15c62bd5c7e8e24abdd392608134f19dca0f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제221조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J221:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①토지소유자는 이웃 토지로부터 자연히 흘러오는 물을 막지 못한다.",
+      "quote_sha256": "4112b642f3f950dabaa3063f1d31d42847831592fc33156f17cfd83f39305ce8",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제221조 제1항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J221:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①토지소유자는 이웃 토지로부터 자연히 흘러오는 물을 막지 못한다.",
+      "quote_sha256": "4112b642f3f950dabaa3063f1d31d42847831592fc33156f17cfd83f39305ce8",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제237조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J237:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①인접하여 토지를 소유한 자는 공동비용으로 통상의 경계표나 담을 설치할 수 있다.",
+      "quote_sha256": "b68e5c3336355b3dad42f0915430edc4a27b56c3aa0fe077cf5231fc659f84b5",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제237조 제1항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J237:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①인접하여 토지를 소유한 자는 공동비용으로 통상의 경계표나 담을 설치할 수 있다.",
+      "quote_sha256": "b68e5c3336355b3dad42f0915430edc4a27b56c3aa0fe077cf5231fc659f84b5",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제237조 제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J237:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 비용은 쌍방이 절반하여 부담한다. 그러나 측량비용은 토지의 면적에 비례하여 부담한다.",
+      "quote_sha256": "6b548ef577e735ce49400936b458d38efb3bf855c7b3837c8a3d648fa3dfdd1f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제237조 제2항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J237:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 비용은 쌍방이 절반하여 부담한다. 그러나 측량비용은 토지의 면적에 비례하여 부담한다.",
+      "quote_sha256": "6b548ef577e735ce49400936b458d38efb3bf855c7b3837c8a3d648fa3dfdd1f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제237조 제3항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J237:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③전2항의 규정은 다른 관습이 있으면 그 관습에 의한다.",
+      "quote_sha256": "e15e3b5242549c5e28c84cd4f564a1be648d815d591438cf722dfdbdb491e723",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제237조 제3항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J237:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③전2항의 규정은 다른 관습이 있으면 그 관습에 의한다.",
+      "quote_sha256": "e15e3b5242549c5e28c84cd4f564a1be648d815d591438cf722dfdbdb491e723",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제221조 제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J221:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②고지소유자는 이웃 저지에 자연히 흘러 내리는 이웃 저지에서 필요한 물을 자기의 정당한 사용범위를 넘어서 이를 막지 못한다.",
+      "quote_sha256": "23720a90aaef8ceb8e9014453c3ede47790068659fb6304d76a91b4519f32c9d",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제221조 제2항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J221:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②고지소유자는 이웃 저지에 자연히 흘러 내리는 이웃 저지에서 필요한 물을 자기의 정당한 사용범위를 넘어서 이를 막지 못한다.",
+      "quote_sha256": "23720a90aaef8ceb8e9014453c3ede47790068659fb6304d76a91b4519f32c9d",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제222조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J222:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "흐르는 물이 저지에서 폐색된 때에는 고지소유자는 자비로 소통에 필요한 공사를 할 수 있다.",
+      "quote_sha256": "1d311aacec071f005698f29c6637cb04e28381359cd4b38228a98acb1b0d466a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제222조",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J222:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "흐르는 물이 저지에서 폐색된 때에는 고지소유자는 자비로 소통에 필요한 공사를 할 수 있다.",
+      "quote_sha256": "1d311aacec071f005698f29c6637cb04e28381359cd4b38228a98acb1b0d466a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제224조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J224:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "전2조의 경우에 비용부담에 관한 관습이 있으면 그 관습에 의한다.",
+      "quote_sha256": "694da95bd49b9ffcc22b9a2d814527112d84743d21783fdc87523683a56af4f5",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제224조",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J224:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "전2조의 경우에 비용부담에 관한 관습이 있으면 그 관습에 의한다.",
+      "quote_sha256": "694da95bd49b9ffcc22b9a2d814527112d84743d21783fdc87523683a56af4f5",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2014-03-28 공고일 현재 시행법. 시험일 2014-07-05. 공식 정답 3.",
+    "①–⑤(진술이 참 또는 문두의 분류에 해당=O, 거짓·비해당=X); ?=직접 근거 미확정. 공고일 OOXOO / 2026-11-21 OOXOO.",
+    "경계표 설치비는 절반이나 측량비는 면적 비례이고 다른 관습이 우선한다. 저지의 물길 소통공사비에도 제224조의 관습 예외가 있다."
+  ],
+  "content_sha256": "6435ca3a0e7ab6c0813904e573ae15d143b4eddb28fff0b75b4b4cd35c8f7b48"
+}

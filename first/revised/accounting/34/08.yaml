@@ -1,0 +1,164 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "72b55477c1a7ba3621115b506c94ca4af46a5f7b293fbc632c57e4923662f92d",
+  "context_sha256": "ae556f6da5758c1d1a0e6f16dd41c55746539470aeefeb185c197e8a352fb3f6",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1026",
+      "paragraph": "8",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990966&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "종업원의 미래 계속 근무와 관계없이 퇴직급여제도에\n따라 받을 권리가 있는 급여",
+      "quote_sha256": "e1b0dc252314ea7bbff6cc226e7fbe24d35ecdbb45cf571e89bac4343e2e552e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1026",
+      "paragraph": "8",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990966&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "현직 및 전직 종업원에게 이미 제공한 근무용역에 대해 지급할\n예상퇴직급여의 현재가치",
+      "quote_sha256": "73e75447d87e1ce71e323889d0606d0cd2c51973a76f779bb975c586ff3e292e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1026",
+      "paragraph": "8",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990966&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "제도의 자산에서 약정퇴직급여의\n보험수리적 현재가치를 제외한 부채를 차감한 잔액",
+      "quote_sha256": "aa6e22aa4f54bd3195574620685350c1041ab4b9f9d4a1beb4cf7f7335cb09ea",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1026",
+      "paragraph": "8",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990966&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "일반적으로 종\n업원의 임금과 근무연수에 기초하는 산정식에 의해 결정되는 퇴\n직급여제도",
+      "quote_sha256": "1fac1094df9b12081ba20627a1359e791004ab004c7b79b35b0b8f231daff4e0",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1026",
+      "paragraph": "8",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990966&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "퇴직급여를 지급할 미래의무를 충족하기 위해 사용자와\n는 구별된 실체(기금)에 자산을 이전하는 것",
+      "quote_sha256": "4d3867850127daaabc66f4291e3f0702636686238a9582e36dcec2965c08a4b3",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2023-04-08 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 ①×(가득급여) ②○ ③×(순자산) ④×(확정급여제도) ⑤×(현재의무가 아니라 미래 지급의무를 충족하기 위한 적립). 제1019호가 아닌 퇴직급여제도 자체의 보고 제1026호.",
+    "판본 대조 — 제1026호 8의 다섯 정의는 2009년 말, 시험 전 KASB 2022년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1) 및 현행 본문에서 확인했다. 2021년 후속 개정 및 제1117호 적용은 인용한 문단 8의 용어 정의를 바꾸지 않았다."
+  ],
+  "content_sha256": "6b54e7038c1cec04ae0ab5dc4272209c3f75c2291f734666fa6fb0b05da00885"
+}

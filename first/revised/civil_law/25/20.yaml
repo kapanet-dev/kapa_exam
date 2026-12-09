@@ -1,0 +1,296 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "3b4da5ac2b7d0a3b1527ecd30606993cf047bf6a7d84430e11471721ac9fae84",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제119조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J119:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "대리인이 수인인 때에는 각자가 본인을 대리한다. 그러나 법률 또는 수권행위에 다른 정한 바가 있는 때에는 그러하지 아니하다.",
+      "quote_sha256": "0d2382e62fcf23ae3270d793cc172392cdb628cb1e7ee31f56d0c1560f2e1eed",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제119조",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J119:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "대리인이 수인인 때에는 각자가 본인을 대리한다. 그러나 법률 또는 수권행위에 다른 정한 바가 있는 때에는 그러하지 아니하다.",
+      "quote_sha256": "0d2382e62fcf23ae3270d793cc172392cdb628cb1e7ee31f56d0c1560f2e1eed",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제127조 제2호",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J127:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 대리인의 사망, 성년후견의 개시 또는 파산",
+      "quote_sha256": "edb1c3062e3ae1f7a7e60d4627300f539b4bb707de1297fb0edf151dcd29071e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제127조 제2호",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J127:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 대리인의 사망, 성년후견의 개시 또는 파산",
+      "quote_sha256": "edb1c3062e3ae1f7a7e60d4627300f539b4bb707de1297fb0edf151dcd29071e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제118조 제2호",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J118:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 대리의 목적인 물건이나 권리의 성질을 변하지 아니하는 범위에서 그 이용 또는 개량하는 행위",
+      "quote_sha256": "0a54bfefc73235f336f11069dfaef68d55b2d29052f0dc4df4c7510c9ca703eb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제118조 제2호",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J118:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 대리의 목적인 물건이나 권리의 성질을 변하지 아니하는 범위에서 그 이용 또는 개량하는 행위",
+      "quote_sha256": "0a54bfefc73235f336f11069dfaef68d55b2d29052f0dc4df4c7510c9ca703eb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2004-02-13",
+      "case_number": "2003마44",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83125",
+      "retrieved_at": "2026-11-21",
+      "quote": "[3] 민법 제124조는 \"대리인은 본인의 허락이 없으면 본인을 위하여 자기와 법률행위를 하거나 동일한 법률행위에 관하여 당사자 쌍방을 대리하지 못한다.\"고 규정하고 있으므로 부동산 입찰절차에서 동일물건에 관하여 이해관계가 다른 2인 이상의 대리인이 된 경우에는 그 대리인이 한 입찰은 무효이다.",
+      "quote_sha256": "4ce8c3ae7116bc39c1d2a10e20da111efb710a9a259a5cc6a78903cd5b279016",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2010-09-09",
+      "case_number": "2009다10003",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=147354",
+      "retrieved_at": "2026-11-21",
+      "quote": "甲이 乙을 대리하여 丙과 금전소비대차계약 및 근저당권설정계약을 체결하였다가 그 후 乙의 승낙 없이 丙으로부터 대여금 일부를 변제받고 근저당권설정계약을 합의해제한 사안에서, 甲은 乙 등과 함께 대부업체를 공동으로 운영하면서 ‘사장’ 직함을 사용하여 채무자에 대한 대부상담과 담보물건의 조사, 대부금 지급 및 변제금 회수, 담보권 설정 및 해지 등 대부 관련 업무 전반을 맡아보고, 乙은 ‘이사’ 직함을 사용하면서 자신의 자금을 甲을 통해 대부하거나 다른 전주(錢主)를 소개하는 방법으로 자금유치를 맡아본 사실 등 여러 사정에 비추어 볼 때, 채무자 丙이, 乙을 대리하여 금전소비대차계약 및 근저당권설정계약을 체결한 甲에게 근저당권설정계약을 합의해제할 대리권이 있다고 믿은 데에 정당한 이유가 있다고 볼 여지가 충분함에도 甲에게 직접 대리권 수여 여부를 확인해 본 사실이 없다는 등의 이유로 이를 부정한 원심의 판단에는 표현대리에 있어 정당한 이유에 관한 법리오해의 위법이 있다고 한 사례",
+      "quote_sha256": "2382c21c1b86d49933e748d7e5486d654d6b799ba6e20c32f3d78a4b31f30825",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1993-01-15",
+      "case_number": "92다39365",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=603877",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 일반적으로 법률행위에 의하여 수여된 대리권은 원인된 법률관계의 종료에 의하여 소멸하는 것이므로 특별한 다른 사정이 없는 한, 본인을 대리하여 금전소비대차 내지 그를 위한 담보권설정계약을 체결할 권한을 수여받은 대리인에게 본래의 계약관계를 해제할 대리권까지 있다고 볼 수 없다.",
+      "quote_sha256": "cc4efd421d27cb921640239c5a9b6f02b220a643d7bdf22108d99ad3f1dcabaf",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2014-03-28 공고일 현재 시행법. 시험일 2014-07-05. 공식 정답 4.",
+    "①–⑤(진술이 참 또는 문두의 분류에 해당=O, 거짓·비해당=X); ?=직접 근거 미확정. 공고일 XXXOX / 2026-11-21 XXXOX.",
+    "입찰의 쌍방대리, 소비대차 체결권과 해제권, 각자대리, 성년후견 개시, 보존 외의 이용·개량을 구별한다. 제127조 제2호 개정은 2013-07-01부터 시행 중이었다.",
+    "2026-11-21 국가법령정보센터 판례 한글주소·사건번호 상세와 쟁점별 사이트 내 목록을 대조했다. 발췌가 적용되는 범위만 판단했다."
+  ],
+  "content_sha256": "5b7c125110442db13c2e80a6cdae002323d7a250bf043d99d9e13acd67856bc4"
+}

@@ -1,0 +1,491 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "63e9ef2637f32b2dbaf3589e47e249ac7a2293e5865656b6d1ccff757d36880d",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제72조제1항",
+      "promulgation_number": "법률 제15286호",
+      "promulgated_on": "2017-12-26",
+      "effective_on": "2018-06-27",
+      "mst": "200176",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=200176&efYd=20180627&target=eflaw&type=XML&OC=law",
+      "quote": "① 중앙관서의 장등은 무단점유자에 대하여 대통령령으로 정하는 바에 따라 그 재산에 대한 사용료나 대부료의 100분의 120에 상당하는 변상금을 징수한다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 변상금을 징수하지 아니한다. <개정 2011.3.30, 2011.4.12, 2012.12.18>",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "765fc80002d5c2eef6a571ce2cc1fcc00fbc21865b48b60946a47979d1907c2f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제71조제1항",
+      "promulgation_number": "대통령령 제28988호",
+      "promulgated_on": "2018-06-26",
+      "effective_on": "2018-09-27",
+      "mst": "203911",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=203911&efYd=20180927&target=eflaw&type=XML&OC=law",
+      "quote": "① 법 제72조에 따른 변상금은 제29조제1항부터 제3항까지의 규정에 따라 산출한 연간 사용료 또는 연간 대부료(지식재산의 경우 제67조의8제1항에 따라 산출한 사용료등을 말한다)의 100분의 120에 상당하는 금액으로 한다. 이 경우 점유한 기간이 1회계연도를 초과할 때에는 각 회계연도별로 산출한 변상금을 합산한 금액으로 한다. <개정 2013.4.5>",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "3638ebc3ef47c33a4381b75295d4abc5ebb800fc9aa0ecca2b832ca0a2fedb6a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제2조제9호",
+      "promulgation_number": "법률 제15286호",
+      "promulgated_on": "2017-12-26",
+      "effective_on": "2018-06-27",
+      "mst": "200176",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=200176&efYd=20180627&target=eflaw&type=XML&OC=law",
+      "quote": "9. \"변상금\"이란 사용허가나 대부계약 없이 국유재산을 사용ㆍ수익하거나 점유한 자(사용허가나 대부계약 기간이 끝난 후 다시 사용허가나 대부계약 없이 국유재산을 계속 사용ㆍ수익하거나 점유한 자를 포함한다. 이하 \"무단점유자\"라 한다)에게 부과하는 금액을 말한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "b51a09c46afad01e703154e5f86aaa7a50c883702b7513a5d9baf9b544c48720",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제74조",
+      "promulgation_number": "법률 제15286호",
+      "promulgated_on": "2017-12-26",
+      "effective_on": "2018-06-27",
+      "mst": "200176",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=200176&efYd=20180627&target=eflaw&type=XML&OC=law",
+      "quote": "제74조(불법시설물의 철거) 정당한 사유 없이 국유재산을 점유하거나 이에 시설물을 설치한 경우에는 중앙관서의 장등은 「행정대집행법」을 준용하여 철거하거나 그 밖에 필요한 조치를 할 수 있다. <개정 2016.3.2>",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "a95fc29600a888761c65b6d7f0eb569b40dcc2ca9984cfb99d3e777d967e7c65",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제72조제2항",
+      "promulgation_number": "법률 제15286호",
+      "promulgated_on": "2017-12-26",
+      "effective_on": "2018-06-27",
+      "mst": "200176",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=200176&efYd=20180627&target=eflaw&type=XML&OC=law",
+      "quote": "② 제1항의 변상금은 무단점유를 하게 된 경위(經緯), 무단점유지의 용도 및 해당 무단점유자의 경제적 사정 등을 고려하여 대통령령으로 정하는 바에 따라 5년의 범위에서 징수를 미루거나 나누어 내게 할 수 있다. <개정 2009.5.27>",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "500379a20f5815fd314fcbd13f7fd8873a0ed707310acca7ade76a49f6fbcb43",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제71조제2항",
+      "promulgation_number": "대통령령 제28988호",
+      "promulgated_on": "2018-06-26",
+      "effective_on": "2018-09-27",
+      "mst": "203911",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=203911&efYd=20180927&target=eflaw&type=XML&OC=law",
+      "quote": "② 중앙관서의 장등은 무단점유자가 다음 각 호의 어느 하나에 해당하는 경우에는 변상금의 최초 납부기한부터 1년의 범위에서 그 징수를 미룰 수 있다. <개정 2011.4.1>",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "b432452544c62ba242cf1943129515a3209976995e8785bda86034c129d71a84",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제71조제2항제1호",
+      "promulgation_number": "대통령령 제28988호",
+      "promulgated_on": "2018-06-26",
+      "effective_on": "2018-09-27",
+      "mst": "203911",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=203911&efYd=20180927&target=eflaw&type=XML&OC=law",
+      "quote": "1. 재해나 도난으로 재산에 심한 손실을 입은 경우",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "247a7af9856692cff0970d14435770f290789ad8acd877f5d2fefa52fff0fc07",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제73조제1항",
+      "promulgation_number": "법률 제15286호",
+      "promulgated_on": "2017-12-26",
+      "effective_on": "2018-06-27",
+      "mst": "200176",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=200176&efYd=20180627&target=eflaw&type=XML&OC=law",
+      "quote": "① 중앙관서의 장등은 국유재산의 사용료, 관리소홀에 따른 가산금, 대부료, 매각대금, 교환자금 및 변상금(징수를 미루거나 나누어 내는 경우 이자는 제외한다)이 납부기한까지 납부되지 아니한 경우 대통령령으로 정하는 바에 따라 연체료를 징수할 수 있다. 이 경우 연체료 부과대상이 되는 연체기간은 납기일부터 60개월을 초과할 수 없다. <개정 2009.5.27, 2011.3.30>",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "7947c88c134afbe8be034c664b4816b022f7eee901c5431bd002e88db02a835f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제2조제9호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "9. \"변상금\"이란 사용허가나 대부계약 없이 국유재산을 사용ㆍ수익하거나 점유한 자(사용허가나 대부계약 기간이 끝난 후 다시 사용허가나 대부계약 없이 국유재산을 계속 사용ㆍ수익하거나 점유한 자를 포함한다. 이하 \"무단점유자\"라 한다)에게 부과하는 금액을 말한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "b51a09c46afad01e703154e5f86aaa7a50c883702b7513a5d9baf9b544c48720",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제74조",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "제74조(불법시설물의 철거) 정당한 사유 없이 국유재산을 점유하거나 이에 시설물을 설치한 경우에는 중앙관서의 장등은 「행정대집행법」을 준용하여 철거하거나 그 밖에 필요한 조치를 할 수 있다. <개정 2016.3.2>",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "a95fc29600a888761c65b6d7f0eb569b40dcc2ca9984cfb99d3e777d967e7c65",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제72조제2항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "② 제1항의 변상금은 무단점유를 하게 된 경위(經緯), 무단점유지의 용도 및 해당 무단점유자의 경제적 사정 등을 고려하여 대통령령으로 정하는 바에 따라 5년의 범위에서 징수를 미루거나 나누어 내게 할 수 있다. <개정 2009.5.27>",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "500379a20f5815fd314fcbd13f7fd8873a0ed707310acca7ade76a49f6fbcb43",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제71조제2항",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288713&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "② 중앙관서의 장등은 무단점유자가 다음 각 호의 어느 하나에 해당하는 경우에는 변상금의 최초 납부기한부터 1년의 범위에서 그 징수를 미룰 수 있다. <개정 2011.4.1>",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "b432452544c62ba242cf1943129515a3209976995e8785bda86034c129d71a84",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제71조제2항제1호",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288713&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "1. 재해나 도난으로 재산에 심한 손실을 입은 경우",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "247a7af9856692cff0970d14435770f290789ad8acd877f5d2fefa52fff0fc07",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제73조제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "① 중앙관서의 장등은 국유재산의 사용료, 관리소홀에 따른 가산금, 대부료, 매각대금, 교환자금 및 변상금(징수를 미루거나 나누어 내는 경우 이자는 제외한다)이 납부기한까지 납부되지 아니한 경우 대통령령으로 정하는 바에 따라 연체료를 징수할 수 있다. 이 경우 연체료 부과대상이 되는 연체기간은 납기일부터 60개월을 초과할 수 없다. <개정 2009.5.27, 2011.3.30>",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "7947c88c134afbe8be034c664b4816b022f7eee901c5431bd002e88db02a835f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제72조제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "① 중앙관서의 장등은 무단점유자에 대하여 대통령령으로 정하는 바에 따라 그 재산에 대한 사용료나 대부료의 100분의 120에 상당하는 변상금을 징수한다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 변상금을 징수하지 아니한다. <개정 2011.3.30, 2011.4.12, 2012.12.18, 2020.6.9>",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "0f5cd05477ddefc6918322727f72d62561374605ec4978be7a8808372d79fe74",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제71조제1항",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288713&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "① 법 제72조에 따른 변상금은 제29조제1항부터 제4항까지의 규정에 따라 산출한 연간 사용료 또는 연간 대부료(지식재산의 경우 제67조의8제1항에 따라 산출한 사용료등을 말한다)의 100분의 120에 상당하는 금액으로 한다. 이 경우 점유한 기간이 1회계연도를 초과할 때에는 각 회계연도별로 산출한 변상금을 합산한 금액으로 한다. <개정 2013.4.5, 2022.12.30>",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "97c5dca198ead6453bfb21013299c4429c5b29615fec9ea714e102280763632b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "9c3262741b40a64d9b0c9bb87a0003de3d2b978e746a3830abf68c529133df4e",
+  "open_points": [
+    "두 시점 풀이(2019-03-02 시험일 시행본 → 2026-11-21 시행본; O=참·해당, X=거짓·비해당, ?=직접 근거 미완): OOOOX → OOOOX. 변상금은 120%, 연체료 부과대상 연체기간의 상한은 60개월이다."
+  ]
+}

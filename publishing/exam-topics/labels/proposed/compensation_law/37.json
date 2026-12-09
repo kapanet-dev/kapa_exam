@@ -1,0 +1,61 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "compensation_law",
+  "round": "37",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "compensation_law/37/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-remnant",
+      "secondary": [
+        "compensation-law-appeal",
+        "compensation-law-indirect"
+      ],
+      "confidence": "low",
+      "reason": "잔여지수용·가격감소 구제(10점)는 단일 요구이며 잔여건물 등 항목별 재결과 간접손실·소송은 각 15점 혼합물음으로 분할하지 않는다."
+    },
+    {
+      "id": "compensation_law/37/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-remedies",
+      "secondary": [
+        "compensation-law-sanctions"
+      ],
+      "confidence": "low",
+      "reason": "지가결정 직접 불복·과세소송에서의 하자 주장(20점)이 대표이고 금품수수한 평가사와 법인의 제재(10점)가 별도다."
+    },
+    {
+      "id": "compensation_law/37/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-rulemaking",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "주택가격비준표와 조사·산정지침이 미공시 주택 과세에서 갖는 법적 근거 및 대외효가 쟁점이다."
+    },
+    {
+      "id": "compensation_law/37/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "compensation-law-qualification",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "법인 사무직원으로 채용할 수 없는 결격자 범위를 묻는다."
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

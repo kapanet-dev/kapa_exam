@@ -1,0 +1,29 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "as_of": "2026-11-21",
+  "original_sha256": "89f9c157f97c3aec03662b7d940b5202a4a8df3482cc0d55b46a3c4ac35f8828",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "814432472c8f7ef045d6fadd8b42e6b8a2b96aff7745910a9046f5ef49984e7f",
+  "changes": [],
+  "basis": [],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "no_external_dependency": true,
+  "no_external_dependency_reason": "최초균형에서 P=50일 때 Y=500이므로 기대물가도 50이다. 정책 직후 기대물가 50에서 300+12,600/P=500+(P−50)의 양의 해는 60이다. 장기에 기대물가와 실제물가가 일치해 Y=500이므로 P=63이다.",
+  "open_points": [
+    "다듬기 후보(선택): 정책 직후와 장기의 기대물가 조정 시점을 구분. 철회 이유: 주어진 단기공급곡선에서 기대물가는 고정이고 장기는 기대물가가 일치하는 균형이다. 다른 기대형성 규칙은 제시되지 않았다.",
+    "문구 재선별: model:gpt-6.2-astra (원작성자 유지)."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "real_estate/37/02",
+      "decision": "proposed",
+      "primary": "real-estate-concept",
+      "secondary_accepted": [],
+      "reason": "③에서 농작물을 토지의 일부로 보는지가 답을 가르며, 덤프트럭·범선의 공시방식을 따로 제시할 필요는 없다."
+    },
+    {
+      "id": "real_estate/37/17",
+      "decision": "proposed",
+      "primary": "real-estate-housing",
+      "secondary_accepted": [],
+      "reason": "투기과열지구의 근거가 주택법이라는 연결 하나가 정답이며, 토지거래허가제와 토지비축제의 근거법을 별도로 답하지 않는다."
+    },
+    {
+      "id": "real_estate/37/18",
+      "decision": "blind",
+      "primary": "real-estate-tax-classification",
+      "secondary_accepted": [],
+      "reason": "지역자원시설세와 지방교육세가 과세권자 기준으로 모두 지방세이고 사용목적 기준으로 모두 목적세여야 ③이 성립한다."
+    },
+    {
+      "id": "real_estate/37/19",
+      "decision": "proposed",
+      "primary": "real-estate-intervention",
+      "secondary_accepted": [
+        "real-estate-transaction-information"
+      ],
+      "reason": "옳은 지문 수에는 지가공시제와 실거래가 신고제의 도입 선후가 따로 반영되므로 주거지원·개발이익환수와 별개로 공적 거래정보제도 보조를 인정한다."
+    },
+    {
+      "id": "real_estate/37/24",
+      "decision": "blind",
+      "primary": "real-estate-non-discounted",
+      "secondary_accepted": [],
+      "reason": "④의 오류는 같은 소득에 더 큰 가격을 치르는 높은 승수를 유리하다고 본 데 있으며, NPV·IRR·PI로 별도 투자안을 판단하라는 요구는 없다."
+    },
+    {
+      "id": "real_estate/37/37",
+      "decision": "proposed",
+      "primary": "real-estate-asset-method",
+      "secondary_accepted": [],
+      "reason": "②의 계획시설 저촉 건물에서 잔여부분의 효용에 따라 처리할 범위를 가리는 것이 핵심이며, 재조달원가나 감가액을 따로 산정하지 않는다."
+    }
+  ],
+  "conflict_of_interest": [
+    "real_estate/37/03"
+  ],
+  "minor_revision_candidates": []
+}

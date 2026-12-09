@@ -1,0 +1,47 @@
+{
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "adjudicator": "model:gpt-6.2-astra",
+  "rows": [
+    {
+      "id": "accounting/31/03",
+      "decision": "blind",
+      "primary": "accounting-fx",
+      "secondary_accepted": [],
+      "reason": "재평가잉여금은 하나의 요구값이며 선택지를 가르는 것은 역사적 원가와 공정가치에 서로 다른 환율을 적용하는 것이다."
+    },
+    {
+      "id": "accounting/31/16",
+      "decision": "blind",
+      "primary": "accounting-equity",
+      "secondary_accepted": [
+        "accounting-ratios"
+      ],
+      "reason": "자기주식 처분과 소각·무상증자의 자본합계 효과를 가리고 목표 부채비율에서 필요한 자본 증가액을 별도로 역산한다."
+    },
+    {
+      "id": "accounting/31/18",
+      "decision": "proposed",
+      "primary": "accounting-ppe",
+      "secondary_accepted": [],
+      "reason": "자본화한 후속원가와 변경 상각률은 처분일 장부금액을 구하는 단계이며 별도의 추정변경 회계효과를 요구하지 않는다."
+    },
+    {
+      "id": "accounting/31/27",
+      "decision": "proposed",
+      "primary": "accounting-impairment",
+      "secondary_accepted": [],
+      "reason": "전원정답 처리에도 요구량은 회수가능액과 순공정가치에서 역산하는 사용가치이며 재평가는 손상 직전 측정의 전제다."
+    },
+    {
+      "id": "accounting/31/28",
+      "decision": "blind",
+      "primary": "accounting-ppe",
+      "secondary_accepted": [
+        "accounting-financial-instruments"
+      ],
+      "reason": "건물에 가산한 강제매입 차액의 감가상각비와 AC 공채의 유효이자수익을 각각 구해 두 손익을 합산한다."
+    }
+  ],
+  "conflict_of_interest": [],
+  "minor_revision_candidates": []
+}

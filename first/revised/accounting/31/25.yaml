@@ -1,0 +1,291 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "b8c6a416ead9cbffa15a0517f4e0a70764e36e751200cef277aa96c4687281be",
+  "context_sha256": "42dc1d21a6fcd66c7ce7c401ecabaca7ec82ca83cc3cddfafea77bc6adfcdf03",
+  "revision": 2,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG32",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "만기 시점에서 전환사채가 전환되는 경우에 발행자는 부채를 제\n거하고 자본으로 인식한다.",
+      "quote_sha256": "d8562089d13c0e4b644407f00cd31101ce36c108d352e2577780aef117f2d6e3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "3.3.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "금융부채(또는 금융부채의 일부)는 소멸한 경우(계약상 의무가 이\n행, 취소, 만료된 경우)에만 재무상태표에서 제거한다.",
+      "quote_sha256": "8da9e2c4d96eaa22f11ed048d87028fabb6aedceea395ce5a2e6fbc297add3cc",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "22",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "확정 금액의 현\n금 등 금융자산을 대가로 확정 수량의 자기지분상품을 수취하거\n나 인도하여 결제하는 계약은 지분상품이다.",
+      "quote_sha256": "2d2eb66a35acd6892f5f89fa8286f4709fac972232ae1b5aad1e6912388dc28b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG32",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "만기 시점에서 전환사채가 전환되는 경우에 발행자는 부채를 제\n거하고 자본으로 인식한다.",
+      "quote_sha256": "d8562089d13c0e4b644407f00cd31101ce36c108d352e2577780aef117f2d6e3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "3.3.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "금융부채(또는 금융부채의 일부)는 소멸한 경우(계약상 의무가 이\n행, 취소, 만료된 경우)에만 재무상태표에서 제거한다.",
+      "quote_sha256": "8da9e2c4d96eaa22f11ed048d87028fabb6aedceea395ce5a2e6fbc297add3cc",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "22",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "확정 금액의 현\n금 등 금융자산을 대가로 확정 수량의 자기지분상품을 수취하거\n나 인도하여 결제하는 계약은 지분상품이다.",
+      "quote_sha256": "2d2eb66a35acd6892f5f89fa8286f4709fac972232ae1b5aad1e6912388dc28b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 적용시점: 2020-06-13 (시험일). 00.tex 대조: 역년, 상장기업 K-IFRS 계속 적용, 주어진 원가·수치 중요, 미제시 사항·법인세효과는 원칙적으로 배제.",
+    "양 시점 액면 100,000+할증금 5,348−미상각 조정(11,414−3,087)=97,021, 전환 부채 58,212.6; 전환권대가=11,414−5,348=6,066, 대체분 3,639.6; 주식 60주×500=30,000; 주발초=31,852.2(전환부채·대체분을 각각 반올림하면 31,853, 어느 쪽도 ④가 가장 가깝다). 중도 전환은 원조건에 따른 부채 소멸과 자기지분 인도(1109.3.3.1·1032.22); AG32 문언은 만기 전환으로 보조 인용.",
+    "당시부터 제1115호·제1109호·제1116호 시행(각각 C1, 한7.1.1, C1). 개정 개념체계 적용.",
+    "한국회계기준원 당시 시행중 통합본: https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1 (표준번호별 PDF).",
+    "판본 대조 — 2020년 5월 KASB 통합본과 현행의 제1032호 22·AG32, 제1109호 3.3.1을 대조했다. 제1032호 22A에 관한 후속 개정은 외화표시 신주인수권 등 예외와 관련되며, 인용한 확정 금액·수량 원칙과 구별한다. 제1109호 3.3.1의 기본 제거 원칙은 7.1.1(2018-01-01) 적용 문언이다.",
+    "판본 계보 미확정 — basis[1,3,4,6](제1032호 AG32·22): 2014BV의 ‘전환되는 경우 발행자는’, ‘인도하여 결제되는’과 2020년 5월 및 현행의 ‘전환되는 경우에 발행자는’, ‘인도하여 결제하는’은 문언 차이가 있다. 규범은 같고 한국어 표현의 최초 적용일은 미확인이다.",
+    "판단 규범 시행일 대조 — 제1109호 3.3.1: 구 제1039호 39 및 한103C.1에서 같은 판단 규칙을 확인했다. 분류 명칭과 현행 한국어 발췌는 제1109호 본문에 따르되, 제1109호 자체의 2018년 시행일을 이 결정 규칙의 최초 시행일로 보지 않는다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "content_sha256": "a700d3379cf31002071646482aba80619b2875ab8c2647d4194bb4fc316d737f"
+}

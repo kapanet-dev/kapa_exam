@@ -1,0 +1,115 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "9c7bcd50a90c15e1acf1a5ae42737642d7344d8332300eb55c1aa724879058a3",
+  "context_sha256": "a5964916aa84751322a5db7e83b2b53c56df94dc5cd4f0e6b988d6f23567ef1a",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.6.2",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "재분류일의 공정가치로 측정한다. 금융자\n산의 재분류 전 상각후원가와 공정가치의 차이에 따른 손익은 당\n기손익으로 인식한다.",
+      "quote_sha256": "7340b57fabb7d482b597928912b72b436d8a2fac5566a2a4a476dfb9ccebad49",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "부록 A (상각후원가)",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "금융자산의 경\n우에 해당 금액에서 손실충당금을 조정한 금액",
+      "quote_sha256": "34f904a0f98d6b8aa08c48fd32bee4eb708ca36cb7c5303cbc43aeab4891b0f5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2025-04-05 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점: 순상각후원가 9,200−600=8,600, 재분류 공정가치 8,800−8,600=200 이익(①). 문두가 재분류를 전제로 함. 2026 금융상품 개정은 5.6.2·5.5 적용과 무관.",
+    "판본 대조 — 시험 전 KASB 2023년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9570&fileSeq=1)과 현행의 제1109호 5.6.2·부록 A 상각후원가 발췌를 확인했다. 7.1.1(2018-01-01) 적용이며, 7.1.14의 부록 A 후속 개정은 이 상각후원가 정의를 바꾸지 않았다."
+  ],
+  "content_sha256": "f84e4584cab4cad387993bde383e2d5e0386017dc3c4f334d3ccca35a59059e6"
+}

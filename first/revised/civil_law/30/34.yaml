@@ -1,0 +1,246 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "e211e069068e98b2db62161ffc74ccacb2988e3c84d8bcabb9cb23a595a70661",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제282조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J282:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "지상권자는 타인에게 그 권리를 양도하거나 그 권리의 존속기간 내에서 그 토지를 임대할 수 있다.",
+      "quote_sha256": "d26b61aea2039fe564f5e89a0158f6d53a5db360cc6a9b493a85ed3f3a828dfc",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제287조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J287:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "지상권자가 2년 이상의 지료를 지급하지 아니한 때에는 지상권설정자는 지상권의 소멸을 청구할 수 있다.",
+      "quote_sha256": "421831e52b286f503bc00771f6948a2f9b583a96070a11558ecefecc9e9be04d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제282조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J282:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "지상권자는 타인에게 그 권리를 양도하거나 그 권리의 존속기간 내에서 그 토지를 임대할 수 있다.",
+      "quote_sha256": "d26b61aea2039fe564f5e89a0158f6d53a5db360cc6a9b493a85ed3f3a828dfc",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제287조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J287:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "지상권자가 2년 이상의 지료를 지급하지 아니한 때에는 지상권설정자는 지상권의 소멸을 청구할 수 있다.",
+      "quote_sha256": "421831e52b286f503bc00771f6948a2f9b583a96070a11558ecefecc9e9be04d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-05-29",
+      "case_number": "99다66410",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=191426",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 민법상 지상권의 존속기간은 최단기만이 규정되어 있을 뿐 최장기에 관하여는 아무런 제한이 없으며, 존속기간이 영구(永久)인 지상권을 인정할 실제의 필요성도 있고, 이러한 지상권을 인정한다고 하더라도 지상권의 제한이 없는 토지의 소유권을 회복할 방법이 있을 뿐만 아니라, 특히 구분지상권의 경우에는 존속기간이 영구라고 할지라도 대지의 소유권을 전면적으로 제한하지 아니한다는 점 등에 비추어 보면, 지상권의 존속기간을 영구로 약정하는 것도 허용된다.",
+      "quote_sha256": "8a64474c5f7cc11f97fc1aaa895d2aa0efd332bc17357be1778c1cd713b4934f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1999-09-03",
+      "case_number": "99다24874",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=192177",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 지상권에 있어서 지료의 지급은 그의 요소가 아니어서 지료에 관한 유상 약정이 없는 이상 지료의 지급을 구할 수 없다.",
+      "quote_sha256": "dae20dfaa8b10501486140e82dfb9e850d22ae9178fcb259e453e10e0be62c77",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1993-06-29",
+      "case_number": "93다10781",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=201806",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 토지소유자가 지상권자의 지료연체를 이유로 지상권소멸청구를 하여 지상권이 소멸된 경우 지상물매수청구권의 인정 가부(소극)",
+      "quote_sha256": "077bd348c49e22fcd987612a93a033d7fe657c69f76044b64d384323c7cf9c30",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2019-03-02 시험일 현재 시행 법령(공고 제2018-167호). 공식 정답 4.",
+    "보기 ①–⑤ 순서. O=참·해당, X=거짓·비해당, ?=직접 근거 미완. 시험일 OOOXO / 2026-11-21 OOOXO.",
+    "2026-11-21 국가법령정보센터 판본별 본문·사건별 상세 원문 중 basis 기재 범위를 대조했다. 후속 판례 전수조사 및 독립 검토 전이다.",
+    "지료 연체로 소멸한 경우와 존속기간 만료는 다르다. 영구 구분지상권 약정은 허용된다."
+  ],
+  "content_sha256": "cb02055e76005b10a961abcc98a0620eb71244d80199b2bb31d5563fdd8b0625"
+}

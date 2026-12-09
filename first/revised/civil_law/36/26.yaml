@@ -1,0 +1,277 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "dc0f462f1e2dee51ddaef60466082adb7917edeb6f855da7f1515159c4c46278",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2019다205329",
+      "decision_on": "2019-08-14",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=209128",
+      "retrieved_at": "2026-11-21",
+      "quote": "유치권의 성립요건인 유치권자의 점유는 직접점유이든 간접점유이든 관계없다. 간접점유를 인정하기 위해서는 간접점유자와 직접점유를 하는 자 사이에 일정한 법률관계, 즉 점유매개관계가 필요한데, 간접점유에서 점유매개관계를 이루는 임대차계약 등이 해지 등의 사유로 종료되더라도 직접점유자가 목적물을 반환하기 전까지는 간접점유자의 직접점유자에 대한 반환청구권이 소멸하지 않는다. 따라서 점유매개관계를 이루는 임대차계약 등이 종료된 이후에도 직접점유자가 목적물을 점유한 채 이를 반환하지 않고 있는 경우에는, 간접점유자의 반환청구권이 소멸한 것이 아니므로 간접점유의 점유매개관계가 단절된다고 할 수 없다.",
+      "quote_sha256": "10c3c32edfc084e74b6e41b95bbf8c4864468401290bf069fec8351f39d43086",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "94다1449",
+      "decision_on": "1994-04-29",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199795",
+      "retrieved_at": "2026-11-21",
+      "quote": "타인 소유의 토지를 소유의 의사 없이 점유하던 자가 그 지상에 단지 그 소유의 건물을 건축하여 건축물관리대장에 등재하였다거나 토지 위에 과수나무를 식재하고, 그 지상건물을 과수원의 농막으로 사용하고 있다는 사정만으로는 소유자에 대하여 소유의 의사를 표시하였거나 새로운 권원으로 점유를 개시한 것으로 볼 수 없다.",
+      "quote_sha256": "e6ed6d2422e844c8880300b3890933c3f92f530a4aa88269fe2d69ec0f049456",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "98다50593",
+      "decision_on": "1999-02-23",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=195192",
+      "retrieved_at": "2026-11-21",
+      "quote": "종중은 공동선조의 봉제사, 분묘의 수호 및 종원 상호간의 친목도모를 목적으로 하는 종족의 자연적 집단으로서 민법상 인격 없는 사단이므로, 종중이 어떤 부동산에 관하여 임대차를 점유매개관계로 하여 간접점유를 취득하였다고 하기 위하여는 그 임대차관계를 성립시킨 자가 사실상으로나마 종중의 대표기관 내지는 집행기관이거나 그 대리인이어야 하고, 종원이 단지 종중과 무관하게 사인의 자격에서 임대한 것에 불과하다면 그 간접점유의 귀속주체는 어디까지나 그 개인일 뿐 종중이 그를 통하여 당해 부동산을 간접점유하였다고 볼 수 없다.",
+      "quote_sha256": "2cb6ea317b1015681b6847c457bebc3d76c0cc8eff7ea8661ee5bcb0d9afb4e2",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제618조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J618:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "임대차는 당사자 일방이 상대방에게 목적물을 사용, 수익하게 할 것을 약정하고 상대방이 이에 대하여 차임을 지급할 것을 약정함으로써 그 효력이 생긴다.",
+      "quote_sha256": "d36c1904fe6683d2a9ce487617cb64da31c674b9a1c4f64c8244d036b38604f8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제198조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J198:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "전후양시에 점유한 사실이 있는 때에는 그 점유는 계속한 것으로 추정한다.",
+      "quote_sha256": "639e302cc00784ebdc4737ba350cc9725309c3bc3dcebccac7aeed397af9192d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제198조",
+      "promulgation_number": "법률 제20432호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265307",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265307&efYd=20250131#J198:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "전후양시에 점유한 사실이 있는 때에는 그 점유는 계속한 것으로 추정한다.",
+      "quote_sha256": "639e302cc00784ebdc4737ba350cc9725309c3bc3dcebccac7aeed397af9192d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "92다11961",
+      "decision_on": "1992-06-23",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=122250",
+      "retrieved_at": "2026-11-21",
+      "quote": "본래 소유의 의사가 타인의 소유권을 배제하여 자기의 소유물처럼 배타적 지배를 행사하는 의사를 말하는 것임에 비추어 지상권, 전세권, 임차권 등과 같은 전형적인 타주점유의 권원만이 아니라 타인의 소유권을 배제하여 자기의 소유물처럼 배타적 지배를 행사하는 것으로 볼 수 없는 객관적 사정을 증명함으로써 족하다.",
+      "quote_sha256": "0d1cfc265af3b3a6e783e121cdc5183ec14971888e07ee39cff77fd79c42a4bd",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "94다50595",
+      "decision_on": "1996-06-28",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=197518",
+      "retrieved_at": "2026-11-21",
+      "quote": "타주점유가 자주점유로 전환하기 위하여는 새로운 권원에 의하여 다시 소유의 의사로 점유하거나 자기에게 점유시킨 자에게 소유의 의사가 있음을 표시하여야 할 것인데",
+      "quote_sha256": "7edfc9ee69559f95ec9f7eb6dec6cd5473ed1ca6a92995673ed2bc59415b6214",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제36회 공식 정답 4. 시행계획에 따라 2025-04-05 현재 시행 법령을 적용했다. ①②③④⑤ 순서(O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 시험일 O O O X O / 2026-11-21 O O O X O.",
+    "민법 시험일 시행본(법률 제20432호, 2025-01-31 시행)과 기준일 시행본(법률 제21454호, 2026-03-17 시행)의 해당 조문을 대조했다. 제20432호 부칙 중 상속권 상실 선고 시행 특례는 인용 조문에 적용되지 않는다.",
+    "2026-11-21 국가법령정보센터에서 사건번호·쟁점별로 판례 원문을 대조했다. 후속 판결 전수 확인을 뜻하지 않는다.",
+    "① 임차권은 전형적 타주점유의 권원(92다11961)이고, 자주점유로 바뀌려면 새로운 권원이나 소유 의사의 표시가 필요하다(94다50595). 기간이 끝나 반환하지 않았다는 사실만으로는 어느 요건도 충족하지 않는다."
+  ],
+  "content_sha256": "ebe78cd4338dc510c33ff6d56f57604edb1b54502b5d81a35c4cde74b431efbc"
+}

@@ -1,0 +1,251 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-20",
+  "original_sha256": "6b507d712d27a0314e399e5f0cc44f8baf7135e90918052415eea4e839fced68",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 2,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제245조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J245:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "②부동산의 소유자로 등기한 자가 10년간 소유의 의사로 평온, 공연하게 선의이며 과실없이 그 부동산을 점유한 때에는 소유권을 취득한다.",
+      "quote_sha256": "e9a223b1f9ef0af76730a74e095a001cb9ad2d87304975d73bca5845338af805",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "auxiliary"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "auxiliary"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "auxiliary"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "auxiliary"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제199조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J199:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제199조(점유의 승계의 주장과 그 효과) ①점유자의 승계인은 자기의 점유만을 주장하거나 자기의 점유와 전점유자의 점유를 아울러 주장할 수 있다.",
+      "quote_sha256": "bd5a2e1f89df5772c8557e26c93f8959a5de1d310c6b928e3cb690e0f560eced",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "96다48527",
+      "decision_on": "1998-01-20",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196037",
+      "retrieved_at": "2026-11-20",
+      "quote": "등기부취득시효의 요건으로서의 소유자로 등기한 자라 함은 적법·유효한 등기를 마친 자일 필요는 없고 무효의 등기를 마친 자라도 상관없으며, 등기부취득시효에서의 선의·무과실은 등기에 관한 것이 아니고 점유 취득에 관한 것이다.",
+      "quote_sha256": "08c215e0a020ecb1948b5d55248a138759da24e3d9ab9b12f458ba5c30bcf97c",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "87다카2176",
+      "decision_on": "1989-12-26",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/%ED%8C%90%EB%A1%80/(87%EB%8B%A4%EC%B9%B42176)",
+      "retrieved_at": "2026-11-20",
+      "quote": "나. 부동산의 점유자가 전점유자의 등기기간을 합하여 10년간 그 부동산의 소유자로 등기되어 있는 경우 등기부취득시효의 완성여부(적극)",
+      "quote_sha256": "c7aad83b0df6e872cc537bd20a912936c992a3c253e7aa869ff2fad6d375683e",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2013다215515",
+      "decision_on": "2015-02-12",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/%ED%8C%90%EB%A1%80/(2013%EB%8B%A4215515)",
+      "retrieved_at": "2026-11-20",
+      "quote": "공유자 중 1인이 1필지 토지 중 특정부분만을 점유하여 왔다면 민법 제245조 제2항이 정한 ‘부동산의 소유자로 등기한 자’와 ‘그 부동산을 점유한 때’라는 등기부취득시효의 요건 중 특정부분을 제외한 나머지 부분에 관하여는 부동산의 점유라는 요건을 갖추지 못하였고, 그 특정부분 점유자가 1필지 토지에 관하여 가지고 있는 공유지분등기가 그 특정부분 자체를 표상하는 등기라고 볼 수는 없으므로, 결국 그 특정부분에 대한 공유지분의 범위 내에서만 등기부취득시효가 완성되었다고 보아야 할 것이고(대법원 1986. 5. 27. 선고 86다카280 판결, 대법원 1993. 8. 27. 선고 93다4250 판결 등 참조), 그 1필지 토지가 원래 2인 이상이 내부적으로는 위치와 면적을 특정하여 구분소유하기로 하고 그들의 공유로 등기한 구분소유적 공유관계에 있었던 토지라고 하여 달리 볼 수 없다.",
+      "quote_sha256": "23858a367f4fc7e6f69e716d352b3d22b6e20bc481fae16af6e9f772ccf46eae",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "96다12511",
+      "decision_on": "1996-10-17",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/%ED%8C%90%EB%A1%80/(96%EB%8B%A412511)",
+      "retrieved_at": "2026-11-20",
+      "quote": "[3] 민법 제245조 제2항은 부동산의 소유자로 등기한 자가 10년간 소유의 의사로 평온·공연하게 선의이며 과실 없이 그 부동산을 점유한 때에는 소유권을 취득한다고 규정하고 있는바, 위 법 조항의 '등기'는 부동산등기법 제15조가 규정한 1부동산 1용지주의에 위배되지 아니한 등기를 말하므로, 어느 부동산에 관하여 등기명의인을 달리하여 소유권보존등기가 2중으로 경료된 경우 먼저 이루어진 소유권보존등기가 원인무효가 아니어서 뒤에 된 소유권보존등기가 무효로 되는 때에는, 뒤에 된 소유권보존등기나 이에 터잡은 소유권이전등기를 근거로 하여서는 등기부취득시효의 완성을 주장할 수 없다.",
+      "quote_sha256": "8983bdc0bcaeaaac28d4c3e94a86fb7d6c0a634cb3a75785e25211e816a84693",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "97다2665",
+      "decision_on": "1997-08-22",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/%ED%8C%90%EB%A1%80/(97%EB%8B%A42665)",
+      "retrieved_at": "2026-11-20",
+      "quote": "[2] 등기부취득시효에서 선의·무과실은 등기에 관한 것이 아니고 점유 취득에 관한 것으로서 그 무과실에 관한 입증책임은 시효취득을 주장하는 쪽에 있다.",
+      "quote_sha256": "9292d5c12fc5af133becdd1d0bcc0098bc9cc71bbe59888b22fe02f136928611",
+      "supports": [
+        {
+          "target": "statement:ㅁ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "보기 순서 ①–⑤ | 2008 원문: × ○ × × × | 2026-11-20 원문: × ○ × × × (○ 참, × 거짓).",
+    "개별 명제 ㄱ ×, ㄴ ○, ㄷ ○, ㄹ ×, ㅁ ○(두 시점 동일). 96다48527: 원인무효인 등기와 점유취득의 선의·무과실. 87다카2176: 등기기간 합산. 2013다215515: 특정부분 공유지분 한도. 96다12511: 후등기 예외. 97다2665: 무과실 입증책임. 따라서 틀린 명제의 집합은 ㄱ·ㄹ이다.",
+    "현행성 확인(2026-11-20): 국가법령정보센터 법령 연혁·시행본 및 판례 전체검색, 선고일 내림차순. 검색어 “등기부취득시효 특정부분 공유지분” (총 48건). 검색 결과와 인용 판결의 판단 범위를 대조한 것으로, 모든 후속 판결이 없다는 뜻은 아니다.",
+    "버전 대조(MST): 민법 79107 → 284415.",
+    "작성자 조치: ㄷ은 상고이유 제목을 제외하고 2013다215515의 특정부분·공유지분 판시만 인용했다. ㄴ은 다수의견 결론이 있는 판시사항으로 좁혔다. 조합 정답 ②는 불변이다.",
+    "해결 확인(3차) — 독립 검토(2차): ㅁ의 96다48527 인용은 선의·무과실의 판단 대상만 밝히고 무과실 증명책임을 정하지 않는다. 97다2665는 두 내용을 모두 정해 ㅁ을 판단할 수 있으므로, 근거 3의 ㅁ 직접 연결을 정리할 것. (해결: 96다48527은 ㄱ에만 직접 연결하고 ㅁ에는 보조로 두었다. ㅁ의 판단 대상과 무과실 입증책임은 둘 다 97다2665 요지 [2]에 있다.)",
+    "출제 기준일 미확정. 2008년 당시 법과 2026-11-20 시행법을 구분해 판단했다."
+  ],
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "25d19ceb5fe6b76657ad1d81b6ecfde81fbe867124cfcd63bcf098c715235f18"
+}

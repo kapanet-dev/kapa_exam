@@ -1,0 +1,251 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "a2322b4413468a7a0878ac05ac76f5bccd999a7e5a069c46b1b8d7b0daa14e9d",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "rule",
+      "agency": "국토교통부",
+      "notice_number": "국토교통부고시 제2023-522호",
+      "promulgated_on": "2023-09-13",
+      "effective_on": "2023-09-13",
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000229230&joTpYn=N&chrClsCd=010201",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 수익환원법으로 감정평가할 때에는 직접환원법이나 할인현금흐름분석법 중에서 감정평가 목적이나 대상물건에 적절한 방법을 선택하여 적용한다. 다만, 부동산의 증권화와 관련한 감정평가 등 매기의 순수익을 예상해야 하는 경우에는 할인현금흐름분석법을 원칙으로 하고 직접환원법으로 합리성을 검토한다.",
+      "quote_sha256": "0eb5321f07725126bc20cb76d97c3c3d50a480f8cf0f2f7ee540b4a092c3fcf8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "agency": "국토교통부",
+      "notice_number": "국토교통부고시 제2019-594호",
+      "promulgated_on": "2019-10-23",
+      "effective_on": "2019-10-23",
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000183189&joTpYn=N&chrClsCd=010201",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 수익환원법으로 감정평가할 때에는 직접환원법이나 할인현금흐름분석법 중에서 감정평가 목적이나 대상물건에 적절한 방법을 선택하여 적용한다. 다만, 부동산의 증권화와 관련한 감정평가 등 매기의 순수익을 예상해야 하는 경우에는 할인현금흐름분석법을 원칙으로 하고 직접환원법으로 합리성을 검토한다.",
+      "quote_sha256": "0eb5321f07725126bc20cb76d97c3c3d50a480f8cf0f2f7ee540b4a092c3fcf8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "agency": "국토교통부",
+      "notice_number": "국토교통부고시 제2023-522호",
+      "promulgated_on": "2023-09-13",
+      "effective_on": "2023-09-13",
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000229230&joTpYn=N&chrClsCd=010201",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 직접환원법에서 사용할 환원율은 시장추출법으로 구하는 것을 원칙으로 한다. 다만, 시장추출법의 적용이 적절하지 않은 때에는 요소구성법, 투자결합법, 유효총수익승수에 의한 결정방법, 시장에서 발표된 환원율 등을 고려하여 적절한 방법으로 구할 수 있다.",
+      "quote_sha256": "c4efe5bd4dfcf5939dc80a753686e31f554a881e4e38d631f83ed7f205ad378a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "agency": "국토교통부",
+      "notice_number": "국토교통부고시 제2019-594호",
+      "promulgated_on": "2019-10-23",
+      "effective_on": "2019-10-23",
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000183189&joTpYn=N&chrClsCd=010201",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 직접환원법에서 사용할 환원율은 시장추출법으로 구하는 것을 원칙으로 한다. 다만, 시장추출법의 적용이 적절하지 않은 때에는 요소구성법, 투자결합법, 유효총수익승수에 의한 결정방법, 시장에서 발표된 환원율 등을 검토하여 조정할 수 있다.",
+      "quote_sha256": "d68da2d7acaa5a738e2162936ff07608b74fc99b790926bc9f284560cf7d8030",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "agency": "국토교통부",
+      "notice_number": "국토교통부고시 제2023-522호",
+      "promulgated_on": "2023-09-13",
+      "effective_on": "2023-09-13",
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000229230&joTpYn=N&chrClsCd=010201",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 할인현금흐름분석법에서 사용할 할인율은 투자자조사법(지분할인율), 투자결합법(종합할인율), 시장에서 발표된 할인율 등을 고려하여 대상물건의 위험이 적절히 반영되도록 결정하되 추정된 현금흐름에 맞는 할인율을 적용한다.",
+      "quote_sha256": "71f4e546e9191261aeb72963c6e9550f2f52634254d065661810f2ae9f6e9d03",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "agency": "국토교통부",
+      "notice_number": "국토교통부고시 제2019-594호",
+      "promulgated_on": "2019-10-23",
+      "effective_on": "2019-10-23",
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000183189&joTpYn=N&chrClsCd=010201",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 할인현금흐름분석법에서 사용할 할인율은 투자자조사법(지분할인율), 투자결합법(종합할인율), 시장에서 발표된 할인율 등을 고려하여 대상물건의 위험이 적절히 반영되도록 결정하되 추정된 현금흐름에 맞는 할인율을 적용한다.",
+      "quote_sha256": "71f4e546e9191261aeb72963c6e9550f2f52634254d065661810f2ae9f6e9d03",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "agency": "국토교통부",
+      "notice_number": "국토교통부고시 제2023-522호",
+      "promulgated_on": "2023-09-13",
+      "effective_on": "2023-09-13",
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000229230&joTpYn=N&chrClsCd=010201",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 복귀가액 산정을 위한 최종환원율은 환원율에 장기위험프리미엄ㆍ성장률ㆍ소비자물가상승률 등을 고려하여 결정한다.",
+      "quote_sha256": "215a1d91dc60888bcf20350bee53a12c667f68eb69eacb1d8ce57f0879e07e02",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "agency": "국토교통부",
+      "notice_number": "국토교통부고시 제2019-594호",
+      "promulgated_on": "2019-10-23",
+      "effective_on": "2019-10-23",
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000183189&joTpYn=N&chrClsCd=010201",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 복귀가액 산정을 위한 최종환원율은 환원율에 장기위험프리미엄·성장률·소비자물가상승률 등을 고려하여 결정한다.",
+      "quote_sha256": "b6f16940e72f713f9f473fae506f7dac6d1c86e535cd355671868b721d2c512a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "content_sha256": "a461ab4e61155134dc5e02438d15ef7482347639ffef1c868b428977f55394a5",
+  "open_points": [
+    "양시점 진위(개정은 적용 후): ○○×○○ / 두 판 모두 직접환원의 환원율은 시장추출법 원칙."
+  ]
+}

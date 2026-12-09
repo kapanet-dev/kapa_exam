@@ -1,0 +1,197 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "bc98e36c7412ed9fd60ba0726466b54cc70085c5af202141abd33b1851fc922e",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 5,
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1997-11-14",
+      "case_number": "96다10782",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196697",
+      "retrieved_at": "2026-11-21",
+      "quote": "원래 잡종재산이던 것이 행정재산으로 된 경우 잡종재산일 당시에 취득시효가 완성되었다고 하더라도 행정재산으로 된 이상 이를 원인으로 하는 소유권이전등기를 청구할 수 없다.",
+      "quote_sha256": "b6e0e265d36b88b59445f6267efa56b6e883dac041d30cd2880752ec8ef09299",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-07-16",
+      "case_number": "2007다15172, 15189",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=138128",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산 점유취득시효 완성 후 제3자 명의의 소유권이전등기가 마쳐진 경우, 그 소유권 변동시를 새로운 기산점으로 삼아 2차 취득시효의 완성을 주장할 수 있는지 여부(적극)",
+      "quote_sha256": "ff49143bf1f7e3447cb2651c9085518f7704768bedae3c9ad3fcc00eb6353a0a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1997-12-12",
+      "case_number": "97다30288",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196637",
+      "retrieved_at": "2026-11-21",
+      "quote": "타인의 부동산을 점유하는 사람은 일응 소유의 의사로 점유하는 것으로 추정되고 그 추정을 번복할 만한 특별한 사정이 있는 경우에 한하여 타주점유로 인정할 수 있다 할 것인바, 토지의 점유자가 이전에 토지 소유자를 상대로 그 토지에 관하여 매매를 원인으로 한 소유권이전등기 청구소송을 제기하였다가 패소하고 그 판결이 확정되었다 하더라도 그 사정만을 들어서는 토지 점유자의 자주점유의 추정이 이로써 번복되어 타주점유로 전환된다고 할 수 없다.",
+      "quote_sha256": "07081f8e4985f4dab14b22cb799bf19e2dfe3e30efdadf0957bd28030f9654b5",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-03-28",
+      "case_number": "93다47745",
+      "en_banc": true,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199412",
+      "retrieved_at": "2026-11-21",
+      "quote": "전 점유자의 점유를 승계한 자는 그 점유 자체와 하자만을 승계하는 것이지 그 점유로 인한 법률효과까지 승계하는 것은 아니므로 부동산을 취득시효기간 만료 당시의 점유자로부터 양수하여 점유를 승계한 현 점유자는 자신의 전 점유자에 대한 소유권이전등기청구권을 보전하기 위하여 전 점유자의 소유자에 대한 소유권이전등기청구권을 대위행사할 수 있을 뿐, 전 점유자의 취득시효 완성의 효과를 주장하여 직접 자기에게 소유권이전등기를 청구할 권원은 없다.",
+      "quote_sha256": "473c34cf1aa89e8cd640846292c8f452fd9f57deb21ff7bbb167cb8e2ba16d5c",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2020-03-27",
+      "case_number": "2019다285363",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=226229",
+      "retrieved_at": "2026-11-21",
+      "quote": "1.  취득시효기간을 계산할 때에, 점유기간 중에 해당 부동산의 소유권자가 변동된 경우에는 취득시효를 주장하는 자가 임의로 기산점을 선택하거나 소급하여 20년 이상 점유한 사실만 내세워 시효완성을 주장할 수 없으며, 법원이 당사자의 주장에 구애됨이 없이 소송자료에 의하여 인정되는 바에 따라 진정한 점유의 개시 시기를 인정하고, 그에 터 잡아 취득시효 주장의 당부를 판단하여야 한다(대법원 1995. 5. 23. 선고 94다39987 판결, 대법원 2015. 3. 20. 선고 2012다17479 판결 등 참조). 한편 점유가 순차 승계된 경우에는 취득시효의 완성을 주장하는 자는 자기의 점유만을 주장하거나 또는 자기의 점유와 전 점유자의 점유를 아울러 주장할 수 있는 선택권이 있으며, 전 점유자의 점유를 아울러 주장하는 경우에 어느 단계의 점유자의 점유까지를 아울러 주장할 것인가도 이를 주장하는 사람에게 선택권이 있고, 다만 전 점유자의 점유를 아울러 주장하는 경우에 그 점유의 개시 시기를 어느 점유자의 점유기간 중의 임의의 시점으로 선택할 수는 없는바, 이와 같은 법리는 반드시 소유자의 변동이 없는 경우에만 적용되는 것으로 볼 수 없다(대법원 1998. 4. 10. 선고 97다56822 판결 등 참조). 그런데 상속에 의하여 점유권을 취득한 경우에는 상속인은 새로운 권원에 의하여 자기 고유의 점유를 개시하지 않는 한 피상속인의 점유를 떠나 자기만의 점유를 주장할 수 없다(대법원 1992. 9. 22. 선고 92다22602, 22619 판결, 대법원 2007. 12. 13. 선고 2007다61410, 2007다61427 판결 등 참조).",
+      "quote_sha256": "04b14f08f1acf1a915e7fa3bf24a82b206c0639f8e3eaaa9f46a610aee78f2dd",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-11-10",
+      "case_number": "92다29740",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=602833",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산 소유권의 취득시효기간이 만료되었다 하더라도 등기를 하지 아니한 경우에는 당해 부동산을 취득하여 등기를 마치거나 법률의 규정에 의하여 당해 부동산을 취득한 제3자에 대하여는 이를 주장할 수 없는 것이므로, 점유기간 중에는 취득시효를 주장하는 자가 임의로 기산점을 선택하거나 소급하여 20년 이상 점유한 사실만 내세워 시효완성을 주장할 수 없고, 이와 같은 경우에는 법원이 당사자의 주장에 구애됨이 없이 소송자료에 의하여 인정되는 바에 따라 진정한 점유의 개시시기를 인정하고 그에 터잡아 취득시효 주장의 당부를 판단하여야 한다.",
+      "quote_sha256": "248a79305dbae3b5230530c3995a983a18774fb2eecfe8d92cd5fa9d021b453b",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "content_sha256": "e0aef9de87f2e8131c2b5d7a37224d6dfeb6f1999e15a32151fe89d4de8425e6",
+  "open_points": [
+    "원문 판단(①–⑤) | 출제 당시: 참 · 참 · 참 · 참 · 거짓 | 2026-11-21: 참 · 참 · 참 · 참 · 거짓.",
+    "2007다15172, 15189 전합은 시험 전 선고다. ②는 소유권 변동 후 필요한 점유기간을 다시 채운 경우를 말한다.",
+    "확인 경로(2026-11-21): 국가법령정보센터 판례 원문·쟁점 검색. 대조 사건: 96다10782, 2007다15172, 15189, 97다30288, 93다47745, 2019다285363, 92다29740."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "taxonomy_version": "0.1.0",
+  "taxonomy_sha256": "2b46f1fe944c487c296225dfe45dcf201e60ed20b730e054766feea3dd79400b",
+  "source_commit": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+  "subject": "appraisal_practice",
+  "round": "31",
+  "labeler": "coverage-derived",
+  "rows": [
+    {
+      "id": "appraisal_practice/31/01",
+      "printed": 1,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "overlay_proposer": "model:gpt-6.2-astra",
+      "decision_id": "appraisal-practice-enterprise--reject",
+      "original_sha256": "20f80de28019c53c7192839594621a101aa0332ac8392ae2bd69fe4846d77ddc",
+      "primary": "appraisal-practice-enterprise",
+      "secondary": [
+        "appraisal-practice-comparison",
+        "appraisal-practice-cost",
+        "appraisal-practice-income",
+        "appraisal-practice-reconcile"
+      ],
+      "confidence": "low",
+      "reason": "부동산 3방식 적용과 조정은 세부 배점 없는 물음 1의 30점이다. 단일 영업권 가치 산정(물음 2, 10점)이 대표이고 3방식과 조정은 각각 독립 보조다. 조정이 최종 산출물이라는 이유로 명시 배점을 역전하지 않는다."
+    },
+    {
+      "id": "appraisal_practice/31/02",
+      "printed": 2,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-income",
+      "secondary": [
+        "appraisal-practice-reconcile"
+      ],
+      "confidence": "low",
+      "reason": "점포별 할인율·재매도환원율 결정 15점, 이를 이용한 DCF와 주어진 원가 시산액과의 균형 검토가 합계 15점이다. 원가 시산액 자체의 재산정은 요구되지 않는다."
+    },
+    {
+      "id": "appraisal_practice/31/03",
+      "printed": 3,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-comp-land",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "양 당사자의 주장에서 다른 이용상황을 채택해 수용 당시 토지 보상액을 각각 산정한다(각 10점). 소송은 의뢰 배경이다."
+    },
+    {
+      "id": "appraisal_practice/31/04",
+      "printed": 4,
+      "proposer": "model:gpt-6.2-astra",
+      "state": "proposed",
+      "provenance_note": "Inferred from coverage/NOTES.md, shard verification provenance and dispatch records.",
+      "primary": "appraisal-practice-comp-business",
+      "secondary": [],
+      "confidence": "low",
+      "reason": "발전기실 재설치로 인한 공장 휴업손실이 대상이다. 지장물 조서에 따로 든 발전기실 가액은 별도 요구가 아니다."
+    }
+  ],
+  "gaps": [],
+  "unresolved": []
+}

@@ -1,0 +1,353 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "37180ec189a5e00419678ed10f59f742643195f595d04a68ab79da659c72adf1",
+  "context_sha256": "9d8e516d6e203bebd54548bc766b166c60302e5663ae2d2ae202669222afbc9b",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1010",
+      "paragraph": "13",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9846&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "보고기간말\n에 부채로 인식하지 아니한다",
+      "quote_sha256": "34d05d5b3d4c10cc5801e806dbf82b968142655225b5f7d9932fcf02750fef9a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1010",
+      "paragraph": "13",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "보고기간말\n에 부채로 인식하지 아니한다",
+      "quote_sha256": "34d05d5b3d4c10cc5801e806dbf82b968142655225b5f7d9932fcf02750fef9a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1010",
+      "paragraph": "9",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9846&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "보고기간말 이전에 구입한 자산의 취득원가나 매각한 자산의\n대가를 보고기간 후에 결정하는 경우",
+      "quote_sha256": "dc226963821fcd7a001669511caa29b77a4a130da8fd958fc4d4ac09478a2b7f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1010",
+      "paragraph": "9",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "보고기간말 이전에 구입한 자산의 취득원가나 매각한 자산의\n대가를 보고기간 후에 결정하는 경우",
+      "quote_sha256": "dc226963821fcd7a001669511caa29b77a4a130da8fd958fc4d4ac09478a2b7f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1010",
+      "paragraph": "11",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9846&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "재무\n제표 발행승인일 사이에 투자자산의 공정가치 하락",
+      "quote_sha256": "0665d1dd6c93a0e5a0fe536b0fa021c5d5c12df506aa14c629164a38f46f552e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1010",
+      "paragraph": "11",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "재무\n제표 발행승인일 사이에 투자자산의 공정가치 하락",
+      "quote_sha256": "0665d1dd6c93a0e5a0fe536b0fa021c5d5c12df506aa14c629164a38f46f552e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1010",
+      "paragraph": "22",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9846&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "수정을 요하지 않는 보고기간후사건으로서",
+      "quote_sha256": "5e0274847612b51c14020be13e8e1a7354610311aefd2b675e88d22d84b1cde1",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1010",
+      "paragraph": "22",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "수정을 요하지 않는 보고기간후사건으로서",
+      "quote_sha256": "5e0274847612b51c14020be13e8e1a7354610311aefd2b675e88d22d84b1cde1",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1010",
+      "paragraph": "22",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9846&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "보고기간 후에 발생한 화재로 인한 주요 생산 설비의 파손",
+      "quote_sha256": "c0d065195b4aa6c7d164f3b23a16dcfd0810cf4a696eb1aae5543532b0bcd01e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1010",
+      "paragraph": "22",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "보고기간 후에 발생한 화재로 인한 주요 생산 설비의 파손",
+      "quote_sha256": "c0d065195b4aa6c7d164f3b23a16dcfd0810cf4a696eb1aae5543532b0bcd01e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1010",
+      "paragraph": "14",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9846&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "재무제표를 작성해서는 아니 된다",
+      "quote_sha256": "20db894b12ed3ea5981dca1fc2c88692bad271727c8e7d7c1be0dea1b7f864ea",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1010",
+      "paragraph": "14",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "재무제표를 작성해서는 아니 된다",
+      "quote_sha256": "20db894b12ed3ea5981dca1fc2c88692bad271727c8e7d7c1be0dea1b7f864ea",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "당시·현행 ① 거짓(보고기간 후 선언 배당은 기말부채 아님), ②~⑤ 참: 기말 전 매입/처분의 대가 확정은 수정, 이후의 일반적 시가하락·화재는 비수정, 청산·중단 의도 시 계속기업 기준 작성 금지.",
+    "비교일: 시행공고일 2016-12-02 / 현행 2026-11-21. KASB 연혁의 연말 통합본은 해당 문단의 시행시점·경과규정과 구분하였다.",
+    "판본 대조 — 제1010호 9·11·13·14·22의 발췌는 공고일 전 KASB 2014BV와 현행 본문에 있다. 2019년 중요성 정의 개정은 문단 21의 공시 중요성 문구에 관한 것으로, 이 대장의 문단 22 사례 발췌를 바꾸지 않았다."
+  ],
+  "content_sha256": "3c28f16ff7dd98a338eaf834891b5be67fc7046f8d3d37311c8e9c07c662b9f5"
+}
