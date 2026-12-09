@@ -1,0 +1,244 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "07b776405cd50b27014694ffbb78e388f065e50f0b7b5f1a8e8630fc126cb7ca",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "93다21477",
+      "decision_on": "1994-01-11",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200717",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 시효의 중단은 시효중단행위에 관여한 당사자 및 그 승계인 사이에 효력이 있는 것이므로 위 \"가\"항과 같은 경우에도 연대보증인 겸 물상보증인은 보증채무의 부종성에 따라 주채무가 시효로 소멸되었음을 주장할 수는 있는 것으로서, 주채무자에 대한 시효중단의 사유가 없는 이상 연대보증인 겸 물상보증인에 대한 시효중단의 사유가 있다 하여 주채무까지 시효중단되었다고 할 수는 없다.",
+      "quote_sha256": "f901f4201277b77e8eb41ba69a1a645bd6f990163d112a0dd5879a7921e76c7f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "99다16378",
+      "decision_on": "1999-06-11",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194931",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 원인채권의 지급을 확보하기 위한 방법으로 어음이 수수된 경우에 원인채권과 어음채권은 별개로서 채권자는 그 선택에 따라 권리를 행사할 수 있고, 원인채권에 기하여 청구를 한 것만으로는 어음채권 그 자체를 행사한 것으로 볼 수 없어 어음채권의 소멸시효를 중단시키지 못한다.",
+      "quote_sha256": "b341855297b470ffaf5a86a19d2f4606b06798876c6784bf3d89823246b16ac4",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2000다11102",
+      "decision_on": "2000-04-25",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=229531",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 민법 제168조에서 가압류와 재판상의 청구를 별도의 시효중단사유로 규정하고 있는데 비추어 보면, 가압류의 피보전채권에 관하여 본안의 승소판결이 확정되었다고 하더라도 가압류에 의한 시효중단의 효력이 이에 흡수되어 소멸된다고 할 수 없다.",
+      "quote_sha256": "2c93c238670404466ea9140599ad4ce7eec010563fae10171d90ad3a3442d066",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2001다52568",
+      "decision_on": "2001-11-09",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81023",
+      "retrieved_at": "2026-11-21",
+      "quote": "[3] 소멸시효의 중단사유로서의 승인은 시효이익을 받을 당사자인 채무자가 그 권리의 존재를 인식하고 있다는 뜻을 표시함으로써 성립하는 것이므로 이는 소멸시효의 진행이 개시된 이후에만 가능하고 그 이전에 승인을 하더라도 시효가 중단되지는 않는다고 할 것이고, 또한 현존하지 아니하는 장래의 채권을 미리 승인하는 것은 채무자가 그 권리의 존재를 인식하고서 한 것이라고 볼 수 없어 허용되지 않는다고 할 것이다.",
+      "quote_sha256": "095742cdd3c5eed718f554eaa9687107b29d517070a058db309367a2ad774a6b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2023다240299",
+      "decision_on": "2025-07-24",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=607827",
+      "retrieved_at": "2026-11-21",
+      "quote": "[다수의견] ‘채무자가 시효완성 후 채무를 승인한 경우에는 시효완성의 사실을 알고 그 이익을 포기한 것으로 추정된다.’는 법리(이하 ‘추정 법리’라 한다)는 다음과 같은 이유로 타당하지 않다.",
+      "quote_sha256": "562603613d44d9d3cf60aec36af9d74eca48a3b0ba761f8d964e1ea205e82dcb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제296조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J296:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "요역지가 수인의 공유인 경우에 그 1인에 의한 지역권소멸시효의 중단 또는 정지는 다른 공유자를 위하여 효력이 있다.",
+      "quote_sha256": "13424d50d288ed39213037df34cada269b72b98cbe9201e90e3ee7750ac68e86",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제296조",
+      "promulgation_number": "법률 제20432호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265307",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265307&efYd=20250131#J296:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "요역지가 수인의 공유인 경우에 그 1인에 의한 지역권소멸시효의 중단 또는 정지는 다른 공유자를 위하여 효력이 있다.",
+      "quote_sha256": "13424d50d288ed39213037df34cada269b72b98cbe9201e90e3ee7750ac68e86",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제36회 공식 정답 3. 시행계획에 따라 2025-04-05 현재 시행 법령을 적용했다. ①②③④⑤ 순서(O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 시험일 O O X O O / 2026-11-21 O O X O O.",
+    "민법 시험일 시행본(법률 제20432호, 2025-01-31 시행)과 기준일 시행본(법률 제21454호, 2026-03-17 시행)의 해당 조문을 대조했다. 제20432호 부칙 중 상속권 상실 선고 시행 특례는 인용 조문에 적용되지 않는다.",
+    "2026-11-21 국가법령정보센터에서 사건번호·쟁점별로 판례 원문을 대조했다. 후속 판결 전수 확인을 뜻하지 않는다.",
+    "2023다240299 전합은 시험 후인 2025-07-24 선고되었다. 다수의견이 폐기한 것은 시효완성 후 승인만으로 완성 사실의 인식과 포기를 추정하는 법리다. ⑤는 완성 전 중단사유인 승인이 가능한 시점이므로 2001다52568이 직접 근거다."
+  ],
+  "content_sha256": "fd7bed962a2b5a876fef471f040ec65a4b1a5c6510c595f2f19a5d8ba6f22961"
+}

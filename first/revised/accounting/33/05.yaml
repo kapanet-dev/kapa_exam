@@ -1,0 +1,253 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "2d0949d57ad121aa4f18db8df0869ecf00548af7cee4ebd110a8f22550e74939",
+  "context_sha256": "0fabfd8d3dcd798c41c6cbe4301761ed9e0b39058db0af53c83def830992776c",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "6.21",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "자산의 현행원가는 측정일 현재 동등한 자산의 원가로서 측정일\n에 지급할 대가와 그 날에 발생할 거래원가를 포함한다.",
+      "quote_sha256": "875bdbfc0efa968a71b7c3d1904918bece9148b358f1d9673f033c0552c96107",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "6.5",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "자산을 취득하거나 창출할 때의 역사적 원가는 자산의 취득 또는\n창출에 발생한 원가의 가치로서, 자산을 취득 또는 창출하기 위하\n여 지급한 대가와 거래원가를 포함한다.",
+      "quote_sha256": "b36592e4f4d513d5e61fea4b16d119e9252be23baac804f1436976a6e2c738e9",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "6.17",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "사용가치는 기업이 자산의 사용과 궁극적인 처분으로 얻을 것으\n로 기대하는 현금흐름 또는 그 밖의 경제적효익의 현재가치이다.",
+      "quote_sha256": "f4240d925996d15206e871e63356d5d920d4396dd17e75c2f7f8fe280d2e43c1",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "6.17",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이행가치는 기업이 부채를 이행할 때 이전해야 하는 현금이나 그\n밖의 경제적자원의 현재가치이다.",
+      "quote_sha256": "665a7015c01dc70b09179bd4620ecf88f8047f6bae164e23336e2f3f132789f6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "6.21",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=7499&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "자산의 현행원가는 측정일 현재 동등한 자산의 원가로서 측정일\n에 지급할 대가와 그 날에 발생할 거래원가를 포함한다.",
+      "quote_sha256": "875bdbfc0efa968a71b7c3d1904918bece9148b358f1d9673f033c0552c96107",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "6.5",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=7499&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "자산을 취득하거나 창출할 때의 역사적 원가는 자산의 취득 또는\n창출에 발생한 원가의 가치로서, 자산을 취득 또는 창출하기 위하\n여 지급한 대가와 거래원가를 포함한다.",
+      "quote_sha256": "b36592e4f4d513d5e61fea4b16d119e9252be23baac804f1436976a6e2c738e9",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "6.17",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=7499&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "사용가치는 기업이 자산의 사용과 궁극적인 처분으로 얻을 것으\n로 기대하는 현금흐름 또는 그 밖의 경제적효익의 현재가치이다.",
+      "quote_sha256": "f4240d925996d15206e871e63356d5d920d4396dd17e75c2f7f8fe280d2e43c1",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "6.17",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=7499&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "이행가치는 기업이 부채를 이행할 때 이전해야 하는 현금이나 그\n밖의 경제적자원의 현재가치이다.",
+      "quote_sha256": "665a7015c01dc70b09179bd4620ecf88f8047f6bae164e23336e2f3f132789f6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준 2022-04-02(시험일): 2021-07-30 게시 판본. 현행 기준 2026-11-21: 2018년 개정 개념체계(2020-01-01 적용; 제1008호 54F 대조).",
+    "두 시점 ①×(현행원가 정의) ②×(역사적 원가 정의) ③○(기업 특유 사용가치) ④×(공정가치 정의의 부채 부분) ⑤×(측정일의 현재가치가 아님).",
+    "판본 대조 — 당시 KASB 수정목록 21-1 반영본과 현행 개념체계의 6.5·6.17·6.21을 확인했다. 2020-01-01은 제1008호 54F에 따른 작성자 적용일이다."
+  ],
+  "content_sha256": "b410aae8d4940cc744596d93de23dfd492b48fd2699059b105088db4fc12eb5e"
+}

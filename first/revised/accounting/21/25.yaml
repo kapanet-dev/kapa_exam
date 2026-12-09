@@ -1,0 +1,118 @@
+{
+  "status": "valid",
+  "answer": 1,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG31⑴",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "부채요소의 공정가치는 계약상 정해진 미래현금흐름의\n현재가치",
+      "quote_sha256": "4c962c9021ac1fc4a3836ae6da6b8f0168e51db3343ac6aaafda1a45bf7b3c27",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "32",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "복합금융상품 전체의 공정가치에서 금융부채의 공정가치를\n차감하여 결정한다.",
+      "quote_sha256": "8994d8d94b21696e21893cb206be9dc941a4ed196b9335dd83d93f7ae737c23c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2010-04-30(공고일, 의무 도입 전이지만 00.tex가 K-IFRS 계속 적용을 명시), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1032 문단 28·31~32·AG31 — KASB 2010. 1. 22. 의결 제1032호(HWP, 2010년 말 통합본 수록) https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ①. 부채 공정가치 109,930×0.75131+5,000×2.48685=95,026(근사); 자본 100,000−95,026=4,974. 문두상 자본요소 분류 자체는 주어져 있다.",
+    "당시 판본 주의 — 2009년 말 통합 ZIP에는 제1032호가 없다. 2010년 말 ZIP의 제1032호는 2010. 1. 22. 의결본이지만 2010 수정목록 10-1 반영본이며, 공고일 이전 배포 파일과 수정목록의 정확한 범위는 미확인.",
+    "현행 판본 — basis[1]의 개정 계보는 97J → 제1113호 C1(2013-01-01 이후 개시연도). AG31⑴ 원칙은 당시 판본에서 대조했다. 현행 한글 어순은 2014년 통합본과 다르고 수정목록 17-1 반영본에서 확인되므로, 발췌의 정확한 한글 편집 문언 적용일은 미확정(2013-01-01은 후속 공정가치 관련 개정일). 문단 32의 발췌는 양 판본에서 같다.",
+    "판단 규범 시행일 대조 — 제1032호 AG31⑴: 2010년 말 본문 AG31⑴부터 전환권 없는 비교채무의 시장이자율로 계약현금흐름을 할인한다. 한97A.1의 의무 적용일을 기록했으며, 97J·제1113호 C1은 이후 공정가치 관련 개정이다. 어순이 바뀐 현행 한글 발췌의 최초 적용일은 미확인 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1)."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "6b803af482af44e524913052f2b469a49b6c70c162a931ca317c8ae955f5feba",
+  "context_sha256": "7b87891b88897d5036dcd52513d2b5cb87abe96e30981f7c255d35c5e0ac0c98",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "db60fcda6beb9daaf5a83e5ff7ecdd24715b925a0780d9d9d783acd573c1dcaf"
+}

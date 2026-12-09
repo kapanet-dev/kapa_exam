@@ -1,0 +1,194 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "4e4921d1be8149b516fff67f39f1c5cb592bdf47c9fd4eb228e7539c785e62cd",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2018다201610",
+      "decision_on": "2018-06-19",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=197924",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 구 주택임대차보호법(2013. 8. 13. 법률 제12043호로 개정되기 전의 것, 이하 ‘구 주택임대차법’이라고 한다) 제3조 제3항은 같은 조 제1항이 정한 대항요건을 갖춘 임대차의 목적이 된 임대주택의 양수인은 임대인의 지위를 승계한 것으로 본다고 규정하고 있다. 이는 법률상의 당연승계 규정으로 보아야 하므로, 임대주택이 양도된 경우에 양수인은 주택의 소유권과 결합하여 임대인의 임대차계약상 권리·의무 일체를 그대로 승계한다. 그 결과 양수인이 임대차보증금반환채무를 면책적으로 인수하고, 양도인은 임대차관계에서 탈퇴하여 임차인에 대한 임대차보증금반환채무를 면하게 된다. 이는 임차인이 임대차보증금반환채권에 질권을 설정하고 임대인이 그 질권 설정을 승낙한 후에 임대주택이 양도된 경우에도 마찬가지라고 보아야 한다. 따라서 이 경우에도 임대인은 구 주택임대차법 제3조 제3항에 의해 임대차관계에서 탈퇴하고 임차인에 대한 임대차보증금반환채무를 면하게 된다.",
+      "quote_sha256": "e3d6db17b555f19e9b164f20edf74524b3f8d6876e5e7c42ec0577e4ec34b0c1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2003다55059",
+      "decision_on": "2005-12-22",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=84212",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 질권의 목적인 채권의 양도행위는 민법 제352조 소정의 질권자의 이익을 해하는 변경에 해당되지 않으므로 질권자의 동의를 요하지 아니한다.",
+      "quote_sha256": "3c7b0912ae979ae2c40560bf2a7be0206b7d172a574df6b0f1f6a83373e9e297",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "97다35375",
+      "decision_on": "1997-11-11",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196732",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 민법 제352조가 질권설정자는 질권자의 동의 없이 질권의 목적된 권리를 소멸하게 하거나 질권자의 이익을 해하는 변경을 할 수 없다고 규정한 것은 질권자가 질권의 목적인 채권의 교환가치에 대하여 가지는 배타적 지배권능을 보호하기 위한 것이므로, 질권설정자와 제3채무자가 질권의 목적된 권리를 소멸하게 하는 행위를 하였다고 하더라도 이는 질권자에 대한 관계에 있어 무효일 뿐이어서 특별한 사정이 없는 한 질권자 아닌 제3자가 그 무효의 주장을 할 수는 없다.",
+      "quote_sha256": "bbc745c90b24732ea54e2c6fdd784a1737688ed0886b10de500cab37c83dc720",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제347조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "58431",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=58431&efYd=19600101&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-12-07",
+      "quote": "채권을 질권의 목적으로 하는 경우에 채권증서가 있는 때에는 질권의 설정은 그 증서를 질권자에게 교부함으로써 그 효력이 생긴다.",
+      "quote_sha256": "3b3e57fe082255b474d020d5b580cc9b00e0d394a29b4a6dfb3d1fb9eca893cb",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제353조제4항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "58431",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=58431&efYd=19600101&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-12-07",
+      "quote": "④채권의 목적물이 금전이외의 물건인 때에는 질권자는 그 변제를 받은 물건에 대하여 질권을 행사할 수 있다.",
+      "quote_sha256": "caa8c955baf6f03f02cf3e526cfbe5410aae0440c53c696c8e49317ca3e9f3c0",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제36회 공식 정답 5. 시행계획에 따라 2025-04-05 현재 시행 법령을 적용했다. ①②③④⑤ 순서(O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 시험일 O O O O X / 2026-11-21 O O O O X.",
+    "민법 시험일 시행본(법률 제20432호, 2025-01-31 시행)과 기준일 시행본(법률 제21454호, 2026-03-17 시행)의 해당 조문을 대조했다. 제20432호 부칙 중 상속권 상실 선고 시행 특례는 인용 조문에 적용되지 않는다.",
+    "2026-11-21 국가법령정보센터에서 사건번호·쟁점별로 판례 원문을 대조했다. 후속 판결 전수 확인을 뜻하지 않는다.",
+    "법률 제471호 부칙 제28조: 「본법은 단기 4293년 1월 1일부터 시행한다.」 따라서 제347조의 증서 교부 요건과 제353조제4항의 질권 행사 규범은 1960-01-01 시행이다. 제353조제4항 제정문의 ‘금전이외의’와 시험일·기준일 판본의 ‘금전 이외의’는 띄어쓰기 차이로, 그 표기의 최초 적용일은 확인하지 않았다."
+  ],
+  "content_sha256": "268b487f63f202a9bf66476896782594ed89aeefb5ce47ccafd93584b22e41ed"
+}

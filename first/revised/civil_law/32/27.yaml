@@ -1,0 +1,217 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "428e6ca6b8b8b61ba86fca3042a213d42438f1f4bff562453dc5a793efd0ad67",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-02-25",
+      "case_number": "91다9312",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=203542",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 시효로 인한 부동산 소유권의 취득은 원시취득으로서 취득시효의 요건을 갖추면 곧 등기청구권을 취득하는 것이고 또 타인의 소유권을 승계취득하는 것이 아니어서 시효취득의 대상이 반드시 타인의 소유물이어야 하거나 그 타인이 특정되어 있어야만 하는 것은 아니므로 성명불상자의 소유물에 대하여 시효취득을 인정할 수 있다.",
+      "quote_sha256": "a40b1b9e78876d36c37b36316d83b91ca9a99e9cdf93db337d8729f9388cc7e3",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제245조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J245:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①20년간 소유의 의사로 평온, 공연하게 부동산을 점유하는 자는 등기함으로써 그 소유권을 취득한다.",
+      "quote_sha256": "8d97d3ecd88f2bde8a87727018b7b70721be7d61358374260cf78d346322eebd",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제245조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J245:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①20년간 소유의 의사로 평온, 공연하게 부동산을 점유하는 자는 등기함으로써 그 소유권을 취득한다.",
+      "quote_sha256": "8d97d3ecd88f2bde8a87727018b7b70721be7d61358374260cf78d346322eebd",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-03-28",
+      "case_number": "93다47745",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199412",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 원래 취득시효제도는 일정한 기간 점유를 계속한 자를 보호하여 그에게 실체법상의 권리를 부여하는 제도이므로, 부동산을 20년 간 소유의 의사로 평온·공연하게 점유한 자는 민법 제245조 제1항에 의하여 점유부동산에 관하여 소유자에 대한 소유권이전등기청구권을 취득하게 되며, 점유자가 취득시효기간의 만료로 일단 소유권이전등기청구권을 취득한 이상, 그 후 점유를 상실하였다고 하더라도 이를 시효이익의 포기로 볼 수 있는 경우가 아닌 한, 이미취득한 소유권이전등기청구권은 소멸되지 아니한다.",
+      "quote_sha256": "2c680571b9b752d915f8768f7d5b11bddadd6ffb91f81600fffd345fcf85f0a8",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2019-04-03",
+      "case_number": "2018다296878",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=206293",
+      "retrieved_at": "2026-11-21",
+      "quote": "점유로 인한 부동산소유권의 시효취득에서 부동산에 대한 압류 또는 가압류가 취득시효의 중단사유가 되는지 여부(소극)",
+      "quote_sha256": "8355563455c0416e8b4e0a28e06cef74bc95fc8a0fbff1ea324e619a2b42cfa6",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-04-28",
+      "case_number": "93다42658",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199345",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 행정재산이나 보존재산은 공용폐지가 되지 아니하는 한 사법상 거래의 대상이 될 수 없으므로 시효취득의 대상이 되지 않는다.",
+      "quote_sha256": "dd6c07934745f0fc7766f11118c00c3e60b9026ba4256b9782f613f138d190f9",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 5번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 OOOOX / 2026-11-21 OOOOX.",
+    "점유취득시효는 등기부취득시효와 달리 무과실을 요하지 않는다. 압류는 종래의 점유상태를 깨뜨리지 않는다."
+  ],
+  "content_sha256": "17c85c6dd28df252e1829ac24ec5841f5c6f2eba9c55640b5c3476d5145a614f"
+}

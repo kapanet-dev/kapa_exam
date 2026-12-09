@@ -1,0 +1,189 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "65a4d40877f7fa195bdba1ffb9fc957214c1ccf852c8ee1bd0598381269507f8",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2016다218713",
+      "decision_on": "2016-09-30",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=183463",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 채무자의 소멸시효에 기한 항변권의 행사도 우리 민법의 대원칙인 신의성실의 원칙과 권리남용금지의 원칙의 지배를 받는 것이어서, 채무자가 시효완성 전에 채권자의 권리행사나 시효중단을 불가능 또는 현저히 곤란하게 하였거나, 그러한 조치가 불필요하다고 믿게 하는 행동을 하였거나, 객관적으로 채권자가 권리를 행사할 수 없는 장애사유가 있었거나, 또는 일단 시효완성 후에 채무자가 시효를 원용하지 아니할 것 같은 태도를 보여 권리자가 그와 같이 신뢰하게 하였거나, 채권자 보호의 필요성이 크고 같은 조건의 다른 채권자가 채무의 변제를 수령하는 등의 사정이 있어 채무이행의 거절을 인정함이 현저히 부당하거나 불공평하게 되는 등의 특별한 사정이 있는 경우에는 채무자가 소멸시효의 완성을 주장하는 것이 신의성실의 원칙에 반하여 권리남용으로서 허용될 수 없다.",
+      "quote_sha256": "b7406a4459276abd05537412676038757864f4de3a76391d8da6ac9ec73d605d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2004다31302",
+      "decision_on": "2007-03-29",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=84994",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 이른바 사정변경으로 인한 계약해제는, 계약성립 당시 당사자가 예견할 수 없었던 현저한 사정의 변경이 발생하였고 그러한 사정의 변경이 해제권을 취득하는 당사자에게 책임 없는 사유로 생긴 것으로서, 계약내용대로의 구속력을 인정한다면 신의칙에 현저히 반하는 결과가 생기는 경우에 계약준수 원칙의 예외로서 인정되는 것이고, 여기에서 말하는 사정이라 함은 계약의 기초가 되었던 객관적인 사정으로서, 일방당사자의 주관적 또는 개인적인 사정을 의미하는 것은 아니다.",
+      "quote_sha256": "7bba4457e61e85c3d336e2ac26bdfcfaa04e67f55e8ca1554319e2ec8242b216",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2003다1601",
+      "decision_on": "2004-06-11",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83297",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 강행법규에 위반한 자가 스스로 그 약정의 무효를 주장하는 것이 신의칙에 위반되는 권리의 행사라는 이유로 그 주장을 배척한다면, 이는 오히려 강행법규에 의하여 배제하려는 결과를 실현시키는 셈이 되어 입법 취지를 완전히 몰각하게 되므로 달리 특별한 사정이 없는 한 위와 같은 주장은 신의칙에 반하는 것이라고 할 수 없고, 한편 신의성실의 원칙에 위배된다는 이유로 그 권리의 행사를 부정하기 위해서는 상대방에게 신의를 공여하였다거나 객관적으로 보아 상대방이 신의를 가짐이 정당한 상태에 있어야 하며, 이러한 상대방의 신의에 반하여 권리를 행사하는 것이 정의관념에 비추어 용인될 수 없는 정도의 상태에 이르러야 한다.",
+      "quote_sha256": "28b065bbb15d08068dab4e4855b5463d9685d1a99a4ede61968588355c79b225",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2023다214993",
+      "decision_on": "2023-06-29",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=240581",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 신의성실의 원칙 위반 또는 권리남용 여부를 법원이 직권으로 판단할 수 있는지 여부(적극)",
+      "quote_sha256": "a50ca10036806effc9fdabdc52e844f979e63f065fc633019a49cd6f50eb4b55",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2016다35833",
+      "decision_on": "2018-05-17",
+      "en_banc": true,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=197035",
+      "retrieved_at": "2026-11-21",
+      "quote": "변호사의 소송위임사무에 관한 약정 보수액이 부당하게 과다하여 신의성실의 원칙이나 형평의 관념에 반한다고 볼 만한 특별한 사정이 있는 경우, 변호사의 보수 청구가 적당하다고 인정되는 범위 내로 제한되는지 여부(적극) 및 이 경우 법원은 그에 관한 합리적 근거를 명확히 밝혀야 하는지 여부(적극)",
+      "quote_sha256": "ef2abf482beec0308766f172fe2c4b9201f5541be75a2166ae0af733688e9f83",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제36회 공식 정답 3. 시행계획에 따라 2025-04-05 현재 시행 법령을 적용했다. ①②③④⑤ 순서(O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 시험일 O O X O O / 2026-11-21 O O X O O.",
+    "2026-11-21 국가법령정보센터에서 사건번호·쟁점별로 판례 원문을 대조했다. 후속 판결 전수 확인을 뜻하지 않는다.",
+    "①은 시효항변의 신의칙 통제이지 완성 후 채무승인이 아니다."
+  ],
+  "content_sha256": "c63b584eb01f7cd9e40e278615fee3d1cdf39dff0e1875ad8f42d26f2802023b"
+}

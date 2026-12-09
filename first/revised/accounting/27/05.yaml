@@ -1,0 +1,275 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "7a27779f2830f9bdc6a0690c710f66d30996926561ef9a58eaefa7b0fa4d9114",
+  "context_sha256": "65924b53acc64b6d853d0fbc3231ada40c141f199e75d54468e8af2e0f628cee",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "59",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "대체 전 자산의 장부금액을 승계하며 측정이나 주석공시\n목적",
+      "quote_sha256": "a149b0116e035de9b0662215031f7461379d472530aa418b3c3c7fa421edcf00",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "59",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "대체 전 자산의 장부금액을 승계하며 측정이나 주석공시 목적",
+      "quote_sha256": "122241c317070e7f874b611ef2a7cd083025cfa098b4a766ab422f80275cc5c3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "62",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 부동산(또는 사용권자산)을 감가상각하고, 발생한 손\n상차손을 인식한다",
+      "quote_sha256": "a41b1226a35b33e4cad9089dbc98dcafd1589a8ee242b184dd28bf65b85043a9",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "62",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 부동산을 감가상각하고, 발생한 손상차손을 인식한다",
+      "quote_sha256": "5a44209afd8a2595a0ecec1a03f168f67e50244d6b0257c87b30a07e86d30038",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "63",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "재\n고자산의 장부금액과 대체시점의 공정가치의 차액은 당기손익으로\n인식한다",
+      "quote_sha256": "2ecf97a6d6538714b755c9b0040e4f80e0eecd36521035219e1a5abae38251d3",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "63",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "재고자산의 장부금액과 대체시점의 공정가치의 차액은 당기손익으\n로 인식한다",
+      "quote_sha256": "38cf33b2d15c23b70383514f4e92e2163daf79b8e39465a24495952900bd277f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "65",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "해당일의 공정가치와 기존 장부금액의 차액은 당기손익으\n로 인식한다",
+      "quote_sha256": "4b0c0d8ee9daeaadb2deb683485e507921ec6d496740be3753839af5bf46da4e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "65",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "해당일의 공정가치와 기존 장부금액의 차액은 당기손익\n으로 인식한다",
+      "quote_sha256": "d5ade143f3d5d27f5158a28ec39de05ed460a855d64b9ecbb97f457c2752147b",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "60",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "간주원가는 용도 변경시점의 공정가치가 된다",
+      "quote_sha256": "45949129849a0445d5f6a393499752d8ddcfcd97742d0ad4735aa5f20882673c",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "당시·현행 ①②④⑤ 참, ③ 거짓. 사용목적 변경 시 대체규정은 2017년 개정되었으나 이 문항은 대체 성립 후 측정만 묻는다. 재고→투자부동산 차액은 OCI가 아니라 당기손익.",
+    "비교일: 시행공고일 2015-12-11 / 현행 2026-11-21. KASB 연혁의 연말 통합본은 해당 문단의 시행시점·경과규정과 구분하였다.",
+    "판본 대조 — 공고일 전 KASB 2014BV의 제1040호 59·62·63·65 발췌를 확인했다. 현행 60·62는 85F에 열거된 제1116호 후속 개정(제1116호 C1, 2019-01-01)이며 85G의 2018년 계정대체 요건 개정(57~58)과 다르다.",
+    "현행 판본 계보 미확정 — basis[7](제1040호 65): 2009·2010 통합본의 ‘대체시점의 공정가치’와 달리 2012·2014 통합본부터 ‘해당일의 공정가치’ 문구가 확인된다. 85C·85F에는 65가 열거되지 않아 이 문언의 최초 적용일은 미확인이다.",
+    "판단 규범 시행일 대조 — 제1040호 62: 2009년 말 본문 및 한85.1에서 자가사용 종료까지의 감가상각·손상 인식 확인. 현행 발췌의 사용권자산·항 번호·용어 변경은 소유 부동산 판단 규칙의 시행일과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1040호 60: 2009년 말 본문 및 한85.1에서 공정가치모형에서 자가사용으로 대체할 때 용도 변경 시 공정가치를 간주원가로 적용 확인. 현행 발췌의 사용권자산·항 번호·용어 변경은 소유 부동산 판단 규칙의 시행일과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "content_sha256": "7333a4982ef759e429f08cc8e9a7014ec7566c4bbe59d8ff6884df8da68a3563"
+}

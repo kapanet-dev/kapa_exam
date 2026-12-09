@@ -1,0 +1,498 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "034d6d6fc4800d7fefcac001111e764b1116a3800ecd36ad497a5e428460a3c1",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제20424호",
+      "promulgated_on": "2024-03-26",
+      "effective_on": "1999-02-08",
+      "mst": "261475",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=261475&efYd=20240627&target=eflaw&type=XML&OC=law",
+      "article": "제43조제1항제1호",
+      "quote": "1. 일반주거지역, 준주거지역",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "2283ade756d6db159db90189d24e9b864a752c8ef01e840747c5fa376475a730",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "1999-02-08",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J43:0",
+      "article": "제43조제1항제1호",
+      "quote": "1. 일반주거지역, 준주거지역",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "2283ade756d6db159db90189d24e9b864a752c8ef01e840747c5fa376475a730",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제20424호",
+      "promulgated_on": "2024-03-26",
+      "effective_on": "1999-02-08",
+      "mst": "261475",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=261475&efYd=20240627&target=eflaw&type=XML&OC=law",
+      "article": "제43조제1항제3호",
+      "quote": "3. 준공업지역",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "ff2cea0680de30dab11c5e75e1d27b7b760a0dc53344710e585e222d52f2c250",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "1999-02-08",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J43:0",
+      "article": "제43조제1항제3호",
+      "quote": "3. 준공업지역",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "ff2cea0680de30dab11c5e75e1d27b7b760a0dc53344710e585e222d52f2c250",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제20424호",
+      "promulgated_on": "2024-03-26",
+      "effective_on": "1999-02-08",
+      "mst": "261475",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=261475&efYd=20240627&target=eflaw&type=XML&OC=law",
+      "article": "제43조제1항",
+      "quote": "① 다음 각 호의 어느 하나에 해당하는 지역의 환경을 쾌적하게 조성하기 위하여 대통령령으로 정하는 용도와 규모의 건축물은 일반이 사용할 수 있도록 대통령령으로 정하는 기준에 따라 소규모 휴식시설 등의 공개 공지(空地: 공터) 또는 공개 공간(이하 \"공개공지등\"이라 한다)을 설치하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "48f4f60b65fbbb170c1930eee73f0dec3198a931112c10764e5bb97425945719",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제20424호",
+      "promulgated_on": "2024-03-26",
+      "effective_on": "1999-02-08",
+      "mst": "261475",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=261475&efYd=20240627&target=eflaw&type=XML&OC=law",
+      "article": "제43조제1항제2호",
+      "quote": "2. 상업지역",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "003b3e670ffed7654e3ded48436d22ed261f6495cb7d811f52a0c29464cba917",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제20424호",
+      "promulgated_on": "2024-03-26",
+      "effective_on": "2019-02-15",
+      "mst": "261475",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=261475&efYd=20240627&target=eflaw&type=XML&OC=law",
+      "article": "제43조제1항제4호",
+      "quote": "4. 특별자치시장ㆍ특별자치도지사 또는 시장ㆍ군수ㆍ구청장이 도시화의 가능성이 크거나 노후 산업단지의 정비가 필요하다고 인정하여 지정ㆍ공고하는 지역",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "0a345404a3beabe0ff4c6a6d977914144346635e1f3b12635ce5031f6d894210",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "1999-02-08",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J43:0",
+      "article": "제43조제1항",
+      "quote": "① 다음 각 호의 어느 하나에 해당하는 지역의 환경을 쾌적하게 조성하기 위하여 대통령령으로 정하는 용도와 규모의 건축물은 일반이 사용할 수 있도록 대통령령으로 정하는 기준에 따라 소규모 휴식시설 등의 공개 공지(空地: 공터) 또는 공개 공간(이하 \"공개공지등\"이라 한다)을 설치하여야 한다.",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "48f4f60b65fbbb170c1930eee73f0dec3198a931112c10764e5bb97425945719",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "1999-02-08",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J43:0",
+      "article": "제43조제1항제2호",
+      "quote": "2. 상업지역",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "003b3e670ffed7654e3ded48436d22ed261f6495cb7d811f52a0c29464cba917",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2019-02-15",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J43:0",
+      "article": "제43조제1항제4호",
+      "quote": "4. 특별자치시장ㆍ특별자치도지사 또는 시장ㆍ군수ㆍ구청장이 도시화의 가능성이 크거나 노후 산업단지의 정비가 필요하다고 인정하여 지정ㆍ공고하는 지역",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "0a345404a3beabe0ff4c6a6d977914144346635e1f3b12635ce5031f6d894210",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제35221호",
+      "promulgated_on": "2025-01-21",
+      "effective_on": "2003-01-01",
+      "mst": "268499",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=268499&efYd=20250121&target=eflaw&type=XML&OC=law",
+      "article": "제30조제1항제3호나목",
+      "quote": "나. 일반공업지역 : 환경을 저해하지 아니하는 공업의 배치를 위하여 필요한 지역",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "87ca33466bcc68a4d2984472807e005874599b7776425a76008d3c2530969851",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J30:0",
+      "article": "제30조제1항제3호나목",
+      "quote": "나. 일반공업지역 : 환경을 저해하지 아니하는 공업의 배치를 위하여 필요한 지역",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "87ca33466bcc68a4d2984472807e005874599b7776425a76008d3c2530969851",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제35221호",
+      "promulgated_on": "2025-01-21",
+      "effective_on": "2003-01-01",
+      "mst": "268499",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=268499&efYd=20250121&target=eflaw&type=XML&OC=law",
+      "article": "제30조제1항제2호나목",
+      "quote": "나. 일반상업지역 : 일반적인 상업기능 및 업무기능을 담당하게 하기 위하여 필요한 지역",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "db5073bda5a7ff8c6ba4f7d35e8aae416e029c003445b3bd5299f8ce3377f150",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J30:0",
+      "article": "제30조제1항제2호나목",
+      "quote": "나. 일반상업지역 : 일반적인 상업기능 및 업무기능을 담당하게 하기 위하여 필요한 지역",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "db5073bda5a7ff8c6ba4f7d35e8aae416e029c003445b3bd5299f8ce3377f150",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 4,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 진위(O/X): 시험일 2025-04-05 ①=O ②=O ③=O ④=X ⑤=O; 기준일 2026-11-21 ①=O ②=O ③=O ④=X ⑤=O. 양 시점 정답 4번.",
+    "지역 요건만의 문제다. 일반공업지역은 당연 대상이 아니며 제43조제1항제4호 별도 지정ㆍ공고는 문두에서 제외된다.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "판본 연속성 — 건축법: 종전 2026-02-27 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=273437&efYd=20260227)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "규범 시행일 — 제30조제1항제3호나목, 제30조제1항제2호나목: 2003-01-01. 제정령 제30조의 동일 용도지역 정의; 현행 제1항으로 번호 정리. 대통령령 제17816호 부칙 제1조 및 본문(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101) 대조.",
+    "시행일 | basis[1] | 건축법 제43조제1항제1호 | choice:1:historical,choice:2:historical,choice:4:historical | 1999-02-08 | 법률 제5895호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=60369 | 구 제67조제1항에 일반주거·준주거·상업·준공업지역을 특정, 일반공업지역을 열거하지 않음. 제8974호가 제43조로 옮겼고 제16380호는 정의 약칭을 추가. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846565&chrClsCd=010202",
+    "시행일 | basis[2] | 건축법 제43조제1항제1호 | choice:1:direct,choice:2:direct,choice:4:direct | 1999-02-08 | 법률 제5895호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=60369 | 구 제67조제1항에 일반주거·준주거·상업·준공업지역을 특정, 일반공업지역을 열거하지 않음. 제8974호가 제43조로 옮겼고 제16380호는 정의 약칭을 추가. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846565&chrClsCd=010202",
+    "시행일 | basis[3] | 건축법 제43조제1항제3호 | choice:3:historical,choice:4:historical | 1999-02-08 | 법률 제5895호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=60369 | 구 제67조제1항에 일반주거·준주거·상업·준공업지역을 특정, 일반공업지역을 열거하지 않음. 제8974호가 제43조로 옮겼고 제16380호는 정의 약칭을 추가. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846565&chrClsCd=010202",
+    "시행일 | basis[4] | 건축법 제43조제1항제3호 | choice:3:direct,choice:4:direct | 1999-02-08 | 법률 제5895호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=60369 | 구 제67조제1항에 일반주거·준주거·상업·준공업지역을 특정, 일반공업지역을 열거하지 않음. 제8974호가 제43조로 옮겼고 제16380호는 정의 약칭을 추가. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846565&chrClsCd=010202",
+    "시행일 | basis[5] | 건축법 제43조제1항 | choice:4:historical | 1999-02-08 | 법률 제5895호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=60369 | 구 제67조제1항에 일반주거·준주거·상업·준공업지역을 특정, 일반공업지역을 열거하지 않음. 제8974호가 제43조로 옮겼고 제16380호는 정의 약칭을 추가. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846565&chrClsCd=010202",
+    "시행일 | basis[6] | 건축법 제43조제1항제2호 | choice:4:historical,choice:5:historical | 1999-02-08 | 법률 제5895호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=60369 | 구 제67조제1항에 일반주거·준주거·상업·준공업지역을 특정, 일반공업지역을 열거하지 않음. 제8974호가 제43조로 옮겼고 제16380호는 정의 약칭을 추가. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846565&chrClsCd=010202",
+    "시행일 | basis[7] | 건축법 제43조제1항제4호 | choice:4:historical | 2019-02-15 | 법률 제15721호 부칙 제1조 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=204202 | 노후산업단지 정비 필요지역을 포함해 지정·공고 대상 범위를 조정. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846565&chrClsCd=010202",
+    "시행일 | basis[8] | 건축법 제43조제1항 | choice:4:direct | 1999-02-08 | 법률 제5895호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=60369 | 구 제67조제1항에 일반주거·준주거·상업·준공업지역을 특정, 일반공업지역을 열거하지 않음. 제8974호가 제43조로 옮겼고 제16380호는 정의 약칭을 추가. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846565&chrClsCd=010202",
+    "시행일 | basis[9] | 건축법 제43조제1항제2호 | choice:4:direct,choice:5:direct | 1999-02-08 | 법률 제5895호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=60369 | 구 제67조제1항에 일반주거·준주거·상업·준공업지역을 특정, 일반공업지역을 열거하지 않음. 제8974호가 제43조로 옮겼고 제16380호는 정의 약칭을 추가. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846565&chrClsCd=010202",
+    "시행일 | basis[10] | 건축법 제43조제1항제4호 | choice:4:direct | 2019-02-15 | 법률 제15721호 부칙 제1조 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=204202 | 노후산업단지 정비 필요지역을 포함해 지정·공고 대상 범위를 조정. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=98846565&chrClsCd=010202",
+    "시행일 | basis[11] | 국토의 계획 및 이용에 관한 법률 시행령 제30조제1항제3호나목 | choice:4:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 같은 계보 조문연혁의 제정령부터 인용한 판단 문언이 이어짐. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379995&chrClsCd=010202",
+    "시행일 | basis[12] | 국토의 계획 및 이용에 관한 법률 시행령 제30조제1항제3호나목 | choice:4:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 1차 확인 기록의 근거와 동일. 대상·범위 근거는 위 원기록 참조.",
+    "시행일 | basis[13] | 국토의 계획 및 이용에 관한 법률 시행령 제30조제1항제2호나목 | choice:5:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 같은 계보 조문연혁의 제정령부터 인용한 판단 문언이 이어짐. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379995&chrClsCd=010202",
+    "시행일 | basis[14] | 국토의 계획 및 이용에 관한 법률 시행령 제30조제1항제2호나목 | choice:5:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 1차 확인 기록의 근거와 동일. 대상·범위 근거는 위 원기록 참조.",
+    "독립 검토 — model:gpt-6.2-astra가 판단 규범의 시행일, 부칙·연혁 및 정답을 대조하여 수락했다."
+  ],
+  "content_sha256": "504dde80e457d8196e540bcf48bbb370f6aaf16f8f7d5c4a3c865dd904b48b98"
+}

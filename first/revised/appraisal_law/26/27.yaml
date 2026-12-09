@@ -1,0 +1,550 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "13fe366c27d6c3668ebe38f0a9dd209d4054b055131cfb531094075b50ac5ecf",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제73조제1항",
+      "promulgation_number": "법률 제11821호",
+      "promulgated_on": "2013-05-28",
+      "effective_on": "2014-01-01",
+      "mst": "140543",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140543&efYd=20140101&efGubun=Y&ancYd=20130528&ancNo=11821&nwJoYnInfo=N&ancYnChk=0#J73:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 중앙관서의 장등은 국유재산의 사용료, 관리소홀에 따른 가산금, 대부료, 매각대금, 교환자금 및 변상금(징수를 미루거나 나누어 내는 경우 이자는 제외한다)이 납부기한까지 납부되지 아니한 경우 대통령령으로 정하는 바에 따라 연체료를 징수할 수 있다. 이 경우 연체료 부과대상이 되는 연체기간은 납기일부터 60개월을 초과할 수 없다.",
+      "quote_sha256": "ad4bdc20b2ad79a59c97445ee4f86d2aca6f5ed5e2a7acbc61ec3559679fc841",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제75조",
+      "promulgation_number": "법률 제11821호",
+      "promulgated_on": "2013-05-28",
+      "effective_on": "2014-01-01",
+      "mst": "140543",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140543&efYd=20140101&efGubun=Y&ancYd=20130528&ancNo=11821&nwJoYnInfo=N&ancYnChk=0#J75:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제75조(과오납금 반환 가산금) 국가는 과오납된 국유재산의 사용료, 대부료, 매각대금 또는 변상금을 반환하는 경우에는 과오납된 날의 다음 날부터 반환하는 날까지의 기간에 대하여 대통령령으로 정하는 이자를 가산하여 반환한다.",
+      "quote_sha256": "d09c5714d074ef64472f3abc7e04a6b22180a044ec4a18f17f8fe8bd9383c3d7",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제73조",
+      "promulgation_number": "대통령령 제25945호",
+      "promulgated_on": "2014-12-30",
+      "effective_on": "2014-12-31",
+      "mst": "165853",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165853&efYd=20141231&efGubun=Y&ancYd=20141230&ancNo=25945&nwJoYnInfo=N&ancYnChk=0#J73:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제73조(과오납금 반환가산금) 법 제75조에서 “대통령령으로 정하는 이자”란 고시이자율을 적용하여 산출한 이자를 말한다.",
+      "quote_sha256": "1e30893bb83e85f9b11affc0a76024bf3ee212d5783f81b461927f2c38bc8d81",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제77조제2항",
+      "promulgation_number": "법률 제11821호",
+      "promulgated_on": "2013-05-28",
+      "effective_on": "2014-01-01",
+      "mst": "140543",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140543&efYd=20140101&efGubun=Y&ancYd=20130528&ancNo=11821&nwJoYnInfo=N&ancYnChk=0#J77:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 지방자치단체가 은닉된 국유재산이나 소유자 없는 부동산을 발견하여 신고한 경우에는 대통령령으로 정하는 바에 따라 그 재산가격의 2분의 1의 범위에서 그 지방자치단체에 국유재산을 양여하거나 보상금을 지급할 수 있다.",
+      "quote_sha256": "fcca65b5cd0ae4e2b4addf02903c6fcf29a649d5af196e0c2e5b0e593a4294b5",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제74조",
+      "promulgation_number": "법률 제11821호",
+      "promulgated_on": "2013-05-28",
+      "effective_on": "2014-01-01",
+      "mst": "140543",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140543&efYd=20140101&efGubun=Y&ancYd=20130528&ancNo=11821&nwJoYnInfo=N&ancYnChk=0#J74:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제74조(불법시설물의 철거) 정당한 사유 없이 국유재산을 점유하거나 이에 시설물을 설치한 경우에는 「행정대집행법」을 준용하여 철거하거나 그 밖에 필요한 조치를 할 수 있다.",
+      "quote_sha256": "7a7a41b3aa3003a69f24e3d5ceb46fc1cd17a6b68f4501dd11951a75c30b4f9a",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제78조",
+      "promulgation_number": "법률 제11821호",
+      "promulgated_on": "2013-05-28",
+      "effective_on": "2014-01-01",
+      "mst": "140543",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140543&efYd=20140101&efGubun=Y&ancYd=20130528&ancNo=11821&nwJoYnInfo=N&ancYnChk=0#J78:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제78조(은닉재산의 자진반환자 등에 관한 특례) 은닉된 국유재산을 선의(善意)로 취득한 후 그 재산을 다음 각 호의 어느 하나에 해당하는 원인으로 국가에 반환한 자에게 같은 재산을 매각하는 경우에는 제50조에도 불구하고 대통령령으로 정하는 바에 따라 반환의 원인별로 차등을 두어 그 매각대금을 이자 없이 12년 이하에 걸쳐 나누어 내게 하거나 매각 가격에서 8할 이하의 금액을 뺀 잔액을 그 매각대금으로 하여 전액을 한꺼번에 내게 할 수 있다.",
+      "quote_sha256": "19d17ed17623ff829bab9f23af8fce14a3f989f3bf293e8deb3ef9f7471b6d84",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제78조제1호",
+      "promulgation_number": "법률 제11821호",
+      "promulgated_on": "2013-05-28",
+      "effective_on": "2014-01-01",
+      "mst": "140543",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140543&efYd=20140101&efGubun=Y&ancYd=20130528&ancNo=11821&nwJoYnInfo=N&ancYnChk=0#J78:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 자진 반환",
+      "quote_sha256": "b15267bc0a57b0d0976286bf98c716eb63e7b95f8b82fe79d39dd61e0bfd14be",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제77조제2항",
+      "promulgation_number": "대통령령 제25945호",
+      "promulgated_on": "2014-12-30",
+      "effective_on": "2014-12-31",
+      "mst": "165853",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165853&efYd=20141231&efGubun=Y&ancYd=20141230&ancNo=25945&nwJoYnInfo=N&ancYnChk=0#J77:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 법 제78조에 따라 은닉된 국유재산을 국가에 반환한 자에게 매각하는 경우 그 반환의 원인에 따라 매각대금을 나누어 낼 때의 분할납부기간과 일시납부하는 때의 매각대금은 별표 3과 같다.",
+      "quote_sha256": "1e5fe9ebc6d2918df2733368feb8d5233b115cb4a4be9e37bb42aca437ae84e0",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제73조제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820&efGubun=Y&ancYd=20260219&ancNo=21344&nwJoYnInfo=Y&ancYnChk=0#J73:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 중앙관서의 장등은 국유재산의 사용료, 관리소홀에 따른 가산금, 대부료, 매각대금, 교환자금 및 변상금(징수를 미루거나 나누어 내는 경우 이자는 제외한다)이 납부기한까지 납부되지 아니한 경우 대통령령으로 정하는 바에 따라 연체료를 징수할 수 있다. 이 경우 연체료 부과대상이 되는 연체기간은 납기일부터 60개월을 초과할 수 없다.",
+      "quote_sha256": "ad4bdc20b2ad79a59c97445ee4f86d2aca6f5ed5e2a7acbc61ec3559679fc841",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제75조",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820&efGubun=Y&ancYd=20260219&ancNo=21344&nwJoYnInfo=Y&ancYnChk=0#J75:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제75조(과오납금 반환 가산금) 국가는 과오납된 국유재산의 사용료, 대부료, 매각대금 또는 변상금을 반환하는 경우에는 과오납된 날의 다음 날부터 반환하는 날까지의 기간에 대하여 대통령령으로 정하는 이자를 가산하여 반환한다.",
+      "quote_sha256": "d09c5714d074ef64472f3abc7e04a6b22180a044ec4a18f17f8fe8bd9383c3d7",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제73조",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288713&efYd=20260820&efGubun=Y&ancYd=20260818&ancNo=36578&nwJoYnInfo=Y&ancYnChk=0#J73:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제73조(과오납금 반환가산금) 법 제75조에서 “대통령령으로 정하는 이자”란 고시이자율을 적용하여 산출한 이자를 말한다.",
+      "quote_sha256": "1e30893bb83e85f9b11affc0a76024bf3ee212d5783f81b461927f2c38bc8d81",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제77조제2항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820&efGubun=Y&ancYd=20260219&ancNo=21344&nwJoYnInfo=Y&ancYnChk=0#J77:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 지방자치단체가 은닉된 국유재산이나 소유자 없는 부동산을 발견하여 신고한 경우에는 대통령령으로 정하는 바에 따라 그 재산가격의 2분의 1의 범위에서 그 지방자치단체에 국유재산을 양여하거나 보상금을 지급할 수 있다.",
+      "quote_sha256": "fcca65b5cd0ae4e2b4addf02903c6fcf29a649d5af196e0c2e5b0e593a4294b5",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제74조",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820&efGubun=Y&ancYd=20260219&ancNo=21344&nwJoYnInfo=Y&ancYnChk=0#J74:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제74조(불법시설물의 철거) 정당한 사유 없이 국유재산을 점유하거나 이에 시설물을 설치한 경우에는 중앙관서의 장등은 「행정대집행법」을 준용하여 철거하거나 그 밖에 필요한 조치를 할 수 있다.",
+      "quote_sha256": "d3c00d316194fa1f63f1012e54b47221a003b9c597bfba5211068239b83a97f0",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제78조",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820&efGubun=Y&ancYd=20260219&ancNo=21344&nwJoYnInfo=Y&ancYnChk=0#J78:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제78조(은닉재산의 자진반환자 등에 관한 특례) 은닉된 국유재산을 선의(善意)로 취득한 후 그 재산을 다음 각 호의 어느 하나에 해당하는 원인으로 국가에 반환한 자에게 같은 재산을 매각하는 경우에는 제50조에도 불구하고 대통령령으로 정하는 바에 따라 반환의 원인별로 차등을 두어 그 매각대금을 이자 없이 12년 이하에 걸쳐 나누어 내게 하거나 매각 가격에서 8할 이하의 금액을 뺀 잔액을 그 매각대금으로 하여 전액을 한꺼번에 내게 할 수 있다.",
+      "quote_sha256": "19d17ed17623ff829bab9f23af8fce14a3f989f3bf293e8deb3ef9f7471b6d84",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제78조제1호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820&efGubun=Y&ancYd=20260219&ancNo=21344&nwJoYnInfo=Y&ancYnChk=0#J78:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 자진 반환",
+      "quote_sha256": "b15267bc0a57b0d0976286bf98c716eb63e7b95f8b82fe79d39dd61e0bfd14be",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제77조제2항",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288713&efYd=20260820&efGubun=Y&ancYd=20260818&ancNo=36578&nwJoYnInfo=Y&ancYnChk=0#J77:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 법 제78조에 따라 은닉된 국유재산을 국가에 반환한 자에게 매각하는 경우 그 반환의 원인에 따라 매각대금을 나누어 낼 때의 분할납부기간과 일시납부하는 때의 매각대금은 별표 3과 같다.",
+      "quote_sha256": "1e5fe9ebc6d2918df2733368feb8d5233b115cb4a4be9e37bb42aca437ae84e0",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "별표 3 제1호",
+      "promulgation_number": "대통령령 제25945호",
+      "promulgated_on": "2014-12-30",
+      "effective_on": "2014-12-31",
+      "mst": "165853",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=67715599",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 자진반환또는제소전화해\n12년이하\n매각가격의20퍼센트",
+      "quote_sha256": "35e17f50745ca8de84595ba1a19b55c307065977b60ba3c5c33b9f4d62f934a3",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "별표 3 제1호",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168104451",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 자진반환또는제소전화해\n12년이하\n매각가격의20퍼센트",
+      "quote_sha256": "35e17f50745ca8de84595ba1a19b55c307065977b60ba3c5c33b9f4d62f934a3",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "open_points": [
+    "진위(보기 또는 명제 순서): 당시 O O O X O / 현행 O O O X O.",
+    "출제 당시 기준: 2015-03-27 시행 법령(시험일 2015-06-27)."
+  ],
+  "content_sha256": "8f22645eea3ee8632210f0b12baeac98adaaa7f9715cdf76d1b67fa8d2e75b56",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": []
+}

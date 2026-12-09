@@ -1,0 +1,167 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "12faafe86de59916c836929a75c64a3b74c7d42e06668da858bac0f1e13a292c",
+  "context_sha256": "a5964916aa84751322a5db7e83b2b53c56df94dc5cd4f0e6b988d6f23567ef1a",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "63",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "미래의 예상 영업손실은 충당부채로 인식하지 아니한다.",
+      "quote_sha256": "574552b5246a7e34de73953170721b1b70715b2a953dcef361f154cf7eb17aa9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "66",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "손실부담계약을 체결하고 있는 경우에는 관련된 현재의무를 충당\n부채로 인식하고 측정한다.",
+      "quote_sha256": "d45134079233d40cd0e48497967d88251f309f0528465c5c6c1c9be61686437c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "27",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "우발부채는 재무제표에 인식하지 아니한다.",
+      "quote_sha256": "25f05aad2d236d2ec3c5e471a7f97348521a84b0b02c4bd830578b3512de1405",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "54",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "충당부채와 관련하여 포괄손익계산서에 인식한 비용은 제삼자의\n변제와 관련하여 인식한 금액과 상계하여 표시할 수 있다.",
+      "quote_sha256": "4280b38ab375f0f775a37e53f97ec1bdddfc8b2e77a4152f6f3b84e49ba38965",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "51",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "예상되는 자산 처분이익은 충당부채를 측정하는 데 고려하지 아\n니한다.",
+      "quote_sha256": "6dcacdb141014c98aab150eead2aa2aee33639ca39b8e8d5a552922a5cdec626",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2025-04-05 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 ①× ②× ③× ④○ ⑤×. 손실부담계약 이행원가 개정은 2022년에 이미 시행되었고 이 문항은 원가 구성요소를 묻지 않는다.",
+    "판본 대조 — 제1037호 27·51·54·63·66 발췌는 시험 전 KASB 2023년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9570&fileSeq=1)과 현행에 있다. 27·51·54의 현행 한글 발췌는 2015-06-12 의결 및 2016-02-05 공표 시행 중 번역개선본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=1404&fileSeq=1)에서 확인했다. 손실부담계약 관련 105의 68A·69 및 94A 개정은 문단 66 자체를 바꾸지 않았다.",
+    "판단 규범 시행일 대조 — 제1037호 27: 2009년 말 본문 27 및 한96.1에서 결정 규범을 확인했다. 2016-02-05는 번역 개선 공표일이며 인용 문구의 한국어 표현과 결정 규범의 시행일을 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1037호 51: 2009년 말 본문 51 및 한96.1에서 결정 규범을 확인했다. 2016-02-05는 번역 개선 공표일이며 인용 문구의 한국어 표현과 결정 규범의 시행일을 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1037호 54: 2009년 말 본문 54 및 한96.1에서 결정 규범을 확인했다. 2016-02-05는 번역 개선 공표일이며 인용 문구의 한국어 표현과 결정 규범의 시행일을 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "content_sha256": "761b0ce5a7eaffbb4674b47a711471fe7d1ac683161ac2e1f07d568b67131970"
+}

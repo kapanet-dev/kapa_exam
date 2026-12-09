@@ -1,0 +1,680 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "bfcad1ae3f3c2ba0d814c04f4f31c69a255081363f7309dccc3c676f8fb3372a",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "ccefaa12688d6b5b0936bdf30a8b58c8f26eccb03ecdecbe69c1d2558c85971a",
+  "revision": 3,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제76조제1항",
+      "promulgation_number": "법률 제9627호",
+      "promulgated_on": "2009-04-22",
+      "effective_on": "2003-01-01",
+      "mst": "92778",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=92778&efYd=20100423#J76:0",
+      "quote": "① 제36조에 따라 지정된 용도지역에서의 건축물이나 그 밖의 시설의 용도ㆍ종류 및 규모 등의 제한에 관한 사항은 대통령령으로 정한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "c7097d5f6f4fb42621319288039ff7c6a7234733b1f1b0c0616297180314ec4b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제71조제1항",
+      "promulgation_number": "대통령령 제22142호",
+      "promulgated_on": "2010-04-29",
+      "effective_on": "2003-01-01",
+      "mst": "104785",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=104785&efYd=20100429#J71:0",
+      "quote": "①법 제76조제1항의 규정에 의한 용도지역안에서의 건축물의 용도ㆍ종류 및 규모 등의 제한(이하 “건축제한”이라 한다)은 다음 각호와 같다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "77a9c10c4676ff90f275dc3858fa31bfb55638796f9b50049ae7f98f4f1b1601",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제76조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J76:0",
+      "quote": "① 제36조에 따라 지정된 용도지역에서의 건축물이나 그 밖의 시설의 용도ㆍ종류 및 규모 등의 제한에 관한 사항은 대통령령으로 정한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "c7097d5f6f4fb42621319288039ff7c6a7234733b1f1b0c0616297180314ec4b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제71조제1항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J71:0",
+      "quote": "①법 제76조제1항에 따른 용도지역안에서의 건축물의 용도ㆍ종류 및 규모 등의 제한(이하 “건축제한”이라 한다)은 다음 각호와 같다.",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "9c93832cc24ebe148919f72a0931fc5823357954ffc8dd1269585e0bc685f1d5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제76조제5항",
+      "promulgation_number": "법률 제9627호",
+      "promulgated_on": "2009-04-22",
+      "effective_on": "2003-01-01",
+      "mst": "92778",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=92778&efYd=20100423#J76:0",
+      "quote": "⑤ 다음 각 호의 어느 하나에 해당하는 경우의 건축물이나 그 밖의 시설의 용도ㆍ종류 및 규모 등의 제한에 관하여는 제1항부터 제4항까지의 규정에도 불구하고 각 호에서 정하는 바에 따른다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "a7e5f00b7c459394a0e7cf47c23bea7edb8371aefd7a60af4ff8fff146bf38f8",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제76조제5항제2호",
+      "promulgation_number": "법률 제9627호",
+      "promulgated_on": "2009-04-22",
+      "effective_on": "2003-01-01",
+      "mst": "92778",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=92778&efYd=20100423#J76:0",
+      "quote": "2. 「산업입지 및 개발에 관한 법률」 제2조제5호라목에 따른 농공단지에서는 같은 법에서 정하는 바에 따른다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "d00d297f8d096607397d06c67a9b521865d47e5d09de00444e29d17671112654",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제76조제5항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J76:0",
+      "quote": "⑤ 다음 각 호의 어느 하나에 해당하는 경우의 건축물이나 그 밖의 시설의 용도ㆍ종류 및 규모 등의 제한에 관하여는 제1항부터 제4항까지의 규정에도 불구하고 각 호에서 정하는 바에 따른다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "a7e5f00b7c459394a0e7cf47c23bea7edb8371aefd7a60af4ff8fff146bf38f8",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제76조제5항제2호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J76:0",
+      "quote": "2. 「산업입지 및 개발에 관한 법률」 제2조제8호라목에 따른 농공단지에서는 같은 법에서 정하는 바에 따른다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "65d689dd9cc25ab351658ea51980f3c7172bc63b09bd38391669bce042ac979d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제76조제5항제3호",
+      "promulgation_number": "법률 제9627호",
+      "promulgated_on": "2009-04-22",
+      "effective_on": "2003-01-01",
+      "mst": "92778",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=92778&efYd=20100423#J76:0",
+      "quote": "3. 농림지역 중 농업진흥지역, 보전산지 또는 초지인 경우에는 각각 「농지법」, 「산지관리법」 또는 「초지법」에서 정하는 바에 따른다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "e70ffd09447904fc6a95dd3183d7e1dc3abd1fc74bf55539b68e7c0c6a4a32a2",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "농지법",
+      "article": "제32조제1항",
+      "promulgation_number": "법률 제9758호",
+      "promulgated_on": "2009-06-09",
+      "effective_on": "1996-01-01",
+      "mst": "94589",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=94589&efYd=20091210#J32:0",
+      "quote": "①농업진흥구역에서는 농업 생산 또는 농지 개량과 직접적으로 관련되지 아니한 토지이용행위를 할 수 없다. 다만, 다음 각 호의 토지이용행위는 그러하지 아니하다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "38bd461d283660bd825d5014799ff3241b4a1b00bbff47b1ad033e775626b1ad",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제76조제5항제3호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J76:0",
+      "quote": "3. 농림지역 중 농업진흥지역, 보전산지 또는 초지인 경우에는 각각 「농지법」, 「산지관리법」 또는 「초지법」에서 정하는 바에 따른다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "e70ffd09447904fc6a95dd3183d7e1dc3abd1fc74bf55539b68e7c0c6a4a32a2",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "농지법",
+      "article": "제32조제1항",
+      "promulgation_number": "법률 제21462호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2020-08-12",
+      "mst": "284301",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284301&efYd=20260918#J32:0",
+      "quote": "①농업진흥구역에서는 농업 생산 또는 농지 개량과 직접적으로 관련된 행위로서 대통령령으로 정하는 행위 외의 토지이용행위를 할 수 없다. 다만, 다음 각 호의 토지이용행위는 그러하지 아니하다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "9d9f6913094a7aae8068d95ee37e2eb37a006a56bfd2533683929ceafb39092a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제76조제5항제4호",
+      "promulgation_number": "법률 제9627호",
+      "promulgated_on": "2009-04-22",
+      "effective_on": "2003-01-01",
+      "mst": "92778",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=92778&efYd=20100423#J76:0",
+      "quote": "4. 자연환경보전지역 중 「자연공원법」에 따른 공원구역, 「수도법」에 따른 상수원보호구역, 「문화재보호법」에 따라 지정된 지정문화재 또는 천연기념물과 그 보호구역, 「해양생태계의 보전 및 관리에 관한 법률」에 따른 해양보호구역인 경우에는 각각 「자연공원법」, 「수도법」 또는 「문화재보호법」 또는 「해양생태계의 보전 및 관리에 관한 법률」에서 정하는 바에 따른다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "6deb7d1b180db065b51410859e0c4c7ee9a9ec4a69bcdabe73c584b37b065766",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "수도법",
+      "article": "제7조제3항",
+      "promulgation_number": "법률 제9774호",
+      "promulgated_on": "2009-06-09",
+      "effective_on": "1992-12-15",
+      "mst": "94599",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=94599&efYd=20091210#J7:0",
+      "quote": "③제1항과 제2항에 따라 지정ㆍ공고된 상수원보호구역에서는 다음 각 호의 행위를 할 수 없다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "94a9bb00ea892c47bf1546e5f8268820f6ec00754686c3f532d754a14062fc11",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제76조제5항제4호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J76:0",
+      "quote": "4. 자연환경보전지역 중 「자연공원법」에 따른 공원구역, 「수도법」에 따른 상수원보호구역, 「문화유산의 보존 및 활용에 관한 법률」에 따라 지정된 지정문화유산과 그 보호구역, 「자연유산의 보존 및 활용에 관한 법률」에 따라 지정된 천연기념물등과 그 보호구역, 「해양생태계의 보전 및 관리에 관한 법률」에 따른 해양보호구역인 경우에는 각각 「자연공원법」, 「수도법」, 「문화유산의 보존 및 활용에 관한 법률」, 「자연유산의 보존 및 활용에 관한 법률」 또는 「해양생태계의 보전 및 관리에 관한 법률」에서 정하는 바에 따른다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "b3f4ce849cf08891068f58282ca8f1dd6f776060182897458a3c9a699d6a5271",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "수도법",
+      "article": "제7조제3항",
+      "promulgation_number": "법률 제21462호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "1992-12-15",
+      "mst": "284311",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284311&efYd=20260918#J7:0",
+      "quote": "③제1항과 제2항에 따라 지정ㆍ공고된 상수원보호구역에서는 다음 각 호의 행위를 할 수 없다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "94a9bb00ea892c47bf1546e5f8268820f6ec00754686c3f532d754a14062fc11",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제76조제5항제5호",
+      "promulgation_number": "법률 제9627호",
+      "promulgated_on": "2009-04-22",
+      "effective_on": "2010-04-23",
+      "mst": "92778",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=92778&efYd=20100423#J76:0",
+      "quote": "5. 자연환경보전지역 중 수산자원보호구역인 경우에는 「수산자원관리법」에서 정하는 바에 따른다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "76806aba5b47bce5e52840bf14c19124203090add7934ea4be12c76f3203984d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "수산자원관리법",
+      "article": "제52조제2항",
+      "promulgation_number": "법률 제9627호",
+      "promulgated_on": "2009-04-22",
+      "effective_on": "2003-01-01",
+      "mst": "92766",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=92766&efYd=20100423#J52:0",
+      "quote": "② 수산자원보호구역에서는 「국토의 계획 및 이용에 관한 법률」 제57조 및 같은 법 제76조에도 불구하고 제1항에 따른 도시계획사업에 따른 경우를 제외하고는 다음 각 호의 어느 하나에 해당하는 행위(이하 “허가대상행위”라 한다)에 한하여 그 구역을 관할하는 관리관청의 허가를 받아 할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "332df4753e56503b3c9f034cb75ce76bbbad17a9a63a174c64681150337618bb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제76조제5항제5호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2010-04-23",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J76:0",
+      "quote": "5. 자연환경보전지역 중 수산자원보호구역인 경우에는 「수산자원관리법」에서 정하는 바에 따른다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "76806aba5b47bce5e52840bf14c19124203090add7934ea4be12c76f3203984d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "수산자원관리법",
+      "article": "제52조제2항",
+      "promulgation_number": "법률 제21467호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2003-01-01",
+      "mst": "284375",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284375&efYd=20260918#J52:0",
+      "quote": "② 수산자원보호구역에서는 「국토의 계획 및 이용에 관한 법률」 제57조 및 같은 법 제76조에도 불구하고 제1항에 따른 도시ㆍ군계획사업에 따른 경우를 제외하고는 다음 각 호의 어느 하나에 해당하는 행위(이하 “허가대상행위”라 한다)에 한정하여 그 구역을 관할하는 관리관청의 허가를 받아 할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "9797c496fcd98da3929a21d06806fc7f1450b225184329aee69a85f6922be767",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "원문 진위: 당시 O X O O O / 현행 O X O O O, 정답 ②. 제76조제5항제2호의 특례 대상은 일반산업단지가 아니라 농공단지다.",
+    "수산자원관리법 제9627호 부칙 제1조·제9조제1항에 따라 국토계획법 제76조제5항제5호의 수산자원관리법 인용은 2010-04-23부터 적용된다.",
+    "출제 당시 법령 기준: 한국산업인력공단 공고 제2010-27호(2010-04-30)의 시험시행공고일 현재 시행되는 법령. 제1차 시험일 2010-07-04. 국가법령정보센터 연혁의 시행본과 부칙을 확인했다.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "규범 시행일 — 제71조제1항: 2003-01-01. 용도지역 건축제한을 대통령령으로 구체화하는 규범. 대통령령 제17816호 부칙 제1조 및 본문(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101) 대조.",
+    "시행일 검토표 {\"ref\":\"basis:1\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제76조제1항\",\"mst\":\"92778\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"용도지역의 건축 제한을 대통령령으로 정함\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=92778&joSeq=33578809&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:2\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제71조제1항\",\"mst\":\"104785\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"용도지역별 건축제한을 시행령·별표에서 구체화\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=104785&joSeq=83603105&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:3\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제76조제1항\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"용도지역의 건축 제한을 대통령령으로 정함\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835497&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:4\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제71조제1항\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"선행 대장의 제정령 대조 기록 보존\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:5\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제76조제5항\",\"mst\":\"92778\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"특정 구역·지역의 건축 제한을 제1항부터 제4항의 예외로 정함\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=92778&joSeq=33578809&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:6\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제76조제5항제2호\",\"mst\":\"92778\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"일반산업단지가 아닌 농공단지에 산업입지법을 적용; 인용 조호 이동과 구별\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=92778&joSeq=33578809&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:7\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제76조제5항\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"특정 구역·지역의 건축 제한을 제1항부터 제4항의 예외로 정함\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835497&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:8\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제76조제5항제2호\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"일반산업단지가 아닌 농공단지에 산업입지법을 적용; 인용 조호 이동과 구별\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835497&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:9\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제76조제5항제3호\",\"mst\":\"92778\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"농림지역 중 농업진흥지역에 농지법을 적용하는 ③의 판단 규범. 보전산지 관련 개정과 개별 허용행위 범위 변경은 구별한다.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=92778&joSeq=33578809&chrClsCd=010202\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:10\",\"law_name\":\"농지법\",\"article\":\"제32조제1항\",\"mst\":\"94589\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"1996-01-01\",\"citation\":\"법률 제4817호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=683&efYd=19960101\",\"note\":\"제정 농지법 제34조제1항의 농업진흥구역 토지이용 제한이 제32조제1항으로 이동; 2020년 대통령령 위임 요건은 basis:12와 구별.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=000479&lsiSeq=94589&joSeq=66167377&chrClsCd=010202\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:11\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제76조제5항제3호\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"농림지역 중 농업진흥지역에 농지법을 적용하는 ③의 판단 규범. 보전산지 관련 개정과 개별 허용행위 범위 변경은 구별한다.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835497&chrClsCd=010202\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:12\",\"law_name\":\"농지법\",\"article\":\"제32조제1항\",\"mst\":\"284301\",\"roles\":[\"auxiliary\"],\"state\":\"confirmed\",\"date\":\"2020-08-12\",\"citation\":\"법률 제16975호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=214155&efYd=20200812\",\"note\":\"농업 생산·농지 개량 관련 행위의 대통령령 위임을 구체화한 보조 근거(2020-08-12). ③의 농지법 적용 자체는 국토계획법 제76조제5항제3호(basis:9,11)가 직접 판단하는 규범이다.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=000479&lsiSeq=284301&joSeq=99297989&chrClsCd=010202\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:13\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제76조제5항제4호\",\"mst\":\"92778\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"자연환경보전지역의 상수원보호구역에 수도법 적용; 그 외 열거 대상 개정과 구별\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=92778&joSeq=33578809&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:14\",\"law_name\":\"수도법\",\"article\":\"제7조제3항\",\"mst\":\"94599\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"1992-12-15\",\"citation\":\"법률 제4429호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51081&efYd=19921215\",\"note\":\"구 수도법 제5조제3항의 상수원보호구역 행위 금지 규범; 현행 제7조제3항으로 이동.\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:15\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제76조제5항제4호\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"자연환경보전지역의 상수원보호구역에 수도법 적용; 그 외 열거 대상 개정과 구별\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835497&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:16\",\"law_name\":\"수도법\",\"article\":\"제7조제3항\",\"mst\":\"284311\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"1992-12-15\",\"citation\":\"법률 제4429호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51081&efYd=19921215\",\"note\":\"구 수도법 제5조제3항의 상수원보호구역 행위 금지 규범; 현행 제7조제3항으로 이동.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001818&lsiSeq=284311&joSeq=97035349&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:17\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제76조제5항제5호\",\"mst\":\"92778\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2010-04-23\",\"citation\":\"법률 제9627호 부칙 제1조·제9조제1항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=92778&efYd=20100423\",\"note\":\"수산자원보호구역에 수산자원관리법 적용\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=92778&joSeq=33578809&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:18\",\"law_name\":\"수산자원관리법\",\"article\":\"제52조제2항\",\"mst\":\"92766\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"제정 국토계획법 제82조제2항의 수산자원보호구역 허가 규범이 법률 제8564호로 구 수산업법 제67조의3제2항에 이관되었다. 수산자원관리법 제정 부칙은 종전 허가를 승계한다. 제76조제5항제5호의 수산자원관리법 인용 시행일과 구별.\",\"targets\":[\"choice:5\"],\"transfer_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=79913&chrClsCd=010202\",\"succession\":{\"citation\":\"법률 제9627호 부칙 제6조제1항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=92766&efYd=20100423\"}}",
+    "시행일 검토표 {\"ref\":\"basis:19\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제76조제5항제5호\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2010-04-23\",\"citation\":\"법률 제9627호 부칙 제1조·제9조제1항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=92778&efYd=20100423\",\"note\":\"수산자원보호구역에 수산자원관리법 적용\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835497&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:20\",\"law_name\":\"수산자원관리법\",\"article\":\"제52조제2항\",\"mst\":\"284375\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"제정 국토계획법 제82조제2항의 수산자원보호구역 허가 규범이 법률 제8564호로 구 수산업법 제67조의3제2항에 이관되었다. 수산자원관리법 제정 부칙은 종전 허가를 승계한다. 제76조제5항제5호의 수산자원관리법 인용 시행일과 구별.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=010965&lsiSeq=284375&joSeq=97026967&chrClsCd=010202\",\"targets\":[\"choice:5\"],\"transfer_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=79913&chrClsCd=010202\",\"succession\":{\"citation\":\"법률 제9627호 부칙 제6조제1항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=92766&efYd=20100423\"}}",
+    "독립 검토 — model:gpt-6.2-astra가 판단 규범의 시행일, 부칙·연혁 및 정답을 대조하여 수락했다.",
+    "시행 예정 — 농지법 제32조제1항제2호의 농업인에 농촌 주민도 포함하는 개정은 2026-12-17 시행(법률 제21798호 부칙 제1조 단서 제2호, https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=286901&efYd=20261217). 기준일에는 적용하지 않으며 ③의 농지법 적용 자체와 구별한다."
+  ],
+  "pending_amendments": [
+    {
+      "type": "statute",
+      "law_name": "농지법",
+      "article": "제32조제1항제2호",
+      "promulgation_number": "법률 제21798호",
+      "promulgated_on": "2026-06-16",
+      "effective_on": "2026-12-17",
+      "effective_on_basis": "provision",
+      "mst": "286901",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=286901&efYd=20261217#J32:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "2. 어린이놀이터, 마을회관, 그 밖에 대통령령으로 정하는 농업인 또는 농촌 주민의 공동생활에 필요한 편의 시설 및 이용 시설의 설치",
+      "quote_sha256": "0d1bb74560d18f135e3d7b084eef052f1869f9fbd1cdc47d064f2253f6b044b9",
+      "supports": [],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ]
+}

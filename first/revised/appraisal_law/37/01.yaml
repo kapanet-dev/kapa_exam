@@ -1,0 +1,898 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "c418da8d731cfb8c3285b1f70dc46fdb4260719c31f73be71028106dae43e3a9",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제40조의5제1항",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2024-08-07",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 제29조에 따른 도시ㆍ군관리계획의 결정권자(이하 \"도시ㆍ군관리계획 결정권자\"라 한다)는 도시ㆍ군계획시설의 입체복합적 활용을 위하여 다음 각 호의 어느 하나에 해당하는 경우에 도시ㆍ군계획시설이 결정된 토지의 전부 또는 일부를 도시ㆍ군계획시설입체복합구역(이하 \"입체복합구역\"이라 한다)으로 지정할 수 있다.",
+      "quote_sha256": "0b19769994963550afe77ef898b1eb5efb50429770aac2e24e3cf4bfc5d4f8cd",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제40조의5제1항제1호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2024-08-07",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 도시ㆍ군계획시설 준공 후 10년이 경과한 경우로서 해당 시설의 개량 또는 정비가 필요한 경우",
+      "quote_sha256": "3975f75ec78e3eb85456dfc512b837dd42c4482b385196f13b183ab3059ed2c7",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제40조의5제2항",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2024-08-07",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 이 법 또는 다른 법률의 규정에도 불구하고 입체복합구역에서의 도시ㆍ군계획시설과 도시ㆍ군계획시설이 아닌 시설에 대한 건축물이나 그 밖의 시설의 용도ㆍ종류 및 규모 등의 제한(이하 이 조에서 \"건축제한\"이라 한다), 건폐율, 용적률, 높이 등은 대통령령으로 정하는 범위에서 따로 정할 수 있다. 다만, 다른 법률에 따라 정하여진 건축제한, 건폐율, 용적률, 높이 등을 완화하는 경우에는 미리 관계 기관의 장과 협의하여야 한다.",
+      "quote_sha256": "1b651f36d9ffb05d54c21c4de19bfefb1f1159ba29df52fb011a3a9d619c8da4",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제32조의5제2항제1호나목",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2024-08-07",
+      "mst": "284689",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284689&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 관리지역, 농림지역 및 자연환경보전지역의 경우: 법 제36조제1항제2호다목의 계획관리지역에서 허용되는 범위",
+      "quote_sha256": "d5ae7d7e0ff4d925acf1aba69a391dbd83ed884456ae12920bd051fe6e655890",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제32조의5제2항제4호나목",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2024-08-07",
+      "mst": "284689",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284689&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 「건축법」 제61조제2항에 따른 채광 등의 확보를 위한 건축물의 높이 제한의 200퍼센트 이하의 범위",
+      "quote_sha256": "dccf33a0b645f8750191694a9672bed8ffb843dc4158771dfa4a2718104e67c6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제26조제1항제5호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2024-08-07",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 도시ㆍ군계획시설입체복합구역의 지정 및 변경과 도시ㆍ군계획시설입체복합구역의 건축제한ㆍ건폐율ㆍ용적률ㆍ높이 등에 관한 사항",
+      "quote_sha256": "352bd55a2babb4112f00a85471ae7363f5348faf07110f88031f6d484210cb13",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제19조의2제2항",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2016-02-12",
+      "mst": "284689",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284689&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 법 제26조제1항에 따라 도시ㆍ군관리계획의 입안을 제안하려는 자는 다음 각 호의 구분에 따라 토지소유자의 동의를 받아야 한다. 이 경우 동의 대상 토지 면적에서 국ㆍ공유지는 제외한다. <개정 2022.1.18, 2024.7.30>",
+      "quote_sha256": "96b53425b0880122358092d6657f697aab15111b58ed652584c2e7ed95c72f4f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제19조의2제2항제1호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2024-08-07",
+      "mst": "284689",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284689&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 법 제26조제1항제1호 및 제5호의 사항에 대한 제안의 경우: 대상 토지 면적의 5분의 4 이상",
+      "quote_sha256": "4f6af7c15402b2dba7afeee75a0f0984bab8f7a4bb92c9fcc187b11b0bdcd01f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제29조의2제1항",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2024-08-07",
+      "mst": "284689",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284689&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제35조의3제1항에 따라 공간재구조화계획의 입안을 제안하려는 자는 다음 각 호의 구분에 따라 토지소유자의 동의를 받아야 한다. 이 경우 동의 대상 토지 면적에서 국유지 및 공유지는 제외한다.",
+      "quote_sha256": "c4047e429975b81948973cdfbf6c8f583eb86da76b6bc36d93a7d0f08a9eec92",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제29조의2제1항제2호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2024-08-07",
+      "mst": "284689",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284689&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 입체복합구역의 지정을 제안하는 경우(법 제35조의2제1항제3호에 따라 도시혁신구역 또는 복합용도구역과 함께 입체복합구역을 지정하거나 도시혁신계획 또는 복합용도계획과 함께 입체복합구역 지정에 관한 공간재구조화계획을 입안하는 경우로 한정한다): 대상 토지면적의 5분의 4 이상",
+      "quote_sha256": "eda85a56d62cd03c656f87f6f9cf3bf40c5203b0b85e376b72acdd5775b78cc7",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제35조의5제2항",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2024-08-07",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 제1항에 따른 기초조사, 환경성 검토, 토지적성평가 또는 재해취약성분석은 공간재구조화계획 입안일부터 5년 이내 기초조사를 실시한 경우 등 대통령령으로 정하는 바에 따라 생략할 수 있다.",
+      "quote_sha256": "1c3d2ed786de74597c9044d4a77bd8092a7db93132586d118f56b54537b5f95b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제29조의4",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2024-08-07",
+      "mst": "284689",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284689&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제29조의4(공간재구조화계획의 입안을 위한 기초조사 등 면제사유) 공간재구조화계획 입안권자는 법 제35조의5제2항에 따라 공간재구조화계획의 입안을 위한 기초조사, 환경성 검토, 토지적성평가 또는 재해취약성분석을 다음 각 호의 구분에 따라 생략할 수 있다.",
+      "quote_sha256": "332afb789de0bf12f82394118a4e5c09aa77a09e291d9028d3005c35b69eb14d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제29조의4제1호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2024-08-07",
+      "mst": "284689",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284689&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 기초조사를 생략할 수 있는 경우: 다음 각 목의 어느 하나에 해당하는 경우",
+      "quote_sha256": "bbb8bf7fb882d980aed4481a049731311026968825e7ebe528eb60d74f8129d9",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제29조의4제1호나목",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2024-08-07",
+      "mst": "284689",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284689&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 해당 도시혁신구역, 복합용도구역 또는 입체복합구역이 도심지(상업지역과 상업지역에 연접한 지역을 말한다)에 위치하는 경우",
+      "quote_sha256": "1b6813f9d9cb9039281ef2b859d45027f065f810162fab357760f2cb267e34d8",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제40조의5제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2024-08-07",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 제29조에 따른 도시ㆍ군관리계획의 결정권자(이하 \"도시ㆍ군관리계획 결정권자\"라 한다)는 도시ㆍ군계획시설의 입체복합적 활용을 위하여 다음 각 호의 어느 하나에 해당하는 경우에 도시ㆍ군계획시설이 결정된 토지의 전부 또는 일부를 도시ㆍ군계획시설입체복합구역(이하 \"입체복합구역\"이라 한다)으로 지정할 수 있다.",
+      "quote_sha256": "0b19769994963550afe77ef898b1eb5efb50429770aac2e24e3cf4bfc5d4f8cd",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제40조의5제1항제1호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2024-08-07",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 도시ㆍ군계획시설 준공 후 10년이 경과한 경우로서 해당 시설의 개량 또는 정비가 필요한 경우",
+      "quote_sha256": "3975f75ec78e3eb85456dfc512b837dd42c4482b385196f13b183ab3059ed2c7",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제40조의5제2항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2024-08-07",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 이 법 또는 다른 법률의 규정에도 불구하고 입체복합구역에서의 도시ㆍ군계획시설과 도시ㆍ군계획시설이 아닌 시설에 대한 건축물이나 그 밖의 시설의 용도ㆍ종류 및 규모 등의 제한(이하 이 조에서 \"건축제한\"이라 한다), 건폐율, 용적률, 높이 등은 대통령령으로 정하는 범위에서 따로 정할 수 있다. 다만, 다른 법률에 따라 정하여진 건축제한, 건폐율, 용적률, 높이 등을 완화하는 경우에는 미리 관계 기관의 장과 협의하여야 한다.",
+      "quote_sha256": "1b651f36d9ffb05d54c21c4de19bfefb1f1159ba29df52fb011a3a9d619c8da4",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제32조의5제2항제1호나목",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2024-08-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J32:5",
+      "retrieved_at": "2026-12-08",
+      "quote": "나. 관리지역, 농림지역 및 자연환경보전지역의 경우: 법 제36조제1항제2호다목의 계획관리지역에서 허용되는 범위",
+      "quote_sha256": "d5ae7d7e0ff4d925acf1aba69a391dbd83ed884456ae12920bd051fe6e655890",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제32조의5제2항제4호나목",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2024-08-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J32:5",
+      "retrieved_at": "2026-12-08",
+      "quote": "나. 「건축법」 제61조제2항에 따른 채광 등의 확보를 위한 건축물의 높이 제한의 200퍼센트 이하의 범위",
+      "quote_sha256": "dccf33a0b645f8750191694a9672bed8ffb843dc4158771dfa4a2718104e67c6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제26조제1항제5호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2024-08-07",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 도시ㆍ군계획시설입체복합구역의 지정 및 변경과 도시ㆍ군계획시설입체복합구역의 건축제한ㆍ건폐율ㆍ용적률ㆍ높이 등에 관한 사항",
+      "quote_sha256": "352bd55a2babb4112f00a85471ae7363f5348faf07110f88031f6d484210cb13",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제19조의2제2항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2016-02-12",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J19:2",
+      "retrieved_at": "2026-12-08",
+      "quote": "② 법 제26조제1항에 따라 도시ㆍ군관리계획의 입안을 제안하려는 자는 다음 각 호의 구분에 따라 토지소유자의 동의를 받아야 한다. 이 경우 동의 대상 토지 면적에서 국ㆍ공유지는 제외한다. <개정 2022.1.18, 2024.7.30>",
+      "quote_sha256": "96b53425b0880122358092d6657f697aab15111b58ed652584c2e7ed95c72f4f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제19조의2제2항제1호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2024-08-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J19:2",
+      "retrieved_at": "2026-12-08",
+      "quote": "1. 법 제26조제1항제1호 및 제5호의 사항에 대한 제안의 경우: 대상 토지 면적의 5분의 4 이상",
+      "quote_sha256": "4f6af7c15402b2dba7afeee75a0f0984bab8f7a4bb92c9fcc187b11b0bdcd01f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제29조의2제1항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2024-08-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J29:2",
+      "retrieved_at": "2026-12-08",
+      "quote": "① 법 제35조의3제1항에 따라 공간재구조화계획의 입안을 제안하려는 자는 다음 각 호의 구분에 따라 토지소유자의 동의를 받아야 한다. 이 경우 동의 대상 토지 면적에서 국유지 및 공유지는 제외한다.",
+      "quote_sha256": "c4047e429975b81948973cdfbf6c8f583eb86da76b6bc36d93a7d0f08a9eec92",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제29조의2제1항제2호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2024-08-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J29:2",
+      "retrieved_at": "2026-12-08",
+      "quote": "2. 입체복합구역의 지정을 제안하는 경우(법 제35조의2제1항제3호에 따라 도시혁신구역 또는 복합용도구역과 함께 입체복합구역을 지정하거나 도시혁신계획 또는 복합용도계획과 함께 입체복합구역 지정에 관한 공간재구조화계획을 입안하는 경우로 한정한다): 대상 토지면적의 5분의 4 이상",
+      "quote_sha256": "eda85a56d62cd03c656f87f6f9cf3bf40c5203b0b85e376b72acdd5775b78cc7",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제35조의5제2항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2024-08-07",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 제1항에 따른 기초조사, 환경성 검토, 토지적성평가 또는 재해취약성분석은 공간재구조화계획 입안일부터 5년 이내 기초조사를 실시한 경우 등 대통령령으로 정하는 바에 따라 생략할 수 있다.",
+      "quote_sha256": "1c3d2ed786de74597c9044d4a77bd8092a7db93132586d118f56b54537b5f95b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제29조의4",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2024-08-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J29:4",
+      "retrieved_at": "2026-12-08",
+      "quote": "제29조의4(공간재구조화계획의 입안을 위한 기초조사 등 면제사유) 공간재구조화계획 입안권자는 법 제35조의5제2항에 따라 공간재구조화계획의 입안을 위한 기초조사, 환경성 검토, 토지적성평가 또는 재해취약성분석을 다음 각 호의 구분에 따라 생략할 수 있다.",
+      "quote_sha256": "332afb789de0bf12f82394118a4e5c09aa77a09e291d9028d3005c35b69eb14d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제29조의4제1호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2024-08-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J29:4",
+      "retrieved_at": "2026-12-08",
+      "quote": "1. 기초조사를 생략할 수 있는 경우: 다음 각 목의 어느 하나에 해당하는 경우",
+      "quote_sha256": "bbb8bf7fb882d980aed4481a049731311026968825e7ebe528eb60d74f8129d9",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제29조의4제1호나목",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2024-08-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J29:4",
+      "retrieved_at": "2026-12-08",
+      "quote": "나. 해당 도시혁신구역, 복합용도구역 또는 입체복합구역이 도심지(상업지역과 상업지역에 연접한 지역을 말한다)에 위치하는 경우",
+      "quote_sha256": "1b6813f9d9cb9039281ef2b859d45027f065f810162fab357760f2cb267e34d8",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 3,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2026-04-04 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5 순서, O=참·해당·일치, X=거짓·비해당·불일치, ?=유보): XXXXO → XXXXO.",
+    "건축법 제61조제1항의 일조 기준은 2026-11-12 개정되었지만 ③의 채광 기준은 제2항이고, 입체복합구역의 200% 한도는 국토계획법 시행령 제32조의5제2항제4호나목에서 그대로 정한다. ④의 두 입안 경로 모두 5분의 4 이상이다.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "시행일 | basis[1] | 국토의 계획 및 이용에 관한 법률 제40조의5제1항 | choice:1:historical | 2024-08-07 | 법률 제20234호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=259883 | 공간재구조화계획·입체복합구역에 관한 해당 조항 신설. 종전 별개 도시·군관리계획 제도와 구별. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835393&chrClsCd=010202",
+    "시행일 | basis[2] | 국토의 계획 및 이용에 관한 법률 제40조의5제1항제1호 | choice:1:historical | 2024-08-07 | 법률 제20234호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=259883 | 공간재구조화계획·입체복합구역에 관한 해당 조항 신설. 종전 별개 도시·군관리계획 제도와 구별. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835393&chrClsCd=010202",
+    "시행일 | basis[3] | 국토의 계획 및 이용에 관한 법률 제40조의5제2항 | choice:2:historical | 2024-08-07 | 법률 제20234호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=259883 | 공간재구조화계획·입체복합구역에 관한 해당 조항 신설. 종전 별개 도시·군관리계획 제도와 구별. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835393&chrClsCd=010202",
+    "시행일 | basis[4] | 국토의 계획 및 이용에 관한 법률 시행령 제32조의5제2항제1호나목 | choice:2:historical | 2024-08-07 | 대통령령 제34774호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=264435 | 공간재구조화계획·입체복합구역의 세부 기준·절차 및 해당 입안제안 동의 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380007&chrClsCd=010202",
+    "시행일 | basis[5] | 국토의 계획 및 이용에 관한 법률 시행령 제32조의5제2항제4호나목 | choice:3:historical | 2024-08-07 | 대통령령 제34774호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=264435 | 공간재구조화계획·입체복합구역의 세부 기준·절차 및 해당 입안제안 동의 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380007&chrClsCd=010202",
+    "시행일 | basis[6] | 국토의 계획 및 이용에 관한 법률 제26조제1항제5호 | choice:4:historical | 2024-08-07 | 법률 제20234호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=259883 | 공간재구조화계획·입체복합구역에 관한 해당 조항 신설. 종전 별개 도시·군관리계획 제도와 구별. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835339&chrClsCd=010202",
+    "시행일 | basis[7] | 국토의 계획 및 이용에 관한 법률 시행령 제19조의2제2항 | choice:4:historical | 2016-02-12 | 대통령령 제26970호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=181054 | 입안제안 동의 대상 토지면적에 국·공유지를 제외하는 공통 원칙을 신설. 입체복합구역에 대한 구체적인 동의비율은 별도 항목. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379959&chrClsCd=010202",
+    "시행일 | basis[8] | 국토의 계획 및 이용에 관한 법률 시행령 제19조의2제2항제1호 | choice:4:historical | 2024-08-07 | 대통령령 제34774호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=264435 | 공간재구조화계획·입체복합구역의 세부 기준·절차 및 해당 입안제안 동의 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379959&chrClsCd=010202",
+    "시행일 | basis[9] | 국토의 계획 및 이용에 관한 법률 시행령 제29조의2제1항 | choice:4:historical | 2024-08-07 | 대통령령 제34774호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=264435 | 공간재구조화계획·입체복합구역의 세부 기준·절차 및 해당 입안제안 동의 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379983&chrClsCd=010202",
+    "시행일 | basis[10] | 국토의 계획 및 이용에 관한 법률 시행령 제29조의2제1항제2호 | choice:4:historical | 2024-08-07 | 대통령령 제34774호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=264435 | 공간재구조화계획·입체복합구역의 세부 기준·절차 및 해당 입안제안 동의 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379983&chrClsCd=010202",
+    "시행일 | basis[11] | 국토의 계획 및 이용에 관한 법률 제35조의5제2항 | choice:5:historical | 2024-08-07 | 법률 제20234호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=259883 | 공간재구조화계획·입체복합구역에 관한 해당 조항 신설. 종전 별개 도시·군관리계획 제도와 구별. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835367&chrClsCd=010202",
+    "시행일 | basis[12] | 국토의 계획 및 이용에 관한 법률 시행령 제29조의4 | choice:5:historical | 2024-08-07 | 대통령령 제34774호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=264435 | 공간재구조화계획·입체복합구역의 세부 기준·절차 및 해당 입안제안 동의 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379987&chrClsCd=010202",
+    "시행일 | basis[13] | 국토의 계획 및 이용에 관한 법률 시행령 제29조의4제1호 | choice:5:historical | 2024-08-07 | 대통령령 제34774호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=264435 | 공간재구조화계획·입체복합구역의 세부 기준·절차 및 해당 입안제안 동의 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379987&chrClsCd=010202",
+    "시행일 | basis[14] | 국토의 계획 및 이용에 관한 법률 시행령 제29조의4제1호나목 | choice:5:historical | 2024-08-07 | 대통령령 제34774호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=264435 | 공간재구조화계획·입체복합구역의 세부 기준·절차 및 해당 입안제안 동의 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379987&chrClsCd=010202",
+    "시행일 | basis[15] | 국토의 계획 및 이용에 관한 법률 제40조의5제1항 | choice:1:direct | 2024-08-07 | 법률 제20234호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=259883 | 공간재구조화계획·입체복합구역에 관한 해당 조항 신설. 종전 별개 도시·군관리계획 제도와 구별. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835393&chrClsCd=010202",
+    "시행일 | basis[16] | 국토의 계획 및 이용에 관한 법률 제40조의5제1항제1호 | choice:1:direct | 2024-08-07 | 법률 제20234호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=259883 | 공간재구조화계획·입체복합구역에 관한 해당 조항 신설. 종전 별개 도시·군관리계획 제도와 구별. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835393&chrClsCd=010202",
+    "시행일 | basis[17] | 국토의 계획 및 이용에 관한 법률 제40조의5제2항 | choice:2:direct | 2024-08-07 | 법률 제20234호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=259883 | 공간재구조화계획·입체복합구역에 관한 해당 조항 신설. 종전 별개 도시·군관리계획 제도와 구별. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835393&chrClsCd=010202",
+    "시행일 | basis[18] | 국토의 계획 및 이용에 관한 법률 시행령 제32조의5제2항제1호나목 | choice:2:direct | 2024-08-07 | 대통령령 제34774호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=264435 | 공간재구조화계획·입체복합구역의 세부 기준·절차 및 해당 입안제안 동의 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380007&chrClsCd=010202",
+    "시행일 | basis[19] | 국토의 계획 및 이용에 관한 법률 시행령 제32조의5제2항제4호나목 | choice:3:direct | 2024-08-07 | 대통령령 제34774호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=264435 | 공간재구조화계획·입체복합구역의 세부 기준·절차 및 해당 입안제안 동의 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380007&chrClsCd=010202",
+    "시행일 | basis[20] | 국토의 계획 및 이용에 관한 법률 제26조제1항제5호 | choice:4:direct | 2024-08-07 | 법률 제20234호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=259883 | 공간재구조화계획·입체복합구역에 관한 해당 조항 신설. 종전 별개 도시·군관리계획 제도와 구별. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835339&chrClsCd=010202",
+    "시행일 | basis[21] | 국토의 계획 및 이용에 관한 법률 시행령 제19조의2제2항 | choice:4:direct | 2016-02-12 | 대통령령 제26970호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=181054 | 입안제안 동의 대상 토지면적에 국·공유지를 제외하는 공통 원칙을 신설. 입체복합구역에 대한 구체적인 동의비율은 별도 항목. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379959&chrClsCd=010202",
+    "시행일 | basis[22] | 국토의 계획 및 이용에 관한 법률 시행령 제19조의2제2항제1호 | choice:4:direct | 2024-08-07 | 대통령령 제34774호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=264435 | 공간재구조화계획·입체복합구역의 세부 기준·절차 및 해당 입안제안 동의 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379959&chrClsCd=010202",
+    "시행일 | basis[23] | 국토의 계획 및 이용에 관한 법률 시행령 제29조의2제1항 | choice:4:direct | 2024-08-07 | 대통령령 제34774호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=264435 | 공간재구조화계획·입체복합구역의 세부 기준·절차 및 해당 입안제안 동의 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379983&chrClsCd=010202",
+    "시행일 | basis[24] | 국토의 계획 및 이용에 관한 법률 시행령 제29조의2제1항제2호 | choice:4:direct | 2024-08-07 | 대통령령 제34774호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=264435 | 공간재구조화계획·입체복합구역의 세부 기준·절차 및 해당 입안제안 동의 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379983&chrClsCd=010202",
+    "시행일 | basis[25] | 국토의 계획 및 이용에 관한 법률 제35조의5제2항 | choice:5:direct | 2024-08-07 | 법률 제20234호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=259883 | 공간재구조화계획·입체복합구역에 관한 해당 조항 신설. 종전 별개 도시·군관리계획 제도와 구별. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835367&chrClsCd=010202",
+    "시행일 | basis[26] | 국토의 계획 및 이용에 관한 법률 시행령 제29조의4 | choice:5:direct | 2024-08-07 | 대통령령 제34774호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=264435 | 공간재구조화계획·입체복합구역의 세부 기준·절차 및 해당 입안제안 동의 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379987&chrClsCd=010202",
+    "시행일 | basis[27] | 국토의 계획 및 이용에 관한 법률 시행령 제29조의4제1호 | choice:5:direct | 2024-08-07 | 대통령령 제34774호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=264435 | 공간재구조화계획·입체복합구역의 세부 기준·절차 및 해당 입안제안 동의 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379987&chrClsCd=010202",
+    "시행일 | basis[28] | 국토의 계획 및 이용에 관한 법률 시행령 제29조의4제1호나목 | choice:5:direct | 2024-08-07 | 대통령령 제34774호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=264435 | 공간재구조화계획·입체복합구역의 세부 기준·절차 및 해당 입안제안 동의 기준 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379987&chrClsCd=010202",
+    "2026-12-08 독립 대조 완료 — 법령 원문·같은 계보의 부칙·경과규정 및 보기별 판단을 확인했고 기존 승인 정답을 유지한다."
+  ],
+  "content_sha256": "37c13ccbbe589389615df605891b3a4c00927b34d81758dfec95c3dacab28096"
+}

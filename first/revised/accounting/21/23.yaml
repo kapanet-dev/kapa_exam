@@ -1,0 +1,118 @@
+{
+  "status": "valid",
+  "answer": 4,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "3.3.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "금융부채(또는 금융부채의 일부)는 소멸한 경우(계약상 의무가 이\n행, 취소, 만료된 경우)에만 재무상태표에서 제거한다.",
+      "quote_sha256": "8da9e2c4d96eaa22f11ed048d87028fabb6aedceea395ce5a2e6fbc297add3cc",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "3.3.3",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "장부금액과 지급한 대가(양도한 비현금자산이나 부담한 부채를 포\n함)의 차액은 당기손익으로 인식한다.",
+      "quote_sha256": "5ac63ded6217bb7cafb81a2f0c419bb3d6d453939899a1e4e6748b4ad53b9955",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2010-04-30(공고일, 의무 도입 전이지만 00.tex가 K-IFRS 계속 적용을 명시), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1039 문단 39·41·AG58 — KASB 2009년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ④. 사채 장부 930,000+지급 예정 경과이자 1,000,000×7%×6/12=965,000. 지급 총액 950,000과 차이 15,000 상환이익. 6월 말 장부금액이 이미 주어져 유효이자율 10%를 다시 적용하지 않는다.",
+    "판본 대조 — KASB 2009년 말 통합본 제1039호 39·41(한103C.1의 2009-01-01 이후 조기 적용 가능)과 현행 제1109호 3.3.1·3.3.3을 대조했다. 제1109호 2015년 제정·한7.1.1(2018-01-01 이후 개시연도) 적용; 후속 7.1절 개정은 여기 인용한 두 문단을 바꾸지 않는다.",
+    "판단 규범 시행일 대조 — 제1109호 3.3.1: 구 제1039호 39 및 한103C.1에서 같은 판단 규칙을 확인했다. 분류 명칭과 현행 한국어 발췌는 제1109호 본문에 따르되, 제1109호 자체의 2018년 시행일을 이 결정 규칙의 최초 시행일로 보지 않는다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1109호 3.3.3: 구 제1039호 41 및 한103C.1에서 같은 판단 규칙을 확인했다. 분류 명칭과 현행 한국어 발췌는 제1109호 본문에 따르되, 제1109호 자체의 2018년 시행일을 이 결정 규칙의 최초 시행일로 보지 않는다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "7fbec6839a02d01da9ca1c9010db8f8770524dc66fc5ee502cfa659b20fd156d",
+  "context_sha256": "7b87891b88897d5036dcd52513d2b5cb87abe96e30981f7c255d35c5e0ac0c98",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 2,
+  "issue_history": [],
+  "content_sha256": "b7fcafad32a98b271a2f4985bd90fdff343dafadac79319e758196e20ba438b9"
+}

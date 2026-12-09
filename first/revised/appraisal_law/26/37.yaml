@@ -1,0 +1,218 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "57fb6bd433026ce88b2ed73d4dae1d467f4baf6cba8be85855c84d03d6284596",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제4조제1항",
+      "promulgation_number": "법률 제12420호",
+      "promulgated_on": "2014-03-18",
+      "effective_on": "2015-03-19",
+      "mst": "152003",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=152003&efYd=20150319&efGubun=Y&ancYd=20140318&ancNo=12420&nwJoYnInfo=N&ancYnChk=0#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 같은 부동산에 관하여 등기한 권리의 순위는 법률에 다른 규정이 없으면 등기한 순서에 따른다.",
+      "quote_sha256": "6387dc410072b9d9958a9f78595d7a2c384716fd212e83780947a81a9e67ee08",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제4조제2항",
+      "promulgation_number": "법률 제12420호",
+      "promulgated_on": "2014-03-18",
+      "effective_on": "2015-03-19",
+      "mst": "152003",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=152003&efYd=20150319&efGubun=Y&ancYd=20140318&ancNo=12420&nwJoYnInfo=N&ancYnChk=0#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 등기의 순서는 등기기록 중 같은 구(區)에서 한 등기 상호간에는 순위번호에 따르고, 다른 구에서 한 등기 상호간에는 접수번호에 따른다.",
+      "quote_sha256": "e11778b87a05d64e0c747c67681e3b9d5f380648ddecc57eb139c5079e9cf291",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제5조",
+      "promulgation_number": "법률 제12420호",
+      "promulgated_on": "2014-03-18",
+      "effective_on": "2015-03-19",
+      "mst": "152003",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=152003&efYd=20150319&efGubun=Y&ancYd=20140318&ancNo=12420&nwJoYnInfo=N&ancYnChk=0#J5:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제5조(부기등기의 순위) 부기등기(附記登記)의 순위는 주등기(主登記)의 순위에 따른다. 다만, 같은 주등기에 관한 부기등기 상호간의 순위는 그 등기 순서에 따른다.",
+      "quote_sha256": "4d0b751f33bddd25c96af561bf859b2d7892bd01ea98795f049517dfcfb9dab9",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제4조제1항",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131&efGubun=Y&ancYd=20240920&ancNo=20435&nwJoYnInfo=Y&ancYnChk=0#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 같은 부동산에 관하여 등기한 권리의 순위는 법률에 다른 규정이 없으면 등기한 순서에 따른다.",
+      "quote_sha256": "6387dc410072b9d9958a9f78595d7a2c384716fd212e83780947a81a9e67ee08",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제4조제2항",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131&efGubun=Y&ancYd=20240920&ancNo=20435&nwJoYnInfo=Y&ancYnChk=0#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 등기의 순서는 등기기록 중 같은 구(區)에서 한 등기 상호간에는 순위번호에 따르고, 다른 구에서 한 등기 상호간에는 접수번호에 따른다.",
+      "quote_sha256": "e11778b87a05d64e0c747c67681e3b9d5f380648ddecc57eb139c5079e9cf291",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제5조",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131&efGubun=Y&ancYd=20240920&ancNo=20435&nwJoYnInfo=Y&ancYnChk=0#J5:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제5조(부기등기의 순위) 부기등기(附記登記)의 순위는 주등기(主登記)의 순위에 따른다. 다만, 같은 주등기에 관한 부기등기 상호간의 순위는 그 등기 순서에 따른다.",
+      "quote_sha256": "4d0b751f33bddd25c96af561bf859b2d7892bd01ea98795f049517dfcfb9dab9",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "open_points": [
+    "진위(보기 또는 명제 순서): 당시 O O O O X / 현행 O O O O X.",
+    "출제 당시 기준: 2015-03-27 시행 법령(시험일 2015-06-27)."
+  ],
+  "content_sha256": "7206d799a3298e4265f3d014ae02f4d13cf99d93d1083e0a4e91d977b111fca5",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": []
+}

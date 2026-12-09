@@ -1,0 +1,579 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "a3b5eefd54ea0917068af7fae36497a318926480627a1c82586e528ad01c9575",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제320조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J320:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①타인의 물건 또는 유가증권을 점유한 자는 그 물건이나 유가증권에 관하여 생긴 채권이 변제기에 있는 경우에는 변제를 받을 때까지 그 물건 또는 유가증권을 유치할 권리가 있다.",
+      "quote_sha256": "73c7506a870388939b90e1be31f26b886155d4de98df1b2ecb4878a49da705e5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제320조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J320:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①타인의 물건 또는 유가증권을 점유한 자는 그 물건이나 유가증권에 관하여 생긴 채권이 변제기에 있는 경우에는 변제를 받을 때까지 그 물건 또는 유가증권을 유치할 권리가 있다.",
+      "quote_sha256": "73c7506a870388939b90e1be31f26b886155d4de98df1b2ecb4878a49da705e5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제345조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J345:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "질권은 재산권을 그 목적으로 할 수 있다. 그러나 부동산의 사용, 수익을 목적으로 하는 권리는 그러하지 아니하다.",
+      "quote_sha256": "874247674f04ede30584d42d09c3686c293204367c54702f1cf3a574dc9d8e68",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제345조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J345:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "질권은 재산권을 그 목적으로 할 수 있다. 그러나 부동산의 사용, 수익을 목적으로 하는 권리는 그러하지 아니하다.",
+      "quote_sha256": "874247674f04ede30584d42d09c3686c293204367c54702f1cf3a574dc9d8e68",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제346조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J346:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "권리질권의 설정은 법률에 다른 규정이 없으면 그 권리의 양도에 관한 방법에 의하여야 한다.",
+      "quote_sha256": "28d30d174c943413eba98275775c74c50416bedadf12c058b1811ba36ec0133b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제346조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J346:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "권리질권의 설정은 법률에 다른 규정이 없으면 그 권리의 양도에 관한 방법에 의하여야 한다.",
+      "quote_sha256": "28d30d174c943413eba98275775c74c50416bedadf12c058b1811ba36ec0133b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제349조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J349:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①지명채권을 목적으로 한 질권의 설정은 설정자가 제450조의 규정에 의하여 제삼채무자에게 질권설정의 사실을 통지하거나 제삼채무자가 이를 승낙함이 아니면 이로써 제삼채무자 기타 제삼자에게 대항하지 못한다.",
+      "quote_sha256": "22f25abad8b36b9be0cce07a62ec5e8bba5799a22047a80361fef508a85bd61e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제349조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J349:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①지명채권을 목적으로 한 질권의 설정은 설정자가 제450조의 규정에 의하여 제삼채무자에게 질권설정의 사실을 통지하거나 제삼채무자가 이를 승낙함이 아니면 이로써 제삼채무자 기타 제삼자에게 대항하지 못한다.",
+      "quote_sha256": "22f25abad8b36b9be0cce07a62ec5e8bba5799a22047a80361fef508a85bd61e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제366조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J366:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당물의 경매로 인하여 토지와 그 지상건물이 다른 소유자에 속한 경우에는 토지소유자는 건물소유자에 대하여 지상권을 설정한 것으로 본다. 그러나 지료는 당사자의 청구에 의하여 법원이 이를 정한다.",
+      "quote_sha256": "52803a5e7519bcec21b7f555a88e18f62b70707266a84fb795cb96ec6be2693e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제366조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J366:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당물의 경매로 인하여 토지와 그 지상건물이 다른 소유자에 속한 경우에는 토지소유자는 건물소유자에 대하여 지상권을 설정한 것으로 본다. 그러나 지료는 당사자의 청구에 의하여 법원이 이를 정한다.",
+      "quote_sha256": "52803a5e7519bcec21b7f555a88e18f62b70707266a84fb795cb96ec6be2693e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제279조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J279:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "지상권자는 타인의 토지에 건물 기타 공작물이나 수목을 소유하기 위하여 그 토지를 사용하는 권리가 있다.",
+      "quote_sha256": "34c05bfa9cd4d9ffe2cba1357026bdf447ce311d5b758096fc8dd8a44406fe24",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제279조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J279:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "지상권자는 타인의 토지에 건물 기타 공작물이나 수목을 소유하기 위하여 그 토지를 사용하는 권리가 있다.",
+      "quote_sha256": "34c05bfa9cd4d9ffe2cba1357026bdf447ce311d5b758096fc8dd8a44406fe24",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제371조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J371:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①본장의 규정은 지상권 또는 전세권을 저당권의 목적으로 한 경우에 준용한다.",
+      "quote_sha256": "07ab5534b4f2fba1a284d0e2ce5f7268b88ada2f899d35dbd46d3f10269da698",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제371조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J371:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①본장의 규정은 지상권 또는 전세권을 저당권의 목적으로 한 경우에 준용한다.",
+      "quote_sha256": "07ab5534b4f2fba1a284d0e2ce5f7268b88ada2f899d35dbd46d3f10269da698",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제186조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J186:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산에 관한 법률행위로 인한 물권의 득실변경은 등기하여야 그 효력이 생긴다.",
+      "quote_sha256": "daf4e448efc422549d3cd25a6518284fd443ca78646f429c90b44aea0faea336",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제186조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J186:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산에 관한 법률행위로 인한 물권의 득실변경은 등기하여야 그 효력이 생긴다.",
+      "quote_sha256": "daf4e448efc422549d3cd25a6518284fd443ca78646f429c90b44aea0faea336",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "동산ㆍ채권 등의 담보에 관한 법률",
+      "article": "제2조제2호",
+      "promulgation_number": "법률 제10366호",
+      "promulgated_on": "2010-06-10",
+      "effective_on": "2012-06-11",
+      "mst": "222425",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=222425&efYd=20220421#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. “동산담보권”은 담보약정에 따라 동산(여러 개의 동산 또는 장래에 취득할 동산을 포함한다)을 목적으로 등기한 담보권을 말한다.",
+      "quote_sha256": "5e3f47c5ea35d4b6073f678273bb0e459d5cf029465590fca6603a10128cc0d7",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "동산ㆍ채권 등의 담보에 관한 법률",
+      "article": "제7조제1항",
+      "promulgation_number": "법률 제10366호",
+      "promulgated_on": "2010-06-10",
+      "effective_on": "2012-06-11",
+      "mst": "222425",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=222425&efYd=20220421#J7:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 약정에 따른 동산담보권의 득실변경(得失變更)은 담보등기부에 등기를 하여야 그 효력이 생긴다.",
+      "quote_sha256": "dc01488a5a26d5f9c9fc52b3a59d63128440c09957c188a2ccd726b766ca614a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2023-04-08 시험일 현재 시행본. 공식 정답 1번.",
+    "두 시점 판단(①부터 보기순; O=참·해당, X=거짓·비해당, ?=직접 근거 미완): 시험일 OXXXX / 2026-11-21 OXXXX.",
+    "유치권은 법정 요건 충족으로 성립한다. 채권질권·전세권저당권·동산담보권은 설정이 필요하고, 법정지상권은 법정 권리이지만 사용을 위한 권리이지 담보물권이 아니다.",
+    "현행성 점검(2026-11-21): 국가법령정보센터의 시행본 및 사건번호 상세화면을 직접 대조했다. 판례 확인은 해당 쟁점·조회 사건 범위이며, 전체 후속 판례의 부존재를 뜻하지 않는다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "7d4e5d8e3cbb0d560643d48811ded2eea618331e8d5b065d12e61fb99e78b9ca"
+}

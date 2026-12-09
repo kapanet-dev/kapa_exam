@@ -1,0 +1,499 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-20",
+  "original_sha256": "f59ac3697cf407569f03f3d85fd968f84d9a330dacd9b584fa0b4d57e1b57b5b",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "e93a869738e63fb125e892cbdb120e46eeb32cc7bbcd4fb31b52755de61f49ff",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "law_name": "건축법",
+      "promulgation_number": "법률 제9384호",
+      "promulgated_on": "2009-01-30",
+      "effective_on": "2009-03-01",
+      "mst": "91397",
+      "type": "statute",
+      "article": "제57조제1항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=91397&efYd=20090301#J57:0",
+      "quote": "① 건축물이 있는 대지는 대통령령으로 정하는 범위에서 해당 지방자치단체의 조례로 정하는 면적에 못 미치게 분할할 수 없다.",
+      "retrieved_at": "2026-11-20",
+      "quote_sha256": "6f793eccfcd2c4da62b2d553930c363046da7031bdac36ff1fd9f8a305773223",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "law_name": "건축법 시행령",
+      "promulgation_number": "대통령령 제21590호",
+      "promulgated_on": "2009-06-30",
+      "effective_on": "2009-07-01",
+      "mst": "95149",
+      "type": "statute",
+      "article": "제80조",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=95149&efYd=20090701#J80:0",
+      "quote": "법 제57조제1항에서 “대통령령으로 정하는 범위”란 다음 각 호의 어느 하나에 해당하는 규모 이상을 말한다.",
+      "retrieved_at": "2026-11-20",
+      "quote_sha256": "a6b273847eb3fa885fd563dc51b7fa9f0a286e17488c02850e2b2c613d6992af",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "law_name": "건축법 시행령",
+      "promulgation_number": "대통령령 제21590호",
+      "promulgated_on": "2009-06-30",
+      "effective_on": "2009-07-01",
+      "mst": "95149",
+      "type": "statute",
+      "article": "제80조제1호",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=95149&efYd=20090701#J80:0",
+      "quote": "1. 주거지역: 60제곱미터",
+      "retrieved_at": "2026-11-20",
+      "quote_sha256": "37028ee411fb1265e7d8360f3958284f486768a5294af80041e15bf697c8e24b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "law_name": "건축법 시행령",
+      "promulgation_number": "대통령령 제21590호",
+      "promulgated_on": "2009-06-30",
+      "effective_on": "2009-07-01",
+      "mst": "95149",
+      "type": "statute",
+      "article": "제80조제2호",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=95149&efYd=20090701#J80:0",
+      "quote": "2. 상업지역: 150제곱미터",
+      "retrieved_at": "2026-11-20",
+      "quote_sha256": "94126cec630bc2a98e8025fbad0ddbb290a0d646d277d20b900a319cd67dcc07",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "law_name": "건축법 시행령",
+      "promulgation_number": "대통령령 제21590호",
+      "promulgated_on": "2009-06-30",
+      "effective_on": "2009-07-01",
+      "mst": "95149",
+      "type": "statute",
+      "article": "제80조제3호",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=95149&efYd=20090701#J80:0",
+      "quote": "3. 공업지역: 150제곱미터",
+      "retrieved_at": "2026-11-20",
+      "quote_sha256": "fb910b10f1548ebd5ba0fa2cad379bf0dc2429c31cf8a512c38d4f9e9b51d38b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "law_name": "건축법 시행령",
+      "promulgation_number": "대통령령 제21590호",
+      "promulgated_on": "2009-06-30",
+      "effective_on": "2009-07-01",
+      "mst": "95149",
+      "type": "statute",
+      "article": "제80조제4호",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=95149&efYd=20090701#J80:0",
+      "quote": "4. 녹지지역: 200제곱미터",
+      "retrieved_at": "2026-11-20",
+      "quote_sha256": "00e705c1817cfb4bb4b0c558865e626519c9ec23d0e75f36385edb6c3da14a56",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "law_name": "건축법 시행령",
+      "promulgation_number": "대통령령 제21590호",
+      "promulgated_on": "2009-06-30",
+      "effective_on": "2009-07-01",
+      "mst": "95149",
+      "type": "statute",
+      "article": "제80조제5호",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=95149&efYd=20090701#J80:0",
+      "quote": "5. 제1호부터 제4호까지의 규정에 해당하지 아니하는 지역: 60제곱미터",
+      "retrieved_at": "2026-11-20",
+      "quote_sha256": "94311ff005e45413a3b4cce194b81ae90fdc7bc276860a221ee6d8957f68833d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "law_name": "건축법",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2026-11-12",
+      "mst": "288701",
+      "type": "statute",
+      "article": "제57조제1항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J57:0",
+      "quote": "① 건축물이 있는 대지는 대통령령으로 정하는 범위에서 해당 지방자치단체의 조례로 정하는 면적에 못 미치게 분할할 수 없다.",
+      "retrieved_at": "2026-11-20",
+      "quote_sha256": "6f793eccfcd2c4da62b2d553930c363046da7031bdac36ff1fd9f8a305773223",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "law_name": "건축법 시행령",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2026-11-12",
+      "mst": "291715",
+      "type": "statute",
+      "article": "제80조",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291715&efYd=20261112#J80:0",
+      "quote": "법 제57조제1항에서 “대통령령으로 정하는 범위”란 다음 각 호의 어느 하나에 해당하는 규모 이상을 말한다.",
+      "retrieved_at": "2026-11-20",
+      "quote_sha256": "a6b273847eb3fa885fd563dc51b7fa9f0a286e17488c02850e2b2c613d6992af",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "law_name": "건축법 시행령",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2026-11-12",
+      "mst": "291715",
+      "type": "statute",
+      "article": "제80조제1호",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291715&efYd=20261112#J80:0",
+      "quote": "1. 주거지역: 60제곱미터",
+      "retrieved_at": "2026-11-20",
+      "quote_sha256": "37028ee411fb1265e7d8360f3958284f486768a5294af80041e15bf697c8e24b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "law_name": "건축법 시행령",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2026-11-12",
+      "mst": "291715",
+      "type": "statute",
+      "article": "제80조제2호",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291715&efYd=20261112#J80:0",
+      "quote": "2. 상업지역: 150제곱미터",
+      "retrieved_at": "2026-11-20",
+      "quote_sha256": "94126cec630bc2a98e8025fbad0ddbb290a0d646d277d20b900a319cd67dcc07",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "law_name": "건축법 시행령",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2026-11-12",
+      "mst": "291715",
+      "type": "statute",
+      "article": "제80조제3호",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291715&efYd=20261112#J80:0",
+      "quote": "3. 공업지역: 150제곱미터",
+      "retrieved_at": "2026-11-20",
+      "quote_sha256": "fb910b10f1548ebd5ba0fa2cad379bf0dc2429c31cf8a512c38d4f9e9b51d38b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "law_name": "건축법 시행령",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2026-11-12",
+      "mst": "291715",
+      "type": "statute",
+      "article": "제80조제4호",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291715&efYd=20261112#J80:0",
+      "quote": "4. 녹지지역: 200제곱미터",
+      "retrieved_at": "2026-11-20",
+      "quote_sha256": "00e705c1817cfb4bb4b0c558865e626519c9ec23d0e75f36385edb6c3da14a56",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "law_name": "건축법 시행령",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2026-11-12",
+      "mst": "291715",
+      "type": "statute",
+      "article": "제80조제5호",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291715&efYd=20261112#J80:0",
+      "quote": "5. 제1호부터 제4호까지의 규정에 해당하지 아니하는 지역: 60제곱미터",
+      "retrieved_at": "2026-11-20",
+      "quote_sha256": "94311ff005e45413a3b4cce194b81ae90fdc7bc276860a221ee6d8957f68833d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "기준일 미확정: Q-Net 시행공고·국토교통부 자격시험 자료에서 제20회 1차 시험일과 적용 법령 기준일을 확정하지 못했다. 2009-07-05는 기출 목록의 탐색 단서이며 확정 기준일이 아니다.",
+    "보기 ①~⑤ — 2009 비교판: X O O O O (60/60/150/150/200㎡); 2026-11-20 원문: X O O O O (같은 수치).",
+    "조례를 고려하지 않을 때 관리지역은 시행령 제80조제5호의 60㎡ 범주이고, 나머지 연결은 동일하다."
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "as_of": "2026-11-21",
+  "revision": 1,
+  "issue_history": [],
+  "original_sha256": "2597830f4507b897053575e61a2a2ccc2bdfe3a160b0b8c8bdb88667abfb5250",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "a87662e72f2a6fc85333bd2cc34c68d4a730a6cd0fbb39503f7886b48dd25bae",
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "changes": [],
+  "basis": [
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제59조 제1항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J59:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①이사는 법인의 사무에 관하여 각자 법인을 대표한다. 그러나 정관에 규정한 취지에 위반할 수 없고 특히 사단법인은 총회의 의결에 의하여야 한다.",
+      "quote_sha256": "2abec38ded1564ebbd8e3ac177e85432a860f927d758f7c2d2ad3bd762943a03",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제107조 제1항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J107:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①의사표시는 표의자가 진의아님을 알고 한 것이라도 그 효력이 있다. 그러나 상대방이 표의자의 진의아님을 알았거나 이를 알 수 있었을 경우에는 무효로 한다.",
+      "quote_sha256": "6e24812c36df632ab1c9d572d6bd28ac72309e8c33ddc214aa2106224b57ce26",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제35조 제1항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J35:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①법인은 이사 기타 대표자가 그 직무에 관하여 타인에게 가한 손해를 배상할 책임이 있다. 이사 기타 대표자는 이로 인하여 자기의 손해배상책임을 면하지 못한다.",
+      "quote_sha256": "cadc67999d06555be39a769bfc6982c1d9f32264374f4fb3f09b481e9b9cfb6c",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2024-07-25",
+      "case_number": "2024다229343",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=241235",
+      "retrieved_at": "2026-11-21",
+      "quote": "법인의 대표자가 직무에 관하여 타인에게 손해를 가한 경우 그 법인은 민법 제35조 제1항에 의하여 그 손해를 배상할 책임이 있고, 대표자의 행위가 대표자 개인의 사리를 도모하기 위한 것이었거나 혹은 법령의 규정에 위반된 것이었다고 하더라도 외관상 객관적으로 직무에 관한 행위라고 인정할 수 있는 것이라면 민법 제35조 제1항의 직무에 관한 행위에 해당한다. 한편 그 대표자의 행위가 직무에 관한 행위에 해당하지 아니함을 피해자 자신이 알았거나 또는 중대한 과실로 인하여 알지 못한 경우에는 법인에 손해배상책임을 물을 수 없고, 여기서 중대한 과실이라 함은 거래의 상대방이 조금만 주의를 기울였더라면 대표자의 행위가 그 직무권한 내에서 적법하게 행하여진 것이 아니라는 사정을 알 수 있었음에도 만연히 이를 직무권한 내의 행위라고 믿음으로써 일반인에게 요구되는 주의의무를 현저히 위반하는 것으로 거의 고의에 가까운 정도의 주의를 결여하고, 공평의 관점에서 상대방을 구태여 보호할 필요가 없다고 봄이 상당하다고 인정되는 상태를 말한다. 법인 대표자의 행위가 직무에 관한 행위에 해당하지 아니함을 피해자 자신이 알았거나 또는 중대한 과실로 인하여 알지 못한 경우인지를 판단할 때에는 그 행위가 법령상의 제한을 위반한 것인지에 대한 상대방의 인식가능성, 상대방의 경험이나 지위, 쌍방의 종래의 거래관계, 당해 행위의 성질과 내용 등을 종합적으로 고려하여야 한다.",
+      "quote_sha256": "34cdb88594e3c31638d33e66b967d37c5bd0a624b3fe0cb812f23939dfd43e5e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "부산지법",
+      "decision_on": "2007-12-12",
+      "case_number": "2007가합3219",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=70964",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 민법상 법인의 대표자가 대표권의 범위 내에서 한 행위는 설사 대표자가 자기 또는 제3자의 이익을 도모할 목적으로 그 권한을 남용한 것이라 할지라도 일단 법인의 행위로서 유효하고, 다만 그 행위의 상대방이 대표자의 진의를 알았거나 알 수 있었을 때 비로소 법인에 대하여 무효가 된다.",
+      "quote_sha256": "d8066d20cad6e0863d30469fb14988e94506f4503a7439a58cf532955ee20e2a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "서울고등법원",
+      "decision_on": "2015-12-16",
+      "case_number": "2015나2026878",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=204532",
+      "retrieved_at": "2026-11-21",
+      "quote": "법인인 피고 1 노동조합 역시 민법 제35조 제1항 에 따라 피고 2가 그 직무에 관하여 타인인 조합원들에게 가한 손해를 피고 2와 공동하여 배상할 책임이 있다.",
+      "quote_sha256": "f36fc00155468d87935f2001645d98871bcaea4ad90b336902652d480f3a6a50",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "보기 ①–⑤ | 2009-07-05 원문(출제 의도): ○ ○ ○ ○ × | 2026-11-21 원문: ○ ○ ○ ○ × (○ 참, × 거짓, ? 미확정).",
+    "법인 대표권 남용이 문제 되는 계약의 효력(②ㆍ③)과 피해자가 알았거나 중대한 과실로 몰랐을 때의 법인 불법행위책임(⑤)을 구별한다. 제35조는 이사의 개인책임을 면제하지 않으나 두 책임의 채무관계를 명시하지는 않는다.",
+    "현행성 탐색(2026-11-20): 국가법령정보센터 판례 전체검색. 검색어: 대표권 남용 알았거나 알 수 있었, 대표권 남용 진의 아닌 의사표시, 대표자가 자기의 이익 진의, 사단법인 대표권 남용 차용. 검색 결과의 부재 자체를 근거로 삼지 않았다.",
+    "민법 연혁 대조: 2008. 1. 1. 시행본과 2026. 3. 17. 시행본의 제107조 (표현·내용 대조), 제35조 (같은 문언), 제59조 (같은 문언).",
+    "2026-11-21 국가법령정보센터: ④ 법인인 노동조합과 그 대표자가 같은 손해를 공동하여 배상한다고 민법 제35조 제1항을 직접 적용한 2015나2026878을 확인했다(2016다205908 상고기각). ⑤는 피해자가 대표자의 배임 의도를 안 경우이므로 법인에 책임을 물을 수 없다."
+  ]
+}

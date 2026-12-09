@@ -1,0 +1,550 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "fc17d028beb23ec44f5ccf09ac252aec7149d7905a50d86e4b969ce6abdcd7fd",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제2조제2호나목",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 재개발사업: 정비기반시설이 열악하고 노후ㆍ불량건축물이 밀집한 지역에서 주거환경을 개선하거나 상업지역ㆍ공업지역 등에서 도시기능의 회복 및 상권활성화 등을 위하여 도시환경을 개선하기 위한 사업. 이 경우 다음 요건을 모두 갖추어 시행하는 재개발사업을 \"공공재개발사업\"이라 한다.\n      1) 특별자치시장, 특별자치도지사, 시장, 군수, 자치구의 구청장(이하 \"시장ㆍ군수등\"이라 한다) 또는 제10호에 따른 토지주택공사등(조합과 공동으로 시행하는 경우를 포함한다)이 제24조에 따른 주거환경개선사업의 시행자, 제25조제1항 또는 제26조제1항에 따른 재개발사업의 시행자나 제28조에 따른 재개발사업의 대행자(이하 \"공공재개발사업 시행자\"라 한다)일 것\n      2) 건설ㆍ공급되는 주택의 전체 세대수 또는 전체 연면적 중 토지등소유자 대상 분양분(제80조에 따른 지분형주택은 제외한다)을 제외한 나머지 주택의 세대수 또는 연면적의 100분의 50 이상을 제80조에 따른 지분형주택, 「공공주택 특별법」에 따른 공공임대주택(이하 \"공공임대주택\"이라 한다) 또는 「민간임대주택에 관한 특별법」 제2조제4호에 따른 공공지원민간임대주택(이하 \"공공지원민간임대주택\"이라 한다)으로 건설ㆍ공급할 것. 이 경우 주택 수 산정방법 및 주택 유형별 건설비율은 대통령령으로 정한다.",
+      "quote_sha256": "45129e04356d9112f952675e829f70d316a0cb6a1c244bc8588118983ee717e7",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제2조제2호나목",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 재개발사업: 정비기반시설이 열악하고 노후ㆍ불량건축물이 밀집한 지역에서 주거환경을 개선하거나 상업지역ㆍ공업지역 등에서 도시기능의 회복 및 상권활성화 등을 위하여 도시환경을 개선하기 위한 사업. 이 경우 다음 요건을 모두 갖추어 시행하는 재개발사업을 \"공공재개발사업\"이라 한다.\n      1) 특별자치시장, 특별자치도지사, 시장, 군수, 자치구의 구청장(이하 \"시장ㆍ군수등\"이라 한다) 또는 제10호에 따른 토지주택공사등(조합과 공동으로 시행하는 경우를 포함한다)이 제24조에 따른 주거환경개선사업의 시행자, 제25조제1항 또는 제26조제1항에 따른 재개발사업의 시행자나 제28조에 따른 재개발사업의 대행자(이하 \"공공재개발사업 시행자\"라 한다)일 것\n      2) 건설ㆍ공급되는 주택의 전체 세대수 또는 전체 연면적 중 토지등소유자 대상 분양분(제80조에 따른 지분형주택은 제외한다)을 제외한 나머지 주택의 세대수 또는 연면적의 100분의 20 이상 100분의 50 이하의 범위에서 대통령령으로 정하는 기준에 따라 특별시ㆍ통합특별시ㆍ광역시ㆍ특별자치시ㆍ도ㆍ특별자치도 또는 「지방자치법」 제198조제1항에 따른 인구 50만 이상 대도시(이하 \"대도시\"라 한다)의 조례(이하 \"시ㆍ도조례\"라 한다)로 정하는 비율 이상을 제80조에 따른 지분형주택, 「공공주택 특별법」에 따른 공공임대주택(이하 \"공공임대주택\"이라 한다) 또는 「민간임대주택에 관한 특별법」 제2조제4호에 따른 공공지원민간임대주택(이하 \"공공지원민간임대주택\"이라 한다)으로 건설ㆍ공급할 것. 이 경우 주택 수 산정방법 및 주택 유형별 건설비율은 대통령령으로 정한다.",
+      "quote_sha256": "6ed38a4a3fa70a6a79e073318efd4a1f3b922b16cf4d0421c1cf48c377156dc1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제2조제2호다목",
+      "retrieved_at": "2026-11-21",
+      "quote": "다. 재건축사업: 정비기반시설은 양호하나 노후ㆍ불량건축물에 해당하는 공동주택이 밀집한 지역에서 주거환경을 개선하기 위한 사업. 이 경우 다음 요건을 모두 갖추어 시행하는 재건축사업을 \"공공재건축사업\"이라 한다.\n      1) 시장ㆍ군수등 또는 토지주택공사등(조합과 공동으로 시행하는 경우를 포함한다)이 제25조제2항 또는 제26조제1항에 따른 재건축사업의 시행자나 제28조제1항에 따른 재건축사업의 대행자(이하 \"공공재건축사업 시행자\"라 한다)일 것\n      2) 종전의 용적률, 토지면적, 기반시설 현황 등을 고려하여 대통령령으로 정하는 세대수 이상을 건설ㆍ공급할 것. 다만, 제8조제1항에 따른 정비구역의 지정권자가 「국토의 계획 및 이용에 관한 법률」 제18조에 따른 도시ㆍ군기본계획, 토지이용 현황 등 대통령령으로 정하는 불가피한 사유로 해당하는 세대수를 충족할 수 없다고 인정하는 경우에는 그러하지 아니하다.",
+      "quote_sha256": "880bc1392b99282c8237a48fc7b091fd4b85af5b2240ea5702df70fb18068aa7",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제2조제2호다목",
+      "retrieved_at": "2026-11-21",
+      "quote": "다. 재건축사업: 정비기반시설은 양호하나 노후ㆍ불량건축물에 해당하는 공동주택이 밀집한 지역에서 주거환경을 개선하기 위한 사업. 이 경우 다음 요건을 모두 갖추어 시행하는 재건축사업을 \"공공재건축사업\"이라 한다.\n      1) 시장ㆍ군수등 또는 토지주택공사등(조합과 공동으로 시행하는 경우를 포함한다)이 제25조제2항 또는 제26조제1항에 따른 재건축사업의 시행자나 제28조제1항에 따른 재건축사업의 대행자(이하 \"공공재건축사업 시행자\"라 한다)일 것\n      2) 종전의 용적률, 토지면적, 기반시설 현황 등을 고려하여 대통령령으로 정하는 세대수 이상을 건설ㆍ공급할 것. 다만, 제8조제1항에 따른 정비구역의 지정권자가 「국토의 계획 및 이용에 관한 법률」 제18조에 따른 도시ㆍ군기본계획, 토지이용 현황 등 대통령령으로 정하는 불가피한 사유로 해당하는 세대수를 충족할 수 없다고 인정하는 경우에는 그러하지 아니하다.",
+      "quote_sha256": "880bc1392b99282c8237a48fc7b091fd4b85af5b2240ea5702df70fb18068aa7",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제18조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 정비구역의 지정권자는 정비사업의 효율적인 추진 또는 도시의 경관보호를 위하여 필요하다고 인정하는 경우에는 다음 각 호의 방법에 따라 정비구역을 지정할 수 있다.",
+      "quote_sha256": "5b51808ea326933c624c904ad1f648716754fd3e2f8da3be89fd3448a810e813",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제18조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 정비구역의 지정권자는 정비사업의 효율적인 추진 또는 도시의 경관보호를 위하여 필요하다고 인정하는 경우에는 다음 각 호의 방법에 따라 정비구역을 지정할 수 있다.",
+      "quote_sha256": "5b51808ea326933c624c904ad1f648716754fd3e2f8da3be89fd3448a810e813",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제18조제1항제1호",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 하나의 정비구역을 둘 이상의 정비구역으로 분할",
+      "quote_sha256": "2eed5d7e17c897ee982b248aaf76e2e8259e241739ecb6865d5aafdd4a572d90",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제18조제1항제1호",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 하나의 정비구역을 둘 이상의 정비구역으로 분할",
+      "quote_sha256": "2eed5d7e17c897ee982b248aaf76e2e8259e241739ecb6865d5aafdd4a572d90",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제23조제2항",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 재개발사업은 정비구역에서 제74조에 따라 인가받은 관리처분계획에 따라 건축물을 건설하여 공급하거나 제69조제2항에 따라 환지로 공급하는 방법으로 한다.",
+      "quote_sha256": "48540f43ce6eae2985ae4f5ea74c7f55c9b44028e407686c2c443de7303e523f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제23조제2항",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 재개발사업은 정비구역에서 제74조에 따라 인가받은 관리처분계획에 따라 건축물을 건설하여 공급하거나 제69조제2항에 따라 환지로 공급하는 방법으로 한다.",
+      "quote_sha256": "48540f43ce6eae2985ae4f5ea74c7f55c9b44028e407686c2c443de7303e523f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제23조제3항",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 재건축사업은 정비구역에서 제74조에 따라 인가받은 관리처분계획에 따라 주택, 부대시설ㆍ복리시설 및 오피스텔(「건축법」 제2조제2항에 따른 오피스텔을 말한다. 이하 같다)을 건설하여 공급하는 방법으로 한다. 다만, 주택단지에 있지 아니하는 건축물의 경우에는 지형여건ㆍ주변의 환경으로 보아 사업 시행상 불가피한 경우로서 정비구역으로 보는 사업에 한정한다.",
+      "quote_sha256": "899f96cb1136e9fd038f0d5c42e0cb84aa24ae1c8beb3d2c6432891a7f422bf2",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제23조제3항",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 재건축사업은 정비구역에서 제74조에 따라 인가받은 관리처분계획에 따라 건축물을 건설하여 공급하는 방법으로 한다. 다만, 주택단지에 있지 아니하는 건축물의 경우에는 지형여건ㆍ주변의 환경으로 보아 사업 시행상 불가피한 경우로서 정비구역으로 보는 사업에 한정한다. <개정 2025.1.31>",
+      "quote_sha256": "a3d091ea3fb29bc77c0e0d9194e257df37484cd3a7208fd7cf4b01a9445123f6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제52조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 사업시행자는 정비계획에 따라 다음 각 호의 사항을 포함하는 사업시행계획서를 작성하여야 한다. <개정 2018.1.16, 2021.4.13>",
+      "quote_sha256": "1421e5b62dae27a34dc008ef6ee3ea794abfd57cd92e46594e8e4068e3743c76",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제52조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 사업시행자는 정비계획에 따라 다음 각 호의 사항을 포함하는 사업시행계획서를 작성하여야 한다. <개정 2018.1.16, 2021.4.13>",
+      "quote_sha256": "1421e5b62dae27a34dc008ef6ee3ea794abfd57cd92e46594e8e4068e3743c76",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제52조제1항제3호",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 임시거주시설을 포함한 주민이주대책",
+      "quote_sha256": "1be6282601af89d85dc00233dcaca67868fcea8a0f8b662e90938e0d3a7cff9c",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제52조제1항제3호",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 임시거주시설을 포함한 주민이주대책",
+      "quote_sha256": "1be6282601af89d85dc00233dcaca67868fcea8a0f8b662e90938e0d3a7cff9c",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제19225호",
+      "promulgated_on": "2023-02-14",
+      "effective_on": "2024-02-15",
+      "mst": "248141",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248141&efYd=20240215&target=law&type=XML&OC=law",
+      "article": "제25조제1항제2호",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 토지등소유자가 20인 미만인 경우에는 토지등소유자가 시행하거나 토지등소유자가 토지등소유자의 과반수의 동의를 받아 시장ㆍ군수등, 토지주택공사등, 건설업자, 등록사업자 또는 대통령령으로 정하는 요건을 갖춘 자와 공동으로 시행하는 방법",
+      "quote_sha256": "50575056b2fff460fe1d66ca0c80db951974e39373657d9d8305b5306280d2ce",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=law&type=XML&OC=law",
+      "article": "제25조제1항제2호",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 토지등소유자가 20인 미만인 경우에는 토지등소유자가 시행하거나 토지등소유자가 토지등소유자의 과반수의 동의를 받아 시장ㆍ군수등, 토지주택공사등, 건설업자, 등록사업자 또는 대통령령으로 정하는 요건을 갖춘 자와 공동으로 시행하는 방법",
+      "quote_sha256": "50575056b2fff460fe1d66ca0c80db951974e39373657d9d8305b5306280d2ce",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2024-04-06 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5; O=참ㆍ해당, X=거짓ㆍ비해당, ?=미확정, -=현행 일반 근거 폐지): XXXOX → XXXOX.",
+    "2025년 개정으로 재건축 공급 대상은 넓어졌지만 환지공급이 재건축 시행방법이 아니라는 ③의 판단은 같다."
+  ],
+  "content_sha256": "c5cc8e2e4a4bc060d17920b21da523ed0b9140721afdd0170e14612dfb7aef76"
+}

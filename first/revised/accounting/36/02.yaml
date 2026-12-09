@@ -1,0 +1,243 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "9a484b675df036b3d9c7387b82b3a8b796af65c625ad13234906292d12702b1a",
+  "context_sha256": "a5964916aa84751322a5db7e83b2b53c56df94dc5cd4f0e6b988d6f23567ef1a",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "56",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이연법인세자산(부\n채)은 유동자산(부채)으로 분류하지 아니한다.",
+      "quote_sha256": "dddc66a417ccd39df81594cd9c80c5c1c35ae4c775e32f9d2c7be9d40ad6425e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "62",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "기업이 명확히 식별 가능한 영업주기 내에서 재화나 용역을 제공\n하는 경우, 재무상태표에 유동자산과 비유동자산 및 유동부채와\n비유동부채를 구분하여 표시한다.",
+      "quote_sha256": "e79b7f8b82a68e1234c2cccbdeb34b3fe4f01fbd6e50c0211042e22548439a35",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "73",
+      "amendment_year": 2020,
+      "effective_on": "2024-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "12개월 이내에 만기가 도래한다 하더라도 비유동부채로 분류한다.",
+      "quote_sha256": "79298601a92d5417e907363add7aa0a2c642a197f0320f0bc458ee00b4176518",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "73",
+      "amendment_year": 2020,
+      "effective_on": "2024-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "기업이 보고기간말 현재 기존의 대출계약조건에 따라 보고기간 후\n적어도 12개월 이상 부채를 연장할 권리가 있다면",
+      "quote_sha256": "70ed368b7c8750203eb5767ae32624d7cdfe3905091848a06cec00eb9ec34f76",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "68",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "영업주기는 영업활동을 위한 자산의 취득시점부터 그 자산이 현금\n이나 현금성자산으로 실현되는 시점까지 소요되는 기간이다.",
+      "quote_sha256": "6ebea9b6c275c79316df35b6ba45fd629071c9064a6f4c6fc10e8c05fb140796",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "68",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "정상\n영업주기를 명확히 식별할 수 없는 경우에는 그 기간이 12개월인\n것으로 가정한다.",
+      "quote_sha256": "5e8a65cf21510dadf2f4ef2c0dbe1d37768df9a37de6f13b96fa7410e41dee87",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "70",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이러한 항목은 보고기간 후 12개월 후에 결제일이\n도래한다 하더라도 유동부채로 분류한다.",
+      "quote_sha256": "367ac627b35370b63b6a67e945e29c7f17cc562a6cdd0c26d811442b8d87e88d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "pending_amendments": [
+    {
+      "type": "standard",
+      "standard_number": "1118",
+      "paragraph": "C1",
+      "amendment_year": 2025,
+      "effective_on": "2027-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49992586&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이 기준서는 2027년 1월 1일 이후 최초로 시작하는 회계연도부터\n적용하며 조기 적용을 허용한다.",
+      "quote_sha256": "5a50624f05c049ef609c1b945d5146fb200cfdec4ab96e8920f3791f8851d011",
+      "supports": [],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "promulgated_on": "2025-12-19"
+    }
+  ],
+  "open_points": [
+    "비교 기준: 시험일 2025-04-05 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 ①× ②○ ③○ ④○ ⑤○. 문단 139U·139W의 분류 개정은 2024년 시행되어 출제 당시에도 적용. ③의 권리는 보고기간말 현재 기존 대출계약에 존재하는 실질적인 권리라는 통상 독해.",
+    "판본 대조 — KASB 2024년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=10676&fileSeq=1)과 현행 제1001호 56·62·68·70·73 발췌를 확인했다. 73의 보고기간말 연장 권리 규칙은 2020년 개정(139U 및 139W에 따라 2024-01-01 적용)이다. 139O의 68 개정은 제1109호 분류 참조에 관한 것으로 영업주기 정의와 12개월 가정은 2009년 말에도 있다. 제1118호 C1은 2027-01-01 이후 개시연도부터 적용한다."
+  ],
+  "content_sha256": "b3b59de9dd04bbfa6fe8719cc781f56cc40661d8822f449829cd2c6b3cb7fcf9"
+}

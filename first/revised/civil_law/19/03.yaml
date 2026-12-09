@@ -1,0 +1,380 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-20",
+  "original_sha256": "f9e369300a4d89045de3e3da0f566cd16462aad4fe58771580c5caf96dae7eba",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 2,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제107조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J107:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제107조(진의 아닌 의사표시) ①의사표시는 표의자가 진의아님을 알고 한 것이라도 그 효력이 있다. 그러나 상대방이 표의자의 진의아님을 알았거나 이를 알 수 있었을 경우에는 무효로 한다.",
+      "quote_sha256": "57a1af7098eca9cbe767a85b946e5979ff45a084d2b7596459f8e5c276a6f7eb",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제108조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J108:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "②전항의 의사표시의 무효는 선의의 제삼자에게 대항하지 못한다.",
+      "quote_sha256": "081e80547dd4bc74a055f08480c99bf31d154594c481b6f6afe3f92140c8a6d2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제112조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J112:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "의사표시의 상대방이 의사표시를 받은 때에 제한능력자인 경우에는 의사표시자는 그 의사표시로써 대항할 수 없다. 다만, 그 상대방의 법정대리인이 의사표시가 도달한 사실을 안 후에는 그러하지 아니하다.",
+      "quote_sha256": "be8f6ee41495e486ae2b1ac32849a3973805a440d3105ea8af990674be022b2f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제110조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J110:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제110조(사기, 강박에 의한 의사표시) ①사기나 강박에 의한 의사표시는 취소할 수 있다.",
+      "quote_sha256": "899acdebf2ebd78fc3e97eae63c5bf225520ad4c45d125da5b5f9481d47b995a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제554조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J554:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제554조(증여의 의의) 증여는 당사자 일방이 무상으로 재산을 상대방에 수여하는 의사를 표시하고 상대방이 이를 승낙함으로써 그 효력이 생긴다.",
+      "quote_sha256": "8587a0bb82b18ad5cdfcf686253e1583747b1e74a7915a2811c7adede8de91b9",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2005다34407",
+      "decision_on": "2005-09-09",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=67689",
+      "retrieved_at": "2026-11-20",
+      "quote": "진의 아닌 의사표시에 있어서의 '진의'란 특정한 내용의 의사표시를 하고자 하는 표의자의 생각을 말하는 것이지 표의자가 진정으로 마음속에서 바라는 사항을 뜻하는 것은 아니므로 표의자가 의사표시의 내용을 진정으로 마음속에서 바라지는 아니하였다고 하더라도 당시의 상황에서는 그것이 최선이라고 판단하여 그 의사표시를 하였을 경우에는 이를 내심의 효과의사가 결여된 진의 아닌 의사표시라고 할 수 없다",
+      "quote_sha256": "adda56f0a2430c35e1ad8ccf004d94b91fd88569ea8c46462e5f91185145b9ce",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2003다70041",
+      "decision_on": "2004-05-28",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83274",
+      "retrieved_at": "2026-11-20",
+      "quote": "[1] 통정한 허위표시에 의하여 외형상 형성된 법률관계로 생긴 채권을 가압류한 경우, 그 가압류권자는 허위표시에 기초하여 새로운 법률상 이해관계를 가지게 되므로 민법 제108조 제2항의 제3자에 해당한다고 봄이 상당하고, 또한 민법 제108조 제2항의 제3자는 선의이면 족하고 무과실은 요건이 아니다.",
+      "quote_sha256": "676ccc74343da7c57bf18e77f260df91259144186ea68512dce8891dceb99c4e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2002다73708, 73715",
+      "decision_on": "2003-05-13",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194558",
+      "retrieved_at": "2026-11-20",
+      "quote": "[2] 강박에 의한 법률행위가 하자 있는 의사표시로서 취소되는 것에 그치지 않고 나아가 무효로 되기 위하여는, 강박의 정도가 단순한 불법적 해악의 고지로 상대방으로 하여금 공포를 느끼도록 하는 정도가 아니고, 의사표시자로 하여금 의사결정을 스스로 할 수 있는 여지를 완전히 박탈한 상태에서 의사표시가 이루어져 단지 법률행위의 외형만이 만들어진 것에 불과한 정도이어야 한다.",
+      "quote_sha256": "de1066d0d0809ffbe2cc9ce212a09862c1ba976204530902f9e6e5411d1ff94f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1980-07-22",
+      "case_number": "80다791",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=189065",
+      "retrieved_at": "2026-11-20",
+      "quote": "부동산 등기는 현실의 권리 관계에 부합하는 한 그 권리취득의 경위나 방법 등이 사실과 다르다고 하더라도 그 등기의 효력에는 아무런 영향이 없는 것이므로 증여에 의하여 부동산을 취득하였지만 등기원인을 매매로 기재하였다고 하더라도 그 등기의 효력에는 아무런 하자가 없다.",
+      "quote_sha256": "df6f36141af1548e5ea5cbf29dd8dafea07ae4eb7a855f046c73356ef4a6c9f6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1991-09-10",
+      "case_number": "91다6160",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=109140",
+      "retrieved_at": "2026-11-20",
+      "quote": "원심이 적법하게 확정한 사실에 의하면, 원고는 피고의 조카(피고 언니의 딸)로서 피고의 어머니 가 사망할 때까지 8년간 부양 및 간병을 하였던 관계로 피고가 상속받은 위 부동산에 대한 자기의 지분을 매매의 형식을 취하여 원고에게 증여하기로 하여 매매계약서를 작성하고 그후 소유권이전등기에 필요한 서류(기록에 의하면 그중에는 매도증서가 있다)를 교부하였다는 것인바, 그렇다면 위 매매계약서나 매도증서는 피고의 증여의사를 확실히 하기 위하여 작성된 서면으로 민법 제555조에서 말하는 서면에 해당한다고 할 것이다.",
+      "quote_sha256": "c987f589ec3d00918dcd5efea8d3abef12ae052849c8c6435dd071cb5c7ddd15",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제5조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J5:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "①미성년자가 법률행위를 함에는 법정대리인의 동의를 얻어야 한다. 그러나 권리만을 얻거나 의무만을 면하는 행위는 그러하지 아니하다.",
+      "quote_sha256": "6eca6c2334268b166624e12d3a2042070da0008adcbca33f025dbbaf3c72e4be",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제112조",
+      "promulgation_number": "법률 제8435호",
+      "promulgated_on": "2007-05-17",
+      "effective_on": "2008-01-01",
+      "mst": "79107",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=79107&efYd=20080101#J112:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "의사표시의 상대방이 이를 받은 때에 무능력자인 경우에는 그 의사표시로써 대항하지 못한다. 그러나 법정대리인이 그 도달을 안 후에는 그러하지 아니하다.",
+      "quote_sha256": "21ddd7ec91ac0c190c99a1c03642402d28bc2760e8005fd3e06d83b092f0eee5",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "보기 순서 ①–⑤ | 2008 원문: × ○ × × × | 2026-11-20 원문: × ○ × × × (○ 참, × 거짓).",
+    "②만 옳다. 진의는 내심의 희망이 아니라 표시하려는 의사이다. 실제 합의한 증여까지 허위표시는 아니다. 미성년자 수령에는 제112조의 제한이 있고, 단순 공포는 무효에 이르는 강박이 아니다.",
+    "현행성 확인(2026-11-20): 국가법령정보센터 법령 연혁·시행본 및 판례 전체검색, 선고일 내림차순. 검색어 “통정허위표시 선의 무과실” (총 4건). 검색 결과와 인용 판결의 판단 범위를 대조한 것으로, 모든 후속 판결이 없다는 뜻은 아니다.",
+    "버전 대조(MST): 민법 79107 → 284415.",
+    "작성자 조치: ③ 판시를 보강했다. 91다6160은 실제 증여하면서 매매계약서를 작성한 사안에서 그 서면으로 증여를 인정했다. 매매를 가장했다는 이유로 증여까지 당연무효라는 ③의 반례다. 등기원인 표시만 다룬 80다791과 일반 조문은 보조다.",
+    "해결 확인(3차) — 독립 검토(2차): 근거 2(제108조 제2항)는 선의만 적고 무과실 불요를 직접 명시하지 않는다(근거 7로 ②는 판단 가능). ④의 근거 3(제112조)은 제한능력자를 규정하므로 미성년자의 제한능력까지 연결한 근거가 필요하다. 제112조 단서도 본문과 구별할 것. (해결: ②의 무과실 불요는 2003다70041로 판단하고 제108조 제2항은 보조로 돌렸다. ④는 제5조 제1항의 미성년자 행위능력 제한과 제112조를 연결한다. 수령만으로는 대항하지 못하고 법정대리인이 도달을 안 뒤에는 대항할 수 있다. 구 제112조도 같은 구별을 한다.)",
+    "출제 기준일 미확정. 2008년 당시 법과 2026-11-20 시행법을 구분해 판단했다."
+  ],
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "07318b084c5bde18c0b9816fce04101239e22cd4c2be1e8733fb34388700a284"
+}

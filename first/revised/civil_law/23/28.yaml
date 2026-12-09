@@ -1,0 +1,323 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "e32be197f9a283fb10a6e42ebb74329c1dce767df84d5055a01793752a732f3c",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제245조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J245:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①20년간 소유의 의사로 평온, 공연하게 부동산을 점유하는 자는 등기함으로써 그 소유권을 취득한다.",
+      "quote_sha256": "8d97d3ecd88f2bde8a87727018b7b70721be7d61358374260cf78d346322eebd",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제245조 제1항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J245:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①20년간 소유의 의사로 평온, 공연하게 부동산을 점유하는 자는 등기함으로써 그 소유권을 취득한다.",
+      "quote_sha256": "8d97d3ecd88f2bde8a87727018b7b70721be7d61358374260cf78d346322eebd",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제247조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J247:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①전2조의 규정에 의한 소유권취득의 효력은 점유를 개시한 때에 소급한다.",
+      "quote_sha256": "b5a2a18f60be527f7882fedfa0ec1d045cc19c15a16510f81a2c20a7ca89ced2",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제247조 제1항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J247:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①전2조의 규정에 의한 소유권취득의 효력은 점유를 개시한 때에 소급한다.",
+      "quote_sha256": "b5a2a18f60be527f7882fedfa0ec1d045cc19c15a16510f81a2c20a7ca89ced2",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-07-16",
+      "case_number": "2007다15172, 15189",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=2007%EB%8B%A415172%2C15189",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산에 대한 점유취득시효가 완성된 후 취득시효 완성을 원인으로 한 소유권이전등기를 하지 않고 있는 사이에 그 부동산에 관하여 제3자 명의의 소유권이전등기가 경료된 경우라 하더라도 당초의 점유자가 계속 점유하고 있고 소유자가 변동된 시점을 기산점으로 삼아도 다시 취득시효의 점유기간이 경과한 경우에는 점유자로서는 제3자 앞으로의 소유권 변동시를 새로운 점유취득시효의 기산점으로 삼아 2차의 취득시효의 완성을 주장할 수 있다.",
+      "quote_sha256": "eebccc4f7dbe61616c881da870484e1af57b5aa5c4b494075e31974de3d01c51",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-07-16",
+      "case_number": "2007다15172, 15189",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=2007%EB%8B%A415172%2C15189",
+      "retrieved_at": "2026-11-21",
+      "quote": "취득시효기간이 경과하기 전에 등기부상의 소유명의자가 변경된다고 하더라도 그 사유만으로는 점유자의 종래의 사실상태의 계속을 파괴한 것이라고 볼 수 없어 취득시효를 중단할 사유가 되지 못하므로, 새로운 소유명의자는 취득시효 완성 당시 권리의무 변동의 당사자로서 취득시효 완성으로 인한 불이익을 받게 된다 할 것이어서 시효완성자는 그 소유명의자에게 시효취득을 주장할 수 있는바",
+      "quote_sha256": "e050c9ab94045e722e6f67314be9970f6c9645a8fec580f2100146cc1b45af6e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "92다51280",
+      "decision_on": "1993-05-25",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=201916",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산에 대한 취득시효가 완성되면 점유자는 소유명의자에 대하여 취득시효완성을 원인으로 한 소유권이전등기절차의 이행을 청구할 수 있고 소유명의자는 이에 응할 의무가 있으므로 점유자가 그 명의로 소유권이전등기를 경료하지 아니하여 아직 소유권을 취득하지 못하였다고 하더라도 소유명의자는 점유자에 대하여 점유로 인한 부당이득반환청구를 할 수 없다.",
+      "quote_sha256": "8856da11abdaefad34908f1e9fb61ca424b368e2bcacbca2a7f67aa8ba5d2af3",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2005다75910",
+      "decision_on": "2006-05-12",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=216095",
+      "retrieved_at": "2026-11-21",
+      "quote": "원소유자가 취득시효의 완성 이후 그 등기가 있기 전에 그 토지를 제3자에게 처분하거나 제한물권의 설정, 토지의 현상 변경 등 소유자로서의 권리를 행사하였다 하여 시효취득자에 대한 관계에서 불법행위가 성립하는 것이 아님은 물론 위 처분행위를 통하여 그 토지의 소유권이나 제한물권 등을 취득한 제3자에 대하여 취득시효의 완성 및 그 권리취득의 소급효를 들어 대항할 수도 없다 할 것이니, 이 경우 시효취득자로서는 원소유자의 적법한 권리행사로 인한 현상의 변경이나 제한물권의 설정 등이 이루어진 그 토지의 사실상 혹은 법률상 현상 그대로의 상태에서 등기에 의하여 그 소유권을 취득하게 된다.",
+      "quote_sha256": "175440d4f34d88b588c61f84a181c0a7c56d37b1689fa1fc5da147861b7722fa",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "87다카1979",
+      "decision_on": "1988-05-10",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=104286",
+      "retrieved_at": "2026-11-21",
+      "quote": "을이 갑소유의 대지 일부를 소유의 의사로 평온, 공연하게 20년간 점유하였다면 을은 갑에게 소유권이전등기절차의 이행을 청구할 수 있고 갑은 이에 응할 의무가 있으므로 을이 위 대지에 관하여 소유권이전등기를 경료하지 못한 상태에 있다고 해서 갑이 을에 대하여 그 대지에 대한 불법점유임을 이유로 그 지상건물의 철거와 대지의 인도를 청구할 수는 없다.",
+      "quote_sha256": "10d86b2e0a1d42e3d9a7b9ee1628d5f677eba1ba6095d4917e6406f49ed3779b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "출제 적용일 2012-03-30(공고일), 시험일 2012-07-01. 공식 정답 1.",
+    "국가법령정보센터 민법 연혁: 공고일 시행본(법률 제9650호, 2009-08-09 시행)과 기준일 시행본(법률 제21454호, 2026-03-17 시행)의 해당 항을 대조. 판본 시행일과 각 규정의 신설일을 구분한다.",
+    "①–⑤ 공고일 XOOOO / 현행 원문 XOOOO (O=참·해당, X=거짓·비해당, ?=미확정).",
+    "87다카1979는 20년의 점유취득시효가 완성되어도 이전등기를 하지 않은 점유자에게 완성 당시 소유명의자가 대지 인도를 청구할 수 없다고 판시했다. 완성 후 소유권을 취득한 제3자에 관한 결론이 아니다.",
+    "2026-11-21 국가법령정보센터 판례 상세·precSc: 87다카1979 사건번호 및 취득시효·인도 관련 판례를 조회했다. 2000다33638 등은 소수지분 양수인의 청구로서 이 문항의 단독 소유명의자와 다르다."
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "content_sha256": "92c800b56648d42a776ec1aaccbc1cb8fe1e929abe04caf92d68e04e78ff7c55",
+  "issue_history": []
+}

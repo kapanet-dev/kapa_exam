@@ -1,0 +1,29 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "as_of": "2026-11-21",
+  "original_sha256": "f43400d0a783cb6a44ec3560f05a720af6a63e4060f88a41e941d5876de4534c",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "fb888d5d4fca94af87f165fc316703f6d9413d4e29ce23b62e131d2b6ffe3afc",
+  "changes": [],
+  "basis": [],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "no_external_dependency": true,
+  "no_external_dependency_reason": "그림에서 소비자 지불가격은 5,400원, 생산자 수취가격은 4,400원이다. 거래량 하락폭이 1,000이므로 순손실은 1,000×1,000÷2=500,000원이다.",
+  "open_points": [
+    "다듬기 후보(선택): 세후 가격이 소비자 지불가격인지 생산자 수취가격인지 구분. 철회 이유: 가격이 상승했다는 문구와 우상향 공급곡선 때문에 5,400원은 수취가격이 아닌 지불가격이다.",
+    "문구 재선별: model:gpt-6.2-astra (원작성자 유지)."
+  ]
+}

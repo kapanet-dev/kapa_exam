@@ -1,0 +1,189 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "0e1c74cc708798a20348bd51ee83b27c7fcead02830a20c02892023ff8891501",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1974-02-26",
+      "case_number": "73다1143",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=92096",
+      "retrieved_at": "2026-11-21",
+      "quote": "강박으로 인한 의사표시가 취소되는 것에 그치지 아니하고 더 나아가 무효로 되기 위하여서는 강박의 정도가 극심하여 의사표시자의 의사결정의 자유가 완전히 박탈되는 정도에 이를 것을 요한다.",
+      "quote_sha256": "c293557e6d5b971d3ac89d5c62da2625a4f1da447d61a890bb559c463f4c7263",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1997-11-14",
+      "case_number": "97다36118",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196712",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 토지거래허가를 받지 않아 유동적 무효 상태에 있는 거래계약에 관하여 사기 또는 강박에 의한 계약의 취소를 주장할 수 있는지 여부(적극)",
+      "quote_sha256": "32c59eb6bb7a332a86f9b3fb9ad89d723dbaaaa495a4c83cf3924cd448a581d2",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-12-24",
+      "case_number": "92다25120",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=201151",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 일반적으로 부정행위에 대한 고소, 고발은 그것이 부정한 이익을 목적으로 하는 것이 아닌 때에는 정당한 권리행사가 되어 위법하다고 할 수 없으나, 부정한 이익의 취득을 목적으로 하는 경우에는 위법한 강박행위가 되는 경우가 있고 목적이 정당하다 하더라도 행위나 수단 등이 부당한 때에는 위법성이 있는 경우가 있을 수 있다.",
+      "quote_sha256": "29fb34d71e50b20c5cf82a824992bf3bdd37dd1d4a34edaab8a68a28938f4bd8",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-07-13",
+      "case_number": "99다38583",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=191531",
+      "retrieved_at": "2026-11-21",
+      "quote": "일반적으로 교환계약을 체결하려는 당사자는 서로 자기가 소유하는 교환 목적물은 고가로 평가하고, 상대방이 소유하는 목적물은 염가로 평가하여, 보다 유리한 조건으로 교환계약을 체결하기를 희망하는 이해상반의 지위에 있고, 각자가 자신의 지식과 경험을 이용하여 최대한으로 자신의 이익을 도모할 것이 예상되기 때문에, 당사자 일방이 알고 있는 정보를 상대방에게 사실대로 고지하여야 할 신의칙상의 주의의무가 인정된다고 볼만한 특별한 사정이 없는 한, 일방 당사자가 자기가 소유하는 목적물의 시가를 묵비하여 상대방에게 고지하지 아니하거나, 혹은 허위로 시가보다 높은 가액을 시가라고 고지하였다 하더라도, 이는 상대방의 의사결정에 불법적인 간섭을 한 것이라고 볼 수 없으므로 불법행위가 성립한다고 볼 수 없다.",
+      "quote_sha256": "b1276cdc1ec7540fa7014b48cd7c7dda20740321a636343af40a1e8c0890cba4",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1999-02-23",
+      "case_number": "98다60828, 60835",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=211099",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 상대방 있는 의사표시에 관하여 제3자가 사기나 강박을 한 경우에는 상대방이 그 사실을 알았거나 알 수 있었을 경우에 한하여 그 의사표시를 취소할 수 있으나, 상대방의 대리인 등 상대방과 동일시할 수 있는 자의 사기나 강박은 제3자의 사기·강박에 해당하지 아니한다.",
+      "quote_sha256": "48235184a0abca65a431eda46c0cdeb7b6af022e364b80c6825a0a86262a8d34",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 3번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 XXOXX / 2026-11-21 XXOXX.",
+    "의사결정의 자유가 완전히 박탈되면 단순한 취소 사유에 그치지 않는다. 유동적 무효인 거래계약도 사기를 이유로 취소할 수 있다."
+  ],
+  "content_sha256": "327128d225dc09be528637c4e2f21f5cfb01ac56703d40d3102544f1c7f0d2fa"
+}

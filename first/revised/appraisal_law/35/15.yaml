@@ -1,0 +1,483 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "98a5c7b2ad6175b3d79b21229b7ff3664862fda78d0a9cc089c08b16e826f396",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=law&type=XML&OC=law",
+      "article": "제21조제4항",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 시장ㆍ군수 또는 구청장은 공시기준일 이후에 토지의 분할ㆍ합병이나 건축물의 신축 등이 발생한 경우에는 대통령령으로 정하는 날을 기준으로 하여 비주거용 개별부동산가격을 결정ㆍ공시하여야 한다.",
+      "quote_sha256": "564a9e6aad3831c3981889a72954343384a4456be24f57019f8c7b1bcf03101f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제31243호",
+      "promulgated_on": "2020-12-08",
+      "effective_on": "2020-12-10",
+      "mst": "223905",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=223905&efYd=20201210&target=law&type=XML&OC=law",
+      "article": "제58조제1항제2호",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 「건축법」에 따른 건축ㆍ대수선 또는 용도변경이 된 비주거용 일반부동산",
+      "quote_sha256": "95f60f0a26a30c7cf19fcd0478b9dd8b586830b7b6dd46735aed3f3623761487",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=law&type=XML&OC=law",
+      "article": "제58조제1항제2호",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 「건축법」에 따른 건축ㆍ대수선 또는 용도변경이 된 비주거용 일반부동산",
+      "quote_sha256": "95f60f0a26a30c7cf19fcd0478b9dd8b586830b7b6dd46735aed3f3623761487",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=law&type=XML&OC=law",
+      "article": "제20조제2항제4호",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 비주거용 표준부동산의 용도, 연면적, 구조 및 사용승인일(임시사용승인일을 포함한다)",
+      "quote_sha256": "db0d9b047ba522a9ee17cd7f9f7076ffce9fbc622963bae3b60dac9f3fdde652",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=law&type=XML&OC=law",
+      "article": "제23조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 제20조에 따른 비주거용 표준부동산가격은 국가ㆍ지방자치단체 등이 그 업무와 관련하여 비주거용 개별부동산가격을 산정하는 경우에 그 기준이 된다.",
+      "quote_sha256": "9bae76f7486ef768138b903bbe6509cb63826f8103de67d9360b2fe566189aa2",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=law&type=XML&OC=law",
+      "article": "제22조제3항",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 국토교통부장관은 비주거용 집합부동산가격을 공시하기 위하여 비주거용 집합부동산의 가격을 산정할 때에는 대통령령으로 정하는 바에 따라 비주거용 집합부동산의 소유자와 그 밖의 이해관계인의 의견을 들어야 한다.",
+      "quote_sha256": "c443f8b52e13f216cc6ac7e7de05878fb71bfdef5846c60b842d2ca06c3ca680",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제31243호",
+      "promulgated_on": "2020-12-08",
+      "effective_on": "2020-12-10",
+      "mst": "223905",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=223905&efYd=20201210&target=law&type=XML&OC=law",
+      "article": "제66조",
+      "retrieved_at": "2026-11-21",
+      "quote": "제66조(비주거용 집합부동산 소유자 등의 의견청취) 법 제22조제3항에 따른 의견청취에 관하여는 제5조제1항 및 제3항을 준용한다.",
+      "quote_sha256": "4ea38f887cec36276307701a09eef224c73ab723b08dcf694938fd72ee803ecf",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=law&type=XML&OC=law",
+      "article": "제66조",
+      "retrieved_at": "2026-11-21",
+      "quote": "제66조(비주거용 집합부동산 소유자 등의 의견청취) 법 제22조제3항에 따른 의견청취에 관하여는 제5조제1항 및 제3항을 준용한다.",
+      "quote_sha256": "4ea38f887cec36276307701a09eef224c73ab723b08dcf694938fd72ee803ecf",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제31243호",
+      "promulgated_on": "2020-12-08",
+      "effective_on": "2020-12-10",
+      "mst": "223905",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=223905&efYd=20201210&target=law&type=XML&OC=law",
+      "article": "제5조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 국토교통부장관은 법 제3조제2항에 따라 표준지 소유자의 의견을 들으려는 경우에는 부동산공시가격시스템에 다음 각 호의 사항을 20일 이상 게시해야 한다. <개정 2020.10.8>",
+      "quote_sha256": "a2f115718d15dfdbfbbd304babff804126a595049b2e5d6543c9182b550899a2",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=law&type=XML&OC=law",
+      "article": "제5조제1항",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 국토교통부장관은 법 제3조제2항에 따라 표준지 소유자의 의견을 들으려는 경우에는 부동산공시가격시스템에 다음 각 호의 사항을 20일 이상 게시해야 한다. <개정 2020.10.8>",
+      "quote_sha256": "a2f115718d15dfdbfbbd304babff804126a595049b2e5d6543c9182b550899a2",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제31243호",
+      "promulgated_on": "2020-12-08",
+      "effective_on": "2020-12-10",
+      "mst": "223905",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=223905&efYd=20201210&target=law&type=XML&OC=law",
+      "article": "제5조제3항",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 제1항에 따라 게시된 가격에 이의가 있는 표준지 소유자는 의견제출기간에 의견을 제출할 수 있다.",
+      "quote_sha256": "eb35cb141e8ac3ce0afad5832cba3c932f64fcdbe9371ee68b1339e7db2f8ec5",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=law&type=XML&OC=law",
+      "article": "제5조제3항",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 제1항에 따라 게시된 가격에 이의가 있는 표준지 소유자는 의견제출기간에 의견을 제출할 수 있다.",
+      "quote_sha256": "eb35cb141e8ac3ce0afad5832cba3c932f64fcdbe9371ee68b1339e7db2f8ec5",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=law&type=XML&OC=law",
+      "article": "제22조제8항",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑧ 국토교통부장관은 제1항 또는 제4항에 따라 공시한 가격에 틀린 계산, 오기, 그 밖에 대통령령으로 정하는 명백한 오류가 있음을 발견한 때에는 지체 없이 이를 정정하여야 한다.",
+      "quote_sha256": "69570cda404c5d2cf101dad5e781c7517053035ebe9762fe3f6687802d7c845b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제31243호",
+      "promulgated_on": "2020-12-08",
+      "effective_on": "2020-12-10",
+      "mst": "223905",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=223905&efYd=20201210&target=law&type=XML&OC=law",
+      "article": "제70조제2항",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 국토교통부장관은 법 제22조제8항에 따라 비주거용 집합부동산가격의 오류를 정정하려는 경우에는 중앙부동산가격공시위원회의 심의를 거쳐 정정사항을 결정ㆍ공시하여야 한다. 다만, 틀린 계산 또는 오기의 경우에는 중앙부동산가격공시위원회의 심의를 거치지 아니할 수 있다.",
+      "quote_sha256": "3ac4423a20de7778dbc1c90e39b0704eda6554bc029872785d1cbb36755e1df9",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=law&type=XML&OC=law",
+      "article": "제70조제2항",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 국토교통부장관은 법 제22조제8항에 따라 비주거용 집합부동산가격의 오류를 정정하려는 경우에는 중앙부동산가격공시위원회의 심의를 거쳐 정정사항을 결정ㆍ공시하여야 한다. 다만, 틀린 계산 또는 오기의 경우에는 중앙부동산가격공시위원회의 심의를 거치지 아니할 수 있다.",
+      "quote_sha256": "3ac4423a20de7778dbc1c90e39b0704eda6554bc029872785d1cbb36755e1df9",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2024-04-06 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5; O=참ㆍ해당, X=거짓ㆍ비해당, ?=미확정, -=현행 일반 근거 폐지): OXOOO → OXOOO.",
+    "문항은 공시 실시 여부가 아니라 법령이 정한 비주거용 부동산가격 공시 체계를 묻는다."
+  ],
+  "content_sha256": "fbbe082b8d5a3d7645438a5130b29c4d31f56395a2c1d6bf53d73e38421551a1"
+}

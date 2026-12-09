@@ -1,0 +1,189 @@
+{
+  "status": "valid",
+  "answer": 3,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "82⑵",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑵ 금융원가",
+      "quote_sha256": "1e189403296010333acbb1f21d23024c18c129c325d210ee3f5d4cbee5d28747",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "82⑷",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑷ 법인세비용",
+      "quote_sha256": "e7c34f0e91d4fba959876fb35fe7839ab3a728f395ab61d1d050468492817eef",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "104",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "비용을 기능별로 분류하는 기업은 감가상각비, 기타 상각비와\n종업원급여비용을 포함하여 비용의 성격에 대한 추가 정보를\n공시한다.",
+      "quote_sha256": "7ab2594778933cfdea1a03e0b6d019d6374167be75b719aea1a960249d49c361",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1105",
+      "paragraph": "33⑴",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990975&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "다음의 합계를 포괄손익계산서에 단일금액으로 표시한다.\n㈎ 세후 중단영업손익",
+      "quote_sha256": "4866c3a42b828188e96fdf9d70f3fa0150364acc7cfe5308ea21c7951f626b68",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1001",
+      "paragraph": "82⑶",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993094&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "지분법 적용대상인 관계기업과 공동기업의 당기순손익에 대\n한 지분",
+      "quote_sha256": "4f58e0d56ccf228893a51913dca8a62432d437f7057eced18472a8c99ef859be",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2011-04-29(공고일, 00.tex에서 K-IFRS 계속 적용), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1001 문단 82·99~104; 1105 문단 33 — KASB 2010년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 별도 표시 ①②④⑤, ③은 기능별 표시 시 성격 정보로 추가 공시할 수 있어 계산서 자체 별도항목 의무 아님. 제1118호는 2027년부터, 현재는 1001."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "7bde9015c02007866954f320c2229ae3af3bc646a8f0f7f937d8bbb3c88d6550",
+  "context_sha256": "2244d4af363c266bd84c416ff862bacd991152f61ce18ae2952ce7c0a24685b9",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "pending_amendments": [
+    {
+      "type": "standard",
+      "standard_number": "1118",
+      "paragraph": "C1",
+      "amendment_year": 2025,
+      "effective_on": "2027-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49992586&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이 기준서는 2027년 1월 1일 이후 최초로 시작하는 회계연도부터\n적용하며 조기 적용을 허용한다.",
+      "quote_sha256": "5a50624f05c049ef609c1b945d5146fb200cfdec4ab96e8920f3791f8851d011",
+      "supports": [],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "promulgated_on": "2025-11-21"
+    }
+  ],
+  "content_sha256": "887f6e78b92aaaa934a277306d10bd7689f6c4d3987e9684466a3a46977d07d5"
+}

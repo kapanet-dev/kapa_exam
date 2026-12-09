@@ -1,0 +1,177 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "d8ddf429316ca0a471296e9a7b13e0ae1137af085d7cbe880ecc752106e283af",
+  "context_sha256": "a766fd5402a9b22322897e711551064d1f1092286816318257a1ccadb682170d",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "31",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "재평가일의 공정가치에서 이후의 감가상각누계액과 손상차\n손누계액을 차감한 재평가금액을 장부금액으로 한다.",
+      "quote_sha256": "3553cae9af1fe89f0886d4b7e650bf19ebd5ae76284622af32241b0d84c7004c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "50",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "유형자산의 감가상각대상금액은 내용연수에 걸쳐 체계적인 방법\n으로 배분한다.",
+      "quote_sha256": "34aa68144c94e806206f2909360a37ef5bb9b6caa11661dfbffa10ef4108e156",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "39",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 증가액은\n기타포괄손익으로 인식하고 재평가잉여금의 과목으로 자본에 가\n산한다.",
+      "quote_sha256": "981e664f0c0c4f32fe44698f29b2ac69efcc21fd52ae6a6c3f7ac06f1cb25d95",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "35",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "투자부동산의 공정가치 변동으로 발생하는 손익은 발생한 기간의 당\n기손익에 반영한다",
+      "quote_sha256": "f514c82109b5d07f15243f900292c5f9f1a99936b72c0cc252de61f735329a2a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2024-04-06 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점: A 1년 말 감가 후 8,000, 9,000까지 OCI 1,000. 2년 감가 9,000/4=2,250, 이후 재평가증가 전액 OCI → 당기 −2,250. B 11,000−9,000=+2,000 당기, ③.",
+    "판본 대조 — KASB 2009년 말·2023년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9570&fileSeq=1) 및 현행 제1016호 31·39·50과 제1040호 35의 재평가·상각·당기손익 인식 인용 구절을 대조했다. 공정가치 정의 및 후속 리스 개정이 해당 발췌를 바꾸지 않았다."
+  ],
+  "content_sha256": "9982e95270d20ba024f12d57d4f6268261afaed777bdc0d439ae8ab193d63c83"
+}

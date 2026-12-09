@@ -1,0 +1,436 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "d509e57a5b340929b56a562eba606e8331a9bf8cacf0ec163e7c8538088b1ec4",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제1호",
+      "promulgation_number": "대통령령 제23502호",
+      "promulgated_on": "2012-01-06",
+      "effective_on": "2003-01-01",
+      "mst": "121615",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=121615&efYd=20120201&target=eflaw&type=XML&OC=law",
+      "quote": "1. 교통시설 : 도로ㆍ철도ㆍ항만ㆍ공항ㆍ주차장ㆍ자동차정류장ㆍ궤도ㆍ운하, 자동차 및 건설기계검사시설, 자동차 및 건설기계운전학원",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "c480e2883945cab697d5e87099455d03f82266c2148a018706060fe22d71e9da",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제2호",
+      "promulgation_number": "대통령령 제23502호",
+      "promulgated_on": "2012-01-06",
+      "effective_on": "2003-01-01",
+      "mst": "121615",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=121615&efYd=20120201&target=eflaw&type=XML&OC=law",
+      "quote": "2. 공간시설 : 광장ㆍ공원ㆍ녹지ㆍ유원지ㆍ공공공지",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "f992fd39f0ec79118a372d4890a61df70598c63cb634c28c8016b40123406509",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제3호",
+      "promulgation_number": "대통령령 제23502호",
+      "promulgated_on": "2012-01-06",
+      "effective_on": "2003-01-01",
+      "mst": "121615",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=121615&efYd=20120201&target=eflaw&type=XML&OC=law",
+      "quote": "3. 유통ㆍ공급시설 : 유통업무설비, 수도ㆍ전기ㆍ가스ㆍ열공급설비, 방송ㆍ통신시설, 공동구ㆍ시장, 유류저장 및 송유설비",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "4f0e7cb3ade6e537e1462abc861e7b788d1db8c1af1cb9ae2c94e8f2bc052423",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제6호",
+      "promulgation_number": "대통령령 제23502호",
+      "promulgated_on": "2012-01-06",
+      "effective_on": "2003-01-01",
+      "mst": "121615",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=121615&efYd=20120201&target=eflaw&type=XML&OC=law",
+      "quote": "6. 보건위생시설 : 화장시설ㆍ공동묘지ㆍ봉안시설ㆍ자연장지ㆍ장례식장ㆍ도축장ㆍ종합의료시설",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "2d80c722a56d14dd412bce7344856e7371855c12b3386def037dc78983be2d9c",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제5호",
+      "promulgation_number": "대통령령 제23502호",
+      "promulgated_on": "2012-01-06",
+      "effective_on": "2003-01-01",
+      "mst": "121615",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=121615&efYd=20120201&target=eflaw&type=XML&OC=law",
+      "quote": "5. 방재시설 : 하천ㆍ유수지ㆍ저수지ㆍ방화설비ㆍ방풍설비ㆍ방수설비ㆍ사방설비ㆍ방조설비",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "5d4962a0f98e76b0c262166105900f4e19bd7a9e023c1286bc01d6d85a222f56",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제7호",
+      "promulgation_number": "대통령령 제23502호",
+      "promulgated_on": "2012-01-06",
+      "effective_on": "2003-01-01",
+      "mst": "121615",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=121615&efYd=20120201&target=eflaw&type=XML&OC=law",
+      "quote": "7. 환경기초시설 : 하수도ㆍ폐기물처리시설ㆍ수질오염방지시설ㆍ폐차장",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "72deef06f9cae7aad39cd1153f0421adab596eaa37c2eeece97e0bf17e6682ed",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제1호",
+      "promulgation_number": "대통령령 제36587호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2003-01-01",
+      "mst": "288857",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288857&efYd=20260918&target=eflaw&type=XML&OC=law",
+      "quote": "1. 교통시설 : 도로ㆍ철도ㆍ항만ㆍ공항ㆍ주차장ㆍ자동차정류장ㆍ궤도ㆍ차량 검사 및 면허시설",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "f359e1e9d6f0c5a7ed93d29cf8be23f7317c16ace9664f11bf665b6d4411a4a5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제2호",
+      "promulgation_number": "대통령령 제36587호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2003-01-01",
+      "mst": "288857",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288857&efYd=20260918&target=eflaw&type=XML&OC=law",
+      "quote": "2. 공간시설 : 광장ㆍ공원ㆍ녹지ㆍ유원지ㆍ공공공지",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "f992fd39f0ec79118a372d4890a61df70598c63cb634c28c8016b40123406509",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제3호",
+      "promulgation_number": "대통령령 제36587호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2003-01-01",
+      "mst": "288857",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288857&efYd=20260918&target=eflaw&type=XML&OC=law",
+      "quote": "3. 유통ㆍ공급시설 : 유통업무설비, 수도ㆍ전기ㆍ가스ㆍ열공급설비, 방송ㆍ통신시설, 공동구ㆍ시장, 유류저장 및 송유설비",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "4f0e7cb3ade6e537e1462abc861e7b788d1db8c1af1cb9ae2c94e8f2bc052423",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제6호",
+      "promulgation_number": "대통령령 제36587호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2003-01-01",
+      "mst": "288857",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288857&efYd=20260918&target=eflaw&type=XML&OC=law",
+      "quote": "6. 보건위생시설 : 장사시설ㆍ도축장ㆍ종합의료시설",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "066770ef888a313064d1a2cc9248f57409a6b3d3fe40eb1e8b7981c6a7dcd35b",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제7호",
+      "promulgation_number": "대통령령 제36587호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2003-01-01",
+      "mst": "288857",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288857&efYd=20260918&target=eflaw&type=XML&OC=law",
+      "quote": "7. 환경기초시설 : 하수도ㆍ폐기물처리 및 재활용시설ㆍ빗물저장 및 이용시설ㆍ수질오염방지시설ㆍ폐차장",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "4b2039875c53808ea4ccd13bc59344ce4a0ba266f3ff384124545c7468658a68",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제2조제1항제5호",
+      "promulgation_number": "대통령령 제36587호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2003-01-01",
+      "mst": "288857",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288857&efYd=20260918&target=eflaw&type=XML&OC=law",
+      "quote": "5. 방재시설 : 하천ㆍ유수지ㆍ저수지ㆍ방화설비ㆍ방풍설비ㆍ방수설비ㆍ사방설비ㆍ방조설비",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "5d4962a0f98e76b0c262166105900f4e19bd7a9e023c1286bc01d6d85a222f56",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "도시ㆍ군계획시설의 결정ㆍ구조 및 설치기준에 관한 규칙",
+      "article": "제136조제5호",
+      "promulgation_number": "국토교통부령 제1639호",
+      "promulgated_on": "2026-11-16",
+      "effective_on": "2003-01-01",
+      "mst": "291961",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291961&efYd=20261116&target=eflaw&type=XML&OC=law",
+      "quote": "5. 장례식장: 「장사 등에 관한 법률」 제29조제1항에 따른 장례식장을 말한다.",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "4fedf7111c666c3f3dd0e7599637448bcca29586413ac27629cb34dad27d858a",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "open_points": [
+    "진위(보기 순서): 출제 당시 X X X O X / 현행 원문 X X X O X.",
+    "출제 당시 기준: 제23회 공고일 2012-03-30 현재 시행 법령(시험일 2012-07-01).",
+    "장례식장이 현행 영의 목록에서 단독 명칭으로 열거되지 않지만 장사시설로 분류된다.",
+    "제정 시행령 제2조제1항과 부칙 제1조(https://www.law.go.kr/DRF/lawService.do?MST=7873&efYd=20030101&target=eflaw&type=XML&OC=law)에서 2003-01-01부터 공간시설 목록과 이 문항을 결정하는 시설 분류를 확인했다. 2012-02-01 및 2026-09-18 판본을 대조했다. 보건위생시설의 장례식장 분류는 2018-12-27 영·규칙 개정에서 집합 명칭 ‘장사시설’과 세부 정의로 나뉘었으나 이 문항의 분류는 그대로다. 교통·환경기초시설 목록의 다른 시설 명칭·범위 변경도 이 문항의 시설 분류를 바꾸지 않았다."
+  ],
+  "content_sha256": "009b054158bb4e4202fb57d1dbe71c605ade0c16f0dd8648685fb8960f855ae6",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": []
+}

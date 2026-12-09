@@ -1,0 +1,253 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "6880bd7f21eb119f12d6c13e9bb7ca7e250f58fb8fd7a12f56b44354668aa4fb",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2016-07-27",
+      "case_number": "2015다230020",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=183073",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 민법 제359조 전문은 \"저당권의 효력은 저당부동산에 대한 압류가 있은 후에 저당권설정자가 그 부동산으로부터 수취한 과실 또는 수취할 수 있는 과실에 미친다.\"라고 규정하고 있는데, 위 규정상 ‘과실’에는 천연과실뿐만 아니라 법정과실도 포함되므로, 저당부동산에 대한 압류가 있으면 압류 이후의 저당권설정자의 저당부동산에 관한 차임채권 등에도 저당권의 효력이 미친다.",
+      "quote_sha256": "50b46e3f852e350bde18a0d36a12683817bf8ff4f1b7a50841b19de7d406b934",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1988-02-23",
+      "case_number": "87다카600",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=104083",
+      "retrieved_at": "2026-11-21",
+      "quote": "다. 경매법원이 기존건물의 종물이라거나 부합된 부속건물이라고 볼 수 없는 건물에 대하여 경매신청된 기존건물의 부합물이나 종물로 보고서 경매를 같이 진행하여 경락허가를 하였다 하더라도 그 독립된 건물에 대한 경락은 당연무효이고 따라서 그 경락인은 위 독립된 건물에 대한 소유권을 취득할 수 없다.",
+      "quote_sha256": "0331185ce327bfa86302d76f338818be98230d7796126caea0d194d58245ccb8",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-08-22",
+      "case_number": "94다12722",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199085",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 구분건물의 전유부분만에 관하여 설정된 저당권의 효력은 대지사용권의 분리처분이 가능하도록 규약으로 정하는 등의 특별한 사정이 없는 한 그 전유부분의 소유자가 사후에라도 대지사용권을 취득함으로써 전유부분과 대지권이 동일 소유자의 소유에 속하게 되었다면, 그 대지사용권에까지 미치고 여기의 대지사용권에는 지상권 등 용익권 이외에 대지소유권도 포함된다.",
+      "quote_sha256": "fc9963a195092ae318ea38480c1c9b01548d71e9adf52a2535937b17404df87f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2002-10-25",
+      "case_number": "2000다63110",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194781",
+      "retrieved_at": "2026-11-21",
+      "quote": "[3] 건물의 증축 부분이 기존건물에 부합하여 기존건물과 분리하여서는 별개의 독립물로서의 효용을 갖지 못하는 이상 기존건물에 대한 근저당권은 민법 제358조에 의하여 부합된 증축 부분에도 효력이 미치는 것이므로 기존건물에 대한 경매절차에서 경매목적물로 평가되지 아니하였다고 할지라도 경락인은 부합된 증축 부분의 소유권을 취득한다.",
+      "quote_sha256": "e9808c2b094ab0c21093dd6a0515115ac954b9acdb5125365a1736e2018a6eec",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-07-14",
+      "case_number": "92다527",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=203077",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 민법 제358조 본문은 “저당권의 효력은 저당부동산에 부합된 물건과 종물에 미친다.”고 규정하고 있는바, 이 규정은 저당부동산에 종된 권리에도 유추적용되어 건물에 대한 저당권의 효력은 그 건물의 소유를 목적으로 하는 지상권에도 미친다고 보아야 할 것이다.",
+      "quote_sha256": "671353497b97f9fcb407d1d659671b58e3e7ff34dc23074ce8689f1da7bdfa97",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1988-02-23",
+      "case_number": "87다카600",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=104083",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 어느 건물이 주된 건물의 종물이기 위하여는 주된 건물의 경제적 효용을 보조하기 위하여 계속적으로 이바지 되어야 하는 관계가 있어야 한다.",
+      "quote_sha256": "9e6bca1f5c536e0b66ca19b5330f9dcb9d97983861de0992202d4ab78ab1e287",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1994-06-10",
+      "case_number": "94다11606",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=110358",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 저당권의 효력이 미치는 저당부동산의 종물이라 함은 민법 제100조가 규정하는 종물과 같은 의미로서, 어느 건물이 주된 건물의 종물이기 위하여는 주물의 상용에 이바지되어야 하는 관계가 있어야 하는바, 여기에서 주물의 상용에 이바지한다 함은 주물 그 자체의 경제적 효용을 다하게 하는 것을 말하는 것이며, 주물의 소유자나 이용자의 상용에 공여되고 있더라도 주물 그 자체의 효용과는 직접 관계없는 물건은 종물이 아니다.",
+      "quote_sha256": "f9ae0aae60951704c711226799cb33877d013a136a70af0dd9671267d96b9332",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제35회 시험일 2024-04-06 시행법을 적용한다. 공식 정답 2.",
+    "12345 순서(O 참·해당, X 거짓·비해당, ? 직접 판단 유보). 시험일: O X O O O / 2026-11-21: O X O O O.",
+    "2026-11-21 국가법령정보센터의 사건번호·쟁점별 조회와 상세 판결문에서 확인한 범위이다. 후속 판례의 전수 확인은 아니다."
+  ],
+  "content_sha256": "c8488173853a621a75ea19694549e0c6ffc45ff24fd4aab50bd4551fe0eaf69f"
+}

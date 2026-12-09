@@ -1,0 +1,212 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "as_of": "2026-11-21",
+  "revision": 1,
+  "issue_history": [],
+  "original_sha256": "ab3973ef950af651759a12eab099dfecc0b82464d495dbb1207937b81e981724",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "886fced5296d8a6249f83a7fdb729a0b4ff821c2b6a5791b7781c4a5f588e71a",
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "changes": [],
+  "basis": [
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제2조 제1항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①권리의 행사와 의무의 이행은 신의에 좇아 성실히 하여야 한다.",
+      "quote_sha256": "1b2cc0393fabf63c1a45420344420fdbf3e73ce735147abe3d01fd075fc24259",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2004-10-28",
+      "case_number": "2004다5556",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83528",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 강행법규에 위반한 자가 스스로 그 약정의 무효를 주장하는 것이 신의칙에 위반되는 권리의 행사라는 이유로 그 주장을 배척한다면, 이는 오히려 강행법규에 의하여 배제하려는 결과를 실현시키는 셈이 되어 입법 취지를 완전히 몰각하게 되므로 달리 특별한 사정이 없는 한 위와 같은 주장은 신의칙에 반하는 것이라고 할 수 없고, 한편 신의성실의 원칙에 위배된다는 이유로 그 권리의 행사를 부정하기 위해서는 상대방에게 신의를 공여하였다거나 객관적으로 보아 상대방이 신의를 가짐이 정당한 상태에 있어야 하며, 이러한 상대방의 신의에 반하여 권리를 행사하는 것이 정의관념에 비추어 용인될 수 없는 정도의 상태에 이르러야 한다.",
+      "quote_sha256": "28b065bbb15d08068dab4e4855b5463d9685d1a99a4ede61968588355c79b225",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2019-10-23",
+      "case_number": "2016므2510",
+      "en_banc": true,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=210411",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 후 남편이 친생부인을 주장하는 것은 민법 제852조의 취지에 반할 뿐만 아니라 선행행위와 모순되는 행위로서 신의성실의 원칙에 비추어 허용되지 않는다고 보아야 한다.",
+      "quote_sha256": "1cc192415f0a4500052537df10f468aaca3ab8ef09c886b051fc45f275ed3095",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2023-06-29",
+      "case_number": "2023다214993",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=240581",
+      "retrieved_at": "2026-11-21",
+      "quote": "일반 공중의 통행에 공용되는 도로 부지의 소유자가 이를 점유·관리하는 지방자치단체를 상대로 도로의 철거, 점유 이전 또는 통행금지를 청구하는 것이 권리남용에 해당하는지 여부(원칙적 적극)",
+      "quote_sha256": "c939729b8251bcf723e78f65861252fb59db5abf485c742875303568d1925abf",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2026-01-08",
+      "case_number": "2025다210092, 210093",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=615951",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 민법상 신의성실의 원칙은 법률관계의 당사자는 상대방의 이익을 배려하여 형평에 어긋나거나, 신뢰를 저버리는 내용 또는 방법으로 권리를 행사하거나 의무를 이행하여서는 아니 된다는 추상적 규범으로서, 신의성실의 원칙에 위배된다는 이유로 권리의 행사를 부정하기 위해서는 상대방에게 신의를 공여하였다거나 객관적으로 보아 상대방이 신의를 가짐이 정당한 상태에 있어야 하고, 이러한 상대방의 신의에 반하여 권리를 행사하는 것이 정의관념에 비추어 용인될 수 없는 정도의 상태에 이르러야 한다.",
+      "quote_sha256": "5b949c81d029c91267709c560c43e6e7ef6f353865c063c0827f974021643a57",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2023-06-29",
+      "case_number": "2023다214993",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=240581",
+      "retrieved_at": "2026-11-21",
+      "quote": "신의성실의 원칙에 반하는 것 또는 권리남용은 강행규정에 위배되는 것이므로 당사자의 주장이 없더라도 법원은 직권으로 판단할 수 있다",
+      "quote_sha256": "41f87184b56e6cadc4e5dc2cf2be3c2746dd879630976c32b788673a9766672d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "보기 ①–⑤ | 2009-07-05 원문(출제 의도): ○ ○ ○ × ○ | 2026-11-21 원문: ○ ○ ○ × ○ (○ 참, × 거짓, ? 미확정).",
+    "④는 강행법규 위반을 알았다는 한 사정으로 무효 주장을 막을 수 있다는 점에서 틀린다. ⑤는 권리행사 부정의 높은 문턱을 말한다.",
+    "현행성 탐색(2026-11-20): 국가법령정보센터 판례 전체검색. 검색어: 신의성실 강행법규 직권. 검색 결과의 부재 자체를 근거로 삼지 않았다.",
+    "민법 연혁 대조: 2008. 1. 1. 시행본과 2026. 3. 17. 시행본의 제2조 (같은 문언).",
+    "2026-11-21 국가법령정보센터: 친생부인(2016므2510), 도로 철거·인도(2023다214993), 채권관계의 권리행사(2004다5556)를 구별했다. 2025다210092 등은 추상적 규범인 신의칙을 신뢰 부여와 정의관념이라는 재판상 판단 기준으로 구체화한다."
+  ]
+}

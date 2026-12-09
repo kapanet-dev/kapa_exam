@@ -1,0 +1,158 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "e4bc0d20f7cd424cccaf47021d5769a56ca2db6c2434e031ed2686011ac9db37",
+  "context_sha256": "a766fd5402a9b22322897e711551064d1f1092286816318257a1ccadb682170d",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.4.1",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "이자수익은 금융자산의 총 장부금액에 유효이자율을 적용하는 유\n        효이자율법으로",
+      "quote_sha256": "714f2f89e1ebb5e315ce0f371190faf33aa7bab6d7aa0976dfca37469e147836",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "B5.5.33",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "해당 자산의 총 장부\n금액과 ⑵ 추정미래현금흐름을 최초 유효이자율로 할인한 현재가\n치의 차이로 측정한다.",
+      "quote_sha256": "973ff521a65452511b76c38ff17efa2477b62c27bb99776d153cd47f63afdf05",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "B5.5.33",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "조정금액은 손상차손(환입)으로 당기손익에\n인식한다.",
+      "quote_sha256": "d871b5ccc824e0e655c87b77408b7345f390e70744e9c69dd58f46c7b5917086",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2024-04-06 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점: 취득가=80×3.1698+1,000×0.6830=936.584, 이자수익=93.658(기초 비손상), 총장부 950.242; 예상현금흐름 현재가치=50×2.4868+800×0.7513=725.38; 손상 약 224.862, 이자 상계 후 131.204 감소로 ③(132 감소)이 가장 가까움. 기별 원 단위 반올림(취득가 937, 이자 94, 총장부 951, 기대현가 725) 시 손상 226, 순손실 132. ECL 규정은 2026 변경 대상 아님.",
+    "판본 대조 — 제1109호 5.4.1·B5.5.33의 발췌는 시험 전 KASB 2023년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9570&fileSeq=1) 및 현행에 공통된다. 7.1.1(2018-01-01) 적용 문언으로 2026년 개정 대상과 구분한다."
+  ],
+  "content_sha256": "e67c06b36981088b6d7b05c468d2a0d33a0165e5fd22b107ea3aa0814930d313"
+}

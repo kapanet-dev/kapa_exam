@@ -1,0 +1,379 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "20870c99050511fb6aadaeaa910b5d783efcb47af1074763d977d9de9c76b61c",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 3,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제272조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J272:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "합유물을 처분 또는 변경함에는 합유자 전원의 동의가 있어야 한다. 그러나 보존행위는 각자가 할 수 있다.",
+      "quote_sha256": "557fcec50dd7acdc47113e6a939b32638bf263128699c34c77cb960de7e5e5c8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제272조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J272:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "합유물을 처분 또는 변경함에는 합유자 전원의 동의가 있어야 한다. 그러나 보존행위는 각자가 할 수 있다.",
+      "quote_sha256": "557fcec50dd7acdc47113e6a939b32638bf263128699c34c77cb960de7e5e5c8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제265조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J265:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유물의 관리에 관한 사항은 공유자의 지분의 과반수로써 결정한다. 그러나 보존행위는 각자가 할 수 있다.",
+      "quote_sha256": "a88868092a681bb4e8a117cdf6aaa4d7b3d8ba0f54c35d91cf284f7d917f8b71",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제265조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J265:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유물의 관리에 관한 사항은 공유자의 지분의 과반수로써 결정한다. 그러나 보존행위는 각자가 할 수 있다.",
+      "quote_sha256": "a88868092a681bb4e8a117cdf6aaa4d7b3d8ba0f54c35d91cf284f7d917f8b71",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제276조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J276:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①총유물의 관리 및 처분은 사원총회의 결의에 의한다.",
+      "quote_sha256": "ba3606ff22f456a6d63409673b6344f2faa64fba4acf4800aaa7be7b050fe319",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제276조 제1항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J276:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①총유물의 관리 및 처분은 사원총회의 결의에 의한다.",
+      "quote_sha256": "ba3606ff22f456a6d63409673b6344f2faa64fba4acf4800aaa7be7b050fe319",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2020-05-21",
+      "case_number": "2018다287522",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=226319",
+      "retrieved_at": "2026-11-21",
+      "quote": "(가) 공유물의 소수지분권자인 피고가 다른 공유자와 협의하지 않고 공유물의 전부 또는 일부를 독점적으로 점유하는 경우 다른 소수지분권자인 원고가 피고를 상대로 공유물의 인도를 청구할 수는 없다고 보아야 한다. 상세한 이유는 다음과 같다.",
+      "quote_sha256": "30a53ad8a62e6ff94839f6d6ec9b31fcf077727c22d3eaad0a6d6328aed7dec8",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2010-02-11",
+      "case_number": "2009다83650",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=215483",
+      "retrieved_at": "2026-11-21",
+      "quote": "총유물의 보존에 있어서는 공유물의 보존에 관한 민법 제265조의 규정이 적용될 수 없고, 특별한 사정이 없는 한 민법 제276조 제1항의 규정에 따라 사원총회의 결의를 거쳐야 하므로, 법인 아닌 사단인 종중이 그 총유재산에 대한 보존행위로서 소송을 하는 경우에도 특별한 사정이 없는 한 종중 총회의 결의를 거쳐야 한다.",
+      "quote_sha256": "5f50651803a49d42c6d775b92054d2f82d1dc61f240fdeb4432fbe777f58eb67",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-05-12",
+      "case_number": "2005다1827",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193771",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유자 간의 공유물에 대한 사용수익·관리에 관한 특약은 공유자의 특정승계인에 대하여도 당연히 승계된다고 할 것이나, 민법 제265조는 \"공유물의 관리에 관한 사항은 공유자의 지분의 과반수로써 결정한다.\"라고 규정하고 있으므로, 위와 같은 특약 후에 공유자에 변경이 있고 특약을 변경할 만한 사정이 있는 경우에는 공유자의 지분의 과반수의 결정으로 기존 특약을 변경할 수 있다.",
+      "quote_sha256": "792d0fb7c2abad1b0d439411fd8db1395b38e192b403dbaad47a8d0d82ae928d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1997-09-09",
+      "case_number": "96다16896",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196885",
+      "retrieved_at": "2026-11-21",
+      "quote": "합유지분 포기가 적법하다면 그 포기된 합유지분은 나머지 잔존 합유지분권자들에게 균분으로 귀속하게 되지만 그와 같은 물권변동은 합유지분권의 포기라고 하는 법률행위에 의한 것이므로 등기하여야 효력이 있고 지분을 포기한 합유지분권자로부터 잔존 합유지분권자들에게 합유지분권 이전등기가 이루어지지 아니하는 한 지분을 포기한 지분권자는 제3자에 대하여 여전히 합유지분권자로서의 지위를 가지고 있다고 보아야 한다.",
+      "quote_sha256": "8f51742467dd7c85f205fa2f72cc53bcab6851386c81d7ba794bf9bfb86dc87a",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1994-02-08",
+      "case_number": "93다42986",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199763",
+      "retrieved_at": "2026-11-21",
+      "quote": "3.  따라서 원고의 이 사건 각 토지에 대한 공유지분권이전등기가 위와 같은 상호 명의신탁의 관계에 있는 것이라 하더라도, 원고는 공유자 아닌 피고에 대한 관계에 있어서는 그 토지 전부에 대하여 공유자로서의 지위에 있다고 할 것이어서 공유물의 보존행위로서 자신이 매수하지 아니한 부분에 대하여서 까지도 방해배제를 구할 수 있다 할 것이므로, 원심판결은 그 설시에 있어 다소 미흡한 점이 있으나 원고의 방해배제청구를 인용한 결론에 있어서는 정당하고, 거기에 소론과 같이 구분소유의 법률관계에 관한 법리를 오해한 위법이 있다고 할 수 없고, 원심이 원고의 이 사건 각 토지에 대한 공유지분권이전등기가 상호 명의신탁의 방법에 의해 이루어진 것인지의 여부나 원고가 이 사건 각 토지 중 어느 부분을 특정하여 매수한 것인지에 관하여 설시하지 아니하였다고 하여 판결결과에 영향을 미치는 심리미진이 있다고 할 수 없다.",
+      "quote_sha256": "ddd3681acfba0548686f3833306e907c90f7c49a3af99a32a03903455a386f0b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-09-15",
+      "case_number": "2004다44971",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193859",
+      "retrieved_at": "2026-11-21",
+      "quote": "법인 아닌 사단의 구성원 개인이 총유재산의 보존을 위한 소를 제기할 수 있는지 여부(소극)",
+      "quote_sha256": "8b5dbf7e8701dd65e65ac97977fb754e0a882c637a4f68296c2877849ab5c22f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "content_sha256": "4e067450ec4a5cca1c9b19ea99c95766706ab52f493a87c996db8ccba411242c",
+  "open_points": [
+    "원문 판단(①–⑤) | 출제 당시: 거짓 · 거짓 · 참 · 거짓 · 거짓 | 2026-11-21: 거짓 · 거짓 · 참 · 거짓 · 거짓.",
+    "2018다287522 전합은 다른 소수지분권자에 대한 인도청구를 제한한다. ②는 공유자가 아닌 제3자에 대한 방해배제다.",
+    "확인 경로(2026-11-21): 국가법령정보센터 판례 원문·쟁점 검색. 대조 사건: 2018다287522, 2009다83650, 2005다1827, 96다16896, 93다42986, 2004다44971."
+  ]
+}

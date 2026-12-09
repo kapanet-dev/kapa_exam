@@ -1,0 +1,189 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "250aa8911eecb2b99ca495cedc76326ba9101042c71c0f618a587f3a9857f0fa",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2004-05-28",
+      "case_number": "2003다70041",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83274",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 강제집행을 면할 목적으로 부동산에 허위의 근저당권설정등기를 경료하는 행위는 민법 제103조의 선량한 풍속 기타 사회질서에 위반한 사항을 내용으로 하는 법률행위로 볼 수 없다.",
+      "quote_sha256": "1dae135148a29940c50c54c960605c329c822ae63de669d473a027c74aaa1d10",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1998-02-27",
+      "case_number": "97다45532",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=116380",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 대리인이 본인을 대리하여 매매계약을 체결함에 있어서 매매대상 토지에 관한 저간의 사정을 잘 알고 그 배임행위에 가담하였다면, 대리행위의 하자 유무는 대리인을 표준으로 판단하여야 하므로, 설사 본인이 미리 그러한 사정을 몰랐거나 반사회성을 야기한 것이 아니라고 할지라도 그로 인하여 매매계약이 가지는 사회질서에 반한다는 장애사유가 부정되는 것은 아니다.",
+      "quote_sha256": "ce5d152b734436b2b150c006deeebc4b6cbce80ff077fabd6f83333a41449d4e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-11-27",
+      "case_number": "92다7719",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=602673",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 민법 제103조에 의하여 무효로 되는 반사회질서행위는 법률행위의 목적인 권리의무의 내용이 선량한 풍속 기타 사회질서에 위반되는 경우뿐 아니라 그 내용 자체는 반사회질서적인것이 아니라고 하여도 법률적으로 이를 강제하거나 법률행위에 반사회질서적인 조건 또는 금전적 대가가 결부됨으로써 반사회질서적 성질을 띠게 되는 경우 및 표시되거나 상대방에게 알려진 법률행위의 동기가 반사회질서적인 경우를 포함하는바, 이상의 각 요건에 해당하지 아니하고 단지 법률행위의 성립과정에서 강박이라는 불법적 방법이 사용된데 불과한 때에는 강박에 의한 의사표시의 하자나 의사의 흠결을 이유로 효력을 논의할 수는 있을지언정 반사회질서의 법률행위로서 무효라고 할 수는 없다.",
+      "quote_sha256": "0a799fd7fd86702e0e2466ab99a463d4888349364e83d05f897f45be51c900cf",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2008-03-27",
+      "case_number": "2007다82875",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=69336",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 부동산 매매계약이 반사회적 법률행위에 해당하여 무효인 경우, 그에 터잡은 선의의 제3자 명의의 소유권이전등기 내지 담보권설정등기의 효력(무효)",
+      "quote_sha256": "2505f5ae410428d4eed7abce5676b0d6267c9be4b20577c0c0eaf8dc421dce7f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2015-07-23",
+      "case_number": "2015다200111",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=178858",
+      "retrieved_at": "2026-11-21",
+      "quote": "형사사건에 관한 성공보수약정이 선량한 풍속 기타 사회질서에 위배되는 것으로 평가할 수 있는지 여부(적극) 및 어느 법률행위가 선량한 풍속 기타 사회질서에 위반되어 무효인지 판단하는 기준 시점(=법률행위가 이루어진 때)과 판단 기준 / 종래 이루어진 보수약정이 성공보수 명목으로 되어 있는 경우, 민법 제103조에 의하여 무효라고 단정할 수 있는지 여부(소극) 및 이 판결 선고 후 체결된 성공보수약정의 효력(무효)",
+      "quote_sha256": "2dfea6455c0b06d6e96600eefe4bf103dbc00d205e175fea288d518d2c8e2158",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 3번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 OOXOO / 2026-11-21 OOXOO.",
+    "대리인이 배임에 적극 가담했다면 본인의 선의로 이중매매의 반사회성을 부정하지 못한다."
+  ],
+  "content_sha256": "86acd5d5e72eeb0108ee0a2802b87719440121899737914cb289672b4cc763ed"
+}

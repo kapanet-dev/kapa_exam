@@ -1,0 +1,273 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "5de036672fb47a7eb0e7965f611e6135415f166e3079f5a9f906cc0f103070ab",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-02-25",
+      "case_number": "2003다40668",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83706",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 질권의 목적이 된 채권이 금전채권인 때에는 질권자는 자기채권의 한도에서 질권의 목적이 된 채권을 직접 청구할 수 있고, 채권질권의 효력은 질권의 목적이 된 채권의 지연손해금 등과 같은 부대채권에도 미치므로 채권질권자는 질권의 목적이 된 채권과 그에 대한 지연손해금채권을 피담보채권의 범위에 속하는 자기채권액에 대한 부분에 한하여 직접 추심하여 자기채권의 변제에 충당할 수 있다.",
+      "quote_sha256": "62c36129b6cb0177d582eebdbe2458085f9f428615fc177b6a9fcb1fb5c482f4",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-12-22",
+      "case_number": "2003다55059",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=84212",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 질권의 목적인 채권의 양도행위는 민법 제352조 소정의 질권자의 이익을 해하는 변경에 해당되지 않으므로 질권자의 동의를 요하지 아니한다.",
+      "quote_sha256": "3c7b0912ae979ae2c40560bf2a7be0206b7d172a574df6b0f1f6a83373e9e297",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제331조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J331:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "질권은 양도할 수 없는 물건을 목적으로 하지 못한다.",
+      "quote_sha256": "976cc313153ec6ff0e12afdaf446b3c4b6574bb963528fe2cf1f756beee2069c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제338조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J338:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①질권자는 채권의 변제를 받기 위하여 질물을 경매할 수 있다.",
+      "quote_sha256": "c13181db87034a053607af534bf3d09d49c7dd47b48d0e6ebdd0e1851ef3480a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제333조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J333:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "수개의 채권을 담보하기 위하여 동일한 동산에 수개의 질권을 설정한 때에는 그 순위는 설정의 선후에 의한다.",
+      "quote_sha256": "abd82dfdf76eecff7ce17b813312664bec9b534ca2bf8fbc06279d65ac5461c8",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제331조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J331:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "질권은 양도할 수 없는 물건을 목적으로 하지 못한다.",
+      "quote_sha256": "976cc313153ec6ff0e12afdaf446b3c4b6574bb963528fe2cf1f756beee2069c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제338조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J338:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①질권자는 채권의 변제를 받기 위하여 질물을 경매할 수 있다.",
+      "quote_sha256": "c13181db87034a053607af534bf3d09d49c7dd47b48d0e6ebdd0e1851ef3480a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제333조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J333:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "수개의 채권을 담보하기 위하여 동일한 동산에 수개의 질권을 설정한 때에는 그 순위는 설정의 선후에 의한다.",
+      "quote_sha256": "abd82dfdf76eecff7ce17b813312664bec9b534ca2bf8fbc06279d65ac5461c8",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 3번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 OOXOO / 2026-11-21 OOXOO.",
+    "입질채권의 지연손해금에도 질권의 효력이 미친다. 입질채권 양도 자체에는 질권자의 동의를 요하지 않는다."
+  ],
+  "content_sha256": "dfe053de1be4ddd785cdfd659d4b327e263f2d40bdefdad7bb54f20f3800ffe9"
+}

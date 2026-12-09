@@ -1,0 +1,246 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "933506a9463f36a9be44f6da92f46159885a1663b3430d553aac44875821b6f5",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제247조 제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J247:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②소멸시효의 중단에 관한 규정은 전2조의 소유권취득기간에 준용한다.",
+      "quote_sha256": "48fbbf8affa2d5a703b607f2005c36972e1f18889c8674ce629ecedbdefed2f2",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제247조 제2항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J247:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②소멸시효의 중단에 관한 규정은 전2조의 소유권취득기간에 준용한다.",
+      "quote_sha256": "48fbbf8affa2d5a703b607f2005c36972e1f18889c8674ce629ecedbdefed2f2",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-02-10",
+      "case_number": "94다28468",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=94%EB%8B%A428468",
+      "retrieved_at": "2026-11-21",
+      "quote": "취득시효완성으로 인한 소유권이전등기청구권은 그 토지에 대한 점유가 계속되는 한 시효로 소멸하지 아니하고, 여기서 말하는 점유에는 직접점유뿐만 아니라 간접점유도 포함한다고 해석하여야 한다.",
+      "quote_sha256": "8d9ceb03a70b63d47789815ba5b76b5620207dfc7c4628b1e495678f0358dfb6",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1981-03-24",
+      "case_number": "80다1888",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=95691",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유물분할청구권은 공유관계에서 수반되는 형성권이므로 공유관계가 존속하는 한 그 분할청구권만이 독립하여 시효소멸될 수 없다.",
+      "quote_sha256": "ed6414595c539d154210cbac3dbf9839dbfdc7fa9e4104802fff6fafc661d4e9",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2016-09-28",
+      "case_number": "2015다65035",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=2015%EB%8B%A465035",
+      "retrieved_at": "2026-11-21",
+      "quote": "부당이득반환청구권으로서, 특별한 사정이 없는 한 소멸시효 기산점인 1996. 7. 1.부터 10년의 기간이 경과하면 시효로 소멸한다고 할 것이다.",
+      "quote_sha256": "43d199f2f59948fb17b73528826fa64f2f1ad8f1275eb60e53754b53eeda81b9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "91다34387",
+      "decision_on": "1991-11-26",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=203995",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산의 소유자 명의를 신탁한 자는 특별한 사정이 없는 한 언제든지 명의신탁을 해지하고 소유권에 기하여 신탁해지를 원인으로 한 소유권이전등기절차의 이행을 청구할 수 있는 것으로서, 이와 같은 등기청구권은 소멸시효의 대상이 되지 않는다.",
+      "quote_sha256": "c8ce5b9150d59b12f51988fa19c89affdda161dc36c68a900e6dcc2ae5d5d7ed",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "90다13420",
+      "decision_on": "1991-02-22",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=108183",
+      "retrieved_at": "2026-11-21",
+      "quote": "환매권의 행사로 발생한 소유권이전등기청구권은 위 기간 제한과는 별도로 환매권을 행사한 때로부터 일반채권과 같이 민법 제162조 소정의 10년의 소멸시효 기간이 진행되는 것이지, 위 제척기간 내에 이를 행사하여야 하는 것은 아니다.",
+      "quote_sha256": "c2321cd76dd685a8faa6e29cafbac37c277e9c2b38079c6322afabf9eefead55",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "출제 적용일 2012-03-30(공고일), 시험일 2012-07-01. 공식 정답 4.",
+    "2026-11-21 국가법령정보센터에서 2023다240299 전원합의체 다수의견을 대조. 채무승인으로 시효이익 포기를 추정하는 법리를 변경한 것이지 이 문항의 기산점·시효중단 법리를 바꾼 것이 아니다.",
+    "국가법령정보센터 민법 연혁: 공고일 시행본(법률 제9650호, 2009-08-09 시행)과 기준일 시행본(법률 제21454호, 2026-03-17 시행)의 해당 항을 대조. 판본 시행일과 각 규정의 신설일을 구분한다.",
+    "①–⑤ 공고일 OOOXO / 현행 원문 OOOXO (O=참·해당, X=거짓·비해당, ?=미확정).",
+    "90다13420: 환매권 행사로 발생한 등기청구권에는 형성권의 제척기간과 별도로 소멸시효가 진행된다. ①은 소유권에 기한 경우로 한정된다.",
+    "2026-11-21 국가법령정보센터 판례 상세·precSc: 90다13420 사건번호로 후속 판시 92다4666·92다4673 본문을 대조했다. 두 판결 모두 등기청구권의 소멸시효와 환매권의 제척기간을 구별한다."
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "content_sha256": "33e5a46b39df4c275a185d42dfbcc0f4f3ff726ae4944a7098c3b33efa3aea2a",
+  "issue_history": []
+}

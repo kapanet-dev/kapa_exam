@@ -1,0 +1,29 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "as_of": "2026-11-21",
+  "original_sha256": "d77a007d3f3a3bb49c7e56d55ef15b1cbeec50f14f25c04f3fd90c5d8f11a34d",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "536d59bd63088fa667f37220555d463d1fbaada27c76ef0167b4a856c70f3644",
+  "changes": [],
+  "basis": [],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "no_external_dependency": true,
+  "no_external_dependency_reason": "한계저감비용과 한계피해비용을 같은 잔존 배출량의 함수로 비교한다. 40−2Q=3Q의 해는 Q=8이며 그때 한계저감비용은 24이다.",
+  "open_points": [
+    "다듬기 후보(선택): Q는 저감한 양이 아니라 저감 후 남은 배출량이며, 한계저감비용은 그 지점에서 추가로 줄이는 비용임을 명시. 철회 이유: 문두가 Q를 배출량으로 정의한다. 이를 저감량으로 바꾸어 읽을 근거가 없다.",
+    "문구 재선별: model:gpt-6.2-astra (원작성자 유지)."
+  ]
+}

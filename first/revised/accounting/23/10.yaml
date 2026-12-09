@@ -1,0 +1,164 @@
+{
+  "status": "valid",
+  "answer": 4,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1008",
+      "paragraph": "14",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993093&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "신뢰성 있고 더 목적적합한 정보를 제공하는 경우",
+      "quote_sha256": "47bd32349bfa673772f2dd7b7cd3af99ff307da5f994510266284b8fd5233f71",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1008",
+      "paragraph": "13",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993093&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "유사한 거래,\n기타 사건 및 상황에는 동일한 회계정책을 선택하여 일관성 있게\n적용한다.",
+      "quote_sha256": "ae981d4b04f2b55b4b644b3f98b8fc1e4c8a0503d124fdcbc028603d8460d1ea",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1008",
+      "paragraph": "16⑴",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993093&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "과거에 발생한 거래와 실질이 다른 거래, 기타 사건 또는 상황\n에 대하여 다른 회계정책을 적용하는 경우",
+      "quote_sha256": "088057eba7bc38befe68e89542f12653909facb1a3dd88370e53a6705ecf1d52",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1008",
+      "paragraph": "25",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993093&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "실무적으로 적용할\n수 있는 가장 이른 날부터 새로운 회계정책을 전진적용하여 비교\n정보를 재작성한다.",
+      "quote_sha256": "abbba3bdceabde92dcf86b9ea4d718b533248eec744e3554272bd38bcde4826a",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1008",
+      "paragraph": "43",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993093&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "특정기간에 미치는 오류의 영향이나 오류의 누적효\n과를 실무적으로 결정할 수 없는 경우를 제외하고는 소급재작성\n에 의하여 수정한다.",
+      "quote_sha256": "57d898f9e34e8367e0ff52f42e60fcacd25ddeba49d4aee4731b8a3438935df0",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2012-03-30(공고일, 00.tex에서 K-IFRS 계속 적용), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1008 문단 13~16·25·42~43 — KASB 2011년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=587&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ①○ ②○ ③○ ④× ⑤○. ④는 누적효과 산정 불능이면 가장 이른 실무적 시점부터 전진적용, 소급적용 아님. 회계추정치 정의 개정은 여기에 영향 없음."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "9b710249ddb45a6aa80ca5d9efff1ba7f19c5517a54673419a2196b30beb0fe4",
+  "context_sha256": "2b4a0f1f0fff5da2fd4b0dd7cf0796b6df85977e95bfbf2ba1c918ecb6aba515",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "82c01ce3cc5ae9cde8622cb4cb3a7ff4e43522f847e6296eddffdbf9256d084f"
+}

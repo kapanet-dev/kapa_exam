@@ -1,0 +1,158 @@
+{
+  "status": "valid",
+  "answer": 2,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "부록 A 리스의 내재이자율",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "리스료 및 무보증잔존가치의 현재가치 합계액을 다\n음 ㈎와 ㈏의 합계액과 동일하게 하는 할인율\n㈎ 기초자산의 공정가치\n㈏ 리스제공자의 리스개설직접원가",
+      "quote_sha256": "f8c975be35cb82b1cf141b8a39facd211b7436eb980a47ceaf4e7de61a1ca03e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "부록 A 리스료",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "리스제공자의 경우에 리스료는 잔존가치보증",
+      "quote_sha256": "e49192d92eb100cb0dd1387a946e48be6097b8b9540a03bdc7fd274581e3b3ab",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "69",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "스개설직접원가는 리스순투자의 최초 측정치에 포함",
+      "quote_sha256": "302bcda8392473da644955ab60f91296769094e28e91e2414f3ba31d63a3d015",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2013-06-29(등록부상 시험일, 00.tex에서 K-IFRS 계속 적용), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1017 문단 4·36·38 — KASB 2012년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=628&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ②. 제공자의 내재이자율 정의 사용: 150,000×2.4868+(30,000+20,000)×0.7513=410,585 = 기초자산 FV + 개설직접원가 50,000. 따라서 360,585. 이용자의 보증 잔존가치 예상지급액 규칙과 다르다."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "25cd4e3ef535b0094b7f2462cec18e5aeff0faa587f7f3e5155f366f5b9cca79",
+  "context_sha256": "36c7c8fb42c765f2eacc92a2c1fb13bc29ca7ccaa3d4aac0e0f61833372782c4",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "c8e20d20845e7b1dcdbce803be2a5d05ed013e93e67b1b6956138af89b00949f"
+}

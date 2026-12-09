@@ -1,0 +1,358 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "11e3051a487b30e3ac07b1df4a509fa532efa84eac282eafdd1275666ac149e0",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "527a1acce3a1ce148ad7203dd10a7d4a0e73f9b2236b367e2a05a03e9ab98e41",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제87조",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284007",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284007&efYd=20260701#J87:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "다음 각 호의 어느 하나에 해당하는 자는 이 법에 따라 토지소유자가 하여야 하는 신청을 대신할 수 있다. 다만, 제84조에 따른 등록사항 정정 대상토지는 제외한다.",
+      "quote_sha256": "59c9ad1b72e79447c87437d7e48cd055d4924700706702cd0b36bee46706e257",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제87조제2호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284007",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284007&efYd=20260701#J87:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 국가나 지방자치단체가 취득하는 토지인 경우: 해당 토지를 관리하는 행정기관의 장 또는 지방자치단체의 장",
+      "quote_sha256": "6f1af59c4f9331c56666fc9344dd341e0935813769635ed58869f8c4601a6814",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제87조",
+      "promulgation_number": "법률 제16812호",
+      "promulgated_on": "2019-12-10",
+      "effective_on": "2020-06-11",
+      "mst": "212251",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=212251&efYd=20200611#J87:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "다음 각 호의 어느 하나에 해당하는 자는 이 법에 따라 토지소유자가 하여야 하는 신청을 대신할 수 있다. 다만, 제84조에 따른 등록사항 정정 대상토지는 제외한다.",
+      "quote_sha256": "59c9ad1b72e79447c87437d7e48cd055d4924700706702cd0b36bee46706e257",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제87조제2호",
+      "promulgation_number": "법률 제16812호",
+      "promulgated_on": "2019-12-10",
+      "effective_on": "2020-06-11",
+      "mst": "212251",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=212251&efYd=20200611#J87:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 국가나 지방자치단체가 취득하는 토지인 경우: 해당 토지를 관리하는 행정기관의 장 또는 지방자치단체의 장",
+      "quote_sha256": "6f1af59c4f9331c56666fc9344dd341e0935813769635ed58869f8c4601a6814",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제87조제3호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284007",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284007&efYd=20260701#J87:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 「주택법」에 따른 공동주택의 부지인 경우: 「집합건물의 소유 및 관리에 관한 법률」에 따른 관리인(관리인이 없는 경우에는 공유자가 선임한 대표자) 또는 해당 사업의 시행자",
+      "quote_sha256": "f5c10cc739606b70d9f08d19b0304d7b16d6d97f81b17c0064195ebe58e7270d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제87조제3호",
+      "promulgation_number": "법률 제16812호",
+      "promulgated_on": "2019-12-10",
+      "effective_on": "2020-06-11",
+      "mst": "212251",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=212251&efYd=20200611#J87:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 「주택법」에 따른 공동주택의 부지인 경우: 「집합건물의 소유 및 관리에 관한 법률」에 따른 관리인(관리인이 없는 경우에는 공유자가 선임한 대표자) 또는 해당 사업의 시행자",
+      "quote_sha256": "f5c10cc739606b70d9f08d19b0304d7b16d6d97f81b17c0064195ebe58e7270d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제87조제4호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284007",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284007&efYd=20260701#J87:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 「민법」 제404조에 따른 채권자",
+      "quote_sha256": "a1377a58d184d47997194611e8a2ac348cbabc8302df0795de1b7464f7d35a4f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제87조제4호",
+      "promulgation_number": "법률 제16812호",
+      "promulgated_on": "2019-12-10",
+      "effective_on": "2020-06-11",
+      "mst": "212251",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=212251&efYd=20200611#J87:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 「민법」 제404조에 따른 채권자",
+      "quote_sha256": "a1377a58d184d47997194611e8a2ac348cbabc8302df0795de1b7464f7d35a4f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제87조제1호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284007",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284007&efYd=20260701#J87:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 공공사업 등에 따라 학교용지ㆍ도로ㆍ철도용지ㆍ제방ㆍ하천ㆍ구거ㆍ유지ㆍ수도용지 등의 지목으로 되는 토지인 경우: 해당 사업의 시행자",
+      "quote_sha256": "b79663159b6f17e8aba08f0a2d742f5ada6fda8a698c8c42981613406625d89b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제87조제1호",
+      "promulgation_number": "법률 제16812호",
+      "promulgated_on": "2019-12-10",
+      "effective_on": "2020-06-11",
+      "mst": "212251",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=212251&efYd=20200611#J87:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 공공사업 등에 따라 학교용지ㆍ도로ㆍ철도용지ㆍ제방ㆍ하천ㆍ구거ㆍ유지ㆍ수도용지 등의 지목으로 되는 토지인 경우: 해당 사업의 시행자",
+      "quote_sha256": "b79663159b6f17e8aba08f0a2d742f5ada6fda8a698c8c42981613406625d89b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "진위 비교(시험일 2020-06-13 → 2026-11-21, 보기 또는 개별 명제 순서): ○×○○○ → ○×○○○",
+    "지방자치단체가 취득하는 토지의 대위신청권자는 지방지적위원회가 아니라 해당 지방자치단체의 장이다."
+  ]
+}

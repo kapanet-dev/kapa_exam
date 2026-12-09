@@ -1,0 +1,1046 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "98d0c14fb91a949ce08b520296bb8723a0ac8a1593158868519524cc0ee79d0a",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제86조제1항",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276935",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276935&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 「도시개발법」에 따른 도시개발사업, 「농어촌정비법」에 따른 농어촌정비사업, 그 밖에 대통령령으로 정하는 토지개발사업의 시행자는 대통령령으로 정하는 바에 따라 그 사업의 착수ㆍ변경 및 완료 사실을 지적소관청에 신고하여야 한다.",
+      "quote_sha256": "8b9fcc5f2e0c4110307c286bb857538c8f3084b3ff130643b0aa23e3e4a03c08",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제4호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2026-03-24",
+      "mst": "284677",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284677&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 「도시 및 주거환경정비법」에 따른 정비사업",
+      "quote_sha256": "c893ed6398a9dd76f84405002d769393eb812a6642fe60b361b938ba68641fce",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제5호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2026-03-24",
+      "mst": "284677",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284677&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 「지역 개발 및 지원에 관한 법률」에 따른 지역개발사업",
+      "quote_sha256": "3839deec1b4fc903878ac0ba4f02d13f9b91dce28741908a45914ec5722946c0",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제13호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2026-03-24",
+      "mst": "284677",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284677&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "13. 「도로법」에 따른 고속국도 및 일반국도 건설사업",
+      "quote_sha256": "89d18533cf6a11061959a9853f50f589e2bbb559ddb9f4d6803eaab263be512a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2026-03-24",
+      "mst": "284677",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284677&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제86조제1항에서 \"대통령령으로 정하는 토지개발사업\"이란 다음 각 호의 사업을 말한다. <개정 2010.10.14, 2013.3.23, 2014.1.17, 2014.4.29, 2014.12.30, 2015.12.28, 2019.3.12, 2020.7.28>",
+      "quote_sha256": "529257ecd6366d0f69c67afeff950c429911ccd0697cfad9f2ef7b326631e8a4",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제1호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2026-03-24",
+      "mst": "284677",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284677&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 「주택법」에 따른 주택건설사업",
+      "quote_sha256": "94b753a73bd9eb9c8a301b9f7e7894c6ac89330a810815f24043cca447a349d9",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제2호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2026-03-24",
+      "mst": "284677",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284677&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 「택지개발촉진법」에 따른 택지개발사업",
+      "quote_sha256": "b51b54b793543da4fa6338a05ff7fd117f299912c0899d20e67c94d88cb8f4be",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제3호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2026-03-24",
+      "mst": "284677",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284677&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 「산업입지 및 개발에 관한 법률」에 따른 산업단지개발사업",
+      "quote_sha256": "ef108efed043096282d2811be5176dd9741231b823f476c678c3118b330f5a94",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제6호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2026-03-24",
+      "mst": "284677",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284677&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "6. 「체육시설의 설치ㆍ이용에 관한 법률」에 따른 체육시설 설치를 위한 토지개발사업",
+      "quote_sha256": "3a14289ddd27e4cd789acddf8340969fc9ce9d2c99a0b4557d9d266078e72719",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제7호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2026-03-24",
+      "mst": "284677",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284677&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. 「관광진흥법」에 따른 관광단지 개발사업",
+      "quote_sha256": "077f37760cace0e63d97c74e19a215c45fa6dcd65f815a1d9ef26cd3c965941b",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제8호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2026-03-24",
+      "mst": "284677",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284677&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "8. 「공유수면 관리 및 매립에 관한 법률」에 따른 매립사업",
+      "quote_sha256": "5c26a3a2f9182669a2ccf55e0fb11a044e39041fedee74f571de5e94b98bceb9",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제9호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2026-03-24",
+      "mst": "284677",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284677&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "9. 「항만법」, 「신항만건설촉진법」에 따른 항만개발사업 및 「항만 재개발 및 주변지역 발전에 관한 법률」에 따른 항만재개발사업",
+      "quote_sha256": "4b857cfdeebc6c8c1c2f2283a32481d6615e6d6413c83c9b6c46cc461fdc4642",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제10호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2026-03-24",
+      "mst": "284677",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284677&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "10. 「공공주택 특별법」에 따른 공공주택지구조성사업",
+      "quote_sha256": "00ca31afa1789557e417bd190832896b6f98890833d02089b9c0aa3de447d08e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제11호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2026-03-24",
+      "mst": "284677",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284677&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "11. 「물류시설의 개발 및 운영에 관한 법률」 및 「경제자유구역의 지정 및 운영에 관한 특별법」에 따른 개발사업",
+      "quote_sha256": "04545bcebfd2d16c65729dda2f72979cf22b8547fdd8a7102f462fdb4466c81b",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제12호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2026-03-24",
+      "mst": "284677",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284677&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "12. 「철도의 건설 및 철도시설 유지관리에 관한 법률」에 따른 고속철도, 일반철도 및 광역철도 건설사업",
+      "quote_sha256": "2f8b650fd28eb8971b7ad5ae09e2349a1a3a50b21fdea1ebaa2e773c0b12618f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제14호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2026-03-24",
+      "mst": "284677",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284677&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "14. 그 밖에 제1호부터 제13호까지의 사업과 유사한 경우로서 국토교통부장관이 고시하는 요건에 해당하는 토지개발사업",
+      "quote_sha256": "f44f971cc0070f4f87a1471c917e9a424abd6e1562601de95c384a48ebec9b19",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제86조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284007",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284007&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 「도시개발법」에 따른 도시개발사업, 「농어촌정비법」에 따른 농어촌정비사업, 그 밖에 대통령령으로 정하는 토지개발사업의 시행자는 대통령령으로 정하는 바에 따라 그 사업의 착수ㆍ변경 및 완료 사실을 지적소관청에 신고하여야 한다.",
+      "quote_sha256": "8b9fcc5f2e0c4110307c286bb857538c8f3084b3ff130643b0aa23e3e4a03c08",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제4호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 「도시 및 주거환경정비법」에 따른 정비사업",
+      "quote_sha256": "c893ed6398a9dd76f84405002d769393eb812a6642fe60b361b938ba68641fce",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제5호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 「지역 개발 및 지원에 관한 법률」에 따른 지역개발사업",
+      "quote_sha256": "3839deec1b4fc903878ac0ba4f02d13f9b91dce28741908a45914ec5722946c0",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제13호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "13. 「도로법」에 따른 고속국도 및 일반국도 건설사업",
+      "quote_sha256": "89d18533cf6a11061959a9853f50f589e2bbb559ddb9f4d6803eaab263be512a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제86조제1항에서 \"대통령령으로 정하는 토지개발사업\"이란 다음 각 호의 사업을 말한다. <개정 2010.10.14, 2013.3.23, 2014.1.17, 2014.4.29, 2014.12.30, 2015.12.28, 2019.3.12, 2020.7.28>",
+      "quote_sha256": "529257ecd6366d0f69c67afeff950c429911ccd0697cfad9f2ef7b326631e8a4",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제1호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 「주택법」에 따른 주택건설사업",
+      "quote_sha256": "94b753a73bd9eb9c8a301b9f7e7894c6ac89330a810815f24043cca447a349d9",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제2호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 「택지개발촉진법」에 따른 택지개발사업",
+      "quote_sha256": "b51b54b793543da4fa6338a05ff7fd117f299912c0899d20e67c94d88cb8f4be",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제3호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 「산업입지 및 개발에 관한 법률」에 따른 산업단지개발사업",
+      "quote_sha256": "ef108efed043096282d2811be5176dd9741231b823f476c678c3118b330f5a94",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제6호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "6. 「체육시설의 설치ㆍ이용에 관한 법률」에 따른 체육시설 설치를 위한 토지개발사업",
+      "quote_sha256": "3a14289ddd27e4cd789acddf8340969fc9ce9d2c99a0b4557d9d266078e72719",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제7호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. 「관광진흥법」에 따른 관광단지 개발사업",
+      "quote_sha256": "077f37760cace0e63d97c74e19a215c45fa6dcd65f815a1d9ef26cd3c965941b",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제8호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "8. 「공유수면 관리 및 매립에 관한 법률」에 따른 매립사업",
+      "quote_sha256": "5c26a3a2f9182669a2ccf55e0fb11a044e39041fedee74f571de5e94b98bceb9",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제9호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "9. 「항만법」, 「신항만건설촉진법」에 따른 항만개발사업 및 「항만 재개발 및 주변지역 발전에 관한 법률」에 따른 항만재개발사업",
+      "quote_sha256": "4b857cfdeebc6c8c1c2f2283a32481d6615e6d6413c83c9b6c46cc461fdc4642",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제10호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "10. 「공공주택 특별법」에 따른 공공주택지구조성사업",
+      "quote_sha256": "00ca31afa1789557e417bd190832896b6f98890833d02089b9c0aa3de447d08e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제11호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "11. 「물류시설의 개발 및 운영에 관한 법률」 및 「경제자유구역의 지정 및 운영에 관한 특별법」에 따른 개발사업",
+      "quote_sha256": "04545bcebfd2d16c65729dda2f72979cf22b8547fdd8a7102f462fdb4466c81b",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제12호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "12. 「철도의 건설 및 철도시설 유지관리에 관한 법률」에 따른 고속철도, 일반철도 및 광역철도 건설사업",
+      "quote_sha256": "2f8b650fd28eb8971b7ad5ae09e2349a1a3a50b21fdea1ebaa2e773c0b12618f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제83조제1항제14호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "14. 그 밖에 제1호부터 제13호까지의 사업과 유사한 경우로서 국토교통부장관이 고시하는 요건에 해당하는 토지개발사업",
+      "quote_sha256": "f44f971cc0070f4f87a1471c917e9a424abd6e1562601de95c384a48ebec9b19",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "pending_amendments": [
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제86조제1항",
+      "promulgation_number": "법률 제21796호",
+      "promulgated_on": "2026-06-16",
+      "effective_on": "2027-06-17",
+      "mst": "286803",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=286803&efYd=20270617&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 「도시개발법」에 따른 도시개발사업, 「농어촌정비법」에 따른 농어촌정비사업과 「농어촌 빈집 정비 및 관리에 관한 특별법」에 따른 빈집정비사업, 그 밖에 대통령령으로 정하는 토지개발사업의 시행자는 대통령령으로 정하는 바에 따라 그 사업의 착수ㆍ변경 및 완료 사실을 지적소관청에 신고하여야 한다. <개정 2026.6.16>",
+      "quote_sha256": "d685ce0d61cb7429f2687bef6c38b105fddbbf7a1145ca11ea32d10b053626be",
+      "supports": [],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "두 시점 풀이(2026-04-04 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5 순서, O=참·해당·일치, X=거짓·비해당·불일치, ?=유보): OOOXO → OOOXO.",
+    "시행령 제83조제1항 열거와 법 제86조제1항에서 도시·군계획시설사업 자체는 해당하지 않는다. 법률 제21796호 부칙 제1조·제3조에 따른 2027-06-17 빈집정비사업 추가는 시행 예정이며 이 보기들의 결론을 바꾸지 않는다."
+  ],
+  "content_sha256": "1062b8c858e4ba4b119761de890209a45d161e73107527f76b2cb8f51947618f"
+}

@@ -1,0 +1,146 @@
+{
+  "status": "valid",
+  "answer": 3,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "23",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9852&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "유형자산의\n원가는\n인식시점의현금가격상당액이다.",
+      "quote_sha256": "c7f4125554f941b74af7474ec597baec8bd3b888f49f8f12ea2f30633f5fe777",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "16⑶",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9852&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "자산을해체, 제거하거나부지를복구하는데소요될것으로\n최초에추정되는원가.",
+      "quote_sha256": "1bc0a1dbd035677eba15b1f3db35f314bf34a362c637602f5f756ebe3711be12",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "16⑵",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9852&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "경영진이의도하는방식으로자산을가동하는데필요한장소\n와상태에이르게하는데직접관련되는원가",
+      "quote_sha256": "a54a41528226af2b4fe257b5a662cb019d0c3604ea25dbe801a6cbd6458094fa",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "22",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9852&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "자가건설한유형자산의원가는외부에서구입한유형자산에적용\n하는것과같은기준을적용하여결정한다.",
+      "quote_sha256": "e44bc8aba4312bbe906f05a666511c8f0bf9489678bdc7dcd61d1dc2623b2066",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "당시·현행 ①②④⑤ 참, ③ 거짓(기회비용은 취득원가 아님). ④는 차이가 중요한 경우를 말할 뿐 예외 없는 별도의 금액 기준을 주장하지 않는다.",
+    "당시 처리 대조 위치: KASB 종전 제05호 13·15~17 — https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=870&fileSeq=2. 종전 K-GAAP 원문은 네 자리 K-IFRS 근거 필드와 구분하며, 통합 자료의 후일 수정사항은 출제기준으로 소급하지 않는다.",
+    "비교 기준: 당시 K-GAAP 2008-05-09(시행공고일; 시험 2008-07-06), 현행 K-IFRS 2026-11-21. 당시 기준서의 개별 판본이 확인되지 않은 부분은 공식 정답과 잠정 풀이를 구분해 적었다.",
+    "2026-12-07 독립 대조 완료 — ③. 자가건설 기회비용은 취득원가가 아니다. 종전 제5호 및 제1016호 16·22·23 대조. 2026년 9월 공표 토지공시지가 개정(한79.1)은 이 문단들을 바꾸지 않는다."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "c4ab08f60a9c7d3d874066d6b869d577e231e20720348bfc47780fe2249b5401",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "82876c4f893cfd0c3571cec8e3e0114b84975254599a2337b707e516eb3d421d"
+}

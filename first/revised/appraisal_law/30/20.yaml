@@ -1,0 +1,549 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "57c769746427b818adb30fe53e9cd075f458467ce0913f5dd5cd38236dca15a9",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제11조제1항",
+      "promulgation_number": "법률 제15286호",
+      "promulgated_on": "2017-12-26",
+      "effective_on": "2018-06-27",
+      "mst": "200176",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=200176&efYd=20180627&target=eflaw&type=XML&OC=law",
+      "quote": "① 사권(私權)이 설정된 재산은 그 사권이 소멸된 후가 아니면 국유재산으로 취득하지 못한다. 다만, 판결에 따라 취득하는 경우에는 그러하지 아니하다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "12c29e9da61fe74f1592f2b243fe9649096593385634b24e8a5e86899832f31f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제5조제1항제2호",
+      "promulgation_number": "법률 제15286호",
+      "promulgated_on": "2017-12-26",
+      "effective_on": "2018-06-27",
+      "mst": "200176",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=200176&efYd=20180627&target=eflaw&type=XML&OC=law",
+      "quote": "2. 선박, 부표(浮標), 부잔교(浮棧橋), 부선거(浮船渠) 및 항공기와 그들의 종물",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "a9da08ec91bad6da94f52fda4e8c0473933cfffdf06d9fd0bc5897fdc759e34b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제5조제1항제4호",
+      "promulgation_number": "법률 제15286호",
+      "promulgated_on": "2017-12-26",
+      "effective_on": "2018-06-27",
+      "mst": "200176",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=200176&efYd=20180627&target=eflaw&type=XML&OC=law",
+      "quote": "4. 지상권, 지역권, 전세권, 광업권, 그 밖에 이에 준하는 권리",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "92def43501320983215322d1b713065eb89beb4249da97ad99830435891ca23f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제5조제1항제6호가목",
+      "promulgation_number": "법률 제15286호",
+      "promulgated_on": "2017-12-26",
+      "effective_on": "2018-06-27",
+      "mst": "200176",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=200176&efYd=20180627&target=eflaw&type=XML&OC=law",
+      "quote": "가. 「특허법」ㆍ「실용신안법」ㆍ「디자인보호법」 및 「상표법」에 따라 등록된 특허권, 실용신안권, 디자인권 및 상표권",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "784413179559a5ced5d42bcf4011e99b36d34f9d9171c228541041c582db9c04",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제5조제1항제6호나목",
+      "promulgation_number": "법률 제15286호",
+      "promulgated_on": "2017-12-26",
+      "effective_on": "2018-06-27",
+      "mst": "200176",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=200176&efYd=20180627&target=eflaw&type=XML&OC=law",
+      "quote": "나. 「저작권법」에 따른 저작권, 저작인접권 및 데이터베이스제작자의 권리 및 그 밖에 같은 법에서 보호되는 권리로서 같은 법 제53조 및 제112조제1항에 따라 한국저작권위원회에 등록된 권리(이하 \"저작권등\"이라 한다)",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "06d6c397d7b64f5433eed45245d3987f1fb4b871451620ae9f7ed109df0fcb23",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제9조제1항",
+      "promulgation_number": "법률 제15286호",
+      "promulgated_on": "2017-12-26",
+      "effective_on": "2018-06-27",
+      "mst": "200176",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=200176&efYd=20180627&target=eflaw&type=XML&OC=law",
+      "quote": "① 총괄청은 다음 연도의 국유재산의 관리ㆍ처분에 관한 계획의 작성을 위한 지침을 매년 4월 30일까지 중앙관서의 장에게 통보하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "4488f126f78eaf5e127ba9067f14bb94b669984bef6208688e8c6ae742e59664",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제8조제2항",
+      "promulgation_number": "법률 제15286호",
+      "promulgated_on": "2017-12-26",
+      "effective_on": "2018-06-27",
+      "mst": "200176",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=200176&efYd=20180627&target=eflaw&type=XML&OC=law",
+      "quote": "② 총괄청은 일반재산을 보존용재산으로 전환하여 관리할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "970cb0199351d641c46854eb05e77e687e79b1475222c47ee25e57b97eee6058",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제11조제2항",
+      "promulgation_number": "법률 제15286호",
+      "promulgated_on": "2017-12-26",
+      "effective_on": "2018-06-27",
+      "mst": "200176",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=200176&efYd=20180627&target=eflaw&type=XML&OC=law",
+      "quote": "② 국유재산에는 사권을 설정하지 못한다. 다만, 일반재산에 대하여 대통령령으로 정하는 경우에는 그러하지 아니하다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "e70bf107e604a0f07af093c255c2880d6d7a0636ccfbdc7fc0a4700f035ff0d2",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제6조제1호",
+      "promulgation_number": "대통령령 제28988호",
+      "promulgated_on": "2018-06-26",
+      "effective_on": "2018-09-27",
+      "mst": "203911",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=203911&efYd=20180927&target=eflaw&type=XML&OC=law",
+      "quote": "1. 다른 법률 또는 확정판결(재판상 화해 등 확정판결과 같은 효력을 갖는 것을 포함한다)에 따라 일반재산에 사권(私權)을 설정하는 경우",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "0549495b121cb13cf468f2e181a9065c44e130d76b13adf7f2024f79147b9cf1",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제11조제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "① 사권(私權)이 설정된 재산은 그 사권이 소멸된 후가 아니면 국유재산으로 취득하지 못한다. 다만, 판결에 따라 취득하는 경우에는 그러하지 아니하다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "12c29e9da61fe74f1592f2b243fe9649096593385634b24e8a5e86899832f31f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제5조제1항제2호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "2. 선박, 부표(浮標), 부잔교(浮棧橋), 부선거(浮船渠) 및 항공기와 그들의 종물",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "a9da08ec91bad6da94f52fda4e8c0473933cfffdf06d9fd0bc5897fdc759e34b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제5조제1항제4호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "4. 지상권, 지역권, 전세권, 광업권, 그 밖에 이에 준하는 권리",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "92def43501320983215322d1b713065eb89beb4249da97ad99830435891ca23f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제5조제1항제6호가목",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "가. 「특허법」ㆍ「실용신안법」ㆍ「디자인보호법」 및 「상표법」에 따라 등록된 특허권, 실용신안권, 디자인권 및 상표권",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "784413179559a5ced5d42bcf4011e99b36d34f9d9171c228541041c582db9c04",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제5조제1항제6호나목",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "나. 「저작권법」에 따른 저작권, 저작인접권 및 데이터베이스제작자의 권리 및 그 밖에 같은 법에서 보호되는 권리로서 같은 법 제53조 및 제112조제1항에 따라 한국저작권위원회에 등록된 권리(이하 \"저작권등\"이라 한다)",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "06d6c397d7b64f5433eed45245d3987f1fb4b871451620ae9f7ed109df0fcb23",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제9조제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "① 총괄청은 다음 연도의 국유재산의 관리ㆍ처분에 관한 계획의 작성을 위한 지침을 매년 4월 30일까지 중앙관서의 장에게 통보하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "4488f126f78eaf5e127ba9067f14bb94b669984bef6208688e8c6ae742e59664",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제8조제2항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "② 총괄청은 일반재산을 보존용재산으로 전환하여 관리할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "970cb0199351d641c46854eb05e77e687e79b1475222c47ee25e57b97eee6058",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제11조제2항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "② 국유재산에는 사권을 설정하지 못한다. 다만, 일반재산에 대하여 대통령령으로 정하는 경우에는 그러하지 아니하다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "e70bf107e604a0f07af093c255c2880d6d7a0636ccfbdc7fc0a4700f035ff0d2",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제6조제1호",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288713&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "quote": "1. 다른 법률 또는 확정판결(재판상 화해 등 확정판결과 같은 효력을 갖는 것을 포함한다)에 따라 일반재산에 사권(私權)을 설정하는 경우",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "0549495b121cb13cf468f2e181a9065c44e130d76b13adf7f2024f79147b9cf1",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "9e20c9844dff1633e55de818843e387833c79d38a1d239db26339ded06559bc0",
+  "open_points": [
+    "두 시점 풀이(2019-03-02 시험일 시행본 → 2026-11-21 시행본; O=참·해당, X=거짓·비해당, ?=직접 근거 미완): XOOOO → XOOOO. ① 판결에 의한 취득은 사권 소멸 선행 원칙의 예외이다. ② 특허권과 저작권은 법문 소정의 등록 등 범위로 읽는다."
+  ]
+}

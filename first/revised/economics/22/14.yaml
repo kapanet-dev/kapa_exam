@@ -1,0 +1,29 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "as_of": "2026-11-21",
+  "original_sha256": "3a8f8a787b58745bcf23be0ce560a99249eed960296fd9151c9ec6243d394dce",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "06512697293721de57295b3526147335b2fd622e33f80690683f13de5f865e7d",
+  "changes": [],
+  "basis": [],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "no_external_dependency": true,
+  "no_external_dependency_reason": "노동의 한계생산은 2(K/L)^0.6이다. K=L인 각 투입 조합에서 2이고, 이는 자본을 고정하고 노동을 증가시키는 비교와 다르다. 다른 보기의 판단은 주어진 콥-더글러스 함수의 성질만 따른다.",
+  "open_points": [
+    "다듬기 후보(선택): 등식 L=K가 유지되는 투입 조합들을 비교한다는 뜻을 명시. 철회 이유: L=K라는 조건 안에서는 K/L이 항상 1이다. 자본만 고정하고 노동을 바꾸는 비교는 그 조건 밖이다.",
+    "문구 재선별: model:gpt-6.2-astra (원작성자 유지)."
+  ]
+}

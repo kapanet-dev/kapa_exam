@@ -1,0 +1,377 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "f43fc37f37fac435cda935d9de3c585e99084b4ec5f28231eaebc63e63459419",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제297조 제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J297:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②승역지에 수개의 용수지역권이 설정된 때에는 후순위의 지역권자는 선순위의 지역권자의 용수를 방해하지 못한다.",
+      "quote_sha256": "c52ecdf0001987cddf296a629a0f970a4e60685328695bc1f1cc01d00e09f928",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제297조 제2항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J297:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②승역지에 수개의 용수지역권이 설정된 때에는 후순위의 지역권자는 선순위의 지역권자의 용수를 방해하지 못한다.",
+      "quote_sha256": "c52ecdf0001987cddf296a629a0f970a4e60685328695bc1f1cc01d00e09f928",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제296조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J296:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "요역지가 수인의 공유인 경우에 그 1인에 의한 지역권소멸시효의 중단 또는 정지는 다른 공유자를 위하여 효력이 있다.",
+      "quote_sha256": "13424d50d288ed39213037df34cada269b72b98cbe9201e90e3ee7750ac68e86",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제296조",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J296:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "요역지가 수인의 공유인 경우에 그 1인에 의한 지역권소멸시효의 중단 또는 정지는 다른 공유자를 위하여 효력이 있다.",
+      "quote_sha256": "13424d50d288ed39213037df34cada269b72b98cbe9201e90e3ee7750ac68e86",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제294조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J294:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "지역권은 계속되고 표현된 것에 한하여 제245조의 규정을 준용한다.",
+      "quote_sha256": "db4131e999318390de15e7dfc2b664e98dd9c1c72369c839b7392f8f4235c783",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제294조",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J294:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "지역권은 계속되고 표현된 것에 한하여 제245조의 규정을 준용한다.",
+      "quote_sha256": "db4131e999318390de15e7dfc2b664e98dd9c1c72369c839b7392f8f4235c783",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제245조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J245:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①20년간 소유의 의사로 평온, 공연하게 부동산을 점유하는 자는 등기함으로써 그 소유권을 취득한다.",
+      "quote_sha256": "8d97d3ecd88f2bde8a87727018b7b70721be7d61358374260cf78d346322eebd",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제245조 제1항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J245:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①20년간 소유의 의사로 평온, 공연하게 부동산을 점유하는 자는 등기함으로써 그 소유권을 취득한다.",
+      "quote_sha256": "8d97d3ecd88f2bde8a87727018b7b70721be7d61358374260cf78d346322eebd",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제186조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J186:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산에 관한 법률행위로 인한 물권의 득실변경은 등기하여야 그 효력이 생긴다.",
+      "quote_sha256": "daf4e448efc422549d3cd25a6518284fd443ca78646f429c90b44aea0faea336",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제186조",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J186:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산에 관한 법률행위로 인한 물권의 득실변경은 등기하여야 그 효력이 생긴다.",
+      "quote_sha256": "daf4e448efc422549d3cd25a6518284fd443ca78646f429c90b44aea0faea336",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제292조 제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J292:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②지역권은 요역지와 분리하여 양도하거나 다른 권리의 목적으로 하지 못한다.",
+      "quote_sha256": "6cb93e49d661336b6a49e9b54f7a2a2f6cb5f4ecea32bc7fe48d96002cb0b4e1",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제292조 제2항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J292:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②지역권은 요역지와 분리하여 양도하거나 다른 권리의 목적으로 하지 못한다.",
+      "quote_sha256": "6cb93e49d661336b6a49e9b54f7a2a2f6cb5f4ecea32bc7fe48d96002cb0b4e1",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2014-03-28 공고일 현재 시행법. 시험일 2014-07-05. 공식 정답 5.",
+    "①–⑤(진술이 참 또는 문두의 분류에 해당=O, 거짓·비해당=X); ?=직접 근거 미확정. 공고일 OOOOX / 2026-11-21 OOOOX.",
+    "용수의 순위, 소멸시효 중단의 불가분성, 계속·표현된 지역권, 설정계약에 필요한 등기, 요역지와 분리한 권리목적 금지를 구별한다."
+  ],
+  "content_sha256": "09ffb9f65b8deb90728d8d4fb3c268fee5f9929a7766445bd4d329faacad3b20"
+}

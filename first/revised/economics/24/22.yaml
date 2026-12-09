@@ -1,0 +1,29 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "as_of": "2026-11-21",
+  "original_sha256": "66dbd91014043c01f3ddf59bd496d1bfb832dd0d8c558dc36534d9212ec0339c",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "c1671f174f44d535e6318793e50675191c4aabf006bcf4305b07b3790cc3b97f",
+  "changes": [],
+  "basis": [],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "no_external_dependency": true,
+  "no_external_dependency_reason": "출제 모형의 1차 근사에서 세전 명목금리 12%, 세후 명목금리 9%, 세후 기대실질금리 1%이다. 적용 세율은 문두의 가정이다.",
+  "open_points": [
+    "다듬기 후보(선택): 세전 실질금리와 1차 근사임을 명시할 수 있으나, 과세 전 입력과 세후 출력을 구분하는 문장이고 복리식도 보기의 정밀도에서 ③이다.",
+    "문구 재선별: model:gpt-6.2-astra (원작성자 유지)."
+  ]
+}

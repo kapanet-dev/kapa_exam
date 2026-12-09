@@ -1,0 +1,117 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "7032dd903e8328f4f6247d4e300d51088ff8da431e57a52a34268cfbc559dc9e",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제48조제1항",
+      "promulgation_number": "법률 제17893호",
+      "promulgated_on": "2021-01-12",
+      "effective_on": "2022-01-13",
+      "mst": "228515",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=228515&efYd=20220113&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 도시ㆍ군계획시설결정이 고시된 도시ㆍ군계획시설에 대하여 그 고시일부터 20년이 지날 때까지 그 시설의 설치에 관한 도시ㆍ군계획시설사업이 시행되지 아니하는 경우 그 도시ㆍ군계획시설결정은 그 고시일부터 20년이 되는 날의 다음날에 그 효력을 잃는다. <개정 2011.4.14>",
+      "quote_sha256": "266cb6153b9fe9dcc5cd3caaf109aed422cdfcb47b56993df6215de55fae42d3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제48조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 도시ㆍ군계획시설결정이 고시된 도시ㆍ군계획시설에 대하여 그 고시일부터 20년이 지날 때까지 그 시설의 설치에 관한 도시ㆍ군계획시설사업이 시행되지 아니하는 경우 그 도시ㆍ군계획시설결정은 그 고시일부터 20년이 되는 날의 다음날에 그 효력을 잃는다. <개정 2011.4.14>",
+      "quote_sha256": "266cb6153b9fe9dcc5cd3caaf109aed422cdfcb47b56993df6215de55fae42d3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(판단 대상 진위): 시험일 2022-04-02 1 X / 2 X / 3 X / 4 O / 5 X; 현행 2026-11-21 1 X / 2 X / 3 X / 4 O / 5 X. 정답 4번 유지."
+  ],
+  "content_sha256": "0424c58aadebe475cf34fa3db0b3f141890044ba663260a5144550658f96dd89"
+}

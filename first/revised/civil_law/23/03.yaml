@@ -1,0 +1,359 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "e45ba231c982a5d0f1b6f8e124d4cc5ba413e437e3dea7a1627652417b386c4d",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제151조 제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J151:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②조건이 법률행위의 당시 이미 성취한 것인 경우에는 그 조건이 정지조건이면 조건없는 법률행위로 하고 해제조건이면 그 법률행위는 무효로 한다.",
+      "quote_sha256": "7ea26a606f4b98b8fb0e7008dd8f71423435c8401e96ff5dddd7cd3173e60df6",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제151조 제2항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J151:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②조건이 법률행위의 당시 이미 성취한 것인 경우에는 그 조건이 정지조건이면 조건없는 법률행위로 하고 해제조건이면 그 법률행위는 무효로 한다.",
+      "quote_sha256": "7ea26a606f4b98b8fb0e7008dd8f71423435c8401e96ff5dddd7cd3173e60df6",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제147조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①정지조건있는 법률행위는 조건이 성취한 때로부터 그 효력이 생긴다.",
+      "quote_sha256": "0e13c00287a00bf2510a30e4e7c717ac313e31ed73a878723670153cecb8676f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제147조 제1항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①정지조건있는 법률행위는 조건이 성취한 때로부터 그 효력이 생긴다.",
+      "quote_sha256": "0e13c00287a00bf2510a30e4e7c717ac313e31ed73a878723670153cecb8676f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제147조 제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②해제조건있는 법률행위는 조건이 성취한 때로부터 그 효력을 잃는다.",
+      "quote_sha256": "29b04a63f81dd23087bb6a5c86e966310b2fb9cabac64cb6440c958323cce527",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제147조 제2항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②해제조건 있는 법률행위는 조건이 성취한 때로부터 그 효력을 잃는다.",
+      "quote_sha256": "78ae6c3cbc09a7b94adc0832af382fcb61e1b7cde9227d225b9c87c8226a6357",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제147조 제3항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③당사자가 조건성취의 효력을 그 성취전에 소급하게 할 의사를 표시한 때에는 그 의사에 의한다.",
+      "quote_sha256": "2fc4257726fd67fd7c5c2966c8dd624376777b4657f96713ea36332f795305da",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제147조 제3항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③당사자가 조건성취의 효력을 그 성취전에 소급하게 할 의사를 표시한 때에는 그 의사에 의한다.",
+      "quote_sha256": "2fc4257726fd67fd7c5c2966c8dd624376777b4657f96713ea36332f795305da",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1998-12-22",
+      "case_number": "98다42356",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194953",
+      "retrieved_at": "2026-11-21",
+      "quote": "조건의 성취로 인하여 불이익을 받을 당사자가 신의성실에 반하여 조건의 성취를 방해한 경우, 조건이 성취된 것으로 의제되는 시점은 이러한 신의성실에 반하는 행위가 없었더라면 조건이 성취되었으리라고 추산되는 시점이다.",
+      "quote_sha256": "160e44f96e640498c429d988bef9c360805b55c4395b53ff31f45bc7391f24bd",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2010-08-26",
+      "case_number": "2008다42416, 42423",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=145720",
+      "retrieved_at": "2026-11-21",
+      "quote": "기한이익 상실의 특약은 그 내용에 의하여 일정한 사유가 발생하면 채권자의 청구 등을 요함이 없이 당연히 기한의 이익이 상실되어 이행기가 도래하는 것으로 하는 정지조건부 기한이익 상실의 특약과 일정한 사유가 발생한 후 채권자의 통지나 청구 등 채권자의 의사행위를 기다려 비로소 이행기가 도래하는 것으로 하는 형성권적 기한이익 상실의 특약의 두 가지로 대별할 수 있고, 기한이익 상실의 특약이 위의 양자 중 어느 것에 해당하느냐는 당사자의 의사해석의 문제이지만 일반적으로 기한이익 상실의 특약이 채권자를 위하여 둔 것인 점에 비추어 명백히 정지조건부 기한이익 상실의 특약이라고 볼 만한 특별한 사정이 없는 이상 형성권적 기한이익 상실의 특약으로 추정하는 것이 타당하다.",
+      "quote_sha256": "929fb78a2076cf2c795ab5838b42a2d63d7e4d758604516c37ede1f734b668f3",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1966-06-21",
+      "case_number": "66다530",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=158911",
+      "retrieved_at": "2026-11-21",
+      "quote": "부첩관계인 부부생활의 종료를 해제조건으로 하는 증여계약은 그 조건만이 무효인 것이 아니라 증여계약 자체가 무효이다.",
+      "quote_sha256": "5409f97f9993305a5cedef7ba7da8e76d751aff9f298967c90139f1822adcb5f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "①∼⑤ 2012-03-30 O/X/O/O/O → 2026-11-21 O/X/O/O/O. 방해한 때가 아니라 방해가 없었더라면 조건이 성취되었을 때를 추산한다. 98다42356, 2008다42416 및 66다530을 국가법령정보센터에서 대조했다.",
+    "출제 적용일 2012-03-30(공고일), 시험일 2012-07-01. 공식 정답 2.",
+    "①∼⑤ 순서. 공고일 적용 판단 OXOOO / 현행 원문 OXOOO. O=해당·참, X=비해당·거짓, ?=직접 근거 미확정.",
+    "국가법령정보센터 민법 연혁: 공고일 시행본(법률 제9650호, 2009-08-09 시행)과 기준일 시행본(법률 제21454호, 2026-03-17 시행)의 해당 항을 대조. 판본 시행일과 각 규정의 신설일을 구분한다.",
+    "2026-11-21 국가법령정보센터 판례 상세에서 대장의 사건번호·관련 쟁점으로 원문과 후속 관계를 점검했다. 확인된 사건의 판시 범위만 반영하였다."
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "content_sha256": "8b5278dd624b6b9617ae6559f4ea156d49c42afcd2363f6080f76afb2ff9a6cc",
+  "issue_history": []
+}

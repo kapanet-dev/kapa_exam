@@ -1,0 +1,151 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "5557caacfe4fb73a5868ae0b285f616909e8d20b7d8ecc1123f2f030bb7225cd",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2005다34711",
+      "decision_on": "2008-01-18",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=85495",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 비법인사단의 대표자의 행위가 직무에 해당하지 아니함을 피해자가 알았거나 중대한 과실로 알지 못한 경우 비법인사단에게 손해배상책임을 물을 수 있는지 여부(소극) 및 이때 중대한 과실의 의미",
+      "quote_sha256": "729f798912790d73f58c212acc6ba702c09d39a6e6c1b89fab09b80ddaabf452",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2003다15280",
+      "decision_on": "2004-02-27",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83104",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 법인이 그 대표자의 불법행위로 인하여 손해배상의무를 지는 것은 그 대표자의 직무에 관한 행위로 인하여 손해가 발생한 것임을 요한다 할 것이나, 그 직무에 관한 것이라는 의미는 행위의 외형상 법인의 대표자의 직무행위라고 인정할 수 있는 것이라면 설사 그것이 대표자 개인의 사리를 도모하기 위한 것이었거나 혹은 법령의 규정에 위배된 것이었다 하더라도 위의 직무에 관한 행위에 해당한다고 보아야 한다.",
+      "quote_sha256": "f66338847a8e5ad302c78189411f1fcec2aecbdb443f45fbf7eba85c35ab5cad",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제35조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J35:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①법인은 이사 기타 대표자가 그 직무에 관하여 타인에게 가한 손해를 배상할 책임이 있다. 이사 기타 대표자는 이로 인하여 자기의 손해배상책임을 면하지 못한다.",
+      "quote_sha256": "cadc67999d06555be39a769bfc6982c1d9f32264374f4fb3f09b481e9b9cfb6c",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제35조제1항",
+      "promulgation_number": "법률 제20432호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265307",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265307&efYd=20250131#J35:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①법인은 이사 기타 대표자가 그 직무에 관하여 타인에게 가한 손해를 배상할 책임이 있다. 이사 기타 대표자는 이로 인하여 자기의 손해배상책임을 면하지 못한다.",
+      "quote_sha256": "cadc67999d06555be39a769bfc6982c1d9f32264374f4fb3f09b481e9b9cfb6c",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제36회 공식 정답 1. 시행계획에 따라 2025-04-05 현재 시행 법령을 적용했다. ㄱㄴㄷ 순서(O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 시험일 O X X / 2026-11-21 O X X.",
+    "민법 시험일 시행본(법률 제20432호, 2025-01-31 시행)과 기준일 시행본(법률 제21454호, 2026-03-17 시행)의 해당 조문을 대조했다. 제20432호 부칙 중 상속권 상실 선고 시행 특례는 인용 조문에 적용되지 않는다.",
+    "2026-11-21 국가법령정보센터에서 사건번호·쟁점별로 판례 원문을 대조했다. 후속 판결 전수 확인을 뜻하지 않는다."
+  ],
+  "content_sha256": "1b04a75a82050fa0d13c0b4edb2f7fde1ac1bfd7231eabc904ed7ea8974abfe5"
+}

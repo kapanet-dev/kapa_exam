@@ -1,0 +1,149 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "156d4111965329b7c3dfda54d09443fc56b82194631e70898123447578fa9212",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "rule",
+      "agency": "국토교통부",
+      "notice_number": "국토교통부고시 제2023-522호",
+      "promulgated_on": "2023-09-13",
+      "effective_on": "2023-09-13",
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000229230&joTpYn=N&chrClsCd=010201",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 직접환원법에서 사용할 환원율은 시장추출법으로 구하는 것을 원칙으로 한다. 다만, 시장추출법의 적용이 적절하지 않은 때에는 요소구성법, 투자결합법, 유효총수익승수에 의한 결정방법, 시장에서 발표된 환원율 등을 고려하여 적절한 방법으로 구할 수 있다.",
+      "quote_sha256": "c4efe5bd4dfcf5939dc80a753686e31f554a881e4e38d631f83ed7f205ad378a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "agency": "국토교통부",
+      "notice_number": "국토교통부고시 제2019-594호",
+      "promulgated_on": "2019-10-23",
+      "effective_on": "2019-10-23",
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000183189&joTpYn=N&chrClsCd=010201",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 직접환원법에서 사용할 환원율은 시장추출법으로 구하는 것을 원칙으로 한다. 다만, 시장추출법의 적용이 적절하지 않은 때에는 요소구성법, 투자결합법, 유효총수익승수에 의한 결정방법, 시장에서 발표된 환원율 등을 검토하여 조정할 수 있다.",
+      "quote_sha256": "d68da2d7acaa5a738e2162936ff07608b74fc99b790926bc9f284560cf7d8030",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "agency": "국토교통부",
+      "notice_number": "국토교통부고시 제2023-522호",
+      "promulgated_on": "2023-09-13",
+      "effective_on": "2023-09-13",
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000229230&joTpYn=N&chrClsCd=010201",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 할인현금흐름분석법의 적용에 따른 복귀가액은 보유기간 경과 후 초년도의 순수익을 추정하여 최종환원율로 환원한 후 매도비용을 공제하여 산정한다.",
+      "quote_sha256": "45643387b091a0804dd4994467e1b5d94045fecf4f35b62f148d0b0aba6e77b3",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "agency": "국토교통부",
+      "notice_number": "국토교통부고시 제2019-594호",
+      "promulgated_on": "2019-10-23",
+      "effective_on": "2019-10-23",
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000183189&joTpYn=N&chrClsCd=010201",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 할인현금흐름분석법의 적용에 따른 복귀가액은 보유기간 경과 후 초년도의 순수익을 추정하여 최종환원율로 환원한 후 매도비용을 공제하여 산정한다.",
+      "quote_sha256": "45643387b091a0804dd4994467e1b5d94045fecf4f35b62f148d0b0aba6e77b3",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "content_sha256": "7df2dac29ec851b42f4eac507eced00280bfc07dc1d7482d65c9c426d6424e01",
+  "open_points": [
+    "양시점 진위(개정은 적용 후): ×○○○○ / 시장추출법과 복귀가액 산정은 실무기준에 따름."
+  ],
+  "theory_targets": [
+    {
+      "target": "choice:1",
+      "reason": "감가상각 차감 순수익에는 상각후환원율을 대응시킨다."
+    },
+    {
+      "target": "choice:4",
+      "reason": "교과의 수익 분석에서는 순수익의 운영경비와 자본적 지출을 구분한다."
+    },
+    {
+      "target": "choice:5",
+      "reason": "위험요소가 환원율의 위험 프리미엄을 늘리는 원리이다."
+    }
+  ]
+}

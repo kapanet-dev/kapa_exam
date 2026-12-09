@@ -1,0 +1,273 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "b91d0c7f90ea40f9e4bd7433ba43993426f8039bc96c6579205c73f44727f3fa",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2016-07-27",
+      "case_number": "2015다230020",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=183073",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 민법 제359조 전문은 \"저당권의 효력은 저당부동산에 대한 압류가 있은 후에 저당권설정자가 그 부동산으로부터 수취한 과실 또는 수취할 수 있는 과실에 미친다.\"라고 규정하고 있는데, 위 규정상 ‘과실’에는 천연과실뿐만 아니라 법정과실도 포함되므로, 저당부동산에 대한 압류가 있으면 압류 이후의 저당권설정자의 저당부동산에 관한 차임채권 등에도 저당권의 효력이 미친다.",
+      "quote_sha256": "50b46e3f852e350bde18a0d36a12683817bf8ff4f1b7a50841b19de7d406b934",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2010-10-28",
+      "case_number": "2010다46756",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=146746",
+      "retrieved_at": "2026-11-21",
+      "quote": "따라서 저당목적물의 변형물인 금전 기타 물건에 대하여 이미 제3자가 압류하여 그 금전 또는 물건이 특정된 이상 저당권자가 스스로 이를 압류하지 않고서도 물상대위권을 행사하여 일반 채권자보다 우선변제를 받을 수 있으나, 그 행사방법은 민사집행법 제273조에 의하여 담보권의 존재를 증명하는 서류를 집행법원에 제출하여 채권압류 및 전부명령을 신청하는 것이거나 민사집행법 제247조 제1항에 의하여 배당요구를 하는 것이므로, 이러한 물상대위권의 행사에 나아가지 아니한 채 단지 수용대상토지에 대하여 담보물권의 등기가 된 것만으로는 그 보상금으로부터 우선변제를 받을 수 없다.",
+      "quote_sha256": "2c1f20f5a795379842eddc65551773efd375d91ff8df9b612d49498dcf3b8df2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제361조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J361:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당권은 그 담보한 채권과 분리하여 타인에게 양도하거나 다른 채권의 담보로 하지 못한다.",
+      "quote_sha256": "74a5a4c855ba5508b96008db7f49bd28ea3e8bfe8a2eddba21b53244f47d6660",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제358조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J358:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당권의 효력은 저당부동산에 부합된 물건과 종물에 미친다. 그러나 법률에 특별한 규정 또는 설정행위에 다른 약정이 있으면 그러하지 아니하다.",
+      "quote_sha256": "136fc2a0cb2807a6670a60a91cbb73986727b86f758c9e007afc837adf7e0fcf",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제364조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J364:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당부동산에 대하여 소유권, 지상권 또는 전세권을 취득한 제삼자는 저당권자에게 그 부동산으로 담보된 채권을 변제하고 저당권의 소멸을 청구할 수 있다.",
+      "quote_sha256": "4fd32816855c996d8642e41d83042636f461750153b7b37a34fb4cb777689738",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제361조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J361:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당권은 그 담보한 채권과 분리하여 타인에게 양도하거나 다른 채권의 담보로 하지 못한다.",
+      "quote_sha256": "74a5a4c855ba5508b96008db7f49bd28ea3e8bfe8a2eddba21b53244f47d6660",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제358조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J358:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당권의 효력은 저당부동산에 부합된 물건과 종물에 미친다. 그러나 법률에 특별한 규정 또는 설정행위에 다른 약정이 있으면 그러하지 아니하다.",
+      "quote_sha256": "136fc2a0cb2807a6670a60a91cbb73986727b86f758c9e007afc837adf7e0fcf",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제364조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J364:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당부동산에 대하여 소유권, 지상권 또는 전세권을 취득한 제삼자는 저당권자에게 그 부동산으로 담보된 채권을 변제하고 저당권의 소멸을 청구할 수 있다.",
+      "quote_sha256": "4fd32816855c996d8642e41d83042636f461750153b7b37a34fb4cb777689738",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 2번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 OXOOO / 2026-11-21 OXOOO.",
+    "제3자의 압류로 변형물이 특정됐다면 저당권자가 다시 압류해야만 물상대위할 수 있는 것은 아니다. 법정 행사방법은 여전히 필요하다."
+  ],
+  "content_sha256": "af3beccd4312a9e00ff6faf2707a56b3376c6abba9c44a2362691178ebd6c9b8"
+}

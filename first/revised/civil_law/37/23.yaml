@@ -1,0 +1,189 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "b16256c2c3d7c634fe3538272c70e34b2be7207421d374187a5794f56db08ca1",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1998-11-19",
+      "case_number": "98다24105",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=195275",
+      "retrieved_at": "2026-11-21",
+      "quote": "가등기에 의하여 순위 보전의 대상이 되어 있는 물권변동청구권이 양도된 경우, 그 가등기상의 권리의 이전등기를 가등기에 대한 부기등기의 형식으로 경료할 수 있는지 여부(적극)",
+      "quote_sha256": "7bac68a105fc68f6a2c53e789524c2eb954a3e3ed3a231f2400cb4d0952e9756",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1989-10-27",
+      "case_number": "87다카425",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=105783",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 실질관계의 소멸로 무효로 된 등기의 유용은 그 등기를 유용하기로 하는 합의가 이루어지기 전에 등기상 이해관계가 있는 제3자가 생기지 않은 경우에 한하여 허용된다.",
+      "quote_sha256": "012c204b9d4a4f7fd7644f217f6d589381d5237fb90cc29f1ee5b2c9452ba972",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1979-05-22",
+      "case_number": "79다239",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=94301",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 소유권이전청구권 보전을 위한 가등기가 있다 하여, 소유권이전등기를 청구할 어떤 법률관계가 있다고 추정되지 아니한다.",
+      "quote_sha256": "af5dc9cb28928889f702db78ca7544277d21edc6795b8160d521a0ee3d4f86e6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-03-23",
+      "case_number": "2000다51285",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=191302",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 가등기권리자가 무효인 중복소유권보존등기의 말소를 구할 수 있는지 여부(소극)",
+      "quote_sha256": "137c7dab01e3d91fbfa70189b700cdac9daa644ca21cf45d377b12815126c367",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-09-25",
+      "case_number": "92다21258",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202758",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 가등기에 기한 본등기에 의하여 물권변동의 효력이 가등기한 때로 소급하여 발생하는지 여부(소극)",
+      "quote_sha256": "e929062f6b3611cdfe3da1b203af595b04c5006e06136781cf511d6bd26bcc32",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제37회 공고에 따라 시험일 2026-04-04 시행법을 적용한다. 원정답 4.",
+    "①②③④⑤ 순서(O 참·해당, X 거짓·비해당, ? 직접 근거 미완): 시험일 O O O X O / 2026-11-21 O O O X O.",
+    "민법 연혁·개정이유와 시행본 확인: 두 시점 모두 MST 284415(2026-03-17 시행). 후속 판례는 2026-11-21 국가법령정보센터 precSc.do에서 선고일 2026-04-05부터 기준일까지 “가등기”로 조회한 범위이며 전수조사는 아니다."
+  ],
+  "content_sha256": "6a5fd8963b2718ba34f665081748e202a2ab7361e775b45bba0412d11d015aea"
+}

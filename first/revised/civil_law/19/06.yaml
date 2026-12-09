@@ -1,0 +1,291 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "9e499890de620531d994d0bd89a58ba1412e4feb1a76b812571cdff86fadeff7",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 3,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제45조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J45:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②재단법인의 목적달성 또는 그 재산의 보전을 위하여 적당한 때에는 전항의 규정에 불구하고 명칭 또는 사무소의 소재지를 변경할 수 있다.",
+      "quote_sha256": "d40b6918f6282038a39c3c5b92cbae2970861831c37c7e78738baf3a7a3f2b3a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제46조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J46:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "재단법인의 목적을 달성할 수 없는 때에는 설립자나 이사는 주무관청의 허가를 얻어 설립의 취지를 참작하여 그 목적 기타 정관의 규정을 변경할 수 있다.",
+      "quote_sha256": "ae1ec7fc9ca11372469bbb46e695a009a054378071e929be68283ef14a6106ac",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제57조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J57:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "법인은 이사를 두어야 한다.",
+      "quote_sha256": "32d1bfb957f55bf84048aba0978483d9539f4f1b46b6febc50cca598b7c5ce61",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제58조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J58:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②이사가 수인인 경우에는 정관에 다른 규정이 없으면 법인의 사무집행은 이사의 과반수로써 결정한다.",
+      "quote_sha256": "74ab429da9949b660f8d4d01aaaa4b8eaf23a206573e6e2a6d6971a19cdf8b78",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제66조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J66:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "법인은 정관 또는 총회의 결의로 감사를 둘 수 있다.",
+      "quote_sha256": "717d30b2fabd603f1ee5b9b75142758a42db687c90fb47d5365e7a5eee1b3c26",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제60조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J60:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "이사의 대표권에 대한 제한은 등기하지 아니하면 제삼자에게 대항하지 못한다.",
+      "quote_sha256": "6214d23f5653dad26f0837a343e3ac7149759f661f4f40186d997e22de851f63",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제59조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J59:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①이사는 법인의 사무에 관하여 각자 법인을 대표한다. 그러나 정관에 규정한 취지에 위반할 수 없고 특히 사단법인은 총회의 의결에 의하여야 한다.",
+      "quote_sha256": "2abec38ded1564ebbd8e3ac177e85432a860f927d758f7c2d2ad3bd762943a03",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제62조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J62:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "이사는 정관 또는 총회의 결의로 금지하지 아니한 사항에 한하여 타인으로 하여금 특정한 행위를 대리하게 할 수 있다.",
+      "quote_sha256": "e37496a2369fb7aab1fb4658febf94bed42ac868e00ea008e9cb7e4788bf97c6",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2017-12-01",
+      "case_number": "2017그661",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=186271",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 민법상 법인의 필수기관이 아닌 이사회는 이사가 사무집행권한에 의해 소집하는 것이므로, 과반수에 미치지 못하는 이사는 특별한 사정이 없는 한 민법 제58조 제2항에 반하여 이사회를 소집할 수 없다. 반면 과반수에 미치지 못하는 이사가 정관의 특별한 규정에 근거하여 이사회를 소집하거나 과반수의 이사가 민법 제58조 제2항에 근거하여 이사회를 소집하는 경우에는 법원의 허가를 받을 필요 없이 본래적 사무집행권에 기초하여 이사회를 소집할 수 있다. 법원은 민법상 법인의 이사회 소집을 허가할 법률상 근거가 없고, 다만 이사회 결의의 효력에 관하여 다툼이 발생하면 소집절차의 적법 여부를 판단할 수 있을 뿐이다.",
+      "quote_sha256": "7878fc371869786f1c7da7460a7999b9a26e2c9664badd41c22d28db9db63d35",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "현행성 확인(2026-11-20): 국가법령정보센터 법령 연혁·시행본 및 판례 전체검색, 선고일 내림차순. 검색어 “대표권 제한 등기” (총 149건). 검색 결과와 인용 판결의 판단 범위를 대조한 것으로, 모든 후속 판결이 없다는 뜻은 아니다.",
+    "버전 대조(MST): 민법 79107 → 284415.",
+    "출제 기준: 공고일 2008-05-09 현재 시행 법령(시험일 2008-07-06). 현행 기준: 2026-11-21.",
+    "국가법령정보센터 판례검색·상세 원문 및 판본 대조(2026-11-21): ②의 두 명제를 각각 확인했다. 이사회: 2017그661은 민법상 법인의 필수기관이 아니라고 명시한다. 감사: 제66조는 “둘 수 있다”고 명시한다. 어느 한 기관의 성질을 다른 기관에 유추하지 않는다. 공고일 민법 제57·58·66조와 현행 조문도 대조했다. ③의 대표권 제한은 미등기 상태로 제3자에게 대항할 수 없다(제60조).",
+    "원문 ①–⑤ (공고일 / 현행): ○ ○ × ○ ○ / ○ ○ × ○ ○."
+  ],
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "24933b3bfacf4046a5a719c63122d3722701059110263da532d5769e6960c8bb"
+}

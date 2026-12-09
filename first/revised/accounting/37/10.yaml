@@ -1,0 +1,161 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "e98988d87202a59a0c79a52100df76095d4d0ddb3742eab87a5275297242dfab",
+  "context_sha256": "ab6a7032f428962a621c8a9e02680e5e6208355bb2270a130f29fa4be8c38836",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.1.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "손익-공정가치 측정 금융자산 또는 당기손익-공정가치 측정 금융\n부채가 아닌 경우에 해당 금융자산의 취득이나 해당 금융부채의\n발행과 직접 관련되는 거래원가는 공정가치에 가감한다.",
+      "quote_sha256": "f90d925241328a222ee28a29934d2d3b40ca88fd8ce689081c10862e26bd1696",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "공정가치로 측정하는 금융자산이나 금융부채의 손익은 다음의 경\n우를 제외하고는 당기손익으로 인식한다.",
+      "quote_sha256": "a96fb5248d6103f0508849b0b2bbdb772ef705575767124fac334d16c10a363d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "25",
+      "amendment_year": 2011,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990980&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "가장 유리한) 시장의 가격에는 거래원가를 조정하지 않는다.",
+      "quote_sha256": "3c09a3d18f7e50cd867bf27e766bb1ea2829e89efad8fe044524a12678711e2c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2026-04-04 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 +2,124,000(③). 취득 시 투자 4,000,000·수수료 비용 40,000. 100주 무상증자는 지분비율 불변이며 현금수입이 아니다. 순현금 처분 300×(12,000−120)=3,564,000, 기말 200×13,000=2,600,000(예상 수수료 미차감). 합계 3,564,000+2,600,000−4,000,000−40,000=2,124,000. 무상증자일 평가를 중간에 계산하더라도 연간 총손익은 상쇄. 2026 금융상품 개정은 이미 시행 중이고 이 지분상품 FVPL 규칙에는 변화 없음.",
+    "판본 대조 — 제1109호 5.1.1·5.7.1의 공정가치 측정·손익 문구는 시험 전 KASB 2023년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9570&fileSeq=1) 및 현행에 있다. 제1113호 25의 현재 한글 발췌는 ‘시장 가격에서 거래원가는’의 표현을 다듬은 2015-10-30 의결 및 2016-02-05 공표 시행 중 번역개선본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=1404&fileSeq=1)에서 확인되며, 거래원가 제외 규범 자체는 C1(2013-01-01)에 따른다.",
+    "판단 규범 시행일 대조 — 이 보기의 결정 규칙은 보유 금융자산의 기말 공정가치에서 예상 매도 거래원가를 차감하지 않는 것이다. 구 제1039호 46 및 한103C.1에 따라 2011-01-01부터 의무 적용되었다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1). 실매각분의 수수료는 순처분대가에 반영한다. 현행 인용인 제1113호 25의 일반 규정 시행일(C1: 2013-01-01)과 2016년 번역 개선은 이 금융자산 측정 규범의 시행일과 구별한다.",
+    "판단 규범 시행일 대조 — 제1109호 5.1.1: 구 제1039호 43 및 한103C.1에 해당 판단 규칙이 이미 있다. 현행 발췌의 분류 명칭·문구와 제1109호 자체의 2018년 시행일은 선행 규칙의 시행일과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1109호 5.7.1: 구 제1039호 55⑴ 및 한103C.1에 해당 판단 규칙이 이미 있다. 현행 발췌의 분류 명칭·문구와 제1109호 자체의 2018년 시행일은 선행 규칙의 시행일과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "content_sha256": "be4571ec881d655b26f106e1115e0ff76210cd2dce34e718953f8cac8da991ad"
+}

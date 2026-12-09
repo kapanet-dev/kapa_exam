@@ -1,0 +1,262 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-20",
+  "original_sha256": "78feb19a7c277dc897371c2b3850af18a23f598cdf95eacf010e03dbdcb02228",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 1,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제124조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J124:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제124조(자기계약, 쌍방대리) 대리인은 본인의 허락이 없으면 본인을 위하여 자기와 법률행위를 하거나 동일한 법률행위에 관하여 당사자쌍방을 대리하지 못한다. 그러나 채무의 이행은 할 수 있다.",
+      "quote_sha256": "4d5f668400df139d50a13da0f93ad28ea5753177bf36bfeef3d956f8a5b01909",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제118조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J118:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "2. 대리의 목적인 물건이나 권리의 성질을 변하지 아니하는 범위에서 그 이용 또는 개량하는 행위",
+      "quote_sha256": "0a54bfefc73235f336f11069dfaef68d55b2d29052f0dc4df4c7510c9ca703eb",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제921조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J921:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제921조(친권자와 그 자간 또는 수인의 자간의 이해상반행위) ①법정대리인인 친권자와 그 자사이에 이해상반되는 행위를 함에는 친권자는 법원에 그 자의 특별대리인의 선임을 청구하여야 한다.",
+      "quote_sha256": "10bb9d988153ba6b0520aa40a4f85c3d32ea62982ba8882bab2cced8eb9157fc",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2003마44",
+      "decision_on": "2004-02-13",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83125",
+      "retrieved_at": "2026-11-20",
+      "quote": "\"고 규정하고 있으므로 부동산 입찰절차에서 동일물건에 관하여 이해관계가 다른 2인 이상의 대리인이 된 경우에는 그 대리인이 한 입찰은 무효이다.",
+      "quote_sha256": "1509f1c927b18f988b383674bf35e1e0fc97e0267daf22d226c74ce46157d5c7",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "90다9247",
+      "decision_on": "1991-01-29",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=108067",
+      "retrieved_at": "2026-11-20",
+      "quote": "부동산의 소유자를 대리하여 매매계약을 체결할 권한이 있는 대리인은 특별한 사정이 없는 한 그 잔대금도 수령할 권한이 있다.",
+      "quote_sha256": "225a99f0ab27df171f7c00b7933bddc0a9482e8e09d8a2f2692c2ea93aad8566",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "91다43107",
+      "decision_on": "1992-04-14",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/%ED%8C%90%EB%A1%80/(91%EB%8B%A443107)",
+      "retrieved_at": "2026-11-20",
+      "quote": "나. 부동산의 소유자로부터 매매계약을 체결할 대리권을 수여받은 대리인은 특별한 다른 사정이 없는 한 그 매매계약에서 약정한 바에 따라 중도금이나 잔금을 수령할 수도 있다고 보아야 하고, 매매계약의 체결과 이행에 관하여 포괄적으로 대리권을 수여받은 대리인은 특별한 다른 사정이 없는 한 상대방에 대하여 약정된 매매대금지급기일을 연기하여 줄 권한도 가진다고 보아야 할 것이다.",
+      "quote_sha256": "9ee617c2d5d1ad3972ef750f0475d6bac45cea05ad6346d6a1bde727780ca296",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "90다7364",
+      "decision_on": "1991-02-12",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=145045",
+      "retrieved_at": "2026-11-20",
+      "quote": "나. 법률행위에 의하여 수여된 대리권은 그 원인된 법률관계의 종료에 의하여 소멸하는 것이므로 특별한 다른 사정이 없는 한 부동산을 매수할 권한을 수여받은 대리인에게 그 부동산을 처분할 대리권도 있다고 볼 수 없다.",
+      "quote_sha256": "b7c8c0b001b7727704bbafc3005870277aad9e17f71830a059bc6885723c64d9",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "81다649",
+      "decision_on": "1981-10-13",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/%ED%8C%90%EB%A1%80/(81%EB%8B%A4649)",
+      "retrieved_at": "2026-11-20",
+      "quote": "나. 법정대리인인 친권자가 부동산을 매수하여 이를 그 자에게 증여하는 행위는 미성년자인 자에게 이익만을 주는 행위이므로 친권자와 자 사이의 이해상반행위에 속하지 아니하고, 또 자기계약이지만 유효하다.",
+      "quote_sha256": "d820ab58e35d2ce9e1107e6f555b0fad586e9bd4eef3971c1a452e9c7ed8b728",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "보기 순서 ①–⑤ | 2008 원문: × ○ ○ ○ ○ | 2026-11-20 원문: × ○ ○ ○ ○ (○ 참, × 거짓).",
+    "①만 틀리다. 이해관계가 다른 수인의 입찰 대리는 무효. ② 수령은 매도의 통상 범위, ③ 포괄 수권이면 기일 연기 가능, ④ 매수권이 처분권은 아니고 ⑤ 자녀에게 이익만 주는 증여는 유효하다.",
+    "현행성 확인(2026-11-20): 국가법령정보센터 법령 연혁·시행본 및 판례 전체검색, 선고일 내림차순. 검색어 “매도 대리권 잔대금 수령” (총 18건). 검색 결과와 인용 판결의 판단 범위를 대조한 것으로, 모든 후속 판결이 없다는 뜻은 아니다.",
+    "버전 대조(MST): 민법 79107 → 284415.",
+    "작성자 조치: ⑤는 민법 제921조 일반론이 아니라 친권자의 증여가 자기계약이어도 유효하다는 판시로 확인했다. 대리권 일반 조문은 해당 부분만 남겼다."
+  ],
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "8940f4a841e87a29c12592e4d1c8b231bd0b4ced3a093a77212463e9b9c68332"
+}

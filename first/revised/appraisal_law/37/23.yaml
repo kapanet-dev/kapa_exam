@@ -1,0 +1,441 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "7ac63d561e29b9f053b4dfa7da4acde3d110d07a62b14124f7aef0585556084f",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제26조의3제1호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-02-19",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260219&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 정부의 출연금 또는 출연재산",
+      "quote_sha256": "eced5efffdce732a6f0510d8abafb053282ab4b790b62c0b6b03481e039ab39d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제26조의3제2호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-02-19",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260219&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 다른 회계 또는 다른 기금으로부터의 전입금",
+      "quote_sha256": "3595f65da86c00cb95f000e4ca56c07fbc68892adfc40a60e309d11edb5036fa",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제26조의3제4호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-02-19",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260219&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 다음 각 목의 어느 하나에 해당하는 총괄청 소관 일반재산(증권은 제외한다)과 관련된 수입금",
+      "quote_sha256": "8539fd7c8d4347da8e9badc00eb6ae675ca73fb271dbd99f88632f6db7021602",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제26조의3제4호나목",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-02-19",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260219&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 매각, 교환 등 처분에 따른 수입금",
+      "quote_sha256": "fd3af9559cfb40fb53269f38761d3f67d233de51a619db4274d7197806bb4d88",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제26조의3제3호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-02-19",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260219&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 제26조의4에 따른 차입금",
+      "quote_sha256": "a3694a1599c451c789daf0a03db5ebb02297ed77fbb02e5f2e2a3346e6a34739",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제26조의4제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-02-19",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260219&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "①총괄청은 국유재산관리기금의 관리ㆍ운용을 위하여 필요한 경우에는 위원회의 심의를 거쳐 국유재산관리기금의 부담으로 금융회사 등이나 다른 회계 또는 다른 기금으로부터 자금을 차입할 수 있다. <개정 2012.12.18>",
+      "quote_sha256": "3b52a1c18fff8c29b9d282a0b0431b7c54bb54624075f98cd656910dc77423c0",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제26조제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-02-19",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260219&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 국유재산의 관리ㆍ처분에 관한 다음 각 호의 사항을 심의하기 위하여 총괄청에 국유재산정책심의위원회(이하 \"위원회\"라 한다)를 둔다. <개정 2011.3.30, 2020.3.31, 2020.6.9>",
+      "quote_sha256": "6422864ed4ec8bd550fb32e2c9a1ab617ec837d7d12e09415373d4a24dc89819",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제26조의3제1호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 정부의 출연금 또는 출연재산",
+      "quote_sha256": "eced5efffdce732a6f0510d8abafb053282ab4b790b62c0b6b03481e039ab39d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제26조의3제2호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 다른 회계 또는 다른 기금으로부터의 전입금",
+      "quote_sha256": "3595f65da86c00cb95f000e4ca56c07fbc68892adfc40a60e309d11edb5036fa",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제26조의3제4호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 다음 각 목의 어느 하나에 해당하는 총괄청 소관 일반재산(증권은 제외한다)과 관련된 수입금",
+      "quote_sha256": "8539fd7c8d4347da8e9badc00eb6ae675ca73fb271dbd99f88632f6db7021602",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제26조의3제4호나목",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 매각, 교환 등 처분에 따른 수입금",
+      "quote_sha256": "fd3af9559cfb40fb53269f38761d3f67d233de51a619db4274d7197806bb4d88",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제26조의3제3호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 제26조의4에 따른 차입금",
+      "quote_sha256": "a3694a1599c451c789daf0a03db5ebb02297ed77fbb02e5f2e2a3346e6a34739",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제26조의4제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "①총괄청은 국유재산관리기금의 관리ㆍ운용을 위하여 필요한 경우에는 위원회의 심의를 거쳐 국유재산관리기금의 부담으로 금융회사 등이나 다른 회계 또는 다른 기금으로부터 자금을 차입할 수 있다. <개정 2012.12.18>",
+      "quote_sha256": "3b52a1c18fff8c29b9d282a0b0431b7c54bb54624075f98cd656910dc77423c0",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제26조제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 국유재산의 관리ㆍ처분에 관한 다음 각 호의 사항을 심의하기 위하여 총괄청에 국유재산정책심의위원회(이하 \"위원회\"라 한다)를 둔다. <개정 2011.3.30, 2020.3.31, 2020.6.9>",
+      "quote_sha256": "6422864ed4ec8bd550fb32e2c9a1ab617ec837d7d12e09415373d4a24dc89819",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2026-04-04 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5 순서, O=참·해당·일치, X=거짓·비해당·불일치, ?=유보): OOOXO → OOOXO."
+  ],
+  "content_sha256": "61a123a1cc127a472c834f0fbf5919618ea94d3f932cbd92e9ddd80ad0a20b39"
+}

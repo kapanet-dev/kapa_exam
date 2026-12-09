@@ -1,0 +1,278 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "38e72e20711fb536472e870c5ddd62a4d22f3368f8cf27d3eb6181df46890d6a",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제343조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J343:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제249조 내지 제251조, 제321조 내지 제325조의 규정은 동산질권에 준용한다.",
+      "quote_sha256": "661990e2e1385ac3b118d6ac536c336050c6f4a8ca98335fef6e853222dfc33e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제343조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J343:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제249조 내지 제251조, 제321조 내지 제325조의 규정은 동산질권에 준용한다.",
+      "quote_sha256": "661990e2e1385ac3b118d6ac536c336050c6f4a8ca98335fef6e853222dfc33e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제249조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J249:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "평온, 공연하게 동산을 양수한 자가 선의이며 과실없이 그 동산을 점유한 경우에는 양도인이 정당한 소유자가 아닌 때에도 즉시 그 동산의 소유권을 취득한다.",
+      "quote_sha256": "c224637fe176af1916bbd11cb61b71324b46097c4236867bbb77019d6ad83e0a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제249조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J249:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "평온, 공연하게 동산을 양수한 자가 선의이며 과실없이 그 동산을 점유한 경우에는 양도인이 정당한 소유자가 아닌 때에도 즉시 그 동산의 소유권을 취득한다.",
+      "quote_sha256": "c224637fe176af1916bbd11cb61b71324b46097c4236867bbb77019d6ad83e0a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "97다32680",
+      "decision_on": "1998-03-27",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196390",
+      "retrieved_at": "2026-11-21",
+      "quote": "채무자 이외의 자의 소유에 속하는 동산을 경매한 경우에도 경매절차에서 그 동산을 경락받아 경락대금을 납부하고 이를 인도받은 경락인은 특별한 사정이 없는 한 소유권을 선의취득 한다고 할 것이지만, 그 동산의 매득금은 채무자의 것이 아니어서 채권자가 이를 배당 받았다고 하더라도 채권은 소멸하지 않고 계속 존속한다고 할 것이므로, 배당을 받은 채권자는 이로 인하여 법률상 원인 없는 이득을 얻고 소유자는 경매에 의하여 소유권을 상실하는 손해를 입게 되었다고 할 것이니, 그 동산의 소유자는 배당을 받은 채권자에 대하여 부당이득으로서 배당받은 금원의 반환을 청구할 수 있다고 할 것인바, 이와 같은 이치는 제3자 소유의 기계·기구가 그의 동의 없이 공장저당법 제4조, 제5조의 규정에 의한 저당권의 목적이 되어 같은 법 제7조의 목록에 기재되는 바람에 공장에 속하는 토지 또는 건물과 함께 일괄경매되어 경락되고 채권자가 그 기계·기구의 경락대금을 배당받은 경우에도 경락인이 그 기계·기구의 소유권을 선의취득 하였다면 마찬가지라고 보아야 한다.",
+      "quote_sha256": "ce6d32425bdeedc53c864aaff3c392d05194c77607e06e9047dcd203193b5348",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "91다70",
+      "decision_on": "1991-03-22",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=166937",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 수탁자가 횡령한 물건이나 점유보조자 내지 소지기관이 횡령한 물건이 민법 제250조, 제251조 소정의 도품, 유실물에 해당하는지 여부(소극)",
+      "quote_sha256": "660b6c3a518888c676fcfe19c1877bf83c2a2b339fffbe996cf84e932e592823",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2003다30463",
+      "decision_on": "2004-10-28",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83527",
+      "retrieved_at": "2026-11-21",
+      "quote": "금전채무를 담보하기 위하여 채무자가 그 소유의 동산을 채권자에게 양도하되 점유개정에 의하여 채무자가 이를 계속 점유하기로 한 경우 특별한 사정이 없는 한 동산의 소유권은 신탁적으로 이전됨에 불과하여 채권자와 채무자 사이의 대내적 관계에서 채무자는 의연히 소유권을 보유하나 대외적인 관계에 있어서 채무자는 동산의 소유권을 이미 채권자에게 양도한 무권리자가 되는 것이어서 다시 다른 채권자와의 사이에 양도담보 설정계약을 체결하고 점유개정의 방법으로 인도를 하더라도 선의취득이 인정되지 않는 한 나중에 설정계약을 체결한 채권자는 양도담보권을 취득할 수 없는데, 현실의 인도가 아닌 점유개정으로는 선의취득이 인정되지 아니하므로, 결국 뒤의 채권자는 양도담보권을 취득할 수 없다.",
+      "quote_sha256": "d5b661e8417e5237df6f9fbc1405501ac4f2dbd59aeb1a6e3f0e93e8813b8eca",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "98다6800",
+      "decision_on": "1998-06-12",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=116782",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 민법 제249조의 동산 선의취득제도는 동산을 점유하는 자의 권리외관을 중시하여 이를 신뢰한 자의 소유권 취득을 인정하고 진정한 소유자의 추급을 방지함으로써 거래의 안전을 확보하기 위하여 법이 마련한 제도이므로, 위 법조 소정의 요건이 구비되어 동산을 선의취득한 자는 권리를 취득하는 반면 종전 소유자는 소유권을 상실하게 되는 법률효과가 법률의 규정에 의하여 발생되므로, 선의취득자가 임의로 이와 같은 선의취득 효과를 거부하고 종전 소유자에게 동산을 반환받아 갈 것을 요구할 수 없다.",
+      "quote_sha256": "3cf7bba019d22c9cbac5e3e4e091b8afa9f487d1d5593dd2a2c23fda9f2c14eb",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제33회 경매·점유개정·동산질권·선의취득 효과 거절·점유보조자의 횡령. 공식 정답 1. 시험일(2022-04-02) 현재 시행 법령을 적용한다.",
+    "①②③④⑤ 순서, O=참·해당, X=거짓·비해당, ?=직접 판단 유보. 시험일 X O O O O / 2026-11-21 X O O O O.",
+    "2026-11-21 국가법령정보센터 판례 상세 원문을 대조했다. 사건번호와 쟁점으로 확인한 범위이며 모든 후속 판결을 망라한 것은 아니다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "6493de86417c118bed509301771df77070fb0fa1cc8dedc73c2d137b6a2978fe"
+}

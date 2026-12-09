@@ -1,0 +1,112 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "2181c87f20a34358b26229cd4903d2b81c6eb8719c9e27d60ad50aeeef6b52a9",
+  "context_sha256": "057ceaa849e5f26a36cf0b06d83a92b53b96e1289eb9f2ca0c6064ca98916a51",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "9",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990980&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "측정일에 시장참여자 사이의 정상거\n래에서 자산을 매도할 때 받거나 부채를 이전할 때 지급하게 될\n가격",
+      "quote_sha256": "8f56057edb6ed4c77f0d316e2a81895a3c59c04432e6c329bf14215ef248b4b9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "24",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990980&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "전할 때 지급하게 될 가격(유출가격)이다",
+      "quote_sha256": "c6e38b3b5bfd497eb482877bbb193525a2b1a215fe7395bc18f7170ad62ede6a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "당시·현행 제1113호 9·24: ㄱ 시장참여자, ㄴ 부채, ㄷ 유출가격. 따라서 ①~④ 거짓, ⑤ 참.",
+    "비교일: 시행공고일 2015-03-27 / 현행 2026-11-21. KASB 연혁의 연말 통합본은 해당 문단의 시행시점·경과규정과 구분하였다.",
+    "판본 대조 — KASB 2014BV(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=592&fileSeq=2)의 제1113호 9·24를 당시 근거로 대조했다. 규범의 적용은 C1에 따라 2013-01-01 이후 개시연도부터이다.",
+    "현행 판본 계보 미확정 — basis[1,2](제1113호 9·24): 2014BV에는 ‘매도하면서 수취’, ‘즉 유출가격’으로 적혀 있고 2019-01-28 통합본부터 확보한 판본에는 ‘매도할 때 받’, ‘유출가격’이 확인된다. C4~C6은 9·24의 이 문구를 열거하지 않아 정확한 한글 문언 적용일은 미확인이다."
+  ],
+  "content_sha256": "baeb54a970edcfc5dc289a31c37515eb6071cf23feaca8ad50a54e4f63276fd2"
+}

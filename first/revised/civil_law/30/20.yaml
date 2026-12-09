@@ -1,0 +1,346 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "04a1e92d5274ab972bd1dfe31c9c387d12d45a4fc753e807bf4df97ff3f9664e",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제166조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J166:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①소멸시효는 권리를 행사할 수 있는 때로부터 진행한다.",
+      "quote_sha256": "5bc897b01662550f5a24d9c8fd1c71a3f24957652efaa2681fc99d18037c57e0",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제166조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J166:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②부작위를 목적으로 하는 채권의 소멸시효는 위반행위를 한 때로부터 진행한다.",
+      "quote_sha256": "7c4b43014a5f26b7729720feb42f67165d304d8592085d0945d53158d829c235",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제147조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①정지조건있는 법률행위는 조건이 성취한 때로부터 그 효력이 생긴다.",
+      "quote_sha256": "0e13c00287a00bf2510a30e4e7c717ac313e31ed73a878723670153cecb8676f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제166조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J166:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②부작위를 목적으로 하는 채권의 소멸시효는 위반행위를 한 때로부터 진행한다.",
+      "quote_sha256": "7c4b43014a5f26b7729720feb42f67165d304d8592085d0945d53158d829c235",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제147조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①정지조건있는 법률행위는 조건이 성취한 때로부터 그 효력이 생긴다.",
+      "quote_sha256": "0e13c00287a00bf2510a30e4e7c717ac313e31ed73a878723670153cecb8676f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제166조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "198475",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198475&efYd=20180201#J166:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①소멸시효는 권리를 행사할 수 있는 때로부터 진행한다.",
+      "quote_sha256": "5bc897b01662550f5a24d9c8fd1c71a3f24957652efaa2681fc99d18037c57e0",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2002-12-27",
+      "case_number": "2000다47361",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=82257",
+      "retrieved_at": "2026-11-21",
+      "quote": "[8] 소유권이전등기의무의 이행불능으로 인한 전보배상청구권의 소멸시효는 이전등기의무가 이행불능 상태에 돌아간 때로부터 진행된다고 할 것이고, 매매의 목적이 된 부동산에 관하여 제3자의 처분금지가처분의 등기가 기입되었다 할지라도, 이는 단지 그에 저촉되는 범위 내에서 가처분채권자에게 대항할 수 없는 효과가 있다는 것일 뿐 그것에 의하여 곧바로 부동산 위에 어떤 지배관계가 생겨서 채무자가 그 부동산을 임의로 타에 처분하는 행위 자체를 금지하는 것은 아니라 하겠으므로, 그 가처분등기로 인하여 바로 계약이 이행불능으로 되는 것은 아니고, 제3자 앞으로 소유권이전등기가 경료되는 등 사회거래의 통념에 비추어 계약의 이행이 극히 곤란한 사정이 발생하는 때에 비로소 이행불능으로 된다.",
+      "quote_sha256": "73f58f2b9cfe2b6d50f956756f9bfa3d4a2c7a436aef779d409aed1eb83e3d19",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-08-25",
+      "case_number": "94다35886",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199067",
+      "retrieved_at": "2026-11-21",
+      "quote": "소멸시효의 기산일은 채무의 소멸이라고 하는 법률효과 발생의 요건에 해당하는 소멸시효 기간 계산의 시발점으로서 소멸시효 항변의 법률요건을 구성하는 구체적인 사실에 해당하므로 이는 변론주의의 적용 대상이고, 따라서 본래의 소멸시효 기산일과 당사자가 주장하는 기산일이 서로 다른 경우에는 변론주의의 원칙상 법원은 당사자가 주장하는 기산일을 기준으로 소멸시효를 계산하여야 하는데, 이는 당사자가 본래의 기산일보다 뒤의 날짜를 기산일로 하여 주장하는 경우는 물론이고 특별한 사정이 없는 한 그 반대의 경우에 있어서도 마찬가지이다.",
+      "quote_sha256": "0e1555c6f314ea52cde3c119387765828273e7eb776149f07a43ee48dbf75ac9",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2008-12-11",
+      "case_number": "2008다47886",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=128040",
+      "retrieved_at": "2026-11-21",
+      "quote": "소멸시효는 객관적으로 권리가 발생하여 그 권리를 행사할 수 있는 때부터 진행하고 그 권리를 행사할 수 없는 동안만은 진행하지 않는바, 여기서 ‘권리를 행사할 수 없는’ 경우라 함은 그 권리행사에 법률상의 장애사유, 예컨대 기간의 미도래나 조건불성취 등이 있는 경우를 말하는 것이고, 사실상 권리의 존재나 권리행사 가능성을 알지 못하였고, 알지 못함에 과실이 없다고 하여도 이러한 사유는 법률상 장애사유에 해당하지 않는다( 대법원 1992. 3. 31. 선고 91다32053 전원합의체 판결 등 참조).",
+      "quote_sha256": "11096d5229c2dfb02f3ef50ecc0d158eb175467bfe876434f257e5be2b89ab1d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2026-01-22",
+      "case_number": "2023다285162",
+      "en_banc": true,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616527",
+      "retrieved_at": "2026-11-21",
+      "quote": "여기서 권리행사를 가능하지 않게 하는 장애사유는 일반적으로 법률상 장애사유를 의미하므로, 권리자의 개인적 사정이나 권리 발생 및 권리행사 가능성에 대한 부지 등 사실상 장애가 있다는 사정만으로 소멸시효가 진행되지 않는 것은 아니다.",
+      "quote_sha256": "2c10e4ed454316fbe0f5b79520ec7d1d7bd7a8d56f8ea5f0e8701a45cd278da5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2019-03-02 시험일 현재 시행 법령(공고 제2018-167호). 공식 정답 5.",
+    "보기 ①–⑤ 순서. O=참·해당, X=거짓·비해당, ?=직접 근거 미완. 시험일 OOOOX / 2026-11-21 OOOOX.",
+    "2026-11-21 국가법령정보센터 판본별 본문·사건별 상세 원문 중 basis 기재 범위를 대조했다. 후속 판례 전수조사 및 독립 검토 전이다.",
+    "①은 원칙을 묻는다. 2023다285162 다수의견은 불법행위 단기시효에서 권리행사의 객관적·합리적 기대가능성이 부정되는 경우를 인정한다. ⑤에서 변론주의의 대상은 당사자가 주장한 기산일이다."
+  ],
+  "content_sha256": "163323f4137575a75abe3bd694eb94f384d328c7f256847357c7075c328e58e2"
+}

@@ -1,0 +1,127 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "27ce25171b02fe701e247a6835513dc4dec2690044ecafbc13cd5a382587841a",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1989-04-11",
+      "case_number": "88다카8217",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=157132",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 부동산의 시효취득자가 취득시효완성을 주장하고 이전등기청구소송을 제기하여 제1심에서 승소까지 하였다면 종전 소유자로서는 시효완성을 주장하는 권리자와 그 경위를 알고 있는 터이므로 그 부동산을 제3자에게 처분하여 가등기나 본등기를 해주는 것은 시효취득자에 대한 이전등기의무를 면탈하기 위한 것으로서 위법이고 이로 인하여 시효취득자가 손해를 입었다면 종전 소유자에게 불법행위책임이 있다.",
+      "quote_sha256": "08d1f49b67ed95a39f246335d898c6be6964041009ec31ad56b6a4d3bc6eafcf",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-09-25",
+      "case_number": "92다21258",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202758",
+      "retrieved_at": "2026-11-21",
+      "quote": "원고들을 위하여 이 사건 토지에 관한 취득시효가 완성된 후 원고들이 그등기를 하기 전에 피고 2가 취득시효완성전에 이미 설정되어 있던 가등기에 기하여 소유권이전의 본등기를 경료하였다면 그 가등기나 본등기를 무효로 볼 수 있는 경우가 아닌 한 원고들은 시효완성 후 부동산소유권을 취득한제3자인 피고 2에 대하여 시효취득을 주장할 수 없다 할 것이고",
+      "quote_sha256": "7e901a6cbb20863494b07048d59dd858830a44acee153de55e8a33ccfcc0e407",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-03-28",
+      "case_number": "93다47745",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199412",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 전 점유자의 점유를 승계한 자는 그 점유 자체와 하자만을 승계하는 것이지 그 점유로 인한 법률효과까지 승계하는 것은 아니므로 부동산을 취득시효기간 만료 당시의 점유자로부터 양수하여 점유를 승계한 현 점유자는 자신의 전 점유자에 대한 소유권이전등기청구권을 보전하기 위하여 전 점유자의 소유자에 대한 소유권이전등기청구권을 대위행사할 수 있을 뿐, 전 점유자의 취득시효 완성의 효과를 주장하여 직접 자기에게 소유권이전등기를 청구할 권원은 없다.",
+      "quote_sha256": "d40154ebd52ec1b8e815878ca6c902d3b9bf7553e71e5054aca8552b36037aff",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고 제2020-053호로 연기된 2020-06-13 시험 시행일 현재 시행 중인 법률을 적용한다(당초 3월 7일이 아님). 원정답 3.",
+    "시효완성 후 처분, 제3자의 가등기 본등기, 점유를 승계한 사람의 직접청구를 구별한다.",
+    "ㄱ의 언제나 면책된다는 명제에 대해, 시효완성을 주장하여 승소한 뒤의 처분을 위법하다고 본 88다카8217이 반례다.",
+    "판단 순서 ㄱㄴㄷ (O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 2020-06-13 XXO / 2026-11-21 XXO.",
+    "2026-11-21 국가법령정보센터의 공식 원문을 대조한 작성자 초안이다. 쟁점별로 확인한 범위이며 후속 판결을 망라한 독립 검증은 아니다."
+  ],
+  "content_sha256": "ebe3a636b1813592157e77ead296ecb0064a085eb215132ad0e8312683e3578d"
+}

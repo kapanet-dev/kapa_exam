@@ -1,0 +1,501 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "2f1f6e3cb6079c6771c00a615c7ac2471c317d9569f59069efe01e0428125b60",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제9조제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J9:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 가정법원은 성년후견개시의 심판을 할 때 본인의 의사를 고려하여야 한다.",
+      "quote_sha256": "53d97fcb6327f352e546aa0fa188985dc8b4431851c1c5126eff48d9fbf9f920",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제9조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J9:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 가정법원은 질병, 장애, 노령, 그 밖의 사유로 인한 정신적 제약으로 사무를 처리할 능력이 지속적으로 결여된 사람에 대하여 본인, 배우자, 4촌 이내의 친족, 미성년후견인, 미성년후견감독인, 한정후견인, 한정후견감독인, 특정후견인, 특정후견감독인, 검사 또는 지방자치단체의 장의 청구에 의하여 성년후견개시의 심판을 한다.",
+      "quote_sha256": "ba4fb52916001bc88b2dfece240eaf055792bdc2bb16f2525dae836f15d267bb",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제11조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J11:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "성년후견개시의 원인이 소멸된 경우에는 가정법원은 본인, 배우자, 4촌 이내의 친족, 성년후견인, 성년후견감독인, 검사 또는 지방자치단체의 장의 청구에 의하여 성년후견종료의 심판을 한다.",
+      "quote_sha256": "21f6f86e66a19ee9565b2dbc703c10777462e2d8dd3f281bc1896c667b48fc9c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제10조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J10:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 피성년후견인의 법률행위는 취소할 수 있다.",
+      "quote_sha256": "11ffd21f0e32c2eaaf0b0e7e8a0cc3cfd7e7c96c0e322767916b89533171fbe3",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제10조제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J10:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 제1항에도 불구하고 가정법원은 취소할 수 없는 피성년후견인의 법률행위의 범위를 정할 수 있다.",
+      "quote_sha256": "989b01b3edf7ea3983943e0dc3f81e78bf5a7e008fd7d599b15b3fe86edde908",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제13조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J13:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 가정법원은 피한정후견인이 한정후견인의 동의를 받아야 하는 행위의 범위를 정할 수 있다.",
+      "quote_sha256": "cf24d7ae9837e3e21a04603f36fb3d5e07c022454d3c6e7c4315da73f03b815d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제10조제3항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J10:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 가정법원은 본인, 배우자, 4촌 이내의 친족, 성년후견인, 성년후견감독인, 검사 또는 지방자치단체의 장의 청구에 의하여 제2항의 범위를 변경할 수 있다.",
+      "quote_sha256": "cc7adb15db7f39c87018073337fb1a37a3760c6cb4c34fa1d774730caf2fb5a8",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제10조제4항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J10:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 제1항에도 불구하고 일용품의 구입 등 일상생활에 필요하고 그 대가가 과도하지 아니한 법률행위는 성년후견인이 취소할 수 없다.",
+      "quote_sha256": "51a95f79e971e7efbbeb25043bf7544120d05cdfb08983b2232bdab92fd33df8",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제9조제2항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J9:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 가정법원은 성년후견개시의 심판을 할 때 본인의 의사를 고려하여야 한다.",
+      "quote_sha256": "53d97fcb6327f352e546aa0fa188985dc8b4431851c1c5126eff48d9fbf9f920",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제9조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J9:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 가정법원은 질병, 장애, 노령, 그 밖의 사유로 인한 정신적 제약으로 사무를 처리할 능력이 지속적으로 결여된 사람에 대하여 본인, 배우자, 4촌 이내의 친족, 미성년후견인, 미성년후견감독인, 한정후견인, 한정후견감독인, 특정후견인, 특정후견감독인, 검사 또는 지방자치단체의 장의 청구에 의하여 성년후견개시의 심판을 한다.",
+      "quote_sha256": "ba4fb52916001bc88b2dfece240eaf055792bdc2bb16f2525dae836f15d267bb",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제11조",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J11:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "성년후견개시의 원인이 소멸된 경우에는 가정법원은 본인, 배우자, 4촌 이내의 친족, 성년후견인, 성년후견감독인, 검사 또는 지방자치단체의 장의 청구에 의하여 성년후견종료의 심판을 한다.",
+      "quote_sha256": "21f6f86e66a19ee9565b2dbc703c10777462e2d8dd3f281bc1896c667b48fc9c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제10조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J10:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 피성년후견인의 법률행위는 취소할 수 있다.",
+      "quote_sha256": "11ffd21f0e32c2eaaf0b0e7e8a0cc3cfd7e7c96c0e322767916b89533171fbe3",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제10조제2항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J10:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 제1항에도 불구하고 가정법원은 취소할 수 없는 피성년후견인의 법률행위의 범위를 정할 수 있다.",
+      "quote_sha256": "989b01b3edf7ea3983943e0dc3f81e78bf5a7e008fd7d599b15b3fe86edde908",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제13조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J13:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 가정법원은 피한정후견인이 한정후견인의 동의를 받아야 하는 행위의 범위를 정할 수 있다.",
+      "quote_sha256": "cf24d7ae9837e3e21a04603f36fb3d5e07c022454d3c6e7c4315da73f03b815d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제10조제3항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J10:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 가정법원은 본인, 배우자, 4촌 이내의 친족, 성년후견인, 성년후견감독인, 검사 또는 지방자치단체의 장의 청구에 의하여 제2항의 범위를 변경할 수 있다.",
+      "quote_sha256": "cc7adb15db7f39c87018073337fb1a37a3760c6cb4c34fa1d774730caf2fb5a8",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제10조제4항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J10:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 제1항에도 불구하고 일용품의 구입 등 일상생활에 필요하고 그 대가가 과도하지 아니한 법률행위는 성년후견인이 취소할 수 없다.",
+      "quote_sha256": "51a95f79e971e7efbbeb25043bf7544120d05cdfb08983b2232bdab92fd33df8",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 당시: 2015-12-11 공고일 현재 시행법. 현행 판단: 2026-11-21.",
+    "성년후견에서 법원이 정하는 것은 취소할 수 없는 행위의 범위이다. 한정후견의 동의 범위와 구별한다. 법률 제10429호 부칙 제1조: 2013-07-01 시행.",
+    "보기별 대조 (1·2·3·4·5 순, O 참 / X 거짓 / ? 직접 근거 미완): 공고일 O O X O O; 현행 O O X O O."
+  ],
+  "content_sha256": "f26833947e28451d1c690dcba4f9a3ccf721774272ac155777507fa97575087d"
+}

@@ -1,0 +1,172 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "918c858272e4e55bd6a86b1afc3fe086735412bcb9ecabb2aaed6ed4573f35ca",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률",
+      "article": "제42조제3항",
+      "promulgation_number": "법률 제19403호",
+      "promulgated_on": "2023-05-09",
+      "effective_on": "2023-08-10",
+      "mst": "250715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=250715&efYd=20230810&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 제2항에 따른 결정에 이의가 있는 자는 「행정심판법」에 따라 행정심판을 청구할 수 있다.",
+      "quote_sha256": "70df63d8727d23c00c060d8dc3949c3e29729c95532705dd6dd74054f2dc5f7f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률",
+      "article": "제43조제2항",
+      "promulgation_number": "법률 제19403호",
+      "promulgated_on": "2023-05-09",
+      "effective_on": "2023-08-10",
+      "mst": "250715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=250715&efYd=20230810&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 과징금납부의무자가 제1항에 따라 과징금 납부기한을 연장받거나 분할납부를 하려면 납부기한 10일 전까지 국토교통부장관에게 신청하여야 한다.",
+      "quote_sha256": "d07879bb56051510360b2d6f0f3c3a840f214cd44610c65783b858d8f61a4345",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행령",
+      "article": "제44조제1항",
+      "promulgation_number": "대통령령 제34921호",
+      "promulgated_on": "2024-09-26",
+      "effective_on": "2024-09-26",
+      "mst": "265547",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265547&efYd=20240926&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 법 제43조제1항에 따른 납부기한 연장은 납부기한의 다음 날부터 1년을 초과할 수 없다.",
+      "quote_sha256": "5de2e518e34a8e19482fbd8af50a7c95e3959baf0d8cb7313f857b7e80d281b6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행령",
+      "article": "제44조제2항",
+      "promulgation_number": "대통령령 제34921호",
+      "promulgated_on": "2024-09-26",
+      "effective_on": "2024-09-26",
+      "mst": "265547",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265547&efYd=20240926&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 법 제43조제1항에 따라 분할납부를 하게 하는 경우 각 분할된 납부기한 간의 간격은 6개월 이내로 하며, 분할 횟수는 3회 이내로 한다.",
+      "quote_sha256": "be19aca5c43a2e4467c17af60766e15b03af7b6941e92dc590fa5e6fea96627b",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "감정평가 및 감정평가사에 관한 법률 시행령",
+      "article": "제46조제2항",
+      "promulgation_number": "대통령령 제34921호",
+      "promulgated_on": "2024-09-26",
+      "effective_on": "2024-09-26",
+      "mst": "265547",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=265547&efYd=20240926&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 제1항에 따라 독촉장을 발부하는 경우 체납된 과징금의 납부기한은 독촉장 발부일부터 10일 이내로 한다.",
+      "quote_sha256": "c096dccd1b66464e167ce81133ab1a053d124add7bf15ebbc5cf1fa0778d8d75",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2026-04-04 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5 순서, O=참·해당·일치, X=거짓·비해당·불일치, ?=유보): XXOXX → XXOXX."
+  ],
+  "content_sha256": "20850ee5b6dbe04ab999d3eed1dfe13a94634c366fa112245feabe82a5a52e82"
+}

@@ -1,0 +1,229 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "c574f2f4d70648a7347d9c78d2dac05769a09d8d61c37496cded5d1fb7987246",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-01-28",
+      "case_number": "2002다66922",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83680",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산실권리자명의등기에관한법률 제4조 제1항, 제2항에 의하면, 명의신탁자와 명의수탁자가 이른바 계약명의신탁약정을 맺고 명의수탁자가 당사자가 되어 명의신탁약정이 있다는 사실을 알지 못하는 소유자와의 사이에 부동산에 관한 매매계약을 체결한 후 그 매매계약에 따라 당해 부동산의 소유권이전등기를 수탁자 명의로 마친 경우에는 명의신탁자와 명의수탁자 사이의 명의신탁약정의 무효에도 불구하고 그 명의수탁자는 당해 부동산의 완전한 소유권을 취득하게 되고, 다만 명의수탁자는 명의신탁자에 대하여 부당이득반환의무를 부담하게 될 뿐이라 할 것인데, 그 계약명의신탁약정이 부동산실권리자명의등기에관한법률 시행 후인 경우에는 명의신탁자는 애초부터 당해 부동산의 소유권을 취득할 수 없었으므로 위 명의신탁약정의 무효로 인하여 명의신탁자가 입은 손해는 당해 부동산 자체가 아니라 명의수탁자에게 제공한 매수자금이라 할 것이고, 따라서 명의수탁자는 당해 부동산 자체가 아니라 명의신탁자로부터 제공받은 매수자금을 부당이득하였다고 할 것이다.",
+      "quote_sha256": "0abec04ce6cba11cf6bb21628c6aed302da101bf03b271a96469848753d84b0f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2021-11-11",
+      "case_number": "2019다272725",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=219773",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산 실권리자명의 등기에 관한 법률 제4조 제3항에 의하면 명의신탁약정 및 이에 따른 등기로 이루어진 부동산에 관한 물권변동의 무효는 제3자에게 대항하지 못한다. 여기서 ‘제3자’는 명의신탁약정의 당사자 및 포괄승계인 이외의 자로서 명의수탁자가 물권자임을 기초로 그와 사이에 직접 새로운 이해관계를 맺은 사람으로서 소유권이나 저당권 등 물권을 취득한 자뿐만 아니라 압류 또는 가압류채권자도 포함하고 그의 선의·악의를 묻지 않는다. 이러한 법리는 특별한 사정이 없는 한 명의신탁약정에 따라 형성된 외관을 토대로 다시 명의신탁이 이루어지는 등 연속된 명의신탁관계에서 최후의 명의수탁자가 물권자임을 기초로 그와 사이에 직접 새로운 이해관계를 맺은 사람에게도 적용된다.",
+      "quote_sha256": "1ae54f25ef9fbf6f1f2e9620d4d91a684f8aa7261a56b2790b4bfe9cee3e964e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2018-04-10",
+      "case_number": "2017다257715",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194898",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산 실권리자명의 등기에 관한 법률 제4조 제2항 단서는 부동산 거래의 상대방을 보호하기 위한 것으로 상대방이 명의신탁약정이 있다는 사실을 알지 못한 채 물권을 취득하기 위한 계약을 체결한 경우 그 계약과 그에 따른 등기를 유효라고 한 것이다. 명의신탁자와 명의수탁자가 계약명의신탁약정을 맺고 명의수탁자가 당사자가 되어 매도인과 부동산에 관한 매매계약을 체결하는 경우 그 계약과 등기의 효력은 매매계약을 체결할 당시 매도인의 인식을 기준으로 판단해야 하고, 매도인이 계약 체결 이후에 명의신탁약정 사실을 알게 되었다고 하더라도 위 계약과 등기의 효력에는 영향이 없다. 매도인이 계약 체결 이후 명의신탁약정 사실을 알게 되었다는 우연한 사정으로 인해서 위와 같이 유효하게 성립한 매매계약이 소급적으로 무효로 된다고 볼 근거가 없다. 만일 매도인이 계약 체결 이후 명의신탁약정 사실을 알게 되었다는 사정을 들어 매매계약의 효력을 다툴 수 있도록 한다면 매도인의 선택에 따라서 매매계약의 효력이 좌우되는 부당한 결과를 가져올 것이다.",
+      "quote_sha256": "35642cce54ddfb84b486edfe67b62c1e2c2a371a3bf31c59fe9e9a708a252734",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 실권리자명의 등기에 관한 법률",
+      "article": "제4조제1항",
+      "promulgation_number": "법률 제4944호",
+      "promulgated_on": "1995-03-30",
+      "effective_on": "1995-07-01",
+      "mst": "215759",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=215759&efYd=20200324#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 명의신탁약정은 무효로 한다.",
+      "quote_sha256": "4c20870cc29b381c613db3ad28570de6b3347d8b8035dbc5b5be158aeef0e94f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 실권리자명의 등기에 관한 법률",
+      "article": "제4조제2항",
+      "promulgation_number": "법률 제4944호",
+      "promulgated_on": "1995-03-30",
+      "effective_on": "1995-07-01",
+      "mst": "215759",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=215759&efYd=20200324#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 명의신탁약정에 따른 등기로 이루어진 부동산에 관한 물권변동은 무효로 한다. 다만, 부동산에 관한 물권을 취득하기 위한 계약에서 명의수탁자가 어느 한쪽 당사자가 되고 상대방 당사자는 명의신탁약정이 있다는 사실을 알지 못한 경우에는 그러하지 아니하다.",
+      "quote_sha256": "4bde4c72bbfef18d56e955010a0af05447b993465bbba3c6d07debcffd92f2f5",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=3672&efYd=19950701#J4:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 실권리자명의 등기에 관한 법률",
+      "article": "제4조제3항",
+      "promulgation_number": "법률 제4944호",
+      "promulgated_on": "1995-03-30",
+      "effective_on": "1995-07-01",
+      "mst": "215759",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=215759&efYd=20200324#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 제1항 및 제2항의 무효는 제3자에게 대항하지 못한다.",
+      "quote_sha256": "8de78d358be659ce60e9b03b7ad7a9205f4427c57f845ada7053aa3446896e26",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 3번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 OOXOO / 2026-11-21 OOXOO.",
+    "매도인의 인식은 계약 당시가 기준이다. 법 시행 후 선의의 매도인과 거래한 수탁자의 반환 대상은 부동산이 아니라 매수자금이다.",
+    "제정 제4조제2항부터 명의신탁등기에 따른 물권변동은 무효이나 계약 상대방이 명의신탁약정을 몰랐다면 단서가 적용됐다. 2010년의 ‘일방당사자’ 등 표현 정비로 이 예외가 생긴 것이 아니다."
+  ],
+  "content_sha256": "3466384455fb4899cfd8b1c8e05e97c394528c698b981960bd6c00fc79bc9053"
+}

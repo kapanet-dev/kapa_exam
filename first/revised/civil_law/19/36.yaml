@@ -1,0 +1,318 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "3dfec18a550d4adf865592fa8da49ec82be5cbaf5250f978369b81397c82bf9e",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 5,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제303조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J303:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①전세권자는 전세금을 지급하고 타인의 부동산을 점유하여 그 부동산의 용도에 좇아 사용ㆍ수익하며, 그 부동산 전부에 대하여 후순위권리자 기타 채권자보다 전세금의 우선변제를 받을 권리가 있다.",
+      "quote_sha256": "c7744b9bf93f21b33384fc53d9c67f9cb27d87e5a9a8007cdd564af22ee25976",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제304조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J304:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 경우에 전세권설정자는 전세권자의 동의없이 지상권 또는 임차권을 소멸하게 하는 행위를 하지 못한다.",
+      "quote_sha256": "684a5a7d504cad55c142ebfef470c1ecadb58ba91d95ccaf77b8d4efdbbdbdb5",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제72조 제1항 제1호",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J72:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 전세금 또는 전전세금",
+      "quote_sha256": "ba0ea25f1a709f941d3c75f0f31df1d0d7d8cf21195972ca42d0fffcc14b0bab",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민사집행법",
+      "article": "제91조",
+      "promulgation_number": "법률 제20733호",
+      "promulgated_on": "2025-01-31",
+      "effective_on": "2026-02-01",
+      "mst": "268837",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=268837&efYd=20260201#J91:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③지상권ㆍ지역권ㆍ전세권 및 등기된 임차권은 저당권ㆍ압류채권ㆍ가압류채권에 대항할 수 없는 경우에는 매각으로 소멸된다.",
+      "quote_sha256": "0dd6a3df390b1f1432d95fa38095c0e3ce50e94c427c0197a1a0792fc94e3417",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2001마212",
+      "decision_on": "2001-07-02",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=191549",
+      "retrieved_at": "2026-11-21",
+      "quote": "건물의 일부에 대하여 전세권이 설정되어 있는 경우 그 전세권자는 민법 제303조 제1항의 규정에 의하여 그 건물 전부에 대하여 후순위권리자 기타 채권자보다 전세금의 우선변제를 받을 권리가 있고, 민법 제318조의 규정에 의하여 전세권설정자가 전세금의 반환을 지체한 때에는 전세권의 목적물의 경매를 청구할 수 있는 것이나, 전세권의 목적물이 아닌 나머지 건물부분에 대하여는 우선변제권은 별론으로 하고 경매신청권은 없으므로, 위와 같은 경우 전세권자는 전세권의 목적이 된 부분을 초과하여 건물 전부의 경매를 청구할 수 없다고 할 것이고, 그 전세권의 목적이 된 부분이 구조상 또는 이용상 독립성이 없어 독립한 소유권의 객체로 분할할 수 없고 따라서 그 부분만의 경매신청이 불가능하다고 하여 달리 볼 것은 아니다.",
+      "quote_sha256": "b7572d662cf8a40ea3633b5f2dcaa5968e6422c5e75a45d65464c374d43708b3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2001다69122",
+      "decision_on": "2002-08-23",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81796",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 전세권은 전세금을 지급하고 타인의 부동산을 그 용도에 따라 사용·수익하는 권리로서 전세금의 지급이 없으면 전세권은 성립하지 아니하는 등으로 전세금은 전세권과 분리될 수 없는 요소일 뿐 아니라, 전세권에 있어서는 그 설정행위에서 금지하지 아니하는 한 전세권자는 전세권 자체를 처분하여 전세금으로 지출한 자본을 회수할 수 있도록 되어 있으므로 전세권이 존속하는 동안은 전세권을 존속시키기로 하면서 전세금반환채권만을 전세권과 분리하여 확정적으로 양도하는 것은 허용되지 않는 것이며, 다만 전세권 존속 중에는 장래에 그 전세권이 소멸하는 경우에 전세금 반환채권이 발생하는 것을 조건으로 그 장래의 조건부 채권을 양도할 수 있을 뿐이라 할 것이다.",
+      "quote_sha256": "fc96fd6be1dc2f6778ccad999416ad1115839cfb8a5e25f7e7153c3501ddf1cd",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제139조",
+      "promulgation_number": "법률 제8922호",
+      "promulgated_on": "2008-03-21",
+      "effective_on": "2008-03-21",
+      "mst": "85896",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=85896&efYd=20080321#J139:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 전세권의 설정 또는 전전세(轉傳貰)의 등기를 신청하는 경우에는 신청서에 전세금을 적어야 한다. 다만, 등기원인에 존속기간, 위약금이나 배상금 또는 「민법」 제306조 단서에 따른 약정이 있는 경우에는 이를 적어야 한다.",
+      "quote_sha256": "ad96b260cb8eb05d0b2a94ce2591c7a9889b5b9120acb1df9cd1e8a4076da6d0",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제72조 제1항",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J72:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 등기관이 전세권설정이나 전전세(轉傳貰)의 등기를 할 때에는 제48조에서 규정한 사항 외에 다음 각 호의 사항을 기록하여야 한다. 다만, 제3호부터 제5호까지는 등기원인에 그 약정이 있는 경우에만 기록한다.",
+      "quote_sha256": "93e6ffd29bdc238a2aacc1206bcd6e0fc7fc275658f9df1a6a466cc01e0ee94e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "서울고등법원",
+      "decision_on": "2004-09-08",
+      "case_number": "2003나72315",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=77840",
+      "retrieved_at": "2026-11-21",
+      "quote": "피고가 배상할 금액은 제1순위의 제1차 전세권설정등기가 말소되지 않고 남아 있었더라면 원고가 위 2002. 11. 7.의 배당기일에서 근저당권자인 한국주택은행에 앞서 배당받았을 금액인 100,000,000원인바",
+      "quote_sha256": "f4f39f4169c9e2c750fb1d50c6ddbe6c8046bdd46d5266af89f88ed2e6c737a8",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2006-09-28",
+      "case_number": "2004다55162",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=215875",
+      "retrieved_at": "2026-11-21",
+      "quote": "당초 원고의 제1차 전세권이 최선순위였는데, 원고가 의뢰하는 바와 같이 기존의 전세권설정등기의 말소와 전세금이나 존속기간을 일부 변경한 새로운 전세권설정등기를 한다면 원고는 다음 순위였던 근저당권자에게 우선권을 빼앗겨 치명적인 불이익을 입게 되는 점, 따라서 기존의 전세권자가 그러한 불이익을 스스로 감수하면서까지 위와 같은 방식으로 등기를 하는 것은 매우 이례적이고, 일반적인 의뢰인이라면 당연히 그러한 방식을 취하기보다는 기존의 전세권을 이전하는 부기등기를 하거나 그것이 어려우면 기존의 전세권설정등기를 그대로 두어 적어도 기존의 전세금반환채권에 대한 우선권을 유지하는 방식을 취하리라고 쉽게 예상할 수 있는 점",
+      "quote_sha256": "6eacb88d9edd685f918c97fda3fb52934a60460c5553d53e52d47b927e9f7b6b",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "현행성 확인(2026-11-20): 국가법령정보센터 법령 연혁·시행본 및 판례 전체검색, 선고일 내림차순. 검색어 “일부 전세권 우선변제” (총 123건). 검색 결과와 인용 판결의 판단 범위를 대조한 것으로, 모든 후속 판결이 없다는 뜻은 아니다.",
+    "버전 대조(MST): 민법 79107 → 284415, 부동산등기법 85896 → 265377, 민사집행법 80030 → 268837.",
+    "민사집행법 2028-03-01 시행예정본(MST 284419)도 대조했다. 인용한 조문 문언은 현행과 같아 보기 판단에는 반영하지 않았다.",
+    "출제 기준: 공고일 2008-05-09 현재 시행 법령(시험일 2008-07-06). 현행 기준: 2026-11-21.",
+    "원문 ①–⑤ (공고일 / 현행): ○ ○ ○ ○ × / ○ ○ ○ ○ ×.",
+    "국가법령정보센터 판례검색·상세 원문 및 판본 대조(2026-11-21): ④ 부동산등기법 제72조 제1항 제1호는 전세금의 기록을 요구한다. 서울고법 2003나72315는 기존 등기를 유지했다면 후순위 은행보다 먼저 배당받을 액수가 약정으로 증액된 1억 500만 원이 아니라 원래 등기액 1억 원이라고 판단했고, 대법원 2004다55162가 상고를 기각했다. 유효한 등기의 대항 범위이지 허위 등기액에 공신력을 인정하는 뜻이 아니다. ⑤는 민사집행법 제91조 제3항에 따라 매각으로 소멸한다."
+  ],
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "847122d2e0de7702476d39abd38ef8c2b95dc37ca97ac26c52e52aec03e5d2f2"
+}

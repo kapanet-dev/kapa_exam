@@ -1,0 +1,169 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "16da5168de86bd045510c4121c4b628a6ac01a6c46ff912199a468cc2358652f",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "450172d34518056454ca76543df94d3e29b349d27c913e36d6c98554f61166af",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 2,
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1994-12-22",
+      "case_number": "94다24985",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199642",
+      "quote": "표현대리행위가 성립하는 경우에 본인은 표현대리행위에 기하여 전적인 책임을 져야 하는 것이고 상대방에게 과실이 있다고 하더라도 과실상계의 법리를 유추적용하여 본인의 책임을 감경할 수 없는 것이다.",
+      "quote_sha256": "4ee6d7f9f98e18ce1217f320e9c0de6fb7e86e3bdf306333d6963cc788e393c2",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1978-03-28",
+      "case_number": "78다282",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=93790",
+      "quote": "기본대리권이 등기신청행위라 할지라도 표현대리인이 그 권한을 유월하여 대물변제라는 사법행위를 한 경우에는 표현대리의 법리가 적용된다.",
+      "quote_sha256": "285b4167042e776c213a3a10959b13a8a265e43d33e041256dec5297cef8c904",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1983-12-13",
+      "case_number": "83다카1489",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=98497",
+      "quote": "유권대리에 있어서는 본인이 대리인에게 수여한 대리권의 효력에 의하여 법률효과가 발생하는 반면 표현대리에 있어서는 대리권이 없음에도 불구하고 법률이 특히 거래상대방 보호와 거래안전유지를 위하여 본래 무효인 무권대리행위의 효과를 본인에게 미치게 한 것으로서 표현대리가 성립된다고 하여 무권대리의 성질이 유권대리로 전환되는 것은 아니므로, 양자의 구성요건 해당사실 즉 주요사실은 다르다고 볼 수 밖에 없으니 유권대리에 관한 주장 속에 무권대리에 속하는 표현대리의 주장이 포함되어 있다고 볼 수 없다.",
+      "quote_sha256": "4886662eff490b5041418b0febcb212288043a6f9f253af70f702d4be48d2419",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1998-06-12",
+      "case_number": "97다53762",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196232",
+      "quote": "[2] 호텔 등의 시설이용 우대회원 모집계약을 체결하면서 자신의 판매점, 총대리점 또는 연락사무소 등의 명칭을 사용하여 회원모집 안내를 하거나 입회계약을 체결하는 것을 승낙 또는 묵인하였다면 민법 제125조의 표현대리가 성립할 여지가 있다는 이유로, 위 모집계약을 준위탁매매의 위임으로, 그 입회계약을 준위탁매매로 단정한 원심을 법리오해 및 심리미진으로 파기한 사례.",
+      "quote_sha256": "3fa2f29d9c27ee4cfc4dc3f5566601835d9f8930a8050a368fb869182bfd33e0",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1979-03-27",
+      "case_number": "79다234",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=94240",
+      "quote": "민법 제129조의 대리권 소멸 후의 표현대리로 인정되는 경우에, 그 표현대리의 권한을 넘는 대리행위가 있을 때에는  민법 제126조의 표현대리가 성립될 수 있다.",
+      "quote_sha256": "f7bbd61c728a080abe6629c50668ec67f4c12e793400052c0807e1e3886a7ec8",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "보기 ①–⑤ | 2013-06-29 원문: ○ × ○ ○ ○ | 2026-11-21 원문: ○ × ○ ○ ○ (○ 참, × 거짓, ? 직접 근거 미완).",
+    "②는 표현대리가 반드시 성립한다는 것이 아니라 그 법리를 적용할 수 없다는 진술이다. 78다282는 등기신청 기본권한을 넘은 대물변제에 바로 그 법리를 적용한다. 83다카1489 전합이 변경한 것은 유권대리 주장에 표현대리 주장이 포함되는지에 관한 종전 견해다.",
+    "2026-11-21 국가법령정보센터의 사건번호·쟁점어 판례 검색 및 수록 판본 대조. 후속 판례 전수조사는 아니며, 초안으로 독립 검토 전이다."
+  ]
+}

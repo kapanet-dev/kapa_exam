@@ -1,0 +1,115 @@
+{
+  "status": "valid",
+  "answer": 2,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "60",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "기간 경과에 따라 증액하고 해당 증가 금액은 차입원가로 인식한\n다.",
+      "quote_sha256": "897549838f29ef99582e23fa2ad48dc062cdf07d37a28d8a08c61d2fc5fdeb3d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "61",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "충당부채는 최초 인식과 관련 있는 지출에만 사용한다.",
+      "quote_sha256": "dfadda98584742261a774c06032fa33658c25422ea9d7570ad9987d59f14361b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2012-03-30(공고일, 00.tex에서 K-IFRS 계속 적용), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1037 문단 45·59~61 — KASB 2011년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=587&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ②. 주어진 기간·계수로 결제 직전 충당부채 376,000×1.4693=552,456.8; 결제액 600,000과 차이 47,543.2→47,543 손실. 추정 변경이 따로 없어 손실은 실제 결제 시 차액. 감가상각은 결제손익 계산에 불필요."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "6d419dd0838441683980f786ad0d43df95720d4bbbd6ae3682262a0c10ae340a",
+  "context_sha256": "2b4a0f1f0fff5da2fd4b0dd7cf0796b6df85977e95bfbf2ba1c918ecb6aba515",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "2ed97ac7a8079f983a4b9d2ebf422191f8a6d62e80ddcc444fb1480f9186845f"
+}

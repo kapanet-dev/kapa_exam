@@ -1,0 +1,29 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "as_of": "2026-11-21",
+  "original_sha256": "7d3f3044014b1af554984c6db61500c06b376f88c4c9b74af93148d2752ad6ec",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "eb9520646d0d3095bc888a38ea48f8d1341a583ecee14dbf7a5d1f0d507647a9",
+  "changes": [],
+  "basis": [],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "no_external_dependency": true,
+  "no_external_dependency_reason": "모형에 주어진 20%를 명목이자소득에 적용한다. (1+0.04)(1+0.06)-1=0.1024이므로 세후 실질이자율은 약 2.07%이고, 피셔 근사로도 2.0%가 가장 가깝다. 실제 과세 요건이나 세율은 묻지 않는다.",
+  "open_points": [
+    "다듬기 후보(선택): 소득세율의 과세 대상이 세전 명목이자소득임을 명시. 철회 이유: 이자소득에 대한 통상적인 명목 과세로 읽으면 근사식과 복리식 모두 ②에 가장 가깝다.",
+    "문구 재선별: model:gpt-6.2-astra (원작성자 유지)."
+  ]
+}

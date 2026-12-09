@@ -1,0 +1,217 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "a24bffd04ea80ea3e400dbe6b38490f66c0e805fb9a1707ce7cd19d0b7dabbf0",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제306조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J306:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "전세권자는 전세권을 타인에게 양도 또는 담보로 제공할 수 있고 그 존속기간내에서 그 목적물을 타인에게 전전세 또는 임대할 수 있다. 그러나 설정행위로 이를 금지한 때에는 그러하지 아니하다.",
+      "quote_sha256": "428b44abdc39fb53c4669b36fd238409a0c51f27c8c1c264600f1e0dc7a8be85",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제306조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J306:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "전세권자는 전세권을 타인에게 양도 또는 담보로 제공할 수 있고 그 존속기간내에서 그 목적물을 타인에게 전전세 또는 임대할 수 있다. 그러나 설정행위로 이를 금지한 때에는 그러하지 아니하다.",
+      "quote_sha256": "428b44abdc39fb53c4669b36fd238409a0c51f27c8c1c264600f1e0dc7a8be85",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-07-02",
+      "case_number": "2001마212",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=191549",
+      "retrieved_at": "2026-11-21",
+      "quote": "건물의 일부에 대하여 전세권이 설정되어 있는 경우 그 전세권자는 민법 제303조 제1항의 규정에 의하여 그 건물 전부에 대하여 후순위권리자 기타 채권자보다 전세금의 우선변제를 받을 권리가 있고, 민법 제318조의 규정에 의하여 전세권설정자가 전세금의 반환을 지체한 때에는 전세권의 목적물의 경매를 청구할 수 있는 것이나, 전세권의 목적물이 아닌 나머지 건물부분에 대하여는 우선변제권은 별론으로 하고 경매신청권은 없으므로",
+      "quote_sha256": "ddfa197a584d6914f6d660c3e037018819c764b9d3a58df34e5c3e5916ee7642",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2010-03-25",
+      "case_number": "2009다35743",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=2009%EB%8B%A435743",
+      "retrieved_at": "2026-11-21",
+      "quote": "전세권이 법정갱신된 경우 이는 법률의 규정에 의한 물권의 변동이므로 전세권갱신에 관한 등기를 필요로 하지 아니하고, 전세권자는 등기 없이도 전세권설정자나 그 목적물을 취득한 제3자에 대하여 갱신된 권리를 주장할 수 있다.",
+      "quote_sha256": "48f5cd8387465b649fa2944221ce9d3f5d26fa793bb920a687fbb77c0d3e1dff",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-02-10",
+      "case_number": "94다18508",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199528",
+      "retrieved_at": "2026-11-21",
+      "quote": "전세금의 지급은 전세권 성립의 요소가 되는 것이지만 그렇다고 하여 전세금의 지급이 반드시 현실적으로 수수되어야만 하는 것은 아니고 기존의 채권으로 전세금의 지급에 갈음할 수도 있다.",
+      "quote_sha256": "0ab0d04c003506ae3d3f03d6234ee0c96ec28cef234bcd34f1018dba91b262a8",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대구지방법원",
+      "decision_on": "2011-05-18",
+      "case_number": "2010가합5094",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=153097",
+      "retrieved_at": "2026-11-21",
+      "quote": "전세권의 존속기간이 만료되면 전세권의 용익물권적 권능은 전세권설정등기의 말소 없이도 당연히 소멸하는 것이지만, 당해 전세권설정등기 또는 전세권이전의 부기등기는 전세금의 우선변제 등을 담보하는 담보권적 기능은 유지한다고 할 것이다.",
+      "quote_sha256": "38924a3cb4093bd95423af3c17c3df148c35a7cb7746d5b1c8f33319bfefdb8d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "①∼⑤ 2012-03-30 X/O/X/X/X → 2026-11-21 X/O/X/X/X. 일부 전세권자의 우선변제 대상과 경매신청 대상은 다르다. 설정행위에 의한 금지와 설정자의 개별 동의도 구별한다.",
+    "출제 적용일 2012-03-30(공고일), 시험일 2012-07-01. 공식 정답 2.",
+    "①∼⑤ 순서. 공고일 적용 판단 XOXXX / 현행 원문 XOXXX. O=해당·참, X=비해당·거짓, ?=직접 근거 미확정.",
+    "국가법령정보센터 민법 연혁: 공고일 시행본(법률 제9650호, 2009-08-09 시행)과 기준일 시행본(법률 제21454호, 2026-03-17 시행)의 해당 항을 대조. 판본 시행일과 각 규정의 신설일을 구분한다.",
+    "2026-11-21 국가법령정보센터 판례 상세에서 대장의 사건번호·관련 쟁점으로 원문과 후속 관계를 점검했다. 확인된 사건의 판시 범위만 반영하였다."
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "content_sha256": "15e142df713a20932d80dc354ef460625a98560ea1aaa2b5d996013ce328bd9b",
+  "issue_history": []
+}

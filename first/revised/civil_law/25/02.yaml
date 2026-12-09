@@ -1,0 +1,190 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "0e81f6dbe3a486d02515b681861cfd431415a400022635761cea71f54f602536",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2004-06-11",
+      "case_number": "2003다1601",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83297",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 강행법규에 위반한 자가 스스로 그 약정의 무효를 주장하는 것이 신의칙에 위반되는 권리의 행사라는 이유로 그 주장을 배척한다면, 이는 오히려 강행법규에 의하여 배제하려는 결과를 실현시키는 셈이 되어 입법 취지를 완전히 몰각하게 되므로 달리 특별한 사정이 없는 한 위와 같은 주장은 신의칙에 반하는 것이라고 할 수 없고, 한편 신의성실의 원칙에 위배된다는 이유로 그 권리의 행사를 부정하기 위해서는 상대방에게 신의를 공여하였다거나 객관적으로 보아 상대방이 신의를 가짐이 정당한 상태에 있어야 하며, 이러한 상대방의 신의에 반하여 권리를 행사하는 것이 정의관념에 비추어 용인될 수 없는 정도의 상태에 이르러야 한다.",
+      "quote_sha256": "28b065bbb15d08068dab4e4855b5463d9685d1a99a4ede61968588355c79b225",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1994-09-27",
+      "case_number": "94다20617",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199947",
+      "retrieved_at": "2026-11-21",
+      "quote": "갑이 대리권 없이 을 소유 부동산을 병에게 매도하여 부동산소유권이전등기등에관한특별조치법에 의하여 소유권이전등기를 마쳐주었다면 그 매매계약은 무효이고 이에 터잡은 이전등기 역시 무효가 되나, 갑은 을의 무권대리인으로서 민법 제135조 제1항의 규정에 의하여 매수인인 병에게 부동산에 대한 소유권이전등기를 이행할 의무가 있으므로 그러한 지위에 있는 갑이 을로부터 부동산을 상속받아 그 소유자가 되어 소유권이전등기이행의무를 이행하는 것이 가능하게 된 시점에서 자신이 소유자라고 하여 자신으로부터 부동산을 전전매수한 정에게 원래 자신의 매매행위가 무권대리행위여서 무효였다는 이유로 정 앞으로 경료된 소유권이전등기가 무효의 등기라고 주장하여 그 등기의 말소를 청구하거나 부동산의 점유로 인한 부당이득금의 반환을 구하는 것은 금반언의 원칙이나 신의성실의 원칙에 반하여 허용될 수 없다.",
+      "quote_sha256": "f2ac61ce2f0bb75c4b04fe81108edbd9abca17740bd0f92cfa0091b55ed18ece",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2007-03-29",
+      "case_number": "2004다31302",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=84994",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 이른바 사정변경으로 인한 계약해제는, 계약성립 당시 당사자가 예견할 수 없었던 현저한 사정의 변경이 발생하였고 그러한 사정의 변경이 해제권을 취득하는 당사자에게 책임 없는 사유로 생긴 것으로서, 계약내용대로의 구속력을 인정한다면 신의칙에 현저히 반하는 결과가 생기는 경우에 계약준수 원칙의 예외로서 인정되는 것이고, 여기에서 말하는 사정이라 함은 계약의 기초가 되었던 객관적인 사정으로서, 일방당사자의 주관적 또는 개인적인 사정을 의미하는 것은 아니다. 또한, 계약의 성립에 기초가 되지 아니한 사정이 그 후 변경되어 일방당사자가 계약 당시 의도한 계약목적을 달성할 수 없게 됨으로써 손해를 입게 되었다 하더라도 특별한 사정이 없는 한 그 계약내용의 효력을 그대로 유지하는 것이 신의칙에 반한다고 볼 수도 없다.",
+      "quote_sha256": "cc89f48d1d7214d2355dc9c6ea45aa3bc02da773a60e5064231c7c023b86fe6a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-08-25",
+      "case_number": "94다27069",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199062",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 실효의 원칙이라 함은 권리자가 장기간에 걸쳐 그 권리를 행사하지 아니함에 따라 그 의무자인 상대방이 더 이상 권리자가 그 권리를 행사하지 아니할 것으로 신뢰할 만한 정당한 기대를 가지게 되는 경우에 새삼스럽게 권리자가 그 권리를 행사하는 것은 법질서 전체를 지배하는 신의성실의 원칙에 위반되어 허용되지 않는다는 것을 의미하는 것이므로, 종전 토지 소유자가 자신의 권리를 행사하지 않았다는 사정은 그 토지의 소유권을 적법하게 취득한 새로운 권리자에게 실효의 원칙을 적용함에 있어서 고려하여야 할 것은 아니다.",
+      "quote_sha256": "d87a6fdc659d8f51f5a46ec12a59e917703b72706f28d8dbe248904a6e74d31e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-12-22",
+      "case_number": "94다42129",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=112987",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 신의성실의 원칙에 반하는 것 또는 권리남용은 강행규정에 위배되는 것이므로 당사자의 주장이 없더라도 법원은 직권으로 판단할 수 있다.",
+      "quote_sha256": "1efd4c65f2b0788cba645ecc4478681a84b51df7b2f7239f9069e029714bae87",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2014-03-28 공고일 현재 시행법. 시험일 2014-07-05. 공식 정답 5.",
+    "①–⑤(진술이 참 또는 문두의 분류에 해당=O, 거짓·비해당=X); ?=직접 근거 미확정. 공고일 XXXXO / 2026-11-21 XXXXO.",
+    "강행법규 위반자의 무효 주장, 무권대리인의 상속, 사정변경의 객관성, 전 소유자의 권리 불행사, 법원의 직권판단을 구별한다.",
+    "2026-11-21 국가법령정보센터 판례 한글주소·사건번호 상세와 쟁점별 사이트 내 목록을 대조했다. 발췌가 적용되는 범위만 판단했다."
+  ],
+  "content_sha256": "ae5a158182f77f4bc8b63ed12c083593d7d37cfdde8387adec7cceb4dfcf4e4e"
+}

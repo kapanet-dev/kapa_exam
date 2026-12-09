@@ -1,0 +1,142 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "cdc4ecc59bab575da6a3f086a64951e55696212dc57bcb3f402efc643d029eda",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2019-01-24",
+      "case_number": "2016다264556",
+      "en_banc": true,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=204666",
+      "retrieved_at": "2026-11-21",
+      "quote": "(나) 토지 소유자가 그 소유의 토지를 도로, 수도시설의 매설 부지 등 일반 공중을 위한 용도로 제공한 경우에, 소유자가 토지를 소유하게 된 경위와 보유기간, 소유자가 토지를 공공의 사용에 제공한 경위와 그 규모, 토지의 제공에 따른 소유자의 이익 또는 편익의 유무, 해당 토지 부분의 위치나 형태, 인근의 다른 토지들과의 관계, 주위 환경 등 여러 사정을 종합적으로 고찰하고, 토지 소유자의 소유권 보장과 공공의 이익 사이의 비교형량을 한 결과, 소유자가 그 토지에 대한 독점적·배타적인 사용·수익권을 포기한 것으로 볼 수 있다면, 타인[사인(私人)뿐만 아니라 국가, 지방자치단체도 이에 해당할 수 있다, 이하 같다]이 그 토지를 점유·사용하고 있다 하더라도 특별한 사정이 없는 한 그로 인해 토지 소유자에게 어떤 손해가 생긴다고 볼 수 없으므로, 토지 소유자는 그 타인을 상대로 부당이득반환을 청구할 수 없고, 토지의 인도 등을 구할 수도 없다. 다만 소유권의 핵심적 권능에 속하는 사용·수익 권능의 대세적·영구적인 포기는 물권법정주의에 반하여 허용할 수 없으므로, 토지 소유자의 독점적·배타적인 사용·수익권의 행사가 제한되는 것으로 보는 경우에도, 일반 공중의 무상 이용이라는 토지이용현황과 양립 또는 병존하기 어려운 토지 소유자의 독점적이고 배타적인 사용·수익만이 제한될 뿐이고, 토지 소유자는 일반 공중의 통행 등 이용을 방해하지 않는 범위 내에서는 그 토지를 처분하거나 사용·수익할 권능을 상실하지 않는다.",
+      "quote_sha256": "06db43b797f7beb0de081ca3f168a221c78ea2d387dc312d6ce7cbb2b40dedd2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2019-01-24",
+      "case_number": "2016다264556",
+      "en_banc": true,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=204666",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 상속인은 피상속인의 일신에 전속한 것이 아닌 한 상속이 개시된 때로부터 피상속인의 재산에 관한 포괄적 권리·의무를 승계하므로(민법 제1005조), 피상속인이 사망 전에 그 소유 토지를 일반 공중의 이용에 제공하여 독점적·배타적인 사용·수익권을 포기한 것으로 볼 수 있고 그 토지가 상속재산에 해당하는 경우에는, 피상속인의 사망 후 그 토지에 대한 상속인의 독점적·배타적인 사용·수익권의 행사 역시 제한된다고 보아야 한다.",
+      "quote_sha256": "d8cf5d4cc88b14c3842469111b4e97e0030e8c74bc442749805592f4c19f0ce7",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2021-02-25",
+      "case_number": "2018다278320",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=214207",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 토지 소유자의 배타적 사용ㆍ수익권 행사 제한의 법리는 토지가 도로, 수도시설의 매설 부지 등 일반 공중을 위한 용도로 제공된 경우에 적용되고, 토지가 건물의 부지 등 지상 건물의 소유자들만을 위한 용도로 제공된 경우에는 적용되지 않는다.",
+      "quote_sha256": "a7a01f396ef45ddb1ae7c4179f6f69ffab8ddda7e88403b917e2bfecb93b5f2f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제35회 시험일 2024-04-06 시행법을 적용한다. 공식 정답 5.",
+    "12345 순서(O 참·해당, X 거짓·비해당, ? 직접 판단 유보). 시험일: O O O O X / 2026-11-21: O O O O X.",
+    "2016다264556 전합은 공중에 제공한 경우의 제한 법리를 유지했다. 2018다278320은 지상 건물 소유자들만을 위해 제공한 경우를 구분한다.",
+    "2026-11-21 국가법령정보센터의 사건번호·쟁점별 조회와 상세 판결문에서 확인한 범위이다. 후속 판례의 전수 확인은 아니다."
+  ],
+  "content_sha256": "53717e691987647aa5218a3e459e7f8a46c0c9087bf35cd076a44158172199bb"
+}

@@ -1,0 +1,550 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "fc8c795c0a69d211bfa9377dfba2844993cc074222efe242cabf195e6974c953",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1998-11-19",
+      "case_number": "98다24105",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=195275",
+      "retrieved_at": "2026-11-21",
+      "quote": "가등기는 원래 순위를 확보하는 데에 그 목적이 있으나, 순위 보전의 대상이 되는 물권변동의 청구권은 그 성질상 양도될 수 있는 재산권일 뿐만 아니라 가등기로 인하여 그 권리가 공시되어 결과적으로 공시방법까지 마련된 셈이므로, 이를 양도한 경우에는 양도인과 양수인의 공동신청으로 그 가등기상의 권리의 이전등기를 가등기에 대한 부기등기의 형식으로 경료할 수 있다고 보아야 한다.",
+      "quote_sha256": "819aa3850efc8dcac83f2ad0e9b67bbf29a5a0c0b4f0e36857ed577d68e2ff2e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1979-05-22",
+      "case_number": "79다239",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=94301",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 소유권이전청구권 보전을 위한 가등기가 있다 하여, 소유권이전등기를 청구할 어떤 법률관계가 있다고 추정되지 아니한다.",
+      "quote_sha256": "af5dc9cb28928889f702db78ca7544277d21edc6795b8160d521a0ee3d4f86e6",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-09-25",
+      "case_number": "92다21258",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202758",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 가등기는 그 성질상 본등기의 순위보전의 효력만이 있어 후일 본등기가 경료된 때에는 본등기의 순위가 가등기한 때로 소급하는 것뿐이지 본등기에 의한 물권변동의 효력이 가등기한 때로 소급하여 발생하는 것은 아니다.",
+      "quote_sha256": "260297fc854839ca046ababe723eb61a710ad852065cc7eebcdf5020c6971679",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1982-11-23",
+      "case_number": "81다카1110",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=97019",
+      "retrieved_at": "2026-11-21",
+      "quote": "라. 가등기는 본등기의 순위를 보전하는 효력이 있어 후일 가등기에 기한 본등기가 마쳐진 때에는 본등기의 순위가 가등기한때를 소급함으로써 가등기후 본등기 전에 이루어진 중간처분은 실효되는 것이므로 매매계약 해제시 원상회복 방법으로 매도인에게 소유권이전등기를 하기로 하는 약정에 따른 청구권을 보전하기 위한 가등기가 된 경우에도 그 가등기 후 본등기 전에 된 제3자 명의의 소유권이전등기는 후일 가등기에 기한 본등기가 마쳐지면 말소를 면할 수 없다 할 것인바, 위와 같은 가등기의 경료 후에 매매계약 당사자가 아닌 제3자가 취득한 권리는 이미 이루어진 가등기에 의하여 보전된 청구권에 기한 본등기가 마쳐지면 실효될 가능성을 띤 상태에서 취득한 권리라고 할 것이고 그 제3자의 지위는 가등기에 의하여 순위가 보전된 매도인의 권리보다 앞설 수는 없다 할 것이며 또 위와 같이 매매계약 당사자 사이의 약정에 의하여 생긴 매도인의 소유권이전등기청구권은 계약해제의 소급효 그 자체에 의하여 생긴 것이 아니므로 그 등기청구권의 실현과 계약해제의 소급효 제한에 관한",
+      "quote_sha256": "49237922183e18521c42b5b62d65c05e33c1d6846b3d02449715fa3f702eebce",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-12-26",
+      "case_number": "95다29888",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=198379",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 채권은 채권과 채무가 동일한 주체에 귀속한 때에 한하여 혼동으로 소멸하는 것이 원칙이므로, 어느 특정의 물건에 관한 채권을 가지는 자가 그 물건의 소유자가 되었다는 사정만으로는 채권과 채무가 동일한 주체에 귀속한 경우에 해당한다고 할 수 없어 그 물건에 관한 채권이 혼동으로 소멸하는 것은 아닌바, 토지를 을에게 명의신탁하고 장차의 소유권이전의 청구권 보전을 위하여 자신의 명의로 가등기를 경료한 갑이, 을에 대하여 가지는 가등기에 기한 본등기청구권은 채권으로서, 갑이 을을 상속하거나 을의 가등기에 기한 본등기 절차 이행의 의무를 인수하지 아니하는 이상, 갑이 가등기에 기한 본등기 절차에 의하지 아니하고 을로부터 별도의 소유권이전등기를 경료받았다고 하여 혼동의 법리에 의하여 갑의 가등기에 기한 본등기청구권이 소멸하는 것은 아니다.",
+      "quote_sha256": "6ef6d2472eff32e3a6c2411fe6c006d395a6cb086019bca7bea47984087a0b06",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제92조제1항",
+      "promulgation_number": "법률 제10580호",
+      "promulgated_on": "2011-04-12",
+      "effective_on": "2011-10-13",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J92:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 등기관은 가등기에 의한 본등기를 하였을 때에는 대법원규칙으로 정하는 바에 따라 가등기 이후에 된 등기로서 가등기에 의하여 보전되는 권리를 침해하는 등기를 직권으로 말소하여야 한다.",
+      "quote_sha256": "11909baba6386b8136e5b58e9cd2fcb90ef9e292593b45be1475968c9ba48113",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제92조제1항",
+      "promulgation_number": "법률 제10580호",
+      "promulgated_on": "2011-04-12",
+      "effective_on": "2011-10-13",
+      "mst": "197881",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=197881&efYd=20171013#J92:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 등기관은 가등기에 의한 본등기를 하였을 때에는 대법원규칙으로 정하는 바에 따라 가등기 이후에 된 등기로서 가등기에 의하여 보전되는 권리를 침해하는 등기를 직권으로 말소하여야 한다.",
+      "quote_sha256": "11909baba6386b8136e5b58e9cd2fcb90ef9e292593b45be1475968c9ba48113",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기규칙",
+      "article": "제147조제1항",
+      "promulgation_number": "대법원규칙 제2356호",
+      "promulgated_on": "2011-09-28",
+      "effective_on": "2011-10-13",
+      "mst": "291555",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291555&efYd=20261103#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 등기관이 소유권이전등기청구권보전 가등기에 의하여 소유권이전의 본등기를 한 경우에는 법 제92조제1항에 따라 가등기 후 본등기 전에 마쳐진 등기 중 다음 각 호의 등기를 제외하고는 모두 직권으로 말소한다.",
+      "quote_sha256": "7c01f10cf3ff5378656ed1f8f4955df43f7e9ba56979d5f009a9c344c6699e75",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기규칙",
+      "article": "제147조제1항제1호",
+      "promulgation_number": "대법원규칙 제2356호",
+      "promulgated_on": "2011-09-28",
+      "effective_on": "2011-10-13",
+      "mst": "291555",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291555&efYd=20261103#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 해당 가등기상 권리를 목적으로 하는 가압류등기나 가처분등기",
+      "quote_sha256": "858c70ae6541043f8a13c685d45f906e4badd92c1a6f2a6e2e3b052efb6a2626",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기규칙",
+      "article": "제147조제1항제2호",
+      "promulgation_number": "대법원규칙 제2356호",
+      "promulgated_on": "2011-09-28",
+      "effective_on": "2011-10-13",
+      "mst": "291555",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291555&efYd=20261103#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 가등기 전에 마쳐진 가압류에 의한 강제경매개시결정등기",
+      "quote_sha256": "88623e9f1cdecc7ca28007eb275ac82bcef6171252d130a1b8f9f63d48960bc4",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기규칙",
+      "article": "제147조제1항제3호",
+      "promulgation_number": "대법원규칙 제2356호",
+      "promulgated_on": "2011-09-28",
+      "effective_on": "2011-10-13",
+      "mst": "291555",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291555&efYd=20261103#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 가등기 전에 마쳐진 담보가등기, 전세권 및 저당권에 의한 임의경매개시결정등기",
+      "quote_sha256": "7860c75a26f159bd5d286d70b8f473b7a2708519e5924c16e77cc894ddb3770d",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기규칙",
+      "article": "제147조제1항제4호",
+      "promulgation_number": "대법원규칙 제2356호",
+      "promulgated_on": "2011-09-28",
+      "effective_on": "2011-10-13",
+      "mst": "291555",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291555&efYd=20261103#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 가등기권자에게 대항할 수 있는 주택임차권등기, 주택임차권설정등기, 상가건물임차권등기, 상가건물임차권설정등기(이하 “주택임차권등기등”이라 한다)",
+      "quote_sha256": "9638c4bef486d759bf29b6cc59be203435fc359ada256d60e1d8fcca0e899b46",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기규칙",
+      "article": "제147조제1항",
+      "promulgation_number": "대법원규칙 제2356호",
+      "promulgated_on": "2011-09-28",
+      "effective_on": "2011-10-13",
+      "mst": "205390",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=205390&efYd=20181204#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 등기관이 소유권이전등기청구권보전 가등기에 의하여 소유권이전의 본등기를 한 경우에는 법 제92조제1항에 따라 가등기 후 본등기 전에 마쳐진 등기 중 다음 각 호의 등기를 제외하고는 모두 직권으로 말소한다.",
+      "quote_sha256": "7c01f10cf3ff5378656ed1f8f4955df43f7e9ba56979d5f009a9c344c6699e75",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기규칙",
+      "article": "제147조제1항제1호",
+      "promulgation_number": "대법원규칙 제2356호",
+      "promulgated_on": "2011-09-28",
+      "effective_on": "2011-10-13",
+      "mst": "205390",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=205390&efYd=20181204#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 해당 가등기상 권리를 목적으로 하는 가압류등기나 가처분등기",
+      "quote_sha256": "858c70ae6541043f8a13c685d45f906e4badd92c1a6f2a6e2e3b052efb6a2626",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기규칙",
+      "article": "제147조제1항제2호",
+      "promulgation_number": "대법원규칙 제2356호",
+      "promulgated_on": "2011-09-28",
+      "effective_on": "2011-10-13",
+      "mst": "205390",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=205390&efYd=20181204#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 가등기 전에 마쳐진 가압류에 의한 강제경매개시결정등기",
+      "quote_sha256": "88623e9f1cdecc7ca28007eb275ac82bcef6171252d130a1b8f9f63d48960bc4",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기규칙",
+      "article": "제147조제1항제3호",
+      "promulgation_number": "대법원규칙 제2356호",
+      "promulgated_on": "2011-09-28",
+      "effective_on": "2011-10-13",
+      "mst": "205390",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=205390&efYd=20181204#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 가등기 전에 마쳐진 담보가등기, 전세권 및 저당권에 의한 임의경매개시결정등기",
+      "quote_sha256": "7860c75a26f159bd5d286d70b8f473b7a2708519e5924c16e77cc894ddb3770d",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기규칙",
+      "article": "제147조제1항제4호",
+      "promulgation_number": "대법원규칙 제2356호",
+      "promulgated_on": "2011-09-28",
+      "effective_on": "2011-10-13",
+      "mst": "205390",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=205390&efYd=20181204#J147:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 가등기권자에게 대항할 수 있는 주택임차권등기, 주택임차권설정등기, 상가건물임차권등기, 상가건물임차권설정등기(이하 “주택임차권등기등”이라 한다)",
+      "quote_sha256": "9638c4bef486d759bf29b6cc59be203435fc359ada256d60e1d8fcca0e899b46",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고 제2020-053호로 연기된 2020-06-13 시험 시행일 현재 시행 중인 법률을 적용한다(당초 3월 7일이 아님). 원정답 5.",
+    "가등기가 보전하는 것은 순위다. 별도의 이전등기와 가등기에 기한 본등기를 구별한다.",
+    "판단 순서 ①②③④⑤ (O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 2020-06-13 XXXXO / 2026-11-21 XXXXO.",
+    "2026-11-21 국가법령정보센터의 공식 원문을 대조한 작성자 초안이다. 쟁점별로 확인한 범위이며 후속 판결을 망라한 독립 검증은 아니다."
+  ],
+  "content_sha256": "42ec067ed38c1eb88b41f81480ef5a084b5a269d602deece376ec9ff1c19c2c0"
+}

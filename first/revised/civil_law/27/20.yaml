@@ -1,0 +1,248 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "c3f52e80a1a79ae74b51be11b824935e728f81edb5115a06d0e79107ef05b5e8",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제168조제3호",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J168:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 승인",
+      "quote_sha256": "51237e44b19740544cd467d719dbcef724f25bb3eb226e8bbcb1a0ce887d6753",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제168조제3호",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J168:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 승인",
+      "quote_sha256": "51237e44b19740544cd467d719dbcef724f25bb3eb226e8bbcb1a0ce887d6753",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1982-07-27",
+      "case_number": "80다2968",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=96692",
+      "retrieved_at": "2026-11-21",
+      "quote": "매매계약이 합의해제된 경우에도 매수인에게 이전되었던 소유권은 당연히 매도인에게 복귀하는 것이므로 합의해제에 따른 매도인의 원상회복청구권은 소유권에 기한 물권적 청구권이라고 할 것이고 이는 소멸시효의 대상이 되지 아니한다.",
+      "quote_sha256": "961f40f8cc4a26414b2e1b59e917c24f117d5d5d94e1a47939ce8493b34ee13b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1981-03-24",
+      "case_number": "80다1888",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=95691",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 공유물분할청구권은 공유관계에서 수반되는 형성권이므로 공유관계가 존속하는 한 그 분할청구권만이 독립하여 시효소멸될 수 없다.",
+      "quote_sha256": "f2b4ac8568b0d9629468575e8b343d363e1c975c541f673b11a4c9166149125c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2004-02-13",
+      "case_number": "2002다7213",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83080",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 원고의 근저당권설정등기청구권의 행사는 그 피담보채권이 될 금전채권의 실현을 목적으로 하는 것으로서, 근저당권설정등기청구의 소에는 그 피담보채권이 될 채권의 존재에 관한 주장이 당연히 포함되어 있는 것이고, 피고로서도 원고가 원심에 이르러 금전지급을 구하는 청구를 추가하기 전부터 피담보채권이 될 금전채권의 소멸을 항변으로 주장하여 그 채권의 존부에 관한 실질적 심리가 이루어져 그 존부가 확인된 이상, 그 피담보채권이 될 채권으로 주장되고 심리된 채권에 관하여는 근저당권설정등기청구의 소의 제기에 의하여 피담보채권이 될 채권에 관한 권리의 행사가 있은 것으로 볼 수 있으므로, 근저당권설정등기청구의 소의 제기는 그 피담보채권의 재판상의 청구에 준하는 것으로서 피담보채권에 대한 소멸시효 중단의 효력을 생기게 한다고 봄이 상당하다.",
+      "quote_sha256": "16e5306c45a3a2ceb5413fa008ee36fd5267c091f48469bd0b9e36315fbe1d07",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-11-09",
+      "case_number": "2001다52568",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81023",
+      "retrieved_at": "2026-11-21",
+      "quote": "[3] 소멸시효의 중단사유로서의 승인은 시효이익을 받을 당사자인 채무자가 그 권리의 존재를 인식하고 있다는 뜻을 표시함으로써 성립하는 것이므로 이는 소멸시효의 진행이 개시된 이후에만 가능하고 그 이전에 승인을 하더라도 시효가 중단되지는 않는다고 할 것이고, 또한 현존하지 아니하는 장래의 채권을 미리 승인하는 것은 채무자가 그 권리의 존재를 인식하고서 한 것이라고 볼 수 없어 허용되지 않는다고 할 것이다.",
+      "quote_sha256": "095742cdd3c5eed718f554eaa9687107b29d517070a058db309367a2ad774a6b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2010-08-26",
+      "case_number": "2008다42416, 42423",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=145720",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 민법 제168조 제1호, 제170조 제1항에서 시효중단사유의 하나로 규정하고 있는 재판상의 청구라 함은, 통상적으로는 권리자가 원고로서 시효를 주장하는 자를 피고로 하여 소송물인 권리를 소의 형식으로 주장하는 경우를 가리키지만, 이와 반대로 시효를 주장하는 자가 원고가 되어 소를 제기한 데 대하여 피고로서 응소하여 그 소송에서 적극적으로 권리를 주장하고 그것이 받아들여진 경우도 이에 포함되고, 위와 같은 응소행위로 인한 시효중단의 효력은 피고가 현실적으로 권리를 행사하여 응소한 때에 발생한다.",
+      "quote_sha256": "61eb060bcfccaebcb851c792e3884cf7ded9cb9012ce8b892b0ac4b5c325301c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 당시: 2015-12-11 공고일 현재 시행법. 현행 판단: 2026-11-21.",
+    "④의 일률적 중단효 부정은 2002다7213의 반례로 배제된다. 피담보채권이 실제 주장·심리된 경우다. ⑤의 진행 개시 이후 승인은 완성 후 시효이익 포기 추정을 폐기한 2023다240299와 다른 쟁점이다.",
+    "보기별 대조 (1·2·3·4·5 순, O 참 / X 거짓 / ? 직접 근거 미완): 공고일 O O O X O; 현행 O O O X O.",
+    "후속 확인(2026-11-21): 국가법령정보센터 precSc.do의 인용 사건번호별 목록을 확인했다. 목록 조회는 후속 판결 전체의 부존재를 증명하지 않는다."
+  ],
+  "content_sha256": "e83a2fab0eab2765be398b157f4d1a5e09203d31128d8091103b402594539dac"
+}

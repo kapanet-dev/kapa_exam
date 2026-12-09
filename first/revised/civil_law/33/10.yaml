@@ -1,0 +1,275 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "749fd394331d2df02eb19d3f7c3b0d5421677367819178c4b2c4a242c05ba048",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제98조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J98:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "본법에서 물건이라 함은 유체물 및 전기 기타 관리할 수 있는 자연력을 말한다.",
+      "quote_sha256": "fd5b25e5725956713107152fe081607757afc84efeb576631b02d9e647d0c4ce",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제98조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J98:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "본법에서 물건이라 함은 유체물 및 전기 기타 관리할 수 있는 자연력을 말한다.",
+      "quote_sha256": "fd5b25e5725956713107152fe081607757afc84efeb576631b02d9e647d0c4ce",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제102조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J102:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "법정과실은 수취할 권리의 존속기간일수의 비율로 취득한다.",
+      "quote_sha256": "94b7415963c410a61e7ffb1b67d43f630aa1489afb77add3ab540f2206bf2617",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제102조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J102:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "법정과실은 수취할 권리의 존속기간일수의 비율로 취득한다.",
+      "quote_sha256": "94b7415963c410a61e7ffb1b67d43f630aa1489afb77add3ab540f2206bf2617",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2006다29020",
+      "decision_on": "2006-10-26",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194055",
+      "retrieved_at": "2026-11-21",
+      "quote": "민법 제100조 제2항의 종물과 주물의 관계에 관한 법리는 물건 상호간의 관계뿐 아니라 권리 상호간에도 적용되고, 위 규정에서의 처분은 처분행위에 의한 권리변동뿐 아니라 주물의 권리관계가 압류와 같은 공법상의 처분 등에 의하여 생긴 경우에도 적용되어야 하는 점, 저당권의 효력이 종물에 대하여도 미친다는 민법 제358조 본문 규정은 같은 법 제100조 제2항과 이론적 기초를 같이하는 점, 집합건물의 소유 및 관리에 관한 법률 제20조 제1항, 제2항에 의하면 구분건물의 대지사용권은 전유부분과 종속적 일체불가분성이 인정되는 점 등에 비추어 볼 때, 구분건물의 전유부분에 대한 소유권보존등기만 경료되고 대지지분에 대한 등기가 경료되기 전에 전유부분만에 대해 내려진 가압류결정의 효력은, 대지사용권의 분리처분이 가능하도록 규약으로 정하였다는 등의 특별한 사정이 없는 한, 종물 내지 종된 권리인 그 대지권에까지 미친다.",
+      "quote_sha256": "7f81c6f2156c61a8996fc76c1b1b6574c25be0b8a0f44358915db7070da121c8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2007다27670",
+      "decision_on": "2008-11-20",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=136126",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] [다수의견] (가) 사람의 유체·유골은 매장·관리·제사·공양의 대상이 될 수 있는 유체물로서, 분묘에 안치되어 있는 선조의 유체·유골은 민법 제1008조의3 소정의 제사용 재산인 분묘와 함께 그 제사주재자에게 승계되고, 피상속인 자신의 유체·유골 역시 위 제사용 재산에 준하여 그 제사주재자에게 승계된다.",
+      "quote_sha256": "685eb4ff04c973c67fde4ed091f15b768993a973b819a69e606365b0d2012155",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2009다76546",
+      "decision_on": "2012-01-26",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=160234",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 주물을 처분할 때에 특약으로 종물을 제외하거나 종물만을 별도로 처분할 수 있는지 여부(적극)",
+      "quote_sha256": "73952fb5ebb70fd89c658d084a9a38aba4ad7439f66470d09bb2b9454cc8cdca",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2018다248626",
+      "decision_on": "2023-05-11",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=234931",
+      "retrieved_at": "2026-11-21",
+      "quote": "공동상속인들 사이에 협의가 이루어지지 않는 경우에는 제사주재자의 지위를 인정할 수 없는 특별한 사정이 있지 않는 한 피상속인의 직계비속 중 남녀, 적서를 불문하고 최근친의 연장자가 제사주재자로 우선한다고 보는 것이 가장 조리에 부합한다.",
+      "quote_sha256": "d6b08f82a73b731bf3873c5e8fc491d608e278940ab3c5a9aee3dd7b86b33ab3",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제33회 압류의 범위·유골의 물건성·자연력·법정과실·종물제외특약. 공식 정답 1. 시험일(2022-04-02) 현재 시행 법령을 적용한다.",
+    "①②③④⑤ 순서, O=참·해당, X=거짓·비해당, ?=직접 판단 유보. 시험일 X O O O O / 2026-11-21 X O O O O.",
+    "2008년 전합 중 유골의 물건성에 관한 판시를 인용했다. 2018다248626 전합이 변경한 것은 협의가 없는 경우의 제사주재자 우선순위로, ②는 승계권자를 묻지 않는다.",
+    "2026-11-21 국가법령정보센터 판례 상세 원문을 대조했다. 사건번호와 쟁점으로 확인한 범위이며 모든 후속 판결을 망라한 것은 아니다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "3de2a5f23f82b487c91f39fb6e1f03260cf72296c1b6786984fc4adacd13f139"
+}

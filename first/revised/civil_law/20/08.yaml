@@ -1,0 +1,264 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "as_of": "2026-11-21",
+  "revision": 1,
+  "issue_history": [],
+  "original_sha256": "3d2e291deb6912ddccbfe260893a6a4dcf7d2eaa8d2ddd8aec890341af13f71e",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "e0af01b01c25babe0d1d7cfbeb3746b6395c576bced22261e24c1d6bdb5fb599",
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "changes": [],
+  "basis": [
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제204조 제1항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J204:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①점유자가 점유의 침탈을 당한 때에는 그 물건의 반환 및 손해의 배상을 청구할 수 있다.",
+      "quote_sha256": "59faa7f29a9cc004cc663c76c13f08176ef49906f79a2b24068e90c81b1f461c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제204조 제2항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J204:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 청구권은 침탈자의 특별승계인에 대하여는 행사하지 못한다. 그러나 승계인이 악의인 때에는 그러하지 아니하다.",
+      "quote_sha256": "25ab3d4a460b48a6c9b5a800d4fd374e2bffe7b6a72609169ddfc0b955375b35",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2002-04-26",
+      "case_number": "2001다8097, 8103",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81471",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 민법 제204조 제3항과 제205조 제2항에 의하면 점유를 침탈 당하거나 방해를 받은 자의 침탈자 또는 방해자에 대한 청구권은 그 점유를 침탈 당한 날 또는 점유의 방해행위가 종료된 날로부터 1년 내에 행사하여야 하는 것으로 규정되어 있는데, 여기에서 제척기간의 대상이 되는 권리는 형성권이 아니라 통상의 청구권인 점과 점유의 침탈 또는 방해의 상태가 일정한 기간을 지나게 되면 그대로 사회의 평온한 상태가 되고 이를 복구하는 것이 오히려 평화질서의 교란으로 볼 수 있게 되므로 일정한 기간을 지난 후에는 원상회복을 허용하지 않는 것이 점유제도의 이상에 맞고 여기에 점유의 회수 또는 방해제거 등 청구권에 단기의 제척기간을 두는 이유가 있는 점 등에 비추어 볼 때, 위의 제척기간은 재판외에서 권리행사하는 것으로 족한 기간이 아니라 반드시 그 기간 내에 소를 제기하여야 하는 이른바 출소기간으로 해석함이 상당하다.",
+      "quote_sha256": "33ea9a5bc63bbbcc22a0cd3806b7217e256861ac8aaae599da2f77dcf776cda5",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제609조",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J609:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "사용대차는 당사자 일방이 상대방에게 무상으로 사용, 수익하게 하기 위하여 목적물을 인도할 것을 약정하고 상대방은 이를 사용, 수익한 후 그 물건을 반환할 것을 약정함으로써 그 효력이 생긴다.",
+      "quote_sha256": "659a4d1bd50cd68e9882b327a51f764bf6318128ea89e082b954240cc7c95152",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제249조",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J249:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "평온, 공연하게 동산을 양수한 자가 선의이며 과실없이 그 동산을 점유한 경우에는 양도인이 정당한 소유자가 아닌 때에도 즉시 그 동산의 소유권을 취득한다.",
+      "quote_sha256": "c224637fe176af1916bbd11cb61b71324b46097c4236867bbb77019d6ad83e0a",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제250조",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J250:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "전조의 경우에 그 동산이 도품이나 유실물인 때에는 피해자 또는 유실자는 도난 또는 유실한 날로부터 2년내에 그 물건의 반환을 청구할 수 있다. 그러나 도품이나 유실물이 금전인 때에는 그러하지 아니하다.",
+      "quote_sha256": "93bfe4b4e301e5ea844cada3b371fc1bd7c72ecf7078325f601349b3f88b1533",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1991-03-22",
+      "case_number": "91다70",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=166937",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 민법 제249조가 규정하는 선의 무과실의 기준시점은 물권행위가 완성되는 때인 것이므로 물권적 합의가 동산의 인도보다 먼저 행하여 지면 인도된 때를, 인도가 물권적 합의보다 먼저 행하여지면 물권적 합의가 이루어진 때를 기준으로 해야 한다.",
+      "quote_sha256": "078e2934a19512060402aad70d9a155e1e2023d3f57a4f6e15a5b71ca7e15fb4",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1995-06-29",
+      "case_number": "94다22071",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199226",
+      "retrieved_at": "2026-11-21",
+      "quote": "라. 동산의 선의취득은 양도인이 무권리자라고 하는 점을 제외하고는 아무런 흠이 없는 거래행위이어야 성립한다.",
+      "quote_sha256": "390e7ce160d70906efe081d416b742af1c53badf5e8487d854850d3946e71269",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "보기 ①–⑤ | 2009-07-05 원문(출제 의도): × × ○ × × | 2026-11-21 원문: × × ○ × × (○ 참, × 거짓, ? 미확정).",
+    "①ㆍ⑤ 점유회수는 소유권과 별도의 구제수단이고 손해배상과 양립한다. ② 차주는 개별 물건의 점유를 승계한 선의의 특별승계인이다. ④ 사용대차는 반환을 전제로 하므로 소유권을 이전하는 거래가 아니다. ③의 1년은 재판 밖 최고로 보전할 수 있는 기간이 아니다.",
+    "현행성 탐색(2026-11-20): 국가법령정보센터 판례 전체검색. 검색어: 점유회수 출소기간, 사용대차 선의취득. 검색 결과의 부재 자체를 근거로 삼지 않았다.",
+    "민법 연혁 대조: 2008. 1. 1. 시행본과 2026. 3. 17. 시행본의 제204조 (같은 문언), 제249조 (같은 문언), 제250조 (같은 문언), 제609조 (표현·내용 대조).",
+    "2026-11-21 국가법령정보센터: ④는 무상인지보다 무엇을 이전하기로 했는지가 결정한다. 제609조의 차주는 사용 후 바로 그 물건을 반환하기로 한 사람이다. 제249조는 동산을 양수한 사람의 소유권 취득을 규정한다. 양도가 없으므로 도품 회복기간이나 차주의 무과실을 가정할 필요가 없다."
+  ]
+}

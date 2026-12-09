@@ -1,0 +1,321 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-20",
+  "original_sha256": "4c8b5d2455abe3b5bbc1317a249f5674247c66f6a99d0d4e03d80f0d3dcd185a",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 4,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제327조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J327:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제327조(타담보제공과 유치권소멸) 채무자는 상당한 담보를 제공하고 유치권의 소멸을 청구할 수 있다.",
+      "quote_sha256": "186937a2f5cbac1a40632268703025f0115320da67bccc70de61ad4b676c58fa",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제299조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J299:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제299조(위기에 의한 부담면제) 승역지의 소유자는 지역권에 필요한 부분의 토지소유권을 지역권자에게 위기하여 전조의 부담을 면할 수 있다.",
+      "quote_sha256": "698d1b32f66cf56c3908f3b1edfb4824a865d31b4b574ef007492965222c4147",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제191조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J191:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제191조(혼동으로 인한 물권의 소멸) ①동일한 물건에 대한 소유권과 다른 물권이 동일한 사람에게 귀속한 때에는 다른 물권은 소멸한다. 그러나 그 물권이 제삼자의 권리의 목적이 된 때에는 소멸하지 아니한다.",
+      "quote_sha256": "51652c21f5b23a8e9d547165233135622b105f585d93a8b28ea30f7bc0054cac",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제507조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J507:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제507조(혼동의 요건, 효과) 채권과 채무가 동일한 주체에 귀속한 때에는 채권은 소멸한다. 그러나 그 채권이 제삼자의 권리의 목적인 때에는 그러하지 아니하다.",
+      "quote_sha256": "a500ac97f6b266bd2ac671c2d867b2858cc38de9df6793c1107a175ed02ce1ac",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2019다216077",
+      "decision_on": "2021-07-29",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/%ED%8C%90%EB%A1%80/(2019%EB%8B%A4216077)",
+      "retrieved_at": "2026-11-20",
+      "quote": "유치권 소멸청구는 민법 제327조에 규정된 채무자뿐만 아니라 유치물의 소유자도 할 수 있다. 민법 제327조에 따라 채무자나 소유자가 제공하는 담보가 상당한지는 담보 가치가 채권 담보로서 상당한지, 유치물에 의한 담보력을 저하시키지 않는지를 종합하여 판단해야 한다. 따라서 유치물 가액이 피담보채권액보다 많을 경우에는 피담보채권액에 해당하는 담보를 제공하면 되고, 유치물 가액이 피담보채권액보다 적을 경우에는 유치물 가액에 해당하는 담보를 제공하면 된다.",
+      "quote_sha256": "b4d1ffbb8d5abfbfe0d6e09af50852e3e9827c723e268dec89d56540c6bc4def",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "95다18659",
+      "decision_on": "1995-08-25",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199058",
+      "retrieved_at": "2026-11-20",
+      "quote": "가. 토지소유권의 상실 원인이 되는 포락이라 함은 토지가 바닷물이나 하천법상의 적용 하천의 물에 개먹어 무너져 바다나 적용 하천에 떨어져 그 원상복구가 과다한 비용이 요하는 등 사회통념상 불가능한 상태에 이르렀을 때를 말하고, 그 원상회복의 불가능 여부는 포락 당시를 기준으로 결정되어야 한다.",
+      "quote_sha256": "a3f4c79f32224be10a71ad897f6b983dd4d025b200e465618b6901ea149b4d5e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2000다12693",
+      "decision_on": "2001-05-15",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=80553",
+      "retrieved_at": "2026-11-20",
+      "quote": "부동산에 대한 소유권과 임차권이 동일인에게 귀속하게 되는 경우 임차권은 혼동에 의하여 소멸하는 것이 원칙이지만, 그 임차권이 대항요건을 갖추고 있고 또한 그 대항요건을 갖춘 후에 저당권이 설정된 때에는 혼동으로 인한 물권소멸 원칙의 예외 규정인 민법 제191조 제1항 단서를 준용하여 임차권은 소멸하지 않는다.",
+      "quote_sha256": "a86724e0d169a05586f8516102b5bc6b46fb615cada8add818676537b73d2527",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "95다18659",
+      "decision_on": "1995-08-25",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199058",
+      "retrieved_at": "2026-11-20",
+      "quote": "나. 해변에 있는 토지가 1972년 이전부터 바닷물에 잠겨 있었고, 그러한 상태로 계속 방치되어 오다가 1988년경 하구둑 건설을 위하여 방파제를 축조하면서 성토된 것이라면, 그 토지는 1972년 이전부터 포락되었고 이러한 상태가 일시적이 아니고 장기간 계속된 것으로 보아 현재와 같은 대규모적인 장비와 인력의 동원이 어려웠던 당시로서는 과다한 비용을 들이지 않고는 그 복구가 매우 어렵게 되었다고 할 것이니, 포락으로 당시에 이미 그 토지에 관한 소유권은 소멸된 것으로 봄이 타당하다는 이유로, 이를 부정한 원심판결을 파기한 사례.",
+      "quote_sha256": "97dcdf0123156dfdb84578eacc4d2131385bc37a43ce3ed154e551341ee4d223",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-09-25",
+      "case_number": "92다24677",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202761",
+      "retrieved_at": "2026-11-20",
+      "quote": "나. 한번 포락되어 해면 아래에 잠김으로써 복구가 심히 곤란하여 토지로서의 효용을 상실하면 종전의 소유권이 영구히 소멸되고, 그 후 포락된 토지가 다시 성토되어도 종전의 소유자가 다시 소유권을 취득할 수는 없다.",
+      "quote_sha256": "b3a26bed05d4c1cdbc7b5fa6f9a00405def1af6980b9a299c795ca462760231e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1971-08-31",
+      "case_number": "71다1386",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=155056",
+      "retrieved_at": "2026-11-20",
+      "quote": "가. 근저당권자가 소유권을 취득하면 그 근저당권은 혼동에 의하여 소멸하지만 그뒤 그 소유권취득이 무효인 것이 밝혀지면 소멸하였던 근저당권은 당연히 부활한다.",
+      "quote_sha256": "e63f5f26ba3d89a664a1f4d6fbb35a3a150afa2015dd1edda10cc7c47820e266",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "보기 순서 ①–⑤ | 2008 원문: ○ ○ ○ × ○ | 2026-11-20 원문: ○ ○ ○ × ○ (○ 참, × 거짓).",
+    "④만 틀리다. 소유자도 상당한 담보 제공 가능, 영구 포락 후 성토로 구 소유권이 되살아나지 않는다. ③ 유효한 등기로 양 권리가 귀속되는 통상 사례. 원인무효이면 혼동 전제가 없고, ⑤ 대항력 있는 임차권은 중간저당권 때문에 존속한다.",
+    "현행성 확인(2026-11-20): 국가법령정보센터 법령 연혁·시행본 및 판례 전체검색, 선고일 내림차순. 검색어 “혼동 소멸 소유권이전등기 원인무효” (총 19건). 검색 결과와 인용 판결의 판단 범위를 대조한 것으로, 모든 후속 판결이 없다는 뜻은 아니다.",
+    "버전 대조(MST): 민법 79107 → 284415.",
+    "작성자 조치: ②는 포락 후 다시 성토해도 종전 소유권을 재취득하지 못한다고 명시한 92다24677로 교체했다. ④는 소유권 취득 무효 시 근저당권이 당연히 부활한다는 71다1386을 추가했다.",
+    "해결 확인(3차) — 독립 검토(2차): ③ 근거 2(제299조)는 위기에 의한 공작물 설치·수선 등의 부담 면제이지 지역권의 소멸에 관한 조문이 아니다. 같은 사람이 승역지 소유권과 지역권을 취득하는 경우는 근거 3(제191조 제1항)이 결정하므로 근거 2의 직접 연결을 정리할 것. (해결: 제299조는 위기에 의한 부담 면제에 한정해 보조로 두었다. ③의 지역권 소멸은 승역지 소유권과 지역권이 동일인에게 귀속되는 제191조 제1항의 효과다.)",
+    "출제 기준일 미확정. 2008년 당시 법과 2026-11-20 시행법을 구분해 판단했다."
+  ],
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "b0b2705dccf9acd50c5586af8cb5bf8c3a7fee23c83033fe78e9d29c3ba5c2c8"
+}

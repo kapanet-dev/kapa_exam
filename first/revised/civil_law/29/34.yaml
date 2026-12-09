@@ -1,0 +1,194 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "475a05f077ec8e479e32d986b1db7d8460b0334bef6f3a0712de853026c8b62f",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제212조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J212:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "토지의 소유권은 정당한 이익있는 범위내에서 토지의 상하에 미친다.",
+      "quote_sha256": "6d254fe3fd1bae0b9758e1f3d6b49cb0c1c44bf355a26dab45cef1049d8bf9ad",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제212조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "188036",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188036&efYd=20170603#J212:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "토지의 소유권은 정당한 이익있는 범위내에서 토지의 상하에 미친다.",
+      "quote_sha256": "6d254fe3fd1bae0b9758e1f3d6b49cb0c1c44bf355a26dab45cef1049d8bf9ad",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1998-10-28",
+      "case_number": "98마1817",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194959",
+      "retrieved_at": "2026-11-21",
+      "quote": "[4] 경매의 대상이 된 토지 위에 생립하고 있는 채무자 소유의 미등기 수목은 토지의 구성 부분으로서 토지의 일부로 간주되어 특별한 사정이 없는 한 토지와 함께 경매되는 것이므로 그 수목의 가액을 포함하여 경매 대상 토지를 평가하여 이를 최저경매가격으로 공고하여야 하고, 다만 입목에관한법률에 따라 등기된 입목이나 명인방법을 갖춘 수목의 경우에는 독립하여 거래의 객체가 되므로 토지 평가에 포함되지 아니한다.",
+      "quote_sha256": "14cab481084c4629a27b371fa6c45bbd09cd6f284e42a82306edf3eeba5e99f6",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-09-25",
+      "case_number": "92다24677",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202761",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 한번 포락되어 해면 아래에 잠김으로써 복구가 심히 곤란하여 토지로서의 효용을 상실하면 종전의 소유권이 영구히 소멸되고, 그 후 포락된 토지가 다시 성토되어도 종전의 소유자가 다시 소유권을 취득할 수는 없다.",
+      "quote_sha256": "b3a26bed05d4c1cdbc7b5fa6f9a00405def1af6980b9a299c795ca462760231e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-12-23",
+      "case_number": "2004다1691",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193926",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 물권의 객체인 토지 1필지의 공간적 범위를 특정하는 것은 지적도나 임야도의 경계이지 등기부의 표제부나 임야대장·토지대장에 등재된 면적이 아니므로, 토지등기부의 표제부에 토지의 면적이 실제와 다르게 등재되어 있다 하여도, 이러한 등기는 해당 토지를 표상하는 등기로서 유효하다.",
+      "quote_sha256": "2ad568ddd14abd1192c10996e12cdedf5249b48d1ad1a2bd2fc293d008680086",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "content_sha256": "be272fb8f43323470e4bcaa95645db8eff46a2aff07b589b9c0ce18a85375525",
+  "open_points": [
+    "제29회 시험일 2018-03-03, 적용 법령은 공고일 2017-11-29 현재 시행본. 공식 정답 4.",
+    "①–⑤ 순서(O=참·가능·해당, X=거짓·불가·비해당, ?=직접 판단 유보): 공고일 OOOXO / 2026-11-21 OOOXO.",
+    "토지의 범위를 정하는 것은 지적도·임야도의 경계다. 면적 표시가 틀렸다는 사정만으로 해당 토지를 표상하는 등기의 효력을 잃지 않는다.",
+    "2026-11-21 국가법령정보센터 사건번호·쟁점어 목록 및 판결 상세 원문을 대조했다. 모든 후속 판결을 망라한 것은 아니다."
+  ]
+}

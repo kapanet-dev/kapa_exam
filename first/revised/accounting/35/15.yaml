@@ -1,0 +1,164 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "83a35151c01bc8eaba0e434a0444b7da0424bbebe44990dec801d5cf71184467",
+  "context_sha256": "a766fd5402a9b22322897e711551064d1f1092286816318257a1ccadb682170d",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "65⑴",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "리스기간 종료시점에 기초자산의 소유권을 그 시점의 공정가\n치에 해당하는 변동 지급액으로 이전하는 경우",
+      "quote_sha256": "151b89d8d6bbd03e0c4bbf72d81b852f904133a3b59edfedf6852af995b26eef",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "63⑶",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "리스기간이 기초자\n산의 경제적 내용연수의 상당 부분(major part)을 차지하는 경\n우",
+      "quote_sha256": "6973d5161fd479139ff47a7ddd629a55a753ded0b664a33bb6ff767a4b108500",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "63⑷",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "리스약정일 현재, 리스료의 현재가치가 적어도 기초자산 공정\n가치의 대부분에 해당하는 경우",
+      "quote_sha256": "2bb39e252e8d8d8e1ab27b3949c0127ea9a6b1e1a85b8ca2243194e7bf0f702a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "63⑸",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "기초자산이 특수하여 해당 리스이용자만이 주요한 변경 없이\n사용할 수 있는 경우",
+      "quote_sha256": "fd0080b60c20ac5e943543d3c0b98b5ee544c57aa716df0daf8a7c8ee2334eaf",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "63⑵",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 선택권을 행사할 것이 리스약\n정일 현재 상당히 확실한 경우",
+      "quote_sha256": "e61ed332f868c10619553aa1909bfb90689d3e57952494aad2eb189b101185da",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2024-04-06 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 ①× ②○ ③○ ④○ ⑤○(금융리스의 일반적 예인지 여부). 판매후리스 개정은 62–65 적용과 별개.",
+    "판본 대조 — 제1116호 63⑵~⑸·65⑴의 금융리스 분류 발췌는 시험 전 KASB 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1)과 현행에서 확인했다. C1(2019-01-01) 적용 문언이며, 2024년 판매후리스 개정 문단 102A와 구별한다."
+  ],
+  "content_sha256": "b117d1fcf551370059ac80abc83b5ecdc38d0364c149873174ef0611c781d551"
+}

@@ -1,0 +1,206 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "97f588ba91d6bdbd6854bb41e59fcaf5116a545f5f1a7a41f8823ac5b2c8e388",
+  "context_sha256": "ab6a7032f428962a621c8a9e02680e5e6208355bb2270a130f29fa4be8c38836",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "33",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "자기지분상품을 매입, 매도, 발행,\n소각하는 경우의 손익은 당기손익으로 인식하지 않는다.",
+      "quote_sha256": "2bad96e7125e33b68d12ab8371e6fcbe2af6068753024e3686eb6e5795113a85",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "33",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "이 경우 지급하거나 수취한 대가는 자본으로 직접 인식\n한다.",
+      "quote_sha256": "8a94a8ab1266c5622f44bd3117b32371199c62867803452ab04c324fa9f91191",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "16⑵㈎",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "변동 가능한 수량의 자기지분상품을 인도할 계약상 의무가\n없는 비파생상품",
+      "quote_sha256": "d0cc9c07c9ce66bc8e1f9520c09f2f571e1ffe5844e3c80aabde866eda76937f",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "11",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "지분상품: 기업의 자산에서 모든 부채를 차감한 후의 잔여지분을\n나타내는 모든 계약",
+      "quote_sha256": "6ae74328be6576fa6f16cce8c3baa7e6ba248f34929911d3c2359cd0d52370bc",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "상법",
+      "article": "제462조의2 제1항",
+      "promulgation_number": "21044",
+      "promulgated_on": "2025-09-09",
+      "effective_on": "1984-09-01",
+      "mst": "273629",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=273629&efYd=20260910",
+      "retrieved_at": "2026-11-21",
+      "quote": "회사는 주주총회의 결의에 의하여 이익의 배당을 새로이 발행하는 주식으로써 할 수 있다.",
+      "quote_sha256": "8405106c74dafa8b90d2d521eaa5d8a367c96bc033bda775361e4422604ac005",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "AG25",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "특정 시점에 상환\n하거나 보유자의 선택에 따라 상환해야 하는 우선주는 발행자가\n보유자에게 금융자산을 이전해야 할 의무가 있으므로 금융부채의\n특성을 가지고 있다.",
+      "quote_sha256": "ce92b9f94f22fb91ec9bf78198e420df721799cce36de28402663e1b1eac4d1a",
+      "supports": [
+        {
+          "target": "statement:ㅁ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2026-04-04 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 ㄱ○ ㄴ× ㄷ○ ㄹ○ ㅁ×(⑤). ㄷ의 주식배당은 신주 발행으로 이익을 자본 내에서 대체하는 거래; ㄹ의 유상감자 차익은 자기지분 거래 차익.",
+    "판본 대조 — 시험 전 KASB 2023년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9570&fileSeq=1)과 현행 제1032호 11·16⑵㈎·33·AG25를 확인했다. 33 및 AG25의 현재 한글 발췌는 2014-12-19 의결 및 2016-02-05 시행 중 번역개선 공표본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=1404&fileSeq=1)에 있다. 상법 제462조의2 제1항 발췌는 인용한 현행 판본에서 일치한다.",
+    "출제 당시 판본 확인 — 2026-04-04 시험에 적용된 2026-03-06 시행 상법(법률 제21448호, https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284143&efYd=20260306)의 제462조의2 제1항에서 현행 발췌와 동일한 문언을 확인했다.",
+    "판단 규범 시행일 대조 — 제1032호 33: 2010년 말 본문 33 및 한97A.1에서 결정 규범을 확인했다. 2016-02-05는 번역 개선 공표일로, 후속 문언과 규범 시행일을 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1032호 AG25: 2010년 말 본문 AG25 및 한97A.1에서 결정 규범을 확인했다. 2016-02-05는 번역 개선 공표일로, 후속 문언과 규범 시행일을 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1).",
+    "판단 규범 시행일 대조 — 상법 법률 제3724호(1984-04-10) 본문 및 부칙 제1조(1984-09-01 시행), https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58091&efYd=19840901. 제462조의2 제1항은 1984년 시행 판본에서 주주총회 결의에 의한 주식배당을 확인했다. 인용 URL·공포 정보·발췌는 현행 인용 판본을 가리킨다."
+  ],
+  "content_sha256": "0446573db0b0e16080b8219dd0f0e7d1f601f680f8fb8befd4a1ecf619603f81"
+}

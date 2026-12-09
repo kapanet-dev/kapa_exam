@@ -1,0 +1,202 @@
+{
+  "status": "valid",
+  "answer": 4,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "16⑶",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "자산을 해체, 제거하거나 부지를 복구하는 데 소요될 것으로\n최초에 추정되는 원가.",
+      "quote_sha256": "e45f32daf36bddb69bd7cf9e618a9ea9f0a71b8243ca2d328d07ce13cb6734d0",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "50",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "유형자산의 감가상각대상금액은 내용연수에 걸쳐 체계적인 방법\n으로 배분한다.",
+      "quote_sha256": "34aa68144c94e806206f2909360a37ef5bb9b6caa11661dfbffa10ef4108e156",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "45",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "충당부채는 의무를 이행\n하기 위하여 예상되는 지출액의 현재가치로 평가한다.",
+      "quote_sha256": "8c420c743c6b1bf62dd1fe0fe5a6f2442ff22301c5d2e414602077ccc6382a53",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1037",
+      "paragraph": "60",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993099&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "해당 증가 금액은 차입원가로 인식한\n다.",
+      "quote_sha256": "4440bbb064009ae95a50581605e010daf551f4f17830e5f7a90ba5afabaa1522",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2010-04-30(공고일, 의무 도입 전이지만 00.tex가 K-IFRS 계속 적용을 명시), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1016 문단 16⑶·50, 1037 문단 45·60 — KASB 2009년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ④. 복구부채 최초 30,000×0.68301=20,490.30; 발전설비 260,490.30, 감가상각 65,122.575, 할인 상각 2,049.03. 설치완료 후 사용 중이어서 이 차입원가를 추가 자본화하지 않는다.",
+    "현행 발췌 — 제1016호 16⑶의 쉼표는 ‘해체, 제거’에 있다. 제1037호 60은 현재가치 장부금액의 기간 경과에 따른 증가를 다루며, 차입원가 인식 부분의 문언은 2009년 말 통합본과 같다."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "6527f56bd5e17865ea18a7fc3793a8c19169e16d036aaff9b2fbf1faf0893c3f",
+  "context_sha256": "7b87891b88897d5036dcd52513d2b5cb87abe96e30981f7c255d35c5e0ac0c98",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "a324bdc89559d49080d56c331038a267e2468df6efefe40e0a421afc6c49a1e8"
+}

@@ -1,0 +1,218 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "67299db10f647b39dd65323feb048e9c6b0af322f289d8a72346a5f1b6267945",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2009다62059",
+      "decision_on": "2013-04-11",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=191093",
+      "retrieved_at": "2026-11-21",
+      "quote": "토지 또는 그 지상 건물의 소유권이 강제경매로 인하여 그 절차상의 매수인에게 이전되는 경우에는 그 매수인이 소유권을 취득하는 매각대금의 완납 시가 아니라 강제경매개시결정으로 압류의 효력이 발생하는 때를 기준으로 토지와 지상 건물이 동일인에게 속하였는지에 따라 관습상 법정지상권의 성립 여부를 가려야 하고, 강제경매의 목적이 된 토지 또는 그 지상 건물에 대하여 강제경매개시결정 이전에 가압류가 되어 있다가 그 가압류가 강제경매개시결정으로 인하여 본압류로 이행되어 경매절차가 진행된 경우에는 애초 가압류의 효력이 발생한 때를 기준으로 토지와 그 지상 건물이 동일인에 속하였는지에 따라 관습상 법정지상권의 성립 여부를 판단하여야 한다.",
+      "quote_sha256": "d631820466092145a9abc0aedfa1496017aae5f81bb81ccc0ed2339abb754e99",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "67다2007 제3부",
+      "decision_on": "1968-01-31",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=156769",
+      "retrieved_at": "2026-11-21",
+      "quote": "대지와 건물의 소유자가 건물만을 양도하고 동 양수인과 대지에 대하여 임대차계약을 체결하였다면 특별한 사정이 없는 한 동 양수인은 본건 대지에 관한 관습상의 법정지상권을 포기하였다고 볼 것이다.",
+      "quote_sha256": "eb701475b9dea6884dd1ea8ae4515877cff9dd395b5d5ef3942db2e327a6a984",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2017다236749",
+      "decision_on": "2022-07-21",
+      "en_banc": true,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=223801",
+      "retrieved_at": "2026-11-21",
+      "quote": "2) 다만 동일인 소유이던 토지와 그 지상 건물이 매매 등으로 인하여 각각 소유자를 달리하게 되었더라도, 건물 소유자가 토지 소유자와 토지에 관하여 건물 소유를 목적으로 하는 임대차계약을 체결한 경우에는 관습법상 법정지상권을 포기하였다고 볼 수 있고(대법원 1968. 1. 31. 선고 67다2007 판결, 대법원 1992. 10. 27. 선고 92다3984 판결 등 참조), 대지의 사용관계에 관하여 건물 소유자와 토지 소유자 사이에 어떠한 약정이 있는 것으로 볼 수 있는 경우에는 관습법상의 법정지상권이 인정되지 않는다(대법원 2008. 2. 15. 선고 2005다41771, 41788 판결 참조).",
+      "quote_sha256": "4c1109345690dbb038d5bc10e2eed45465714286629f4d58233553b44fde8811",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "83다카2245",
+      "decision_on": "1984-09-11",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=99645",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 관습상의 법정지상권은 관습법에 의한 부동산에 관한 물권의 취득이므로 등기를 필요로 하지 아니하고 지상권취득의 효력이 발생하는 것이며 이 관습상 지상권은 물권으로서의 효력에 의하여 이를 취득할 당시의 토지소유자나 이로부터 소유권을 전득한 제3자에게 대하여도 등기없이 위 지상권을 주장할 수 있다.",
+      "quote_sha256": "0e772643b8a3f1e09535fe8d77ad79f96660d2db1ca9d41cac9f67b235f961b6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "96다40080",
+      "decision_on": "1997-01-21",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=114683",
+      "retrieved_at": "2026-11-21",
+      "quote": "[3] 민법 제366조 소정의 법정지상권이나 관습상의 법정지상권이 성립한 후에 건물을 개축 또는 증축하는 경우는 물론 건물이 멸실되거나 철거된 후에 신축하는 경우에도 법정지상권은 성립하나, 다만 그 법정지상권의 범위는 구건물을 기준으로 하여 그 유지 또는 사용을 위하여 일반적으로 필요한 범위 내의 대지 부분에 한정된다.",
+      "quote_sha256": "45c5e1859e3852092a4ec36eeb041cc888115441be191b55c464ccfc2a81f37e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "87다카279",
+      "decision_on": "1988-09-27",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=104479",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 토지 또는 건물이 동일한 소유자에게 속하였다가 건물 또는 토지가 매매 기타 원인으로 인하여 양자의 소유자가 다르게 된 때에 그 건물을 철거하기로 하는 합의가 있었다는 등 특별한 사정이 없는 한 건물소유자는 토지소유자에 대하여 그 건물을 위한 관습상의 지상권을 취득하게 되고, 건물을 철거하기로 하는 합의가 있었다는 등의 특별한 사정의 존재에 관한 주장입증책임은 그러한 사정의 존재를 주장하는 쪽에 있다.",
+      "quote_sha256": "90f7441a2e37c42834d48dd5162c0899690e0bab5508a0b539c3689d2fa7aa78",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제33회 강제경매 기준시·임대차에 의한 포기·등기·증축 후 범위·배제특약 입증. 공식 정답 1. 시험일(2022-04-02) 현재 시행 법령을 적용한다.",
+    "①②③④⑤ 순서, O=참·해당, X=거짓·비해당, ?=직접 판단 유보. 시험일 X O O O O / 2026-11-21 X O O O O.",
+    "시험 후 2017다236749 전원합의체 다수의견은 관습상 법정지상권의 규범성을 유지했다. 반대의견을 폐지로 읽지 않는다.",
+    "2026-11-21 국가법령정보센터 판례 상세 원문을 대조했다. 사건번호와 쟁점으로 확인한 범위이며 모든 후속 판결을 망라한 것은 아니다."
+  ],
+  "content_sha256": "5864583331dff8066ad9f51e5b10c2f30dec7717112aac112e7a30580c42eef3"
+}

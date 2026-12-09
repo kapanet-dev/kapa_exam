@@ -1,0 +1,242 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "5c8a02273e37d74a5083a8da922f60fe1119f17d254fc1fcb034a39f779f9aaa",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제178조 제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J178:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②재판상의 청구로 인하여 중단한 시효는 전항의 규정에 의하여 재판이 확정된 때로부터 새로이 진행한다.",
+      "quote_sha256": "29f735fa85e96e807434e69e4849ac2434a55ccae9af8a0ae39590db77186076",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제178조 제2항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J178:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②재판상의 청구로 인하여 중단한 시효는 전항의 규정에 의하여 재판이 확정된 때로부터 새로이 진행한다.",
+      "quote_sha256": "29f735fa85e96e807434e69e4849ac2434a55ccae9af8a0ae39590db77186076",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제182조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J182:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "천재 기타 사변으로 인하여 소멸시효를 중단할 수 없을 때에는 그 사유가 종료한 때로부터 1월내에는 시효가 완성하지 아니한다.",
+      "quote_sha256": "013482b862991b895e5dc8a1b2eaa62c3f230d13011b0aa13187df5b37e52626",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제182조",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J182:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "천재 기타 사변으로 인하여 소멸시효를 중단할 수 없을 때에는 그 사유가 종료한 때로부터 1월내에는 시효가 완성하지 아니한다.",
+      "quote_sha256": "013482b862991b895e5dc8a1b2eaa62c3f230d13011b0aa13187df5b37e52626",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-11-09",
+      "case_number": "2001다52568",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81023",
+      "retrieved_at": "2026-11-21",
+      "quote": "[3] 소멸시효의 중단사유로서의 승인은 시효이익을 받을 당사자인 채무자가 그 권리의 존재를 인식하고 있다는 뜻을 표시함으로써 성립하는 것이므로 이는 소멸시효의 진행이 개시된 이후에만 가능하고 그 이전에 승인을 하더라도 시효가 중단되지는 않는다고 할 것이고, 또한 현존하지 아니하는 장래의 채권을 미리 승인하는 것은 채무자가 그 권리의 존재를 인식하고서 한 것이라고 볼 수 없어 허용되지 않는다고 할 것이다.",
+      "quote_sha256": "095742cdd3c5eed718f554eaa9687107b29d517070a058db309367a2ad774a6b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1987-12-22",
+      "case_number": "87다카2337",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=148652",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 최고를 여러번 거듭하다가 재판상 청구 등을 한 경우에 있어서의 시효중단의 효력은 항상 최초의 최고시에 발생하는 것이 아니라 재판상 청구 등을 한 시점을 기준으로 하여 이로부터 소급하여 6월 이내에 한 최고시에 발생한다.",
+      "quote_sha256": "0ce715131ae913163d0d8a55c94147580c77214a6886d183e771752692e31013",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2006-07-27",
+      "case_number": "2006다32781",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194008",
+      "retrieved_at": "2026-11-21",
+      "quote": "민법 제168조에서 가압류를 시효중단사유로 정하고 있는 것은 가압류에 의하여 채권자가 권리를 행사하였다고 할 수 있기 때문인바, 가압류에 의한 집행보전의 효력이 존속하는 동안은 가압류채권자에 의한 권리행사가 계속되고 있다고 보아야 하므로 가압류에 의한 시효중단의 효력은 가압류의 집행보전의 효력이 존속하는 동안은 계속된다.",
+      "quote_sha256": "92088b136b05b1529f60684c8e959dee1e1b4ddc77a62d12a9918538f10ef565",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2014-03-28 공고일 현재 시행법. 시험일 2014-07-05. 공식 정답 2.",
+    "①–⑤(진술이 참 또는 문두의 분류에 해당=O, 거짓·비해당=X); ?=직접 근거 미확정. 공고일 OXOOO / 2026-11-21 OXOOO.",
+    "반복 최고는 재판상 청구 전 6개월 안의 최고가 기준이다. 2023다240299의 완성 후 포기 추정 변경은 ①의 시효진행 개시 전 승인이나 ③의 가압류 존속과 다른 문제다.",
+    "2026-11-21 국가법령정보센터 판례 한글주소·사건번호 상세와 쟁점별 사이트 내 목록을 대조했다. 발췌가 적용되는 범위만 판단했다."
+  ],
+  "content_sha256": "b639b87e2689cedfdd2e99f0a4880a49d86b563d5c9218f5dd4860abee160801"
+}

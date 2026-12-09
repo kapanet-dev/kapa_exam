@@ -1,0 +1,353 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "b7e18a89b2c291494294d794c1ada2ca0005f0872bb8204f94af5daf18b82bb0",
+  "context_sha256": "0fabfd8d3dcd798c41c6cbe4301761ed9e0b39058db0af53c83def830992776c",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "4.3",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "자산은 과거사건의 결과로 기업이 통제하는 현재의 경제적자원이다.",
+      "quote_sha256": "f40aadec82f33cebb1f72a537580278d4dddee8ce7184cfb0d5f4184f10eaf8b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "4.26",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "부채는 과거사건의 결과로 기업이 경제적자원을 이전해야 하는\n현재의무이다.",
+      "quote_sha256": "ffa14ca8d941d450d7f1e7fdfa4d5e45b6fc7493c3d92462b0168c0c6c7b81e8",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "4.68",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "수익은 자산의 증가 또는 부채의 감소로서 자본의 증가를 가져오\n며, 자본청구권 보유자의 출자와 관련된 것을 제외한다.",
+      "quote_sha256": "d77d8387bda9554ccdfcb17a0a971cb15a562ffa461d9901d4aa8c79b0ac6126",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "4.69",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "비용은 자산의 감소 또는 부채의 증가로서 자본의 감소를 가져오\n며, 자본청구권 보유자에 대한 분배와 관련된 것을 제외한다.",
+      "quote_sha256": "eaf86e50db0717eb2688ead4130819a9b667a3ee299c39964b2a3fd961597599",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "4.10",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "기업이 발행한 후 재매입하여 보유하고 있는 채무상품이나 지\n분상품(예: 자기주식)은 기업의 경제적자원이 아니다.",
+      "quote_sha256": "49df85e1db2b062e0a3f5598802c48e0ab100095a7f58415fbecd19e6e30dc13",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "4.64",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "자본청구권은 기업의 자산에서 모든 부채를 차감한 후의 잔여지\n분에 대한 청구권이다.",
+      "quote_sha256": "bc3736c656fa1e6a5134e3758b5e42f111c944aa0c943d98ad411e4704ba3853",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "4.3",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=7499&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "자산은 과거사건의 결과로 기업이 통제하는 현재의 경제적자원이다.",
+      "quote_sha256": "f40aadec82f33cebb1f72a537580278d4dddee8ce7184cfb0d5f4184f10eaf8b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "4.26",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=7499&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "부채는 과거사건의 결과로 기업이 경제적자원을 이전해야 하는\n현재의무이다.",
+      "quote_sha256": "ffa14ca8d941d450d7f1e7fdfa4d5e45b6fc7493c3d92462b0168c0c6c7b81e8",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "4.68",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=7499&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "수익은 자산의 증가 또는 부채의 감소로서 자본의 증가를 가져오\n며, 자본청구권 보유자의 출자와 관련된 것을 제외한다.",
+      "quote_sha256": "d77d8387bda9554ccdfcb17a0a971cb15a562ffa461d9901d4aa8c79b0ac6126",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "4.69",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=7499&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "비용은 자산의 감소 또는 부채의 증가로서 자본의 감소를 가져오\n며, 자본청구권 보유자에 대한 분배와 관련된 것을 제외한다.",
+      "quote_sha256": "eaf86e50db0717eb2688ead4130819a9b667a3ee299c39964b2a3fd961597599",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "4.10",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=7499&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "기업이 발행한 후 재매입하여 보유하고 있는 채무상품이나 지\n분상품(예: 자기주식)은 기업의 경제적자원이 아니다.",
+      "quote_sha256": "49df85e1db2b062e0a3f5598802c48e0ab100095a7f58415fbecd19e6e30dc13",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "4.64",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=7499&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "자본청구권은 기업의 자산에서 모든 부채를 차감한 후의 잔여지\n분에 대한 청구권이다.",
+      "quote_sha256": "bc3736c656fa1e6a5134e3758b5e42f111c944aa0c943d98ad411e4704ba3853",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준 2022-04-02(시험일): 2021-07-30 게시 판본. 현행 기준 2026-11-21: 2018년 개정 개념체계(2020-01-01 적용; 제1008호 54F 대조).",
+    "두 시점 ①○ ②○ ③× ④○ ⑤○. 재매입한 자기 발행 채무·지분상품은 CF 4.10⑴, 출자와 분배의 수익·비용 제외는 4.68–4.69.",
+    "판본 대조 — 당시 KASB 수정목록 21-1 반영본 및 현행 개념체계 4.3·4.10·4.26·4.64·4.68·4.69를 대조했다. 인용한 자산·부채·자본·수익·비용 관련 발췌는 2018년 전면개정 문언이고 2020-01-01은 제1008호 54F에 따른 작성자 적용일이다."
+  ],
+  "content_sha256": "5dc95cdcde986aea0a6c49bc015c44aa20221d0d3ae6734556d96dfaa8fad2cf"
+}

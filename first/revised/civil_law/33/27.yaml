@@ -1,0 +1,247 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "15a786c3ce77c36ef4da914016d9063269e07b092d29b80c9d2f7970418a17f8",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제197조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J197:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "선의의 점유자라도 본권에 관한 소에 패소한 때에는 그 소가 제기된 때로부터 악의의 점유자로 본다.",
+      "quote_sha256": "aae81de2cb60d5834ea1b53d069e4c5ba1e6071ce22f90ce861dc27c44ae0ec6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제197조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J197:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "선의의 점유자라도 본권에 관한 소에 패소한 때에는 그 소가 제기된 때로부터 악의의 점유자로 본다.",
+      "quote_sha256": "aae81de2cb60d5834ea1b53d069e4c5ba1e6071ce22f90ce861dc27c44ae0ec6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2018다243133, 243140",
+      "decision_on": "2022-09-29",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=231449",
+      "retrieved_at": "2026-11-21",
+      "quote": "건물의 소유자가 현실적으로 건물이나 그 부지를 점거하고 있지 않더라도 건물의 소유를 위하여 그 부지를 점유한다고 보아야 하는지 여부(적극) / 타인 소유의 토지 위에 권원 없이 건물을 소유하는 자는 그 자체로 타인에게 토지 차임 상당의 손해를 주고 있는지 여부(원칙적 적극) 및 건물 소유자가 미등기건물의 원시취득자이고 그 건물에 관하여 사실상의 처분권을 보유하게 된 양수인이 따로 존재하는 경우에도, 미등기건물의 원시취득자가 토지 소유자에 대하여 부당이득반환의무를 지는지 여부(적극) / 미등기건물을 양수하여 건물에 관한 사실상의 처분권을 보유하게 됨으로써 그 양수인이 건물 부지 역시 아울러 점유하고 있다고 볼 수 있는 경우, 미등기건물에 관한 사실상의 처분권자도 건물 부지의 점유·사용에 따른 부당이득반환의무를 부담하는지 여부(적극) 및 이러한 경우 미등기건물의 원시취득자와 사실상의 처분권자의 관계(=부진정연대채무)",
+      "quote_sha256": "5708a11b259e8c43b03448ff5bd9e87d611ec72dbfbd734409ad9d7a50fb9dde",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "68다1864",
+      "decision_on": "1969-01-21",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=153614",
+      "retrieved_at": "2026-11-21",
+      "quote": "점유자의 권리추정의 규정은 등기에 표장되어 있는 부동산 물권에 대하여는 특별한 사정이 없는 한 적용되지 아니한다",
+      "quote_sha256": "e1cf04d44d88c40131e7d82181e0c179893e3389d1753b619bdefe55fa543b8a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2002다57935",
+      "decision_on": "2003-11-13",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=600905",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 미등기건물을 양수하여 건물에 관한 사실상의 처분권을 보유하게 됨으로써 그 양수인이 건물부지 역시 아울러 점유하고 있다고 볼 수 있는 등의 다른 특별한 사정이 없는 한 건물의 소유명의자가 아닌 자로서는 실제로 그 건물을 점유하고 있다고 하더라도 그 건물의 부지를 점유하는 자로는 볼 수 없다.",
+      "quote_sha256": "067e0acf598574986ca5b189ed0e10b5bd2c20f6edbfa8d8f721b332ccc78b09",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2002다57935",
+      "decision_on": "2003-11-13",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=600905",
+      "retrieved_at": "2026-11-21",
+      "quote": "[3] 건물 공유자 중 일부만이 당해 건물을 점유하고 있는 경우라도 그 건물의 부지는 건물 소유를 위하여 공유명의자 전원이 공동으로 이를 점유하고 있는 것으로 볼 것이며, 건물 공유자들이 건물부지의 공동점유로 인하여 건물부지에 대한 소유권을 시효취득하는 경우라면 그 취득시효 완성을 원인으로 한 소유권이전등기청구권은 당해 건물의 공유지분비율과 같은 비율로 건물 공유자들에게 귀속된다.",
+      "quote_sha256": "96c5c421d8506cd98dbf6012990686083f87bb56dce2aed7f1e8f925192a6f2f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "96다19857",
+      "decision_on": "1996-10-11",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=197288",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 위 [1]항의 경우, 토지 점유자가 소유권이전등기말소등기청구소송의 직접 당사자가 되어 소송을 수행하였고 결국 그 소송을 통해 대지의 정당한 소유자를 알게 되었으며, 나아가 패소판결의 확정으로 점유자로서는 토지에 관한 점유자 명의의 소유권이전등기에 관하여 정당한 소유자에 대하여 말소등기의무를 부담하게 되었음이 확정되었으므로, 단순한 악의점유의 상태와는 달리 객관적으로 그와 같은 의무를 부담하고 있는 점유자로 변한 것이어서 점유자의 토지에 대한 점유는 패소판결 확정 후부터는 타주점유로 전환되었다고 보아야 한다.",
+      "quote_sha256": "cdd3ba1ec7d2d8ded47b75075af2106a9318558eb487fa33c331627fecff7493",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제33회 건물양수인과 공유자의 부지점유·권리적법 추정·악의간주와 타주점유의 시기. 공식 정답 2. 시험일(2022-04-02) 현재 시행 법령을 적용한다.",
+    "①②③④⑤ 순서, O=참·해당, X=거짓·비해당, ?=직접 판단 유보. 시험일 X O X X X / 2026-11-21 X O X X X.",
+    "④의 악의 간주는 소 제기 때, ⑤의 타주점유 전환은 말소의무를 확정하는 패소판결 확정 후이다. 2018다243133 등은 ①의 미등기건물 양수인에 관한 2002다57935의 법리를 전제로 한다.",
+    "2026-11-21 국가법령정보센터 판례 상세 원문을 대조했다. 사건번호와 쟁점으로 확인한 범위이며 모든 후속 판결을 망라한 것은 아니다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "91506b59a93abd6ae5b1625ae8ced8e8e9d95423a0d5e48556922a5407855ebe"
+}

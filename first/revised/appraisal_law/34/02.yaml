@@ -1,0 +1,433 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "070b9e7bdac79c57688629fd62d0a2f7ebe84276fe09fb5d8c144a91b265e3f5",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제11조제1항제2호",
+      "promulgation_number": "법률 제18310호",
+      "promulgated_on": "2021-07-20",
+      "effective_on": "2022-07-21",
+      "mst": "234143",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=234143&efYd=20220721&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 광역계획권이 둘 이상의 시ㆍ도의 관할 구역에 걸쳐 있는 경우: 관할 시ㆍ도지사가 공동으로 수립",
+      "quote_sha256": "0faddfb944981fca7815e1dd3737b003803cd2dadcf5f150647cbf62c3a4e467",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제11조제1항제4호",
+      "promulgation_number": "법률 제18310호",
+      "promulgated_on": "2021-07-20",
+      "effective_on": "2022-07-21",
+      "mst": "234143",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=234143&efYd=20220721&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 국가계획과 관련된 광역도시계획의 수립이 필요한 경우나 광역계획권을 지정한 날부터 3년이 지날 때까지 관할 시ㆍ도지사로부터 제16조제1항에 따른 광역도시계획의 승인 신청이 없는 경우: 국토교통부장관이 수립",
+      "quote_sha256": "38f40877891f5cd45fd873ab0a17d8e027063f138d0f43e366983712a75c0a8a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제10조제2항",
+      "promulgation_number": "법률 제18310호",
+      "promulgated_on": "2021-07-20",
+      "effective_on": "2022-07-21",
+      "mst": "234143",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=234143&efYd=20220721&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 중앙행정기관의 장, 시ㆍ도지사, 시장 또는 군수는 국토교통부장관이나 도지사에게 광역계획권의 지정 또는 변경을 요청할 수 있다. <개정 2011.4.14, 2013.3.23>",
+      "quote_sha256": "349b01add0c281e0f40fa6d7c92a3004287dadacda97e68825aee7d0ffde9130",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제11조제3항",
+      "promulgation_number": "법률 제18310호",
+      "promulgated_on": "2021-07-20",
+      "effective_on": "2022-07-21",
+      "mst": "234143",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=234143&efYd=20220721&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 도지사는 시장 또는 군수가 요청하는 경우와 그 밖에 필요하다고 인정하는 경우에는 제1항에도 불구하고 관할 시장 또는 군수와 공동으로 광역도시계획을 수립할 수 있으며, 시장 또는 군수가 협의를 거쳐 요청하는 경우에는 단독으로 광역도시계획을 수립할 수 있다.",
+      "quote_sha256": "0ff77ac685db662edffedea2abcf30467f77985444362f5195c4ffbab3b43f9c",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제16조제1항",
+      "promulgation_number": "법률 제18310호",
+      "promulgated_on": "2021-07-20",
+      "effective_on": "2022-07-21",
+      "mst": "234143",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=234143&efYd=20220721&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 시ㆍ도지사는 광역도시계획을 수립하거나 변경하려면 국토교통부장관의 승인을 받아야 한다. 다만, 제11조제3항에 따라 도지사가 수립하는 광역도시계획은 그러하지 아니하다. <개정 2013.3.23>",
+      "quote_sha256": "3128c0ed5762cadf96cf8b890c3bd2b18c22c11e4b379a831632358e54aefc47",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제16조제6항",
+      "promulgation_number": "법률 제18310호",
+      "promulgated_on": "2021-07-20",
+      "effective_on": "2022-07-21",
+      "mst": "234143",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=234143&efYd=20220721&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑥ 도지사가 제5항에 따라 광역도시계획을 승인하거나 제11조제3항에 따라 직접 광역도시계획을 수립 또는 변경(시장ㆍ군수와 공동으로 수립하거나 변경하는 경우를 포함한다)하려면 제2항부터 제4항까지의 규정을 준용한다. 이 경우 \"국토교통부장관\"은 \"도지사\"로, \"중앙행정기관의 장\"은 \"행정기관의 장(국토교통부장관을 포함한다)\"으로, \"중앙도시계획위원회\"는 \"지방도시계획위원회\"로 \"시ㆍ도지사\"는 \"시장 또는 군수\"로 본다. <개정 2013.3.23>",
+      "quote_sha256": "83e547ccad0435046784835f1d64377d3148ac68c850c27573ffb3403b9bcddf",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제13조제5항",
+      "promulgation_number": "법률 제18310호",
+      "promulgated_on": "2021-07-20",
+      "effective_on": "2022-07-21",
+      "mst": "234143",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=234143&efYd=20220721&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤ 국토교통부장관, 시ㆍ도지사, 시장 또는 군수가 제4항에 따라 기초조사정보체계를 구축한 경우에는 등록된 정보의 현황을 5년마다 확인하고 변동사항을 반영하여야 한다. <신설 2018.2.21>",
+      "quote_sha256": "e3636b0d76392916a07bbbc501f32be8cabc48ce9cdc797928079f97a93d84d3",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제11조제1항제2호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 광역계획권이 둘 이상의 시ㆍ도의 관할 구역에 걸쳐 있는 경우: 관할 시ㆍ도지사가 공동으로 수립",
+      "quote_sha256": "0faddfb944981fca7815e1dd3737b003803cd2dadcf5f150647cbf62c3a4e467",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제11조제1항제4호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 국가계획과 관련된 광역도시계획의 수립이 필요한 경우나 광역계획권을 지정한 날부터 3년이 지날 때까지 관할 시ㆍ도지사로부터 제16조제1항에 따른 광역도시계획의 승인 신청이 없는 경우: 국토교통부장관이 수립",
+      "quote_sha256": "38f40877891f5cd45fd873ab0a17d8e027063f138d0f43e366983712a75c0a8a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제10조제2항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 중앙행정기관의 장, 시ㆍ도지사, 시장 또는 군수는 국토교통부장관이나 도지사에게 광역계획권의 지정 또는 변경을 요청할 수 있다. <개정 2011.4.14, 2013.3.23>",
+      "quote_sha256": "349b01add0c281e0f40fa6d7c92a3004287dadacda97e68825aee7d0ffde9130",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제11조제3항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 도지사는 시장 또는 군수가 요청하는 경우와 그 밖에 필요하다고 인정하는 경우에는 제1항에도 불구하고 관할 시장 또는 군수와 공동으로 광역도시계획을 수립할 수 있으며, 시장 또는 군수가 협의를 거쳐 요청하는 경우에는 단독으로 광역도시계획을 수립할 수 있다.",
+      "quote_sha256": "0ff77ac685db662edffedea2abcf30467f77985444362f5195c4ffbab3b43f9c",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제16조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 시ㆍ도지사는 광역도시계획을 수립하거나 변경하려면 국토교통부장관의 승인을 받아야 한다. 다만, 제11조제3항에 따라 도지사가 수립하는 광역도시계획은 그러하지 아니하다. <개정 2013.3.23>",
+      "quote_sha256": "3128c0ed5762cadf96cf8b890c3bd2b18c22c11e4b379a831632358e54aefc47",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제16조제6항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑥ 도지사가 제5항에 따라 광역도시계획을 승인하거나 제11조제3항에 따라 직접 광역도시계획을 수립 또는 변경(시장ㆍ군수와 공동으로 수립하거나 변경하는 경우를 포함한다)하려면 제2항부터 제4항까지의 규정을 준용한다. 이 경우 \"국토교통부장관\"은 \"도지사\"로, \"중앙행정기관의 장\"은 \"행정기관의 장(국토교통부장관을 포함한다)\"으로, \"중앙도시계획위원회\"는 \"지방도시계획위원회\"로 \"시ㆍ도지사\"는 \"시장 또는 군수\"로 본다. <개정 2013.3.23>",
+      "quote_sha256": "83e547ccad0435046784835f1d64377d3148ac68c850c27573ffb3403b9bcddf",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제13조제5항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤ 국토교통부장관, 시ㆍ도지사, 시장 또는 군수가 제4항에 따라 기초조사정보체계를 구축한 경우에는 등록된 정보의 현황을 5년마다 확인하고 변동사항을 반영하여야 한다. <신설 2018.2.21>",
+      "quote_sha256": "e3636b0d76392916a07bbbc501f32be8cabc48ce9cdc797928079f97a93d84d3",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "5e009422ed95b1a70b1e363b8d49224a5d0b5895b9d6791f331bd55cda1cb4d2",
+  "open_points": [
+    "두 시점 풀이(2023-04-08 시험일 시행본 → 2026-11-21 시행본; 1·2·3·4·5 순서, O=참·해당·조건 충족, X=거짓·비해당, ?=유보): OXXXX → OXXXX."
+  ]
+}

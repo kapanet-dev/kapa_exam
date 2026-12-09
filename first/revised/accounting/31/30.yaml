@@ -1,0 +1,343 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "acf9a740f00fe47676d38abcf7788416b24c9236718b8a2962cfd9173a4a3514",
+  "context_sha256": "42dc1d21a6fcd66c7ce7c401ecabaca7ec82ca83cc3cddfafea77bc6adfcdf03",
+  "revision": 2,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "당기손익으로 인식한다.",
+      "quote_sha256": "438bb990ce3cbaf5f22f117629a16f2ac2bd15d747afc47022ab38dd6f3dd86f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.4.1",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "이자수익은 금융자산의 총 장부금액에 유효이자율을 적용하는 유\n        효이자율법으로",
+      "quote_sha256": "714f2f89e1ebb5e315ce0f371190faf33aa7bab6d7aa0976dfca37469e147836",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "3.2.12",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "금융자산 전체를 제거하는 경우에는 다음 ⑴과 ⑵의 차액을 당기\n        손익으로 인식한다.",
+      "quote_sha256": "41925c7a4698ed3d02b5a9544f0a9a35394fa51d4e41c43b1e5b116889cc809f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.10",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "기타포괄손익누계액을 재분류조정으로 자본에서 당기손익으로\n재분류한다",
+      "quote_sha256": "88790b5ba2517744065abb2abe9d627045d74f1e155c9c4411698995b29acb5d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.11",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "상각후원가로 측정하였더라면 당\n기손익으로 인식하였을 금액과 같다.",
+      "quote_sha256": "65954d84e54a8ad331c38b10d701c9370d7c5a20d625e66097825ac88aeae81c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "당기손익으로 인식한다.",
+      "quote_sha256": "438bb990ce3cbaf5f22f117629a16f2ac2bd15d747afc47022ab38dd6f3dd86f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.4.1",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "이자수익은 금융자산의 총 장부금액에 유효이자율을 적용하는 유효이자율법으로",
+      "quote_sha256": "f87e535378e12a0037fc0dd39e308f4126e2660df8bab4b22a229a10b7055e12",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "3.2.12",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "금융자산 전체를 제거하는 경우에는 다음 ⑴과 ⑵의 차액을 당기손익으로 인식한다.",
+      "quote_sha256": "000f6bd8955400811e2391cfd7f34e13d3fc4bd2d25c77a15efb908467b65882",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.10",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "기타포괄손익누계액을 재분류조정으로 자본에서 당기손\n익으로 재분류한다",
+      "quote_sha256": "cccd73547ad8f2dded0250435a2c51a5788c622d5a9fbb4f20c24354e9c7ec11",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.11",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "상각후원가로 측정하였더라면 당\n기손익으로 인식하였을 금액과 같다.",
+      "quote_sha256": "65954d84e54a8ad331c38b10d701c9370d7c5a20d625e66097825ac88aeae81c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 적용시점: 2020-06-13 (시험일). 00.tex 대조: 역년, 상장기업 K-IFRS 계속 적용, 주어진 원가·수치 중요, 미제시 사항·법인세효과는 원칙적으로 배제.",
+    "양 시점 ①~④ 참, ⑤ 거짓. x1 이자수취 40,000, FVPL 손익 40,000+925,000−896,884=68,116; 유효이자 71,750.72, AC=928,634.72, FVOCI의 OCI=−3,634.72. x2 AC 처분손익=940,000−928,634.72=11,365.28; FVOCI도 직전 OCI 재분류를 포함해 동일(15,000−3,634.72).",
+    "당시부터 제1115호·제1109호·제1116호 시행(각각 C1, 한7.1.1, C1). 개정 개념체계 적용.",
+    "한국회계기준원 당시 시행중 통합본: https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1 (표준번호별 PDF).",
+    "판본 대조 — 제1109호 3.2.12·5.4.1·5.7.1·5.7.10·5.7.11의 발췌는 2020년 5월 KASB 통합본과 현행에서 확인했다. 해당 발췌는 7.1.1(2018-01-01) 적용 문언이며, 선행 판단 규범의 시행일 및 2026년 금융상품 개정 문언과 구별한다.",
+    "판단 규범 시행일 대조 — 제1109호 5.7.1: 구 제1039호 55⑴ 및 한103C.1에서 같은 판단 규칙을 확인했다. 분류 명칭과 현행 한국어 발췌는 제1109호 본문에 따르되, 제1109호 자체의 2018년 시행일을 이 결정 규칙의 최초 시행일로 보지 않는다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1109호 5.4.1의 유효이자, 3.2.12의 상각후원가 자산 제거손익, 5.7.10·5.7.11의 분류가 주어진 비손상 채무상품 이자 및 제거 시 누계손익 재분류는 각각 구 제1039호 9·46⑵·55⑵, 26·56, 55⑵의 처리에 대응한다. 한103C.1의 의무 적용일은 2011-01-01이다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1). FVOCI 분류·손상모형과 문단 배치는 2018-01-01부터 달라졌으나 이 문항의 이자·제거손익 계산에는 차이가 없다."
+  ],
+  "content_sha256": "30027639e5dfe281c14f9cae68e793c829a1bc1c1e5d5627c7895ba53012e379"
+}

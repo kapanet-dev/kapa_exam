@@ -1,0 +1,275 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "7f9fbe0f6a9ac5a0194941c21eb228f453287c32c7965027261b836d7a5d38d4",
+  "context_sha256": "7fd37d7a7016ac6705aa6b995b9754209bd8fd70b605ed006f45b47011ea0cdd",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "9",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990980&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "측정일에 시장참여자 사이의 정상거\n래에서 자산을 매도할 때 받거나 부채를 이전할 때 지급하게 될\n가격",
+      "quote_sha256": "8f56057edb6ed4c77f0d316e2a81895a3c59c04432e6c329bf14215ef248b4b9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "61",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990980&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "관련된 관측할 수 있는 투입변수를 최대한 사용\n하고 관측할 수 없는 투입변수를 최소한으로 사용하여",
+      "quote_sha256": "e99c1df7adb4890aed484f9ff1e020c2ce058790e050aabb3b89030a0214b42e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "22",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990980&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "시장참여자가 자산이나 부채의 가격을 결정할 때 사용할 가정에 근거\n하여",
+      "quote_sha256": "92483e1f4f9e525b778f2faded70fb3f4f77a662d6a6e0a7f136477ed96070ae",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "27",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990980&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 자산을 최고 최선으로 사용하거나 최고 최선으로 사용할 다른\n시장참여자에게 그 자산을 매도함으로써",
+      "quote_sha256": "11149fa5864e74606cdaa93bb33aae023300a81277428cea690a3d518c7d15ad",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "2",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990980&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "공정가치는 시장에 근거한 측정치이며 기업 특유의 측정치가 아니다.",
+      "quote_sha256": "4caa6ac49399db951813764c65b7414669c6aa1e3a8707bc6490dfa389f0f93c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "9",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "측정일에 시장참여자 사이의 정상거래에서 자산을 매도할 때 받거나 부채를 이전할 때 지급하게 될 가격",
+      "quote_sha256": "b70f27513f45ca4a3e9d3283f05d7456a072946cf1d13c0da45cd1b97715991f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "61",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "관련된 관측할 수 있는 투입변수를 최대한 사용하고 관측할 수 없는 투입변수를 최소한으로 사용하여",
+      "quote_sha256": "af9a7729f168b5e7a34ec3b8b2faec0b3be5d03cfcafbcd16b6f21abd2e8cd93",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "22",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "시장참여자가 자산이나 부채의 가격을 결정할 때 사용할 가정에 근거하여",
+      "quote_sha256": "876421f9a04785d68a9aeee6d1387415e65efbe49764ebace2f896a5dce13216",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1113",
+      "paragraph": "27",
+      "amendment_year": 2011,
+      "effective_on": "2013-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "그 자산을 최고 최선으로 사용하거나 최고 최선으로 사용할 다른 시장참여자에게 그 자산을 매도함으로써",
+      "quote_sha256": "89345a32bd53f6fc83ab270ba76994c03f49fc59e8103722a9a8860cc3316302",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 적용시점: 2021-04-24 (시험일). 00.tex 대조: 역년, 상장기업 K-IFRS 계속 적용, 주어진 원가·수치 중요, 미제시 사항·법인세효과는 원칙적으로 배제.",
+    "양 시점 ①②④⑤ 참, ③ 거짓. 시장참여자 정상거래, 시장 기반, 관측 가능 투입변수 최대, 시장참여자 가정, 비금융자산 최고 최선 사용.",
+    "당시부터 제1115호·제1109호·제1116호 시행(각각 C1, 한7.1.1, C1). 개정 개념체계 적용.",
+    "출제 당시 적용 문단 대조: 시험 전 KASB 2020년 5월 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1).",
+    "판본 대조 — 시험일에 적용되던 제1113호 9·22·27·61 발췌를 시험 전 2020년 5월 KASB 통합본에서 확인했다. 2의 시장기반 측정 문구는 2014BV와도 같다. 적용 규범은 C1(2013-01-01)에 따른다.",
+    "판본 계보 미확정 — basis[1–4,6–9](제1113호 9·61·22·27): 2014BV의 ‘매도하면서 수취’, ‘관측가능한’ 등과 달리 2020년 5월 통합본에는 현행 표현이 있다. C4~C6의 실질 개정은 52·6이며 해당 한글 문언 전환일은 미확인이다."
+  ],
+  "content_sha256": "8a1796e2e9c73389a617b369ced1ee8c9a52ebabb78df989cbd73b3507bbc185"
+}

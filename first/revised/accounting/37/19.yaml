@@ -1,0 +1,158 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "7fe3a52302d379c26afe68151f49ab2ecf562b00188e359cba644090594e11fd",
+  "context_sha256": "ab6a7032f428962a621c8a9e02680e5e6208355bb2270a130f29fa4be8c38836",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "B73",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "자산을 다시 사는 가격이 원래 판매가격 이상이고 자산의 예상\n시장가치보다 높다면 그 계약은 사실상 금융약정",
+      "quote_sha256": "d18b6b9fe91ded15a731c16d007f19849066e6bf865aa0e6998c813319337f60",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "B68",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "재매입약정이 금융약정이라면, 기업은 자산을 계속 인식하고 고객\n에게서 받은 대가는 금융부채로 인식한다.",
+      "quote_sha256": "3f18a89b2bb92e3276401423fc52d9fdc432c3c53d5a3870a86b6bf3e82d0b63",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "B68",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "고객에게서 받은 대가(금액)와 고객에게 지급해야 하는 대가(금액)의 차이를 이자로 인식하고",
+      "quote_sha256": "b68e04b28f2217fe3801662a62b6c6441e599e2312dbca3bbc8fe75bb20ca290",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2026-04-04 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 200,000 감소(②). 풋의 재매입가 1,700,000은 원판매가 1,500,000 이상·예상시장가 1,600,000 초과로 금융약정. 상품 제거·매출 없이 1,500,000을 금융부채로 인식, 상환차 200,000은 이자비용.",
+    "판본 대조 — 제1115호 B68·B73의 재매입·금융약정 발췌는 시험 전 KASB 2022년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1)과 현행에서 확인했다. C1(2018-01-01) 적용 문언이며 B68의 문장 중 이자 발췌는 현행 공식 HWP에서 이어 인용했다."
+  ],
+  "content_sha256": "8313a2a2d4fd4fcb6338fad22fc7ea21c245cf469324c81a8a7528709d62032b"
+}

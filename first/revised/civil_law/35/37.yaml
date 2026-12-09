@@ -1,0 +1,451 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "39510434735a3f41a1ae4e75aa28930280d06475bb6ef780a7d8a1f60a6d8411",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제340조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J340:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①질권자는 질물에 의하여 변제를 받지 못한 부분의 채권에 한하여 채무자의 다른 재산으로부터 변제를 받을 수 있다.",
+      "quote_sha256": "11cc114aa6953591a38f1ccf5fd1a384a44dbd755525335da4ac219eb6b2ee88",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제340조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J340:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 규정은 질물보다 먼저 다른 재산에 관한 배당을 실시하는 경우에는 적용하지 아니한다. 그러나 다른 채권자는 질권자에게 그 배당금액의 공탁을 청구할 수 있다.",
+      "quote_sha256": "739ac7cece0e628ea3b7c22a1f60e7be432da566f7adabc4a8bbaf7524ae4f00",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제343조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J343:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제249조 내지 제251조, 제321조 내지 제325조의 규정은 동산질권에 준용한다.",
+      "quote_sha256": "661990e2e1385ac3b118d6ac536c336050c6f4a8ca98335fef6e853222dfc33e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제321조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J321:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "유치권자는 채권전부의 변제를 받을 때까지 유치물전부에 대하여 그 권리를 행사할 수 있다.",
+      "quote_sha256": "6e9748ec88e9ab25f3f4ea71780117cdcc591ff40aeb12055b0119103db1c19c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제342조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J342:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "질권은 질물의 멸실, 훼손 또는 공용징수로 인하여 질권설정자가 받을 금전 기타 물건에 대하여도 이를 행사할 수 있다. 이 경우에는 그 지급 또는 인도전에 압류하여야 한다.",
+      "quote_sha256": "6a910bb1c237bc4a9b5ae5c5e45961742b1d51d2f27cfd895d48dce4c2156d7f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제338조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J338:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②정당한 이유있는 때에는 질권자는 감정자의 평가에 의하여 질물로 직접 변제에 충당할 것을 법원에 청구할 수 있다. 이 경우에는 질권자는 미리 채무자 및 질권설정자에게 통지하여야 한다.",
+      "quote_sha256": "b1a6f2507fe7480f7e2506b69ef3800d8fe053834dd59ae1d8a2781a81a3d8c4",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제336조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J336:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "질권자는 그 권리의 범위내에서 자기의 책임으로 질물을 전질할 수 있다. 이 경우에는 전질을 하지 아니하였으면 면할 수 있는 불가항력으로 인한 손해에 대하여도 책임을 부담한다.",
+      "quote_sha256": "5e573da827f68c447e1c9a3eea29df81298a5b02983df7038ea87807a1651817",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제340조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J340:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①질권자는 질물에 의하여 변제를 받지 못한 부분의 채권에 한하여 채무자의 다른 재산으로부터 변제를 받을 수 있다.",
+      "quote_sha256": "11cc114aa6953591a38f1ccf5fd1a384a44dbd755525335da4ac219eb6b2ee88",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제340조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J340:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 규정은 질물보다 먼저 다른 재산에 관한 배당을 실시하는 경우에는 적용하지 아니한다. 그러나 다른 채권자는 질권자에게 그 배당금액의 공탁을 청구할 수 있다.",
+      "quote_sha256": "739ac7cece0e628ea3b7c22a1f60e7be432da566f7adabc4a8bbaf7524ae4f00",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제343조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J343:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제249조 내지 제251조, 제321조 내지 제325조의 규정은 동산질권에 준용한다.",
+      "quote_sha256": "661990e2e1385ac3b118d6ac536c336050c6f4a8ca98335fef6e853222dfc33e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제321조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J321:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "유치권자는 채권전부의 변제를 받을 때까지 유치물전부에 대하여 그 권리를 행사할 수 있다.",
+      "quote_sha256": "6e9748ec88e9ab25f3f4ea71780117cdcc591ff40aeb12055b0119103db1c19c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제342조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J342:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "질권은 질물의 멸실, 훼손 또는 공용징수로 인하여 질권설정자가 받을 금전 기타 물건에 대하여도 이를 행사할 수 있다. 이 경우에는 그 지급 또는 인도전에 압류하여야 한다.",
+      "quote_sha256": "6a910bb1c237bc4a9b5ae5c5e45961742b1d51d2f27cfd895d48dce4c2156d7f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제338조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J338:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②정당한 이유있는 때에는 질권자는 감정자의 평가에 의하여 질물로 직접 변제에 충당할 것을 법원에 청구할 수 있다. 이 경우에는 질권자는 미리 채무자 및 질권설정자에게 통지하여야 한다.",
+      "quote_sha256": "b1a6f2507fe7480f7e2506b69ef3800d8fe053834dd59ae1d8a2781a81a3d8c4",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제336조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J336:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "질권자는 그 권리의 범위내에서 자기의 책임으로 질물을 전질할 수 있다. 이 경우에는 전질을 하지 아니하였으면 면할 수 있는 불가항력으로 인한 손해에 대하여도 책임을 부담한다.",
+      "quote_sha256": "5e573da827f68c447e1c9a3eea29df81298a5b02983df7038ea87807a1651817",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제35회 시험일 2024-04-06 시행법을 적용한다. 공식 정답 1.",
+    "12345 순서(O 참·해당, X 거짓·비해당, ? 직접 판단 유보). 시험일: X O O O O / 2026-11-21: X O O O O.",
+    "제340조제2항은 다른 재산의 배당이 먼저인 경우 제1항의 제한을 배제한다. 제343조가 제321조를 준용하므로 일부 변제로 질물 전부에 대한 권리가 줄지 않는다.",
+    "민법 시험일 시행본(MST 246569)과 현행본(MST 284415)의 해당 문언을 대조했다. 시행일은 인용 조항의 제정·개정법 부칙 기준이다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "e8cbde8b2cb56b484a378cc1fe31f2266bd3f31dd6f0ae356bfe3cfa95ba8849"
+}

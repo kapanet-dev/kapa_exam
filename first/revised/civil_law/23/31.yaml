@@ -1,0 +1,248 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "ff4b2057f9e72bf9974a919841603dce0323e252260caef30f089b8cf0b5e62a",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제269조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J269:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①분할의 방법에 관하여 협의가 성립되지 아니한 때에는 공유자는 법원에 그 분할을 청구할 수 있다.",
+      "quote_sha256": "e72647d8666d5575647ec6b29db04b1e6d0d378ba1b60c160dff8058b268adcc",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제269조 제1항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J269:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①분할의 방법에 관하여 협의가 성립되지 아니한 때에는 공유자는 법원에 그 분할을 청구할 수 있다.",
+      "quote_sha256": "e72647d8666d5575647ec6b29db04b1e6d0d378ba1b60c160dff8058b268adcc",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제270조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J270:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유자는 다른 공유자가 분할로 인하여 취득한 물건에 대하여 그 지분의 비율로 매도인과 동일한 담보책임이 있다.",
+      "quote_sha256": "a35e83f9b58c6fff7ecb1c5940ee7b35c2b154b5da646a0aee78235e644475c2",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제270조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J270:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유자는 다른 공유자가 분할로 인하여 취득한 물건에 대하여 그 지분의 비율로 매도인과 동일한 담보책임이 있다.",
+      "quote_sha256": "a35e83f9b58c6fff7ecb1c5940ee7b35c2b154b5da646a0aee78235e644475c2",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1993-12-07",
+      "case_number": "93다27819",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200801",
+      "retrieved_at": "2026-11-21",
+      "quote": "일정한 요건이 갖추어진 경우에는 공유자 상호간에 금전으로 경제적 가치의 과부족을 조정하게 하여 분할을 하는 것도 현물분할의 한 방법으로 허용되고, 여러 사람이 공유하는 물건을 현물분할하는 경우에는 분할을 원하지 않는 나머지 공유자는 공유로 남는 방법도 허용된다.",
+      "quote_sha256": "06396df88542c5b79b446d993803bc34cb1c04d9f76bdf6aa465d92c3e2cdcdf",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2018다879",
+      "decision_on": "2020-05-21",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=226321",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유물분할의 원칙적 모습은 공유자들의 합의에 의한 협의분할이고, 공유자들 사이에 이미 분할에 관한 협의가 성립된 경우에는 소로써 그 분할을 청구하거나 이미 제기한 공유물분할의 소를 유지하는 것이 허용되지 않는다",
+      "quote_sha256": "1e69149453650ef65f58481f7cb2c57e10e6792c9ca7436291f1c020e7414811",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "94다30348, 94다30355(반소)",
+      "decision_on": "1995-01-12",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199593",
+      "retrieved_at": "2026-11-21",
+      "quote": "공유물분할은 협의분할을 원칙으로 하고 협의가 성립되지 아니한 때에는 재판상 분할을 청구할 수 있으므로 공유자 사이에 이미 분할에 관한 협의가 성립된 경우에는 일부 공유자가 분할에 따른 이전등기에 협조하지 않거나 분할에 관하여 다툼이 있더라도 그 분할된 부분에 대한 소유권이전등기를 청구하든가 소유권확인을 구함은 별문제이나 또다시 소로써 그 분할을 청구하거나 이미 제기한 공유물분할의 소를 유지함은 허용되지 않는다.",
+      "quote_sha256": "81fd5349f816d8ee66b931bf3aa83ce49d0ba5b58657714c7910a4468fa74c4f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "출제 적용일 2012-03-30(공고일), 시험일 2012-07-01. 공식 정답 1.",
+    "공유물 자체의 협의분할과 재판상 분할을 구별한다. 협의가 성립한 뒤에는 등기 이행이 남았더라도 다시 분할을 구하지 않는다. 2018다879의 변경 대상은 금전채권자의 대위행사이고 2018다287522는 공유물 인도를 다룬다.",
+    "①∼⑤ 순서. 공고일 적용 판단 OXXXX / 현행 원문 OXXXX. O=해당·참, X=비해당·거짓, ?=직접 근거 미확정.",
+    "국가법령정보센터 민법 연혁: 공고일 시행본(법률 제9650호, 2009-08-09 시행)과 기준일 시행본(법률 제21454호, 2026-03-17 시행)의 해당 항을 대조. 판본 시행일과 각 규정의 신설일을 구분한다.",
+    "2026-11-21 국가법령정보센터 판례 상세에서 대장의 사건번호·관련 쟁점으로 원문과 후속 관계를 점검했다. 확인된 사건의 판시 범위만 반영하였다.",
+    "2026-11-21 국가법령정보센터 민법 관련 조문 판례 탭에서 해당 쟁점의 판결을 찾아 사건 상세 원문을 대조했다."
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "content_sha256": "ecc4b1a5d42dc9e87b70df8ab4ccee5bcc770bb0c2ef498dc171617d379d0370",
+  "issue_history": []
+}

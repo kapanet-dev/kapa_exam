@@ -1,0 +1,491 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "faacefc410822dec377200f5b5846b2f8f9490b5553cf6196ebd0ecb3bd3313c",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제69조제2항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284007",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284007&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=N&ancYnChk=0#J69:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 지적공부를 정보처리시스템을 통하여 기록ㆍ저장한 경우 관할 시ㆍ도지사, 시장ㆍ군수 또는 구청장은 그 지적공부를 지적정보관리체계에 영구히 보존하여야 한다.",
+      "quote_sha256": "df3dfc2e88decbffd1fbc380eb79884040a404d47e72e029b0bb6b8f5ca7313d",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제69조제2항",
+      "promulgation_number": "법률 제14936호",
+      "promulgated_on": "2017-10-24",
+      "effective_on": "2017-10-24",
+      "mst": "198268",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198268&efYd=20171024&efGubun=Y&ancYd=20171024&ancNo=14936&nwJoYnInfo=N&ancYnChk=0#J69:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 지적공부를 정보처리시스템을 통하여 기록ㆍ저장한 경우 관할 시ㆍ도지사, 시장ㆍ군수 또는 구청장은 그 지적공부를 지적정보관리체계에 영구히 보존하여야 한다.",
+      "quote_sha256": "df3dfc2e88decbffd1fbc380eb79884040a404d47e72e029b0bb6b8f5ca7313d",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제2조제19호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284007",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284007&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=N&ancYnChk=0#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "19. “지적공부”란 토지대장, 임야대장, 공유지연명부, 대지권등록부, 지적도, 임야도 및 경계점좌표등록부 등 지적측량 등을 통하여 조사된 토지의 표시와 해당 토지의 소유자 등을 기록한 대장 및 도면(정보처리시스템을 통하여 기록ㆍ저장된 것을 포함한다)을 말한다.",
+      "quote_sha256": "a343eda1dabac1eeaf652c5b38d693c582526ed84119bf3894dce50836617355",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제75조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284007",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284007&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=N&ancYnChk=0#J75:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 지적공부를 열람하거나 그 등본을 발급받으려는 자는 해당 지적소관청에 그 열람 또는 발급을 신청하여야 한다. 다만, 정보처리시스템을 통하여 기록ㆍ저장된 지적공부(지적도 및 임야도는 제외한다)를 열람하거나 그 등본을 발급받으려는 경우에는 특별자치시장, 시장ㆍ군수 또는 구청장이나 읍ㆍ면ㆍ동의 장에게 신청할 수 있다.",
+      "quote_sha256": "58d4b3f9a4b40f283668d9d08be7ce0c4f7bc1b8be47b58dc8b18bdc6716e0a2",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제2조제19호",
+      "promulgation_number": "법률 제14936호",
+      "promulgated_on": "2017-10-24",
+      "effective_on": "2017-10-24",
+      "mst": "198268",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198268&efYd=20171024&efGubun=Y&ancYd=20171024&ancNo=14936&nwJoYnInfo=N&ancYnChk=0#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "19. “지적공부”란 토지대장, 임야대장, 공유지연명부, 대지권등록부, 지적도, 임야도 및 경계점좌표등록부 등 지적측량 등을 통하여 조사된 토지의 표시와 해당 토지의 소유자 등을 기록한 대장 및 도면(정보처리시스템을 통하여 기록ㆍ저장된 것을 포함한다)을 말한다.",
+      "quote_sha256": "a343eda1dabac1eeaf652c5b38d693c582526ed84119bf3894dce50836617355",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제75조제1항",
+      "promulgation_number": "법률 제14936호",
+      "promulgated_on": "2017-10-24",
+      "effective_on": "2017-10-24",
+      "mst": "198268",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198268&efYd=20171024&efGubun=Y&ancYd=20171024&ancNo=14936&nwJoYnInfo=N&ancYnChk=0#J75:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 지적공부를 열람하거나 그 등본을 발급받으려는 자는 해당 지적소관청에 그 열람 또는 발급을 신청하여야 한다. 다만, 정보처리시스템을 통하여 기록ㆍ저장된 지적공부(지적도 및 임야도는 제외한다)를 열람하거나 그 등본을 발급받으려는 경우에는 특별자치시장, 시장ㆍ군수 또는 구청장이나 읍ㆍ면ㆍ동의 장에게 신청할 수 있다.",
+      "quote_sha256": "58d4b3f9a4b40f283668d9d08be7ce0c4f7bc1b8be47b58dc8b18bdc6716e0a2",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제76조제2항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284007",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284007&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=N&ancYnChk=0#J76:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 제1항에 따라 지적전산자료를 신청하려는 자는 대통령령으로 정하는 바에 따라 지적전산자료의 이용 또는 활용 목적 등에 관하여 미리 관계 중앙행정기관의 심사를 받아야 한다. 다만, 중앙행정기관의 장, 그 소속 기관의 장 또는 지방자치단체의 장이 신청하는 경우에는 그러하지 아니하다.",
+      "quote_sha256": "286bded334a071ea2cfd64551a3a5055fbcb948f42df62067944a9b2ce250351",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제76조제2항",
+      "promulgation_number": "법률 제14936호",
+      "promulgated_on": "2017-10-24",
+      "effective_on": "2017-10-24",
+      "mst": "198268",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198268&efYd=20171024&efGubun=Y&ancYd=20171024&ancNo=14936&nwJoYnInfo=N&ancYnChk=0#J76:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 제1항에 따라 지적전산자료를 신청하려는 자는 대통령령으로 정하는 바에 따라 지적전산자료의 이용 또는 활용 목적 등에 관하여 미리 관계 중앙행정기관의 심사를 받아야 한다. 다만, 중앙행정기관의 장, 그 소속 기관의 장 또는 지방자치단체의 장이 신청하는 경우에는 그러하지 아니하다.",
+      "quote_sha256": "286bded334a071ea2cfd64551a3a5055fbcb948f42df62067944a9b2ce250351",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제74조",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284007",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284007&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=N&ancYnChk=0#J74:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "지적소관청(제69조제2항에 따른 지적공부의 경우에는 시ㆍ도지사, 시장ㆍ군수 또는 구청장)은 지적공부의 전부 또는 일부가 멸실되거나 훼손된 경우에는 대통령령으로 정하는 바에 따라 지체 없이 이를 복구하여야 한다.",
+      "quote_sha256": "930c3ec355998bd73407a2447ca29f3b7c9aa1d5afb777d0a2b566eb36ce4364",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제61조제1항",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=287259&efYd=20260701&efGubun=Y&ancYd=20260623&ancNo=36424&nwJoYnInfo=N&ancYnChk=0#J61:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 지적소관청이 법 제74조에 따라 지적공부를 복구할 때에는 멸실ㆍ훼손 당시의 지적공부와 가장 부합된다고 인정되는 관계 자료에 따라 토지의 표시에 관한 사항을 복구하여야 한다. 다만, 소유자에 관한 사항은 부동산등기부나 법원의 확정판결에 따라 복구하여야 한다.",
+      "quote_sha256": "567adc4524fa24cbfbb927f1cc60cfae851f8dd8bfc8dfe8738bed42d2bde7a2",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제74조",
+      "promulgation_number": "법률 제14936호",
+      "promulgated_on": "2017-10-24",
+      "effective_on": "2017-10-24",
+      "mst": "198268",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198268&efYd=20171024&efGubun=Y&ancYd=20171024&ancNo=14936&nwJoYnInfo=N&ancYnChk=0#J74:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "지적소관청(제69조제2항에 따른 지적공부의 경우에는 시ㆍ도지사, 시장ㆍ군수 또는 구청장)은 지적공부의 전부 또는 일부가 멸실되거나 훼손된 경우에는 대통령령으로 정하는 바에 따라 지체 없이 이를 복구하여야 한다.",
+      "quote_sha256": "930c3ec355998bd73407a2447ca29f3b7c9aa1d5afb777d0a2b566eb36ce4364",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제61조제1항",
+      "promulgation_number": "대통령령 제28211호",
+      "promulgated_on": "2017-07-26",
+      "effective_on": "2017-07-26",
+      "mst": "195753",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=195753&efYd=20170726&efGubun=Y&ancYd=20170726&ancNo=28211&nwJoYnInfo=N&ancYnChk=0#J61:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 지적소관청이 법 제74조에 따라 지적공부를 복구할 때에는 멸실ㆍ훼손 당시의 지적공부와 가장 부합된다고 인정되는 관계 자료에 따라 토지의 표시에 관한 사항을 복구하여야 한다. 다만, 소유자에 관한 사항은 부동산등기부나 법원의 확정판결에 따라 복구하여야 한다.",
+      "quote_sha256": "567adc4524fa24cbfbb927f1cc60cfae851f8dd8bfc8dfe8738bed42d2bde7a2",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제76조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284007",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284007&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=N&ancYnChk=0#J76:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 지적공부에 관한 전산자료(연속지적도를 포함하며, 이하 “지적전산자료”라 한다)를 이용하거나 활용하려는 자는 다음 각 호의 구분에 따라 국토교통부장관, 시ㆍ도지사 또는 지적소관청에 지적전산자료를 신청하여야 한다.",
+      "quote_sha256": "52cdc741a40ef2226ff76c8b66a443390b17ed9d9d43b358ee521f81b5611c0f",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제76조제1항제3호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284007",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284007&efYd=20260701&efGubun=Y&ancYd=20260305&ancNo=21447&nwJoYnInfo=N&ancYnChk=0#J76:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 시ㆍ군ㆍ구(자치구가 아닌 구를 포함한다) 단위의 지적전산자료: 지적소관청",
+      "quote_sha256": "11f6790310041d7ac90fb1740ad7d15681ce89374d1eaf9cfb3b962b1a5c2fcf",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제76조제1항",
+      "promulgation_number": "법률 제14936호",
+      "promulgated_on": "2017-10-24",
+      "effective_on": "2017-10-24",
+      "mst": "198268",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198268&efYd=20171024&efGubun=Y&ancYd=20171024&ancNo=14936&nwJoYnInfo=N&ancYnChk=0#J76:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 지적공부에 관한 전산자료(연속지적도를 포함하며, 이하 “지적전산자료”라 한다)를 이용하거나 활용하려는 자는 다음 각 호의 구분에 따라 국토교통부장관, 시ㆍ도지사 또는 지적소관청에 지적전산자료를 신청하여야 한다.",
+      "quote_sha256": "52cdc741a40ef2226ff76c8b66a443390b17ed9d9d43b358ee521f81b5611c0f",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+      "article": "제76조제1항제3호",
+      "promulgation_number": "법률 제14936호",
+      "promulgated_on": "2017-10-24",
+      "effective_on": "2017-10-24",
+      "mst": "198268",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=198268&efYd=20171024&efGubun=Y&ancYd=20171024&ancNo=14936&nwJoYnInfo=N&ancYnChk=0#J76:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 시ㆍ군ㆍ구(자치구가 아닌 구를 포함한다) 단위의 지적전산자료: 지적소관청",
+      "quote_sha256": "11f6790310041d7ac90fb1740ad7d15681ce89374d1eaf9cfb3b962b1a5c2fcf",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "출제 당시(2017-11-29 시행 기준, 공식 정답 ③): ①○ ②○ ③× ④○ ⑤○ / 기준일 원문: ①○ ②○ ③× ④○ ⑤○."
+  ],
+  "content_sha256": "ccbced3ea16742bcca282d5f202b49db4b35ebc0d797ebbba86638b714fc2ab5"
+}

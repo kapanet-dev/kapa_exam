@@ -1,0 +1,161 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-20",
+  "original_sha256": "4eb8128e4bc0653b51472d8eb6ea82fffeed5f17136a9e857799efb1c7052982",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 3,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제130조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J130:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제130조(무권대리) 대리권없는 자가 타인의 대리인으로 한 계약은 본인이 이를 추인하지 아니하면 본인에 대하여 효력이 없다.",
+      "quote_sha256": "69e9b042cf6d15bb55ba89900cd33b28645b81437cc3a51e379f40bd4d1721b7",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제131조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J131:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제131조(상대방의 최고권) 대리권없는 자가 타인의 대리인으로 계약을 한 경우에 상대방은 상당한 기간을 정하여 본인에게 그 추인여부의 확답을 최고할 수 있다. 본인이 그 기간내에 확답을 발하지 아니한 때에는 추인을 거절한 것으로 본다.",
+      "quote_sha256": "a947eca240060b8c0ef3383d8ce91b02959d1a1ba5b9118e2bbd0b69f046696d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제132조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J132:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제132조(추인, 거절의 상대방) 추인 또는 거절의 의사표시는 상대방에 대하여 하지 아니하면 그 상대방에 대항하지 못한다. 그러나 상대방이 그 사실을 안 때에는 그러하지 아니하다.",
+      "quote_sha256": "78464a499a328fabe36ee38e27b575ab09883cc872bc79e3680848ccb5e0f3b5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제134조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J134:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제134조(상대방의 철회권) 대리권없는 자가 한 계약은 본인의 추인이 있을 때까지 상대방은 본인이나 그 대리인에 대하여 이를 철회할 수 있다. 그러나 계약당시에 상대방이 대리권 없음을 안 때에는 그러하지 아니하다.",
+      "quote_sha256": "c393b07918911182ea32757a65fb4e331d15da1544007b61ccbdc9cf0b89eafd",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "보기 순서 ①–⑤ | 2008 원문: ○ ○ × ○ ○ | 2026-11-20 원문: ○ ○ × ○ ○ (○ 참, × 거짓).",
+    "③만 틀리다. 최고권자는 계약 상대방이지 무권대리인이 아니다. ①② 추인·거절 가능, ④⑤ 선의 상대방은 추인 전 본인 또는 그 대리인에게 철회 가능하다.",
+    "현행성 확인(2026-11-20): 국가법령정보센터 법령 연혁·시행본 및 판례 전체검색, 선고일 내림차순. 검색어 “무권대리 추인 철회” (총 13건). 검색 결과와 인용 판결의 판단 범위를 대조한 것으로, 모든 후속 판결이 없다는 뜻은 아니다.",
+    "버전 대조(MST): 민법 79107 → 284415.",
+    "작성자 조치: ②의 추인 거절 및 상대방은 제132조에 직접 연결하고, 추인이 없을 때의 효력만 정하는 제130조는 보조로 내렸다.",
+    "해결 확인(3차) — 독립 검토(2차): ① 근거 1(제130조)은 본인의 추인이 없을 때의 효력만 정하고 상대방 丙에게 추인한다는 점은 정하지 않는다. 근거 3(제132조)으로 ①·②를 판단할 수 있으므로 근거 1의 직접 연결을 보조로 정리할 것. (해결: 본인의 추인·거절을 누구에게 표시하는지는 제132조(①·②)가 정한다. 제130조는 추인 전 효력에 관한 보조 근거로만 남겼다.)",
+    "출제 기준일 미확정. 2008년 당시 법과 2026-11-20 시행법을 구분해 판단했다."
+  ],
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "5cdc53c7a97bbf7ff6773736316c5b57f54cdc5b62fe54f3c293bde832041741"
+}

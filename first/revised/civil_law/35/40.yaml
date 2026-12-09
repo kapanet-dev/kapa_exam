@@ -1,0 +1,94 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "8926ac26d2ecc41f139a5d84f6844ecb30291be0e11d5e4b0cff95325294fd69",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2021-12-16",
+      "case_number": "2021다247258",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=219781",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 채무자 소유의 부동산과 물상보증인 소유의 부동산에 공동저당이 설정되고 그중 채무자 소유의 부동산에 후순위저당권이 설정된 경우에, 선순위 공동저당권자가 물상보증인이 소유한 부동산의 대가만을 배당받는 등 물상보증인으로부터 먼저 채권을 변제받은 때에는 물상보증인은 채무자에 대하여 구상권을 취득함과 동시에 민법 제481조, 제482조에 따른 변제자대위에 의하여 채무자 소유의 부동산에 대한 선순위 공동저당권을 취득한다.",
+      "quote_sha256": "8ee8d2cde551c3c599e4b27f5b805e15f95592cfeeb0bab77b85a373461545b4",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제35회 시험일 2024-04-06 시행법을 적용한다. 공식 정답 1.",
+    "12345 순서(O 참·해당, X 거짓·비해당, ? 직접 판단 유보). 시험일: O X X X X / 2026-11-21: O X X X X.",
+    "Y에서 甲이 2억 원을 배당받으면 甲의 잔채권은 1억 원, 丙이 대위한 1번 저당권은 2억 원이다. X의 3억 원이 선순위에서 모두 소진되어 2번 丁은 0원이다.",
+    "2026-11-21 국가법령정보센터의 사건번호·쟁점별 조회와 상세 판결문에서 확인한 범위이다. 후속 판례의 전수 확인은 아니다."
+  ],
+  "content_sha256": "721bbb77dbe27e2711644e29e54329bbebe0127b050b827373cdc0bcc6b4a5cf"
+}

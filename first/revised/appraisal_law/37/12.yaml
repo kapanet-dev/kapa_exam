@@ -1,0 +1,650 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "a52dfdf91ebd1dc9ff4c5e7c692c4de4972941cf75b0f6526d656221d337248c",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제86조제5항",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2003-01-01",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤ 제1항부터 제4항까지의 규정에 따라 시행자가 될 수 있는 자 외의 자는 대통령령으로 정하는 바에 따라 국토교통부장관, 시ㆍ도지사, 시장 또는 군수로부터 시행자로 지정을 받아 도시ㆍ군계획시설사업을 시행할 수 있다. <개정 2011.4.14, 2013.3.23>",
+      "quote_sha256": "ae1e16b2e76129bd6a9869e501209a87bd4b5c2d601e440ea69d7a24cdf9bcf2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제96조제1항",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2003-01-01",
+      "mst": "284689",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284689&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "①법 제86조제5항의 규정에 의하여 도시ㆍ군계획시설사업의 시행자로 지정받고자 하는 자는 다음 각호의 사항을 기재한 신청서를 국토교통부장관, 시ㆍ도지사 또는 시장ㆍ군수에게 제출하여야 한다. <개정 2008.2.29, 2012.4.10, 2013.3.23>",
+      "quote_sha256": "9862c2c03624d247beae8168adf740b9c4b920d6e55733f608fe25f15bcbcb2d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제96조제3항제4호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2009-08-07",
+      "mst": "284689",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284689&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 「한국관광공사법」에 따른 한국관광공사",
+      "quote_sha256": "f0e0148dd057264f57be7df846527f98f457c17b303f0a62ab18fccc21ae1788",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제86조제4항",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2003-01-01",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 제1항부터 제3항까지의 규정에도 불구하고 국토교통부장관은 국가계획과 관련되거나 그 밖에 특히 필요하다고 인정되는 경우에는 관계 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수의 의견을 들어 직접 도시ㆍ군계획시설사업을 시행할 수 있으며, 도지사는 광역도시계획과 관련되거나 특히 필요하다고 인정되는 경우에는 관계 시장 또는 군수의 의견을 들어 직접 도시ㆍ군계획시설사업을 시행할 수 있다. <개정 2011.4.14, 2013.3.23>",
+      "quote_sha256": "9566956b89b05e33e3598a2afca2b4d1dd92fa2236e4984cec38ae3407932a3c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제86조제7항",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2009-08-07",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑦ 다음 각 호에 해당하지 아니하는 자가 제5항에 따라 도시ㆍ군계획시설사업의 시행자로 지정을 받으려면 도시ㆍ군계획시설사업의 대상인 토지(국공유지는 제외한다)의 소유 면적 및 토지 소유자의 동의 비율에 관하여 대통령령으로 정하는 요건을 갖추어야 한다. <개정 2011.4.14>",
+      "quote_sha256": "a39dd12ce4b2e9cff9aaddd6ca13b49a75dcff296b585f99cb0cb8d561c349e9",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제86조제7항제2호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2009-08-07",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 대통령령으로 정하는 공공기관",
+      "quote_sha256": "6a7f01442f817bbb1ac0d4bef8b736d0d7c1d1645d64961415e69d07b053cb85",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제96조제2항",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2003-01-01",
+      "mst": "284689",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284689&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "②법 제86조제7항 각 호 외의 부분 중 \"대통령령으로 정하는 요건\"이란 도시ㆍ군계획시설사업의 대상인 토지(국ㆍ공유지를 제외한다. 이하 이 항에서 같다)면적의 3분의 2 이상에 해당하는 토지를 소유하고, 토지소유자 총수의 2분의 1 이상에 해당하는 자의 동의를 얻는 것을 말한다. <개정 2008.1.8, 2009.8.5, 2025.7.1>",
+      "quote_sha256": "7d0a328e4ecf62e96be004ab5f90d9998f564bcd5ad8e0b4bc6dafc81782d03f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제96조제3항제2호",
+      "promulgation_number": "대통령령 제36220호",
+      "promulgated_on": "2026-03-24",
+      "effective_on": "2009-08-07",
+      "mst": "284689",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284689&efYd=20260324&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 「대한석탄공사법」에 따른 대한석탄공사",
+      "quote_sha256": "c89e6d2a33c36814ba59dbef584883459c95c69598595384fff1bc507fa9a547",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제87조",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2003-01-01",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제87조(도시ㆍ군계획시설사업의 분할 시행) 도시ㆍ군계획시설사업의 시행자는 도시ㆍ군계획시설사업을 효율적으로 추진하기 위하여 필요하다고 인정되면 사업시행대상지역 또는 대상시설을 둘 이상으로 분할하여 도시ㆍ군계획시설사업을 시행할 수 있다. <개정 2011.4.14, 2013.7.16>",
+      "quote_sha256": "a1f512b597074733242bce98e0c0e69119a883ded78a726c13a595baf4921e76",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제134조",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2003-01-01",
+      "mst": "276959",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276959&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제134조(행정심판) 이 법에 따른 도시ㆍ군계획시설사업 시행자의 처분에 대하여는 「행정심판법」에 따라 행정심판을 제기할 수 있다. 이 경우 행정청이 아닌 시행자의 처분에 대하여는 제86조제5항에 따라 그 시행자를 지정한 자에게 행정심판을 제기하여야 한다. <개정 2011.4.14>",
+      "quote_sha256": "1d999eaa862b2c3ed97de737f240641f7f8f0eed2dec44087dfe785f192ea585",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제86조제5항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤ 제1항부터 제4항까지의 규정에 따라 시행자가 될 수 있는 자 외의 자는 대통령령으로 정하는 바에 따라 국토교통부장관, 시ㆍ도지사, 시장 또는 군수로부터 시행자로 지정을 받아 도시ㆍ군계획시설사업을 시행할 수 있다. <개정 2011.4.14, 2013.3.23>",
+      "quote_sha256": "ae1e16b2e76129bd6a9869e501209a87bd4b5c2d601e440ea69d7a24cdf9bcf2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제96조제1항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J96:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "①법 제86조제5항의 규정에 의하여 도시ㆍ군계획시설사업의 시행자로 지정받고자 하는 자는 다음 각호의 사항을 기재한 신청서를 국토교통부장관, 시ㆍ도지사 또는 시장ㆍ군수에게 제출하여야 한다. <개정 2008.2.29, 2012.4.10, 2013.3.23>",
+      "quote_sha256": "9862c2c03624d247beae8168adf740b9c4b920d6e55733f608fe25f15bcbcb2d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제96조제3항제4호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2009-08-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J96:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "4. 「한국관광공사법」에 따른 한국관광공사",
+      "quote_sha256": "f0e0148dd057264f57be7df846527f98f457c17b303f0a62ab18fccc21ae1788",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제86조제4항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 제1항부터 제3항까지의 규정에도 불구하고 국토교통부장관은 국가계획과 관련되거나 그 밖에 특히 필요하다고 인정되는 경우에는 관계 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수의 의견을 들어 직접 도시ㆍ군계획시설사업을 시행할 수 있으며, 도지사는 광역도시계획과 관련되거나 특히 필요하다고 인정되는 경우에는 관계 시장 또는 군수의 의견을 들어 직접 도시ㆍ군계획시설사업을 시행할 수 있다. <개정 2011.4.14, 2013.3.23>",
+      "quote_sha256": "9566956b89b05e33e3598a2afca2b4d1dd92fa2236e4984cec38ae3407932a3c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제86조제7항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2009-08-07",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑦ 다음 각 호에 해당하지 아니하는 자가 제5항에 따라 도시ㆍ군계획시설사업의 시행자로 지정을 받으려면 도시ㆍ군계획시설사업의 대상인 토지(국공유지는 제외한다)의 소유 면적 및 토지 소유자의 동의 비율에 관하여 대통령령으로 정하는 요건을 갖추어야 한다. <개정 2011.4.14>",
+      "quote_sha256": "a39dd12ce4b2e9cff9aaddd6ca13b49a75dcff296b585f99cb0cb8d561c349e9",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제86조제7항제2호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2009-08-07",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 대통령령으로 정하는 공공기관",
+      "quote_sha256": "6a7f01442f817bbb1ac0d4bef8b736d0d7c1d1645d64961415e69d07b053cb85",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제96조제2항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J96:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "②법 제86조제7항 각 호 외의 부분 중 \"대통령령으로 정하는 요건\"이란 도시ㆍ군계획시설사업의 대상인 토지(국ㆍ공유지를 제외한다. 이하 이 항에서 같다)면적의 3분의 2 이상에 해당하는 토지를 소유하고, 토지소유자 총수의 2분의 1 이상에 해당하는 자의 동의를 얻는 것을 말한다. <개정 2008.1.8, 2009.8.5, 2025.7.1>",
+      "quote_sha256": "7d0a328e4ecf62e96be004ab5f90d9998f564bcd5ad8e0b4bc6dafc81782d03f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제96조제3항제2호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2009-08-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J96:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "2. 「대한석탄공사법」에 따른 대한석탄공사",
+      "quote_sha256": "c89e6d2a33c36814ba59dbef584883459c95c69598595384fff1bc507fa9a547",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제87조",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제87조(도시ㆍ군계획시설사업의 분할 시행) 도시ㆍ군계획시설사업의 시행자는 도시ㆍ군계획시설사업을 효율적으로 추진하기 위하여 필요하다고 인정되면 사업시행대상지역 또는 대상시설을 둘 이상으로 분할하여 도시ㆍ군계획시설사업을 시행할 수 있다. <개정 2011.4.14, 2013.7.16>",
+      "quote_sha256": "a1f512b597074733242bce98e0c0e69119a883ded78a726c13a595baf4921e76",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제134조",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제134조(행정심판) 이 법에 따른 도시ㆍ군계획시설사업 시행자의 처분에 대하여는 「행정심판법」에 따라 행정심판을 제기할 수 있다. 이 경우 행정청이 아닌 시행자의 처분에 대하여는 제86조제5항에 따라 그 시행자를 지정한 자에게 행정심판을 제기하여야 한다. <개정 2011.4.14>",
+      "quote_sha256": "1d999eaa862b2c3ed97de737f240641f7f8f0eed2dec44087dfe785f192ea585",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 3,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2026-04-04 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5 순서, O=참·해당·일치, X=거짓·비해당·불일치, ?=유보): OOXOO → OOXOO.",
+    "2026-11-16 시행규칙 제13조의3은 지정 신청서 서식만 신설한다. 시행자로 지정받을 수 있는 자와 토지소유 요건의 예외는 법 제86조 및 시행령 제96조에서 그대로 판단한다.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "시행일 | basis[1] | 국토의 계획 및 이용에 관한 법률 제86조제5항 | choice:1:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 관계 시장·군수 협의, 협의 불성립 시 지정권 배분, 국가계획 관련 장관 직접 시행, 제3자의 지정권자 및 비행정청 시행자의 행정심판 상대방은 제정법에서 규정. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835533&chrClsCd=010202",
+    "시행일 | basis[2] | 국토의 계획 및 이용에 관한 법률 시행령 제96조제1항 | choice:1:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 지정 신청을 해당 권한자에게 제출하고 자금조달계획을 신청서에 포함시킬 의무는 제정령부터 존재. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380215&chrClsCd=010202",
+    "시행일 | basis[3] | 국토의 계획 및 이용에 관한 법률 시행령 제96조제3항제4호 | choice:1:historical | 2009-08-07 | 대통령령 제21669호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=95812 | 공공기관 제외 목록을 신설하고 대한석탄공사·한국관광공사·한국전력공사를 해당 번호에 열거. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380215&chrClsCd=010202",
+    "시행일 | basis[4] | 국토의 계획 및 이용에 관한 법률 제86조제4항 | choice:2:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 관계 시장·군수 협의, 협의 불성립 시 지정권 배분, 국가계획 관련 장관 직접 시행, 제3자의 지정권자 및 비행정청 시행자의 행정심판 상대방은 제정법에서 규정. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835533&chrClsCd=010202",
+    "시행일 | basis[5] | 국토의 계획 및 이용에 관한 법률 제86조제7항 | choice:3:historical | 2009-08-07 | 법률 제9442호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=91698 | 소유·동의 요건에서 대통령령이 정하는 공공기관을 제외하는 현재 예외 체계를 명문화. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835533&chrClsCd=010202",
+    "시행일 | basis[6] | 국토의 계획 및 이용에 관한 법률 제86조제7항제2호 | choice:3:historical | 2009-08-07 | 법률 제9442호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=91698 | 소유·동의 요건에서 대통령령이 정하는 공공기관을 제외하는 현재 예외 체계를 명문화. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835533&chrClsCd=010202",
+    "시행일 | basis[7] | 국토의 계획 및 이용에 관한 법률 시행령 제96조제2항 | choice:3:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 당시 제96조제3항은 국공유지를 제외한 면적의 3분의 2 소유를 규정. 제20535호는 별개인 소유자 동의비율을 2분의 1로 변경, 제21669호는 제2항으로 이동. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380215&chrClsCd=010202",
+    "시행일 | basis[8] | 국토의 계획 및 이용에 관한 법률 시행령 제96조제3항제2호 | choice:3:historical | 2009-08-07 | 대통령령 제21669호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=95812 | 공공기관 제외 목록을 신설하고 대한석탄공사·한국관광공사·한국전력공사를 해당 번호에 열거. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380215&chrClsCd=010202",
+    "시행일 | basis[9] | 국토의 계획 및 이용에 관한 법률 제87조 | choice:4:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 보기 ④의 사업시행대상지역 분할 시행은 제정법 제87조부터 가능했다. 제11922호(https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=142040, 부칙 제1조 본문·제9조)의 2014-01-17 대상시설 추가는 별개의 판단 요소다.",
+    "시행일 | basis[10] | 국토의 계획 및 이용에 관한 법률 제134조 | choice:5:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 관계 시장·군수 협의, 협의 불성립 시 지정권 배분, 국가계획 관련 장관 직접 시행, 제3자의 지정권자 및 비행정청 시행자의 행정심판 상대방은 제정법에서 규정. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835647&chrClsCd=010202",
+    "시행일 | basis[11] | 국토의 계획 및 이용에 관한 법률 제86조제5항 | choice:1:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 관계 시장·군수 협의, 협의 불성립 시 지정권 배분, 국가계획 관련 장관 직접 시행, 제3자의 지정권자 및 비행정청 시행자의 행정심판 상대방은 제정법에서 규정. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835533&chrClsCd=010202",
+    "시행일 | basis[12] | 국토의 계획 및 이용에 관한 법률 시행령 제96조제1항 | choice:1:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 지정 신청을 해당 권한자에게 제출하고 자금조달계획을 신청서에 포함시킬 의무는 제정령부터 존재. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380215&chrClsCd=010202",
+    "시행일 | basis[13] | 국토의 계획 및 이용에 관한 법률 시행령 제96조제3항제4호 | choice:1:direct | 2009-08-07 | 대통령령 제21669호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=95812 | 공공기관 제외 목록을 신설하고 대한석탄공사·한국관광공사·한국전력공사를 해당 번호에 열거. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380215&chrClsCd=010202",
+    "시행일 | basis[14] | 국토의 계획 및 이용에 관한 법률 제86조제4항 | choice:2:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 관계 시장·군수 협의, 협의 불성립 시 지정권 배분, 국가계획 관련 장관 직접 시행, 제3자의 지정권자 및 비행정청 시행자의 행정심판 상대방은 제정법에서 규정. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835533&chrClsCd=010202",
+    "시행일 | basis[15] | 국토의 계획 및 이용에 관한 법률 제86조제7항 | choice:3:direct | 2009-08-07 | 법률 제9442호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=91698 | 소유·동의 요건에서 대통령령이 정하는 공공기관을 제외하는 현재 예외 체계를 명문화. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835533&chrClsCd=010202",
+    "시행일 | basis[16] | 국토의 계획 및 이용에 관한 법률 제86조제7항제2호 | choice:3:direct | 2009-08-07 | 법률 제9442호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=91698 | 소유·동의 요건에서 대통령령이 정하는 공공기관을 제외하는 현재 예외 체계를 명문화. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835533&chrClsCd=010202",
+    "시행일 | basis[17] | 국토의 계획 및 이용에 관한 법률 시행령 제96조제2항 | choice:3:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 당시 제96조제3항은 국공유지를 제외한 면적의 3분의 2 소유를 규정. 제20535호는 별개인 소유자 동의비율을 2분의 1로 변경, 제21669호는 제2항으로 이동. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380215&chrClsCd=010202",
+    "시행일 | basis[18] | 국토의 계획 및 이용에 관한 법률 시행령 제96조제3항제2호 | choice:3:direct | 2009-08-07 | 대통령령 제21669호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=95812 | 공공기관 제외 목록을 신설하고 대한석탄공사·한국관광공사·한국전력공사를 해당 번호에 열거. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380215&chrClsCd=010202",
+    "시행일 | basis[19] | 국토의 계획 및 이용에 관한 법률 제87조 | choice:4:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 보기 ④의 사업시행대상지역 분할 시행은 제정법 제87조부터 가능했다. 제11922호(https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=142040, 부칙 제1조 본문·제9조)의 2014-01-17 대상시설 추가는 별개의 판단 요소다.",
+    "시행일 | basis[20] | 국토의 계획 및 이용에 관한 법률 제134조 | choice:5:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 관계 시장·군수 협의, 협의 불성립 시 지정권 배분, 국가계획 관련 장관 직접 시행, 제3자의 지정권자 및 비행정청 시행자의 행정심판 상대방은 제정법에서 규정. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835647&chrClsCd=010202",
+    "독립 검토 — model:gpt-6.2-astra가 판단 규범의 시행일, 부칙·연혁 및 정답을 대조하여 수락했다."
+  ],
+  "content_sha256": "81b8966794cb9d091d1d56e691e457e15fa0519188596baa26f1c1b93c253c72"
+}

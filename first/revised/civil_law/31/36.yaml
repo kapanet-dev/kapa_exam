@@ -1,0 +1,224 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "90ddb4c787e7c2a10777912809fa85aacabf528ea52c6109ffb9c2b73c455e7c",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-01-30",
+      "case_number": "2008다67217",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=133438",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 채권담보 목적으로 목적물의 인도 없이 설정한 전세권의 효력 및 기존 채권으로 전세금의 지급을 갈음할 수 있는지 여부(적극)",
+      "quote_sha256": "5db9d82e796af1f3b7a70cad99a37207ea8fbe6986e70bc21480099e8e175b16",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2002-08-23",
+      "case_number": "2001다69122",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81796",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 전세권은 전세금을 지급하고 타인의 부동산을 그 용도에 따라 사용·수익하는 권리로서 전세금의 지급이 없으면 전세권은 성립하지 아니하는 등으로 전세금은 전세권과 분리될 수 없는 요소일 뿐 아니라, 전세권에 있어서는 그 설정행위에서 금지하지 아니하는 한 전세권자는 전세권 자체를 처분하여 전세금으로 지출한 자본을 회수할 수 있도록 되어 있으므로 전세권이 존속하는 동안은 전세권을 존속시키기로 하면서 전세금반환채권만을 전세권과 분리하여 확정적으로 양도하는 것은 허용되지 않는 것이며, 다만 전세권 존속 중에는 장래에 그 전세권이 소멸하는 경우에 전세금 반환채권이 발생하는 것을 조건으로 그 장래의 조건부 채권을 양도할 수 있을 뿐이라 할 것이다.",
+      "quote_sha256": "fc96fd6be1dc2f6778ccad999416ad1115839cfb8a5e25f7e7153c3501ddf1cd",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2006-05-11",
+      "case_number": "2006다6072",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=216471",
+      "retrieved_at": "2026-11-21",
+      "quote": "전세권이 성립한 후 전세목적물의 소유권이 이전된 경우 민법이 전세권 관계로부터 생기는 상환청구, 소멸청구, 갱신청구, 전세금증감청구, 원상회복, 매수청구 등의 법률관계의 당사자로 규정하고 있는 전세권설정자 또는 소유자는 모두 목적물의 소유권을 취득한 신 소유자로 새길 수밖에 없다고 할 것이므로, 전세권은 전세권자와 목적물의 소유권을 취득한 신 소유자 사이에서 계속 동일한 내용으로 존속하게 된다고 보아야 할 것이고, 따라서 목적물의 신 소유자는 구 소유자와 전세권자 사이에 성립한 전세권의 내용에 따른 권리의무의 직접적인 당사자가 되어 전세권이 소멸하는 때에 전세권자에 대하여 전세권설정자의 지위에서 전세금 반환의무를 부담하게 된다.",
+      "quote_sha256": "1e24b5374ceee42bf3903f15e19586ac7e4d619bc43dfabe4777fd45a1cf061d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1999-09-17",
+      "case_number": "98다31301",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=192221",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 전세권이 기간만료로 종료된 경우 전세권은 전세권설정등기의 말소등기 없이도 당연히 소멸하고, 저당권의 목적물인 전세권이 소멸하면 저당권도 당연히 소멸하는 것이므로 전세권을 목적으로 한 저당권자는 전세권의 목적물인 부동산의 소유자에게 더 이상 저당권을 주장할 수 없다.",
+      "quote_sha256": "bbe251f82da375a9ea92b9ccde4b3162d3cae5eda3d700083ca139ee4ad6e5a0",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1999-09-17",
+      "case_number": "98다31301",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=192221",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 전세권에 대하여 저당권이 설정된 경우 그 저당권의 목적물은 물권인 전세권 자체이지 전세금반환채권은 그 목적물이 아니고, 전세권의 존속기간이 만료되면 전세권은 소멸하므로 더 이상 전세권 자체에 대하여 저당권을 실행할 수 없게 되고, 이러한 경우에는 민법 제370조, 제342조 및 민사소송법 제733조에 의하여 저당권의 목적물인 전세권에 갈음하여 존속하는 것으로 볼 수 있는 전세금반환채권에 대하여 압류 및 추심명령 또는 전부명령을 받거나 제3자가 전세금반환채권에 대하여 실시한 강제집행절차에서 배당요구를 하는 등의 방법으로 자신의 권리를 행사하여 비로소 전세권설정자에 대해 전세금의 지급을 구할 수 있게 된다는 점, 원래 동시이행항변권은 공평의 관념과 신의칙에 입각하여 각 당사자가 부담하는 채무가 서로 대가적 의미를 가지고 관련되어 있을 때 그 이행에 있어서 견련관계를 인정하여 당사자 일방은 상대방이 채무를 이행하거나 이행의 제공을 하지 아니한 채 당사자 일방의 채무의 이행을 청구할 때에는 자기의 채무이행을 거절할 수 있도록 하는 제도인 점, 전세권을 목적물로 하는 저당권의 설정은 전세권의 목적물 소유자의 의사와는 상관없이 전세권자의 동의만 있으면 가능한 것이고, 원래 전세권에 있어 전세권설정자가 부담하는 전세금반환의무는 전세금반환채권에 대한 제3자의 압류 등이 없는 한 전세권자에 대해 전세금을 지급함으로써 그 의무이행을 다할 뿐이라는 점에 비추어 볼 때, 전세권저당권이 설정된 경우에도 전세권이 기간만료로 소멸되면 전세권설정자는 전세금반환채권에 대한 제3자의 압류 등이 없는 한 전세권자에 대하여만 전세금반환의무를 부담한다고 보아야 한다.",
+      "quote_sha256": "2483045ee0c6e592f65662d5ed0101fe11681759af8b7c3e563a0fc8530f3294",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-03-25",
+      "case_number": "2003다35659",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83755",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 전세권설정등기를 마친 민법상의 전세권은 그 성질상 용익물권적 성격과 담보물권적 성격을 겸비한 것으로서, 전세권의 존속기간이 만료되면 전세권의 용익물권적 권능은 전세권설정등기의 말소 없이도 당연히 소멸하고 단지 전세금반환채권을 담보하는 담보물권적 권능의 범위 내에서 전세금의 반환시까지 그 전세권설정등기의 효력이 존속하고 있다 할 것인데, 이와 같이 존속기간의 경과로서 본래의 용익물권적 권능이 소멸하고 담보물권적 권능만 남은 전세권에 대해서도 그 피담보채권인 전세금반환채권과 함께 제3자에게 이를 양도할 수 있다 할 것이지만 이 경우에는 민법 제450조 제2항 소정의 확정일자 있는 증서에 의한 채권양도절차를 거치지 않는 한 위 전세금반환채권의 압류·전부 채권자 등 제3자에게 위 전세보증금반환채권의 양도사실로써 대항할 수 없다.",
+      "quote_sha256": "b87434dc713d7556ab110c1cd73f7c226e9eabaf0613e21fc7d25ca73ea4b7cb",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고 제2020-053호로 연기된 2020-06-13 시험 시행일 현재 시행 중인 법률을 적용한다(당초 3월 7일이 아님). 원정답 2.",
+    "존속 중의 전세금반환채권 확정양도와 기간만료 후 전세권저당권자의 물상대위는 다른 문제다. 전세금의 지급 상대방은 압류 여부와 구별해 본다.",
+    "2003다35659에 따라 만료로 소멸하는 용익물권적 권능과 전세금 반환까지 존속하는 담보물권적 권능을 구분한다.",
+    "판단 순서 ①②③④⑤ (O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 2020-06-13 XOXXX / 2026-11-21 XOXXX.",
+    "2026-11-21 국가법령정보센터의 공식 원문을 대조한 작성자 초안이다. 쟁점별로 확인한 범위이며 후속 판결을 망라한 독립 검증은 아니다.",
+    "다듬기 후보(선택): 담보물권적 권능과 구별하여, 저당권 설정만으로 용익권능이 연장된다는 오답을 유지한다. 철회 이유: 용익권능은 저당권 설정과 무관하게 만료되고 담보권능은 저당권 설정 없이도 남는다. 어느 쪽도 저당권을 예외로 삼지 않는다."
+  ],
+  "content_sha256": "ac2db0e6c6f4b901a0f363d3dc4e9b9873c2c70536bb13aeca77d89bd6b263f2"
+}

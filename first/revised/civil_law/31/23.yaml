@@ -1,0 +1,218 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "36183ec75ee9dae24aaa8c6d68cdebfd71ddd0ceb65491c4f27b6301f8127bbd",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1969-05-27",
+      "case_number": "68다725",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=153774",
+      "retrieved_at": "2026-11-21",
+      "quote": "소유권을 양도함에 있어 소유권에 의하여 발생되는 물상청구권을 소유권과 분리, 소유권없는 전소유자에게 유보하여 제3자에게 대하여 이를 행사케 한다는 것은 소유권의 절대적 권리인 점에 비추어 허용될 수 없는 것이라 할 것으로서, 이는 양도인인 전소유자가 그 목적물을 양수인에게 인도할 의무있고 그 의무이행이 매매대금 잔액의 지급과 동시이행관계에 있다거나 그 소유권의 양도가 소송계속중에 있었다 하여 다를 리 없고 일단 소유권을 상실한 전소유자는 제3자인 불법점유자에 대하여 물권적청구권에 의한 방해배제를 청구할 수 없다.(",
+      "quote_sha256": "4ac303a32a404e50c236d19eac463750c6118833c0c23e4a2786578e197c408c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1982-11-23",
+      "case_number": "81다카1110",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=97019",
+      "retrieved_at": "2026-11-21",
+      "quote": "동법 제2조에 규정된 물권 또는 부동산임차권의 변동을 목적으로 하는 청구권을 말하는 것이라 할 것이므로 부동산등기법상의 가등기는 위와 같은 청구권을 보전하기 위해서만 가능하고 이같은 청구권이 아닌 물권적 청구권을 보존하기 위해서는 할 수 없다.",
+      "quote_sha256": "c47bc05bab4b1f2018768f8364bc4df84244edc3898406bdefc3a8510d84e610",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2007-06-15",
+      "case_number": "2007다11347",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=85141",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 미등기 무허가건물의 양수인이라 할지라도 그 소유권이전등기를 경료받지 않는 한 그 건물에 대한 소유권을 취득할 수 없고, 그러한 상태의 건물 양수인에게 소유권에 준하는 관습상의 물권이 있다고 볼 수도 없으므로, 건물을 신축하여 그 소유권을 원시취득한 자로부터 그 건물을 매수하였으나 아직 소유권이전등기를 갖추지 못한 자는 그 건물의 불법점거자에 대하여 직접 자신의 소유권 등에 기하여 명도를 청구할 수는 없다.",
+      "quote_sha256": "5a51826824a3c92e561dc6a3debbcda57f0b0ebf72b50dfef85fc4e2affc5b31",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1967-02-28",
+      "case_number": "66다2228",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=153456",
+      "retrieved_at": "2026-11-21",
+      "quote": "건물을 전소유자로부터 매수하여 등기를 하지 않고 있는 건물점유자에 대하여도 그 건물에 의하여 불법점유를 당하고 있는 대지소유자는 그 건물의 철거를 요구할 수 있다.",
+      "quote_sha256": "cb4971ce67c0cc7b79db8071ec663b78837ab12ceb0f4bc32ee62b4de2de4201",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1987-11-10",
+      "case_number": "87다카62",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=103753",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 양도담보에 있어 채무자의 당해 목적부동산에 관한 가등기 및 소유권이전등기말소청구권은 소멸시효에 걸리지 않는다.",
+      "quote_sha256": "c04a2e9aeeb388ce3e658c52b2eb25c3f90ec164bf85d2f2342da957dcfdcdc0",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1982-07-27",
+      "case_number": "80다2968",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=96692",
+      "retrieved_at": "2026-11-21",
+      "quote": "매매계약이 합의해제된 경우에도 매수인에게 이전되었던 소유권은 당연히 매도인에게 복귀하는 것이므로 합의해제에 따른 매도인의 원상회복청구권은 소유권에 기한 물권적 청구권이라고 할 것이고 이는 소멸시효의 대상이 되지 아니한다.",
+      "quote_sha256": "961f40f8cc4a26414b2e1b59e917c24f117d5d5d94e1a47939ce8493b34ee13b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고 제2020-053호로 연기된 2020-06-13 시험 시행일 현재 시행 중인 법률을 적용한다(당초 3월 7일이 아님). 원정답 2.",
+    "미등기건물 매수인은 불법점유자에게 자기 소유권을 주장할 수 없지만 대지소유자와의 관계에서는 처분권을 가진 철거 상대방이 될 수 있다.",
+    "판단 순서 ①②③④⑤ (O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 2020-06-13 OXOOO / 2026-11-21 OXOOO.",
+    "2026-11-21 국가법령정보센터의 공식 원문을 대조한 작성자 초안이다. 쟁점별로 확인한 범위이며 후속 판결을 망라한 독립 검증은 아니다."
+  ],
+  "content_sha256": "75973215c34ff3f6ed235295da048792696d18d701713801a4766f0520982f47"
+}

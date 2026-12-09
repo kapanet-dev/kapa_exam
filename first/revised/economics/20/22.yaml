@@ -1,0 +1,29 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "as_of": "2026-11-21",
+  "original_sha256": "b6a22d7e2ab42ecdb65d6b1aa444e2720a7ebc44d04ee7ea00b977df2a797768",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "a097f663fdd9f09b57e784825ea17729f1c75f83665a8ffdf8a3bf0e75202fa3",
+  "changes": [],
+  "basis": [],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "no_external_dependency": true,
+  "no_external_dependency_reason": "예금의 실질구매력 변화율은 (1+i)/(1+π)−1이며 i−π는 그 1차 근사이다. 명목 금리나 인플레이션율 등 다른 보기의 정의는 아니다.",
+  "open_points": [
+    "다듬기 후보(선택): 실질이자율의 근사식이 정확한 항등식으로 읽히지 않게 하고 금리·물가의 기간을 일치시킴. 철회 이유: 구매력 상승률을 가리키는 용어는 실질이자율뿐이며 정확한 복리 공식은 용어 선택을 바꾸지 않는다.",
+    "문구 재선별: model:gpt-6.2-astra (원작성자 유지)."
+  ]
+}

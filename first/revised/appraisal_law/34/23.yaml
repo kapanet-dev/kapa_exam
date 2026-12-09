@@ -1,0 +1,550 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "4b2e49d95420c3e85a87d015158419d2dec3b49ad1fc3e20dc3b0f40aabe4c40",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제44조",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제44조(처분재산의 가격결정) 일반재산의 처분가격은 대통령령으로 정하는 바에 따라 시가(時價)를 고려하여 결정한다.",
+      "quote_sha256": "9b54c5e1a85ade9c9e292c1f9a500c6037b978d08424d5280db38bf47be7a24f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제59조의2제1항",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 총괄청은 다음 각 호의 어느 하나에 해당하는 일반재산을 대통령령으로 정하는 민간사업자와 공동으로 개발할 수 있다. <개정 2016.3.2>",
+      "quote_sha256": "a61efbed18601120fbd5987bd88630cc3080821ead85fb810d495eb25a8b8d3c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제59조의2제1항제1호",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 5년 이상 활용되지 아니한 재산",
+      "quote_sha256": "043d0e0f544fbe8ca244eafdc6bf8778c6668fe390c48ecbf1aeae808319c96b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제59조의2제1항제2호",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 국유재산정책심의위원회의 심의를 거쳐 개발이 필요하다고 인정되는 재산",
+      "quote_sha256": "4d0a21d601b0483451390cd9736bab23afdba7d8f15048079a4994b696ab3a6e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제64조의2",
+      "promulgation_number": "대통령령 제33180호",
+      "promulgated_on": "2022-12-30",
+      "effective_on": "2022-12-30",
+      "mst": "247119",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=247119&efYd=20230331&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제64조의2(민간사업자) 법 제59조의2제1항 각 호 외의 부분에서 \"대통령령으로 정하는 민간사업자\"란 다음 각 호에 해당하는 자를 제외한 법인(외국법인을 포함한다)을 말한다.",
+      "quote_sha256": "612388e5677a4286eebde7484a1cd4b7f55049ed081184ec4d52b68da476aeba",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제51조제2항",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 제1항에도 불구하고 제50조제2항에 따라 매각대금을 나누어 내게 하는 경우로서 공익사업의 원활한 시행 등을 위하여 소유권의 이전이 불가피하여 대통령령으로 정하는 경우에는 매각대금이 완납되기 전에 소유권을 이전할 수 있다. 이 경우 저당권 설정 등 채권의 확보를 위하여 필요한 조치를 취하여야 한다.",
+      "quote_sha256": "f1d198eeb2a4f4e44061a3970e2fee65ff1bcc6730f12072c3b7d0d2439dabee",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제58조제1항",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 일반재산은 대통령령으로 정하는 바에 따라 부동산신탁을 취급하는 신탁업자에게 신탁하여 개발할 수 있다.",
+      "quote_sha256": "1914be56f93646d5c570823a085166cb662ca95bd7338aa5bb95dedf67f710fa",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제46조제4항",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 제1항에도 불구하고 제58조 및 제59조의2에 따라 개발된 일반재산의 대부기간은 30년 이내로 할 수 있으며, 20년의 범위에서 한 차례만 연장할 수 있다. <신설 2016.3.2>",
+      "quote_sha256": "679e7cedb532fb3ddc66dc0783f94e789ba205a24bf1046c1a424d7ba48add5f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제62조",
+      "promulgation_number": "법률 제18661호",
+      "promulgated_on": "2021-12-28",
+      "effective_on": "2022-06-29",
+      "mst": "238281",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=238281&efYd=20220629&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제62조(출자가액 산정) 제60조에 따라 현물출자하는 경우에 일반재산의 출자가액은 제44조에 따라 산정한다. 다만, 지분증권의 산정가액이 액면가에 미달하는 경우에는 그 지분증권의 액면가에 따른다.",
+      "quote_sha256": "a43bb6a4273b96a65788d2b7c05b1235798bb063322b068c0dcfb62c9c9c3223",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제44조",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제44조(처분재산의 가격결정) 일반재산의 처분가격은 대통령령으로 정하는 바에 따라 시가(時價)를 고려하여 결정한다.",
+      "quote_sha256": "9b54c5e1a85ade9c9e292c1f9a500c6037b978d08424d5280db38bf47be7a24f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제59조의2제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 총괄청은 다음 각 호의 어느 하나에 해당하는 일반재산을 대통령령으로 정하는 민간사업자와 공동으로 개발할 수 있다. <개정 2016.3.2>",
+      "quote_sha256": "a61efbed18601120fbd5987bd88630cc3080821ead85fb810d495eb25a8b8d3c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제59조의2제1항제1호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 5년 이상 활용되지 아니한 재산",
+      "quote_sha256": "043d0e0f544fbe8ca244eafdc6bf8778c6668fe390c48ecbf1aeae808319c96b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제59조의2제1항제2호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 국유재산정책심의위원회의 심의를 거쳐 개발이 필요하다고 인정되는 재산",
+      "quote_sha256": "4d0a21d601b0483451390cd9736bab23afdba7d8f15048079a4994b696ab3a6e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제64조의2",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288713&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제64조의2(민간사업자) 법 제59조의2제1항 각 호 외의 부분에서 \"대통령령으로 정하는 민간사업자\"란 다음 각 호에 해당하는 자를 제외한 법인(외국법인을 포함한다)을 말한다.",
+      "quote_sha256": "612388e5677a4286eebde7484a1cd4b7f55049ed081184ec4d52b68da476aeba",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제51조제2항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 제1항에도 불구하고 제50조제2항에 따라 매각대금을 나누어 내게 하는 경우로서 공익사업의 원활한 시행 등을 위하여 소유권의 이전이 불가피하여 대통령령으로 정하는 경우에는 매각대금이 완납되기 전에 소유권을 이전할 수 있다. 이 경우 저당권 설정 등 채권의 확보를 위하여 필요한 조치를 취하여야 한다.",
+      "quote_sha256": "f1d198eeb2a4f4e44061a3970e2fee65ff1bcc6730f12072c3b7d0d2439dabee",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제58조제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 일반재산은 대통령령으로 정하는 바에 따라 부동산신탁을 취급하는 신탁업자에게 신탁하여 개발할 수 있다.",
+      "quote_sha256": "1914be56f93646d5c570823a085166cb662ca95bd7338aa5bb95dedf67f710fa",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제46조제4항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 제1항에도 불구하고 제58조 및 제59조의2에 따라 개발된 일반재산의 대부기간은 30년 이내로 할 수 있으며, 20년의 범위에서 한 차례만 연장할 수 있다. <신설 2016.3.2>",
+      "quote_sha256": "679e7cedb532fb3ddc66dc0783f94e789ba205a24bf1046c1a424d7ba48add5f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제62조",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=283349&efYd=20260820&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "제62조(출자가액 산정) 제60조에 따라 현물출자하는 경우에 일반재산의 출자가액은 제44조에 따라 산정한다. 다만, 지분증권의 산정가액이 액면가에 미달하는 경우에는 그 지분증권의 액면가에 따른다.",
+      "quote_sha256": "a43bb6a4273b96a65788d2b7c05b1235798bb063322b068c0dcfb62c9c9c3223",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "7b9a78f97b299a4965b22e8e742992ab5e960f76e9ca402bd64b7b761d10ce52",
+  "open_points": [
+    "두 시점 풀이(2023-04-08 시험일 시행본 → 2026-11-21 시행본; 1·2·3·4·5 순서, O=참·해당·조건 충족, X=거짓·비해당, ?=유보): OXOOO → OXOOO.",
+    "②의 무활용 기간 요건은 5년이고 시행령상 법인에는 외국법인도 포함된다. 심의에 의한 별도 경로는 무활용 3년을 독립 요건으로 만들지 않는다."
+  ]
+}

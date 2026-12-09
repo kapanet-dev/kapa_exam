@@ -1,0 +1,220 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "7678414e612f35c7549df1a52e77dd87a6e836800081e4ee9dfec4d05308ebe3",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제178조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J178:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②재판상의 청구로 인하여 중단한 시효는 전항의 규정에 의하여 재판이 확정된 때로부터 새로이 진행한다.",
+      "quote_sha256": "29f735fa85e96e807434e69e4849ac2434a55ccae9af8a0ae39590db77186076",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2012-01-12",
+      "case_number": "2011다78606",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=160185",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 민법 제168조 제1호, 제170조 제1항에서 시효중단사유의 하나로 규정하고 있는 재판상의 청구란, 통상적으로는 권리자가 원고로서 시효를 주장하는 자를 피고로 하여 소송물인 권리를 소의 형식으로 주장하는 경우를 가리키나, 이와 반대로 시효를 주장하는 자가 원고가 되어 소를 제기한 데 대하여 피고로서 응소하여 소송에서 적극적으로 권리를 주장하고 그것이 받아들여진 경우도 이에 포함되고, 위와 같은 응소행위로 인한 시효중단의 효력은 피고가 현실적으로 권리를 행사하여 응소한 때에 발생하지만, 권리자인 피고가 응소하여 권리를 주장하였으나 소가 각하되거나 취하되는 등의 사유로 본안에서 권리주장에 관한 판단 없이 소송이 종료된 경우에는 민법 제170조 제2항을 유추적용하여 그때부터 6월 이내에 재판상의 청구 등 다른 시효중단조치를 취한 경우에 한하여 응소 시에 소급하여 시효중단의 효력이 있다고 보아야 한다.",
+      "quote_sha256": "19487ba0ba5a62fe31be5e0685666a391ccb280411fe23c93d34bb6705a912ce",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2004-01-16",
+      "case_number": "2003다30890",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=127124",
+      "retrieved_at": "2026-11-21",
+      "quote": "타인의 채무를 담보하기 위하여 자기의 물건에 담보권을 설정한 물상보증인은 채권자에 대하여 물적 유한책임을 지고 있어 그 피담보채권의 소멸에 의하여 직접 이익을 받는 관계에 있으므로 소멸시효의 완성을 주장할 수 있는 것이지만, 채권자에 대하여는 아무런 채무도 부담하고 있지 아니하므로, 물상보증인이 그 피담보채무의 부존재 또는 소멸을 이유로 제기한 저당권설정등기 말소등기절차이행청구소송에서 채권자 겸 저당권자가 청구기각의 판결을 구하고 피담보채권의 존재를 주장하였다고 하더라도 이로써 직접 채무자에 대하여 재판상 청구를 한 것으로 볼 수는 없는 것이므로 피담보채권의 소멸시효에 관하여 규정한 민법 제168조 제1호 소정의 ‘청구’에 해당하지 아니한다.",
+      "quote_sha256": "4c3172f55486b7dca66bf0b9f0d46c4662d50992d566176f7394f472ed8f1952",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2017-04-07",
+      "case_number": "2016다35451",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=184690",
+      "retrieved_at": "2026-11-21",
+      "quote": "민사소송법 제265조에 의하면, 시효중단사유 중 하나인 ‘재판상의 청구’(민법 제168조 제1호, 제170조)는 소를 제기한 때 시효중단의 효력이 발생한다. 이는 소장 송달 등으로 채무자가 소 제기 사실을 알기 전에 시효중단의 효력을 인정한 것이다. 가압류에 관해서도 위 민사소송법 규정을 유추적용하여 ‘재판상의 청구’와 유사하게 가압류를 신청한 때 시효중단의 효력이 생긴다고 보아야 한다. ‘가압류’는 법원의 가압류명령을 얻기 위한 재판절차와 가압류명령의 집행절차를 포함하는데, 가압류도 재판상의 청구와 마찬가지로 법원에 신청을 함으로써 이루어지고(민사집행법 제279조), 가압류명령에 따른 집행이나 가압류명령의 송달을 통해서 채무자에게 고지가 이루어지기 때문이다.",
+      "quote_sha256": "6325036d7953ca4957f8121cdb2add46bfc0844a8c482707ed27d11bb9ebb579",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2018-06-15",
+      "case_number": "2018다10920",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=204897",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 채권의 양수인이 채권양도의 대항요건을 갖추지 못한 상태에서 채무자를 상대로 재판상의 청구를 한 경우, 소멸시효 중단사유인 재판상의 청구에 해당하는지 여부(적극)",
+      "quote_sha256": "916993d68dd1430b3938f6234da948bde7b0c80a28f01093a08b52e71f74f1dd",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제178조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J178:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②재판상의 청구로 인하여 중단한 시효는 전항의 규정에 의하여 재판이 확정된 때로부터 새로이 진행한다.",
+      "quote_sha256": "29f735fa85e96e807434e69e4849ac2434a55ccae9af8a0ae39590db77186076",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제35회 시험일 2024-04-06 시행법을 적용한다. 공식 정답 1.",
+    "12345 순서(O 참·해당, X 거짓·비해당, ? 직접 판단 유보). 시험일: X O O O O / 2026-11-21: X O O O O.",
+    "2023다240299 전합이 바꾼 것은 완성 후 승인에 따른 포기의 추정이다. 이 문항은 완성 전 중단을 묻는다.",
+    "민법 시험일 시행본(MST 246569)과 현행본(MST 284415)의 해당 문언을 대조했다. 시행일은 인용 조항의 제정·개정법 부칙 기준이다.",
+    "2026-11-21 국가법령정보센터의 사건번호·쟁점별 조회와 상세 판결문에서 확인한 범위이다. 후속 판례의 전수 확인은 아니다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "b6c8a0cfa45ad548028c4db30baa5990b78b4cd9e575b1051be395daa38d4922"
+}

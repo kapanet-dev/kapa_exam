@@ -1,0 +1,337 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "1c99327502bf462c65820c012c45eb3f433a6e5e0026878b445dfc8c356d79f4",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1978-01-17",
+      "case_number": "77다1872",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=93692",
+      "retrieved_at": "2026-11-21",
+      "quote": "동산의 선의취득에 필요한 점유의 취득은 현실적 인도가 있어야 하고 점유개정에 의한 점유취득만으로서는 그 요건을 충족할 수 없다.",
+      "quote_sha256": "028f97e15667e8f8fc9ca5bd2406036fc09a6345fe54da20acd103b987ff9e47",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1991-03-22",
+      "case_number": "91다70",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=166937",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 민법 제249조가 규정하는 선의 무과실의 기준시점은 물권행위가 완성되는 때인 것이므로 물권적 합의가 동산의 인도보다 먼저 행하여 지면 인도된 때를, 인도가 물권적 합의보다 먼저 행하여지면 물권적 합의가 이루어진 때를 기준으로 해야 한다.",
+      "quote_sha256": "078e2934a19512060402aad70d9a155e1e2023d3f57a4f6e15a5b71ca7e15fb4",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1972-05-23",
+      "case_number": "72다115",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=154702",
+      "retrieved_at": "2026-11-21",
+      "quote": "민법 제251조의 규정은 선의취득자에게 그가 지급한 댓가의 변상을 받을 때까지는 그 물건의 반환청구를 거부할 수 있는 항변권만을 인정한 것이 아니고 피해자가 그 물건의 반환을 청구하거나 어떠한 원인으로 반환을 받은 경우에는 그 댓가변상의 청구권이 있다는 취지이다.",
+      "quote_sha256": "12398484bc3da0cdc3ac99744896982a9a68c9c38422a1133e513b8d05ac53d9",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1999-01-26",
+      "case_number": "97다48906",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=195212",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 양도인이 소유자로부터 보관을 위탁받은 동산을 제3자에게 보관시킨 경우에 양도인이 그 제3자에 대한 반환청구권을 양수인에게 양도하고 지명채권 양도의 대항요건을 갖추었을 때에는 동산의 선의취득에 필요한 점유의 취득 요건을 충족한다.",
+      "quote_sha256": "f0c9f189bd8c423bb1817c79525f4b80718a28dd8a74111c101ecf1109d48d6b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제249조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J249:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "평온, 공연하게 동산을 양수한 자가 선의이며 과실없이 그 동산을 점유한 경우에는 양도인이 정당한 소유자가 아닌 때에도 즉시 그 동산의 소유권을 취득한다.",
+      "quote_sha256": "c224637fe176af1916bbd11cb61b71324b46097c4236867bbb77019d6ad83e0a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제249조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J249:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "평온, 공연하게 동산을 양수한 자가 선의이며 과실없이 그 동산을 점유한 경우에는 양도인이 정당한 소유자가 아닌 때에도 즉시 그 동산의 소유권을 취득한다.",
+      "quote_sha256": "c224637fe176af1916bbd11cb61b71324b46097c4236867bbb77019d6ad83e0a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제343조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J343:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제249조 내지 제251조, 제321조 내지 제325조의 규정은 동산질권에 준용한다.",
+      "quote_sha256": "661990e2e1385ac3b118d6ac536c336050c6f4a8ca98335fef6e853222dfc33e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제356조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J356:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당권자는 채무자 또는 제삼자가 점유를 이전하지 아니하고 채무의 담보로 제공한 부동산에 대하여 다른 채권자보다 자기채권의 우선변제를 받을 권리가 있다.",
+      "quote_sha256": "5dadcc42e09215a4604727d54f26c3548a35555c6f219b4590032a65ec896c53",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제343조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J343:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제249조 내지 제251조, 제321조 내지 제325조의 규정은 동산질권에 준용한다.",
+      "quote_sha256": "661990e2e1385ac3b118d6ac536c336050c6f4a8ca98335fef6e853222dfc33e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제356조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J356:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당권자는 채무자 또는 제삼자가 점유를 이전하지 아니하고 채무의 담보로 제공한 부동산에 대하여 다른 채권자보다 자기채권의 우선변제를 받을 권리가 있다.",
+      "quote_sha256": "5dadcc42e09215a4604727d54f26c3548a35555c6f219b4590032a65ec896c53",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 5번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 XXXXO / 2026-11-21 XXXXO.",
+    "제249조는 동산 소유권 취득 규정이며 동산질권에는 제343조가 준용한다. 점유개정과 목적물반환청구권 양도를 구분한다."
+  ],
+  "content_sha256": "4cf03085c56f678818bbde57c410ba785c7a2c3e09957be0e4cff3f1eed606f1"
+}

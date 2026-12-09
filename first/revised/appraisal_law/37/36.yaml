@@ -1,0 +1,1600 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "35f73e13667842f54f92286053e4d399d12c95deaaab5f5f86553ffea4613500",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 사업시행자가 사업시행계획인가를 받은 때(시장ㆍ군수등이 직접 정비사업을 시행하는 경우에는 사업시행계획서를 작성한 때를 말한다. 이하 이 조에서 같다)에는 다음 각 호의 인가ㆍ허가ㆍ결정ㆍ승인ㆍ신고ㆍ등록ㆍ협의ㆍ동의ㆍ심사ㆍ지정 또는 해제(이하 \"인ㆍ허가등\"이라 한다)가 있은 것으로 보며, 제50조제9항에 따른 사업시행계획인가의 고시가 있은 때에는 다음 각 호의 관계 법률에 따른 인ㆍ허가등의 고시ㆍ공고 등이 있은 것으로 본다. <개정 2020.3.31, 2020.6.9, 2021.3.16, 2021.7.20, 2021.11.30, 2022.6.10, 2022.12.27, 2025.1.31>",
+      "quote_sha256": "fe875d01133395ffda9d75c47710d89f145b64c1f2edb342718f344ee3e265ab",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제1호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 「주택법」 제15조에 따른 사업계획의 승인",
+      "quote_sha256": "ece83f433d9855d56c239858ee11be827e30ee87acfc85e16c715017591cbe88",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제2호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 「공공주택 특별법」 제35조에 따른 주택건설사업계획의 승인",
+      "quote_sha256": "c1716b034340c5d4ba0c00ff4d17067fad4a045a015ed8aac083412be336df3c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제3호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 「건축법」 제11조에 따른 건축허가, 같은 법 제20조에 따른 가설건축물의 건축허가 또는 축조신고 및 같은 법 제29조에 따른 건축협의",
+      "quote_sha256": "9a91656f15425f8a460b7d8b76aa0f94fa51efb00b08258f81d6fcad7129c2ad",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제4호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 「도로법」 제36조에 따른 도로관리청이 아닌 자에 대한 도로공사 시행의 허가 및 같은 법 제61조에 따른 도로의 점용 허가",
+      "quote_sha256": "62da55bd663f71592f575180050df7e1262d98a408799f5e5711e705bfdeeae6",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제5호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 「사방사업법」 제20조에 따른 사방지의 지정해제",
+      "quote_sha256": "726cadff96bc452936085ba31f5806b7d355f44258bcec7c59f0f62f99bbf0df",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제6호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "6. 「농지법」 제34조에 따른 농지전용의 허가ㆍ협의 및 같은 법 제35조에 따른 농지전용신고",
+      "quote_sha256": "bd5c6a4f59d58048de459e39f9cb567d66f3f8a64a188ac679576b907185034f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제7호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. 「산지관리법」 제14조ㆍ제15조에 따른 산지전용허가 및 산지전용신고, 같은 법 제15조의2에 따른 산지일시사용허가ㆍ신고와 「산림자원의 조성 및 관리에 관한 법률」 제36조제1항ㆍ제5항에 따른 입목벌채등의 허가ㆍ신고 및 「산림보호법」 제9조제1항 및 같은 조 제2항제1호에 따른 산림보호구역에서의 행위의 허가. 다만, 「산림자원의 조성 및 관리에 관한 법률」에 따른 채종림ㆍ시험림과 「산림보호법」에 따른 산림유전자원보호구역의 경우는 제외한다.",
+      "quote_sha256": "681919732b779bd086098e08453b0499f28f648fc5765b57517600fcb8b29970",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제8호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "8. 「하천법」 제30조에 따른 하천공사 시행의 허가 및 하천공사실시계획의 인가, 같은 법 제33조에 따른 하천의 점용허가 및 같은 법 제50조에 따른 하천수의 사용허가",
+      "quote_sha256": "80561a0730a6b98c13c3b0d05217c574d21ee26e0a3cf9591e29ca09772414b9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제9호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "9. 「수도법」 제17조에 따른 일반수도사업의 인가 및 같은 법 제52조 또는 제54조에 따른 전용상수도 또는 전용공업용수도 설치의 인가",
+      "quote_sha256": "a1846f9c2abb7e4da4953d1d254eeedbd3f1e0a68786e7545a5ce47e9d1367d8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제10호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "10. 「하수도법」 제16조에 따른 공공하수도 사업의 허가 및 같은 법 제34조제2항에 따른 개인하수처리시설의 설치신고",
+      "quote_sha256": "7d091b3b5819b533390e190be6544c25954ffe5135933bb899ccb07f7f8083c9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제11호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "11. 「공간정보의 구축 및 관리 등에 관한 법률」 제15조제4항에 따른 지도등의 간행 심사",
+      "quote_sha256": "2f8884eb49d861178f505f3389d1146c1c0cb0d314e05b920d358e00d5a146a3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제12호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "12. 「유통산업발전법」 제8조에 따른 대규모점포등의 등록",
+      "quote_sha256": "397c4844ed4525ce29ce51eb9f8a6bdf05da3322950d8f0ddc54926feddf2f78",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제13호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "13. 「국유재산법」 제30조에 따른 사용허가(재개발사업으로 한정한다)",
+      "quote_sha256": "40a4a9f24b247289f2b8b7aa6ebd18808fe7bcf4510481a274dac80a9d733b65",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제14호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "14. 「공유재산 및 물품 관리법」 제20조에 따른 사용ㆍ수익허가(재개발사업으로 한정한다)",
+      "quote_sha256": "9f350d9d4a237e69702bb2985a843e44b66e650f71eda1fe89d359f1cb87c0d5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제15호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "15. 「공간정보의 구축 및 관리 등에 관한 법률」 제86조제1항에 따른 사업의 착수ㆍ변경의 신고",
+      "quote_sha256": "17d8f28ce29151ee222d4527ca8914d87f88dc9e9bd0cfd2a05c92d140aa75c5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제16호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "16. 「국토의 계획 및 이용에 관한 법률」 제86조에 따른 도시ㆍ군계획시설 사업시행자의 지정 및 같은 법 제88조에 따른 실시계획의 인가",
+      "quote_sha256": "a6b641673acc6892f4f1431daf281cd92caba75c63a8419aeecf83e8f5d70f8c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제17호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "17. 「전기안전관리법」 제8조에 따른 자가용전기설비의 공사계획의 인가 및 신고",
+      "quote_sha256": "28da596b92b5593491047bef9d018d5146a7974d296a84df1723c5405f97cda3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제18호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "18. 「소방시설 설치 및 관리에 관한 법률」 제6조제1항에 따른 건축허가등의 동의, 「위험물안전관리법」 제6조제1항에 따른 제조소등의 설치의 허가(제조소등은 공장건축물 또는 그 부속시설과 관계있는 것으로 한정한다)",
+      "quote_sha256": "65a5e35a3c9fdd0ee105a052fb5a1c57aea8c86b17bbd3aa1cea235a45361706",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제19호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "19. 「도시공원 및 녹지 등에 관한 법률」 제16조의2에 따른 공원조성계획의 결정",
+      "quote_sha256": "4ee3f3f665f333063fe2651e0a818852795ce34512f866886a6529ba85d16db6",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제20호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "20. 「장애인ㆍ노인ㆍ임산부 등의 편의증진 보장에 관한 법률」 제9조의2에 따른 편의시설 설치기준의 적합성 확인",
+      "quote_sha256": "c152b34d6504edeb56241b04fcb087f70226d3607bb18b6f6879ed901ef56aba",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제2항",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 사업시행자가 공장이 포함된 구역에 대하여 재개발사업의 사업시행계획인가를 받은 때에는 제1항에 따른 인ㆍ허가등 외에 다음 각 호의 인ㆍ허가등이 있은 것으로 보며, 제50조제9항에 따른 사업시행계획인가를 고시한 때에는 다음 각 호의 관계 법률에 따른 인ㆍ허가 등의 고시ㆍ공고 등이 있은 것으로 본다. <개정 2021.3.16>",
+      "quote_sha256": "dd7f69510a1cebff43bd1321c87de149c005b02b43298c2934b0fa498b1e7338",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제2항제1호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 「산업집적활성화 및 공장설립에 관한 법률」 제13조에 따른 공장설립등의 승인 및 같은 법 제15조에 따른 공장설립등의 완료신고",
+      "quote_sha256": "d29c0fa52eb63590f19ce422e4901a9615923332a64d9b8857dd83b6b4174cb7",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제2항제2호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 「폐기물관리법」 제29조제2항에 따른 폐기물처리시설의 설치승인 또는 설치신고(변경승인 또는 변경신고를 포함한다)",
+      "quote_sha256": "b480578b2332b4f725b97c6c26815a147bc7dd34f940ff18fc36c7af16701b5e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제2항제3호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 「대기환경보전법」 제23조, 「물환경보전법」 제33조 및 「소음ㆍ진동관리법」 제8조에 따른 배출시설설치의 허가 및 신고",
+      "quote_sha256": "ac137a6b01ea03d614a01425d3a785bfe8a7cdff4df91acd12bc2e4e5d1c4f57",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제2항제4호",
+      "promulgation_number": "법률 제21065호",
+      "promulgated_on": "2025-10-01",
+      "effective_on": "2026-01-02",
+      "mst": "276973",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=276973&efYd=20260102&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률」 제25조제1항에 따른 화약류저장소 설치의 허가",
+      "quote_sha256": "5686d3926ee91a20d918ccedc763173ba914cfb2f3e92969cae8308a083002f3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 사업시행자가 사업시행계획인가를 받은 때(시장ㆍ군수등이 직접 정비사업을 시행하는 경우에는 사업시행계획서를 작성한 때를 말한다. 이하 이 조에서 같다)에는 다음 각 호의 인가ㆍ허가ㆍ결정ㆍ승인ㆍ신고ㆍ등록ㆍ협의ㆍ동의ㆍ심사ㆍ지정 또는 해제(이하 \"인ㆍ허가등\"이라 한다)가 있은 것으로 보며, 제50조제9항에 따른 사업시행계획인가의 고시가 있은 때에는 다음 각 호의 관계 법률에 따른 인ㆍ허가등의 고시ㆍ공고 등이 있은 것으로 본다. <개정 2020.3.31, 2020.6.9, 2021.3.16, 2021.7.20, 2021.11.30, 2022.6.10, 2022.12.27, 2025.1.31>",
+      "quote_sha256": "fe875d01133395ffda9d75c47710d89f145b64c1f2edb342718f344ee3e265ab",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제1호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 「주택법」 제15조에 따른 사업계획의 승인",
+      "quote_sha256": "ece83f433d9855d56c239858ee11be827e30ee87acfc85e16c715017591cbe88",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제2호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 「공공주택 특별법」 제35조에 따른 주택건설사업계획의 승인",
+      "quote_sha256": "c1716b034340c5d4ba0c00ff4d17067fad4a045a015ed8aac083412be336df3c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제3호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 「건축법」 제11조에 따른 건축허가, 같은 법 제20조에 따른 가설건축물의 건축허가 또는 축조신고 및 같은 법 제29조에 따른 건축협의",
+      "quote_sha256": "9a91656f15425f8a460b7d8b76aa0f94fa51efb00b08258f81d6fcad7129c2ad",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제4호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 「도로법」 제36조에 따른 도로관리청이 아닌 자에 대한 도로공사 시행의 허가 및 같은 법 제61조에 따른 도로의 점용 허가",
+      "quote_sha256": "62da55bd663f71592f575180050df7e1262d98a408799f5e5711e705bfdeeae6",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제5호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 「사방사업법」 제20조에 따른 사방지의 지정해제",
+      "quote_sha256": "726cadff96bc452936085ba31f5806b7d355f44258bcec7c59f0f62f99bbf0df",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제6호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "6. 「농지법」 제34조에 따른 농지전용의 허가ㆍ협의 및 같은 법 제35조에 따른 농지전용신고",
+      "quote_sha256": "bd5c6a4f59d58048de459e39f9cb567d66f3f8a64a188ac679576b907185034f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제7호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. 「산지관리법」 제14조ㆍ제15조에 따른 산지전용허가 및 산지전용신고, 같은 법 제15조의2에 따른 산지일시사용허가ㆍ신고와 「산림자원의 조성 및 관리에 관한 법률」 제36조제1항ㆍ제5항에 따른 입목벌채등의 허가ㆍ신고 및 「산림보호법」 제9조제1항 및 같은 조 제2항제1호에 따른 산림보호구역에서의 행위의 허가. 다만, 「산림자원의 조성 및 관리에 관한 법률」에 따른 채종림ㆍ시험림과 「산림보호법」에 따른 산림유전자원보호구역의 경우는 제외한다.",
+      "quote_sha256": "681919732b779bd086098e08453b0499f28f648fc5765b57517600fcb8b29970",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제8호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "8. 「하천법」 제30조에 따른 하천공사 시행의 허가 및 하천공사실시계획의 인가, 같은 법 제33조에 따른 하천의 점용허가 및 같은 법 제50조에 따른 하천수의 사용허가",
+      "quote_sha256": "80561a0730a6b98c13c3b0d05217c574d21ee26e0a3cf9591e29ca09772414b9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제9호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "9. 「수도법」 제17조에 따른 일반수도사업의 인가 및 같은 법 제52조 또는 제54조에 따른 전용상수도 또는 전용공업용수도 설치의 인가",
+      "quote_sha256": "a1846f9c2abb7e4da4953d1d254eeedbd3f1e0a68786e7545a5ce47e9d1367d8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제10호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "10. 「하수도법」 제16조에 따른 공공하수도 사업의 허가 및 같은 법 제34조제2항에 따른 개인하수처리시설의 설치신고",
+      "quote_sha256": "7d091b3b5819b533390e190be6544c25954ffe5135933bb899ccb07f7f8083c9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제11호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "11. 「공간정보의 구축 및 관리 등에 관한 법률」 제15조제4항에 따른 지도등의 간행 심사",
+      "quote_sha256": "2f8884eb49d861178f505f3389d1146c1c0cb0d314e05b920d358e00d5a146a3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제12호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "12. 「유통산업발전법」 제8조에 따른 대규모점포등의 등록",
+      "quote_sha256": "397c4844ed4525ce29ce51eb9f8a6bdf05da3322950d8f0ddc54926feddf2f78",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제13호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "13. 「국유재산법」 제30조에 따른 사용허가(재개발사업으로 한정한다)",
+      "quote_sha256": "40a4a9f24b247289f2b8b7aa6ebd18808fe7bcf4510481a274dac80a9d733b65",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제14호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "14. 「공유재산 및 물품 관리법」 제20조에 따른 사용ㆍ수익허가(재개발사업으로 한정한다)",
+      "quote_sha256": "9f350d9d4a237e69702bb2985a843e44b66e650f71eda1fe89d359f1cb87c0d5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제15호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "15. 「공간정보의 구축 및 관리 등에 관한 법률」 제86조제1항에 따른 사업의 착수ㆍ변경의 신고",
+      "quote_sha256": "17d8f28ce29151ee222d4527ca8914d87f88dc9e9bd0cfd2a05c92d140aa75c5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제16호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "16. 「국토의 계획 및 이용에 관한 법률」 제86조에 따른 도시ㆍ군계획시설 사업시행자의 지정 및 같은 법 제88조에 따른 실시계획의 인가",
+      "quote_sha256": "a6b641673acc6892f4f1431daf281cd92caba75c63a8419aeecf83e8f5d70f8c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제17호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "17. 「전기안전관리법」 제8조에 따른 자가용전기설비의 공사계획의 인가 및 신고",
+      "quote_sha256": "28da596b92b5593491047bef9d018d5146a7974d296a84df1723c5405f97cda3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제18호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "18. 「소방시설 설치 및 관리에 관한 법률」 제6조제1항에 따른 건축허가등의 동의, 「위험물안전관리법」 제6조제1항에 따른 제조소등의 설치의 허가(제조소등은 공장건축물 또는 그 부속시설과 관계있는 것으로 한정한다)",
+      "quote_sha256": "65a5e35a3c9fdd0ee105a052fb5a1c57aea8c86b17bbd3aa1cea235a45361706",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제19호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "19. 「도시공원 및 녹지 등에 관한 법률」 제16조의2에 따른 공원조성계획의 결정",
+      "quote_sha256": "4ee3f3f665f333063fe2651e0a818852795ce34512f866886a6529ba85d16db6",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제1항제20호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "20. 「장애인ㆍ노인ㆍ임산부 등의 편의증진 보장에 관한 법률」 제9조의2에 따른 편의시설 설치기준의 적합성 확인",
+      "quote_sha256": "c152b34d6504edeb56241b04fcb087f70226d3607bb18b6f6879ed901ef56aba",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제2항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 사업시행자가 공장이 포함된 구역에 대하여 재개발사업의 사업시행계획인가를 받은 때에는 제1항에 따른 인ㆍ허가등 외에 다음 각 호의 인ㆍ허가등이 있은 것으로 보며, 제50조제9항에 따른 사업시행계획인가를 고시한 때에는 다음 각 호의 관계 법률에 따른 인ㆍ허가 등의 고시ㆍ공고 등이 있은 것으로 본다. <개정 2021.3.16>",
+      "quote_sha256": "dd7f69510a1cebff43bd1321c87de149c005b02b43298c2934b0fa498b1e7338",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제2항제1호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 「산업집적활성화 및 공장설립에 관한 법률」 제13조에 따른 공장설립등의 승인 및 같은 법 제15조에 따른 공장설립등의 완료신고",
+      "quote_sha256": "d29c0fa52eb63590f19ce422e4901a9615923332a64d9b8857dd83b6b4174cb7",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제2항제2호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 「폐기물관리법」 제29조제2항에 따른 폐기물처리시설의 설치승인 또는 설치신고(변경승인 또는 변경신고를 포함한다)",
+      "quote_sha256": "b480578b2332b4f725b97c6c26815a147bc7dd34f940ff18fc36c7af16701b5e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제2항제3호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 「대기환경보전법」 제23조, 「물환경보전법」 제33조 및 「소음ㆍ진동관리법」 제8조에 따른 배출시설설치의 허가 및 신고",
+      "quote_sha256": "ac137a6b01ea03d614a01425d3a785bfe8a7cdff4df91acd12bc2e4e5d1c4f57",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제57조제2항제4호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 「총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률」 제25조제1항에 따른 화약류저장소 설치의 허가",
+      "quote_sha256": "5686d3926ee91a20d918ccedc763173ba914cfb2f3e92969cae8308a083002f3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(2026-04-04 시험일 시행본 → 2026-11-21 시행본, 1·2·3·4·5 순서, O=참·해당·일치, X=거짓·비해당·불일치, ?=유보): XOOOO → XOOOO.",
+    "①은 법 제57조제1항의 열거에도, 제2항의 공장이 포함된 재개발사업에 관한 추가 열거에도 없다."
+  ],
+  "content_sha256": "9c01b5d58388daea0f923b1628b0712ccffc733c23184bef934f2bedc478dc93"
+}

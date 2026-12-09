@@ -1,0 +1,159 @@
+{
+  "status": "valid",
+  "answer": 3,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "35",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "투자부동산의 공정가치 변동으로 발생하는 손익은 발생한 기간의 당\n기손익에 반영한다.",
+      "quote_sha256": "a6f809c40f8c4bcaf0642d7769cc3ec07ea589597ebfcfd87279895d2ffd2a58",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "39",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "이전에 당기손익으로 인식\n한 재평가감소액이 있다면 그 금액을 한도로 재평가증가액만큼\n당기손익으로 인식한다.",
+      "quote_sha256": "5d8cccb46d65767b9ebde0af834a252696c511d1f4f03584b3f82bcdc2db22f1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "39",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "그 증가액은\n기타포괄손익으로 인식하고 재평가잉여금의 과목으로 자본에 가\n산한다.",
+      "quote_sha256": "981e664f0c0c4f32fe44698f29b2ac69efcc21fd52ae6a6c3f7ac06f1cb25d95",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2011-04-29(공고일, 00.tex에서 K-IFRS 계속 적용), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1040 문단 35; 1016 문단 39~40 — KASB 2010년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ③. 투자부동산 공정가치 하락 100,000 당기손실. 토지 재평가 300,000 증가 중 전년 당기손실 250,000 환입, 초과 50,000 OCI. 당기 +150,000, OCI +50,000으로 ③만 해당. 1118은 두 금액을 결정하는 근거가 아니다.",
+    "판본 대조 — 제1040호 문단 35(2007. 11. 23. 제정·한85.1) 및 제1016호 문단 39의 해당 발췌는 2010년 말 통합본과 현행 본문에서 같다."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "42a192e126c5707d7a65187f61ead8f6c2679ac35afd3cb9ea84354d3399b9a7",
+  "context_sha256": "2244d4af363c266bd84c416ff862bacd991152f61ce18ae2952ce7c0a24685b9",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "fb003334b8dc1f85e2c5be5f529b80f30714172b3309328c5b29f38388aeda15"
+}

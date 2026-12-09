@@ -1,0 +1,305 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "1cae786146345dde3f2b73160b76aa358d5f1582253b18951e8c2f22b35914d6",
+  "context_sha256": "0fabfd8d3dcd798c41c6cbe4301761ed9e0b39058db0af53c83def830992776c",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.4.3",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "총 장부금액을 재계산하고 변경손익을 당기손익으로 인\n식한다.",
+      "quote_sha256": "55f9cc7ff71f399eac986b4f8325268f45888aced04a7b06dc680e278dfbb021",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "3.2.12",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "금융자산 전체를 제거하는 경우에는 다음 ⑴과 ⑵의 차액을 당기\n        손익으로 인식한다.",
+      "quote_sha256": "41925c7a4698ed3d02b5a9544f0a9a35394fa51d4e41c43b1e5b116889cc809f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "3.1.2",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "금융자산의 정형화된 매입 또는 매도는 매매일이나 결제일에 인\n식하거나 제거한다",
+      "quote_sha256": "861f01a4150dbe8c984531472c3d8b00d1eb484eaa466d270af1ddc4ea78ed25",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.1.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "해당 금융자산의 취득이나 해당 금융부채의\n발행과 직접 관련되는 거래원가는 공정가치에 가감한다.",
+      "quote_sha256": "377c623894ae9830a9b47cb24aca00757a02da31d8959dd7badda3f50aeb68e3",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.4.1⑴",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "최초 인식시점부터 상각후원가에\n             신용조정 유효이자율을 적용한다.",
+      "quote_sha256": "aa30bab7beef99b30e7c330eb40f4edf570e96b65ee8ef439a1d6ffb2aca6e6c",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.4.3",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "총 장부금액을 재계산하고 변경손익을 당기손익으로 인\n식한다.",
+      "quote_sha256": "55f9cc7ff71f399eac986b4f8325268f45888aced04a7b06dc680e278dfbb021",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "3.2.12",
+      "amendment_year": 2015,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "금융자산 전체를 제거하는 경우에는 다음 ⑴과 ⑵의 차액을 당기손익으로 인식한다.",
+      "quote_sha256": "000f6bd8955400811e2391cfd7f34e13d3fc4bd2d25c77a15efb908467b65882",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "3.1.2",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "금융자산의 정형화된 매입 또는 매도는 매매일이나 결제일에 인\n식하거나 제거한다",
+      "quote_sha256": "861f01a4150dbe8c984531472c3d8b00d1eb484eaa466d270af1ddc4ea78ed25",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.1.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "해당 금융자산의 취득이나 해당 금융부채의\n발행과 직접 관련되는 거래원가는 공정가치에 가감한다.",
+      "quote_sha256": "377c623894ae9830a9b47cb24aca00757a02da31d8959dd7badda3f50aeb68e3",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.4.1⑴",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "최초 인식시점부터 상각후원가에 신용조정 유효이자율을 적용한다.",
+      "quote_sha256": "470546921999852decc22492c5b7861b54f167c709538fbaa1d4ad8157191ff8",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 적용시점: 2022-04-02 (시험일). 00.tex 대조: 역년, 상장기업 K-IFRS 계속 적용, 주어진 원가·수치 중요, 미제시 사항·법인세효과는 원칙적으로 배제.",
+    "양 시점 ①~④ 참, ⑤ 거짓. 정형거래 매매일/결제일, 비FVPL 거래원가 가산, 제거 없는 조건변경은 재계산/당기손익, 완전제거 손익, POCI는 신용조정 유효이자율을 상각후원가에 적용.",
+    "당시부터 제1115호·제1109호·제1116호 시행(각각 C1, 한7.1.1, C1). 개정 개념체계 적용.",
+    "한국회계기준원 당시 시행중 통합본: https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1 (표준번호별 PDF).",
+    "판본 대조 — 제1109호 3.1.2·3.2.12·5.1.1·5.4.1⑴·5.4.3의 인용은 시험 전 2022년 KASB 통합본과 현행에서 확인했다. 7.1.1(2018-01-01) 적용 발췌이며, 2026년 전자지급·분류 적용지침 개정 문단과는 구별된다.",
+    "판단 규범 시행일 대조 — ④의 금융자산 전체 제거 시 장부금액과 수취 대가 차이를 당기손익으로 인식하는 규칙은 구 제1039호 26 및 한103C.1에 따라 2011-01-01 이후 최초로 개시하는 회계연도부터 의무 적용되었다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1). 구 제1039호 26⑵는 수취한 대가에 기타포괄손익에 인식된 누적손익을 합산했으나, 제1109호 3.2.12 자체는 장부금액과 수취 대가를 비교하며 기타포괄손익의 후속 처리는 해당 분류의 별도 규정을 따른다. 인용한 제1109호 문언의 의무 적용일(2018-01-01)은 ④의 판단 규범 시행일과 구별한다.",
+    "판단 규범 시행일 대조 — 제1109호 3.1.2: 구 제1039호 38 및 한103C.1에 해당 판단 규칙이 이미 있다. 현행 발췌의 분류 명칭·문구와 제1109호 자체의 2018년 시행일은 선행 규칙의 시행일과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1109호 5.1.1: 구 제1039호 43 및 한103C.1에 해당 판단 규칙이 이미 있다. 현행 발췌의 분류 명칭·문구와 제1109호 자체의 2018년 시행일은 선행 규칙의 시행일과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제거가 없는 현금흐름 변경의 장부금액 재계산과 조정액의 당기손익 인식은 구 제1039호 AG8 및 한103C.1에 따라 2011-01-01부터 의무 적용되었다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1). 제1109호 BC5.233은 이 처리의 연속성을 설명한다. 5.4.3의 계약조건 변경·총 장부금액 문언과 새 손상모형의 적용일(2018-01-01)은 재계산 및 당기손익 인식 규범의 시행일과 구별한다."
+  ],
+  "content_sha256": "7425a88412d0553643f1b77595dbbb37f5c2c51f1656aa6cbef11cda4a57994f"
+}

@@ -1,0 +1,126 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "eb934219bb79d7be508fd9899d09814c66115cc2c09943749a16a7d1cc1ed39c",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1987-12-22",
+      "case_number": "87다카2337",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=148652",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 최고를 여러번 거듭하다가 재판상 청구 등을 한 경우에 있어서의 시효중단의 효력은 항상 최초의 최고시에 발생하는 것이 아니라 재판상 청구 등을 한 시점을 기준으로 하여 이로부터 소급하여 6월 이내에 한 최고시에 발생한다.",
+      "quote_sha256": "0ce715131ae913163d0d8a55c94147580c77214a6886d183e771752692e31013",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-11-09",
+      "case_number": "2001다52568",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81023",
+      "retrieved_at": "2026-11-21",
+      "quote": "[3] 소멸시효의 중단사유로서의 승인은 시효이익을 받을 당사자인 채무자가 그 권리의 존재를 인식하고 있다는 뜻을 표시함으로써 성립하는 것이므로 이는 소멸시효의 진행이 개시된 이후에만 가능하고 그 이전에 승인을 하더라도 시효가 중단되지는 않는다고 할 것이고, 또한 현존하지 아니하는 장래의 채권을 미리 승인하는 것은 채무자가 그 권리의 존재를 인식하고서 한 것이라고 볼 수 없어 허용되지 않는다고 할 것이다.",
+      "quote_sha256": "095742cdd3c5eed718f554eaa9687107b29d517070a058db309367a2ad774a6b",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2004-01-16",
+      "case_number": "2003다30890",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=127124",
+      "retrieved_at": "2026-11-21",
+      "quote": "물상보증인이 제기한 저당권설정등기의 말소등기절차이행청구소송에서 채권자 겸 저당권자의 응소행위가 피담보채권에 관하여 소멸시효 중단사유인 민법 제168조 제1호의 ‘청구’에 해당하는지 여부(소극)",
+      "quote_sha256": "38287ab0dfd20c903b5cfb9a6c076c6f11815177135b977647a4c21cc1177005",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제37회 공고에 따라 시험일 2026-04-04 시행법을 적용한다. 원정답 4.",
+    "ㄱㄴㄷ 순서(O 참·해당, X 거짓·비해당, ? 직접 근거 미완): 시험일 X O O / 2026-11-21 X O O.",
+    "시험 뒤 precSeq 624553은 대표권 흠결이 있는 소 제기와 추인·재소에 관한 사건이다. ㄷ은 물상보증인의 말소청구에 대한 응소이다.",
+    "민법 연혁·개정이유와 시행본 확인: 두 시점 모두 MST 284415(2026-03-17 시행). 후속 판례는 2026-11-21 국가법령정보센터 precSc.do에서 선고일 2026-04-05부터 기준일까지 “소멸시효 중단”로 조회한 범위이며 전수조사는 아니다."
+  ],
+  "content_sha256": "5e591a1ad337e0870220ec1a6734470c696557e20865d07dfaedf924e8e4e8c1"
+}

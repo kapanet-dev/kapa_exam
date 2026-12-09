@@ -1,0 +1,385 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "6c9593b5696ef329b58196e68e18e4c28cf0b9254cad829cd5b1d59be23b2891",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제162조 제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J162:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②채권 및 소유권 이외의 재산권은 20년간 행사하지 아니하면 소멸시효가 완성한다.",
+      "quote_sha256": "214a99677e6eb8be394d9c94e711c1e5fece179509443a6a3a3ed3c0d368f2a4",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제162조 제2항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J162:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②채권 및 소유권 이외의 재산권은 20년간 행사하지 아니하면 소멸시효가 완성한다.",
+      "quote_sha256": "214a99677e6eb8be394d9c94e711c1e5fece179509443a6a3a3ed3c0d368f2a4",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제296조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J296:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "요역지가 수인의 공유인 경우에 그 1인에 의한 지역권소멸시효의 중단 또는 정지는 다른 공유자를 위하여 효력이 있다.",
+      "quote_sha256": "13424d50d288ed39213037df34cada269b72b98cbe9201e90e3ee7750ac68e86",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제296조",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J296:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "요역지가 수인의 공유인 경우에 그 1인에 의한 지역권소멸시효의 중단 또는 정지는 다른 공유자를 위하여 효력이 있다.",
+      "quote_sha256": "13424d50d288ed39213037df34cada269b72b98cbe9201e90e3ee7750ac68e86",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제295조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J295:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①공유자의 1인이 지역권을 취득한 때에는 다른 공유자도 이를 취득한다.",
+      "quote_sha256": "1addd72dc0d7f426071c84d968186f7b5c19e9a6c1b9f3876c44214926df71ad",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제295조 제1항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J295:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①공유자의 1인이 지역권을 취득한 때에는 다른 공유자도 이를 취득한다.",
+      "quote_sha256": "1addd72dc0d7f426071c84d968186f7b5c19e9a6c1b9f3876c44214926df71ad",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제300조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J300:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①승역지의 소유자는 지역권의 행사를 방해하지 아니하는 범위내에서 지역권자가 지역권의 행사를 위하여 승역지에 설치한 공작물을 사용할 수 있다.",
+      "quote_sha256": "11a66c49b251ee3413b2a92a879e8f51de3b5f16f682ba290debb843dd01daac",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제300조 제1항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J300:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①승역지의 소유자는 지역권의 행사를 방해하지 아니하는 범위내에서 지역권자가 지역권의 행사를 위하여 승역지에 설치한 공작물을 사용할 수 있다.",
+      "quote_sha256": "11a66c49b251ee3413b2a92a879e8f51de3b5f16f682ba290debb843dd01daac",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제292조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J292:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①지역권은 요역지소유권에 부종하여 이전하며 또는 요역지에 대한 소유권이외의 권리의 목적이 된다. 그러나 다른 약정이 있는 때에는 그 약정에 의한다.",
+      "quote_sha256": "9f04023d95493d31a458e1c0a6db7ca38cfcafc9e8b9669118d585128d8245a8",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제292조 제1항",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J292:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①지역권은 요역지소유권에 부종하여 이전하며 또는 요역지에 대한 소유권이외의 권리의 목적이 된다. 그러나 다른 약정이 있는 때에는 그 약정에 의한다.",
+      "quote_sha256": "9f04023d95493d31a458e1c0a6db7ca38cfcafc9e8b9669118d585128d8245a8",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제1005조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J1005:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "상속인은 상속개시된 때로부터 피상속인의 재산에 관한 포괄적 권리의무를 승계한다. 그러나 피상속인의 일신에 전속한 것은 그러하지 아니하다.",
+      "quote_sha256": "92946c96fda6ecf8b4582f52c2cd2986bfb229a77ba138356d56e31c1771fc07",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제1005조",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J1005:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "상속인은 상속개시된 때로부터 피상속인의 재산에 관한 포괄적 권리의무를 승계한다. 그러나 피상속인의 일신에 전속한 것은 그러하지 아니하다.",
+      "quote_sha256": "92946c96fda6ecf8b4582f52c2cd2986bfb229a77ba138356d56e31c1771fc07",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2014-03-28 공고일 현재 시행법. 시험일 2014-07-05. 공식 정답 1.",
+    "①–⑤(진술이 참 또는 문두의 분류에 해당=O, 거짓·비해당=X); ?=직접 근거 미확정. 공고일 XOOOO / 2026-11-21 XOOOO.",
+    "제295조 제1항이 공유자의 지역권 취득을 명시한다. ④ 요역지의 상속은 지역권의 부종성 및 포괄승계로 설명되며 승역지에 새 권리를 설정하는 것이 아니다."
+  ],
+  "content_sha256": "9eb4ad814484431ed82847457256d2728143e7ecba93e2e3a19b2cb9b072e631"
+}

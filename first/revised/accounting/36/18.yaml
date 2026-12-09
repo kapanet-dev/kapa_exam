@@ -1,0 +1,161 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "c57e1d4345367bc5081d93e1de56ece84af43073b622f983a5e3464475ecb4dc",
+  "context_sha256": "a5964916aa84751322a5db7e83b2b53c56df94dc5cd4f0e6b988d6f23567ef1a",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "32",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "비슷한 사채의 공정가\n치를 측정하여 부채요소의 장부금액을 우선 결정한다.",
+      "quote_sha256": "56f4d329790c7e30f55514191f2d1aeec3f9066d970c1fc3a3bbad405c4c3e46",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "4.2.1",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "모든 금융부채는 다음을 제외하고는 후속적으로 상각후원가로 측\n정되도록 분류한다.",
+      "quote_sha256": "1d62eddff45121d19e226c6378d6ef1cfd87acd0f81474b34f77111ce1d56efb",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "부록 A (유효이자율법)",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "금융자산이나 금융부채의 상각후원가를 계산하\n고 관련 기간에 이자수익이나 이자비용을 당기\n손익으로 인식하고 배분하는 방법",
+      "quote_sha256": "3c912d7cee7626cf549d799839e362964d792a7a6e9bc1cb80091fe177c5ec09",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2025-04-05 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점: 부채=6,000×2.5313+106,700×0.7722=97,581.54. 1년 말 부채=97,581.54×1.09−6,000=100,363.88. 2년 이자=9,032.75≈9,033(③); 전환권은 별도 자본. 1032는 ‘금융상품: 표시’.",
+    "판본 대조 — 시험 전 KASB 2023년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9570&fileSeq=1)과 현행 제1032호 32 및 제1109호 4.2.1·부록 A를 확인했다. 제1032호 32의 현행 ‘비슷한 사채’ 표현은 2014-12-19 의결 및 2016-02-05 공표 시행 중 번역개선본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=1404&fileSeq=1)에 있다. 제1109호의 발췌는 7.1.1(2018-01-01) 적용 규범이다.",
+    "판단 규범 시행일 대조 — 제1032호 32: 2010년 말 본문 32 및 한97A.1에서 결정 규범을 확인했다. 2016-02-05는 번역 개선 공표일로, 후속 문언과 규범 시행일을 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1109호 4.2.1: 구 제1039호 47 및 한103C.1에 해당 판단 규칙이 이미 있다. 현행 발췌의 분류 명칭·문구와 제1109호 자체의 2018년 시행일은 선행 규칙의 시행일과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1109호 부록 A (유효이자율법): 구 제1039호 9 및 한103C.1에 해당 판단 규칙이 이미 있다. 현행 발췌의 분류 명칭·문구와 제1109호 자체의 2018년 시행일은 선행 규칙의 시행일과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "content_sha256": "9ad8c8d19ae640feb58b329f44882a0c5e662eb532b0fd16eceda8fd9e25eeb2"
+}

@@ -1,0 +1,204 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "b8fd75aa0f771000edf2bce095538cd778832ff83744607d1ca91d4ac9c8fa18",
+  "context_sha256": "7fd37d7a7016ac6705aa6b995b9754209bd8fd70b605ed006f45b47011ea0cdd",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1102",
+      "paragraph": "30",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990973&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "매 보고기\n간 말과 결제일에 부채의 공정가치를 재측정하고, 공정가치의 변\n동액은 당기손익으로 인식한다.",
+      "quote_sha256": "f44313deca581a5720705195ff247f1593281aabae22b5d7d874ada17d1c0402",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1102",
+      "paragraph": "33",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990973&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "보고기간 말과 결제일에 주가차액보상권의\n공정가치로 측정한다.",
+      "quote_sha256": "92e265d5056b5a7c24b7423ba88269410e94b91b4720ffcbf9581155b84c4308",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1102",
+      "paragraph": "30",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "매 보고기간 말과 결제일에 부채의 공정가치를\n재측정하고, 공정가치의 변동액은 당기손익으로 인식한다.",
+      "quote_sha256": "d666b8c4d272473b74d9f014419d787fdf905d561c776158cd9c4d70cbed46f2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1102",
+      "paragraph": "33",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "보고기간 말과 결제일에 주가차액보상권의 공정가치로 측정한다.",
+      "quote_sha256": "edc5a92a8391e26b0a153c250b14a47ac2c742acad4f9ccd546c662a4386636f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 적용시점: 2021-04-24 (시험일). 00.tex 대조: 역년, 상장기업 K-IFRS 계속 적용, 주어진 원가·수치 중요, 미제시 사항·법인세효과는 원칙적으로 배제.",
+    "양 시점 x2말 누적부채=6,000+6,500=12,500. x3 현금결제=10×20×10=2,000, 기말 미결제부채=(100−30−10)×20×15=18,000; 비용=18,000+2,000−12,500=7,500(④).",
+    "당시부터 제1115호·제1109호·제1116호 시행(각각 C1, 한7.1.1, C1). 개정 개념체계 적용.",
+    "출제 당시 적용 문단 대조: 시험 전 KASB 2020년 5월 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=5209&fileSeq=1).",
+    "판본 대조 — 제1102호 30·33을 시험 전 2020년 5월 KASB 통합본과 현행의 본문에서 대조했다. 30의 재측정 및 당기손익 발췌는 2009년 말부터 같고, 33의 현행 재측정 문언은 63D의 개정(2018-01-01) 적용본에 있다.",
+    "판단 규범 시행일 대조 — 제1102호 33: 2009년 말 본문 33과 한60.1: 주가차액보상권의 보고기간 말·결제일 공정가치 재측정. 63D의 후속 변경은 이 원칙을 신설하지 않았다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "content_sha256": "d54a1c2ec1475af8dd786509aae639cf6cc379a7dec09bd5f413f5ae48c383a4"
+}

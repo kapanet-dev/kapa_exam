@@ -1,0 +1,118 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "e05c2903af04422f2150afc7888ad1e53ce5285ff9581a61b35b887504f91d1c",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제68조제1항",
+      "promulgation_number": "법률 제18310호",
+      "promulgated_on": "2021-07-20",
+      "effective_on": "2022-07-21",
+      "mst": "234143",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=234143&efYd=20220721&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 기반시설부담구역에서 기반시설설치비용의 부과대상인 건축행위는 제2조제20호에 따른 시설로서 200제곱미터(기존 건축물의 연면적을 포함한다)를 초과하는 건축물의 신축ㆍ증축 행위로 한다. 다만, 기존 건축물을 철거하고 신축하는 경우에는 기존 건축물의 건축연면적을 초과하는 건축행위만 부과대상으로 한다.",
+      "quote_sha256": "e0a5366b379bb6a6bee8f0246585a49843f22c5ae14dfa55b08fba3367eaf3fa",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제68조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=law&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 기반시설부담구역에서 기반시설설치비용의 부과대상인 건축행위는 제2조제20호에 따른 시설로서 200제곱미터(기존 건축물의 연면적을 포함한다)를 초과하는 건축물의 신축ㆍ증축 행위로 한다. 다만, 기존 건축물을 철거하고 신축하는 경우에는 기존 건축물의 건축연면적을 초과하는 건축행위만 부과대상으로 한다.",
+      "quote_sha256": "e0a5366b379bb6a6bee8f0246585a49843f22c5ae14dfa55b08fba3367eaf3fa",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "565eb3d10c35d713eaa3bc24a61e22f6440be22dd2b224e356fcd334e423daff",
+  "open_points": [
+    "두 시점 풀이(2023-04-08 시험일 시행본 → 2026-11-21 시행본; 1·2·3·4·5 순서, O=참·해당·조건 충족, X=거짓·비해당, ?=유보): XOXXX → XOXXX.",
+    "기존 건축물 연면적 포함 200㎡ 초과의 신축·증축이 본문 기준이다. 철거 후 신축에 관한 단서는 별도로 적용한다."
+  ]
+}

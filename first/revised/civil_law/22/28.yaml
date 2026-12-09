@@ -1,0 +1,346 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "13c8dee5e054302c87285fec27ee7b46e457b4d4e95eff85292e6a9dffc20e2e",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "9d75343facab21c9b22bc17bf30d4a8fe57fc5aaf7f967fdad2d366ed954cbf4",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 5,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제357조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J357:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①저당권은 그 담보할 채무의 최고액만을 정하고 채무의 확정을 장래에 보류하여 이를 설정할 수 있다. 이 경우에는 그 확정될 때까지의 채무의 소멸 또는 이전은 저당권에 영향을 미치지 아니한다.",
+      "quote_sha256": "17ed56cbc5e1933e60e6d43a8beacfb754316229f43316aeeb3b409d39f7a842",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제357조제1항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J357:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①저당권은 그 담보할 채무의 최고액만을 정하고 채무의 확정을 장래에 보류하여 이를 설정할 수 있다. 이 경우에는 그 확정될 때까지의 채무의 소멸 또는 이전은 저당권에 영향을 미치지 아니한다.",
+      "quote_sha256": "17ed56cbc5e1933e60e6d43a8beacfb754316229f43316aeeb3b409d39f7a842",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제366조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J366:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당물의 경매로 인하여 토지와 그 지상건물이 다른 소유자에 속한 경우에는 토지소유자는 건물소유자에 대하여 지상권을 설정한 것으로 본다. 그러나 지료는 당사자의 청구에 의하여 법원이 이를 정한다.",
+      "quote_sha256": "52803a5e7519bcec21b7f555a88e18f62b70707266a84fb795cb96ec6be2693e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제366조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J366:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당물의 경매로 인하여 토지와 그 지상건물이 다른 소유자에 속한 경우에는 토지소유자는 건물소유자에 대하여 지상권을 설정한 것으로 본다. 그러나 지료는 당사자의 청구에 의하여 법원이 이를 정한다.",
+      "quote_sha256": "52803a5e7519bcec21b7f555a88e18f62b70707266a84fb795cb96ec6be2693e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1994-08-26",
+      "case_number": "93다44739",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200047",
+      "retrieved_at": "2026-11-21",
+      "quote": "동산에 관하여 양도담보계약이 이루어지고 양도담보권자가 점유개정의 방법으로 인도를 받았다면 그 청산절차를 마치기 전이라 하더라도 담보목적물에 대한 사용수익권은 없지만 제3자에 대한 관계에 있어서는 그 물건의 소유자임을 주장하고 그 권리를 행사할 수 있다.",
+      "quote_sha256": "64467981fa6c68f01abc589fd19919d897b6461599fc29a33b05b371bf8209fc",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "가등기담보 등에 관한 법률",
+      "article": "제13조",
+      "promulgation_number": "법률 제14474호",
+      "promulgated_on": "2016-12-27",
+      "effective_on": "2017-03-28",
+      "mst": "188538",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188538&efYd=20170328#J13:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "담보가등기를 마친 부동산에 대하여 강제경매등이 개시된 경우에 담보가등기권리자는 다른 채권자보다 자기채권을 우선변제 받을 권리가 있다. 이 경우 그 순위에 관하여는 그 담보가등기권리를 저당권으로 보고, 그 담보가등기를 마친 때에 그 저당권의 설정등기(設定登記)가 행하여진 것으로 본다.",
+      "quote_sha256": "536e78cbaf77e11b4c786cb5dab4ff1f30ac69a6ac889b8d946b24c48ac6b362",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제59조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J59:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①이사는 법인의 사무에 관하여 각자 법인을 대표한다. 그러나 정관에 규정한 취지에 위반할 수 없고 특히 사단법인은 총회의 의결에 의하여야 한다.",
+      "quote_sha256": "2abec38ded1564ebbd8e3ac177e85432a860f927d758f7c2d2ad3bd762943a03",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제59조제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J59:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②법인의 대표에 관하여는 대리에 관한 규정을 준용한다.",
+      "quote_sha256": "bc869d4773bef1e5d2779e2ce62daaf77dd14c507fc5313ca1226aac06d221a1",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제114조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J114:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①대리인이 그 권한내에서 본인을 위한 것임을 표시한 의사표시는 직접 본인에게 대하여 효력이 생긴다.",
+      "quote_sha256": "53febbeab635a3bb499af4ea0fff33b9a3a80296aad70dc84ba25a2718338cd9",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제59조제2항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J59:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②법인의 대표에 관하여는 대리에 관한 규정을 준용한다.",
+      "quote_sha256": "bc869d4773bef1e5d2779e2ce62daaf77dd14c507fc5313ca1226aac06d221a1",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제114조제1항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J114:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①대리인이 그 권한내에서 본인을 위한 것임을 표시한 의사표시는 직접본인에게 대하여 효력이 생긴다.",
+      "quote_sha256": "690d7c01acc166be2b8bafe2b7531bea4bc824826028bf85cdcde0c01d650b08",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "물권 여부 ①–⑤ | 2011-04-29: ○ ○ ○ ○ × | 2026-11-21: ○ ○ ○ ○ ×.",
+    "⑤ 제59조제1항의 대상은 물건이 아니라 법인의 사무이다. 제2항은 대리에 관한 규정을 준용하고 제114조제1항은 그 행위가 직접 본인에게 효력을 낸다고 정한다. 대표권은 법인에 법률효과를 귀속시키는 권한이므로 물건에 대한 지배권과 구별된다."
+  ]
+}

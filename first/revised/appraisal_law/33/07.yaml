@@ -1,0 +1,117 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "2dff9f222e3d23201564f368270ec5d2fd24aee54fb2ce0d497e11fe392a3e25",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제79조제1항",
+      "promulgation_number": "법률 제17893호",
+      "promulgated_on": "2021-01-12",
+      "effective_on": "2022-01-13",
+      "mst": "228515",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=228515&efYd=20220113&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 도시지역, 관리지역, 농림지역 또는 자연환경보전지역으로 용도가 지정되지 아니한 지역에 대하여는 제76조부터 제78조까지의 규정을 적용할 때에 자연환경보전지역에 관한 규정을 적용한다.",
+      "quote_sha256": "db7eb1e56fd4bfe803e05bfa605cb68ea7a8d3f5b5638fcb38ff410f210d602c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제79조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 도시지역, 관리지역, 농림지역 또는 자연환경보전지역으로 용도가 지정되지 아니한 지역에 대하여는 제76조부터 제78조까지의 규정을 적용할 때에 자연환경보전지역에 관한 규정을 적용한다.",
+      "quote_sha256": "db7eb1e56fd4bfe803e05bfa605cb68ea7a8d3f5b5638fcb38ff410f210d602c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 풀이(판단 대상 진위): 시험일 2022-04-02 1 X / 2 X / 3 X / 4 O / 5 X; 현행 2026-11-21 1 X / 2 X / 3 X / 4 O / 5 X. 정답 4번 유지."
+  ],
+  "content_sha256": "d8f0f3c66305a29a6e145d82b08c3747f86d4cd8107a4a4de3ec69f973d836f2"
+}

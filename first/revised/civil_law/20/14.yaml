@@ -1,0 +1,169 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "as_of": "2026-11-20",
+  "revision": 1,
+  "issue_history": [],
+  "original_sha256": "3c99276094e7e878ea6721879407040d134c037d22ac364ef043651b7b873d6f",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "3c32ca2e1b14cc0e14ee200e53bf1e27f0871883684dc03e39cd20e581581336",
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1997-09-30",
+      "case_number": "95다39526",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196829",
+      "retrieved_at": "2026-11-20",
+      "quote": "[1] 부동산등기는 그것이 형식적으로 존재하는 것 자체로부터 적법한 등기원인에 의하여 마쳐진 것으로 추정되고, 등기명의자가 등기부에 기재된 것과 다른 원인으로 등기 명의를 취득하였다고 주장하고 있지만 그 주장 사실이 인정되지 않는다 하더라도 그 자체로 등기의 추정력이 깨어진다고 할 수 없으므로, 그와 같은 경우에도 등기가 원인 없이 마쳐진 것이라고 주장하는 쪽에서 그 무효 사유를 주장·입증할 책임을 지게 된다.",
+      "quote_sha256": "89c3a8a76b7ab5ce90a502fbb475cbcc9699b0bd35396216cc43b2e970c646a9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1979-05-22",
+      "case_number": "79다239",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=94301",
+      "retrieved_at": "2026-11-20",
+      "quote": "2. 소유권이전청구권 보전을 위한 가등기가 있다 하여, 소유권이전등기를 청구할 어떤 법률관계가 있다고 추정되지 아니한다.",
+      "quote_sha256": "af5dc9cb28928889f702db78ca7544277d21edc6795b8160d521a0ee3d4f86e6",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1997-11-28",
+      "case_number": "95다51991",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196663",
+      "retrieved_at": "2026-11-20",
+      "quote": "사망자 명의의 등기신청에 의하여 경료된 등기는 원인무효의 등기로서 등기의 추정력을 인정할 여지가 없다고 하겠으나, 등기원인이 이미 존재하고 있으나 아직 등기신청을 하지 않고 있는 동안에 등기권리자 또는 등기의무자에 관하여 상속이 개시된 경우 피상속인이 살아 있다면 그가 신청하였을 등기를 상속인이 부동산등기법 제47조의 규정에 따라 신청하는 때에는 그 등기를 무효라고 할 수 없으므로, 사망한 등기의무자로부터 경료된 등기라고 하더라도 등기의무자의 사망 전에 그 등기원인이 이미 존재하는 등의 사정이 있는 경우에는, 그 등기는 위와 같은 절차에 따라 적법하게 경료된 것으로 추정되어 그 등기의 추정력을 부정할 수 없다.",
+      "quote_sha256": "d059d9e1aa8fd3b13102d9c60666739dd068acde8cba1f6ecfbe37c874ff9173",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2004-09-24",
+      "case_number": "2004다27273",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83464",
+      "retrieved_at": "2026-11-20",
+      "quote": "[1] 소유권이전등기가 경료되어 있는 경우에는 그 등기명의자는 제3자에 대하여서 뿐만 아니라 그 전소유자에 대하여도 적법한 등기원인에 의하여 소유권을 취득한 것으로 추정된다.",
+      "quote_sha256": "f4146d3677b21b00a7798da6cbe322507e3aca7b8c5648a3af2ba47529927a5f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1982-12-28",
+      "case_number": "81다카870",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=165810",
+      "retrieved_at": "2026-11-20",
+      "quote": "가. 등기는 물권의 효력발생 요건이고 그 존속요건은 아니므로 물권에 관한 등기가 원인없이 말소된 경우에는 그 물권의 효력에는 아무런 변동이 없는 것이므로, 등기공무원이 관할지방법원의 명령에 의하여 소유권이전등기를 직권으로 말소하였으나 그 후 동 명령이 취소확정된 경우에는 위 말소등기는 결국 원인없이 경료된 등기와 같이 되어 말소된 소유권이전등기는 회복되어야 하고, 회복등기를 마치기 전이라도 등기명의인으로서의 권리를 그대로 보유하고 있다고 할 것이므로 그는 말소된 소유권이전등기의 최종명의인으로서 적법한 권리자로 추정된다.",
+      "quote_sha256": "a7c5b4a30cb2db2ebec3791e7161fd3cc2ea01eb6fef354c90e83c68796828b9",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "보기 ①–⑤ | 2009 원문(출제 의도): ○ × ○ ○ ○ | 기준일 원문: ○ × ○ ○ ○ (○ 참, × 거짓).",
+    "가등기 자체는 청구권을 발생시키는 법률관계의 추정 근거가 아니다. ③ 사망 전 등기원인이 있었던 경우 등이 이미 ‘특별한 사정’으로 열려 있다. ⑤는 원인 없이 말소된 등기일 뿐 중복보존등기의 유효순위를 묻지 않는다.",
+    "현행성 탐색(2026-11-20): 국가법령정보센터 판례 전체검색. 검색어: 가등기 법률관계 추정, 가등기가 경료되어 있다는 사실만으로, 사망한 이후 그 명의 신청 이전등기, 말소된 등기의 최종명의인, 가등기 추정력, 전소유자 추정력 등기원인 입증. 검색 결과의 부재 자체를 근거로 삼지 않았다."
+  ]
+}

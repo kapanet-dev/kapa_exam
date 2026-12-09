@@ -1,0 +1,293 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "8eb0fbdc23b9b3a7e7fad1e91f5db4c3c54554d82c2f639882d5ea45fccafe82",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "b83c6cb4a23411b5f7064ef7c62b0cd68e29d25ac6fb0fd7d92b857c957759e6",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 1,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J358:0",
+      "article": "제358조",
+      "quote": "저당권의 효력은 저당부동산에 부합된 물건과 종물에 미친다. 그러나 법률에 특별한 규정 또는 설정행위에 다른 약정이 있으면 그러하지 아니하다.",
+      "quote_sha256": "136fc2a0cb2807a6670a60a91cbb73986727b86f758c9e007afc837adf7e0fcf",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J358:0",
+      "article": "제358조",
+      "quote": "저당권의 효력은 저당부동산에 부합된 물건과 종물에 미친다. 그러나 법률에 특별한 규정 또는 설정행위에 다른 약정이 있으면 그러하지 아니하다.",
+      "quote_sha256": "136fc2a0cb2807a6670a60a91cbb73986727b86f758c9e007afc837adf7e0fcf",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J359:0",
+      "article": "제359조",
+      "quote": "저당권의 효력은 저당부동산에 대한 압류가 있은 후에 저당권설정자가 그 부동산으로부터 수취한 과실 또는 수취할 수 있는 과실에 미친다. 그러나 저당권자가 그 부동산에 대한 소유권, 지상권 또는 전세권을 취득한 제삼자에 대하여는 압류한 사실을 통지한 후가 아니면 이로써 대항하지 못한다.",
+      "quote_sha256": "dbd4ec39c36e7571bb1f934f7a480608a089f06a71a8aa8a732c7a29987f36cd",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J359:0",
+      "article": "제359조",
+      "quote": "저당권의 효력은 저당부동산에 대한 압류가 있은 후에 저당권설정자가 그 부동산으로부터 수취한 과실 또는 수취할 수 있는 과실에 미친다. 그러나 저당권자가 그 부동산에 대한 소유권, 지상권 또는 전세권을 취득한 제삼자에 대하여는 압류한 사실을 통지한 후가 아니면 이로써 대항하지 못한다.",
+      "quote_sha256": "dbd4ec39c36e7571bb1f934f7a480608a089f06a71a8aa8a732c7a29987f36cd",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-02-09",
+      "case_number": "2000다62179",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=191198",
+      "quote": "민법 제358조, 집합건물의소유및관리에관한법률 제20조 제1항, 제2항, 제2조 제6항 등의 규정에 의하면, 구분건물의 전유부분만에 관하여 설정된 저당권의 효력은 대지사용권의 분리처분이 가능하도록 규약으로 정하는 등의 특별한 사정이 없는 한 그 전유부분의 소유자가 사후에라도 대지사용권을 취득함으로써 전유부분과 대지권이 동일소유자의 소유에 속하게 되었다면 그 대지사용권에까지 미치고 여기의 대지사용권에는 지상권 등 용익권 이외에 대지소유권도 포함된다고 해석함이 상당하다고 할 것이며, 구분건물의 전유부분만에 관하여 저당권설정등기가 경료된 후에 대지권등기가 경료되면서 그 저당권설정등기는 전유부분만에 관한 것이라는 취지의 부기등기가 직권으로 경료되었다고 하더라도 이를 대지사용권의 분리처분이 가능하도록 규약으로 정하거나 공정증서로써 정한 경우에 해당한다고 볼 수 없다.",
+      "quote_sha256": "b5be02baadcc1a81d3e71c7a0580b965574ccc7423f0ff5778de22cb0954968d",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1979-08-28",
+      "case_number": "79다784",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=94469",
+      "quote": "적법한 경작권 없이 타인의 토지를 경작하였더라도 그 경작한 입도가 성숙하여 독립한 물건으로서의 존재를 갖추었으면 입도의 소유권은 경작자에게 귀속한다.",
+      "quote_sha256": "b03020f73d98d5b8775e2e418d5b1c91028f453ba03ec6d496fc3257d7d7beca",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1986-05-23",
+      "case_number": "86마295",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=101727",
+      "quote": "등기부상 등재되지 아니한 제시외 건물인 부엌 6.3평방미터, 변소 1.8평방미터, 주택 11.2평방미터 부분이 그 자체가 독립된 건물이 아니고 근저당의 목적이 된 주택 및 부속건물에 연이어 설치한 것으로서 본 건물에 부속된 그 건물의 일부에 불과하다면 이는  민법 제358조에 따라 근저당권의 효력이 미치는 대상이 되고 따라서 위 건물을 경매목적에 포함시킨 경매 법원의 조치에 아무런 위법이 없다.",
+      "quote_sha256": "c72208e36e0ecc842b27412a81960eeab11e07097a4c91aa9080721f21ee1268",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2022-03-31",
+      "case_number": "2017다276631",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=233031",
+      "quote": "따라서 저당목적물의 변형물인 금전 기타 물건에 대하여 이미 제3자가 압류하여 그 금전 또는 물건이 특정된 이상 저당권자는 스스로 압류하지 않고서도 물상대위권을 행사하여 일반 채권자보다 우선변제를 받을 수 있으나, 그 행사방법은 민사집행법 제273조에 따라 담보권의 존재를 증명하는 서류를 집행법원에 제출하여 채권압류 및 전부명령을 신청하는 것이거나 민사집행법 제247조 제1항에 따라 배당요구를 하는 것이므로, 이러한 물상대위권을 먼저 행사하지 아니한 채 단지 수용대상토지에 대하여 담보물권의 등기가 된 것만으로는 그 보상금으로부터 우선변제를 받을 수 없다",
+      "quote_sha256": "2bb66b31ac67758b1ed0db1b1c309d40bd43e2915a93ed5514713b0413166df2",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2010-10-28",
+      "case_number": "2010다46756",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=146746",
+      "quote": "따라서 저당목적물의 변형물인 금전 기타 물건에 대하여 이미 제3자가 압류하여 그 금전 또는 물건이 특정된 이상 저당권자가 스스로 이를 압류하지 않고서도 물상대위권을 행사하여 일반 채권자보다 우선변제를 받을 수 있으나, 그 행사방법은 민사집행법 제273조에 의하여 담보권의 존재를 증명하는 서류를 집행법원에 제출하여 채권압류 및 전부명령을 신청하는 것이거나 민사집행법 제247조 제1항에 의하여 배당요구를 하는 것이므로, 이러한 물상대위권의 행사에 나아가지 아니한 채 단지 수용대상토지에 대하여 담보물권의 등기가 된 것만으로는 그 보상금으로부터 우선변제를 받을 수 없다.",
+      "quote_sha256": "2c1f20f5a795379842eddc65551773efd375d91ff8df9b612d49498dcf3b8df2",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "보기 ①–⑤ | 2013-06-29 원문: × ○ ○ ○ ○ | 2026-11-21 원문: × ○ ○ ○ ○ (○ 참, × 거짓, ? 직접 근거 미완).",
+    "① 무단 경작한 성숙한 입도도 토지와 독립하여 경작자의 소유이다(79다784). 따라서 제358조의 토지 부합물로 저당권이 미친다는 첫 절이 틀리다. ② 기존 건물의 일부인 미등기 부속건물은 경매목적에 포함된다. ③은 설정자 수취 과실에 관한 본문으로 제3자에 대한 통지 문제와 별개다. ⑤ 다른 채권자가 먼저 압류해도 배당요구 등 물상대위권 행사는 필요하다.",
+    "2026-11-21 국가법령정보센터의 사건번호·쟁점어 판례 검색 및 수록 판본 대조. 후속 판례 전수조사는 아니며, 초안으로 독립 검토 전이다."
+  ]
+}

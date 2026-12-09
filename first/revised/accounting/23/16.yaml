@@ -1,0 +1,115 @@
+{
+  "status": "valid",
+  "answer": 3,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1036",
+      "paragraph": "61",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993098&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "재평가되지 않는 자산의 손상차손은 당기손익으로 인식한다.",
+      "quote_sha256": "7cb4b526b538d553a566ce20d4f25519ab6ff415bb36ba33e12e38263b50114d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1036",
+      "paragraph": "61",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993098&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "해당 자산에서 생긴 재평가잉여금에\n해당하는 금액까지는 기타포괄손익으로 인식한다.",
+      "quote_sha256": "908f57ca0dc66b8763c9bccfb6a5254b0697009391a826d87d3cccad7c2c23d9",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2012-03-30(공고일, 00.tex에서 K-IFRS 계속 적용), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1036 문단 60~61; 1016 문단 40 — KASB 2011년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=587&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ③. 당기손익: 영업권 5,000+원가모형 기계 20,000 손실=25,000 감소. 토지 20,000은 재평가잉여금 30,000 이내 OCI 감소. 총포괄 45,000 감소. 기계 재평가잉여금 자료는 없음."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "832ff70e41f1ace9c62c952bb7205d7c6f1771c95afec760d1cb5c479c3d307e",
+  "context_sha256": "2b4a0f1f0fff5da2fd4b0dd7cf0796b6df85977e95bfbf2ba1c918ecb6aba515",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "46ce229ccc6e2ae44bd4f9630cc0d553ea25a3cd3727c257e2882eafa1296295"
+}

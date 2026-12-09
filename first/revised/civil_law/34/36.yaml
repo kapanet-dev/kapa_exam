@@ -1,0 +1,555 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "93c2c68563c6843055e63ddce3d52b7d21e1253073e49e8acf168bc0743b74bc",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제325조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J325:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②유치권자가 유치물에 관하여 유익비를 지출한 때에는 그 가액의 증가가 현존한 경우에 한하여 소유자의 선택에 좇아 그 지출한 금액이나 증가액의 상환을 청구할 수 있다. 그러나 법원은 소유자의 청구에 의하여 상당한 상환기간을 허여할 수 있다.",
+      "quote_sha256": "8f50ccf75369f36ef781a917c47d667055a030cba52f7a9d95fafe1dcd1cb462",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제325조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J325:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②유치권자가 유치물에 관하여 유익비를 지출한 때에는 그 가액의 증가가 현존한 경우에 한하여 소유자의 선택에 좇아 그 지출한 금액이나 증가액의 상환을 청구할 수 있다. 그러나 법원은 소유자의 청구에 의하여 상당한 상환기간을 허여할 수 있다.",
+      "quote_sha256": "8f50ccf75369f36ef781a917c47d667055a030cba52f7a9d95fafe1dcd1cb462",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제321조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J321:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "유치권자는 채권전부의 변제를 받을 때까지 유치물전부에 대하여 그 권리를 행사할 수 있다.",
+      "quote_sha256": "6e9748ec88e9ab25f3f4ea71780117cdcc591ff40aeb12055b0119103db1c19c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제321조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J321:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "유치권자는 채권전부의 변제를 받을 때까지 유치물전부에 대하여 그 권리를 행사할 수 있다.",
+      "quote_sha256": "6e9748ec88e9ab25f3f4ea71780117cdcc591ff40aeb12055b0119103db1c19c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제320조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J320:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①타인의 물건 또는 유가증권을 점유한 자는 그 물건이나 유가증권에 관하여 생긴 채권이 변제기에 있는 경우에는 변제를 받을 때까지 그 물건 또는 유가증권을 유치할 권리가 있다.",
+      "quote_sha256": "73c7506a870388939b90e1be31f26b886155d4de98df1b2ecb4878a49da705e5",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제320조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J320:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①타인의 물건 또는 유가증권을 점유한 자는 그 물건이나 유가증권에 관하여 생긴 채권이 변제기에 있는 경우에는 변제를 받을 때까지 그 물건 또는 유가증권을 유치할 권리가 있다.",
+      "quote_sha256": "73c7506a870388939b90e1be31f26b886155d4de98df1b2ecb4878a49da705e5",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제98조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J98:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "본법에서 물건이라 함은 유체물 및 전기 기타 관리할 수 있는 자연력을 말한다.",
+      "quote_sha256": "fd5b25e5725956713107152fe081607757afc84efeb576631b02d9e647d0c4ce",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제98조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J98:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "본법에서 물건이라 함은 유체물 및 전기 기타 관리할 수 있는 자연력을 말한다.",
+      "quote_sha256": "fd5b25e5725956713107152fe081607757afc84efeb576631b02d9e647d0c4ce",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제99조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J99:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①토지 및 그 정착물은 부동산이다.",
+      "quote_sha256": "85674b15c38479cdfd78d1d74afccc23b8e92f9260126bfd7775f99389ea4ef9",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제99조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J99:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①토지 및 그 정착물은 부동산이다.",
+      "quote_sha256": "85674b15c38479cdfd78d1d74afccc23b8e92f9260126bfd7775f99389ea4ef9",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제99조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J99:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②부동산 이외의 물건은 동산이다.",
+      "quote_sha256": "3da681caa9ce3559c6aa6dce7b98523e81895ea6c0cf04b7b36e36b19cfe91d0",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제99조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J99:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②부동산 이외의 물건은 동산이다.",
+      "quote_sha256": "3da681caa9ce3559c6aa6dce7b98523e81895ea6c0cf04b7b36e36b19cfe91d0",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제324조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J324:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②유치권자는 채무자의 승낙없이 유치물의 사용, 대여 또는 담보제공을 하지 못한다. 그러나 유치물의 보존에 필요한 사용은 그러하지 아니하다.",
+      "quote_sha256": "e5005475268690409848d2aab0a85b6c3c3af5bcc3f7a125933fd9b3ea4b04e8",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제324조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "245913",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=245913&efYd=20221213#J324:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②유치권자는 채무자의 승낙없이 유치물의 사용, 대여 또는 담보제공을 하지 못한다. 그러나 유치물의 보존에 필요한 사용은 그러하지 아니하다.",
+      "quote_sha256": "e5005475268690409848d2aab0a85b6c3c3af5bcc3f7a125933fd9b3ea4b04e8",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2007-09-07",
+      "case_number": "2005다16942",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=85287",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 다세대주택의 창호 등의 공사를 완성한 하수급인이 공사대금채권 잔액을 변제받기 위하여 위 다세대주택 중 한 세대를 점유하여 유치권을 행사하는 경우, 그 유치권은 위 한 세대에 대하여 시행한 공사대금만이 아니라 다세대주택 전체에 대하여 시행한 공사대금채권의 잔액 전부를 피담보채권으로 하여 성립한다고 본 사례.",
+      "quote_sha256": "25b92c307953b55a99a094782fa474daf4ee196684778ab491e8211b6e2c1570",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1993-03-26",
+      "case_number": "91다14116",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200942",
+      "retrieved_at": "2026-11-21",
+      "quote": "바. 유치권은 타물권인 점에 비추어 볼 때 수급인의 재료와 노력으로 건축되었고 독립한 건물에 해당되는 기성부분은 수급인의 소유라 할 것이므로 수급인은 공사대금을 지급받을 때까지 이에 대하여 유치권을 가질 수 없다.",
+      "quote_sha256": "9353ed02aed68e8477d9a1229257d3e8b2365142f4c67b6d101c64123f2b2e12",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1972-01-31",
+      "case_number": "71다2414",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=154470",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 유치권자의 점유하에 있는 유치물의 소유자가 변동하더라도 유치권자의 점유는 유치물에 대한 보존행위로서 하는 것이므로 적법하고 그 소유자변동후 유치권자가 유치물에 관하여 새로이 유익비를 지급하여 그 가격의 증가가 현존하는 경우에는 이 유익비에 대하여도 유치권을 행사할 수 있다.",
+      "quote_sha256": "2e66330041ba2e83eaa46f4a5003729e27be96e34829f7a5fafd357e31286698",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2023-04-08 시험일 현재 시행본. 공식 정답 2번.",
+    "두 시점 판단(①부터 보기순; O=참·해당, X=거짓·비해당, ?=직접 근거 미완): 시험일 OXOOO / 2026-11-21 OXOOO.",
+    "유치물의 소유자가 바뀐 후에 새로 지출한 유익비와 목적물 보존을 위한 사용을 확인했다. 창호 공사 하수급인은 공사대금 잔액을 위하여 한 세대에 유치권을 행사할 수 있다.",
+    "현행성 점검(2026-11-21): 국가법령정보센터의 시행본 및 사건번호 상세화면을 직접 대조했다. 판례 확인은 해당 쟁점·조회 사건 범위이며, 전체 후속 판례의 부존재를 뜻하지 않는다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "bf2cebe7d886e6427c4285dab4f1e806e7f208f723438053e949c5045d0aabdd"
+}

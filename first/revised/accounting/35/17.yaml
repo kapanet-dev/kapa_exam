@@ -1,0 +1,126 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "810550e42fb74c2b99b6200159bcf18a2390cb9f62a7f4fa3a83fe3d31d72e83",
+  "context_sha256": "a766fd5402a9b22322897e711551064d1f1092286816318257a1ccadb682170d",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "39",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 증가액은\n기타포괄손익으로 인식하고 재평가잉여금의 과목으로 자본에 가\n산한다.",
+      "quote_sha256": "981e664f0c0c4f32fe44698f29b2ac69efcc21fd52ae6a6c3f7ac06f1cb25d95",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "39",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이전에 당기손익으로 인식\n한 재평가감소액이 있다면 그 금액을 한도로 재평가증가액만큼\n당기손익으로 인식한다.",
+      "quote_sha256": "5d8cccb46d65767b9ebde0af834a252696c511d1f4f03584b3f82bcdc2db22f1",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1016",
+      "paragraph": "40",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "그 자산에 대한 재평가잉여금의\n잔액이 있다면 그 금액을 한도로 재평가감소액을 기타포괄손익으\n로 인식한다.",
+      "quote_sha256": "e90ed1ca122cd3bd15c94d5d28768b1dad8ff8888d52acd9165b0d9d9f060b57",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2024-04-06 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점: A 1년 OCI +100, 2년 OCI −100·당기 −50, 3년 당기 −30. B 1년 당기 −300, 2년 당기 +300, 3년 OCI +100. ①× ②× ③× ④× ⑤○.",
+    "판본 대조 — 제1016호 39·40의 재평가 증가·감소 인식 발췌를 KASB 2009년 말·2023년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9570&fileSeq=1) 및 현행에서 확인했다. 81K의 37 개정과 81N의 의도한 사용 전 매각금액 개정은 이 발췌와 다르다."
+  ],
+  "content_sha256": "38a1367cb5c9ff9803ab4d7d0d9dfe0beb26caf51afa8fa566e5324cc96a05e9"
+}

@@ -1,0 +1,115 @@
+{
+  "status": "valid",
+  "answer": 4,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1021",
+      "paragraph": "23⑴",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49991568&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "화폐성 외화항목은 마감환율로 환산한다.",
+      "quote_sha256": "16fe0cc538622ebc8da53ceae370edc3394f4145a7f847a5f6a94ef2fd62a935",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1021",
+      "paragraph": "28",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49991568&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "외환차이는 그 외\n환차이가 생기는 회계기간의 손익으로 인식한다.",
+      "quote_sha256": "788ba4053ce7c85daf2c0eb9712f19a9a8be10130e1a665b489fb38808527cce",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2010-04-30(공고일, 의무 도입 전이지만 00.tex가 K-IFRS 계속 적용을 명시), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1021 문단 23⑴·28 — KASB 2009년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ④. 외화 화폐성부채의 마감환율 상승: (1,100−1,000)×1,000=100,000 환산손실, 당기손익. 순투자나 위험회피 자료 없음."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "c8213322098933a49cb0259db7832c6b5826801357de0b6a233510f4f9b2ca69",
+  "context_sha256": "7b87891b88897d5036dcd52513d2b5cb87abe96e30981f7c255d35c5e0ac0c98",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "3e404fb3e831d2586bdd871eb3fa106ea4538c223d23aaa3d38d9ea51418412c"
+}

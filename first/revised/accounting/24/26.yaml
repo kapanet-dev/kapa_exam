@@ -1,0 +1,166 @@
+{
+  "status": "valid",
+  "answer": 2,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1102",
+      "paragraph": "30",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990973&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "제공받는 재화나 용역과\n그 대가로 부담하는 부채를 부채의 공정가치로 측정한다(다만 문\n단 31~33D의 제약을 받음).",
+      "quote_sha256": "ebc4bb4261bc63d892bfcc346d12b1c84cd5eb1350c820bc896908e650e8910e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1102",
+      "paragraph": "30",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990973&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "부채가 결제될 때까지 매 보고기\n간 말과 결제일에 부채의 공정가치를 재측정하고, 공정가치의 변\n동액은 당기손익으로 인식한다.",
+      "quote_sha256": "04a2132e3f7229429800b57981620a0ea80b5c4b8a4444db95ef2191ba8a52ee",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1102",
+      "paragraph": "10",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990973&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "자본의 증가는 부여한 지분상품의 공정가치에 기초하여",
+      "quote_sha256": "8d621d97db664644fd10bbc793e583770e83db551653a54b66752a58d7f38ac2",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1102",
+      "paragraph": "16",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990973&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "측정기준일 현재 공정가치를 측정한다.",
+      "quote_sha256": "8db9d307e659ea345273950e5670b56231e32f17830c3d3e9c637df935463bed",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1102",
+      "paragraph": "35",
+      "amendment_year": 2008,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990973&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "부채요소\n(거래상대방의 현금결제요구권)와 자본요소(거래상대방의 지분상품\n결제요구권)가 포함된 복합금융상품을 부여한 것이다.",
+      "quote_sha256": "4bc8b83004f888c02f8303b5dbce6d026215e184382aaf657fdfb613876af09a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2013-06-29(등록부상 시험일, 00.tex에서 K-IFRS 계속 적용), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1102 문단 10·16·30·35 — KASB 2012년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=628&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ①○ ②× ③○ ④○ ⑤○. ② 재측정의 공정가치 변동액은 OCI가 아닌 당기손익이다. 현금결제형 가득조건 지침 개정은 본 쟁점을 바꾸지 않음.",
+    "발췌·판본 대조 — 제1102호 30의 현행 괄호와 재측정 문구는 63D의 2016년 개정 적용본(2018-01-01 이후 개시연도)에서 대조했다. 2012BV에도 공정가치 측정 및 변동액의 당기손익 인식이 규정되어 있다. 문단 10 발췌는 본문 끝의 각주 번호 1) 앞에서 끝내고, 문단 35의 괄호 문언은 본문과 일치함을 확인했다.",
+    "판단 규범 시행일 대조 — 제1102호 30: 2009년 말 본문 30 및 한60.1: 현금결제형 약정의 공정가치 재측정 및 변동액 당기손익 인식. 2018년의 가득조건 및 변경 등에 관한 후속 개정과 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1)."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "c3cc3e6896fd1524c56f808b82bff18cd64af60168573b2eab1ac9f5a724292e",
+  "context_sha256": "36c7c8fb42c765f2eacc92a2c1fb13bc29ca7ccaa3d4aac0e0f61833372782c4",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 2,
+  "issue_history": [],
+  "content_sha256": "0adea623db183a75e2bc17be561ae78bd91980f6d3986a0528ac531bae4d6959"
+}

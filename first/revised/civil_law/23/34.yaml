@@ -1,0 +1,333 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "be52885b647c3eddcce57529fb67dbaaf09baa99360eb01c244632afe8c845de",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제370조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J370:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제214조, 제321조, 제333조, 제340조, 제341조 및 제342조의 규정은 저당권에 준용한다.",
+      "quote_sha256": "7752d1eddf73aa8b82bf2a4a7a2b2570fdce80201c253dd7d6f618cd29f5dfe0",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제370조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J370:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "제214조, 제321조, 제333조, 제340조, 제341조 및 제342조의 규정은 저당권에 준용한다.",
+      "quote_sha256": "7752d1eddf73aa8b82bf2a4a7a2b2570fdce80201c253dd7d6f618cd29f5dfe0",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제321조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J321:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "유치권자는 채권전부의 변제를 받을 때까지 유치물전부에 대하여 그 권리를 행사할 수 있다.",
+      "quote_sha256": "6e9748ec88e9ab25f3f4ea71780117cdcc591ff40aeb12055b0119103db1c19c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제321조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J321:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "유치권자는 채권전부의 변제를 받을 때까지 유치물전부에 대하여 그 권리를 행사할 수 있다.",
+      "quote_sha256": "6e9748ec88e9ab25f3f4ea71780117cdcc591ff40aeb12055b0119103db1c19c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제342조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J342:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "질권은 질물의 멸실, 훼손 또는 공용징수로 인하여 질권설정자가 받을 금전 기타 물건에 대하여도 이를 행사할 수 있다. 이 경우에는 그 지급 또는 인도전에 압류하여야 한다.",
+      "quote_sha256": "6a910bb1c237bc4a9b5ae5c5e45961742b1d51d2f27cfd895d48dce4c2156d7f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제342조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J342:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "질권은 질물의 멸실, 훼손 또는 공용징수로 인하여 질권설정자가 받을 금전 기타 물건에 대하여도 이를 행사할 수 있다. 이 경우에는 그 지급 또는 인도전에 압류하여야 한다.",
+      "quote_sha256": "6a910bb1c237bc4a9b5ae5c5e45961742b1d51d2f27cfd895d48dce4c2156d7f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2012-03-29",
+      "case_number": "2011다74932",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=161661",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산의 일부 공유지분에 관하여 저당권이 설정된 후 부동산이 분할된 경우, 그 저당권은 분할된 각 부동산 위에 종전의 지분비율대로 존속하고, 분할된 각 부동산은 저당권의 공동담보가 된다.",
+      "quote_sha256": "65613915bb3a673a36243b8824debc50036176ba845600d1690929d694702bed",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2015다200531",
+      "decision_on": "2015-12-24",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=182357",
+      "retrieved_at": "2026-11-21",
+      "quote": "장래에 발생할 특정의 조건부 채권을 담보하기 위하여도 저당권을 설정할 수 있으므로 그러한 채권도 근저당권의 피담보채권으로 확정될 수 있고, 그 조건이 성취될 가능성이 없게 되었다는 등의 특별한 사정이 없는 이상 확정 당시 조건이 성취되지 아니하였다는 사정만으로 근저당권이 소멸하는 것은 아니다.",
+      "quote_sha256": "c44208cc5953e6bdbf9a18efcf22228164bf7cf33542c1cb4d1f86b55be2d256",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "94다12722",
+      "decision_on": "1995-08-22",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=94%EB%8B%A412722",
+      "retrieved_at": "2026-11-21",
+      "quote": "구분건물의 전유부분만에 관하여 설정된 저당권의 효력은 대지사용권의 분리처분이 가능하도록 규약으로 정하는 등의 특별한 사정이 없는 한 그 전유부분의 소유자가 사후에라도 대지사용권을 취득함으로써 전유부분과 대지권이 동일 소유자의 소유에 속하게 되었다면, 그 대지사용권에까지 미치고 여기의 대지사용권에는 지상권 등 용익권 이외에 대지소유권도 포함된다.",
+      "quote_sha256": "6d634403e6537410d5dacd56349506f59237643dd03ba55865beefb8e8be6b3b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "93다6362",
+      "decision_on": "1993-05-25",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=201921",
+      "retrieved_at": "2026-11-21",
+      "quote": "공동으로 매수하고 공유자에게 명의신탁한 부동산이 공유자에 의하여 임의로 처분되거나 그의 채권자들에 의하여 강제집행되는 등의 사유로 공유자에 의하여 자기지분이 침해될 경우에 공유자에 대하여 가지게 되는 장래의 조건부 손해배상청구권 또는 부당이득반환청구권을 담보하기 위하여 근저당권설정등기를 경료하였다면 이는 공유자 사이의 합치된 진정한 의사표시에 기하여 경료된 것이지 강제집행을 면탈할 목적으로 통정하여 한 허위의 의사표시라고 볼 수 없으며 또 장래에 발생할 특정의 조건부 채권을 피담보채권으로 하고 있어서 피담보채권이 존재하지 않는다고도 볼 수 없다.",
+      "quote_sha256": "97ee5640ab1f82d3d100dfc6ef27835486f65dd4361676fffbfaee3a626dd0c2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "출제 적용일 2012-03-30(공고일), 시험일 2012-07-01. 공식 정답 5.",
+    "국가법령정보센터 민법 연혁: 공고일 시행본(법률 제9650호, 2009-08-09 시행)과 기준일 시행본(법률 제21454호, 2026-03-17 시행)의 해당 항을 대조. 판본 시행일과 각 규정의 신설일을 구분한다.",
+    "①–⑤ 공고일 OOOOX / 현행 원문 OOOOX (O=참·해당, X=거짓·비해당, ?=미확정).",
+    "93다6362는 특정 사유로 장래 발생할 조건부 손해배상·부당이득반환채권을 담보하는 근저당을 인정했다. 2015다200531의 조건부채권 판시가 출제 후 처음 생긴 법리는 아니다.",
+    "2026-11-21 국가법령정보센터 판례 상세·precSc: 2015다200531 사건번호 및 조건부채권·근저당 검색 결과를 96도1531의 참조 민사판결 93다6362와 대조했다."
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "content_sha256": "d7243bbe06f81f40857f2849ecd55d1468f1c03ba9ca4e00c5bc3c139b94d780",
+  "issue_history": []
+}

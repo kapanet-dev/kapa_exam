@@ -1,0 +1,164 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "57e2c37e4c3e1cc985167fadbd4c30d84ef4b41f863bdc34e938506339118850",
+  "context_sha256": "ae556f6da5758c1d1a0e6f16dd41c55746539470aeefeb185c197e8a352fb3f6",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "9⑷",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "계약에 상업적 실질이 있다(계약의 결과로 기업의 미래 현금흐\n름의 위험, 시기, 금액이 변동될 것으로 예상된다).",
+      "quote_sha256": "3dd2e5bac28fe5014a11103dc9e593fc17ecf9cda7c650d8cfbb20e7efec8456",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "10",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "계약은 서면으로, 구두로, 기업의 사업 관행에 따라\n암묵적으로 체결할 수 있다.",
+      "quote_sha256": "374b44162a62a3cba5654a9deec5b5d2a2beae9169e0f70219ec6d3c6733b583",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "9⑶",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이전할 재화나 용역의 지급조건을 식별할 수 있다.",
+      "quote_sha256": "ceddd0e08b316dc876fe525121778ae6a3fbc5b56413c19c3d3bb2845141055b",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "18",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "계약변경은 서면으로, 구두\n합의로, 기업의 사업 관행에서 암묵적으로 승인될 수 있다.",
+      "quote_sha256": "6b381d7f2a56d99bfbad8cb7b38e6f29572f339206809aacc86fd84712755a75",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "24",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "고객과의 계약에서\n식별되는 수행의무는 계약에 분명히 기재한 재화나 용역에만 한\n정되지 않을 수 있다.",
+      "quote_sha256": "67bba54f9776f6a90eb03418762aafb2b4eda168e7ad987889d9f33b67d59dc7",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2023-04-08 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 ①× ②○ ③× ④× ⑤×. 제1115호 계약 식별, 변경 승인, 묵시적 약속 규칙 동일.",
+    "판본 대조 — 시험 전 KASB 2022년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1) 및 현행 제1115호 9⑶·⑷, 10·18·24의 계약과 수행의무 발췌가 같다. C1(2018-01-01)의 적용 대상이며 C1A~C1C는 인용 문단을 변경하지 않았다."
+  ],
+  "content_sha256": "d679affe633c056c6c9609aef7158685eb325414efa087904096fbc9923b6e06"
+}

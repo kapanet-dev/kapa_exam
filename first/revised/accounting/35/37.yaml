@@ -1,0 +1,29 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "fb05f00a3237f71417b4619c3457acd90bada907057055d439c99cb6ab10a196",
+  "context_sha256": "a766fd5402a9b22322897e711551064d1f1092286816318257a1ccadb682170d",
+  "changes": [],
+  "basis": [],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "no_external_dependency": true,
+  "no_external_dependency_reason": "판매가격·변동원가·고정원가·누진세율·구간이 모두 문두에 주어진 원가관리회계 CVP 산술이다. 실제 법정세율 또는 K-IFRS 인식·분류 판단을 사용하지 않는다.",
+  "open_points": [
+    "비교 기준: 시험일 2024-04-06 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 115단위(④). 공헌이익 400/단위. 세전 10,000에서 세후 8,000; 추가 세후 4,500에 필요한 초과 세전 4,500/0.75=6,000. (30,000+16,000)/400=115. 선별 메모의 실정법상 세율 개정 가정 불해당."
+  ],
+  "content_sha256": "605b8ebf1f1c2ae7f072af4aa60c057d6e2484fb5a61f4c1ca06e77bc382a1e0"
+}

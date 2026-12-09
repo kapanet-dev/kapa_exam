@@ -1,0 +1,453 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "85e0c8efc6cb8c4be5b80627face9b4defc3577c8e4a1c0d583f9838e738b084",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제131조의2제1항",
+      "promulgation_number": "법률 제10416호",
+      "promulgated_on": "2010-12-27",
+      "effective_on": "2011-01-01",
+      "mst": "109465",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=109465&efYd=20110101#J131:2",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 1동의 건물에 속하는 구분건물 중의 일부만에 관하여 소유권보존등기를 신청하는 경우에는 그 나머지 구분건물에 관하여는 표시에 관한 등기를 동시에 신청하여야 한다.",
+      "quote_sha256": "0c15b74a478be03a3dda45983917f495012bbd5d32057b90a1829a5c353d82f6",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제109조제2항",
+      "promulgation_number": "법률 제10416호",
+      "promulgated_on": "2010-12-27",
+      "effective_on": "2011-01-01",
+      "mst": "109465",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=109465&efYd=20110101#J109:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 부속건물의 신축등기를 할 때에는 주된 건물의 등기용지 중 표시란에 부속건물의 종류, 구조 및 면적을 적어야 한다.",
+      "quote_sha256": "18f10bbcddb557f3ae4f2a9011ac0c643c2a3be0f80854f36c24f56bd4c5e198",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "집합건물의 소유 및 관리에 관한 법률",
+      "article": "제3조제2항",
+      "promulgation_number": "법률 제10204호",
+      "promulgated_on": "2010-03-31",
+      "effective_on": "2010-03-31",
+      "mst": "103953",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=103953&efYd=20100331#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 제1조 또는 제1조의2에 규정된 건물부분과 부속의 건물은 규약으로써 공용부분으로 정할 수 있다.",
+      "quote_sha256": "eb5944cd4a01a6882cc4763736aecbe70cf3c39d3daffeb1a80e6d33ebc92649",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "집합건물의 소유 및 관리에 관한 법률",
+      "article": "제3조제4항",
+      "promulgation_number": "법률 제10204호",
+      "promulgated_on": "2010-03-31",
+      "effective_on": "2010-03-31",
+      "mst": "103953",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=103953&efYd=20100331#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 제2항과 제3항의 경우에는 공용부분이라는 취지를 등기하여야 한다.",
+      "quote_sha256": "8de62667d8d5bbd6f4daf12834f6becbf80c0f5cab25cb15b8ed4a4900a46a42",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "집합건물의 소유 및 관리에 관한 법률",
+      "article": "제3조제1항",
+      "promulgation_number": "법률 제10204호",
+      "promulgated_on": "2010-03-31",
+      "effective_on": "2010-03-31",
+      "mst": "103953",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=103953&efYd=20100331#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 여러 개의 전유부분으로 통하는 복도, 계단, 그 밖에 구조상 구분소유자 전원 또는 일부의 공용(共用)에 제공되는 건물부분은 구분소유권의 목적으로 할 수 없다.",
+      "quote_sha256": "5db5391422ac97934ce3216c9a7e9eac3888b7d8f71095c28425a8f1cf5f6b11",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "집합건물의 소유 및 관리에 관한 법률",
+      "article": "제1조본문",
+      "promulgation_number": "법률 제19282호",
+      "promulgated_on": "2023-03-28",
+      "effective_on": "2023-09-29",
+      "mst": "249285",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=249285&efYd=20230929#J1:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1동의 건물 중 구조상 구분된 여러 개의 부분이 독립한 건물로서 사용될 수 있을 때에는 그 각 부분은 이 법에서 정하는 바에 따라 각각 소유권의 목적으로 할 수 있다.",
+      "quote_sha256": "d27f80ebff1a85cf7cb68c8194ec809bb5594fda83746ba5dcf31c5a0f2de294",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "집합건물의 소유 및 관리에 관한 법률",
+      "article": "제3조제1항",
+      "promulgation_number": "법률 제19282호",
+      "promulgated_on": "2023-03-28",
+      "effective_on": "2023-09-29",
+      "mst": "249285",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=249285&efYd=20230929#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 여러 개의 전유부분으로 통하는 복도, 계단, 그 밖에 구조상 구분소유자 전원 또는 일부의 공용(共用)에 제공되는 건물부분은 구분소유권의 목적으로 할 수 없다.",
+      "quote_sha256": "5db5391422ac97934ce3216c9a7e9eac3888b7d8f71095c28425a8f1cf5f6b11",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "집합건물의 소유 및 관리에 관한 법률",
+      "article": "제3조제2항",
+      "promulgation_number": "법률 제19282호",
+      "promulgated_on": "2023-03-28",
+      "effective_on": "2023-09-29",
+      "mst": "249285",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=249285&efYd=20230929#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 제1조 또는 제1조의2에 규정된 건물부분과 부속의 건물은 규약으로써 공용부분으로 정할 수 있다.",
+      "quote_sha256": "eb5944cd4a01a6882cc4763736aecbe70cf3c39d3daffeb1a80e6d33ebc92649",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "집합건물의 소유 및 관리에 관한 법률",
+      "article": "제3조제4항",
+      "promulgation_number": "법률 제19282호",
+      "promulgated_on": "2023-03-28",
+      "effective_on": "2023-09-29",
+      "mst": "249285",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=249285&efYd=20230929#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 제2항과 제3항의 경우에는 공용부분이라는 취지를 등기하여야 한다.",
+      "quote_sha256": "8de62667d8d5bbd6f4daf12834f6becbf80c0f5cab25cb15b8ed4a4900a46a42",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제40조제2항",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J40:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 등기할 건물이 구분건물(區分建物)인 경우에 등기관은 1동 건물의 등기기록의 표제부에는 소재와 지번, 건물명칭 및 번호를 기록하고 전유부분의 등기기록의 표제부에는 건물번호를 기록하여야 한다.",
+      "quote_sha256": "460777f921fe0ac4353bb35a9b4e760e47cf927c9c7b2a270546b4cc7ca510dd",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제40조제1항제4호",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J40:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 건물의 종류, 구조와 면적. 부속건물이 있는 경우에는 부속건물의 종류, 구조와 면적도 함께 기록한다.",
+      "quote_sha256": "1d6516e69a5af2404cf8279ee38beb3437ea153e7bbf729c16d7e8e56896be0c",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제47조제1항",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "mst": "265377",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J47:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 「집합건물의 소유 및 관리에 관한 법률」 제3조제4항에 따른 공용부분(共用部分)이라는 뜻의 등기는 소유권의 등기명의인이 신청하여야 한다. 이 경우 공용부분인 건물에 소유권 외의 권리에 관한 등기가 있을 때에는 그 권리의 등기명의인의 승낙이 있어야 한다.",
+      "quote_sha256": "1c98eb137b90474a8b000556fe2bb50b9635056cc5edddefb054391656b8dfc7",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1976-04-27",
+      "case_number": "74다1244",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=74%EB%8B%A41244",
+      "retrieved_at": "2026-11-21",
+      "quote": "건물의 구조상 구분소유자의 공용으로 된 건물부분에 대하여는 현행 부동산등기법상 등기능력을 인정할 수 없다.",
+      "quote_sha256": "8499824cbfe2a1f1521090bd230e01c40e8936ec1cf47fbff78983b4b5e1c352",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2016-05-27",
+      "case_number": "2015다77212",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=2015%EB%8B%A477212",
+      "retrieved_at": "2026-11-21",
+      "quote": "구분소유권 성립 당시 공용부분이었던 부분이 집합건축물대장이나 등기부에 전유부분으로 등재되었다고 하더라도 구분소유권의 목적인 전유부분이 될 수는 없고",
+      "quote_sha256": "6144d356d8e77c5bf4dd660d42c20b5c58605de50d8fd0a8e09955192a46dfaa",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2011-04-29 시행본. 현행 기준: 2026-11-21 시행본. 판단 벡터는 ①~⑤ 순서다.",
+    "출제 당시와 현행 모두 등기대상 여부 O O O O X. ②ㆍ③은 구조상 독립성 있는 부분을 규약으로 공용화한 경우의 공용부분 표시, ④는 주된 건물에 함께 기록하는 부속건물의 표시이며 별개의 소유권 등기라는 뜻이 아니다. 구조상 공용부분은 별개 등기대상이 아니다.",
+    "국가법령정보센터에서 2026-11-21 대법원 74다1244, 2015다77212와 집합건물법 제3조 대조."
+  ],
+  "content_sha256": "0ea8abac9d7b8ec2f6da8fd9837bb2bd9906bbf6764fa557135d7886723fe412"
+}

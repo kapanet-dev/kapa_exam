@@ -1,0 +1,435 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "5ee0cbe7a382a32c3a1b31ccfc3d2edeed3e02a6fa309d8ddfbc0039a7f5ab35",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제82조제3항",
+      "promulgation_number": "대통령령 제25840호",
+      "promulgated_on": "2014-12-09",
+      "effective_on": "2015-01-01",
+      "mst": "164783",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=164783&efYd=20150101&efGubun=Y&ancYd=20141209&ancNo=25840&nwJoYnInfo=N&ancYnChk=0#J82:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 허가권자는 같은 가로구역에서 건축물의 용도 및 형태에 따라 건축물의 높이를 다르게 정할 수 있다.",
+      "quote_sha256": "e53a50bd317c2e3f54fc9660ed8e8f92e9d10366956d1968211447f7bba6b137",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제82조제2항",
+      "promulgation_number": "대통령령 제25840호",
+      "promulgated_on": "2014-12-09",
+      "effective_on": "2015-01-01",
+      "mst": "164783",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=164783&efYd=20150101&efGubun=Y&ancYd=20141209&ancNo=25840&nwJoYnInfo=N&ancYnChk=0#J82:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 허가권자는 제1항에 따라 가로구역별 건축물의 높이를 지정하려면 지방건축위원회의 심의를 거쳐야 한다. 이 경우 주민의 의견청취 절차 등은 「토지이용규제 기본법」 제8조에 따른다.",
+      "quote_sha256": "f94781a430c3982c79b3e76345fd312a7841d28666d2a86f5db26e79c810886a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제119조제1항제5호가목",
+      "promulgation_number": "대통령령 제25840호",
+      "promulgated_on": "2014-12-09",
+      "effective_on": "2015-01-01",
+      "mst": "164783",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=164783&efYd=20150101&efGubun=Y&ancYd=20141209&ancNo=25840&nwJoYnInfo=N&ancYnChk=0#J119:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 법 제60조에 따른 건축물의 높이는 전면도로의 중심선으로부터의 높이로 산정한다. 다만, 전면도로가 다음의 어느 하나에 해당하는 경우에는 그에 따라 산정한다.",
+      "quote_sha256": "e721c091eb1d543ec389d6911f3158c88484a2f92db7f9d44b0387a58ee585c3",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제82조제1항",
+      "promulgation_number": "대통령령 제25840호",
+      "promulgated_on": "2014-12-09",
+      "effective_on": "2015-01-01",
+      "mst": "164783",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=164783&efYd=20150101&efGubun=Y&ancYd=20141209&ancNo=25840&nwJoYnInfo=N&ancYnChk=0#J82:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 허가권자는 법 제60조제1항에 따라 가로구역별로 건축물의 높이를 지정ㆍ공고할 때에는 다음 각 호의 사항을 고려하여야 한다.",
+      "quote_sha256": "6b11f91a372004d43e203578b670de32cb9c60556fb18e7310daaa1c4530b370",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제82조제1항제3호",
+      "promulgation_number": "대통령령 제25840호",
+      "promulgated_on": "2014-12-09",
+      "effective_on": "2015-01-01",
+      "mst": "164783",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=164783&efYd=20150101&efGubun=Y&ancYd=20141209&ancNo=25840&nwJoYnInfo=N&ancYnChk=0#J82:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 해당 가로구역의 상ㆍ하수도 등 간선시설의 수용능력",
+      "quote_sha256": "be0f814146af0a80b9e84aeb7d4c1fa49436fc850fd727a1290626ca2b6ba27c",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제61조제2항",
+      "promulgation_number": "법률 제12968호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2015-01-06",
+      "mst": "166501",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166501&efYd=20150106&efGubun=Y&ancYd=20150106&ancNo=12968&nwJoYnInfo=N&ancYnChk=0#J61:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 다음 각 호의 어느 하나에 해당하는 공동주택(일반상업지역과 중심상업지역에 건축하는 것은 제외한다)은 채광(採光) 등의 확보를 위하여 대통령령으로 정하는 높이 이하로 하여야 한다.",
+      "quote_sha256": "a08cfe95ce7005a343b23d063628e8df54b479e7ca85ba5b7df51569b91bc122",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제61조제2항제2호",
+      "promulgation_number": "법률 제12968호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2015-01-06",
+      "mst": "166501",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166501&efYd=20150106&efGubun=Y&ancYd=20150106&ancNo=12968&nwJoYnInfo=N&ancYnChk=0#J61:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 하나의 대지에 두 동(棟) 이상을 건축하는 경우",
+      "quote_sha256": "b89d5db94474ca0ed0c752466eae2bfbf17b6ad7716b384c2d527d86f2d1f71b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제82조제3항",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2026-11-12",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291715&efYd=20261112&efGubun=Y&ancYd=20261110&ancNo=36817&nwJoYnInfo=Y&ancYnChk=0#J82:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 허가권자는 같은 가로구역에서 건축물의 용도 및 형태에 따라 건축물의 높이를 다르게 정할 수 있다.",
+      "quote_sha256": "e53a50bd317c2e3f54fc9660ed8e8f92e9d10366956d1968211447f7bba6b137",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제82조제2항",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2026-11-12",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291715&efYd=20261112&efGubun=Y&ancYd=20261110&ancNo=36817&nwJoYnInfo=Y&ancYnChk=0#J82:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 허가권자는 제1항에 따라 가로구역별 건축물의 높이를 지정하려면 지방건축위원회의 심의를 거쳐야 한다. 이 경우 주민의 의견청취 절차 등은 「토지이용규제 기본법」 제8조에 따른다.",
+      "quote_sha256": "f94781a430c3982c79b3e76345fd312a7841d28666d2a86f5db26e79c810886a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제119조제1항제5호가목",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2026-11-12",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291715&efYd=20261112&efGubun=Y&ancYd=20261110&ancNo=36817&nwJoYnInfo=Y&ancYnChk=0#J119:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 법 제60조에 따른 건축물의 높이는 전면도로의 중심선으로부터의 높이로 산정한다. 다만, 전면도로가 다음의 어느 하나에 해당하는 경우에는 그에 따라 산정한다.",
+      "quote_sha256": "e721c091eb1d543ec389d6911f3158c88484a2f92db7f9d44b0387a58ee585c3",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제82조제1항",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2026-11-12",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291715&efYd=20261112&efGubun=Y&ancYd=20261110&ancNo=36817&nwJoYnInfo=Y&ancYnChk=0#J82:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 허가권자는 법 제60조제1항에 따라 가로구역별로 건축물의 높이를 지정ㆍ공고할 때에는 다음 각 호의 사항을 고려하여야 한다.",
+      "quote_sha256": "6b11f91a372004d43e203578b670de32cb9c60556fb18e7310daaa1c4530b370",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제82조제1항제3호",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2026-11-12",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291715&efYd=20261112&efGubun=Y&ancYd=20261110&ancNo=36817&nwJoYnInfo=Y&ancYnChk=0#J82:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 해당 가로구역의 상ㆍ하수도 등 간선시설의 수용능력",
+      "quote_sha256": "be0f814146af0a80b9e84aeb7d4c1fa49436fc850fd727a1290626ca2b6ba27c",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제61조제2항",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2026-11-12",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112&efGubun=Y&ancYd=20260811&ancNo=21880&nwJoYnInfo=Y&ancYnChk=0#J61:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 다음 각 호의 어느 하나에 해당하는 공동주택(일반상업지역과 중심상업지역에 건축하는 것은 제외한다)은 채광(採光) 등의 확보를 위하여 대통령령으로 정하는 높이 이하로 하여야 한다.",
+      "quote_sha256": "a08cfe95ce7005a343b23d063628e8df54b479e7ca85ba5b7df51569b91bc122",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제61조제2항제2호",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2026-11-12",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112&efGubun=Y&ancYd=20260811&ancNo=21880&nwJoYnInfo=Y&ancYnChk=0#J61:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 하나의 대지에 두 동(棟) 이상을 건축하는 경우",
+      "quote_sha256": "b89d5db94474ca0ed0c752466eae2bfbf17b6ad7716b384c2d527d86f2d1f71b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "open_points": [
+    "진위(보기 또는 명제 순서): 당시 X X X O X / 현행 X X X O X.",
+    "출제 당시 기준: 2015-03-27 시행 법령(시험일 2015-06-27).",
+    "③은 일반적 높이 산식이 아니라 법 제60조의 특정 가로구역 높이 산정이므로 전면도로 중심선이 원칙이다."
+  ],
+  "content_sha256": "8c3ab39919a18f7cfbc40398ecb1b55d990eea24f3cd9acd25fe7167779c077b",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": []
+}

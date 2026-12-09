@@ -1,0 +1,355 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-20",
+  "original_sha256": "6e3d7a4a0dfa7c12bf42554e2c89c474762a3e9ed1c9f399392c3ed5d5fa288b",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 4,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제390조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J390:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제390조(채무불이행과 손해배상) 채무자가 채무의 내용에 좇은 이행을 하지 아니한 때에는 채권자는 손해배상을 청구할 수 있다. 그러나 채무자의 고의나 과실없이 이행할 수 없게 된 때에는 그러하지 아니하다.",
+      "quote_sha256": "753be47a8eba48a68d39404c745df08d1eab6a195efe2d865eddeca78efa8c84",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제103조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J103:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제103조(반사회질서의 법률행위) 선량한 풍속 기타 사회질서에 위반한 사항을 내용으로 하는 법률행위는 무효로 한다.",
+      "quote_sha256": "f1f1f2a7f68acc3dccbbcc03f3922a1fc1ce72792a0c1f9d1189cd8bde8665f0",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제139조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J139:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제139조(무효행위의 추인) 무효인 법률행위는 추인하여도 그 효력이 생기지 아니한다. 그러나 당사자가 그 무효임을 알고 추인한 때에는 새로운 법률행위로 본다.",
+      "quote_sha256": "2cfb8a0615da2cdef8395e2fc1fabaaf1ca51351783a5a6f9b0b8f99e9a959ff",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제110조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J110:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "③전2항의 의사표시의 취소는 선의의 제삼자에게 대항하지 못한다.",
+      "quote_sha256": "85f95621d42196ab54fffc174372b076b334715096973e858e9c769c2fdbf42d",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제140조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J140:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제140조(법률행위의 취소권자) 취소할 수 있는 법률행위는 제한능력자, 착오로 인하거나 사기ㆍ강박에 의하여 의사표시를 한 자, 그의 대리인 또는 승계인만이 취소할 수 있다.",
+      "quote_sha256": "e625b80f84ad1e2713a7205637a40c4969480cd81d4afa2b658f4875ce25f351",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "98다40459",
+      "decision_on": "1999-06-17",
+      "en_banc": true,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/%ED%8C%90%EB%A1%80/(98%EB%8B%A440459)",
+      "retrieved_at": "2026-11-20",
+      "quote": "[3] 유동적 무효의 상태에 있는 거래계약의 당사자는 상대방이 그 거래계약의 효력이 완성되도록 협력할 의무를 이행하지 아니하였음을 들어 일방적으로 유동적 무효의 상태에 있는 거래계약 자체를 해제할 수 없다.",
+      "quote_sha256": "62003b6a1d8ddfc2c682816fad14f4f396757cda06d9ebf4310ae7105c052d49",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 거래신고 등에 관한 법률",
+      "article": "제11조",
+      "promulgation_number": "법률 제20194호",
+      "promulgated_on": "2024-02-06",
+      "effective_on": "2024-05-17",
+      "mst": "259641",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=259641&efYd=20240517#J11:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "⑥ 제1항에 따른 허가를 받지 아니하고 체결한 토지거래계약은 그 효력이 발생하지 아니한다.",
+      "quote_sha256": "0718a9ace343ef6c0e81affda86305c9746fc30a5af86e2b625fdaf92cc9d44f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제118조 제6항",
+      "promulgation_number": "법률 제8820호",
+      "promulgated_on": "2007-12-27",
+      "effective_on": "2008-06-28",
+      "mst": "82302",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=82302&efYd=20080628#J118:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "⑥제1항의 규정에 의한 허가를 받지 아니하고 체결한 토지거래계약은 그 효력을 발생하지 아니한다.",
+      "quote_sha256": "350b08b70772298b86db0c1579a9334e7ef32e3a7f35b1882f14d5e3a2c208ad",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2013-11-28",
+      "case_number": "2010다91831",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=187151",
+      "retrieved_at": "2026-11-20",
+      "quote": "법인의 대표자가 한 매매계약이 법인에 대한 배임행위에 해당하고 그 매매계약 상대방이 배임행위를 유인·교사하거나 배임행위의 전 과정에 관여하는 등 배임행위에 적극 가담한 경우에는 그 매매계약이 반사회적 법률행위에 해당하여 무효로 될 수 있지만(대법원 2009. 3. 26. 선고 2006다47677 판결 참조), 이때 매매계약을 무효로 한 이유는 본인인 법인의 이익을 보호하기 위한 데에 있는 것이어서, 무효의 원인이 소멸된 후 본인인 법인의 진정한 의사로 무효임을 알고 추인한 때에는 새로운 법률행위로 그 효력이 생길 수 있다.",
+      "quote_sha256": "7bf42616afc1ad033cb37239d0c2dc4ea6cb39bedbbf3b8f79f275f86ea93fe9",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제546조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J546:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제546조(이행불능과 해제) 채무자의 책임있는 사유로 이행이 불능하게 된 때에는 채권자는 계약을 해제할 수 있다.",
+      "quote_sha256": "7673e7efee570eeb3a88324249be774cc40e9a33f2e8609a52ecda38b2b762bc",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2002-03-15",
+      "case_number": "2001다77352, 77369",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81346",
+      "retrieved_at": "2026-11-20",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "quote": "[4] 취득시효 완성 후 경료된 무효인 제3자 명의의 등기에 대하여 시효완성 당시의 소유자가 무효행위를 추인하여도 그 제3자 명의의 등기는 그 소유자의 불법행위에 제3자가 적극 가담하여 경료된 것으로서 사회질서에 반하여 무효라고 한 사례.",
+      "quote_sha256": "e56cf5d041f14935f8dcd8607a202e51de705a6aef6ab86ca6cbef72bb08692c"
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "보기 순서 ①–⑤ | 2008 원문: × × × ○ × | 2026-11-20 원문: × × × ○ × (○ 참, × 거짓).",
+    "토지거래허가의 근거는 구 국토계획법 제118조에서 부동산거래신고법 제11조로 옮겨졌다. 허가 전 계약에 대한 이 보기의 진위는 바뀌지 않는다.",
+    "④만 옳다. 포괄승계인은 사기에 따른 취소권을 승계한다. 후발적 불능은 채무불이행 문제, 사회질서 위반이 존속하면 추인만으로 치유되지 않는다. 취소는 악의 제3자에게 대항 가능하고 협력의무 위반만으로 거래허가 전 계약을 해제하지 못한다.",
+    "현행성 확인(2026-11-20): 국가법령정보센터 법령 연혁·시행본 및 판례 전체검색, 선고일 내림차순. 검색어 “유동적 무효 협력의무 해제” (총 57건). 검색 결과와 인용 판결의 판단 범위를 대조한 것으로, 모든 후속 판결이 없다는 뜻은 아니다.",
+    "버전 대조(MST): 민법 79107 → 284415, 부동산 거래신고 등에 관한 법률 현행 259641.",
+    "공포 후 미시행인 부동산거래신고법의 시행예정본(2026-12-09·12-17, 2027-06-17·09-09)도 비교했다. 이 보기에 적용하는 제11조 문언은 현행과 같다.",
+    "작성자 조치: ① 귀책사유 있는 후발적 불능은 제546조상 해제 사유이지 당연무효가 아니다. ②는 2010다91831이 제103조 위반 매매에서도 무효 원인의 소멸과 진정한 추인을 요구한다는 판시로 판단했다. 무효를 알았다는 것만으로 충분하다는 ②는 ×다.",
+    "해결 확인(3차) — 독립 검토(2차): ② 2010다91831의 발췌는 특정 배임형 계약에서 무효 원인이 소멸하고 본인이 진정으로 추인한 경우의 긍정례다. 보기의 무조건적 추인을 배제하려면 무효 원인이 남아 있는 경우의 효력을 직접 밝힌 근거 또는 문언 한정이 필요하다. (해결: 2001다77352, 77369 요지 [4]는 시효완성자의 권리를 배제하려는 행위에 제3자가 적극 가담하여 추인 후에도 무효라고 판시한다. ②의 무조건적 명제에 대한 반례다. 무효 원인이 사라진 2010다91831은 보조로 구별했다.)",
+    "출제 기준일 미확정. 2008년 당시 법과 2026-11-20 시행법을 구분해 판단했다."
+  ],
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "f0ab394834346e2a74718dcec18e1a7834b9f9684db0521fc66bff41c4b45202"
+}

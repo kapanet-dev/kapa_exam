@@ -1,0 +1,499 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "09def5c86ed6d56e54eaf32fe77a326239703eb02182c7343dbeb49678eb3ff4",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "e9ae7c357af8a7434adb2694e00b5aee841d4528709bd595b6fd59339d2dce48",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제6조제1항",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820#J6:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 국유재산은 그 용도에 따라 행정재산과 일반재산으로 구분한다.",
+      "quote_sha256": "ec32d536d1c24c11da0c82e101c8e22599fe5b024818b58fb6d520a2bb9ad293",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제6조제1항",
+      "promulgation_number": "법률 제11821호",
+      "promulgated_on": "2013-05-28",
+      "effective_on": "2014-01-01",
+      "mst": "140543",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140543&efYd=20140101#J6:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 국유재산은 그 용도에 따라 행정재산과 일반재산으로 구분한다.",
+      "quote_sha256": "ec32d536d1c24c11da0c82e101c8e22599fe5b024818b58fb6d520a2bb9ad293",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제6조제2항제1호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820#J6:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 공용재산: 국가가 직접 사무용ㆍ사업용 또는 공무원의 주거용(직무 수행을 위하여 필요한 경우로서 대통령령으로 정하는 경우로 한정한다)으로 사용하거나 대통령령으로 정하는 기한까지 사용하기로 결정한 재산",
+      "quote_sha256": "ef350e82cd9003dae392957cb9bccefbe974844d97637f706114826abe347b63",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제6조제2항제1호",
+      "promulgation_number": "법률 제11821호",
+      "promulgated_on": "2013-05-28",
+      "effective_on": "2014-01-01",
+      "mst": "140543",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140543&efYd=20140101#J6:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 공용재산: 국가가 직접 사무용ㆍ사업용 또는 공무원의 주거용(직무 수행을 위하여 필요한 경우로서 대통령령으로 정하는 경우로 한정한다)으로 사용하거나 대통령령으로 정하는 기한까지 사용하기로 결정한 재산",
+      "quote_sha256": "ef350e82cd9003dae392957cb9bccefbe974844d97637f706114826abe347b63",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제4조제2항제1호",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288713&efYd=20260820#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 대통령 관저",
+      "quote_sha256": "476d09bb434d610cce4a4bda21d49754160f9f0d4601502495ca05462fb02d1e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제4조제2항제1호",
+      "promulgation_number": "대통령령 제25279호",
+      "promulgated_on": "2014-03-24",
+      "effective_on": "2014-03-24",
+      "mst": "152412",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=152412&efYd=20140324#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 대통령 관저",
+      "quote_sha256": "476d09bb434d610cce4a4bda21d49754160f9f0d4601502495ca05462fb02d1e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제4조제2항제5호",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288713&efYd=20260820#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 비상근무에 종사하는 사람에게 제공되는 해당 근무지의 구내 또는 이와 인접한 장소에 설치된 주거용 시설",
+      "quote_sha256": "11551f52ead58ca32c4f7e2ce887cd2e057c2fded861f16117a9c453acabaf5c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제4조제2항제5호",
+      "promulgation_number": "대통령령 제25279호",
+      "promulgated_on": "2014-03-24",
+      "effective_on": "2014-03-24",
+      "mst": "152412",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=152412&efYd=20140324#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 비상근무에 종사하는 사람에게 제공되는 해당 근무지의 구내 또는 이와 인접한 장소에 설치된 주거용 시설",
+      "quote_sha256": "11551f52ead58ca32c4f7e2ce887cd2e057c2fded861f16117a9c453acabaf5c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제6조제2항제3호",
+      "promulgation_number": "법률 제21344호",
+      "promulgated_on": "2026-02-19",
+      "effective_on": "2026-08-20",
+      "mst": "283349",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283349&efYd=20260820#J6:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 기업용재산: 정부기업이 직접 사무용ㆍ사업용 또는 그 기업에 종사하는 직원의 주거용(직무 수행을 위하여 필요한 경우로서 대통령령으로 정하는 경우로 한정한다)으로 사용하거나 대통령령으로 정하는 기한까지 사용하기로 결정한 재산",
+      "quote_sha256": "33db352634c09e97949fd6d84538ec76244a3856a6b719dd01f32b8890af5047",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법",
+      "article": "제6조제2항제3호",
+      "promulgation_number": "법률 제11821호",
+      "promulgated_on": "2013-05-28",
+      "effective_on": "2014-01-01",
+      "mst": "140543",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140543&efYd=20140101#J6:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 기업용재산: 정부기업이 직접 사무용ㆍ사업용 또는 그 기업에 종사하는 직원의 주거용(직무 수행을 위하여 필요한 경우로서 대통령령으로 정하는 경우로 한정한다)으로 사용하거나 대통령령으로 정하는 기한까지 사용하기로 결정한 재산",
+      "quote_sha256": "33db352634c09e97949fd6d84538ec76244a3856a6b719dd01f32b8890af5047",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제4조제3항",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288713&efYd=20260820#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 법 제6조제2항제3호에서 “대통령령으로 정하는 경우”란 제2항제4호부터 제6호까지에 해당하는 목적으로 사용하거나 사용하려는 경우를 말한다.",
+      "quote_sha256": "cdf98ef0678ab05aea52bd804580b7eea933ba9efc09bb6b512958ff9e532414",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제4조제3항",
+      "promulgation_number": "대통령령 제25279호",
+      "promulgated_on": "2014-03-24",
+      "effective_on": "2014-03-24",
+      "mst": "152412",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=152412&efYd=20140324#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 법 제6조제2항제3호에서 “대통령령으로 정하는 경우”란 제2항제4호부터 제6호까지에 해당하는 목적으로 사용하거나 사용하려는 경우를 말한다.",
+      "quote_sha256": "cdf98ef0678ab05aea52bd804580b7eea933ba9efc09bb6b512958ff9e532414",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제4조제2항제4호",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288713&efYd=20260820#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 원래의 근무지와 다른 지역에서 근무하게 되는 사람 또는 인사명령에 의하여 지역을 순환하여 근무하는 사람에게 제공되는 주거용 시설",
+      "quote_sha256": "6e03d1c93a4108d8d51c07f4f9011c2a31c1bac2b29a27170720e16b1b0d4de6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제4조제2항제4호",
+      "promulgation_number": "대통령령 제25279호",
+      "promulgated_on": "2014-03-24",
+      "effective_on": "2014-03-24",
+      "mst": "152412",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=152412&efYd=20140324#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 원래의 근무지와 다른 지역에서 근무하게 되는 사람 또는 인사명령에 의하여 지역을 순환하여 근무하는 사람에게 제공되는 주거용 시설",
+      "quote_sha256": "6e03d1c93a4108d8d51c07f4f9011c2a31c1bac2b29a27170720e16b1b0d4de6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제4조제4항",
+      "promulgation_number": "대통령령 제36578호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-20",
+      "mst": "288713",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288713&efYd=20260820#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 법 제6조제2항제4호에서 “그 밖의 필요에 따라 국가가 보존하는 재산”이란 국가가 보존할 필요가 있다고 총괄청이 결정한 재산을 말한다.",
+      "quote_sha256": "55d1980f1a6d36fd034a5bfedff7b9557eeaecec0a8ecc55614cb5206e78b8da",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "국유재산법 시행령",
+      "article": "제4조제4항",
+      "promulgation_number": "대통령령 제25279호",
+      "promulgated_on": "2014-03-24",
+      "effective_on": "2014-03-24",
+      "mst": "152412",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=152412&efYd=20140324#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "④ 법 제6조제2항제4호에서 “그 밖의 필요에 따라 국가가 보존하는 재산”이란 국가가 보존할 필요가 있다고 총괄청이 결정한 재산을 말한다.",
+      "quote_sha256": "55d1980f1a6d36fd034a5bfedff7b9557eeaecec0a8ecc55614cb5206e78b8da",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "두 시점 풀이(2014-03-28 시행법 / 2026-11-21 시행법; O=참, X=거짓): X X X O X / X X X O X."
+  ]
+}

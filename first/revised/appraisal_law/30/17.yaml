@@ -1,0 +1,433 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "a743df673a90d4fab3f60bcafb9438bb1ee335f6e086afa99c09a4b2c146a811",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제11조제1항",
+      "promulgation_number": "법률 제14839호",
+      "promulgated_on": "2017-07-26",
+      "effective_on": "2017-07-26",
+      "mst": "195234",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=195234&efYd=20170726&target=law&type=XML&OC=law",
+      "quote": "① 개별공시지가에 이의가 있는 자는 그 결정ㆍ공시일부터 30일 이내에 서면으로 시장ㆍ군수 또는 구청장에게 이의를 신청할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "1187071bfa41316358ee697e5926024037b90259f72cfb8355d75db2444f483e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제12조",
+      "promulgation_number": "법률 제14839호",
+      "promulgated_on": "2017-07-26",
+      "effective_on": "2017-07-26",
+      "mst": "195234",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=195234&efYd=20170726&target=law&type=XML&OC=law",
+      "quote": "제12조(개별공시지가의 정정) 시장ㆍ군수 또는 구청장은 개별공시지가에 틀린 계산, 오기, 표준지 선정의 착오, 그 밖에 대통령령으로 정하는 명백한 오류가 있음을 발견한 때에는 지체 없이 이를 정정하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "a510b948029bcf4a618ea981b287f88a307be9693fdaf3d744a9f54dd273b080",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제13조제1항",
+      "promulgation_number": "법률 제14839호",
+      "promulgated_on": "2017-07-26",
+      "effective_on": "2017-07-26",
+      "mst": "195234",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=195234&efYd=20170726&target=law&type=XML&OC=law",
+      "quote": "① 관계 공무원 또는 부동산가격공시업무를 의뢰받은 자(이하 \"관계공무원등\"이라 한다)는 제3조제4항에 따른 표준지가격의 조사ㆍ평가 또는 제10조제4항에 따른 토지가격의 산정을 위하여 필요한 때에는 타인의 토지에 출입할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "38d922e9a4d34c193cee01d70fff089cff1773f8bf9d2cae778aefde27aa33b6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제13조제2항",
+      "promulgation_number": "법률 제14839호",
+      "promulgated_on": "2017-07-26",
+      "effective_on": "2017-07-26",
+      "mst": "195234",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=195234&efYd=20170726&target=law&type=XML&OC=law",
+      "quote": "② 관계공무원등이 제1항에 따라 택지 또는 담장이나 울타리로 둘러싸인 타인의 토지에 출입하고자 할 때에는 시장ㆍ군수 또는 구청장의 허가(부동산가격공시업무를 의뢰 받은 자에 한정한다)를 받아 출입할 날의 3일 전에 그 점유자에게 일시와 장소를 통지하여야 한다. 다만, 점유자를 알 수 없거나 부득이한 사유가 있는 경우에는 그러하지 아니하다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "794092ac30d88aba73078f99d6189fd3f27f76f328c61a5f0106495f42f8e70a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제13조제3항",
+      "promulgation_number": "법률 제14839호",
+      "promulgated_on": "2017-07-26",
+      "effective_on": "2017-07-26",
+      "mst": "195234",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=195234&efYd=20170726&target=law&type=XML&OC=law",
+      "quote": "③ 일출 전ㆍ일몰 후에는 그 토지의 점유자의 승인 없이 택지 또는 담장이나 울타리로 둘러싸인 타인의 토지에 출입할 수 없다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "6f54016e37c17b1dcb8e5a26fcde6ca22704fdf120e00ab633324519cc91594f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제14조",
+      "promulgation_number": "법률 제14839호",
+      "promulgated_on": "2017-07-26",
+      "effective_on": "2017-07-26",
+      "mst": "195234",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=195234&efYd=20170726&target=law&type=XML&OC=law",
+      "quote": "제14조(개별공시지가의 결정ㆍ공시비용의 보조) 제10조에 따른 개별공시지가의 결정ㆍ공시에 소요되는 비용은 대통령령으로 정하는 바에 따라 그 일부를 국고에서 보조할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "dec790f3dc3ccb4e7610089ddc2ea536dc0c97c3a39e085f72cff92eb821fcc7",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제24조",
+      "promulgation_number": "대통령령 제29395호",
+      "promulgated_on": "2018-12-18",
+      "effective_on": "2018-12-18",
+      "mst": "205892",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=205892&efYd=20181218&target=law&type=XML&OC=law",
+      "quote": "제24조(개별공시지가 결정ㆍ공시비용의 보조) 법 제14조에 따라 국고에서 보조할 수 있는 비용은 개별공시지가의 결정ㆍ공시에 드는 비용의 50퍼센트 이내로 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "0c589ef92e38c344d68ba965d1b651b8d3f4fd16c2bd9b04bbd53d3c45b0bb61",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제11조제1항",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=law&type=XML&OC=law",
+      "quote": "① 개별공시지가에 이의가 있는 자는 그 결정ㆍ공시일부터 30일 이내에 서면으로 시장ㆍ군수 또는 구청장에게 이의를 신청할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "1187071bfa41316358ee697e5926024037b90259f72cfb8355d75db2444f483e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제12조",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=law&type=XML&OC=law",
+      "quote": "제12조(개별공시지가의 정정) 시장ㆍ군수 또는 구청장은 개별공시지가에 틀린 계산, 오기, 표준지 선정의 착오, 그 밖에 대통령령으로 정하는 명백한 오류가 있음을 발견한 때에는 지체 없이 이를 정정하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "a510b948029bcf4a618ea981b287f88a307be9693fdaf3d744a9f54dd273b080",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제13조제1항",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=law&type=XML&OC=law",
+      "quote": "① 관계 공무원 또는 부동산가격공시업무를 의뢰받은 자(이하 \"관계공무원등\"이라 한다)는 제3조제4항에 따른 표준지가격의 조사ㆍ평가 또는 제10조제4항에 따른 토지가격의 산정을 위하여 필요한 때에는 타인의 토지에 출입할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "38d922e9a4d34c193cee01d70fff089cff1773f8bf9d2cae778aefde27aa33b6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제13조제2항",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=law&type=XML&OC=law",
+      "quote": "② 관계공무원등이 제1항에 따라 택지 또는 담장이나 울타리로 둘러싸인 타인의 토지에 출입하고자 할 때에는 시장ㆍ군수 또는 구청장의 허가(부동산가격공시업무를 의뢰 받은 자에 한정한다)를 받아 출입할 날의 3일 전에 그 점유자에게 일시와 장소를 통지하여야 한다. 다만, 점유자를 알 수 없거나 부득이한 사유가 있는 경우에는 그러하지 아니하다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "794092ac30d88aba73078f99d6189fd3f27f76f328c61a5f0106495f42f8e70a",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제13조제3항",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=law&type=XML&OC=law",
+      "quote": "③ 일출 전ㆍ일몰 후에는 그 토지의 점유자의 승인 없이 택지 또는 담장이나 울타리로 둘러싸인 타인의 토지에 출입할 수 없다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "6f54016e37c17b1dcb8e5a26fcde6ca22704fdf120e00ab633324519cc91594f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률",
+      "article": "제14조",
+      "promulgation_number": "법률 제17459호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-12-10",
+      "mst": "219361",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=219361&efYd=20201210&target=law&type=XML&OC=law",
+      "quote": "제14조(개별공시지가의 결정ㆍ공시비용의 보조) 제10조에 따른 개별공시지가의 결정ㆍ공시에 소요되는 비용은 대통령령으로 정하는 바에 따라 그 일부를 국고에서 보조할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "dec790f3dc3ccb4e7610089ddc2ea536dc0c97c3a39e085f72cff92eb821fcc7",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 가격공시에 관한 법률 시행령",
+      "article": "제24조",
+      "promulgation_number": "대통령령 제35947호",
+      "promulgated_on": "2025-12-30",
+      "effective_on": "2026-01-02",
+      "mst": "281273",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=281273&efYd=20260102&target=law&type=XML&OC=law",
+      "quote": "제24조(개별공시지가 결정ㆍ공시비용의 보조) 법 제14조에 따라 국고에서 보조할 수 있는 비용은 개별공시지가의 결정ㆍ공시에 드는 비용의 50퍼센트 이내로 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "0c589ef92e38c344d68ba965d1b651b8d3f4fd16c2bd9b04bbd53d3c45b0bb61",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "aebda4f49cccc14ca360a5fda0a653a19451b9e674aaf14565e93ea580c3e1ca",
+  "open_points": [
+    "두 시점 풀이(2019-03-02 시험일 시행본 → 2026-11-21 시행본; O=참·해당, X=거짓·비해당, ?=직접 근거 미완): OOXOO → OOXOO. ③ 허가는 가격공시업무 수임자에 한정하며 관계 공무원은 그 허가의 대상이 아니다."
+  ]
+}

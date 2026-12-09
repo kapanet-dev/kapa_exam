@@ -1,0 +1,231 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "2f79e5ac97867e0949e87e8f5bb048ba5708a8fed1d678605d4948d48f05117f",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 2,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제141조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J141:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "취소된 법률행위는 처음부터 무효인 것으로 본다. 다만, 제한능력자는 그 행위로 인하여 받은 이익이 현존하는 한도에서 상환(償還)할 책임이 있다.",
+      "quote_sha256": "c7305576f0df7fad5a4045745f3c8b64045f1095d2b7de7c60bfeb78c1bc4fe1",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제141조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J141:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "취소한 법률행위는 처음부터 무효인 것으로 본다. 그러나 무능력자는 그 행위로 인하여 받은 이익이 현존하는 한도에서 상환할 책임이 있다.",
+      "quote_sha256": "89adf445d9d99844e99060a0c0ab45bdc085666e0ce1694bd3d02c2f704a23ca",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-01-15",
+      "case_number": "2008다58367",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=124869",
+      "retrieved_at": "2026-11-21",
+      "quote": "원고와 피고 조합 사이의 이 사건 대출거래약정과 근저당권설정계약은 의사능력이 흠결된 상태에서 체결된 것으로서 무효",
+      "quote_sha256": "f27686171ae9eea6bc266e85915364a1ad1c04cf1f43ebeba039f64654279154",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-01-15",
+      "case_number": "2008다58367",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=124869",
+      "retrieved_at": "2026-11-21",
+      "quote": "무능력자의 책임을 제한하는 민법 제141조 단서는 부당이득에 있어 수익자의 반환범위를 정한 민법 제748조의 특칙으로서 무능력자의 보호를 위해 그 선의·악의를 묻지 아니하고 반환범위를 현존 이익에 한정시키려는 데 그 취지가 있으므로, 의사능력의 흠결을 이유로 법률행위가 무효가 되는 경우에도 유추적용되어야 할 것이나, 법률상 원인 없이 타인의 재산 또는 노무로 인하여 이익을 얻고 그로 인하여 타인에게 손해를 가한 경우에 그 취득한 것이 금전상의 이득인 때에는 그 금전은 이를 취득한 자가 소비하였는가의 여부를 불문하고 현존하는 것으로 추정되므로, 위 이익이 현존하지 아니함은 이를 주장하는 자, 즉 의사무능력자 측에 입증책임이 있다.",
+      "quote_sha256": "3ca85fc8cfed1b525f6a1bef4fe188417e543d61fe06588f67c8fa015157c721",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-01-15",
+      "case_number": "2008다58367",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=124869",
+      "retrieved_at": "2026-11-21",
+      "quote": "의사무능력자가 자신이 소유하는 부동산에 근저당권을 설정해 주고 금융기관으로부터 금원을 대출받아 이를 제3자에게 대여한 사안에서, 대출로써 받은 이익이 위 제3자에 대한 대여금채권 또는 부당이득반환채권의 형태로 현존하므로, 금융기관은 대출거래약정 등의 무효에 따른 원상회복으로서 위 대출금 자체의 반환을 구할 수는 없더라도 현존 이익인 위 채권의 양도를 구할 수 있다고 본 사례.",
+      "quote_sha256": "6a4edc45c96b805263257d544b16000bfebfded1c3dc54a71ef79119b1e1f6d6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-01-15",
+      "case_number": "2008다58367",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=124869",
+      "retrieved_at": "2026-11-21",
+      "quote": "원심이 인정한 사실과 기록에 의하면, 이 사건 대출금 5,000만 원은 소외 1이 이를 받아 아들 소외 2의 사업자금에 모두 사용한 뒤 소외 2를 차용인으로, 소외 1을 연대보증인으로 한 차용증을 원고에게 교부한 바 있으나 현재는 그 원리금을 제대로 변제하기 어려운 형편인 것으로 보이는바, 원고가 회수가능성 등을 고려하지 않은 채 경솔하게 분수에 맞지 않는 대여행위를 한 것은 금전을 낭비한 것과 다를 바 없어 위 대출금 자체는 이미 모두 소비하였다고 볼 것이지만, 소외 1 또는 소외 2에 대하여 대여금채권 또는 부당이득반환채권(위 대여행위 역시 원고의 의사무능력을 이유로 무효가 될 여지가 있어 보인다) 등을 가지고 있는 이상 원고가 이 사건 대출로써 받은 이익은 그와 같은 채권의 형태로 현존한다 할 것이므로, 피고 조합은 이 사건 대출거래약정 등의 무효에 따른 원상회복으로서 위 대출금 자체의 반환을 구할 수는 없다 하더라도 현존 이익인 위 채권의 양도를 구할 수는 있다 할 것이고, 공평의 관념과 신의칙에 비추어 볼 때 원고의 위 채권양도 의무와 피고 조합의 이 사건 근저당권설정등기말소 의무는 동시이행관계에 있다고 보아야 할 것이다.",
+      "quote_sha256": "6b863bb22db0997cd7b08e8aab4f8598137aea2c25a19fd2ef4acef0dc83e4b1",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "제주지방법원",
+      "decision_on": "1998-11-14",
+      "case_number": "98나680",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=222073",
+      "retrieved_at": "2026-11-21",
+      "quote": "의사무능력자가 한 행위의 법적 효력(무효) 및 표의자가 법률행위 당시 의사무능력 상태에 있었는지 여부의 판단 기준",
+      "quote_sha256": "7cd044f0d9ae6ac3ca3843c5f2de46c2733eede6b492a68b7bd948a5e9bce8ef",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "content_sha256": "7394c9ad446bceea6a3aa340fc7d180b97c449a222415461738fae37bcb2021d",
+  "open_points": [
+    "원문 판단(①–⑤) | 2010-04-30(공고일): 참 · 거짓 · 참 · 참 · 참 | 2026-11-21: 참 · 거짓 · 참 · 참 · 참.",
+    "확인 경로(2026-11-21): 국가법령정보센터 판례 원문·쟁점 검색. 대조 사건: 2008다58367.",
+    "보충 대조(2026-11-21, 국가법령정보센터): ⑤는 丙에 대한 대여 당시에도 甲이 의사무능력 상태였다는 독립 전제다. 98나680의 일반 판시는 이 전제의 법적 효과를 정한다. 2008다58367이 실제 재대여를 무효로 확정했다는 뜻은 아니다."
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "068d19307c00dc695b359856d5b8169354223c2d1735625f2f1800cdba1f5a02",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "공인중개사법 시행령",
+      "article": "제20조제1항",
+      "promulgation_number": "대통령령 제36590호",
+      "promulgated_on": "2026-08-18",
+      "effective_on": "2026-08-28",
+      "mst": "288933",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288933&efYd=20260828#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①법 제23조제1항의 규정에 따른 전속중개계약의 유효기간은 3월로 한다. 다만, 당사자간에 다른 약정이 있는 경우에는 그 약정에 따른다.",
+      "quote_sha256": "0305326d9c25c22f56cf364afffbb279bddb8d4c98d145ca8a110ea1e2b43a3f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공인중개사법 시행령",
+      "article": "제20조제1항",
+      "promulgation_number": "대통령령 제32306호",
+      "promulgated_on": "2021-12-31",
+      "effective_on": "2021-12-31",
+      "mst": "238663",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=238663&efYd=20211231#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①법 제23조제1항의 규정에 따른 전속중개계약의 유효기간은 3월로 한다. 다만, 당사자간에 다른 약정이 있는 경우에는 그 약정에 따른다.",
+      "quote_sha256": "0305326d9c25c22f56cf364afffbb279bddb8d4c98d145ca8a110ea1e2b43a3f",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "content_sha256": "6c9c18bd2b56a43777378518b191c663d771305e4974222b07d4110b8fc65dea",
+  "open_points": [
+    "시험일과 기준일 양시점 진위: ×○○○○. 약정이 없는 전속중개계약은 양 판본 모두 3월."
+  ],
+  "theory_targets": [
+    {
+      "target": "choice:1",
+      "reason": "순가 초과분의 귀속에 관한 계약 유형의 정의이다."
+    },
+    {
+      "target": "choice:2",
+      "reason": "일반중개계약의 비독점 의뢰 구조라는 교과 개념이다."
+    },
+    {
+      "target": "choice:4",
+      "reason": "공동중개계약의 협업 방식이라는 교과 개념이다."
+    },
+    {
+      "target": "choice:5",
+      "reason": "독점중개계약에서 의뢰인의 직접 거래에도 중개보수가 생긴다는 유형 정의이다."
+    }
+  ]
+}

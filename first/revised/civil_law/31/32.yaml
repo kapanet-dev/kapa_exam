@@ -1,0 +1,296 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "7459b0fb3ad6b68898870e1949d284814de7c73e8e94e08d0a9f4d53a1d93459",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-09-08",
+      "case_number": "92다18184",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202856",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 종중재산이 여러 사람에게 명의신탁된 경우 그 수탁인들 상호간에는 형식상 공유관계가 성립한다.",
+      "quote_sha256": "4ab9804a3b112bfaee8d8c8ee26b94b82c60de1c1f8220a07dcc9e7e0e92c2d1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2002-03-15",
+      "case_number": "2001다61654",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81343",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 부동산실권리자명의등기에관한법률에 의하면, 이른바 3자간 등기명의신탁의 경우 같은 법에서 정한 유예기간 경과에 의하여 기존 명의신탁약정과 그에 의한 등기가 무효로 되고 그 결과 명의신탁된 부동산은 매도인 소유로 복귀하므로, 매도인은 명의수탁자에게 무효인 그 명의 등기의 말소를 구할 수 있게 되고, 한편 같은 법은 매도인과 명의신탁자 사이의 매매계약의 효력을 부정하는 규정을 두고 있지 아니하여 유예기간 경과 후로도 매도인과 명의신탁자 사이의 매매계약은 여전히 유효하므로, 명의신탁자는 매도인에 대하여 매매계약에 기한 소유권이전등기를 청구할 수 있고, 그 소유권이전등기청구권을 보전하기 위하여 매도인을 대위하여 명의수탁자에게 무효인 그 명의 등기의 말소를 구할 수도 있다.",
+      "quote_sha256": "e92bf52ba4769efe7f11682543ef91770c6f5ff4667f641bae60ab4d6cdc366b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2013-01-24",
+      "case_number": "2011다99498",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=167451",
+      "retrieved_at": "2026-11-21",
+      "quote": "부동산 실권리자명의 등기에 관한 법률(이하 ‘부동산실명법’이라 한다) 제8조 제2호는 ‘배우자 명의로 부동산에 관한 물권을 등기한 경우’로서 조세포탈, 강제집행의 면탈 또는 법령상 제한의 회피를 목적으로 하지 아니하는 경우에는 그 명의신탁약정과 그 약정에 기하여 행하여진 물권변동을 무효로 보는 위 법률 제4조 등을 적용하지 아니한다고 규정하고 있다. 명의신탁을 받은 사람이 사망하면 그 명의신탁관계는 재산상속인과의 사이에 그대로 존속한다고 할 것인데, 부동산실명법 제8조 제2호의 문언상 명의신탁약정에 따른 명의신탁등기의 성립 시점에 부부관계가 존재할 것을 요구하고 있을 뿐 부부관계의 존속을 그 효력 요건으로 삼고 있지 아니한 점, 부동산실명법상 제8조 제2호에 따라 일단 유효한 것으로 인정된 부부간 명의신탁에 대하여 그 후 배우자 일방의 사망 등으로 부부관계가 해소되었음을 이유로 이를 다시 무효화하는 별도의 규정이 존재하지 아니하는 점, 부부간 명의신탁이라 하더라도 조세포탈 등 목적이 없는 경우에 한하여 위 조항이 적용되는 것이므로 부부관계가 해소된 이후에 이를 그대로 유효로 인정하더라도 새삼 부동산실명법의 입법 취지가 훼손될 위험성은 크지 아니한 점 등에 비추어 보면, 부동산실명법 제8조 제2호에 따라 부부간 명의신탁이 일단 유효한 것으로 인정되었다면 그 후 배우자 일방의 사망으로 부부관계가 해소되었다 하더라도 그 명의신탁약정은 사망한 배우자의 다른 상속인과의 관계에서도 여전히 유효하게 존속한다고 보아야 한다.",
+      "quote_sha256": "6de1a745a9893045cb91d6373e3e601dcc616298e70c9be4aec05e64aa8304fc",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2002-03-15",
+      "case_number": "2001다61654",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81343",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 명의수탁자가 신탁부동산을 임의로 매각처분한 경우, 특별한 사정이 없는 한 그 매수인은 유효하게 소유권을 취득하게 되는바, 명의신탁약정 및 이에 따라 행하여진 등기에 의한 부동산에 관한 물권변동을 무효로 하는 부동산실권리자명의등기에관한법률이 시행되기 이전에 매도인이 명의신탁자의 요구에 따라 명의수탁자 앞으로 등기명의를 이전하여 주었다면, 매도인에게 매매계약의 체결이나 그 이행에 관하여 어떠한 귀책사유가 있다고 보기 어려우므로, 자신의 편의를 위하여 명의수탁자 앞으로의 등기이전을 요구한 명의신탁자가 자신의 귀책사유로 같은 법에서 정한 유예기간이 지나도록 실명등기를 하지 아니한 사정에 기인하여 매도인에 대하여 매매대금의 반환을 구하거나, 명의신탁자 앞으로 재차 소유권이전등기를 경료할 것을 요구하는 것은 신의칙상 허용되지 아니하고, 따라서 매도인으로서는 명의수탁자가 신탁부동산을 타에 처분하였다고 하더라도, 명의수탁자로부터 그 소유명의를 회복하기 전까지는 명의신탁자에 대하여 신의칙 내지 민법 제536조 제1항 본문의 규정에 의하여 이와 동시이행의 관계에 있는 매매대금 반환채무의 이행을 거절할 수 있고, 한편 명의신탁자의 소유권이전등기청구도 허용되지 아니하므로, 결국 매도인으로서는 명의수탁자의 처분행위로 인하여 손해를 입은 바가 없다.",
+      "quote_sha256": "897b2ec3bfd8bd8c4324f60fd6de0377ba82114a8d222c4498b56a84b2ef6395",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 실권리자명의 등기에 관한 법률",
+      "article": "제2조제1호",
+      "promulgation_number": "법률 제4944호",
+      "promulgated_on": "1995-03-30",
+      "effective_on": "1995-07-01",
+      "mst": "215759",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=215759&efYd=20200324#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. “명의신탁약정”(名義信託約定)이란 부동산에 관한 소유권이나 그 밖의 물권(이하 “부동산에 관한 물권”이라 한다)을 보유한 자 또는 사실상 취득하거나 취득하려고 하는 자[이하 “실권리자”(實權利者)라 한다]가 타인과의 사이에서 대내적으로는 실권리자가 부동산에 관한 물권을 보유하거나 보유하기로 하고 그에 관한 등기(가등기를 포함한다. 이하 같다)는 그 타인의 명의로 하기로 하는 약정[위임ㆍ위탁매매의 형식에 의하거나 추인(追認)에 의한 경우를 포함한다]을 말한다. 다만, 다음 각 목의 경우는 제외한다.",
+      "quote_sha256": "60a18fb37c11cbf85c8f08b3d469547d59a023276f5c03760d1b5db8580ebf40",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=3672&efYd=19950701#J2:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 실권리자명의 등기에 관한 법률",
+      "article": "제2조제1호가목",
+      "promulgation_number": "법률 제4944호",
+      "promulgated_on": "1995-03-30",
+      "effective_on": "1995-07-01",
+      "mst": "215759",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=215759&efYd=20200324#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 채무의 변제를 담보하기 위하여 채권자가 부동산에 관한 물권을 이전(移轉)받거나 가등기하는 경우",
+      "quote_sha256": "98d75c470f4e531de0d76e72ab924c86f11913891bb3866382d63957a007fe98",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision",
+      "permalink": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=3672&efYd=19950701#J2:0"
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산 실권리자명의 등기에 관한 법률",
+      "article": "제4조제3항",
+      "promulgation_number": "법률 제4944호",
+      "promulgated_on": "1995-03-30",
+      "effective_on": "1995-07-01",
+      "mst": "215759",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=215759&efYd=20200324#J4:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 제1항 및 제2항의 무효는 제3자에게 대항하지 못한다.",
+      "quote_sha256": "8de78d358be659ce60e9b03b7ad7a9205f4427c57f845ada7053aa3446896e26",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2016-05-19",
+      "case_number": "2014도6992",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=182326",
+      "retrieved_at": "2026-11-21",
+      "quote": "그런데 부동산을 매수한 명의신탁자가 자신의 명의로 소유권이전등기를 하지 아니하고 명의수탁자와 맺은 명의신탁약정에 따라 매도인에게서 바로 명의수탁자에게 중간생략의 소유권이전등기를 마친 경우, 부동산 실권리자명의 등기에 관한 법률(이하 ‘부동산실명법’이라 한다) 제4조 제2항 본문에 의하여 명의수탁자 명의의 소유권이전등기는 무효이고, 신탁부동산의 소유권은 매도인이 그대로 보유하게 된다. 따라서 명의신탁자로서는 매도인에 대한 소유권이전등기청구권을 가질 뿐 신탁부동산의 소유권을 가지지 아니하고, 명의수탁자 역시 명의신탁자에 대하여 직접 신탁부동산의 소유권을 이전할 의무를 부담하지는 아니하므로, 신탁부동산의 소유자도 아닌 명의신탁자에 대한 관계에서 명의수탁자가 횡령죄에서 말하는 ‘타인의 재물을 보관하는 자’의 지위에 있다고 볼 수는 없다. 명의신탁자가 매매계약의 당사자로서 매도인을 대위하여 신탁부동산을 이전받아 취득할 수 있는 권리 기타 법적 가능성을 가지고 있기는 하지만, 명의신탁자가 이러한 권리 등을 보유하였음을 이유로 명의신탁자를 사실상 또는 실질적 소유권자로 보아 민사상 소유권이론과 달리 횡령죄가 보호하는 신탁부동산의 소유자라고 평가할 수는 없다. 명의수탁자에 대한 관계에서 명의신탁자를 사실상 또는 실질적 소유권자라고 형법적으로 평가하는 것은 부동산실명법이 명의신탁약정을 무효로 하고 있음에도 불구하고 무효인 명의신탁약정에 따른 소유권의 상대적 귀속을 인정하는 것과 다름이 없어서 부동산실명법의 규정과 취지에 명백히 반하여 허용될 수 없다.",
+      "quote_sha256": "21c4df124a62c6a0abcab00b738109c77eb62a76579caa4436337f7d5c2680b1",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고 제2020-053호로 연기된 2020-06-13 시험 시행일 현재 시행 중인 법률을 적용한다(당초 3월 7일이 아님). 원정답 4.",
+    "⑤의 매수인이 명의수탁자로부터 사는 제3자임을 분명히 해야 한다. 악의의 매도인이 명의수탁자에게 매도하는 계약명의신탁과 결과가 반대다.",
+    "판단 순서 ①②③④⑤ (O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 2020-06-13 OOOXO / 2026-11-21 OOOXO.",
+    "2026-11-21 국가법령정보센터의 공식 원문을 대조한 작성자 초안이다. 쟁점별로 확인한 범위이며 후속 판결을 망라한 독립 검증은 아니다.",
+    "다듬기 후보(선택): 매도인은 수탁자이고 매수인은 신탁관계 외부의 제3자임을 밝힌다. 철회 이유: 명의수탁자가 계약 상대방이고 등기를 받은 사람이 매수인이라고 이미 정해져 있어 매도·매수인을 뒤바꿔 읽을 수 없다.",
+    "제정 제2조제1호 단서 가목부터 채무의 변제를 담보하려고 채권자가 물권을 이전받거나 가등기하는 경우는 명의신탁약정에서 제외했다. 2010년 정의 규정의 문구 정비로 새로 생긴 예외가 아니다."
+  ],
+  "content_sha256": "30464cd399383a8468a4175b332cfa8214c0dd23cccb41bca1f242777e03bbab"
+}

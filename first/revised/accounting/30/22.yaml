@@ -1,0 +1,436 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "4077211fca051c168310597490a5518cb91b7cc9fb11ef766452313f2c68d8ab",
+  "context_sha256": "138f94e47fced621c8b02402698c7a70dce4bd85e4cb9717be9e14bcdc7dc351",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.5",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이러한 선택은 최초 인식시점에만 가능하며 이후에 취소\n할 수 없다",
+      "quote_sha256": "c56f99f533dcbf7f1252b2c99aa9ab0ddf1551a7fa220d7b4a1ebbb2ff24b5d0",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.5",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "후속적인 공정가치 변동을 기타포괄손익으로 표시할\n수 있다.",
+      "quote_sha256": "036bdeb2a27b87b947e35fc46290234d33ed4257965dabe92dc1709f1beb1563",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.4.4",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "해당 금융자산의 총 장부금액을 직접 줄인다.",
+      "quote_sha256": "1d97b17022e61a4f969c572a9c7b810e6bb598a75386c878c7d707eeab048930",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.6.4",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "기타포괄손익으로 인식한다.",
+      "quote_sha256": "b519de724055b40db48069c32af468629073179952523bd808aae834d77aa5c6",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "4.1.1",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "다음 두 가지 사항 모두\n에 근거하여 금융자산이 후속적으로 상각후원가, 기타포괄손익-공\n정가치, 당기손익-공정가치로 측정되도록 분류한다.",
+      "quote_sha256": "bab4f2f17033f2a605ec44cf1e73ffc3b2a369e88c25f5cd04aa992d8a256715",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "4.1.1⑴",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "금융자산의 관리를 위한 사업모형",
+      "quote_sha256": "02a3acdfc3df67c339ecfc49ebee6a36244df86b13c5fb96c181c3de9ad77265",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "4.1.1⑵",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "금융자산의 계약상 현금흐름 특성",
+      "quote_sha256": "650a10724f630ce3e5fdd81a777854ab9e3f6fbe599ab33bf92d94fbefaac421",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.5.8",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993105&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "기대신용손실액(또는 환입액)은 손상차손\n         (환입)으로 당기손익에 인식한다.",
+      "quote_sha256": "bde687a8554a6a962bdf69d5ef6779e8ff942d1ba8aef0c900105c37aab23705",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.5",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=3887&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "이러한 선택은 최초 인식시점에만 가능하며 이후에 취소\n할 수 없다",
+      "quote_sha256": "c56f99f533dcbf7f1252b2c99aa9ab0ddf1551a7fa220d7b4a1ebbb2ff24b5d0",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.7.5",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=3887&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "후속적인 공정가치 변동을 기타포괄손익으로 표시할\n수 있다.",
+      "quote_sha256": "036bdeb2a27b87b947e35fc46290234d33ed4257965dabe92dc1709f1beb1563",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.4.4",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=3887&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "해당 금융자산의 총 장부금액을 직접 줄인다.",
+      "quote_sha256": "1d97b17022e61a4f969c572a9c7b810e6bb598a75386c878c7d707eeab048930",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.6.4",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=3887&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "기타포괄손익으로 인식한다.",
+      "quote_sha256": "b519de724055b40db48069c32af468629073179952523bd808aae834d77aa5c6",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "4.1.1⑴",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=3887&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "금융자산의 관리를 위한 사업모형",
+      "quote_sha256": "02a3acdfc3df67c339ecfc49ebee6a36244df86b13c5fb96c181c3de9ad77265",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "4.1.1⑵",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=3887&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "금융자산의 계약상 현금흐름 특성",
+      "quote_sha256": "650a10724f630ce3e5fdd81a777854ab9e3f6fbe599ab33bf92d94fbefaac421",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1109",
+      "paragraph": "5.5.8",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=3887&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "기대신용손실액(또는 환입액)은 손상차손(환입)으로 당기손익에 인식한다.",
+      "quote_sha256": "27183dfea38cffacb599f689bee5b236dbcaed8be19816acb9a13ec858b81696",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 적용시점: 2019-03-02 (시험일). 00.tex 대조: 역년, 상장기업 K-IFRS 계속 적용, 주어진 원가·수치 중요, 미제시 사항·법인세효과는 원칙적으로 배제.",
+    "양 시점 ①③④⑤ 거짓, ② 참(기본 분류 원칙). 비단기 지분 FVOCI 선택, 불회수 시 직접 제각, 손상차손·환입 당기손익, AC→FVOCI 차액 OCI. FVPL 지정·지분 선택권은 별도 예외이며 ②의 기본 원칙과 구분.",
+    "당시부터 제1115호·제1109호·제1116호 시행(각각 C1, 한7.1.1, C1). 개정 전 개념체계 적용.",
+    "한국회계기준원 당시 시행중 통합본: https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=3887&fileSeq=1 (표준번호별 PDF).",
+    "판본 대조 — 제1109호 4.1.1·5.4.4·5.5.8·5.6.4·5.7.5는 2019-01-28 KASB 통합본과 현행에서 확인했다. 7.1.1의 2018-01-01 적용 문언이며, 2026년 개정으로 추가·개정된 분류·측정 적용지침 및 전자지급 규정과 구별한다."
+  ],
+  "content_sha256": "4dc7bcb455f89ee71036026e519ae88a38cd4355e6749a5eb858f636f4ed6f93"
+}

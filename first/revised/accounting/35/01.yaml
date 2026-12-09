@@ -1,0 +1,299 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "72d2dcc2121298d19e92839d592fc5e317e2519ea85065f259f281c0616ee7f8",
+  "context_sha256": "a766fd5402a9b22322897e711551064d1f1092286816318257a1ccadb682170d",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "5.15",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "경제적효익의 유입가능성이나 유출가능성이 낮더라도 자산이나\n부채가 존재할 수 있다",
+      "quote_sha256": "0e19455affd20174a937565a8a3ebf0f771151f5e380f521dc9e01ec6b5a7649",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "6.5",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "부채가 발생하거나 인수\n할 때의 역사적 원가는 발생시키거나 인수하면서 수취한 대가에\n서 거래원가를 차감한 가치이다.",
+      "quote_sha256": "a783614717cc7caeb946daf837239c056708a175d0554dc8b83ccbd9c60c30a8",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "6.30",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "소비되는 자산의 원가에 대한 정보와 수취한 대가에 대한 정보는\n예측가치를 가질 수 있다.",
+      "quote_sha256": "aee11da3f1ce16ea2a495fb910a44f635b5e6e2585692497c28a84fc2cb0dee4",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "6.41",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "가격 변동이 유의\n적일 경우, 현행원가를 기반으로 한 이익은 역사적 원가를 기반으\n로 한 이익보다 미래 이익을 예측하는 데 더 유용할 수 있다.",
+      "quote_sha256": "5998934a0ea6968ca4f7c602a8960b9c948833ef42ecb5807f5b1d8b3f843cf2",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "2.19",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "합\n리적인 추정치의 사용은 재무정보의 작성에 필수적인 부분이며,\n추정치가 명확하고 정확하게 기술되고 설명되는 한 정보의 유용\n성을 저해하지 않는다.",
+      "quote_sha256": "2650b13e4631bcbf065ff4b7cbc62838e91b3ee0afc05e7c3df68518487fb3fd",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "5.15",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9839&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "경제적효익의 유입가능성이나 유출가능성이 낮더라도 자산이나\n부채가 존재할 수 있다",
+      "quote_sha256": "0e19455affd20174a937565a8a3ebf0f771151f5e380f521dc9e01ec6b5a7649",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "6.5",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9839&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "부채가 발생하거나 인수\n할 때의 역사적 원가는 발생시키거나 인수하면서 수취한 대가에\n서 거래원가를 차감한 가치이다.",
+      "quote_sha256": "a783614717cc7caeb946daf837239c056708a175d0554dc8b83ccbd9c60c30a8",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "6.30",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9839&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "소비되는 자산의 원가에 대한 정보와 수취한 대가에 대한 정보는\n예측가치를 가질 수 있다.",
+      "quote_sha256": "aee11da3f1ce16ea2a495fb910a44f635b5e6e2585692497c28a84fc2cb0dee4",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "6.41",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9839&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "가격 변동이 유의\n적일 경우, 현행원가를 기반으로 한 이익은 역사적 원가를 기반으\n로 한 이익보다 미래 이익을 예측하는 데 더 유용할 수 있다.",
+      "quote_sha256": "5998934a0ea6968ca4f7c602a8960b9c948833ef42ecb5807f5b1d8b3f843cf2",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "2.19",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9839&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "합\n리적인 추정치의 사용은 재무정보의 작성에 필수적인 부분이며,\n추정치가 명확하고 정확하게 기술되고 설명되는 한 정보의 유용\n성을 저해하지 않는다.",
+      "quote_sha256": "2650b13e4631bcbf065ff4b7cbc62838e91b3ee0afc05e7c3df68518487fb3fd",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "출제 기준 2024-04-06(시험일): 2023-06-21 게시 판본. 현행 기준 2026-11-21: 2018년 개정 개념체계(2020-01-01 적용; 제1008호 54F 대조).",
+    "두 시점 ①○ ②× ③○ ④○ ⑤○. 부채의 최초 역사적 원가는 수취한 대가에서 거래원가를 차감한 금액이다.",
+    "판본 대조 — 당시 KASB 수정목록 23-1 개념체계와 현행의 2.19·5.15·6.5·6.30·6.41을 확인했다. 2020-01-01은 제1008호 54F에 따른 작성자 적용 시점이다."
+  ],
+  "content_sha256": "0cff448745f49c9f62c24d58ebaee3dedc84a74cdd0ff87976f1ec0fcee2e64f"
+}

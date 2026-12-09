@@ -1,0 +1,189 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "4f8f9d8f4acfabbead29ba5243326f21108f58f8d8541e8a465914688207553b",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2010-01-28",
+      "case_number": "2009다61193",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=143610",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 건물 소유자가 현실적으로 건물이나 그 부지를 점거하고 있지 않더라도 그 부지를 점유한다고 보아야 하는지 여부(적극) 및 미등기건물을 양수하여 건물에 대한 사실상의 처분권을 보유하게 된 양수인이 그 건물의 부지도 함께 점유하는지 여부(적극)",
+      "quote_sha256": "e91f59dd6a3f957b953c46fabb26ed7e895ba4c01bae3cadd93366e8942c045c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-09-22",
+      "case_number": "92다22602, 22619(반소)",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202789",
+      "retrieved_at": "2026-11-21",
+      "quote": "상속에 의하여 점유권을 취득한 경우에는 상속인은 새로운 권원에 의하여 자기 고유의 점유를 개시하지 않는 한 피상속인의 점유를 떠나 자기만의 점유를 주장할 수 없다.",
+      "quote_sha256": "7b2ef551f1bbbbba73053962c6a4a47e4d8ba761f8693792a807022d2968fb0a",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2020-05-28",
+      "case_number": "2020다202562",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=226357",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 시효취득의 요건인 점유에 간접점유가 포함되는지 여부(적극) 및 간접점유를 인정하기 위해서는 ‘점유매개관계’가 필요한지 여부(적극)",
+      "quote_sha256": "cff80142b9f71e2e6c32e2785ed01827bc62a462254b1b4f828ed273f605a683",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "서울고등법원",
+      "decision_on": "1980-02-08",
+      "case_number": "79나1601",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=237303",
+      "retrieved_at": "2026-11-21",
+      "quote": "민법 제204조 제1항의 이른바 \"점유의 침탈\"이라 함은 점유자가 그 의사에 의하지 아니하고 물건의 점유를 잃게 되는 경우를 지칭하고 임의로 점유를 이전하는 경우에는 비록 타인의 기망이나 강박에 의한 하자있는 의사에 의한 경우에도, 다른 특별한 사정(강박의 경우, 그 강박의 정도가 표의자의 의사결정의 자유를 완전히 잃게 할 정도로 강한 경우등)이 없는 이상, 점유의 침탈이라 할 수 없다.",
+      "quote_sha256": "a87bd469a36abd384a7b3bc87c42d1087094b60dc54208926d72a784525c4e5a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2010-12-09",
+      "case_number": "2008다71575",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=147393",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 국가 또는 상위 지방자치단체가 법령의 규정 등에 의하여 그 권한의 일부를 하위 지방자치단체의 장에게 기관위임을 함으로써 하위 지방자치단체의 장이 수임관청으로서 그 사무처리를 위하여 도로의 부지가 된 토지를 점유하는 경우, 일반적으로 간접점유의 요건이 되는 점유매개관계는 법률행위뿐만 아니라 법령의 규정 등에 의하여도 설정될 수 있는 점, 사무귀속의 주체인 위임관청은 법령의 개정 등에 의한 기관위임의 종결로 수임관청에게 그 점유의 반환을 요구할 수 있는 지위에 있는 점 등에 비추어, 위임관청은 법령의 규정 등을 점유매개관계로 하여 법령상 관리청인 수임관청 또는 그가 속하는 지방자치단체가 직접점유하는 도로의 부지를 간접점유한다고 보아야 한다.",
+      "quote_sha256": "6e192355bc7223696564e330084ce795a836d40ca82f90eebc3f94532536e872",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 4번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 OOOXO / 2026-11-21 OOOXO.",
+    "간접점유도 취득시효의 점유가 될 수 있고 법령으로도 점유매개관계가 성립한다. 기망으로 스스로 점유를 넘긴 경우는 침탈이 아니다."
+  ],
+  "content_sha256": "71164855406768e91994c2ca8fce7ab3535166c10c129dfb126fac5c1ec6cfa9"
+}

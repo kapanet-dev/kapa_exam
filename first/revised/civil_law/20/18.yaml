@@ -1,0 +1,144 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "as_of": "2026-11-20",
+  "revision": 1,
+  "issue_history": [],
+  "original_sha256": "b76fcffc5fada84f803a1aabbd8b20d9e3126577f976d9c579d9c7debef88a2a",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "52f136193ff3ef66f7265d76194a17e456835a3edb9c42c360bca130856fe15d",
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2000-03-10",
+      "case_number": "99다63350",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=229851",
+      "retrieved_at": "2026-11-20",
+      "quote": "[2] 민법 제197조에 의하여 점유자는 선의로 점유한 것으로 추정되고, 권원 없는 점유였음이 밝혀졌다고 하여 곧 그 동안의 점유에 대한 선의의 추정이 깨어졌다고 볼 것은 아니다.",
+      "quote_sha256": "16f82e1c1ec1a2e47c437e7ae51036fb747188f28696b5cd1e8a4e2ce57c4920",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2000-03-10",
+      "case_number": "99다63350",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=229851",
+      "retrieved_at": "2026-11-20",
+      "quote": "[1] 민법 제201조 제1항은 \"선의의 점유자는 점유물의 과실을 취득한다.\"라고 규정하고 있는바, 여기서 선의의 점유자라 함은 과실수취권을 포함하는 권원이 있다고 오신한 점유자를 말하고, 다만 그와 같은 오신을 함에는 오신할 만한 정당한 근거가 있어야 한다.",
+      "quote_sha256": "cc486ebf54d77a9ca1d88c69b230f164776ae25b01787483618dcd1482b564ed",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제203조 제1항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J203:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "①점유자가 점유물을 반환할 때에는 회복자에 대하여 점유물을 보존하기 위하여 지출한 금액 기타 필요비의 상환을 청구할 수 있다. 그러나 점유자가 과실을 취득한 경우에는 통상의 필요비는 청구하지 못한다.",
+      "quote_sha256": "c47e41ef182e2305a1517875e9728547dc35707458e61f99c76e433aaf46d13f",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제203조 제2항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J203:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "②점유자가 점유물을 개량하기 위하여 지출한 금액 기타 유익비에 관하여는 그 가액의 증가가 현존한 경우에 한하여 회복자의 선택에 좇아 그 지출금액이나 증가액의 상환을 청구할 수 있다.",
+      "quote_sha256": "4c0c9ba6a82b759dbdc8877e14cb9ed82a3558d78f90caff537ddede65261c5d",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "명제 ㄱ–ㄹ | 2009 원문(출제 의도): × ○ × ○ | 기준일 원문: × ○ × ○ (○ 참, × 거짓).",
+    "ㄱ 무권원으로 판명되었다는 사실만으로 과거의 선의 추정이 깨지지 않는다. ㄴ 과실수취권까지 있다고 믿을 정당한 근거가 필요하다. ㄷ 과실 취득 시에는 통상 필요비를, ㄹ 증가액이 남지 않은 경우에는 유익비를 청구하지 못한다.",
+    "현행성 탐색(2026-11-20): 국가법령정보센터 판례 전체검색. 검색어: 선의 점유 오신 정당한 근거 권원. 검색 결과의 부재 자체를 근거로 삼지 않았다.",
+    "민법 연혁 대조: 2008. 1. 1. 시행본과 2026. 3. 17. 시행본의 제203조 (같은 문언)."
+  ]
+}

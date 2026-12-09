@@ -1,0 +1,534 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "667cd5412e259f9a0ed8cc812ed84cc6e6eb0a74dc10b82353485349176cfaed",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제20234호",
+      "promulgated_on": "2024-02-06",
+      "effective_on": "2003-01-01",
+      "mst": "259883",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=259883&efYd=20240807&target=eflaw&type=XML&OC=law",
+      "article": "제51조제1항",
+      "quote": "① 국토교통부장관, 시ㆍ도지사, 시장 또는 군수는 다음 각 호의 어느 하나에 해당하는 지역의 전부 또는 일부에 대하여 지구단위계획구역을 지정할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "0360c03c311c45be610418827718c7b19fc92a5e03f63d2e3adb3bb6e702a7de",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "article": "제51조제1항",
+      "quote": "① 국토교통부장관, 시ㆍ도지사, 시장 또는 군수는 다음 각 호의 어느 하나에 해당하는 지역의 전부 또는 일부에 대하여 지구단위계획구역을 지정할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "0360c03c311c45be610418827718c7b19fc92a5e03f63d2e3adb3bb6e702a7de",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제20234호",
+      "promulgated_on": "2024-02-06",
+      "effective_on": "2003-01-01",
+      "mst": "259883",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=259883&efYd=20240807&target=eflaw&type=XML&OC=law",
+      "article": "제51조제1항제8호",
+      "quote": "8. 개발제한구역ㆍ도시자연공원구역ㆍ시가화조정구역 또는 공원에서 해제되는 구역, 녹지지역에서 주거ㆍ상업ㆍ공업지역으로 변경되는 구역과 새로 도시지역으로 편입되는 구역 중 계획적인 개발 또는 관리가 필요한 지역",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "e19260f1a1aac1314d53db84f64b0d36a3b13ae20c8658d557364d1a5cbb1c74",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "article": "제51조제1항제8호",
+      "quote": "8. 개발제한구역ㆍ도시자연공원구역ㆍ시가화조정구역 또는 공원에서 해제되는 구역, 녹지지역에서 주거ㆍ상업ㆍ공업지역으로 변경되는 구역과 새로 도시지역으로 편입되는 구역 중 계획적인 개발 또는 관리가 필요한 지역",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "e19260f1a1aac1314d53db84f64b0d36a3b13ae20c8658d557364d1a5cbb1c74",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제20234호",
+      "promulgated_on": "2024-02-06",
+      "effective_on": "2003-01-01",
+      "mst": "259883",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=259883&efYd=20240807&target=eflaw&type=XML&OC=law",
+      "article": "제52조제3항",
+      "quote": "③ 지구단위계획구역에서는 제76조부터 제78조까지의 규정과 「건축법」 제42조ㆍ제43조ㆍ제44조ㆍ제60조 및 제61조, 「주차장법」 제19조 및 제19조의2를 대통령령으로 정하는 범위에서 지구단위계획으로 정하는 바에 따라 완화하여 적용할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "a4807e6f570bd8c1db534093a7effbe5d029fb9b352f02dcbebd0258c99a8c51",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "article": "제52조제3항",
+      "quote": "③ 지구단위계획구역에서는 제76조부터 제78조까지의 규정과 「건축법」 제42조ㆍ제43조ㆍ제44조ㆍ제60조 및 제61조, 「주차장법」 제19조 및 제19조의2를 대통령령으로 정하는 범위에서 지구단위계획으로 정하는 바에 따라 완화하여 적용할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "a4807e6f570bd8c1db534093a7effbe5d029fb9b352f02dcbebd0258c99a8c51",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제35221호",
+      "promulgated_on": "2025-01-21",
+      "effective_on": "2003-01-01",
+      "mst": "268499",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=268499&efYd=20250121&target=eflaw&type=XML&OC=law",
+      "article": "제46조제6항",
+      "quote": "⑥지구단위계획구역의 지정목적이 다음 각호의 1에 해당하는 경우에는 법 제52조제3항의 규정에 의하여 지구단위계획으로 「주차장법」 제19조제3항의 규정에 의한 주차장 설치기준을 100퍼센트까지 완화하여 적용할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "3441c0d064c19f5e8046778614fa12c0ba0519d49349bb82aa9c252fc5d4ff46",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J46:0",
+      "article": "제46조제6항",
+      "quote": "⑥지구단위계획구역의 지정목적이 다음 각호의 1에 해당하는 경우에는 법 제52조제3항의 규정에 의하여 지구단위계획으로 「주차장법」 제19조제3항의 규정에 의한 주차장 설치기준을 100퍼센트까지 완화하여 적용할 수 있다.",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "3441c0d064c19f5e8046778614fa12c0ba0519d49349bb82aa9c252fc5d4ff46",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제35221호",
+      "promulgated_on": "2025-01-21",
+      "effective_on": "2003-01-01",
+      "mst": "268499",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=268499&efYd=20250121&target=eflaw&type=XML&OC=law",
+      "article": "제46조제6항제1호",
+      "quote": "1. 한옥마을을 보존하고자 하는 경우",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "fe8be4c10dd05ce20b7d7e2316b43192da29d47b85172fa7b373420772ac62e6",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J46:0",
+      "article": "제46조제6항제1호",
+      "quote": "1. 한옥마을을 보존하고자 하는 경우",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "fe8be4c10dd05ce20b7d7e2316b43192da29d47b85172fa7b373420772ac62e6",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제35221호",
+      "promulgated_on": "2025-01-21",
+      "effective_on": "2003-01-01",
+      "mst": "268499",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=268499&efYd=20250121&target=eflaw&type=XML&OC=law",
+      "article": "제46조제8항",
+      "quote": "⑧도시지역에 개발진흥지구를 지정하고 당해 지구를 지구단위계획구역으로 지정한 경우에는 법 제52조제3항에 따라 지구단위계획으로 「건축법」 제60조에 따라 제한된 건축물높이의 120퍼센트 이내에서 높이제한을 완화하여 적용할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "2282870cb05d02b5c57c2fc97c7cba11facc8f844b5f707ce9664032dc08d638",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J46:0",
+      "article": "제46조제8항",
+      "quote": "⑧도시지역에 개발진흥지구를 지정하고 당해 지구를 지구단위계획구역으로 지정한 경우에는 법 제52조제3항에 따라 지구단위계획으로 「건축법」 제60조에 따라 제한된 건축물높이의 120퍼센트 이내에서 높이제한을 완화하여 적용할 수 있다.",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "2282870cb05d02b5c57c2fc97c7cba11facc8f844b5f707ce9664032dc08d638",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제20234호",
+      "promulgated_on": "2024-02-06",
+      "effective_on": "2016-02-12",
+      "mst": "259883",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=259883&efYd=20240807&target=eflaw&type=XML&OC=law",
+      "article": "제53조제2항",
+      "quote": "② 지구단위계획(제26조제1항에 따라 주민이 입안을 제안한 것에 한정한다)에 관한 도시ㆍ군관리계획결정의 고시일부터 5년 이내에 이 법 또는 다른 법률에 따라 허가ㆍ인가ㆍ승인 등을 받아 사업이나 공사에 착수하지 아니하면 그 5년이 된 날의 다음날에 그 지구단위계획에 관한 도시ㆍ군관리계획결정은 효력을 잃는다. 이 경우 지구단위계획과 관련한 도시ㆍ군관리계획결정에 관한 사항은 해당 지구단위계획구역 지정 당시의 도시ㆍ군관리계획으로 환원된 것으로 본다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "0e4fec35ee716adfd5d38f4ad40153e794ce4d2dfd182826f1a98f74e32efae7",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2016-02-12",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "article": "제53조제2항",
+      "quote": "② 지구단위계획(제26조제1항에 따라 주민이 입안을 제안한 것에 한정한다)에 관한 도시ㆍ군관리계획결정의 고시일부터 5년 이내에 이 법 또는 다른 법률에 따라 허가ㆍ인가ㆍ승인 등을 받아 사업이나 공사에 착수하지 아니하면 그 5년이 된 날의 다음날에 그 지구단위계획에 관한 도시ㆍ군관리계획결정은 효력을 잃는다. 이 경우 지구단위계획과 관련한 도시ㆍ군관리계획결정에 관한 사항은 해당 지구단위계획구역 지정 당시의 도시ㆍ군관리계획으로 환원된 것으로 본다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "0e4fec35ee716adfd5d38f4ad40153e794ce4d2dfd182826f1a98f74e32efae7",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제20234호",
+      "promulgated_on": "2024-02-06",
+      "effective_on": "2003-01-01",
+      "mst": "259883",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=259883&efYd=20240807&target=eflaw&type=XML&OC=law",
+      "article": "제50조",
+      "quote": "제50조(지구단위계획구역 및 지구단위계획의 결정) 지구단위계획구역 및 지구단위계획은 도시ㆍ군관리계획으로 결정한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "26c1160daf6955897c9d213e48b64d73c81c9131ba4d92093015d740b3155b20",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "article": "제50조",
+      "quote": "제50조(지구단위계획구역 및 지구단위계획의 결정) 지구단위계획구역 및 지구단위계획은 도시ㆍ군관리계획으로 결정한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "26c1160daf6955897c9d213e48b64d73c81c9131ba4d92093015d740b3155b20",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 4,
+  "issue_history": [],
+  "open_points": [
+    "두 시점 진위(O/X): 시험일 2025-04-05 ①=X ②=X ③=O ④=X ⑤=X; 기준일 2026-11-21 ①=X ②=X ③=O ④=X ⑤=X. 양 시점 정답 3번.",
+    "한옥마을은 주차 기준 완화, 도시지역 개발진흥지구는 높이 120% 이내 완화, 주민제안 계획의 실효 시 종전 계획으로 환원.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "시행일 | basis[1] | 국토의 계획 및 이용에 관한 법률 제51조제1항 | choice:1:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 담당 중앙부처 장관·시도지사의 지역 지정 원칙과 제정 시점부터 지정대상 목록이 존재. 보기의 논점에 한해 후속 지정권자 추가와 구분. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835427&chrClsCd=010202",
+    "시행일 | basis[2] | 국토의 계획 및 이용에 관한 법률 제51조제1항 | choice:1:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 담당 중앙부처 장관·시도지사의 지역 지정 원칙과 제정 시점부터 지정대상 목록이 존재. 보기의 논점에 한해 후속 지정권자 추가와 구분. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835427&chrClsCd=010202",
+    "시행일 | basis[3] | 국토의 계획 및 이용에 관한 법률 제51조제1항제8호 | choice:1:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 제정법 제51조제1항제10호에서 개발제한구역·시가화조정구역에서 해제되어 계획적 관리가 필요한 구역을 지정대상으로 규정. 후속 호 이동 및 도시자연공원구역 추가와 구별. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835427&chrClsCd=010202",
+    "시행일 | basis[4] | 국토의 계획 및 이용에 관한 법률 제51조제1항제8호 | choice:1:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 제정법 제51조제1항제10호에서 개발제한구역·시가화조정구역에서 해제되어 계획적 관리가 필요한 구역을 지정대상으로 규정. 후속 호 이동 및 도시자연공원구역 추가와 구별. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835427&chrClsCd=010202",
+    "시행일 | basis[5] | 국토의 계획 및 이용에 관한 법률 제52조제3항 | choice:2:historical,choice:3:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 지구단위계획으로 건축법상 높이 및 주차장법상 주차기준을 완화할 수 있게 제정. 제8974호는 건축법 인용 번호 등을 옮겼으나 이 위임은 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835429&chrClsCd=010202",
+    "시행일 | basis[6] | 국토의 계획 및 이용에 관한 법률 제52조제3항 | choice:2:auxiliary,choice:3:auxiliary | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 제정법 제52조제3항에서 지구단위계획에 의한 관계 법률의 건축제한 등 완화 적용 근거를 규정했다.",
+    "시행일 | basis[7] | 국토의 계획 및 이용에 관한 법률 시행령 제46조제6항 | choice:2:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 제정령 당시 제46조제5항은 한옥마을 주차장 기준 100%까지 완화, 제7항은 개발진흥지구 높이 120% 이내 완화를 규정. 두 규칙은 항 번호 이동 뒤에도 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380051&chrClsCd=010202",
+    "시행일 | basis[8] | 국토의 계획 및 이용에 관한 법률 시행령 제46조제6항 | choice:2:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 제정령 당시 제46조제5항은 한옥마을 주차장 기준 100%까지 완화, 제7항은 개발진흥지구 높이 120% 이내 완화를 규정. 두 규칙은 항 번호 이동 뒤에도 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380051&chrClsCd=010202",
+    "시행일 | basis[9] | 국토의 계획 및 이용에 관한 법률 시행령 제46조제6항제1호 | choice:2:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 같은 계보 조문연혁의 제정령부터 인용한 판단 문언이 이어짐. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380051&chrClsCd=010202",
+    "시행일 | basis[10] | 국토의 계획 및 이용에 관한 법률 시행령 제46조제6항제1호 | choice:2:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 같은 계보 조문연혁의 제정령부터 인용한 판단 문언이 이어짐. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380051&chrClsCd=010202",
+    "시행일 | basis[11] | 국토의 계획 및 이용에 관한 법률 시행령 제46조제8항 | choice:3:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 제정령 당시 제46조제5항은 한옥마을 주차장 기준 100%까지 완화, 제7항은 개발진흥지구 높이 120% 이내 완화를 규정. 두 규칙은 항 번호 이동 뒤에도 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380051&chrClsCd=010202",
+    "시행일 | basis[12] | 국토의 계획 및 이용에 관한 법률 시행령 제46조제8항 | choice:3:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 제정령 당시 제46조제5항은 한옥마을 주차장 기준 100%까지 완화, 제7항은 개발진흥지구 높이 120% 이내 완화를 규정. 두 규칙은 항 번호 이동 뒤에도 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380051&chrClsCd=010202",
+    "시행일 | basis[13] | 국토의 계획 및 이용에 관한 법률 제53조제2항 | choice:4:historical | 2016-02-12 | 법률 제13475호 부칙 제1조 본문 및 제2조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=173840 | 주민제안 지구단위계획의 5년간 미착수시 다음날 실효 규정 신설. 부칙 제2조는 시행 후 결정에 적용.",
+    "시행일 | basis[14] | 국토의 계획 및 이용에 관한 법률 제53조제2항 | choice:4:direct | 2016-02-12 | 법률 제13475호 부칙 제1조 본문 및 제2조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=173840 | 주민제안 지구단위계획의 5년간 미착수시 다음날 실효 규정 신설. 부칙 제2조는 시행 후 결정에 적용.",
+    "시행일 | basis[15] | 국토의 계획 및 이용에 관한 법률 제50조 | choice:5:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 제50조에서 두 사항을 도시관리계획으로 결정. 제10599호의 도시ㆍ군관리계획 명칭 정비는 기본계획이 아닌 관리계획이라는 보기 판정을 바꾸지 않음.",
+    "시행일 | basis[16] | 국토의 계획 및 이용에 관한 법률 제50조 | choice:5:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 제50조에서 두 사항을 도시관리계획으로 결정. 제10599호의 도시ㆍ군관리계획 명칭 정비는 기본계획이 아닌 관리계획이라는 보기 판정을 바꾸지 않음.",
+    "독립 검토 — model:gpt-6.2-astra가 판단 규범의 시행일, 부칙·연혁 및 정답을 대조하여 수락했다."
+  ],
+  "content_sha256": "e557478b665f624424d05809a000a46080a2c83b6697b9284e8460ae1d73e8c0"
+}

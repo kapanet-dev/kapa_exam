@@ -1,0 +1,102 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "2b961d25881e810aa8efc8cea5b0b6e7024d59391606813f0c3adf8b41275821",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-01-15",
+      "case_number": "2008다58367",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=124869",
+      "retrieved_at": "2026-11-21",
+      "quote": "[3] 의사무능력자가 자신이 소유하는 부동산에 근저당권을 설정해 주고 금융기관으로부터 금원을 대출받아 이를 제3자에게 대여한 사안에서, 대출로써 받은 이익이 위 제3자에 대한 대여금채권 또는 부당이득반환채권의 형태로 현존하므로, 금융기관은 대출거래약정 등의 무효에 따른 원상회복으로서 위 대출금 자체의 반환을 구할 수는 없더라도 현존 이익인 위 채권의 양도를 구할 수 있다고 본 사례.",
+      "quote_sha256": "0c8ca6462c5a2813459bbd0363cd35832392c075962853c02cafeace197fe037",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-01-15",
+      "case_number": "2008다58367",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=124869",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 무능력자의 책임을 제한하는 민법 제141조 단서는 부당이득에 있어 수익자의 반환범위를 정한 민법 제748조의 특칙으로서 무능력자의 보호를 위해 그 선의·악의를 묻지 아니하고 반환범위를 현존 이익에 한정시키려는 데 그 취지가 있으므로, 의사능력의 흠결을 이유로 법률행위가 무효가 되는 경우에도 유추적용되어야 할 것이나, 법률상 원인 없이 타인의 재산 또는 노무로 인하여 이익을 얻고 그로 인하여 타인에게 손해를 가한 경우에 그 취득한 것이 금전상의 이득인 때에는 그 금전은 이를 취득한 자가 소비하였는가의 여부를 불문하고 현존하는 것으로 추정되므로, 위 이익이 현존하지 아니함은 이를 주장하는 자, 즉 의사무능력자 측에 입증책임이 있다.",
+      "quote_sha256": "21d7713fadafe3d1067464b1ca32d1416a5b830a494c359e0c5e143da0cded8c",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제35회 시험일 2024-04-06 시행법을 적용한다. 공식 정답 5.",
+    "ㄱㄴㄷ 순서(O 참·해당, X 거짓·비해당, ? 직접 판단 유보). 시험일: O O O / 2026-11-21: O O O.",
+    "대출금을 제3자에게 다시 빌려 준 사안에서 은행이 구할 수 있는 것은 현존하는 채권의 양도이다.",
+    "2026-11-21 국가법령정보센터의 사건번호·쟁점별 조회와 상세 판결문에서 확인한 범위이다. 후속 판례의 전수 확인은 아니다."
+  ],
+  "content_sha256": "108bac05ce646785d6f5e57ce507e90d2a2ba3e4ac9ccd8ddac4da6e301b9853"
+}

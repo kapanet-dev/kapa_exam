@@ -1,0 +1,276 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "6bd2559781b0c88842d4be282cfb09a645bb73c47f8a0c402bf8e3163bca7a59",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제211조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J211:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "소유자는 법률의 범위내에서 그 소유물을 사용, 수익, 처분할 권리가 있다.",
+      "quote_sha256": "07069f902dc7654777f0e28a03aaf8ce5b59d6566bb0f795ec5df3e7468ad886",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제211조",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J211:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "소유자는 법률의 범위내에서 그 소유물을 사용, 수익, 처분할 권리가 있다.",
+      "quote_sha256": "07069f902dc7654777f0e28a03aaf8ce5b59d6566bb0f795ec5df3e7468ad886",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제253조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J253:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "유실물은 법률에 정한 바에 의하여 공고한 후 6개월 내에 그 소유자가 권리를 주장하지 아니하면 습득자가 그 소유권을 취득한다.",
+      "quote_sha256": "926be508627ca881e681b945d88fcd608209a8be6f1ef7fd9a852cb08ceaf68d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제253조",
+      "promulgation_number": "법률 제11728호",
+      "promulgated_on": "2013-04-05",
+      "effective_on": "2013-07-01",
+      "mst": "138748",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=138748&efYd=20130701#J253:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "유실물은 법률에 정한 바에 의하여 공고한 후 6개월 내에 그 소유자가 권리를 주장하지 아니하면 습득자가 그 소유권을 취득한다.",
+      "quote_sha256": "926be508627ca881e681b945d88fcd608209a8be6f1ef7fd9a852cb08ceaf68d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "집합건물의 소유 및 관리에 관한 법률",
+      "article": "제1조",
+      "promulgation_number": "법률 제19282호",
+      "promulgated_on": "2023-03-28",
+      "effective_on": "2023-09-29",
+      "mst": "249285",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=249285&efYd=20230929#J1:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1동의 건물 중 구조상 구분된 여러 개의 부분이 독립한 건물로서 사용될 수 있을 때에는 그 각 부분은 이 법에서 정하는 바에 따라 각각 소유권의 목적으로 할 수 있다.",
+      "quote_sha256": "d27f80ebff1a85cf7cb68c8194ec809bb5594fda83746ba5dcf31c5a0f2de294",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "집합건물의 소유 및 관리에 관한 법률",
+      "article": "제1조",
+      "promulgation_number": "법률 제11555호",
+      "promulgated_on": "2012-12-18",
+      "effective_on": "2013-06-19",
+      "mst": "130814",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=130814&efYd=20130619#J1:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1동의 건물 중 구조상 구분된 여러 개의 부분이 독립한 건물로서 사용될 수 있을 때에는 그 각 부분은 이 법에서 정하는 바에 따라 각각 소유권의 목적으로 할 수 있다.",
+      "quote_sha256": "d27f80ebff1a85cf7cb68c8194ec809bb5594fda83746ba5dcf31c5a0f2de294",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-11-09",
+      "case_number": "2001다37699",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=191716",
+      "retrieved_at": "2026-11-21",
+      "quote": "구 지적법(1975. 12. 31. 법률 제2801호로 개정되기 전의 것) 제3조 내지 제7조 및 제15조 내지 제20조의 규정으로 보아 어떤 특정한 토지가 지적공부에 1필의 토지로 등록되었다면, 그 토지의 소재, 지번, 지목, 지적 및 경계는 다른 특별한 사정이 없는 한 이 등록으로써 규정되었다고 할 것이므로 그 토지의 소유권의 범위는 지적공부상의 경계에 의하여 확정되어져야 하는 것이나 특별한 사정이 있는 경우에는 지적공부와 달리 토지의 위치, 지번, 지목, 지적 및 그 경계 등을 확정할 수 있다.",
+      "quote_sha256": "e848a178eb236902e80c70126fd424e802ca2edf6099f6b81ae0620814af3497",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2013-01-17",
+      "case_number": "2010다71578",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=167435",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] [다수의견] 1동의 건물에 대하여 구분소유가 성립하기 위해서는 객관적·물리적인 측면에서 1동의 건물이 존재하고, 구분된 건물부분이 구조상·이용상 독립성을 갖추어야 할 뿐 아니라, 1동의 건물 중 물리적으로 구획된 건물부분을 각각 구분소유권의 객체로 하려는 구분행위가 있어야 한다. 여기서 구분행위는 건물의 물리적 형질에 변경을 가함이 없이 법률관념상 건물의 특정 부분을 구분하여 별개의 소유권의 객체로 하려는 일종의 법률행위로서, 그 시기나 방식에 특별한 제한이 있는 것은 아니고 처분권자의 구분의사가 객관적으로 외부에 표시되면 인정된다. 따라서 구분건물이 물리적으로 완성되기 전에도 건축허가신청이나 분양계약 등을 통하여 장래 신축되는 건물을 구분건물로 하겠다는 구분의사가 객관적으로 표시되면 구분행위의 존재를 인정할 수 있고, 이후 1동의 건물 및 그 구분행위에 상응하는 구분건물이 객관적·물리적으로 완성되면 아직 그 건물이 집합건축물대장에 등록되거나 구분건물로서 등기부에 등기되지 않았더라도 그 시점에서 구분소유가 성립한다.",
+      "quote_sha256": "773089a20acd4de6c00b63bf5a910696eacaf5fd9de3780c497305476a7fb0b6",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2014-03-28 공고일 현재 시행법. 시험일 2014-07-05. 공식 정답 3.",
+    "①–⑤(진술이 참 또는 문두의 분류에 해당=O, 거짓·비해당=X); ?=직접 근거 미확정. 공고일 OOXOO / 2026-11-21 OOXOO.",
+    "구분행위와 구조·이용상 독립성이 있으면 대장 등록이나 등기 없이도 구분소유가 성립한다. 2010다71578 전원합의체와 제11728호에 따른 유실물의 6개월 기간(2013-07-01 시행) 모두 공고일 이전이다.",
+    "2026-11-21 국가법령정보센터 판례 한글주소·사건번호 상세와 쟁점별 사이트 내 목록을 대조했다. 발췌가 적용되는 범위만 판단했다."
+  ],
+  "content_sha256": "9f849185217070db68fa0a5984f47cdf5cd2027dbd9dbc328723ed4149526b38"
+}

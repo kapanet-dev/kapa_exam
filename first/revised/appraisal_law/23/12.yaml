@@ -1,0 +1,783 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "621ae6c40162be4a2b57548a5c78e130c7baea639e13628b3cb55fc8a0c7efdf",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제69조제2항",
+      "promulgation_number": "법률 제10580호",
+      "promulgated_on": "2011-04-12",
+      "effective_on": "2008-09-29",
+      "mst": "112307",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=112307&efYd=20111013#J69:0",
+      "quote": "② 특별시장ㆍ광역시장ㆍ시장 또는 군수는 납부의무자가 국가 또는 지방자치단체로부터 건축허가(다른 법률에 따른 사업승인 등 건축허가가 의제되는 경우에는 그 사업승인)를 받은 날부터 2개월 이내에 기반시설설치비용을 부과하여야 하고, 납부의무자는 사용승인(다른 법률에 따라 준공검사 등 사용승인이 의제되는 경우에는 그 준공검사) 신청 시까지 이를 내야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "490bd1634d3b758f5ee39e90d008ef974c7db89c337cda0d4bb0f2314e3db7d1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제70조의4",
+      "promulgation_number": "대통령령 제23502호",
+      "promulgated_on": "2012-01-06",
+      "effective_on": "2008-09-29",
+      "mst": "121615",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=121615&efYd=20120201#J70:4",
+      "quote": "특별시장ㆍ광역시장ㆍ시장 또는 군수는 예정 통지에 이의가 없는 경우 또는 고지 전 심사청구에 대한 심사결과를 통지한 경우에는 그 통지한 금액에 따라 기반시설설치비용을 결정한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "7c880abc2718d1b401bdd3356107c13991bcac6451e0039ce8d9de0bab9f7a39",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제68조제1항",
+      "promulgation_number": "법률 제10580호",
+      "promulgated_on": "2011-04-12",
+      "effective_on": "2008-09-29",
+      "mst": "112307",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=112307&efYd=20111013#J68:0",
+      "quote": "① 기반시설부담구역에서 기반시설설치비용의 부과대상인 건축행위는 제2조제20호에 따른 시설로서 200제곱미터(기존 건축물의 연면적을 포함한다)를 초과하는 건축물의 신축ㆍ증축 행위로 한다. 다만, 기존 건축물을 철거하고 신축하는 경우에는 기존 건축물의 건축연면적을 초과하는 건축행위만 부과대상으로 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "e0a5366b379bb6a6bee8f0246585a49843f22c5ae14dfa55b08fba3367eaf3fa",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제68조제3항",
+      "promulgation_number": "법률 제10580호",
+      "promulgated_on": "2011-04-12",
+      "effective_on": "2008-09-29",
+      "mst": "112307",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=112307&efYd=20111013#J68:0",
+      "quote": "③ 제2항에 따른 기반시설 표준시설비용은 기반시설 조성을 위하여 사용되는 단위당 시설비로서 해당 연도의 생산자물가상승률 등을 고려하여 대통령령으로 정하는 바에 따라 국토해양부장관이 고시한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "2c6b8bbcb8f64b01f3a3afa0977b4480876421788fde971468a86f54d57b9527",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제68조제4항",
+      "promulgation_number": "법률 제10580호",
+      "promulgated_on": "2011-04-12",
+      "effective_on": "2008-09-29",
+      "mst": "112307",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=112307&efYd=20111013#J68:0",
+      "quote": "④ 제2항에 따른 용지비용은 부과대상이 되는 건축행위가 이루어지는 토지를 대상으로 다음 각 호의 기준을 곱하여 산정한 가액(價額)으로 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "ce98cc55d8e27853a80574f86f5a23f9870adab41344b13e08c4f65c3f53aec1",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제68조제4항제2호",
+      "promulgation_number": "법률 제10580호",
+      "promulgated_on": "2011-04-12",
+      "effective_on": "2008-09-29",
+      "mst": "112307",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=112307&efYd=20111013#J68:0",
+      "quote": "2. 기반시설부담구역의 개별공시지가 평균 및 대통령령으로 정하는 건축물별 기반시설유발계수",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "87c0640839ecd3f76123f8991a71b81ee3cb34e23331a2a63d811ee91cbcbba6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제69조제4항",
+      "promulgation_number": "법률 제10580호",
+      "promulgated_on": "2011-04-12",
+      "effective_on": "2008-09-29",
+      "mst": "112307",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=112307&efYd=20111013#J69:0",
+      "quote": "④ 특별시장ㆍ광역시장ㆍ시장 또는 군수는 기반시설설치비용을 납부한 자가 사용승인 신청 후 해당 건축행위와 관련된 기반시설의 추가 설치 등 기반시설설치비용을 환급하여야 하는 사유가 발생하는 경우에는 그 사유에 상당하는 기반시설설치비용을 환급하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "8c50777a4d077e4f8d40c08c2002b50fbd9c639975a124b156c8e43ef5da06c0",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제70조의10제1항",
+      "promulgation_number": "대통령령 제23502호",
+      "promulgated_on": "2012-01-06",
+      "effective_on": "2008-09-29",
+      "mst": "121615",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=121615&efYd=20120201#J70:10",
+      "quote": "① 특별시장ㆍ광역시장ㆍ시장 또는 군수는 다음 각 호의 어느 하나에 해당하는 경우에는 법 제69조제4항에 따라 기반시설설치비용을 환급하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "84b8585b299aaa5e219ee7ce0a24f268714daae417fc2b60a7f8d89dcded8067",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제70조의10제1항제1호",
+      "promulgation_number": "대통령령 제23502호",
+      "promulgated_on": "2012-01-06",
+      "effective_on": "2008-09-29",
+      "mst": "121615",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=121615&efYd=20120201#J70:10",
+      "quote": "1. 건축허가사항 등의 변경으로 건축면적이 감소되는 등 납부한 기반시설설치비용의 감소 사유가 발생한 경우",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "0d52ac50b5c84ce4f6a4299101d96e48fac399f42eff4c4807080523b61f4449",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제70조의10제1항제2호",
+      "promulgation_number": "대통령령 제23502호",
+      "promulgated_on": "2012-01-06",
+      "effective_on": "2008-09-29",
+      "mst": "121615",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=121615&efYd=20120201#J70:10",
+      "quote": "2. 납부의무자가 별표 1의4 각 호의 어느 하나에 해당하는 비용을 추가로 납부한 경우",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "c89ed09bf9749c49b0a7da1687fe1d9ce659005759c3d49e63c1b68add1c71a9",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제70조의10제1항제3호",
+      "promulgation_number": "대통령령 제23502호",
+      "promulgated_on": "2012-01-06",
+      "effective_on": "2008-09-29",
+      "mst": "121615",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=121615&efYd=20120201#J70:10",
+      "quote": "3. 제70조제1항에 따라 공제받을 금액이 증가한 경우",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "6eba849d7a50e1fe6918d37b9b31b4befec4af2ad84e96ea155e16ce5a1761b8",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제69조제2항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2008-09-29",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J69:0",
+      "quote": "② 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수는 납부의무자가 국가 또는 지방자치단체로부터 건축허가(다른 법률에 따른 사업승인 등 건축허가가 의제되는 경우에는 그 사업승인)를 받은 날부터 2개월 이내에 기반시설설치비용을 부과하여야 하고, 납부의무자는 사용승인(다른 법률에 따라 준공검사 등 사용승인이 의제되는 경우에는 그 준공검사) 신청 시까지 이를 내야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "9c8630ce457e212ca9c26c35ab9b165b8a8c43f14e8aca3b6adaab029bfcc963",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제70조의4",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2008-09-29",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J70:4",
+      "quote": "특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수는 예정 통지에 이의가 없는 경우 또는 고지 전 심사청구에 대한 심사결과를 통지한 경우에는 그 통지한 금액에 따라 기반시설설치비용을 결정한다.",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "c2b60ed0b4bd883edfe0d925671d0e9d8cfc76d43a7e5cdebccae471cd17f415",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제68조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2008-09-29",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J68:0",
+      "quote": "① 기반시설부담구역에서 기반시설설치비용의 부과대상인 건축행위는 제2조제20호에 따른 시설로서 200제곱미터(기존 건축물의 연면적을 포함한다)를 초과하는 건축물의 신축ㆍ증축 행위로 한다. 다만, 기존 건축물을 철거하고 신축하는 경우에는 기존 건축물의 건축연면적을 초과하는 건축행위만 부과대상으로 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "e0a5366b379bb6a6bee8f0246585a49843f22c5ae14dfa55b08fba3367eaf3fa",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제68조제3항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2008-09-29",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J68:0",
+      "quote": "③ 제2항에 따른 기반시설 표준시설비용은 기반시설 조성을 위하여 사용되는 단위당 시설비로서 해당 연도의 생산자물가상승률 등을 고려하여 대통령령으로 정하는 바에 따라 국토교통부장관이 고시한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "851b682f4757611e425aa43abc25a886543f96b6d57a98d158d2c98f52852d60",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제68조제4항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2008-09-29",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J68:0",
+      "quote": "④ 제2항에 따른 용지비용은 부과대상이 되는 건축행위가 이루어지는 토지를 대상으로 다음 각 호의 기준을 곱하여 산정한 가액(價額)으로 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "ce98cc55d8e27853a80574f86f5a23f9870adab41344b13e08c4f65c3f53aec1",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제68조제4항제2호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2008-09-29",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J68:0",
+      "quote": "2. 기반시설부담구역의 개별공시지가 평균 및 대통령령으로 정하는 건축물별 기반시설유발계수",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "87c0640839ecd3f76123f8991a71b81ee3cb34e23331a2a63d811ee91cbcbba6",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제69조제4항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2008-09-29",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J69:0",
+      "quote": "④ 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수는 기반시설설치비용을 납부한 자가 사용승인 신청 후 해당 건축행위와 관련된 기반시설의 추가 설치 등 기반시설설치비용을 환급하여야 하는 사유가 발생하는 경우에는 그 사유에 상당하는 기반시설설치비용을 환급하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "200b365286781526a0e695bcccf70f909a2a59825588095f53ddf7aa372442b7",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제70조의10제1항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2008-09-29",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J70:10",
+      "quote": "① 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수는 다음 각 호의 어느 하나에 해당하는 경우에는 법 제69조제4항에 따라 기반시설설치비용을 환급하여야 한다.",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "a4c452475efaa0cfabdba0012ef4d9c997bfe3a7e66e177d3db80c30af3860d4",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제70조의10제1항제1호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2008-09-29",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J70:10",
+      "quote": "1. 건축허가사항 등의 변경으로 건축면적이 감소되는 등 납부한 기반시설설치비용의 감소 사유가 발생한 경우",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "0d52ac50b5c84ce4f6a4299101d96e48fac399f42eff4c4807080523b61f4449",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제70조의10제1항제2호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2008-09-29",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J70:10",
+      "quote": "2. 납부의무자가 별표 1의4 각 호의 어느 하나에 해당하는 비용을 추가로 납부한 경우",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "c89ed09bf9749c49b0a7da1687fe1d9ce659005759c3d49e63c1b68add1c71a9",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제70조의10제1항제3호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2008-09-29",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J70:10",
+      "quote": "3. 제70조제1항에 따라 공제받을 금액이 증가한 경우",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "6eba849d7a50e1fe6918d37b9b31b4befec4af2ad84e96ea155e16ce5a1761b8",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제70조의3제1항",
+      "promulgation_number": "대통령령 제23502호",
+      "promulgated_on": "2012-01-06",
+      "effective_on": "2008-09-29",
+      "mst": "121615",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=121615&efYd=20120201&target=eflaw&type=XML&OC=law",
+      "quote": "① 특별시장ㆍ광역시장ㆍ시장 또는 군수는 법 제69조제2항에 따라 기반시설설치비용을 부과하려면 부과기준시점부터 30일 이내에 납부의무자에게 적용되는 부과 기준 및 부과될 기반시설설치비용을 미리 알려야 한다.",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "d2c55bce5bd27452c54631ab69357bfbe8aa5f7a6eb75a9f45ed7f7a27ea7c3e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제70조의3제1항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2008-09-29",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J70:3",
+      "quote": "① 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수는 법 제69조제2항에 따라 기반시설설치비용을 부과하려면 부과기준시점부터 30일 이내에 납부의무자에게 적용되는 부과 기준 및 부과될 기반시설설치비용을 미리 알려야 한다. <개정 2012.4.10>",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "238649af332de1d75400433855c8fc8f85acaa4af43e94fd0d0a5d81e458c717",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "open_points": [
+    "진위(보기 순서): 출제 당시 O X X X X / 현행 원문 O X X X X.",
+    "출제 당시 기준: 제23회 공고일 2012-03-30 현재 시행 법령(시험일 2012-07-01).",
+    "①에 열거된 기관에는 여전히 미리 알릴 의무가 있으며 열거가 전부라고 말하지 않는다.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "시행일 검토표 {\"ref\":\"basis:1\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제69조제2항\",\"mst\":\"112307\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"법률 제9043호 부칙 제1조 단서\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=86554&efYd=20080328\",\"note\":\"허가일부터 2개월 이내 부과와 사용승인 신청일까지 납부\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=112307&joSeq=33577073&chrClsCd=010202\",\"targets\":[\"choice:1\",\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:2\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제70조의4\",\"mst\":\"121615\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"대통령령 제21038호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=88974&efYd=20080929\",\"note\":\"이의·심사 결과와 통지 금액에 따른 결정\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=121615&joSeq=83718681&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:3\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제68조제1항\",\"mst\":\"112307\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"법률 제9043호 부칙 제1조 단서\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=86554&efYd=20080328\",\"note\":\"철거·신축에서는 기존 건축연면적 초과분만 부과\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=112307&joSeq=33577072&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:4\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제68조제3항\",\"mst\":\"112307\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"법률 제9043호 부칙 제1조 단서\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=86554&efYd=20080328\",\"note\":\"표준시설비용은 생산자물가상승률 등을 고려한 단위당 시설비 고시\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=112307&joSeq=33577072&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:5\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제68조제4항\",\"mst\":\"112307\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"법률 제9043호 부칙 제1조 단서\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=86554&efYd=20080328\",\"note\":\"건축행위 토지 용지비용 산정\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=112307&joSeq=33577072&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:6\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제68조제4항제2호\",\"mst\":\"112307\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"법률 제9043호 부칙 제1조 단서\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=86554&efYd=20080328\",\"note\":\"평균 개별공시지가·기반시설유발계수는 용지비용의 산정 요소\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=112307&joSeq=33577072&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:7\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제69조제4항\",\"mst\":\"112307\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"법률 제9043호 부칙 제1조 단서\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=86554&efYd=20080328\",\"note\":\"납부 후 사용승인 신청 이후 발생한 해당 건축행위 관련 환급사유에 따른 환급\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=112307&joSeq=33577073&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:8\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제70조의10제1항\",\"mst\":\"121615\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"대통령령 제21038호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=88974&efYd=20080929\",\"note\":\"법 제69조제4항의 환급의무 구체화\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=121615&joSeq=83718693&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:9\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제70조의10제1항제1호\",\"mst\":\"121615\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"대통령령 제21038호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=88974&efYd=20080929\",\"note\":\"건축면적 감소 등 납부액 감소사유\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=121615&joSeq=83718693&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:10\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제70조의10제1항제2호\",\"mst\":\"121615\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"대통령령 제21038호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=88974&efYd=20080929\",\"note\":\"별표 1의4 비용 추가 납부 시 환급\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=121615&joSeq=83718693&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:11\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제70조의10제1항제3호\",\"mst\":\"121615\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"대통령령 제21038호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=88974&efYd=20080929\",\"note\":\"공제받을 금액 증가 시 환급\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=121615&joSeq=83718693&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:12\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제69조제2항\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"법률 제9043호 부칙 제1조 단서\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=86554&efYd=20080328\",\"note\":\"허가일부터 2개월 이내 부과와 사용승인 신청일까지 납부\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835473&chrClsCd=010202\",\"targets\":[\"choice:1\",\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:13\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제70조의4\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"대통령령 제21038호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=88974&efYd=20080929\",\"note\":\"이의·심사 결과와 통지 금액에 따른 결정\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380123&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:14\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제68조제1항\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"법률 제9043호 부칙 제1조 단서\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=86554&efYd=20080328\",\"note\":\"철거·신축에서는 기존 건축연면적 초과분만 부과\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835471&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:15\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제68조제3항\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"법률 제9043호 부칙 제1조 단서\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=86554&efYd=20080328\",\"note\":\"표준시설비용은 생산자물가상승률 등을 고려한 단위당 시설비 고시\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835471&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:16\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제68조제4항\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"법률 제9043호 부칙 제1조 단서\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=86554&efYd=20080328\",\"note\":\"건축행위 토지 용지비용 산정\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835471&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:17\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제68조제4항제2호\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"법률 제9043호 부칙 제1조 단서\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=86554&efYd=20080328\",\"note\":\"평균 개별공시지가·기반시설유발계수는 용지비용의 산정 요소\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835471&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:18\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제69조제4항\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"법률 제9043호 부칙 제1조 단서\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=86554&efYd=20080328\",\"note\":\"납부 후 사용승인 신청 이후 발생한 해당 건축행위 관련 환급사유에 따른 환급\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835473&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:19\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제70조의10제1항\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"대통령령 제21038호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=88974&efYd=20080929\",\"note\":\"법 제69조제4항의 환급의무 구체화\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380135&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:20\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제70조의10제1항제1호\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"대통령령 제21038호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=88974&efYd=20080929\",\"note\":\"건축면적 감소 등 납부액 감소사유\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380135&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:21\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제70조의10제1항제2호\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"대통령령 제21038호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=88974&efYd=20080929\",\"note\":\"별표 1의4 비용 추가 납부 시 환급\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380135&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:22\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제70조의10제1항제3호\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"대통령령 제21038호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=88974&efYd=20080929\",\"note\":\"공제받을 금액 증가 시 환급\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380135&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:23\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제70조의3제1항\",\"mst\":\"121615\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"대통령령 제21038호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=88974&efYd=20080929\",\"note\":\"기반시설비용 부과기준시점 30일 내 예정 통지\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=121615&joSeq=83718679&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:24\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제70조의3제1항\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2008-09-29\",\"citation\":\"대통령령 제21038호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=88974&efYd=20080929\",\"note\":\"기반시설비용 부과기준시점 30일 내 예정 통지\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380121&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "독립 검토 — model:gpt-6.2-astra가 판단 규범의 시행일, 부칙·연혁 및 정답을 대조하여 수락했다."
+  ],
+  "content_sha256": "a07996ff07b3aa716e1a0a0b39db6be714761d7167f9fa18d83211427ea72956",
+  "review_state": "accepted",
+  "revision": 3,
+  "issue_history": []
+}

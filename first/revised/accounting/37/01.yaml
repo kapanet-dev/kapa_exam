@@ -1,0 +1,245 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "d8abb5c92cc4b62634a8d85a7155d4c3637596a9006126e7823a2cfa79ea750c",
+  "context_sha256": "ab6a7032f428962a621c8a9e02680e5e6208355bb2270a130f29fa4be8c38836",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "SP1.1",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "특정 거래나 다른 사건에 적용할 회계기준이 없거나 회계\n기준에서 회계정책 선택이 허용되는 경우에",
+      "quote_sha256": "8434e36b410cd7099651b319b2004211faf78dd8640899af2548a6e11cc3fc1d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "SP1.1",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "재무제표 작성\n자가 일관된 회계정책을 개발하는 데 도움을 준다.",
+      "quote_sha256": "630476007f2341bec43fc37cb88bc895bbd5a81c0c3b377fec7bd15602a3e1ae",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "1.5",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "따라서 그들이 일반목적재무보고서의 대상이 되는 주요이용자이\n다",
+      "quote_sha256": "bd8e17efcc83ce1fce6921af8443dec3af06b61dcb8d8c4417aba7968f20dcf4",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "1.5",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "현재 및 잠재적 투자자, 대여자 및 그 밖의 채권자는",
+      "quote_sha256": "7de45dbf8094e5a1e3ca833532bb02e978b49366cd4eec72c08c8e0d509130c2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "2.6",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "목적적합한 재무정보는 이용자들의 의사결정에 차이가 나도록 할\n수 있다.",
+      "quote_sha256": "75b45ddc586192131fd57c317c9f369cfbcbd529297ccc39ccc8d3400984803e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "2.7",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "재무정보에 예측가치, 확인가치 또는 이 둘 모두가 있다면 그 재\n무정보는 의사결정에 차이가 나도록 할 수 있다.",
+      "quote_sha256": "ab52d7f5dd581d5d3e56374eeed18c4ba3e1d185a218db4cf992d326690b4496",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "5.1",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "인식은 자산, 부채, 자본, 수익 또는 비용과 같은 재무제표 요소\n중 하나의 정의를 충족하는 항목을 재무상태표나 재무성과표에\n포함하기 위하여 포착하는 과정이다.",
+      "quote_sha256": "a58806c1c6846c1834b8937c7e68a0d194c7714a75c3b9698d3a6cd94a3d0db3",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "CF",
+      "paragraph": "3.10",
+      "amendment_year": 2018,
+      "effective_on": "2020-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990963&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "보고기업이 반드시 법적\n실체일 필요는 없다.",
+      "quote_sha256": "93417e17b5cd670e743b92cb6b990f6df37c060c21c4289fcff539a53eb0e472",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "출제 기준 2026-04-04(시험일): 2024-07-05 게시 수정목록 24-1 반영본으로 현행과 동일. 현행 기준 2026-11-21: 2018년 개정 개념체계(2020-01-01 적용; 제1008호 54F 대조).",
+    "두 시점 ①○ ②○ ③○ ④○ ⑤×. CF 3.10은 보고기업이 법적 실체일 필요가 없다고 밝힌다.",
+    "판본 대조 — KASB 수정목록 24-1 반영본의 SP1.1, 1.5, 2.6~2.7, 3.10, 5.1 발췌는 시험일 전과 현행에 공통된다. 2020-01-01은 제1008호 54F에 따른 작성자 적용일이며 개념체계 자체는 기준서가 아니다."
+  ],
+  "content_sha256": "d3817228c58aea39cac6d4ad6906759b6d06466a8944ac04cbbc12d6503ec672"
+}

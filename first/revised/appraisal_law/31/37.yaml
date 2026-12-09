@@ -1,0 +1,730 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "2e757fd18a69db4d21b5a77549ef0d2b95d9b9f5d6e020ee2e76d7c70e7c1fd4",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "e31113a3f15ead42fd205d4c8e372d7947f750378952dbf85db66cc3983be16b",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제2조제4호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284065&efYd=20260701#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. “정비기반시설”이란 도로ㆍ상하수도ㆍ구거(溝渠: 도랑)ㆍ공원ㆍ공용주차장ㆍ공동구(「국토의 계획 및 이용에 관한 법률」 제2조제9호에 따른 공동구를 말한다. 이하 같다), 그 밖에 주민의 생활에 필요한 열ㆍ가스 등의 공급시설로서 대통령령으로 정하는 시설을 말한다.",
+      "quote_sha256": "6d77fc6afb5bbf3a07dc169617e58bf9b52e2724d75c517e6ccbe670f72f91fc",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287285",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=287285&efYd=20260701#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "법 제2조제4호에서 “대통령령으로 정하는 시설”이란 다음 각 호의 시설을 말한다.",
+      "quote_sha256": "b86cc04bcc44cc7849480ccede5cfe447ade9814aad284e9d17d6e120655fa12",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제1호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287285",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=287285&efYd=20260701#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 녹지",
+      "quote_sha256": "1521185c2fdf0e308f1766670ee3da7719666ecda467ba975e52e71ec1fff8ab",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제2호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287285",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=287285&efYd=20260701#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 하천",
+      "quote_sha256": "4b6220a5e23a2c577e281b86c4e7f2995fd2a1ffbf80be97a2fec6907923d339",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제3호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287285",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=287285&efYd=20260701#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 공공공지",
+      "quote_sha256": "0c319cedff182f2bcfaadc1206da206b5f9a7d1a26447197e6253013cd69aeb3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제4호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287285",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=287285&efYd=20260701#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 광장",
+      "quote_sha256": "9190f690cb5105b8377edbf66f88f1f87d8cc2a184a4d977fc217d20f595d3d4",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제5호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287285",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=287285&efYd=20260701#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 소방용수시설",
+      "quote_sha256": "980f0c1d4ae4a4fc015df327b3d44fecbf7a80433888b380126adbbb3dd7d769",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제6호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287285",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=287285&efYd=20260701#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "6. 비상대피시설",
+      "quote_sha256": "f3e5a31a7916db3856dbf4f5748b60aeae9ba1894a7808e7a3099823b9c35dd8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제7호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287285",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=287285&efYd=20260701#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. 가스공급시설",
+      "quote_sha256": "fe69c418254b72096640624b3dfd3c9a75d2466e3ed92387ce7b46bc531c2783",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제8호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287285",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=287285&efYd=20260701#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "8. 지역난방시설",
+      "quote_sha256": "531d03e853972b4a43c89c1c34c1093d195897c7a1be33c46303183836633715",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제9호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287285",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=287285&efYd=20260701#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "9. 주거환경개선사업을 위하여 지정ㆍ고시된 정비구역에 설치하는 공동이용시설로서 법 제52조에 따른 사업시행계획서(이하 “사업시행계획서”라 한다)에 해당 특별자치시장ㆍ특별자치도지사ㆍ시장ㆍ군수 또는 자치구의 구청장(이하 “시장ㆍ군수등”이라 한다)이 관리하는 것으로 포함된 시설",
+      "quote_sha256": "122a27aaccb0ee44123f9ea22e612b6f63191d7d9b8689ce7e1ad093f133addd",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "article": "제2조제4호",
+      "promulgation_number": "법률 제17453호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2020-06-09",
+      "mst": "219251",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219251&efYd=20200609#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. “정비기반시설”이란 도로ㆍ상하수도ㆍ공원ㆍ공용주차장ㆍ공동구(「국토의 계획 및 이용에 관한 법률」 제2조제9호에 따른 공동구를 말한다. 이하 같다), 그 밖에 주민의 생활에 필요한 열ㆍ가스 등의 공급시설로서 대통령령으로 정하는 시설을 말한다.",
+      "quote_sha256": "8fe90360c66b4af7ead5a3c6dff1e0975a8b31af285c16deaed91ee58ab6afc0",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조",
+      "promulgation_number": "대통령령 제30423호",
+      "promulgated_on": "2020-02-18",
+      "effective_on": "2020-02-18",
+      "mst": "214627",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=214627&efYd=20200218#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "법 제2조제4호에서 “대통령령으로 정하는 시설”이란 다음 각 호의 시설을 말한다.",
+      "quote_sha256": "b86cc04bcc44cc7849480ccede5cfe447ade9814aad284e9d17d6e120655fa12",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제1호",
+      "promulgation_number": "대통령령 제30423호",
+      "promulgated_on": "2020-02-18",
+      "effective_on": "2020-02-18",
+      "mst": "214627",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=214627&efYd=20200218#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 녹지",
+      "quote_sha256": "1521185c2fdf0e308f1766670ee3da7719666ecda467ba975e52e71ec1fff8ab",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제2호",
+      "promulgation_number": "대통령령 제30423호",
+      "promulgated_on": "2020-02-18",
+      "effective_on": "2020-02-18",
+      "mst": "214627",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=214627&efYd=20200218#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 하천",
+      "quote_sha256": "4b6220a5e23a2c577e281b86c4e7f2995fd2a1ffbf80be97a2fec6907923d339",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제3호",
+      "promulgation_number": "대통령령 제30423호",
+      "promulgated_on": "2020-02-18",
+      "effective_on": "2020-02-18",
+      "mst": "214627",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=214627&efYd=20200218#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 공공공지",
+      "quote_sha256": "0c319cedff182f2bcfaadc1206da206b5f9a7d1a26447197e6253013cd69aeb3",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제4호",
+      "promulgation_number": "대통령령 제30423호",
+      "promulgated_on": "2020-02-18",
+      "effective_on": "2020-02-18",
+      "mst": "214627",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=214627&efYd=20200218#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 광장",
+      "quote_sha256": "9190f690cb5105b8377edbf66f88f1f87d8cc2a184a4d977fc217d20f595d3d4",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제5호",
+      "promulgation_number": "대통령령 제30423호",
+      "promulgated_on": "2020-02-18",
+      "effective_on": "2020-02-18",
+      "mst": "214627",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=214627&efYd=20200218#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 소방용수시설",
+      "quote_sha256": "980f0c1d4ae4a4fc015df327b3d44fecbf7a80433888b380126adbbb3dd7d769",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제6호",
+      "promulgation_number": "대통령령 제30423호",
+      "promulgated_on": "2020-02-18",
+      "effective_on": "2020-02-18",
+      "mst": "214627",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=214627&efYd=20200218#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "6. 비상대피시설",
+      "quote_sha256": "f3e5a31a7916db3856dbf4f5748b60aeae9ba1894a7808e7a3099823b9c35dd8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제7호",
+      "promulgation_number": "대통령령 제30423호",
+      "promulgated_on": "2020-02-18",
+      "effective_on": "2020-02-18",
+      "mst": "214627",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=214627&efYd=20200218#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. 가스공급시설",
+      "quote_sha256": "fe69c418254b72096640624b3dfd3c9a75d2466e3ed92387ce7b46bc531c2783",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제8호",
+      "promulgation_number": "대통령령 제30423호",
+      "promulgated_on": "2020-02-18",
+      "effective_on": "2020-02-18",
+      "mst": "214627",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=214627&efYd=20200218#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "8. 지역난방시설",
+      "quote_sha256": "531d03e853972b4a43c89c1c34c1093d195897c7a1be33c46303183836633715",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법 시행령",
+      "article": "제3조제9호",
+      "promulgation_number": "대통령령 제30423호",
+      "promulgated_on": "2020-02-18",
+      "effective_on": "2020-02-18",
+      "mst": "214627",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=214627&efYd=20200218#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "9. 주거환경개선사업을 위하여 지정ㆍ고시된 정비구역에 설치하는 공동이용시설로서 법 제52조에 따른 사업시행계획서(이하 “사업시행계획서”라 한다)에 해당 특별자치시장ㆍ특별자치도지사ㆍ시장ㆍ군수 또는 자치구의 구청장(이하 “시장ㆍ군수등”이라 한다)이 관리하는 것으로 포함된 시설",
+      "quote_sha256": "122a27aaccb0ee44123f9ea22e612b6f63191d7d9b8689ce7e1ad093f133addd",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "진위 비교(시험일 2020-06-13 → 2026-11-21, 보기 또는 개별 명제 순서): ×○○○○ → ×○○○○",
+    "경찰서는 정비기반시설 유형이 아니다. 공용주차장·상수도는 법, 하천·지역난방시설은 영에 열거된다."
+  ]
+}

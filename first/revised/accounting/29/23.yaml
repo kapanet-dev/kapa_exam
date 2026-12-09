@@ -1,0 +1,204 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "3b9ed670afaef62f494a944ced401e2e0f2d3372d3864f26592bb28d1dd42f5e",
+  "context_sha256": "7f2afd6cbf6085ba3ab5ee6cf9331561bb35b4b31512522a20051ddc5778ac9f",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "33",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "모든 투자부동산을 공정가치로 측정한다.",
+      "quote_sha256": "fd3ad1868aa1a5e31120816235625d4aee3c81de5aad01d4d0f1616c669c7c7e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "35",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990970&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "투자부동산의 공정가치 변동으로 발생하는 손익은 발생한 기간의 당\n기손익에 반영한다",
+      "quote_sha256": "f514c82109b5d07f15243f900292c5f9f1a99936b72c0cc252de61f735329a2a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "33",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=2025&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "모든 투자부동산을 공정가치로 측정한다.",
+      "quote_sha256": "fd3ad1868aa1a5e31120816235625d4aee3c81de5aad01d4d0f1616c669c7c7e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1040",
+      "paragraph": "35",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=2025&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "투자부동산의 공정가치 변동으로 발생하는 손익은 발생한 기간의 당기손익에 반영한다.",
+      "quote_sha256": "b5bc037fa81e982e9d39ec916c3aadb5e3789dcb6e9644630dfc6f950492b507",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 적용시점: 2017-11-29 (시험 공고일). 00.tex 대조: 역년, 상장기업 K-IFRS 계속 적용, 주어진 원가·수치 중요, 미제시 사항·법인세효과는 원칙적으로 배제.",
+    "양 시점 공정가치모형: 별도 감가상각 없음, 20x2말 1,800,000−20x1말 1,900,000=−100,000(②). 취득원가와의 누적 차이 200,000이 아님.",
+    "당시 제1115호·제1109호·제1116호 의무 적용 전(조기 적용 가정 없음): 수익 제1011/1018호, 금융상품 제1039호, 리스 제1017호. 현행 의무 적용은 제1115호 C1, 제1109호 한7.1.1, 제1116호 C1 참조.",
+    "한국회계기준원 당시 시행중 통합본: https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=2025&fileSeq=2 (표준번호별 PDF).",
+    "구판 PDF에 텍스트층이 없는 문단은 같은 2017 시행중 HWP 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=2025&fileSeq=1의 해당 기준서로 대조.",
+    "판본 대조 — KASB 시행 중 2017년 계열 HWP 및 현행 제1040호 33·35의 공정가치모형 및 당기손익 귀속 발췌를 대조했다(줄바꿈 차이). 85C의 공정가치 정의 및 85F의 리스 관련 범위 개정과 이 발췌는 구별한다."
+  ],
+  "content_sha256": "0348f0eaab74c2b88686fb44bddba269a95cc5b7e3af42f63cdd8604d227ac11"
+}

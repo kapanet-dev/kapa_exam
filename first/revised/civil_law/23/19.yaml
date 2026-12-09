@@ -1,0 +1,301 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "d6e33e207e5d1e6546a41e4fcff597be4f2239c9f473f33893dbf78b44d66bd8",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제110조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J110:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①사기나 강박에 의한 의사표시는 취소할 수 있다.",
+      "quote_sha256": "4c5fefcfc6e79e85d3149b1ec4e28beecc3e5c6f3ffe75b4f4a00c43ef471d30",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제110조 제1항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J110:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①사기나 강박에 의한 의사표시는 취소할 수 있다.",
+      "quote_sha256": "4c5fefcfc6e79e85d3149b1ec4e28beecc3e5c6f3ffe75b4f4a00c43ef471d30",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제108조 제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J108:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①상대방과 통정한 허위의 의사표시는 무효로 한다.",
+      "quote_sha256": "3c15145660cc5e03794d31e6c09afd7994f78071f59c074081a90fc711c27a8c",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제108조 제1항",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J108:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①상대방과 통정한 허위의 의사표시는 무효로 한다.",
+      "quote_sha256": "3c15145660cc5e03794d31e6c09afd7994f78071f59c074081a90fc711c27a8c",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제104조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J104:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "당사자의 궁박, 경솔 또는 무경험으로 인하여 현저하게 공정을 잃은 법률행위는 무효로 한다.",
+      "quote_sha256": "827242bf7b35af661a262810c099ea2aed00c04771a7741112b7d9b77d105844",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제104조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J104:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "당사자의 궁박, 경솔 또는 무경험으로 인하여 현저하게 공정을 잃은 법률행위는 무효로 한다.",
+      "quote_sha256": "827242bf7b35af661a262810c099ea2aed00c04771a7741112b7d9b77d105844",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2000다47361",
+      "decision_on": "2002-12-27",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=2000%EB%8B%A447361",
+      "retrieved_at": "2026-11-21",
+      "quote": "비진의의사표시에 있어서의 진의란 특정한 내용의 의사표시를 하고자 하는 표의자의 생각을 말하는 것이지 표의자가 진정으로 마음속에서 바라는 사항을 뜻하는 것은 아니라고 할 것이므로, 비록 재산을 강제로 뺏긴다는 것이 표의자의 본심으로 잠재되어 있었다 하여도 표의자가 강박에 의하여서나마 증여를 하기로 하고 그에 따른 증여의 의사표시를 한 이상 증여의 내심의 효과의사가 결여된 것이라고 할 수는 없다.",
+      "quote_sha256": "f7cded2ef706e36e0555bab9a38019230ae4feab704473cdbe9e88ab326d8610",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "92다7719",
+      "decision_on": "1992-11-27",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=92%EB%8B%A47719",
+      "retrieved_at": "2026-11-21",
+      "quote": "강박에 의한 법률행위가 무효로 되기 위하여는 강박의 정도가 극심하여 의사표시자의 의사결정의 자유가 완전히 박탈된 상태에서 이루어져야 한다.",
+      "quote_sha256": "0db99d4373a04c55d47fab85f756c432835dd89b05f393c343a128ac1d746727",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "92다52238",
+      "decision_on": "1993-03-23",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=92%EB%8B%A452238",
+      "retrieved_at": "2026-11-21",
+      "quote": "민법 제104조가 규정하는 현저히 공정을 잃은 법률행위라 함은 자기의급부에 비하여 현저하게 균형을 잃은 반대급부를 하게 하여 부당한 재산적 이익을 얻는 행위를 의미하는 것이므로 기부행위와 같이 아무런 대가관계 없이 당사자 일방이 상대방에게 일방적인 급부를 하는 법률행위는 그 공정성 여부를 운위할 수 있는 성질의 법률행위가 아니다.",
+      "quote_sha256": "3bd6609cc82b3f7697eef0a26b5cd536a65272501c5d22ac51a47f161bb4dd43",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "출제 적용일 2012-03-30(공고일), 시험일 2012-07-01. 공식 정답 3.",
+    "강박은 있었으나 증여한다는 내심의 효과의사는 있었다. 반대급부 없는 증여에는 제104조의 현저한 불균형을 논할 수 없다.",
+    "①∼⑤ 순서. 공고일 적용 판단 XXOXX / 현행 원문 XXOXX. O=해당·참, X=비해당·거짓, ?=직접 근거 미확정.",
+    "국가법령정보센터 민법 연혁: 공고일 시행본(법률 제9650호, 2009-08-09 시행)과 기준일 시행본(법률 제21454호, 2026-03-17 시행)의 해당 항을 대조. 판본 시행일과 각 규정의 신설일을 구분한다.",
+    "2026-11-21 국가법령정보센터 판례 상세에서 대장의 사건번호·관련 쟁점으로 원문과 후속 관계를 점검했다. 확인된 사건의 판시 범위만 반영하였다."
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "content_sha256": "9393321cd1cd89448ac3e2f20905cfdadd5078411628ee7c444ace98c23a0ea8",
+  "issue_history": []
+}

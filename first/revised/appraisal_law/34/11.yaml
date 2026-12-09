@@ -1,0 +1,409 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "8d726965664788513d49416b7e0704659a285e960a8ef7ba3506b41c1a56012c",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제85조제2항",
+      "promulgation_number": "법률 제18310호",
+      "promulgated_on": "2021-07-20",
+      "effective_on": "2003-01-01",
+      "mst": "234143",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=234143&efYd=20220721&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 국토교통부장관이나 도지사가 직접 입안한 도시ㆍ군관리계획인 경우 국토교통부장관이나 도지사는 단계별 집행계획을 수립하여 해당 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수에게 송부할 수 있다. <개정 2011.4.14, 2013.3.23>",
+      "quote_sha256": "42b85587665774500a6458dda1af4dc4b3b3f9dd253be7344857285901a0b879",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제85조제1항",
+      "promulgation_number": "법률 제18310호",
+      "promulgated_on": "2021-07-20",
+      "effective_on": "2018-12-27",
+      "mst": "234143",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=234143&efYd=20220721&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수는 도시ㆍ군계획시설에 대하여 도시ㆍ군계획시설결정의 고시일부터 3개월 이내에 대통령령으로 정하는 바에 따라 재원조달계획, 보상계획 등을 포함하는 단계별 집행계획을 수립하여야 한다. 다만, 대통령령으로 정하는 법률에 따라 도시ㆍ군관리계획의 결정이 의제되는 경우에는 해당 도시ㆍ군계획시설결정의 고시일부터 2년 이내에 단계별 집행계획을 수립할 수 있다. <개정 2011.4.14, 2017.12.26>",
+      "quote_sha256": "6bca04630edc93feb57240ea87c677ad5c9dee8dac50e095a3e8ffb11020a6e0",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제95조제2항",
+      "promulgation_number": "대통령령 제33339호",
+      "promulgated_on": "2023-03-21",
+      "effective_on": "2018-12-27",
+      "mst": "248871",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248871&efYd=20230321&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 법 제85조제1항 단서에서 \"대통령령으로 정하는 법률\"이란 다음 각 호의 법률을 말한다. <신설 2018.11.13>",
+      "quote_sha256": "87d24f3988a0c7d341efa67608dc68e1eb4ecfe733f67b5a6c66881cc48ea201",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제95조제2항제1호",
+      "promulgation_number": "대통령령 제33339호",
+      "promulgated_on": "2023-03-21",
+      "effective_on": "2018-12-27",
+      "mst": "248871",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=248871&efYd=20230321&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 「도시 및 주거환경정비법」",
+      "quote_sha256": "48cc143956748d52bbae59b69694569c9f41c005277f58717890da72bf89ffdb",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제85조제3항",
+      "promulgation_number": "법률 제18310호",
+      "promulgated_on": "2021-07-20",
+      "effective_on": "2003-01-01",
+      "mst": "234143",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=234143&efYd=20220721&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 단계별 집행계획은 제1단계 집행계획과 제2단계 집행계획으로 구분하여 수립하되, 3년 이내에 시행하는 도시ㆍ군계획시설사업은 제1단계 집행계획에, 3년 후에 시행하는 도시ㆍ군계획시설사업은 제2단계 집행계획에 포함되도록 하여야 한다. <개정 2011.4.14>",
+      "quote_sha256": "b45179c5958faeaf45db92cf727c2b91c40ab5c109c702eb8f9a8a4c31e275d3",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제85조제5항",
+      "promulgation_number": "법률 제18310호",
+      "promulgated_on": "2021-07-20",
+      "effective_on": "2003-01-01",
+      "mst": "234143",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=234143&efYd=20220721&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤ 공고된 단계별 집행계획을 변경하는 경우에는 제1항부터 제4항까지의 규정을 준용한다. 다만, 대통령령으로 정하는 경미한 사항을 변경하는 경우에는 그러하지 아니하다.",
+      "quote_sha256": "1c9d5e53b32e4d7017e21d0955cee197a932c096e8478f65aecafdeb47c6af2f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제85조제2항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 국토교통부장관이나 도지사가 직접 입안한 도시ㆍ군관리계획인 경우 국토교통부장관이나 도지사는 단계별 집행계획을 수립하여 해당 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수에게 송부할 수 있다. <개정 2011.4.14, 2013.3.23>",
+      "quote_sha256": "42b85587665774500a6458dda1af4dc4b3b3f9dd253be7344857285901a0b879",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제85조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2018-12-27",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수는 도시ㆍ군계획시설에 대하여 도시ㆍ군계획시설결정의 고시일부터 3개월 이내에 대통령령으로 정하는 바에 따라 재원조달계획, 보상계획 등을 포함하는 단계별 집행계획을 수립하여야 한다. 다만, 대통령령으로 정하는 법률에 따라 도시ㆍ군관리계획의 결정이 의제되는 경우에는 해당 도시ㆍ군계획시설결정의 고시일부터 2년 이내에 단계별 집행계획을 수립할 수 있다. <개정 2011.4.14, 2017.12.26>",
+      "quote_sha256": "6bca04630edc93feb57240ea87c677ad5c9dee8dac50e095a3e8ffb11020a6e0",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제95조제2항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2018-12-27",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J95:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "② 법 제85조제1항 단서에서 \"대통령령으로 정하는 법률\"이란 다음 각 호의 법률을 말한다. <신설 2018.11.13>",
+      "quote_sha256": "87d24f3988a0c7d341efa67608dc68e1eb4ecfe733f67b5a6c66881cc48ea201",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제95조제2항제1호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2018-12-27",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J95:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "1. 「도시 및 주거환경정비법」",
+      "quote_sha256": "48cc143956748d52bbae59b69694569c9f41c005277f58717890da72bf89ffdb",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제85조제3항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 단계별 집행계획은 제1단계 집행계획과 제2단계 집행계획으로 구분하여 수립하되, 3년 이내에 시행하는 도시ㆍ군계획시설사업은 제1단계 집행계획에, 3년 후에 시행하는 도시ㆍ군계획시설사업은 제2단계 집행계획에 포함되도록 하여야 한다. <개정 2011.4.14>",
+      "quote_sha256": "b45179c5958faeaf45db92cf727c2b91c40ab5c109c702eb8f9a8a4c31e275d3",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제85조제5항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "retrieved_at": "2026-11-21",
+      "quote": "⑤ 공고된 단계별 집행계획을 변경하는 경우에는 제1항부터 제4항까지의 규정을 준용한다. 다만, 대통령령으로 정하는 경미한 사항을 변경하는 경우에는 그러하지 아니하다.",
+      "quote_sha256": "1c9d5e53b32e4d7017e21d0955cee197a932c096e8478f65aecafdeb47c6af2f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 3,
+  "issue_history": [],
+  "content_sha256": "cc25da447b1950ed535ffdc4f9b1abeed6f61135266b8e93240df3d2be798bfa",
+  "open_points": [
+    "두 시점 풀이(2023-04-08 시험일 시행본 → 2026-11-21 시행본; 1·2·3·4·5 순서, O=참·해당·조건 충족, X=거짓·비해당, ?=유보): OXXXX → OXXXX.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "시행일 | basis[1] | 국토의 계획 및 이용에 관한 법률 제85조제2항 | choice:1:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 중앙 행정기관장이 직접 입안한 경우 단계별집행계획 수립·송부 가능. 후속 부처명 변경과 무관. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835531&chrClsCd=010202",
+    "시행일 | basis[2] | 국토의 계획 및 이용에 관한 법률 제85조제1항 | choice:2:historical | 2018-12-27 | 법률 제15314호 부칙 제1조·제2조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=200229 | 단계별집행계획의 수립기한을 2년에서 3개월로 하고 정비사업 등 예외 신설. 시행 후 도시·군계획시설결정 고시분부터 적용. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835531&chrClsCd=010202",
+    "시행일 | basis[3] | 국토의 계획 및 이용에 관한 법률 시행령 제95조제2항 | choice:2:historical | 2018-12-27 | 대통령령 제29284호 부칙 제1조 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=205158 | 도시·군계획시설결정으로 의제되는 법률에 관한 제85조 단서를 수임하여 제95조제2항과 정비법 등의 열거를 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380213&chrClsCd=010202",
+    "시행일 | basis[4] | 국토의 계획 및 이용에 관한 법률 시행령 제95조제2항제1호 | choice:2:historical | 2018-12-27 | 대통령령 제29284호 부칙 제1조 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=205158 | 도시·군계획시설결정으로 의제되는 법률에 관한 제85조 단서를 수임하여 제95조제2항과 정비법 등의 열거를 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380213&chrClsCd=010202",
+    "시행일 | basis[5] | 국토의 계획 및 이용에 관한 법률 제85조제3항 | choice:3:historical,choice:4:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 제정부터 3년 기준 제1·2단계 분리 및 경미하지 않은 변경시 절차 준용. 후속의 문언 정비는 이 기준과 무관. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835531&chrClsCd=010202",
+    "시행일 | basis[6] | 국토의 계획 및 이용에 관한 법률 제85조제5항 | choice:5:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 제정부터 3년 기준 제1·2단계 분리 및 경미하지 않은 변경시 절차 준용. 후속의 문언 정비는 이 기준과 무관. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835531&chrClsCd=010202",
+    "시행일 | basis[7] | 국토의 계획 및 이용에 관한 법률 제85조제2항 | choice:1:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 중앙 행정기관장이 직접 입안한 경우 단계별집행계획 수립·송부 가능. 후속 부처명 변경과 무관. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835531&chrClsCd=010202",
+    "시행일 | basis[8] | 국토의 계획 및 이용에 관한 법률 제85조제1항 | choice:2:direct | 2018-12-27 | 법률 제15314호 부칙 제1조·제2조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=200229 | 단계별집행계획의 수립기한을 2년에서 3개월로 하고 정비사업 등 예외 신설. 시행 후 도시·군계획시설결정 고시분부터 적용. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835531&chrClsCd=010202",
+    "시행일 | basis[9] | 국토의 계획 및 이용에 관한 법률 시행령 제95조제2항 | choice:2:direct | 2018-12-27 | 대통령령 제29284호 부칙 제1조 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=205158 | 도시·군계획시설결정으로 의제되는 법률에 관한 제85조 단서를 수임하여 제95조제2항과 정비법 등의 열거를 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380213&chrClsCd=010202",
+    "시행일 | basis[10] | 국토의 계획 및 이용에 관한 법률 시행령 제95조제2항제1호 | choice:2:direct | 2018-12-27 | 대통령령 제29284호 부칙 제1조 본문 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=205158 | 도시·군계획시설결정으로 의제되는 법률에 관한 제85조 단서를 수임하여 제95조제2항과 정비법 등의 열거를 신설. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380213&chrClsCd=010202",
+    "시행일 | basis[11] | 국토의 계획 및 이용에 관한 법률 제85조제3항 | choice:3:direct,choice:4:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 제정부터 3년 기준 제1·2단계 분리 및 경미하지 않은 변경시 절차 준용. 후속의 문언 정비는 이 기준과 무관. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835531&chrClsCd=010202",
+    "시행일 | basis[12] | 국토의 계획 및 이용에 관한 법률 제85조제5항 | choice:5:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 제정부터 3년 기준 제1·2단계 분리 및 경미하지 않은 변경시 절차 준용. 후속의 문언 정비는 이 기준과 무관. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835531&chrClsCd=010202",
+    "2026-12-08 독립 대조 완료 — 법령 원문·같은 계보의 부칙·경과규정 및 보기별 판단을 확인했고 기존 승인 정답을 유지한다."
+  ]
+}

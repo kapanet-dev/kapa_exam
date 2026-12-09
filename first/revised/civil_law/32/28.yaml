@@ -1,0 +1,157 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "428947d51d37c20ef113e373c86f9190852def742f2dc2becaaca1c77feb38b8",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-04-29",
+      "case_number": "2003다66431",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83806",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 최초 매도인과 중간 매수인, 중간 매수인과 최종 매수인 사이에 순차로 매매계약이 체결되고 이들 간에 중간생략등기의 합의가 있은 후에 최초 매도인과 중간 매수인 간에 매매대금을 인상하는 약정이 체결된 경우, 최초 매도인은 인상된 매매대금이 지급되지 않았음을 이유로 최종 매수인 명의로의 소유권이전등기의무의 이행을 거절할 수 있다고 한 사례.",
+      "quote_sha256": "cd107529c256885f26fd891aa400d86ed8474f9da35261aac55c5a6cf2bd8171",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1991-12-13",
+      "case_number": "91다18316",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=203998",
+      "retrieved_at": "2026-11-21",
+      "quote": "중간생략등기의 합의가 있게 되면 중간매수인의 첫 매도인에 대한 소유권이전등기청구권이 소멸되는지 여부(소극)",
+      "quote_sha256": "9f6647621e82e66a111e21ec1cd4444ddedef7d271e22f7b13027a22f4aa6aa7",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1976-04-13",
+      "case_number": "75다1816",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=207358",
+      "retrieved_at": "2026-11-21",
+      "quote": "중간생략등기가 이미 경유되어버린 경우에 있어서는 그 관계당사자 사이에 매매계약이 적법히 성립되어 이행된 이상 다만 중간생략등기에 관한 합의가 없었다는 사유만으로서는 그 등기를 무효라고 할 수 없는 것이다.",
+      "quote_sha256": "b62f87aa9621fb98bd96004ceb2d2ae90ddd4df8a548f5c60e6ef687c65cdcb4",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-10-09",
+      "case_number": "2000다51216",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=192605",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 부동산의 매매로 인한 소유권이전등기청구권은 물권의 이전을 목적으로 하는 매매의 효과로서 매도인이 부담하는 재산권이전의무의 한 내용을 이루는 것이고, 매도인이 물권행위의 성립요건을 갖추도록 의무를 부담하는 경우에 발생하는 채권적 청구권으로 그 이행과정에 신뢰관계가 따르므로, 소유권이전등기청구권을 매수인으로부터 양도받은 양수인은 매도인이 그 양도에 대하여 동의하지 않고 있다면 매도인에 대하여 채권양도를 원인으로 하여 소유권이전등기절차의 이행을 청구할 수 없고, 따라서 매매로 인한 소유권이전등기청구권은 특별한 사정이 없는 이상 그 권리의 성질상 양도가 제한되고 그 양도에 채무자의 승낙이나 동의를 요한다고 할 것이므로 통상의 채권양도와 달리 양도인의 채무자에 대한 통지만으로는 채무자에 대한 대항력이 생기지 않으며 반드시 채무자의 동의나 승낙을 받아야 대항력이 생긴다.",
+      "quote_sha256": "e1ff005f975e93b996469fa089e87c8f32777eec2f3e36996781b7c679499510",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 4번.",
+    "ㄱ부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 XXXO / 2026-11-21 XXXO.",
+    "합의가 있어도 중간매수인의 등기청구권은 소멸하지 않는다. 실체관계에 맞는 기왕의 등기와 양도통지의 대항력은 별개다."
+  ],
+  "content_sha256": "7f9f53971c0463d5aa627465c88260749c0d8d3f3687713e2ddc1af29b4307af"
+}

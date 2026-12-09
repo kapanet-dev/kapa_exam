@@ -1,0 +1,375 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "dbe06c39eb549a43b78ca5216ce867130652fa96b29c0b2307cfb02216368fc4",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제56조제3항제1호",
+      "promulgation_number": "대통령령 제25104호",
+      "promulgated_on": "2014-01-17",
+      "effective_on": "2015-07-01",
+      "mst": "150225",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=150225&efYd=20150701#J56:0",
+      "quote": "1. 지번은 북서에서 남동으로 순차적으로 부여할 것",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "296bd80a72406af6d4b196d3d816d45ef4d707ab39c988aa023d49fcfc0be3b4",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제56조제3항제4호",
+      "promulgation_number": "대통령령 제25104호",
+      "promulgated_on": "2014-01-17",
+      "effective_on": "2015-07-01",
+      "mst": "150225",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=150225&efYd=20150701#J56:0",
+      "quote": "4. 합병의 경우에는 합병 대상 지번 중 선순위의 지번을 그 지번으로 하되, 본번으로 된 지번이 있을 때에는 본번 중 선순위의 지번을 합병 후의 지번으로 할 것. 이 경우 토지소유자가 합병 전의 필지에 주거ㆍ사무실 등의 건축물이 있어서 그 건축물이 위치한 지번을 합병 후의 지번으로 신청할 때에는 그 지번을 합병 후의 지번으로 부여하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "aff7be0f7e78b05154d8b8903a58b6f28659051a71654e56d3dd4f27ec71b54c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제56조제3항제3호",
+      "promulgation_number": "대통령령 제25104호",
+      "promulgated_on": "2014-01-17",
+      "effective_on": "2015-07-01",
+      "mst": "150225",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=150225&efYd=20150701#J56:0",
+      "quote": "3. 분할의 경우에는 분할 후의 필지 중 1필지의 지번은 분할 전의 지번으로 하고, 나머지 필지의 지번은 본번의 최종 부번 다음 순번으로 부번을 부여할 것. 이 경우 주거ㆍ사무실 등의 건축물이 있는 필지에 대해서는 분할 전의 지번을 우선하여 부여하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "74781a31e8f0ef0e5487305d4adc4cbefcc2e7a940286f40134d86c06c58b322",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제56조제1항",
+      "promulgation_number": "대통령령 제25104호",
+      "promulgated_on": "2014-01-17",
+      "effective_on": "2015-07-01",
+      "mst": "150225",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=150225&efYd=20150701#J56:0",
+      "quote": "① 지번(地番)은 아라비아숫자로 표기하되, 임야대장 및 임야도에 등록하는 토지의 지번은 숫자 앞에 “산”자를 붙인다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "0cf68dba76dcc6bfe953e628b0912f2b4297b82ab1132f860e91db5a86ed8e88",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제56조제3항제2호",
+      "promulgation_number": "대통령령 제25104호",
+      "promulgated_on": "2014-01-17",
+      "effective_on": "2015-07-01",
+      "mst": "150225",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=150225&efYd=20150701#J56:0",
+      "quote": "2. 신규등록 및 등록전환의 경우에는 그 지번부여지역에서 인접토지의 본번에 부번을 붙여서 지번을 부여할 것. 다만, 다음 각 목의 어느 하나에 해당하는 경우에는 그 지번부여지역의 최종 본번의 다음 순번부터 본번으로 하여 순차적으로 지번을 부여할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "0689bacad7ebab942f9bed3eaf427e7a07b9b54fb528baa16df493b1c76485eb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제56조제3항제2호다목",
+      "promulgation_number": "대통령령 제25104호",
+      "promulgated_on": "2014-01-17",
+      "effective_on": "2015-07-01",
+      "mst": "150225",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=150225&efYd=20150701#J56:0",
+      "quote": "다. 대상토지가 여러 필지로 되어 있는 경우",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "57e01f735564c58121f9fcb830e83d8fad4e8a3a49502c8c26806ba89fc9ec1e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제56조제3항제1호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=law&type=XML&OC=law",
+      "quote": "1. 지번은 북서에서 남동으로 순차적으로 부여할 것",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "296bd80a72406af6d4b196d3d816d45ef4d707ab39c988aa023d49fcfc0be3b4",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제56조제3항제4호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=law&type=XML&OC=law",
+      "quote": "4. 합병의 경우에는 합병 대상 지번 중 선순위의 지번을 그 지번으로 하되, 본번으로 된 지번이 있을 때에는 본번 중 선순위의 지번을 합병 후의 지번으로 할 것. 이 경우 토지소유자가 합병 전의 필지에 주거ㆍ사무실 등의 건축물이 있어서 그 건축물이 위치한 지번을 합병 후의 지번으로 신청할 때에는 그 지번을 합병 후의 지번으로 부여하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "aff7be0f7e78b05154d8b8903a58b6f28659051a71654e56d3dd4f27ec71b54c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제56조제3항제3호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=law&type=XML&OC=law",
+      "quote": "3. 분할의 경우에는 분할 후의 필지 중 1필지의 지번은 분할 전의 지번으로 하고, 나머지 필지의 지번은 본번의 최종 부번 다음 순번으로 부번을 부여할 것. 이 경우 주거ㆍ사무실 등의 건축물이 있는 필지에 대해서는 분할 전의 지번을 우선하여 부여하여야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "74781a31e8f0ef0e5487305d4adc4cbefcc2e7a940286f40134d86c06c58b322",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제56조제1항",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=law&type=XML&OC=law",
+      "quote": "① 지번(地番)은 아라비아숫자로 표기하되, 임야대장 및 임야도에 등록하는 토지의 지번은 숫자 앞에 \"산\"자를 붙인다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "527bafdecc19b6604c2ca7afa54c709f1becb008ba64738dfad8fe910c727e87",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제56조제3항제2호",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=law&type=XML&OC=law",
+      "quote": "2. 신규등록 및 등록전환의 경우에는 그 지번부여지역에서 인접토지의 본번에 부번을 붙여서 지번을 부여할 것. 다만, 다음 각 목의 어느 하나에 해당하는 경우에는 그 지번부여지역의 최종 본번의 다음 순번부터 본번으로 하여 순차적으로 지번을 부여할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "0689bacad7ebab942f9bed3eaf427e7a07b9b54fb528baa16df493b1c76485eb",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "공간정보의 구축 및 관리 등에 관한 법률 시행령",
+      "article": "제56조제3항제2호다목",
+      "promulgation_number": "대통령령 제36424호",
+      "promulgated_on": "2026-06-23",
+      "effective_on": "2026-07-01",
+      "mst": "287259",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=287259&efYd=20260701&target=law&type=XML&OC=law",
+      "quote": "다. 대상토지가 여러 필지로 되어 있는 경우",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "57e01f735564c58121f9fcb830e83d8fad4e8a3a49502c8c26806ba89fc9ec1e",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "13d01bab76f429775910f3ff940e8254d335779027e125eca2f23ac2556bc18f",
+  "open_points": [
+    "두 시점 풀이(공고일 2015-12-11 현재 시행 법령 → 2026-11-21 현재 시행 법령; O=참·해당, X=거짓·비해당, ?=미확정): OXOOO → OXOOO."
+  ]
+}

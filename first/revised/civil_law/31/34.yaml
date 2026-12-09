@@ -1,0 +1,158 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "d1ab8a1dd559b9b66ffa6d5a8eefa58d3d6bafcb5043e15b5cb61d953bee8864",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1985-02-26",
+      "case_number": "84다카1578, 1579",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=206735",
+      "retrieved_at": "2026-11-21",
+      "quote": "건물소유를 위하여 법정지상권을 취득한 자로부터 경매에 의하여 그 건물의 소유권을 이전받은 경락인은 경락후 건물을 철거한다는 등의 매각조건하에서 경매되는 경우 등 특별한 사정이 없는 한 건물의 경락취득과 함께 위 지상권도 당연히 취득한다.",
+      "quote_sha256": "d8e72dc5950ccddf24474961590fe4db47295587d56f02d8964e09df3aeca483",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2011-01-13",
+      "case_number": "2010다67159",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=147834",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 건물공유자의 1인이 그 건물의 부지인 토지를 단독으로 소유하면서 그 토지에 관하여만 저당권을 설정하였다가 위 저당권에 의한 경매로 인하여 토지의 소유자가 달라진 경우에도, 위 토지 소유자는 자기뿐만 아니라 다른 건물공유자들을 위하여도 위 토지의 이용을 인정하고 있었다고 할 것인 점, 저당권자로서도 저당권 설정 당시 법정지상권의 부담을 예상할 수 있었으므로 불측의 손해를 입는 것이 아닌 점, 건물의 철거로 인한 사회경제적 손실을 방지할 공익상의 필요성도 인정되는 점 등에 비추어 위 건물공유자들은 민법 제366조에 의하여 토지 전부에 관하여 건물의 존속을 위한 법정지상권을 취득한다고 보아야 한다.",
+      "quote_sha256": "f4c6ae601156a9fd423e7e7362ceb190cd8fa26eb0cadcc5ddc24adc2de54319",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2003-12-18",
+      "case_number": "98다43601",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=127216",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] [다수의견] 동일인의 소유에 속하는 토지 및 그 지상 건물에 관하여 공동저당권이 설정된 후 그 지상 건물이 철거되고 새로 건물이 신축된 경우에는 그 신축건물의 소유자가 토지의 소유자와 동일하고 토지의 저당권자에게 신축건물에 관하여 토지의 저당권과 동일한 순위의 공동저당권을 설정해 주는 등 특별한 사정이 없는 한 저당물의 경매로 인하여 토지와 그 신축건물이 다른 소유자에 속하게 되더라도 그 신축건물을 위한 법정지상권은 성립하지 않는다고 해석하여야 하는바, 그 이유는 동일인의 소유에 속하는 토지 및 그 지상 건물에 관하여 공동저당권이 설정된 경우에는, 처음부터 지상 건물로 인하여 토지의 이용이 제한 받는 것을 용인하고 토지에 대하여만 저당권을 설정하여 법정지상권의 가치만큼 감소된 토지의 교환가치를 담보로 취득한 경우와는 달리, 공동저당권자는 토지 및 건물 각각의 교환가치 전부를 담보로 취득한 것으로서, 저당권의 목적이 된 건물이 그대로 존속하는 이상은 건물을 위한 법정지상권이 성립해도 그로 인하여 토지의 교환가치에서 제외된 법정지상권의 가액 상당 가치는 법정지상권이 성립하는 건물의 교환가치에서 되찾을 수 있어 궁극적으로 토지에 관하여 아무런 제한이 없는 나대지로서의 교환가치 전체를 실현시킬 수 있다고 기대하지만, 건물이 철거된 후 신축된 건물에 토지와 동순위의 공동저당권이 설정되지 아니 하였는데도 그 신축건물을 위한 법정지상권이 성립한다고 해석하게 되면, 공동저당권자가 법정지상권이 성립하는 신축건물의 교환가치를 취득할 수 없게 되는 결과 법정지상권의 가액 상당 가치를 되찾을 길이 막혀 위와 같이 당초 나대지로서의 토지의 교환가치 전체를 기대하여 담보를 취득한 공동저당권자에게 불측의 손해를 입게 하기 때문이다.",
+      "quote_sha256": "d9ae54b6e430f997c29c005e82803dff47df1e62812add6c1579e83b83b3826c",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2003-09-05",
+      "case_number": "2003다26051",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=194456",
+      "retrieved_at": "2026-11-21",
+      "quote": "민법 제366조의 법정지상권은 저당권 설정 당시부터 저당권의 목적되는 토지 위에 건물이 존재할 경우에 한하여 인정되며, 토지에 관하여 저당권이 설정될 당시 그 지상에 토지소유자에 의한 건물의 건축이 개시되기 이전이었다면, 건물이 없는 토지에 관하여 저당권이 설정될 당시 근저당권자가 토지소유자에 의한 건물의 건축에 동의하였다고 하더라도 그러한 사정은 주관적 사항이고 공시할 수도 없는 것이어서 토지를 낙찰받는 제3자로서는 알 수 없는 것이므로 그와 같은 사정을 들어 법정지상권의 성립을 인정한다면 토지 소유권을 취득하려는 제3자의 법적 안정성을 해하는 등 법률관계가 매우 불명확하게 되므로 법정지상권이 성립되지 않는다.",
+      "quote_sha256": "3520bb231a45c746c0c711e3fd5c73922a13422b49b45bb173544249a8310ed5",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고 제2020-053호로 연기된 2020-06-13 시험 시행일 현재 시행 중인 법률을 적용한다(당초 3월 7일이 아님). 원정답 4.",
+    "토지 단독소유 및 건물 공유, 공동저당 후 재축, 나대지 저당 후 신축을 각각 나누어 판단한다.",
+    "판단 순서 ㄱㄴㄷㄹ (O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 2020-06-13 OXXX / 2026-11-21 OXXX.",
+    "2026-11-21 국가법령정보센터의 공식 원문을 대조한 작성자 초안이다. 쟁점별로 확인한 범위이며 후속 판결을 망라한 독립 검증은 아니다."
+  ],
+  "content_sha256": "a679d46637c38b96d841e7f315f5d24b158df9378f6166a1e09b9a748e454036"
+}

@@ -1,0 +1,218 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "ca1f2ffbcd1ea6b93c8db02f1d3281460c4aa5e5b84d4288e65f2b58d10773d4",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1988-04-12",
+      "case_number": "87다카2404",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=104213",
+      "retrieved_at": "2026-11-21",
+      "quote": "다. 동일인의 소유에 속하였던 토지와 건물이 매매, 증여, 강제경매, 국세징수법에 의한 공매 등으로 그 소유권자를 달리하게 된 경우에 그 건물을 철거한다는 특약이 없는 한 건물소유자는 그 건물의 소유를 위하여 그 부지에 관하여 관습상의 법정지상권을 취득하는 것이고 그 건물은 건물로서의 요건을 갖추고 있는 이상 무허가건물이거나 미등기건물이거나를 가리지 않는다.",
+      "quote_sha256": "b6036356b5c0ff98b5e17d0a41082342c0337efe470d3a014a50245f199e9b53",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1968-01-31",
+      "case_number": "67다2007",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=156769",
+      "retrieved_at": "2026-11-21",
+      "quote": "대지와 건물의 소유자가 건물만을 양도하고 동 양수인과 대지에 대하여 임대차계약을 체결하였다면 특별한 사정이 없는 한 동 양수인은 본건 대지에 관한 관습상의 법정지상권을 포기하였다고 볼 것이다.",
+      "quote_sha256": "eb701475b9dea6884dd1ea8ae4515877cff9dd395b5d5ef3942db2e327a6a984",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1993-04-13",
+      "case_number": "92다55756",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=603767",
+      "retrieved_at": "2026-11-21",
+      "quote": "토지공유자의 한 사람이 다른 공유자의 지분 과반수의 동의를 얻어 건물을 건축한 후 토지와 건물의 소유자가 달라진 경우 토지에 관하여 관습법상의 법정지상권이 성립되는 것으로 보게 되면 이는 토지공유자의 1인으로 하여금 자신의 지분을 제외한 다른 공유자의 지분에 대하여서까지 지상권설정의 처분행위를 허용하는 셈이 되어 부당하다.",
+      "quote_sha256": "f73e39bdfc29e6b7e9ecbf67b2e87d7a6b3739dc7acd57104db803a74d83fdfe",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1977-07-26",
+      "case_number": "76다388",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=93482",
+      "retrieved_at": "2026-11-21",
+      "quote": "대지소유자가 그 지상건물을 타인과 함께 공유하면서 그 단독소유의 대지만을 건물철거의 조건 없이 타에 매도한 경우에는 건물공유자들은 각기 건물을 위하여 대지 전부에 대하여 관습에 의한 법정지상권을 취득한다.",
+      "quote_sha256": "13e5b556826a4d0ecff0a05f9c6eb7c714e8b40150c49661ce7955767374b1db",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1988-06-28",
+      "case_number": "87다카2895",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=165472",
+      "retrieved_at": "2026-11-21",
+      "quote": "위 강웅대 및 그로부터 이 사건 건물을 전전양수한 피고들이 위 대지사용승낙에 기하여 이 사건 대지에 관한 지상권 또는 관습상의 법정지상권을 취득하였다는 피고들의 주장을 배척하고 있는바, 기록에 비추어 원심의 판단은 정당하고 거기에 지적하는 바와 같은 법리오해의 위법이 없다.",
+      "quote_sha256": "f62a5710522fb82b305d9c0a154455aedc84276aff59cb6ed884cb2aab58ade3",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1990-10-30",
+      "case_number": "90다카26003",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=107495",
+      "retrieved_at": "2026-11-21",
+      "quote": "토지의 소유자로부터 토지사용 승낙을 받아 건물을 신축하고 그에 대한 경작료를 납부하여 온 경우에는 관습에 의한 법정지상권이 성립할 여지가 없고 따라서 그에 기한 건물의 매수청구권도 발생하지 아니한다.",
+      "quote_sha256": "5df4ebe185ed1be313f9dc13006097ac09ccc1c8b59d7563984f42c60290b7ab",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제37회 공고에 따라 시험일 2026-04-04 시행법을 적용한다. 원정답 4.",
+    "①②③④⑤ 순서(O 참·해당, X 거짓·비해당, ? 직접 근거 미완): 시험일 X X X O X / 2026-11-21 X X X O X.",
+    "토지공유자가 건물을 단독 소유하는 ④와, 대지 단독소유자가 건물만 공유하는 ⑤는 공유의 대상이 반대이다.",
+    "민법 연혁·개정이유와 시행본 확인: 두 시점 모두 MST 284415(2026-03-17 시행). 후속 판례는 2026-11-21 국가법령정보센터 precSc.do에서 선고일 2026-04-05부터 기준일까지 “관습상 법정지상권”로 조회한 범위이며 전수조사는 아니다."
+  ],
+  "content_sha256": "02f1fd0d6785ebc51b7aec42a9350e77939a684444695159607df24e263762b8"
+}

@@ -1,0 +1,204 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "28fc9ae599c7746308434682773ca584f7a73b8c47375cbc04f78e982c8be73d",
+  "context_sha256": "a5964916aa84751322a5db7e83b2b53c56df94dc5cd4f0e6b988d6f23567ef1a",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1102",
+      "paragraph": "15",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990973&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "가득기간동안 용역을 제공함에 따라 회계처리하며, 그에 상\n응하여 자본의 증가를 인식한다.",
+      "quote_sha256": "bcefe402a9710f0dc8430967e4fe9e6585a7420b1b58addb03ab8cfa4371e7fe",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1102",
+      "paragraph": "23",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990973&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "가득일이 지난 뒤에는 자본을 수정하지\n     아니한다.",
+      "quote_sha256": "c0126d19b01de9da3fbff303a4bc8c689777ac6d3454649183c097be2b2347f1",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1102",
+      "paragraph": "23",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49990973&fileSeq=1",
+      "retrieved_at": "2026-12-07",
+      "quote": "자본계정 간 대체\n곧, 한 자본계정에서 다른 자본계정으로 대체하는 것을 금지하지\n않는다.",
+      "quote_sha256": "4a093a226cd2f359a4b0e314ee0eb73e6b241b1889556e03399837d27b450d38",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1032",
+      "paragraph": "33",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9873&fileSeq=2",
+      "retrieved_at": "2026-12-07",
+      "quote": "이 경우 지급하거나 수취한 대가는 자본으로 직접 인식\n한다.",
+      "quote_sha256": "8a94a8ab1266c5622f44bd3117b32371199c62867803452ab04c324fa9f91191",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2025-04-05 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 행사일에만 자본 400,000 증가(④). 80명×10권×500 유입, 액면 800×150=120,000, 과거 가득기간 인식 자본 80×10×200=160,000은 자본 내 대체; 주식발행초과금 증가 440,000과 자본총계 증가 400,000 구별.",
+    "판본 대조 — KASB 2022년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1)과 현행의 제1102호 15·23, 제1032호 33을 확인했다. 제1102호 15 및 23의 자본계정 대체 문언은 2015-09-11, 제1032호 33의 ‘자본으로 직접’은 2014-12-19 번역개선 의결 후 2016-02-05 시행 중 공표본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=1404&fileSeq=1)에 있다. 제1102호 23의 가득 후 자본 수정 금지 문장은 2009년 말에도 있다.",
+    "판단 규범 시행일 대조 — 제1102호 15: 2009년 말 본문 15 및 한60.1에서 결정 규범을 확인했다. 2016-02-05는 번역 개선 공표일이며 인용 문구의 한국어 표현과 결정 규범의 시행일을 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1102호 23: 2009년 말 본문 23 및 한60.1에서 결정 규범을 확인했다. 2016-02-05는 번역 개선 공표일이며 인용 문구의 한국어 표현과 결정 규범의 시행일을 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=585&fileSeq=1).",
+    "판단 규범 시행일 대조 — 제1032호 33: 2010년 말 본문 33 및 한97A.1에서 결정 규범을 확인했다. 2016-02-05는 번역 개선 공표일로, 후속 문언과 규범 시행일을 구별한다 (https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=586&fileSeq=1)."
+  ],
+  "content_sha256": "a54054496a4786b3e141e08096cb399e5f3eae03efc5325b2f0834b9ec1a294c"
+}

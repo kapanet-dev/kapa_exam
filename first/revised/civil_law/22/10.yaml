@@ -1,0 +1,310 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "cf0df7773c08d9d3d83819bea521742c6893fb11d612f6e24f469b20eb75dfb7",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "cf59e13382b9562976be7c86bcd02c966b3560f30f218fa6187899c318fd4e8c",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 4,
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2001-11-09",
+      "case_number": "2001다52568",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=81023",
+      "retrieved_at": "2026-11-21",
+      "quote": "[3] 소멸시효의 중단사유로서의 승인은 시효이익을 받을 당사자인 채무자가 그 권리의 존재를 인식하고 있다는 뜻을 표시함으로써 성립하는 것이므로 이는 소멸시효의 진행이 개시된 이후에만 가능하고 그 이전에 승인을 하더라도 시효가 중단되지는 않는다고 할 것이고, 또한 현존하지 아니하는 장래의 채권을 미리 승인하는 것은 채무자가 그 권리의 존재를 인식하고서 한 것이라고 볼 수 없어 허용되지 않는다고 할 것이다.",
+      "quote_sha256": "095742cdd3c5eed718f554eaa9687107b29d517070a058db309367a2ad774a6b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2006-09-22",
+      "case_number": "2006다22852",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=68151",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 채무자의 승인으로 소멸시효의 진행이 중단된 채무에 대하여 채권자가 변제를 유예해 준 경우, 소멸시효 재진행의 기산점",
+      "quote_sha256": "f0a0295f4ab3f3a3d9867d9b236d363030beead9ad1bdb843cb0cd4d2ce4b21e",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2016-08-29",
+      "case_number": "2016다208303",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=183412",
+      "retrieved_at": "2026-11-21",
+      "quote": "회생절차 내에서 이루어진 변제기 유예 합의도 채무에 대한 승인이 전제된 것이므로 채무승인의 효력이 있다.",
+      "quote_sha256": "5fae5844687ef164057b237fb718e40769adfebc0d39aa1538393ee0a08dd433",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1980-05-13",
+      "case_number": "78다1790",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=157495",
+      "retrieved_at": "2026-11-21",
+      "quote": "동일 당사자간의 계속적인 금전거래로 인하여 수개의 금전채무가 있는 경우에 채무의 일부 변제는 채무의 일부로서 변제한 이상 그 채무전부에 관하여 시효중단의 효력을 발생하는 것으로 보아야하고 동일당사자간에 계속적인 거래관계로 인하여 수개의 금전채무가 있는 경우에 채무자가 전채무액을 변제하기에 부족한 금액을 채무의 일부로 변제한 때에는 특별한 사정이 없는 한 기존의 수개의 채무전부에 대하여 승인을 하고 변제한 것으로 보는 것이 상당하다.",
+      "quote_sha256": "3dde9fa9c861a2002633d565714fef730e4cf3fd9a03af5e99ea63f375e77a34",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제177조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J177:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "시효중단의 효력있는 승인에는 상대방의 권리에 관한 처분의 능력이나 권한있음을 요하지 아니한다.",
+      "quote_sha256": "2e1ab7f416720b75549bcab6fc688316d48a29545fa074f2ca4a1cf1750fc751",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제177조",
+      "promulgation_number": "법률 제9650호",
+      "promulgated_on": "2009-05-08",
+      "effective_on": "2009-08-09",
+      "mst": "93194",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=93194&efYd=20090809#J177:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "시효중단의 효력있는 승인에는 상대방의 권리에 관한 처분의 능력이나 권한있음을 요하지 아니한다.",
+      "quote_sha256": "2e1ab7f416720b75549bcab6fc688316d48a29545fa074f2ca4a1cf1750fc751",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-02-17",
+      "case_number": "2004다59959",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=67474",
+      "retrieved_at": "2026-11-21",
+      "quote": "2.  소멸시효의 중단사유로서 채무자에 의한 채무승인이 있었다는 사실은 이를 주장하는 채권자측에서 입증하여야 하는 것이고( 대법원 2002. 5. 17. 선고 2002다14624 판결 참조), 또 법원의 석명권행사는 당사자의 주장에 모순된 점이 있거나 불완전·불명료한 점이 있을 때에 이를 지적하여 정정·보충할 수 있는 기회를 주고 계쟁 사실에 대한 증거의 제출을 촉구하는 것을 그 내용으로 하는 것으로서, 당사자가 주장하지도 아니한 법률효과에 관한 요건사실이나 독립된 공격방어 방법을 시사하여 그 제출을 권유함과 같은 행위를 하는 것은 변론주의의 원칙에 위배되는 것으로 석명권행사의 한계를 일탈하는 것인바( 대법원 2004. 10. 27. 선고 2004다31845 판결 참조), 원고는, 자신과 계속적 거래관계를 맺고 있는 피고가 1996. 10. 21. 물품을 공급받은 행위자체가 종전 거래행위로 인한 채무를 포괄적·묵시적으로 승인한 것에 해당한다는 주장만을 하였을 뿐, 위와 같은 추가주문 당시 미지급 기존채무에 관하여 원고의 변제촉구 및 피고의 변제약속 등 채무의 승인이라고 볼 구체적인 정황이 있었다는 점에 대하여 원고가 아무런 주장을 한 바가 없는 이 사건에서, 원심이 그와 같은 점에 대하여 주장·입증을 권유 혹은 촉구하지 아니하거나 혹은 나아가 심리하지 아니한 것이 석명권의 불행사나 심리미진으로 인한 사실오인의 잘못을 저지른 것이라고 할 수 없다. 이 점을 지적하는 상고이유의 주장도 받아들일 수 없다.",
+      "quote_sha256": "2cd7d750f2ef874993dff039483c1b19bd61930d8958e337f63aaa627e4e38e8",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2025-07-24",
+      "case_number": "2023다240299",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=607827",
+      "retrieved_at": "2026-11-21",
+      "quote": "[다수의견] ‘채무자가 시효완성 후 채무를 승인한 경우에는 시효완성의 사실을 알고 그 이익을 포기한 것으로 추정된다.’는 법리(이하 ‘추정 법리’라 한다)는 다음과 같은 이유로 타당하지 않다.",
+      "quote_sha256": "562603613d44d9d3cf60aec36af9d74eca48a3b0ba761f8d964e1ea205e82dcb",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2022-05-26",
+      "case_number": "2021다271732",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=237057",
+      "retrieved_at": "2026-11-21",
+      "quote": "가.  소멸시효 중단사유로서의 채무의 승인은 시효이익을 받을 당사자인 채무자가 소멸시효의 완성으로 권리를 상실하게 될 자에 대하여 그 권리가 존재함을 인식하고 있다는 뜻을 표시함으로써 성립하고, 그 표시의 방법은 아무런 형식을 요구하지 아니하며, 또 그 표시가 반드시 명시적일 것을 요하지 않고 묵시적인 방법으로도 가능하지만, 그 묵시적인 승인의 표시는 적어도 채무자가 그 채무의 존재 및 액수에 대하여 인식하고 있음을 전제로 하여 그 표시를 대하는 상대방으로 하여금 채무자가 그 채무를 인식하고 있음을 그 표시를 통해 추단하게 할 수 있는 방법으로 행해져야 한다(대법원 2005. 2. 17. 선고 2004다59959 판결, 대법원 2007. 11. 29. 선고 2005다64552 판결 등 참조). 한편 시효완성 전에 채무의 일부를 변제한 경우에는 그 수액에 관하여 다툼이 없는 한 채무 승인으로서의 효력이 있어 채무 전부에 관하여 시효중단의 효력이 발생하고(대법원 1980. 5. 13. 선고 78다1790 판결, 대법원 1996. 1. 23. 선고 95다39854 판결 등 참조), 이는 채무자가 시효완성 전에 채무의 일부를 상계한 경우에도 마찬가지로 볼 수 있다.",
+      "quote_sha256": "c13ea1c029d869578d5b1e2bb04d1a465730a85a287c6729b479bb0d9d50d185",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "서울중앙지방법원",
+      "decision_on": "2016-01-21",
+      "case_number": "2015나42147",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=183726",
+      "retrieved_at": "2026-11-21",
+      "quote": "위 인정사실에 의하면 피고가 원고에게 위와 같이 이 사건 퇴직금의 변제기 유예를 요청한 것은 소멸시효 중단사유로서의 승인에 해당하므로, 이로써 이 사건 퇴직금채권의 소멸시효는 중단되었다가 유예된 변제기로부터 다시 진행된다고 할 것이다.",
+      "quote_sha256": "0a3a98a3e2f56be4050e7eab0e95752a378c83c6191b6a7cf9bbfd389b9c1b37",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "보기 ①–⑤ | 2011-04-29: ○ ○ ○ × ○ | 2026-11-21: ○ ○ ○ × ○. ○ 참, × 거짓, ? 직접 근거 미완.",
+    "2015나42147은 요청에 이어 채권자가 동의한 사안이지만 판결이 승인이라고 특정한 행위는 채무자의 요청이다. 동의하여 미뤄진 변제기는 시효가 다시 진행하는 시점을 정한다. 2001다52568의 승인 성립 기준도 채무자가 권리의 존재를 인식한다는 표시이지 채권자의 승낙이 아니다. 2023다240299 전원합의체의 변경은 완성 후 포기의 추정에 한정된다."
+  ]
+}

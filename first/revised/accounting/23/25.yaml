@@ -1,0 +1,115 @@
+{
+  "status": "valid",
+  "answer": 3,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1115",
+      "paragraph": "B86",
+      "amendment_year": 2015,
+      "effective_on": "2018-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9862&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "고\n객이 제품을 인수하는 때나 시험기간이 경과할 때까지 제품에 대\n한 통제는 고객에게 이전되지 않은 것이다.",
+      "quote_sha256": "ed3f1530f641b75973530557b2e95b33f919c50cc1795002a6dec47d25140a8a",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1002",
+      "paragraph": "34",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=9837&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "재고자산의 판매시, 관련된 수익을 인식하는 기간에 재고자산의\n장부금액을 비용으로 인식한다.",
+      "quote_sha256": "91f095754bb9ed8fcd6a8b818bb951388a023ce92928abd621095b33e7dfcb22",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "비교 기준: 당시 2012-03-30(공고일, 00.tex에서 K-IFRS 계속 적용), 현행 2026-11-21(시행 중인 K-IFRS, 미지정 조기적용 제외).",
+    "당시 확인 위치: 1018 문단 14 및 적용사례 시용판매; 1002 문단 34 — KASB 2011년 말 통합본 https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=587&fileSeq=1(공고일/시험일 이후 시행 조항은 소급하지 않음).",
+    "당시·현행 ③. 시용품 중 채택된 물량 원가 45,000×40,000/60,000=30,000, 잔여 시용품 15,000은 아직 미판매·실사 외; 20,000+15,000=35,000. 시용판매의 합리적 통상 독해는 시용 종료·구매 수락 전까지 지급약정 없음."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "6a7ec5a1b28abbebeb6cd9c6a67dfae052de812ff7c094cc1a9464b31098cf97",
+  "context_sha256": "2b4a0f1f0fff5da2fd4b0dd7cf0796b6df85977e95bfbf2ba1c918ecb6aba515",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "2be5061f36d55fa0961d7a566cb9e6c80f397b75ae4e30b9dd33f38dd28f202d"
+}

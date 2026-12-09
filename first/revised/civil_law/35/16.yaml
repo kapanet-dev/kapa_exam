@@ -1,0 +1,219 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "f1875ef79a142cff0bc77f0459546aae50fb78657b86121ee7fec3b3c90b70cd",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제146조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J146:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "취소권은 추인할 수 있는 날로부터 3년내에 법률행위를 한 날로부터 10년내에 행사하여야 한다.",
+      "quote_sha256": "535242a794ea148465cbab579649c663b2055638fbd013df592d9adba9382d30",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1996-12-06",
+      "case_number": "95다24982, 24999",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=114510",
+      "retrieved_at": "2026-11-21",
+      "quote": "매도인이 매수인의 중도금 지급채무 불이행을 이유로 매매계약을 적법하게 해제한 후라도 매수인으로서는 상대방이 한 계약해제의 효과로서 발생하는 손해배상책임을 지거나 매매계약에 따른 계약금의 반환을 받을 수 없는 불이익을 면하기 위하여 착오를 이유로 한 취소권을 행사하여 매매계약 전체를 무효로 돌리게 할 수 있다.",
+      "quote_sha256": "8e6b22ba7c7aa9fcdade6430653a61e101b8a84fd9e7926f431dc5b7fd780a2e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1993-09-14",
+      "case_number": "93다13162",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=201544",
+      "retrieved_at": "2026-11-21",
+      "quote": "법률행위의 취소는 상대방에 대한 의사표시로 하여야 하나 그 취소의 의사표시는 특별히 재판상 행하여짐이 요구되는 경우 이외에는 특정한 방식이 요구되는 것이 아니고, 취소의 의사가 상대방에 의하여 인식될 수 있다면 어떠한 방법에 의하더라도 무방하다고 할 것이고, 법률행위의 취소를 당연한 전제로 한 소송상의 이행청구나 이를 전제로 한 이행거절 가운데는 취소의 의사표시가 포함되어 있다고 볼 수 있다.",
+      "quote_sha256": "94fba4b83ebfbfe3d3bb1bf2e0272416ef8a91faf17196338db323990639bb52",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1997-12-12",
+      "case_number": "95다38240",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=196631",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 취소한 법률행위는 처음부터 무효인 것으로 간주되므로 취소할 수 있는 법률행위가 일단 취소된 이상 그 후에는 취소할 수 있는 법률행위의 추인에 의하여 이미 취소되어 무효인 것으로 간주된 당초의 의사표시를 다시 확정적으로 유효하게 할 수는 없고, 다만 무효인 법률행위의 추인의 요건과 효력으로서 추인할 수는 있으나, 무효행위의 추인은 그 무효 원인이 소멸한 후에 하여야 그 효력이 있고, 따라서 강박에 의한 의사표시임을 이유로 일단 유효하게 취소되어 당초의 의사표시가 무효로 된 후에 추인한 경우 그 추인이 효력을 가지기 위하여는 그 무효 원인이 소멸한 후일 것을 요한다고 할 것인데, 그 무효 원인이란 바로 위 의사표시의 취소사유라 할 것이므로 결국 무효 원인이 소멸한 후란 것은 당초의 의사표시의 성립 과정에 존재하였던 취소의 원인이 종료된 후, 즉 강박 상태에서 벗어난 후라고 보아야 한다.",
+      "quote_sha256": "0c3d7b0b287e092269f731aec6fab307b75390e0cd48829783d9e63374de07f4",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1996-09-20",
+      "case_number": "96다25371",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=197347",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 민법 제146조는 취소권은 추인할 수 있는 날로부터 3년 내에 행사하여야 한다고 규정하고 있는바, 이 때의 3년이라는 기간은 일반 소멸시효기간이 아니라 제척기간으로서 제척기간이 도과하였는지 여부는 당사자의 주장에 관계없이 법원이 당연히 조사하여 고려하여야 할 사항이다.",
+      "quote_sha256": "40b908c163a795fd3edaf0654959251cb9f84dfafdd1b58cb960121941b15d3f",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제146조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "246569",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=246569&efYd=20230628#J146:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "취소권은 추인할 수 있는 날로부터 3년내에 법률행위를 한 날로부터 10년내에 행사하여야 한다.",
+      "quote_sha256": "535242a794ea148465cbab579649c663b2055638fbd013df592d9adba9382d30",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제35회 시험일 2024-04-06 시행법을 적용한다. 공식 정답 1.",
+    "12345 순서(O 참·해당, X 거짓·비해당, ? 직접 판단 유보). 시험일: X O O O O / 2026-11-21: X O O O O.",
+    "민법 시험일 시행본(MST 246569)과 현행본(MST 284415)의 해당 문언을 대조했다. 시행일은 인용 조항의 제정·개정법 부칙 기준이다.",
+    "2026-11-21 국가법령정보센터의 사건번호·쟁점별 조회와 상세 판결문에서 확인한 범위이다. 후속 판례의 전수 확인은 아니다.",
+    "검토 기록(2026-12-07) — 원문을 먼저 풀이하고 국가법령정보센터에서 인용 조항·판례와 현행 시행본을 대조했다. 원문·정답은 유지한다."
+  ],
+  "content_sha256": "330a0d6381158862d30b58167ea745865baaaddbfeb8ba3fabbf436580b870c8"
+}

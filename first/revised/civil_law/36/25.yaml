@@ -1,0 +1,188 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "c824c36e7897de018871ea7a31079296b0510035a6d207bb4fc3f0b653c432a6",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2011다61424",
+      "decision_on": "2012-02-23",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=161025",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 점유자가 점유의 침탈을 당한 때에는 그 물건의 반환 등을 청구할 수 있다(민법 제204조 제1항 참조). 이러한 점유회수의 소는 점유를 침탈당하였다고 주장하는 당시에 점유하고 있었는지만을 살피면 되는 것이고, 여기서 점유란 물건이 사회통념상 사람의 사실적 지배에 속한다고 보이는 객관적 관계에 있는 것을 말하고 사실상의 지배가 있다고 하기 위하여는 반드시 물건을 물리적·현실적으로 지배하는 것만을 의미하는 것이 아니고 물건과 사람 사이의 시간적·공간적 관계와 본권관계, 타인지배의 배제가능성 등을 고려하여 사회관념에 따라 합목적적으로 판단하여야 한다.",
+      "quote_sha256": "b14b1c3c37d0f77ed3a2fcca0c11a61950abc3ce4a41ce6f9ad08d91f85880e2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2006다39157",
+      "decision_on": "2008-07-10",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=64903",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 건물 소유자가 현실적으로 건물이나 그 부지를 점거하고 있지 않은 경우에도 그 부지를 점유한다고 보아야 하는지 여부(적극)",
+      "quote_sha256": "2c86926b04c0fe12c8f3f1fca6f3d53a75b2f4c7c44738f1887343306187f94a",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "94다49953",
+      "decision_on": "1995-03-03",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=199479",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 공터 또는 도로로 형성되어 공중의 이용에 제공되고 있었던 토지 부분을 공로로 나가는 통로로 사용한 것에 불과하다면 그 사용자가 이를 점유하였다고 볼 수 없다.",
+      "quote_sha256": "db7185c1fede9ecfcc07c00ee8969314e7d4a3bf7013bafb115642a81c820dad",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2002다57935",
+      "decision_on": "2003-11-13",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=600905",
+      "retrieved_at": "2026-11-21",
+      "quote": "[3] 건물 공유자 중 일부만이 당해 건물을 점유하고 있는 경우라도 그 건물의 부지는 건물 소유를 위하여 공유명의자 전원이 공동으로 이를 점유하고 있는 것으로 볼 것이며, 건물 공유자들이 건물부지의 공동점유로 인하여 건물부지에 대한 소유권을 시효취득하는 경우라면 그 취득시효 완성을 원인으로 한 소유권이전등기청구권은 당해 건물의 공유지분비율과 같은 비율로 건물 공유자들에게 귀속된다.",
+      "quote_sha256": "96c5c421d8506cd98dbf6012990686083f87bb56dce2aed7f1e8f925192a6f2f",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2009다28462",
+      "decision_on": "2009-09-10",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=142511",
+      "retrieved_at": "2026-11-21",
+      "quote": "[3] 건물의 유치권자는 건물의 소유자가 아니므로 그 건물의 부지 부분을 점유·사용하였다고 볼 수 없다고 한 사례",
+      "quote_sha256": "690e578ed4cb268cc70712d39af31a7cce7d45bb9110edd0b59d71cb51ee4819",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "제36회 공식 정답 2. 시행계획에 따라 2025-04-05 현재 시행 법령을 적용했다. ①②③④⑤ 순서(O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 시험일 O X O O O / 2026-11-21 O X O O O.",
+    "2026-11-21 국가법령정보센터에서 사건번호·쟁점별로 판례 원문을 대조했다. 후속 판결 전수 확인을 뜻하지 않는다."
+  ],
+  "content_sha256": "4c71e7adaa4c43b5737b63f71e9f705e7e64d8692af828e1740773716089e9ba"
+}

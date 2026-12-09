@@ -1,0 +1,234 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "as_of": "2026-11-20",
+  "revision": 1,
+  "issue_history": [],
+  "original_sha256": "0119bb4b595dd7128353ec845f8a85f85b93ae0b60aa9fb0a26bbf96527f68f0",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "c1f94e355fe498833140d8f803dee93c155f9794eede18bc649b09c58eab669f",
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1991-08-27",
+      "case_number": "90다19848",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=205095",
+      "retrieved_at": "2026-11-20",
+      "quote": "가. 명의신탁계약해지의 효과는 소급하지 않고 장래에 향하여 효력이 있음에 불과하므로 수탁자가 신탁자 앞으로 등기 명의를 이전하기 전에 수탁자로부터 부동산을 취득한 자는 그 취득행위에 무효 또는 취소사유가 없는 한 적법하게 소유권을 취득한다.",
+      "quote_sha256": "2ac74878cda348c967191f9c7fcc35ce4051b07d0000f64158530c0c077bf2ed",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2007-05-10",
+      "case_number": "2007다7409",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=216455",
+      "retrieved_at": "2026-11-20",
+      "quote": "[2] 부동산 실권리자명의 등기에 관한 법률 제8조 제1호에 의하면 종중이 보유한 부동산에 관한 물권을 종중 이외의 자의 명의로 등기하는 명의신탁의 경우 조세포탈, 강제집행의 면탈 또는 법령상 제한의 회피를 목적으로 하지 아니하는 경우에는 같은 법 제4조 내지 제7조 및 제12조 제1항·제2항의 규정의 적용이 배제되어 종중이 같은 법 시행 전에 명의신탁한 부동산에 관하여 같은 법 제11조의 유예기간 이내에 실명등기 또는 매각처분을 하지 아니한 경우에도 그 명의신탁약정은 여전히 그 효력을 유지하는 것이지만, 부동산을 명의신탁한 경우에는 소유권이 대외적으로 수탁자에게 귀속하므로 명의신탁자는 신탁을 이유로 제3자에 대하여 그 소유권을 주장할 수 없고 특별한 사정이 없는 한 신탁자가 수탁자에 대해 가지는 명의신탁해지를 원인으로 한 소유권이전등기청구권은 집행채권자에게 대항할 수 있는 권리가 될 수 없으므로 결국 명의신탁자인 종중은 명의신탁된 부동산에 관하여 제3자이의의 소의 원인이 되는 권리를 가지고 있지 않다고 할 것이다.",
+      "quote_sha256": "288ddb5409c87c18449843678f128f59c3d3a53f9750ee4c1fda75b57411ef32",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2008-03-27",
+      "case_number": "2007다82875",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=69336",
+      "retrieved_at": "2026-11-20",
+      "quote": "부동산 실권리자명의 등기에 관한 법률 제8조의 특례가 적용되는 종중 등의 명의신탁에 있어서 명의수탁자는 신탁재산을 유효하게 제3자에게 처분할 수 있고 제3자가 명의신탁사실을 알았다 하여도 그의 소유권취득에 영향이 없는 것이기는 하지만, 특별한 사정이 있는 경우, 즉 명의수탁자로부터 신탁재산을 매수한 제3자가 명의수탁자의 명의신탁자에 대한 배임행위에 적극 가담한 경우에는 명의수탁자와 제3자 사이의 계약은 반사회적인 법률행위로서 무효라고 할 것이고, 이때 제3자가 명의수탁자의 배임행위에 적극 가담하는 행위란 수탁자가 단순히 등기명의만 수탁받았을 뿐 그 부동산을 처분할 권한이 없는 줄을 잘 알면서 명의수탁자에게 실질소유자 몰래 신탁재산을 불법처분하도록 적극적으로 요청하거나 유도하는 등의 행위를 의미하는 것이다 ( 대법원 1992. 3. 31. 선고 92다1148 판결, 대법원 1992. 6. 9. 선고 91다29842 판결 등 참조).",
+      "quote_sha256": "15a25bba158914d43ae8ba55c340a90dc58ce743c5ddfb4fbccc8cb63b3bec8e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-12-22",
+      "case_number": "92다40204",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=603063",
+      "retrieved_at": "2026-11-20",
+      "quote": "가. 명의신탁이 된 부동산에 관하여 원인 없는 등기가 경료된 경우 명의수탁자는 물론이고 명의신탁자도 명의수탁자를 대위하여 등기의 말소청구를 할 수 있고, 다만 명의수탁자가 직접 말소청구소송을 제기하였다면 명의신탁자에게는 대위권이 없다.",
+      "quote_sha256": "d78904c2fb8913b07b83d7b3373db2b7fb5dd9cbe1415b23bb503c65bce82419",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "부동산 실권리자명의 등기에 관한 법률",
+      "mst": "215759",
+      "promulgation_number": "법률 제17091호",
+      "promulgated_on": "2020-03-24",
+      "effective_on": "2020-03-24",
+      "type": "statute",
+      "article": "제8조 1호",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=215759&efYd=20200324#J8:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "1. 종중(宗中)이 보유한 부동산에 관한 물권을 종중(종중과 그 대표자를 같이 표시하여 등기한 경우를 포함한다) 외의 자의 명의로 등기한 경우",
+      "quote_sha256": "75bf79b0542efec0d201ae7649c1c3a174cb0a3284e296d8e5884e9d999f31a6",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2019-06-20",
+      "case_number": "2013다218156",
+      "en_banc": true,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=208501",
+      "retrieved_at": "2026-11-20",
+      "quote": "[다수의견] 부동산 실권리자명의 등기에 관한 법률(이하 ‘부동산실명법’이라 한다) 규정의 문언, 내용, 체계와 입법 목적 등을 종합하면, 부동산실명법을 위반하여 무효인 명의신탁약정에 따라 명의수탁자 명의로 등기를 하였다는 이유만으로 그것이 당연히 불법원인급여에 해당한다고 단정할 수는 없다. 이는 농지법에 따른 제한을 회피하고자 명의신탁을 한 경우에도 마찬가지이다. 구체적인 이유는 다음과 같다.",
+      "quote_sha256": "454ee0f560542f821991f52724e8f8f823af78f6d71553b7a3309127c26ada20",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1982-08-24",
+      "case_number": "82다카416",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=96748",
+      "retrieved_at": "2026-11-20",
+      "quote": "가. 부동산의 명의신탁계약이 해지되더라도 그 해지의 효과는 소급하지 아니하고 장래에 향하여 효력이 있음에 불과하여 그 부동산의 소유권이 당연히 신탁자에게 복귀된다고 볼 수 없고 다만 수탁자가 신탁자에게 그 등기명의를 이전할 의무를 부담하게 됨에 불과하므로 그 의무이행으로 등기명의를 신탁자 앞으로 이전하기 전까지는 여전히 외부관계에 있어서 소유권은 수탁자에게 있다.",
+      "quote_sha256": "5ba7f8a901d6dae3e7d3b82b32a8c2fa2eae406ac6f9e61f3f9887c91db4aa31",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "보기 ①–⑤ | 2009 원문(출제 의도): ○ ○ × ○ ○ | 기준일 원문: ○ ○ × ○ ○ (○ 참, × 거짓).",
+    "위법 목적 없는 종중 명의신탁은 실명법 제8조의 특례이다. ③은 악의만으로 소유권 취득이 막힌다는 점에서 틀린다. ④ 대외적 소유권이 없는 종중의 직접 청구와 수탁자를 대위한 말소청구를 구별한다. ⑤는 단순 악의가 아니라 적극 가담이다. 2013다218156은 특례 밖의 무효 약정에 관한 판결이다.",
+    "현행성 탐색(2026-11-20): 국가법령정보센터 판례 전체검색. 검색어: 종중 명의신탁 처분 적극 가담, 종중 명의신탁 해지 이전등기 대외적, 명의신탁자 직접 말소청구, 명의신탁 해지 이전등기청구 종중원. 검색 결과의 부재 자체를 근거로 삼지 않았다."
+  ]
+}

@@ -1,0 +1,619 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "a9d59c86a62b025d30bacbccd1ae42a1440203a036520becd2b8761f1bf18f71",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제11조제4항",
+      "promulgation_number": "법률 제12968호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2001-07-17",
+      "mst": "166501",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166501&efYd=20151007#J11:0",
+      "quote": "④ 허가권자는 다음 각 호의 어느 하나에 해당하는 경우에는 이 법이나 다른 법률에도 불구하고 건축위원회의 심의를 거쳐 건축허가를 하지 아니할 수 있다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "d3a1129eda4d36c6de63e244b01a978be1e51b1c2d254f0f8a0aa477352b14bb",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제11조제4항제1호",
+      "promulgation_number": "법률 제12968호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2001-07-17",
+      "mst": "166501",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166501&efYd=20151007#J11:0",
+      "quote": "1. 위락시설이나 숙박시설에 해당하는 건축물의 건축을 허가하는 경우 해당 대지에 건축하려는 건축물의 용도ㆍ규모 또는 형태가 주거환경이나 교육환경 등 주변 환경을 고려할 때 부적합하다고 인정되는 경우",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "476ceb2c2ba40df832fae9130ee1cb008edfed83ff6f6fb743484ea4f8193b9b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제11조제1항",
+      "promulgation_number": "법률 제12968호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "1999-05-09",
+      "mst": "166501",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166501&efYd=20151007#J11:0",
+      "quote": "① 건축물을 건축하거나 대수선하려는 자는 특별자치시장ㆍ특별자치도지사 또는 시장ㆍ군수ㆍ구청장의 허가를 받아야 한다. 다만, 21층 이상의 건축물 등 대통령령으로 정하는 용도 및 규모의 건축물을 특별시나 광역시에 건축하려면 특별시장이나 광역시장의 허가를 받아야 한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "ccc8cfb668c017abdafb135e6188795ae3255a624f79b329fa1ceef8b39638bf",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제8조제1항",
+      "promulgation_number": "대통령령 제26542호",
+      "promulgated_on": "2015-09-22",
+      "effective_on": "2000-07-01",
+      "mst": "175094",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=175094&efYd=20151007&target=eflaw&type=XML&OC=law",
+      "quote": "① 법 제11조제1항 단서에 따라 특별시장 또는 광역시장의 허가를 받아야 하는 건축물의 건축은 층수가 21층 이상이거나 연면적의 합계가 10만 제곱미터 이상인 건축물의 건축(연면적의 10분의 3 이상을 증축하여 층수가 21층 이상으로 되거나 연면적의 합계가 10만 제곱미터 이상으로 되는 경우를 포함한다)을 말한다. 다만, 다음 각 호의 어느 하나에 해당하는 건축물의 건축은 제외한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "c6d7788233d79794851f18e84221c345ce80a97b5a49500816930a90f2cc1496",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제8조제1항제1호",
+      "promulgation_number": "대통령령 제26542호",
+      "promulgated_on": "2015-09-22",
+      "effective_on": "2000-07-01",
+      "mst": "175094",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=175094&efYd=20151007&target=eflaw&type=XML&OC=law",
+      "quote": "1. 공장",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "42436ff8ba48cdb25f4bbf42eb23b75a0c37783013b3894513e9c64cfd52574d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제3조제1항",
+      "promulgation_number": "법률 제12968호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2005-05-26",
+      "mst": "166501",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166501&efYd=20151007#J3:0",
+      "quote": "① 다음 각 호의 어느 하나에 해당하는 건축물에는 이 법을 적용하지 아니한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "8ecd3195331ed4047575234e037fc6dd0882f88152e9096f4215f241563e32e4",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제3조제1항제3호",
+      "promulgation_number": "법률 제12968호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2005-05-26",
+      "mst": "166501",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166501&efYd=20151007#J3:0",
+      "quote": "3. 고속도로 통행료 징수시설",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "4bb14d9717d13099411393217470f5a1d2e92cacc3932826763f5a325c20afcd",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제11조제7항제1호",
+      "promulgation_number": "법률 제12968호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "1986-12-31",
+      "mst": "166501",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166501&efYd=20151007#J11:0",
+      "quote": "1. 허가를 받은 날부터 1년(「산업집적활성화 및 공장설립에 관한 법률」 제13조에 따라 공장의 신설ㆍ증설 또는 업종변경의 승인을 받은 공장은 3년. 다만, 농지전용허가 또는 신고가 의제된 공장의 경우에는 2년) 이내에 공사에 착수하지 아니한 경우",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "30ad702f38fa7a7155fdadcf6013ee78fd9700a639b7d7053a44a3841e1aecb4",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제11조제10항",
+      "promulgation_number": "법률 제12968호",
+      "promulgated_on": "2015-01-06",
+      "effective_on": "2011-12-01",
+      "mst": "166501",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=166501&efYd=20151007#J11:0",
+      "quote": "⑩ 제4조제1항에 따른 건축위원회의 심의를 받은 자가 심의 결과를 통지 받은 날부터 2년 이내에 건축허가를 신청하지 아니하면 건축위원회 심의의 효력이 상실된다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "8a7bb1e96067c2db55e8727a109dfeb8b907ab718a2ab7c571b33d807b60d443",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제11조제4항",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2001-07-17",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J11:0",
+      "quote": "④ 허가권자는 제1항에 따른 건축허가를 하고자 하는 때에 「건축기본법」 제25조에 따른 한국건축규정의 준수 여부를 확인하여야 한다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 이 법이나 다른 법률에도 불구하고 건축위원회의 심의를 거쳐 건축허가를 하지 아니할 수 있다.",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "bbc51e8c86d7bea8a1f42ca88860211ace6812d08fa15dbde5f20b19dfec7d5c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제11조제4항제1호",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2001-07-17",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J11:0",
+      "quote": "1. 위락시설이나 숙박시설에 해당하는 건축물의 건축을 허가하는 경우 해당 대지에 건축하려는 건축물의 용도ㆍ규모 또는 형태가 주거환경이나 교육환경 등 주변 환경을 고려할 때 부적합하다고 인정되는 경우",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "476ceb2c2ba40df832fae9130ee1cb008edfed83ff6f6fb743484ea4f8193b9b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제11조제1항",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "1999-05-09",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J11:0",
+      "quote": "① 건축물을 건축하거나 대수선하려는 자는 특별자치시장ㆍ특별자치도지사 또는 시장ㆍ군수ㆍ구청장의 허가를 받아야 한다. 다만, 21층 이상의 건축물 등 대통령령으로 정하는 용도 및 규모의 건축물을 특별시나 광역시에 건축하려면 특별시장이나 광역시장의 허가를 받아야 한다.",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "ccc8cfb668c017abdafb135e6188795ae3255a624f79b329fa1ceef8b39638bf",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제8조제1항",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2000-07-01",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291715&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "quote": "① 법 제11조제1항 단서에 따라 특별시장 또는 광역시장의 허가를 받아야 하는 건축물의 건축은 층수가 21층 이상이거나 연면적의 합계가 10만 제곱미터 이상인 건축물의 건축(연면적의 10분의 3 이상을 증축하여 층수가 21층 이상으로 되거나 연면적의 합계가 10만 제곱미터 이상으로 되는 경우를 포함한다)을 말한다. 다만, 다음 각 호의 어느 하나에 해당하는 건축물의 건축은 제외한다.",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "c6d7788233d79794851f18e84221c345ce80a97b5a49500816930a90f2cc1496",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제8조제1항제1호",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "2000-07-01",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291715&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "quote": "1. 공장",
+      "retrieved_at": "2026-11-21",
+      "quote_sha256": "42436ff8ba48cdb25f4bbf42eb23b75a0c37783013b3894513e9c64cfd52574d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제3조제1항",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2005-05-26",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J3:0",
+      "quote": "① 다음 각 호의 어느 하나에 해당하는 건축물에는 이 법을 적용하지 아니한다.",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "8ecd3195331ed4047575234e037fc6dd0882f88152e9096f4215f241563e32e4",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제3조제1항제3호",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2005-05-26",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J3:0",
+      "quote": "3. 고속도로 통행료 징수시설",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "4bb14d9717d13099411393217470f5a1d2e92cacc3932826763f5a325c20afcd",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제11조제7항",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2017-07-18",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J11:0",
+      "quote": "⑦ 허가권자는 제1항에 따른 허가를 받은 자가 다음 각 호의 어느 하나에 해당하면 허가를 취소하여야 한다. 다만, 제1호에 해당하는 경우로서 정당한 사유가 있다고 인정되면 1년의 범위에서 공사의 착수기간을 연장할 수 있다.",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "1e3d339dd533fadf89b8316fd5e363d2d3b53ed7e3fe39896eda100af6dd37c5",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제11조제7항제1호",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2017-07-18",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J11:0",
+      "quote": "1. 허가를 받은 날부터 2년(「산업집적활성화 및 공장설립에 관한 법률」 제13조에 따라 공장의 신설ㆍ증설 또는 업종변경의 승인을 받은 공장은 3년) 이내에 공사에 착수하지 아니한 경우",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "1119541579ba2e7a8990129590dd98dd509ce105e3baa325cf81efa97d0b23cd",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제11조제10항",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2011-12-01",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288701&efYd=20261112#J11:0",
+      "quote": "⑩ 제4조제1항에 따른 건축위원회의 심의를 받은 자가 심의 결과를 통지 받은 날부터 2년 이내에 건축허가를 신청하지 아니하면 건축위원회 심의의 효력이 상실된다.",
+      "retrieved_at": "2026-12-08",
+      "quote_sha256": "8a7bb1e96067c2db55e8727a109dfeb8b907ab718a2ab7c571b33d807b60d443",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 3,
+  "issue_history": [],
+  "content_sha256": "cc2c1211962bbf00a23c7f785a3b78f9625daf644ee1015da612aeafefe619a2",
+  "open_points": [
+    "두 시점 풀이(공고일 2015-12-11 현재 시행 법령 → 2026-11-21 현재 시행 법령; O=참·해당, X=거짓·비해당, ?=미확정): OXXXX → OXXXX.",
+    "④의 일반 착수기간은 1년에서 2년으로 바뀌었지만 6개월이라는 진술은 두 시점 모두 오답이다. ⑤의 심의 효력 2년과 ④의 착수기간은 별개다.",
+    "판본 연속성 — 건축법: 종전 2026-02-27 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=273437&efYd=20260227)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "시행일 검토표 {\"ref\":\"basis:1\",\"law_name\":\"건축법\",\"article\":\"제11조제4항\",\"mst\":\"166501\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2001-07-17\",\"citation\":\"법률 제6370호 부칙 제1항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=60366&efYd=20010717\",\"note\":\"건축위원회 심의 후 위락·숙박시설 허가 거부 가능; 구 제8조제5항에서 이동, 한국건축규정 준수 확인 추가와 구별\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=166501&joSeq=36952169&chrClsCd=010202\",\"predecessor_history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=83863&joSeq=37104056&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:2\",\"law_name\":\"건축법\",\"article\":\"제11조제4항제1호\",\"mst\":\"166501\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2001-07-17\",\"citation\":\"법률 제6370호 부칙 제1항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=60366&efYd=20010717\",\"note\":\"주거·교육환경 등을 고려하여 위락시설 등 건축허가 거부 가능; 구 제8조제5항에서 이동\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=166501&joSeq=36952169&chrClsCd=010202\",\"predecessor_history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=83863&joSeq=37104056&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:3\",\"law_name\":\"건축법\",\"article\":\"제11조제1항\",\"mst\":\"166501\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"1999-05-09\",\"citation\":\"법률 제5895호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=60369&efYd=19990509\",\"note\":\"구 건축법 제8조제1항 단서에 따라 일정 규모·용도 건축물은 특별시장·광역시장 허가. 2000년 시행령의 공장 제외와 구별.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=166501&joSeq=36952169&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:4\",\"law_name\":\"건축법 시행령\",\"article\":\"제8조제1항\",\"mst\":\"175094\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2000-07-01\",\"citation\":\"대통령령 제16874호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=54792&efYd=20000701\",\"note\":\"광역시장 허가 규모 이상이더라도 공장은 제외; 나중에 호로 분리\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=002118&lsiSeq=175094&joSeq=41193434&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:5\",\"law_name\":\"건축법 시행령\",\"article\":\"제8조제1항제1호\",\"mst\":\"175094\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2000-07-01\",\"citation\":\"대통령령 제16874호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=54792&efYd=20000701\",\"note\":\"광역시장 허가 규모 이상이더라도 공장은 제외; 나중에 호로 분리\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=002118&lsiSeq=175094&joSeq=41193434&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:6\",\"law_name\":\"건축법\",\"article\":\"제3조제1항\",\"mst\":\"166501\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2005-05-26\",\"citation\":\"법률 제7511호 부칙 시행문 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=68759&efYd=20050526\",\"note\":\"고속도로 통행료 징수시설 적용 제외를 구 제3조제1항제5호에 추가\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=166501&joSeq=36952132&chrClsCd=010202\",\"predecessor_history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=83863&joSeq=37104051&chrClsCd=010202\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:7\",\"law_name\":\"건축법\",\"article\":\"제3조제1항제3호\",\"mst\":\"166501\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2005-05-26\",\"citation\":\"법률 제7511호 부칙 시행문 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=68759&efYd=20050526\",\"note\":\"고속도로 통행료 징수시설 적용 제외; 호 이동과 구별\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=166501&joSeq=36952132&chrClsCd=010202\",\"predecessor_history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=83863&joSeq=37104051&chrClsCd=010202\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:8\",\"law_name\":\"건축법\",\"article\":\"제11조제7항제1호\",\"mst\":\"166501\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"1986-12-31\",\"citation\":\"법률 제3899호 부칙 제1항·제2항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=56241&efYd=19861231\",\"note\":\"당시 일반 미착공 1년 취소 요건은 구 제5조제7항 신설에서 시작하여 구 제8조 및 제11조로 이동\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=166501&joSeq=36952169&chrClsCd=010202\",\"predecessor_history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=60375&joSeq=81330279&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:9\",\"law_name\":\"건축법\",\"article\":\"제11조제10항\",\"mst\":\"166501\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2011-12-01\",\"citation\":\"법률 제10755호 부칙 제1조·제2조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=113557&efYd=20111201\",\"note\":\"건축위원회 심의 후 허가 신청 유효기간 2년 신설\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=166501&joSeq=36952169&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:10\",\"law_name\":\"건축법\",\"article\":\"제11조제4항\",\"mst\":\"288701\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2001-07-17\",\"citation\":\"법률 제6370호 부칙 제1항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=60366&efYd=20010717\",\"note\":\"건축위원회 심의 후 위락·숙박시설 허가 거부 가능; 구 제8조제5항에서 이동, 한국건축규정 준수 확인 추가와 구별\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=99194605&chrClsCd=010202\",\"predecessor_history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=83863&joSeq=37104056&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:11\",\"law_name\":\"건축법\",\"article\":\"제11조제4항제1호\",\"mst\":\"288701\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2001-07-17\",\"citation\":\"법률 제6370호 부칙 제1항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=60366&efYd=20010717\",\"note\":\"주거·교육환경 등을 고려하여 위락시설 등 건축허가 거부 가능; 구 제8조제5항에서 이동\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=99194605&chrClsCd=010202\",\"predecessor_history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=83863&joSeq=37104056&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:12\",\"law_name\":\"건축법\",\"article\":\"제11조제1항\",\"mst\":\"288701\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"1999-05-09\",\"citation\":\"법률 제5895호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=60369&efYd=19990509\",\"note\":\"구 건축법 제8조제1항 단서에 따라 일정 규모·용도 건축물은 특별시장·광역시장 허가. 2000년 시행령의 공장 제외와 구별.\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=99194605&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:13\",\"law_name\":\"건축법 시행령\",\"article\":\"제8조제1항\",\"mst\":\"291715\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2000-07-01\",\"citation\":\"대통령령 제16874호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=54792&efYd=20000701\",\"note\":\"광역시장 허가 규모 이상이더라도 공장은 제외; 나중에 호로 분리\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=002118&lsiSeq=291715&joSeq=100276615&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:14\",\"law_name\":\"건축법 시행령\",\"article\":\"제8조제1항제1호\",\"mst\":\"291715\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2000-07-01\",\"citation\":\"대통령령 제16874호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=54792&efYd=20000701\",\"note\":\"광역시장 허가 규모 이상이더라도 공장은 제외; 나중에 호로 분리\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=002118&lsiSeq=291715&joSeq=100276615&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:15\",\"law_name\":\"건축법\",\"article\":\"제3조제1항\",\"mst\":\"288701\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2005-05-26\",\"citation\":\"법률 제7511호 부칙 시행문 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=68759&efYd=20050526\",\"note\":\"고속도로 통행료 징수시설 적용 제외를 구 제3조제1항제5호에 추가\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=99194569&chrClsCd=010202\",\"predecessor_history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=83863&joSeq=37104051&chrClsCd=010202\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:16\",\"law_name\":\"건축법\",\"article\":\"제3조제1항제3호\",\"mst\":\"288701\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2005-05-26\",\"citation\":\"법률 제7511호 부칙 시행문 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=68759&efYd=20050526\",\"note\":\"고속도로 통행료 징수시설 적용 제외; 호 이동과 구별\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=99194569&chrClsCd=010202\",\"predecessor_history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=83863&joSeq=37104051&chrClsCd=010202\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:17\",\"law_name\":\"건축법\",\"article\":\"제11조제7항\",\"mst\":\"288701\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2017-07-18\",\"citation\":\"법률 제14535호 부칙 제1조·제3조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=191133&efYd=20170718\",\"note\":\"현재 결정에 쓰이는 미착공 시 허가취소의 기본 시한 2년(1호)과 함께 읽음\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=99194605&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:18\",\"law_name\":\"건축법\",\"article\":\"제11조제7항제1호\",\"mst\":\"288701\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2017-07-18\",\"citation\":\"법률 제14535호 부칙 제1조·제3조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=191133&efYd=20170718\",\"note\":\"건축허가 후 미착공 일반 취소 시한을 1년에서 2년으로 변경\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=99194605&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:19\",\"law_name\":\"건축법\",\"article\":\"제11조제10항\",\"mst\":\"288701\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2011-12-01\",\"citation\":\"법률 제10755호 부칙 제1조·제2조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=113557&efYd=20111201\",\"note\":\"건축위원회 심의 후 허가 신청 유효기간 2년 신설\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=001823&lsiSeq=288701&joSeq=99194605&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "독립 검토 — model:gpt-6.2-astra가 판단 규범의 시행일, 부칙·연혁 및 정답을 대조하여 수락했다."
+  ]
+}

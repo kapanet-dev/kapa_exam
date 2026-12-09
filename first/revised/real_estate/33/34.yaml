@@ -1,0 +1,647 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "ccc3e34a687d6ae43d406318deca1cddb7a29054c93f095d5a7c9690af4c1de1",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조",
+      "mst": "265377",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "등기는 부동산의 표시(表示)와 다음 각 호의 어느 하나에 해당하는 권리의 보존, 이전, 설정, 변경, 처분의 제한 또는 소멸에 대하여 한다.",
+      "quote_sha256": "7c645f7e0408b051e998f8c6cc78a728f23afa8c120053620cffa3589eb93e2b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조",
+      "mst": "213783",
+      "promulgation_number": "법률 제16912호",
+      "promulgated_on": "2020-02-04",
+      "effective_on": "2020-08-05",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=213783&efYd=20200805#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "등기는 부동산의 표시(表示)와 다음 각 호의 어느 하나에 해당하는 권리의 보존, 이전, 설정, 변경, 처분의 제한 또는 소멸에 대하여 한다.",
+      "quote_sha256": "7c645f7e0408b051e998f8c6cc78a728f23afa8c120053620cffa3589eb93e2b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조제1호",
+      "mst": "265377",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 소유권(所有權)",
+      "quote_sha256": "8af304b2d122dd604192fb9c49b77cceeff664e650dc8c16a7d4e467c0be7b04",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조제1호",
+      "mst": "213783",
+      "promulgation_number": "법률 제16912호",
+      "promulgated_on": "2020-02-04",
+      "effective_on": "2020-08-05",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=213783&efYd=20200805#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 소유권(所有權)",
+      "quote_sha256": "8af304b2d122dd604192fb9c49b77cceeff664e650dc8c16a7d4e467c0be7b04",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민사집행법",
+      "article": "제293조제1항",
+      "mst": "268837",
+      "promulgation_number": "법률 제20733호",
+      "promulgated_on": "2025-01-31",
+      "effective_on": "2026-02-01",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=268837&efYd=20260201#J293:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①부동산에 대한 가압류의 집행은 가압류재판에 관한 사항을 등기부에 기입하여야 한다.",
+      "quote_sha256": "ec8b13b8a1f13b1284c94b5eb859f435c285833bb595eadeddca5afcb87c4989",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민사집행법",
+      "article": "제293조제1항",
+      "mst": "238793",
+      "promulgation_number": "법률 제18671호",
+      "promulgated_on": "2022-01-04",
+      "effective_on": "2022-01-04",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=238793&efYd=20220104#J293:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①부동산에 대한 가압류의 집행은 가압류재판에 관한 사항을 등기부에 기입하여야 한다.",
+      "quote_sha256": "ec8b13b8a1f13b1284c94b5eb859f435c285833bb595eadeddca5afcb87c4989",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조제2호",
+      "mst": "265377",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 지상권(地上權)",
+      "quote_sha256": "4b3e61acfe7f968ae03a6dbc8f2031f49fd59a080fef811a399f574fb7195d42",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조제3호",
+      "mst": "265377",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 지역권(地役權)",
+      "quote_sha256": "63bfc3a85717061125afeb90591163d971e6f85f913f900c1d2b81732218b509",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조제4호",
+      "mst": "265377",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 전세권(傳貰權)",
+      "quote_sha256": "204de9d7b6166ee7cd6973b6e48b4073c50659713faf45264b6b21f81972829f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조제5호",
+      "mst": "265377",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 저당권(抵當權)",
+      "quote_sha256": "7a332161ac3441ed65d815937739decd1a94f5f96f58fd44cbce1fc6f5665311",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조제6호",
+      "mst": "265377",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "6. 권리질권(權利質權)",
+      "quote_sha256": "16c55ea6863ae2856530ecab943d3d4ce28622a3068fb545ad66c11816895fda",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조제7호",
+      "mst": "265377",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. 채권담보권(債權擔保權)",
+      "quote_sha256": "68692934591df7008a883609e729e6c71e2b7ae22fac04af9032f835e9ad824b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조제8호",
+      "mst": "265377",
+      "promulgation_number": "법률 제20435호",
+      "promulgated_on": "2024-09-20",
+      "effective_on": "2025-01-31",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=265377&efYd=20250131#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "8. 임차권(賃借權)",
+      "quote_sha256": "2508f2aa8a9cc8d6a53e2bd09e196c07ef20e91901b9729ceb73ed82002e4ace",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조제2호",
+      "mst": "213783",
+      "promulgation_number": "법률 제16912호",
+      "promulgated_on": "2020-02-04",
+      "effective_on": "2020-08-05",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=213783&efYd=20200805#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. 지상권(地上權)",
+      "quote_sha256": "4b3e61acfe7f968ae03a6dbc8f2031f49fd59a080fef811a399f574fb7195d42",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조제3호",
+      "mst": "213783",
+      "promulgation_number": "법률 제16912호",
+      "promulgated_on": "2020-02-04",
+      "effective_on": "2020-08-05",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=213783&efYd=20200805#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "3. 지역권(地役權)",
+      "quote_sha256": "63bfc3a85717061125afeb90591163d971e6f85f913f900c1d2b81732218b509",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조제4호",
+      "mst": "213783",
+      "promulgation_number": "법률 제16912호",
+      "promulgated_on": "2020-02-04",
+      "effective_on": "2020-08-05",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=213783&efYd=20200805#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "4. 전세권(傳貰權)",
+      "quote_sha256": "204de9d7b6166ee7cd6973b6e48b4073c50659713faf45264b6b21f81972829f",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조제5호",
+      "mst": "213783",
+      "promulgation_number": "법률 제16912호",
+      "promulgated_on": "2020-02-04",
+      "effective_on": "2020-08-05",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=213783&efYd=20200805#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 저당권(抵當權)",
+      "quote_sha256": "7a332161ac3441ed65d815937739decd1a94f5f96f58fd44cbce1fc6f5665311",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조제6호",
+      "mst": "213783",
+      "promulgation_number": "법률 제16912호",
+      "promulgated_on": "2020-02-04",
+      "effective_on": "2020-08-05",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=213783&efYd=20200805#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "6. 권리질권(權利質權)",
+      "quote_sha256": "16c55ea6863ae2856530ecab943d3d4ce28622a3068fb545ad66c11816895fda",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조제7호",
+      "mst": "213783",
+      "promulgation_number": "법률 제16912호",
+      "promulgated_on": "2020-02-04",
+      "effective_on": "2020-08-05",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=213783&efYd=20200805#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. 채권담보권(債權擔保權)",
+      "quote_sha256": "68692934591df7008a883609e729e6c71e2b7ae22fac04af9032f835e9ad824b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "부동산등기법",
+      "article": "제3조제8호",
+      "mst": "213783",
+      "promulgation_number": "법률 제16912호",
+      "promulgated_on": "2020-02-04",
+      "effective_on": "2020-08-05",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=213783&efYd=20200805#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "8. 임차권(賃借權)",
+      "quote_sha256": "2508f2aa8a9cc8d6a53e2bd09e196c07ef20e91901b9729ceb73ed82002e4ace",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "content_sha256": "61ac543d036ab5dfc912500c210aa7c25a8ead89f33daf6216627303fc30b226",
+  "open_points": [
+    "양시점 ①× ②○ ③× ④× ⑤×. 부동산등기법 제3조 열거에 점유권ㆍ유치권은 모두 없다. ①ㆍ③ㆍ⑤는 명시된 권리로, ④는 민사집행법 제293조제1항의 가압류 집행 등기로 배제한다."
+  ]
+}

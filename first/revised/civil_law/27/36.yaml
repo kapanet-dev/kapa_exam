@@ -1,0 +1,394 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "bf7a7ac530856b4f64ff40950eb6e2ab58774e61faaeda22df34e1cae6ee0e47",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제312조제4항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J312:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "④건물의 전세권설정자가 전세권의 존속기간 만료전 6월부터 1월까지 사이에 전세권자에 대하여 갱신거절의 통지 또는 조건을 변경하지 아니하면 갱신하지 아니한다는 뜻의 통지를 하지 아니한 경우에는 그 기간이 만료된 때에 전전세권과 동일한 조건으로 다시 전세권을 설정한 것으로 본다. 이 경우 전세권의 존속기간은 그 정함이 없는 것으로 본다.",
+      "quote_sha256": "c284999838fa7b7fd56776a4da3d2c76488640c113b2cb888d752d3c257c670e",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제361조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J361:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당권은 그 담보한 채권과 분리하여 타인에게 양도하거나 다른 채권의 담보로 하지 못한다.",
+      "quote_sha256": "74a5a4c855ba5508b96008db7f49bd28ea3e8bfe8a2eddba21b53244f47d6660",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제371조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J371:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①본장의 규정은 지상권 또는 전세권을 저당권의 목적으로 한 경우에 준용한다.",
+      "quote_sha256": "07ab5534b4f2fba1a284d0e2ce5f7268b88ada2f899d35dbd46d3f10269da698",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제312조제4항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J312:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "④건물의 전세권설정자가 전세권의 존속기간 만료전 6월부터 1월까지 사이에 전세권자에 대하여 갱신거절의 통지 또는 조건을 변경하지 아니하면 갱신하지 아니한다는 뜻의 통지를 하지 아니한 경우에는 그 기간이 만료된 때에 전전세권과 동일한 조건으로 다시 전세권을 설정한 것으로 본다. 이 경우 전세권의 존속기간은 그 정함이 없는 것으로 본다.",
+      "quote_sha256": "c284999838fa7b7fd56776a4da3d2c76488640c113b2cb888d752d3c257c670e",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제361조",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J361:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "저당권은 그 담보한 채권과 분리하여 타인에게 양도하거나 다른 채권의 담보로 하지 못한다.",
+      "quote_sha256": "74a5a4c855ba5508b96008db7f49bd28ea3e8bfe8a2eddba21b53244f47d6660",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제371조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J371:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①본장의 규정은 지상권 또는 전세권을 저당권의 목적으로 한 경우에 준용한다.",
+      "quote_sha256": "07ab5534b4f2fba1a284d0e2ce5f7268b88ada2f899d35dbd46d3f10269da698",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1999-09-17",
+      "case_number": "98다31301",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=192221",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 전세권이 기간만료로 종료된 경우 전세권은 전세권설정등기의 말소등기 없이도 당연히 소멸하고, 저당권의 목적물인 전세권이 소멸하면 저당권도 당연히 소멸하는 것이므로 전세권을 목적으로 한 저당권자는 전세권의 목적물인 부동산의 소유자에게 더 이상 저당권을 주장할 수 없다.",
+      "quote_sha256": "bbe251f82da375a9ea92b9ccde4b3162d3cae5eda3d700083ca139ee4ad6e5a0",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2010-03-25",
+      "case_number": "2009다35743",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=143381",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 전세권이 법정갱신된 경우 이는 법률의 규정에 의한 물권의 변동이므로 전세권갱신에 관한 등기를 필요로 하지 아니하고, 전세권자는 등기 없이도 전세권설정자나 그 목적물을 취득한 제3자에 대하여 갱신된 권리를 주장할 수 있다.",
+      "quote_sha256": "0c6cf62c756407254770e496ea003200fd0313d71a5226c10d6f57113ddf3f22",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2008-03-13",
+      "case_number": "2006다29372, 29389",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=85578",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 전세권의 존속기간이 만료하면 전세권의 용익물권적 권능이 소멸하기 때문에 그 전세권에 대한 저당권자는 더 이상 전세권 자체에 대하여 저당권을 실행할 수 없게 되고, 이러한 경우에는 민법 제370조, 제342조, 민사집행법 제273조에 의하여 저당권의 목적물인 전세권에 갈음하여 존속하는 것으로 볼 수 있는 전세금반환채권에 대하여 추심명령 또는 전부명령을 받거나, 제3자가 전세금반환채권에 대하여 실시한 강제집행절차에서 배당요구를 하는 등의 방법으로 자신의 권리를 행사할 수 있고, 민법 제370조, 제342조 단서가 저당권자는 물상대위권을 행사하기 위하여 저당권설정자가 받을 금전 기타 물건의 지급 또는 인도 전에 압류하여야 한다고 규정한 것은 물상대위의 목적인 채권의 특정성을 유지하여 그 효력을 보전함과 동시에 제3자에게 불측의 손해를 입히지 않으려는 데 그 목적이 있으므로, 적법한 기간 내에 적법한 방법으로 물상대위권을 행사한 저당권자는 전세권자에 대한 일반채권자보다 우선변제를 받을 수 있다.",
+      "quote_sha256": "f082e6366881c52a750931345b03a4451ac28eceecd51a9b9ba11dcc2e24446d",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-06-23",
+      "case_number": "2004다29279",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193808",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 피담보채권을 저당권과 함께 양수한 자는 저당권이전의 부기등기를 마치고 저당권실행의 요건을 갖추고 있는 한 채권양도의 대항요건을 갖추고 있지 아니하더라도 경매신청을 할 수 있으며, 채무자는 경매절차의 이해관계인으로서 채권양도의 대항요건을 갖추지 못하였다는 사유를 들어 경매개시결정에 대한 이의나 즉시항고절차에서 다툴 수 있고, 이 경우는 신청채권자가 대항요건을 갖추었다는 사실을 증명하여야 할 것이나, 이러한 절차를 통하여 채권 및 근저당권의 양수인의 신청에 의하여 개시된 경매절차가 실효되지 아니한 이상 그 경매절차는 적법한 것이고, 또한 그 경매신청인은 양수채권의 변제를 받을 수도 있다.",
+      "quote_sha256": "e93cebbb23c975e75b812eff100e932c6c31b626cb212e9c459185e5b7ca43f4",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제449조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J449:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①채권은 양도할 수 있다. 그러나 채권의 성질이 양도를 허용하지 아니하는 때에는 그러하지 아니하다.",
+      "quote_sha256": "7e0ac13f792c76a25b83c74ea84761468fe35d035ed2b174fb7cf7cff0eb8d0a",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제449조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J449:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①채권은 양도할 수 있다. 그러나 채권의 성질이 양도를 허용하지 아니하는 때에는 그러하지 아니하다.",
+      "quote_sha256": "7e0ac13f792c76a25b83c74ea84761468fe35d035ed2b174fb7cf7cff0eb8d0a",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 당시: 2015-12-11 공고일 현재 시행법. 현행 판단: 2026-11-21.",
+    "기간 만료는 용익권능을 소멸시키지만 반환채권에 대한 물상대위 가능성까지 부정하지 않는다. ㄷ은 전세권을 목적으로 한 저당권에도 저당권 규정을 준용하므로 피담보채권과 함께하는 이전까지 금지된다는 점이 틀렸다.",
+    "보기별 대조 (ㄱ·ㄴ·ㄷ·ㄹ 순, O 참 / X 거짓 / ? 직접 근거 미완): 공고일 O O X O; 현행 O O X O.",
+    "후속 확인(2026-11-21): 국가법령정보센터 precSc.do의 인용 사건번호별 목록을 확인했다. 목록 조회는 후속 판결 전체의 부존재를 증명하지 않는다."
+  ],
+  "content_sha256": "d40e7580435dcf7439b4fabf4b24a3480a7f6e45b76ef3413d9713b03aaa1d39"
+}

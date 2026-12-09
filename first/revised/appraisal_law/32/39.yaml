@@ -1,0 +1,334 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "ed92d05d4717213dd4c9af673d6f501fddb29d29ded4df476ce63ad148676940",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제17171호",
+      "promulgated_on": "2020-03-31",
+      "effective_on": "2021-04-01",
+      "mst": "216241",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=216241&efYd=20210401&target=eflaw&type=XML&OC=law",
+      "article": "제2조제2호",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. \"정비사업\"이란 이 법에서 정한 절차에 따라 도시기능을 회복하기 위하여 정비구역에서 정비기반시설을 정비하거나 주택 등 건축물을 개량 또는 건설하는 다음 각 목의 사업을 말한다.",
+      "quote_sha256": "4f37e7d14d71a98733046628e7815e6d10395750edb7f1c390053adbbe22f875",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시 및 주거환경정비법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284065",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284065&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "article": "제2조제2호",
+      "retrieved_at": "2026-11-21",
+      "quote": "2. \"정비사업\"이란 이 법에서 정한 절차에 따라 도시기능을 회복하기 위하여 정비구역에서 정비기반시설을 정비하거나 주택 등 건축물을 개량 또는 건설하는 다음 각 목의 사업을 말한다.",
+      "quote_sha256": "4f37e7d14d71a98733046628e7815e6d10395750edb7f1c390053adbbe22f875",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "빈집 및 소규모주택 정비에 관한 특례법",
+      "promulgation_number": "법률 제17171호",
+      "promulgated_on": "2020-03-31",
+      "effective_on": "2021-04-01",
+      "mst": "216261",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=216261&efYd=20210401&target=eflaw&type=XML&OC=law",
+      "article": "제2조제1항제3호나목",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 가로주택정비사업: 가로구역에서 종전의 가로를 유지하면서 소규모로 주거환경을 개선하기 위한 사업",
+      "quote_sha256": "02258c537d8c888bfc86313fd0d5f4119cf3617136864ce3b3152b2ea0850f7c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "빈집 및 소규모주택 정비에 관한 특례법",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2026-07-01",
+      "mst": "284083",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284083&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "article": "제2조제1항제3호나목",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 가로주택정비사업: 가로구역에서 종전의 가로를 유지하면서 소규모로 주거환경을 개선하기 위한 사업",
+      "quote_sha256": "02258c537d8c888bfc86313fd0d5f4119cf3617136864ce3b3152b2ea0850f7c",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시재생 활성화 및 지원에 관한 특별법",
+      "promulgation_number": "법률 제17171호",
+      "promulgated_on": "2020-03-31",
+      "effective_on": "2021-04-01",
+      "mst": "216243",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=216243&efYd=20210401&target=eflaw&type=XML&OC=law",
+      "article": "제2조제1항제7호가목",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 도시재생활성화지역에서 도시재생활성화계획에 따라 시행하는 다음 어느 하나의 사업\n      1) 국가 차원에서 지역발전 및 도시재생을 위하여 추진하는 일련의 사업\n      2) 지방자치단체가 지역발전 및 도시재생을 위하여 추진하는 일련의 사업\n      3) 주민 제안에 따라 해당 지역의 물리적ㆍ사회적ㆍ인적 자원을 활용함으로써 공동체를 활성화하는 사업\n      4) 「도시 및 주거환경정비법」에 따른 정비사업 및 「도시재정비 촉진을 위한 특별법」에 따른 재정비촉진사업\n      5) 「도시개발법」에 따른 도시개발사업 및 「역세권의 개발 및 이용에 관한 법률」에 따른 역세권개발사업\n      6) 「산업입지 및 개발에 관한 법률」에 따른 산업단지개발사업 및 산업단지 재생사업\n      7) 「항만 재개발 및 주변지역 발전에 관한 법률」에 따른 항만재개발사업\n      8) 「전통시장 및 상점가 육성을 위한 특별법」에 따른 상권활성화사업 및 시장정비사업\n      9) 「국토의 계획 및 이용에 관한 법률」에 따른 도시ㆍ군계획시설사업 및 시범도시(시범지구 및 시범단지를 포함한다) 지정에 따른 사업\n      10) 「경관법」에 따른 경관사업\n      11) 「빈집 및 소규모주택 정비에 관한 특례법」에 따른 빈집정비사업 및 소규모주택정비사업\n      12) 「공공주택 특별법」에 따른 공공주택사업\n      13) 「민간임대주택에 관한 특별법」에 따른 공공지원민간임대주택 공급에 관한 사업\n      14) 그 밖에 도시재생에 필요한 사업으로서 대통령령으로 정하는 사업",
+      "quote_sha256": "4bd4cd0f0962c7eb393b6c4751bff32975c55ecc9ace886d35b179a91de25943",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시재생 활성화 및 지원에 관한 특별법",
+      "promulgation_number": "법률 제21017호",
+      "promulgated_on": "2025-08-14",
+      "effective_on": "2026-08-15",
+      "mst": "273377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=273377&efYd=20260815&target=eflaw&type=XML&OC=law",
+      "article": "제2조제1항제7호가목",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 도시재생활성화지역에서 도시재생활성화계획에 따라 시행하는 다음 어느 하나의 사업\n      1) 국가 차원에서 지역발전 및 도시재생을 위하여 추진하는 일련의 사업\n      2) 지방자치단체가 지역발전 및 도시재생을 위하여 추진하는 일련의 사업\n      3) 주민 제안에 따라 해당 지역의 물리적ㆍ사회적ㆍ인적 자원을 활용함으로써 공동체를 활성화하는 사업\n      4) 「도시 및 주거환경정비법」에 따른 정비사업 및 「도시재정비 촉진을 위한 특별법」에 따른 재정비촉진사업\n      5) 「도시개발법」에 따른 도시개발사업 및 「역세권의 개발 및 이용에 관한 법률」에 따른 역세권개발사업\n      6) 「산업입지 및 개발에 관한 법률」에 따른 산업단지개발사업 및 산업단지 재생사업\n      7) 「항만 재개발 및 주변지역 발전에 관한 법률」에 따른 항만재개발사업\n      8) 「전통시장 및 상점가 육성을 위한 특별법」에 따른 상권활성화사업 및 시장정비사업\n      9) 「국토의 계획 및 이용에 관한 법률」에 따른 도시ㆍ군계획시설사업 및 시범도시(시범지구 및 시범단지를 포함한다) 지정에 따른 사업\n      10) 「경관법」에 따른 경관사업\n      11) 「빈집 및 소규모주택 정비에 관한 특례법」에 따른 빈집정비사업 및 소규모주택정비사업\n      12) 「공공주택 특별법」에 따른 공공주택사업\n      13) 「민간임대주택에 관한 특별법」에 따른 공공지원민간임대주택 공급에 관한 사업\n      14) 그 밖에 도시재생에 필요한 사업으로서 대통령령으로 정하는 사업",
+      "quote_sha256": "4bd4cd0f0962c7eb393b6c4751bff32975c55ecc9ace886d35b179a91de25943",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시재생 활성화 및 지원에 관한 특별법",
+      "promulgation_number": "법률 제17171호",
+      "promulgated_on": "2020-03-31",
+      "effective_on": "2021-04-01",
+      "mst": "216243",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=216243&efYd=20210401&target=eflaw&type=XML&OC=law",
+      "article": "제2조제1항제7호나목",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 혁신지구에서 혁신지구계획 및 시행계획에 따라 시행하는 사업(이하 \"혁신지구재생사업\"이라 한다)",
+      "quote_sha256": "7e3b4d75a45073a72ea4873fa98a93c03dd5e5940246e36d91c8353215531eec",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시재생 활성화 및 지원에 관한 특별법",
+      "promulgation_number": "법률 제21017호",
+      "promulgated_on": "2025-08-14",
+      "effective_on": "2026-08-15",
+      "mst": "273377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=273377&efYd=20260815&target=eflaw&type=XML&OC=law",
+      "article": "제2조제1항제7호나목",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 혁신지구에서 혁신지구계획 및 시행계획에 따라 시행하는 사업(이하 \"혁신지구재생사업\"이라 한다)",
+      "quote_sha256": "7e3b4d75a45073a72ea4873fa98a93c03dd5e5940246e36d91c8353215531eec",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시재생 활성화 및 지원에 관한 특별법",
+      "promulgation_number": "법률 제17171호",
+      "promulgated_on": "2020-03-31",
+      "effective_on": "2021-04-01",
+      "mst": "216243",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=216243&efYd=20210401&target=eflaw&type=XML&OC=law",
+      "article": "제2조제1항제7호다목",
+      "retrieved_at": "2026-11-21",
+      "quote": "다. 도시재생전략계획이 수립된 지역에서 제26조의2에 따라 도시재생활성화지역과 연계하여 시행할 필요가 있다고 인정하는 사업(이하 \"도시재생 인정사업\"이라 한다)",
+      "quote_sha256": "ee2df15dc14bef29e4ced82b228fb0b3a258177ac78e151797b07d57a80c4d6b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "도시재생 활성화 및 지원에 관한 특별법",
+      "promulgation_number": "법률 제21017호",
+      "promulgated_on": "2025-08-14",
+      "effective_on": "2026-08-15",
+      "mst": "273377",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=273377&efYd=20260815&target=eflaw&type=XML&OC=law",
+      "article": "제2조제1항제7호다목",
+      "retrieved_at": "2026-11-21",
+      "quote": "다. 도시재생전략계획이 수립된 지역에서 제26조의2에 따라 도시재생활성화지역과 연계하여 시행할 필요가 있다고 인정하는 사업(이하 \"도시재생 인정사업\"이라 한다)",
+      "quote_sha256": "ee2df15dc14bef29e4ced82b228fb0b3a258177ac78e151797b07d57a80c4d6b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "4348ec8dc15d9ac614dedde13b11619d3556f7593ff46068430776d552e9b2a8",
+  "open_points": [
+    "두 시점 풀이(2021-04-24 시험일 시행본 → 2026-11-21 시행본, O=참·해당·조건 충족, X=거짓·비해당, ?=미확정; 순서 1·2·3·4·5): XXXOX → XXXOX.",
+    "①·②는 지문의 법정 정의와 구별하기 위한 원문 오답 표현이며 보기 신설을 하지 않았다."
+  ]
+}

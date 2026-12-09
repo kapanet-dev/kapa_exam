@@ -1,0 +1,230 @@
+{
+  "status": "valid",
+  "review_state": "accepted",
+  "as_of": "2026-11-20",
+  "revision": 1,
+  "issue_history": [],
+  "original_sha256": "6cbbed516f7e107af3be18468f1b69a22d48efcebe7b41b83bbfb560f7bd47e4",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "39dd3b40ae424217e0a93cd0d87d63591a03be12394704960c0eedd1926ed8c2",
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "changes": [],
+  "basis": [
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제195조",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J195:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "가사상, 영업상 기타 유사한 관계에 의하여 타인의 지시를 받어 물건에 대한 사실상의 지배를 하는 때에는 그 타인만을 점유자로 한다.",
+      "quote_sha256": "0ba614d6c28abd9cae475472bf0359284fe920a30b20fb1d505857765db241c8",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2026-02-12",
+      "case_number": "2024다229053, 229060",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=616709",
+      "retrieved_at": "2026-11-20",
+      "quote": "공유토지는 공유자 1인이 그 전부를 점유하고 있다고 하여도 다른 특별한 사정이 없다면 그 권원의 성질상 다른 공유자의 지분비율의 범위 내에서는 타주점유라고 볼 수밖에 없지만, 공유자들이 분할 전 토지의 전체면적 중 각 점유 부분을 구분소유하게 된다고 믿고서 그 각 점유 부분의 대략적인 면적에 해당하는 만큼의 지분에 관하여 소유권이전등기를 경료받은 경우에는, 등기부상 공유자들이 각 토지의 일부 공유자로 되어 있다고 하더라도 그들의 점유가 권원의 성질상 타주점유라고 할 수는 없다. 그러나 이러한 경우라도 공유물분할 절차 등을 통해 공유관계가 해소되어 그 점유 부분이 다른 공유자의 단독 소유가 되었다면, 종전 공유자가 위 점유 부분을 계속 점유하고 있다고 하더라도 그 점유는 달리 특별한 사정이 없는 한 타주점유라고 봄이 타당하다.",
+      "quote_sha256": "3b91dc35335a44905222b8550524fa3959a15eee35714c27ce6f39afb17a9051",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1982-04-13",
+      "case_number": "81다780",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=206422",
+      "retrieved_at": "2026-11-20",
+      "quote": "점유자의 권리추정의 규정은 특별한 사정이 없는 한 부동산 물권에 대하여는 적용되지 아니하고 다만 그 등기에 대하여서만 추정력이 부여된다.",
+      "quote_sha256": "7eb934325a1e6270146189c84b9cca14c264dadf2ad77e1b721049bcdc74e753",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제197조 제1항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J197:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "①점유자는 소유의 의사로 선의, 평온 및 공연하게 점유한 것으로 추정한다.",
+      "quote_sha256": "5e5051775eba53d6ec36c9d01a664ca148a6eec1dc4abd6ac384c732d32aaca8",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-06-23",
+      "case_number": "2005다12704",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=67603",
+      "retrieved_at": "2026-11-20",
+      "quote": "(1) 등기부취득시효에 있어서는 점유의 개시에 과실이 없었음을 필요로 하고, 그 입증책임은 주장자에게 있으며( 대법원 2004. 6. 25. 선고 2004다13052 판결 등 참조), 여기서 무과실이라 함은 점유자가 자기의 소유라고 믿은 데에 과실이 없음을 말한다 .",
+      "quote_sha256": "b84a9ea12e8dc1f624cbc50204cdfbfdfd491ca95135da56d4cb27044891dbcf",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제208조 제1항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J208:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "①점유권에 기인한 소와 본권에 기인한 소는 서로 영향을 미치지 아니한다.",
+      "quote_sha256": "0ccaa8bff387ceab93813b9d3f729bce02ed16f90d53dfc3fbc42f917f3959ff",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "law_name": "민법",
+      "mst": "284415",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "type": "statute",
+      "article": "제205조 제1항",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J205:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "①점유자가 점유의 방해를 받은 때에는 그 방해의 제거 및 손해의 배상을 청구할 수 있다.",
+      "quote_sha256": "4215989ca0b09d6f2999a0f939fa782ea78561ae1e372c018bf6e567a21160ac",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "보기 ①–⑤ | 2009 원문(출제 의도): ○ ○ ○ × ○ | 기준일 원문: ○ ○ ○ × ○ (○ 참, × 거짓).",
+    "점유보조자는 독자적인 점유자가 아니다. 공유지분 비율과 점유자의 권리 적법 추정은 서로 다른 문제다. 제197조의 추정에는 무과실이 없으며, 등기부취득시효를 주장하는 자는 점유 개시의 무과실을 증명한다. 공유물 인도청구 전합은 ②의 자주점유 판단을 바꾸지 않는다.",
+    "현행성 탐색(2026-11-20): 국가법령정보센터 판례 전체검색. 검색어: 공유 타주점유 지분비율, 점유보조자 점유권, 부동산 점유 적법추정 제200조, 무과실 추정 점유자. 검색 결과의 부재 자체를 근거로 삼지 않았다.",
+    "민법 연혁 대조: 2008. 1. 1. 시행본과 2026. 3. 17. 시행본의 제195조 (같은 문언), 제197조 (같은 문언), 제205조 (같은 문언), 제208조 (같은 문언)."
+  ]
+}

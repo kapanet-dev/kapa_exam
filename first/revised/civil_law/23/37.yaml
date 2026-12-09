@@ -1,0 +1,276 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "743d8e67c3c2198fdc70ad816de4159353eb11dc23c76384a1ccccb62252e915",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2001다81856",
+      "decision_on": "2002-04-23",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=2001%EB%8B%A481856",
+      "retrieved_at": "2026-11-21",
+      "quote": "가등기담보등에관한법률에 의하면, 가등기담보권자가 담보권실행을 위하여 담보 목적 부동산의 소유권을 취득하기 위하여는 그 채권의 변제기 후에 소정의 청산금 평가액 또는 청산금이 없다고 하는 뜻을 채무자 등에게 통지하여야 하고(제3조 제1항), 이 때의 채무자 등에는 채무자와 물상보증인뿐만 아니라 담보가등기 후 소유권을 취득한 제3취득자가 포함되는 것이므로(제2조 제2호), 위 통지는 이들 모두에게 하여야 하는 것으로서 채무자 등의 전부 또는 일부에 대하여 위 통지를 하지 않으면 청산기간이 진행할 수 없게 되고, 따라서 가등기담보권자는 그 후 적절한 청산금을 지급하거나 실제 지급할 청산금이 없다고 하더라도 가등기에 기한 본등기를 청구할 수 없으며, 설령 편법으로 본등기를 마쳤다고 하더라도 그 소유권을 취득할 수 없다.",
+      "quote_sha256": "c486923e7ab91cac519534aa9a68965040df24e2bf75ee88d7f169fed28bb643",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2001다81856",
+      "decision_on": "2002-04-23",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?evtNo=2001%EB%8B%A481856",
+      "retrieved_at": "2026-11-21",
+      "quote": "가등기담보등에관한법률이 제3조와 제4조에서 가등기담보권의 사적 실행방법으로 귀속정산의 원칙을 규정함과 동시에 제12조와 제13조에서 그 공적 실행방법으로 경매의 청구 및 우선변제청구권 등 처분정산을 별도로 규정하고 있는 점, 위 제4조가 제1항 내지 제3항에서 채권자의 청산금 지급의무, 청산기간 경과와 본등기청구, 청산금의 지급의무와 부동산의 소유권이전등기 및 인도 채무의 동시이행관계 등을 순차로 규정한 다음, 제4항에서 제1항 내지 제3항에 반하는 특약으로서 채무자 등에게 불리한 것은 그 효력이 없다(다만, 청산기간 경과 후에 행하여진 특약으로서 제3자의 권리를 해하지 아니하는 경우는 제외된다)고 규정하고 있는 점, 나아가 제11조는 채무자 등이 청산금 채권을 변제받을 때까지 그 채무액을 채권자에게 지급하고 그 채권담보의 목적으로 경료된 소유권이전등기의 말소를 청구할 수 있다고 규정하고 있는 점 등을 종합하여 보면, 가등기담보권의 사적 실행에 있어서 채권자가 청산금의 지급 이전에 본등기와 담보목적물의 인도를 받을 수 있다거나 청산기간이나 동시이행관계를 인정하지 아니하는 '처분정산'형의 담보권실행은 가등기담보등에관한법률상 허용되지 아니한다.",
+      "quote_sha256": "6f8c83629312f57f3ed1b99ef5e592235988c049df2282086a1fe20195186f76",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "가등기담보 등에 관한 법률",
+      "article": "제3조 제1항",
+      "promulgation_number": "법률 제14474호",
+      "promulgated_on": "2016-12-27",
+      "effective_on": "2017-03-28",
+      "mst": "188538",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188538&efYd=20170328#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 채권자가 담보계약에 따른 담보권을 실행하여 그 담보목적부동산의 소유권을 취득하기 위하여는 그 채권(債權)의 변제기(辨濟期) 후에 제4조의 청산금(淸算金)의 평가액을 채무자등에게 통지하고, 그 통지가 채무자등에게 도달한 날부터 2개월(이하 “청산기간”이라 한다)이 지나야 한다. 이 경우 청산금이 없다고 인정되는 경우에는 그 뜻을 통지하여야 한다.",
+      "quote_sha256": "600d14703e2066f6f46eea7a425484eb1a0abf962768af17ecf9b9c0d4cdf01b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "가등기담보 등에 관한 법률",
+      "article": "제12조 제2항",
+      "promulgation_number": "법률 제14474호",
+      "promulgated_on": "2016-12-27",
+      "effective_on": "2017-03-28",
+      "mst": "188538",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188538&efYd=20170328#J12:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 후순위권리자는 청산기간에 한정하여 그 피담보채권의 변제기 도래 전이라도 담보목적부동산의 경매를 청구할 수 있다.",
+      "quote_sha256": "2f274496b9791e3b01b77d2d611b28503ae14ce14140d2ef8c119231cb61cd37",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "가등기담보 등에 관한 법률",
+      "article": "제16조 제2항",
+      "promulgation_number": "법률 제14474호",
+      "promulgated_on": "2016-12-27",
+      "effective_on": "2017-03-28",
+      "mst": "188538",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=188538&efYd=20170328#J16:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 압류등기 전에 이루어진 담보가등기권리가 매각에 의하여 소멸되면 제1항의 채권신고를 한 경우에만 그 채권자는 매각대금을 배당받거나 변제금을 받을 수 있다. 이 경우 그 담보가등기의 말소에 관하여는 매수인이 인수하지 아니한 부동산의 부담에 관한 기입을 말소하는 등기의 촉탁에 관한 「민사집행법」 제144조제1항제2호를 준용한다.",
+      "quote_sha256": "0a964e1de9ce39260222bde2a3537348f78d1064fc952ea637bf2991156accf0",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "가등기담보 등에 관한 법률",
+      "article": "제3조 제1항",
+      "promulgation_number": "법률 제8919호",
+      "promulgated_on": "2008-03-21",
+      "effective_on": "2008-03-21",
+      "mst": "85903",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=85903&efYd=20080321#J3:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 채권자가 담보계약에 따른 담보권을 실행하여 그 담보목적부동산의 소유권을 취득하기 위하여는 그 채권(債權)의 변제기(辨濟期) 후에 제4조의 청산금(淸算金)의 평가액을 채무자등에게 통지하고, 그 통지가 채무자등에게 도달한 날부터 2개월(이하 “청산기간”이라 한다)이 지나야 한다. 이 경우 청산금이 없다고 인정되는 경우에는 그 뜻을 통지하여야 한다.",
+      "quote_sha256": "600d14703e2066f6f46eea7a425484eb1a0abf962768af17ecf9b9c0d4cdf01b",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "가등기담보 등에 관한 법률",
+      "article": "제12조 제2항",
+      "promulgation_number": "법률 제8919호",
+      "promulgated_on": "2008-03-21",
+      "effective_on": "2008-03-21",
+      "mst": "85903",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=85903&efYd=20080321#J12:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 후순위권리자는 청산기간에 한정하여 그 피담보채권의 변제기 도래 전이라도 담보목적부동산의 경매를 청구할 수 있다.",
+      "quote_sha256": "2f274496b9791e3b01b77d2d611b28503ae14ce14140d2ef8c119231cb61cd37",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "가등기담보 등에 관한 법률",
+      "article": "제16조 제2항",
+      "promulgation_number": "법률 제8919호",
+      "promulgated_on": "2008-03-21",
+      "effective_on": "2008-03-21",
+      "mst": "85903",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=85903&efYd=20080321#J16:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "② 압류등기 전에 이루어진 담보가등기권리가 매각에 의하여 소멸되면 제1항의 채권신고를 한 경우에만 그 채권자는 매각대금을 배당받거나 변제금을 받을 수 있다. 이 경우 그 담보가등기의 말소에 관하여는 매수인이 인수하지 아니한 부동산의 부담에 관한 기입을 말소하는 등기의 촉탁에 관한 「민사집행법」 제144조제1항제2호를 준용한다.",
+      "quote_sha256": "0a964e1de9ce39260222bde2a3537348f78d1064fc952ea637bf2991156accf0",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "출제 적용일 2012-03-30(공고일), 시험일 2012-07-01. 공식 정답 2.",
+    "가등기담보법 제3·12·16조와 2001다81856: 통지 누락은 본등기·청산금 지급만으로 보완되지 않는다. 처분정산으로 보호절차를 우회할 수도 없다.",
+    "①∼⑤ 순서. 공고일 적용 판단 OXOOO / 현행 원문 OXOOO. O=해당·참, X=비해당·거짓, ?=직접 근거 미확정.",
+    "2026-11-21 국가법령정보센터 판례 상세에서 대장의 사건번호·관련 쟁점으로 원문과 후속 관계를 점검했다. 확인된 사건의 판시 범위만 반영하였다."
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "content_sha256": "599a4405a1a6925c8dc3793239368b9fa15e2c2babb38ed10c407ece2c96e302",
+  "issue_history": []
+}

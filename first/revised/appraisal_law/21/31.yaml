@@ -1,0 +1,566 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "115bf2f53b88a3509fd1305894579fb759dbcc7ff91d6ec924ad41126612b46a",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "ebd4e266dceae315e933e31a7900678c71b2a7dbad2692e7781b3eb8e91975fd",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제57조제1항",
+      "promulgation_number": "법률 제9774호",
+      "promulgated_on": "2009-06-09",
+      "effective_on": "2009-12-10",
+      "mst": "94283",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=94283&efYd=20091210&target=eflaw&type=XML&OC=law",
+      "quote": "① 건축물이 있는 대지는 대통령령으로 정하는 범위에서 해당 지방자치단체의 조례로 정하는 면적에 못 미치게 분할할 수 없다.",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "6f793eccfcd2c4da62b2d553930c363046da7031bdac36ff1fd9f8a305773223",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "version"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제80조",
+      "promulgation_number": "대통령령 제22073호",
+      "promulgated_on": "2010-03-09",
+      "effective_on": "1999-05-09",
+      "mst": "102950",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=102950&efYd=20100310&target=eflaw&type=XML&OC=law",
+      "quote": "법 제57조제1항에서 “대통령령으로 정하는 범위”란 다음 각 호의 어느 하나에 해당하는 규모 이상을 말한다.",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "a6b273847eb3fa885fd563dc51b7fa9f0a286e17488c02850e2b2c613d6992af",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제80조제1호",
+      "promulgation_number": "대통령령 제22073호",
+      "promulgated_on": "2010-03-09",
+      "effective_on": "1999-05-09",
+      "mst": "102950",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=102950&efYd=20100310&target=eflaw&type=XML&OC=law",
+      "quote": "1. 주거지역: 60제곱미터",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "37028ee411fb1265e7d8360f3958284f486768a5294af80041e15bf697c8e24b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법",
+      "article": "제57조제1항",
+      "promulgation_number": "법률 제21880호",
+      "promulgated_on": "2026-08-11",
+      "effective_on": "2026-11-12",
+      "mst": "288701",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=288701&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "quote": "① 건축물이 있는 대지는 대통령령으로 정하는 범위에서 해당 지방자치단체의 조례로 정하는 면적에 못 미치게 분할할 수 없다.",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "6f793eccfcd2c4da62b2d553930c363046da7031bdac36ff1fd9f8a305773223",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:3",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "version"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제80조",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "1999-05-09",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291715&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "quote": "법 제57조제1항에서 “대통령령으로 정하는 범위”란 다음 각 호의 어느 하나에 해당하는 규모 이상을 말한다.",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "a6b273847eb3fa885fd563dc51b7fa9f0a286e17488c02850e2b2c613d6992af",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제80조제1호",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "1999-05-09",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291715&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "quote": "1. 주거지역: 60제곱미터",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "37028ee411fb1265e7d8360f3958284f486768a5294af80041e15bf697c8e24b",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제80조제2호",
+      "promulgation_number": "대통령령 제22073호",
+      "promulgated_on": "2010-03-09",
+      "effective_on": "1999-05-09",
+      "mst": "102950",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=102950&efYd=20100310&target=eflaw&type=XML&OC=law",
+      "quote": "2. 상업지역: 150제곱미터",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "94126cec630bc2a98e8025fbad0ddbb290a0d646d277d20b900a319cd67dcc07",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제80조제2호",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "1999-05-09",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291715&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "quote": "2. 상업지역: 150제곱미터",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "94126cec630bc2a98e8025fbad0ddbb290a0d646d277d20b900a319cd67dcc07",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제80조제3호",
+      "promulgation_number": "대통령령 제22073호",
+      "promulgated_on": "2010-03-09",
+      "effective_on": "1999-05-09",
+      "mst": "102950",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=102950&efYd=20100310&target=eflaw&type=XML&OC=law",
+      "quote": "3. 공업지역: 150제곱미터",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "fb910b10f1548ebd5ba0fa2cad379bf0dc2429c31cf8a512c38d4f9e9b51d38b",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제80조제3호",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "1999-05-09",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291715&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "quote": "3. 공업지역: 150제곱미터",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "fb910b10f1548ebd5ba0fa2cad379bf0dc2429c31cf8a512c38d4f9e9b51d38b",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제80조제4호",
+      "promulgation_number": "대통령령 제22073호",
+      "promulgated_on": "2010-03-09",
+      "effective_on": "1999-05-09",
+      "mst": "102950",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=102950&efYd=20100310&target=eflaw&type=XML&OC=law",
+      "quote": "4. 녹지지역: 200제곱미터",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "00e705c1817cfb4bb4b0c558865e626519c9ec23d0e75f36385edb6c3da14a56",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제80조제4호",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "1999-05-09",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291715&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "quote": "4. 녹지지역: 200제곱미터",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "00e705c1817cfb4bb4b0c558865e626519c9ec23d0e75f36385edb6c3da14a56",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제80조제5호",
+      "promulgation_number": "대통령령 제22073호",
+      "promulgated_on": "2010-03-09",
+      "effective_on": "1999-05-09",
+      "mst": "102950",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=102950&efYd=20100310&target=eflaw&type=XML&OC=law",
+      "quote": "5. 제1호부터 제4호까지의 규정에 해당하지 아니하는 지역: 60제곱미터",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "94311ff005e45413a3b4cce194b81ae90fdc7bc276860a221ee6d8957f68833d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제36조제1항제2호다목",
+      "promulgation_number": "법률 제9627호",
+      "promulgated_on": "2009-04-22",
+      "effective_on": "2003-01-01",
+      "mst": "92778",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=92778&efYd=20100423&target=eflaw&type=XML&OC=law",
+      "quote": "다. 계획관리지역: 도시지역으로의 편입이 예상되는 지역이나 자연환경을 고려하여 제한적인 이용ㆍ개발을 하려는 지역으로서 계획적ㆍ체계적인 관리가 필요한 지역",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "99eda8d7e90705766de3dd21e34e86ef350079ca82fbf2bdcc10b5838d26f043",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "article": "제80조제5호",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "effective_on": "1999-05-09",
+      "mst": "291715",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=291715&efYd=20261112&target=eflaw&type=XML&OC=law",
+      "quote": "5. 제1호부터 제4호까지의 규정에 해당하지 아니하는 지역: 60제곱미터",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "94311ff005e45413a3b4cce194b81ae90fdc7bc276860a221ee6d8957f68833d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제36조제1항제2호다목",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/DRF/lawService.do?MST=284013&efYd=20260701&target=eflaw&type=XML&OC=law",
+      "quote": "다. 계획관리지역: 도시지역으로의 편입이 예상되는 지역이나 자연환경을 고려하여 제한적인 이용ㆍ개발을 하려는 지역으로서 계획적ㆍ체계적인 관리가 필요한 지역",
+      "retrieved_at": "2026-12-07",
+      "quote_sha256": "99eda8d7e90705766de3dd21e34e86ef350079ca82fbf2bdcc10b5838d26f043",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "문두는 조례를 제외한 면적기준 중 ‘옳지 않은 것’을 묻는다. 건축법 제57조제1항이 위임한 시행령 제80조의 규모 하한은 제1호 주거 60㎡, 제2호 상업 150㎡, 제3호 공업 150㎡, 제4호 녹지 200㎡, 제5호 그 밖의 지역 60㎡이다. 계획관리지역은 국토계획법 제36조제1항제2호다목의 관리지역이므로 제5호에 해당한다. 상업지역 150㎡(②)는 맞고 공업지역 180㎡(③)만 틀리다. 제57조제3항의 건축협정 인가 특례는 문항에 주어지지 않았다.",
+    "면적 하한 다섯 항목(60·150·150·200·60㎡)은 대통령령 제16284호의 1999-05-09 시행 제80조와 부칙(https://www.law.go.kr/DRF/lawService.do?MST=8509&efYd=19990509&target=eflaw&type=XML&OC=law)에서 처음 확인된다. 종전 1992-06-01 제80조(https://www.law.go.kr/DRF/lawService.do?MST=8379&efYd=19920601&target=eflaw&type=XML&OC=law) 및 직전 1999-03-12 시행본(https://www.law.go.kr/DRF/lawService.do?MST=8508&efYd=19990312&target=eflaw&type=XML&OC=law)은 전용·일반공업 200㎡, 준공업 150㎡ 등으로 세분했다. 2008-09-22 시행본(https://www.law.go.kr/DRF/lawService.do?MST=88888&efYd=20080922&target=eflaw&type=XML&OC=law)에는 다섯 하한이 이미 있고, 2008-10-29 전문개정은 인용 조문 번호(법 제49조→제57조)와 자구만 바꿨다.",
+    "상위법 제57조제1항은 위임 구조의 보조 근거이며 날짜는 각 인용 판본의 시행일이다. 1998-03-01 시행본 건축법 제49조제1항ㆍ제2항(https://www.law.go.kr/DRF/lawService.do?MST=60374&efYd=19980301&target=eflaw&type=XML&OC=law)에 이미 위임과 분할 제한이 있었으나 그 최초 시행일은 확정하지 않았다. 정오를 결정하는 구체적 면적 기준은 시행령 제80조에 있다. 계획관리지역이 도시지역이 아닌 관리지역이라는 분류는 2003-01-01 제정 국토계획법 제36조제1항제2호다목(https://www.law.go.kr/DRF/lawService.do?MST=51459&efYd=20030101&target=eflaw&type=XML&OC=law)에서 확인했다.",
+    "출제 당시 법령 기준: 한국산업인력공단 공고 제2010-27호(2010-04-30)의 시험시행공고일 현재 시행되는 법령. 제1차 시험일 2010-07-04. 국가법령정보센터 연혁의 시행본과 부칙을 확인했다."
+  ]
+}

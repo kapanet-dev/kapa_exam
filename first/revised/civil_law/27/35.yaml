@@ -1,0 +1,412 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "28d018b53611310f1305b87eb95eb2fe91a46398ff38f31ca2b132ebdbf7c65e",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제320조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J320:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①타인의 물건 또는 유가증권을 점유한 자는 그 물건이나 유가증권에 관하여 생긴 채권이 변제기에 있는 경우에는 변제를 받을 때까지 그 물건 또는 유가증권을 유치할 권리가 있다.",
+      "quote_sha256": "73c7506a870388939b90e1be31f26b886155d4de98df1b2ecb4878a49da705e5",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제328조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J328:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "유치권은 점유의 상실로 인하여 소멸한다.",
+      "quote_sha256": "90fbbf0a1ac697e3163e47524d98ac4c5adc149346e5decd2a7ae3fafdbc8a7c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제192조제2항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J192:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②점유자가 물건에 대한 사실상의 지배를 상실한 때에는 점유권이 소멸한다. 그러나 제204조의 규정에 의하여 점유를 회수한 때에는 그러하지 아니하다.",
+      "quote_sha256": "8ad66d8d3b16653edc16dab66ac50f256741c653baa47598df78014db9431a81",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제204조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J204:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①점유자가 점유의 침탈을 당한 때에는 그 물건의 반환 및 손해의 배상을 청구할 수 있다.",
+      "quote_sha256": "59faa7f29a9cc004cc663c76c13f08176ef49906f79a2b24068e90c81b1f461c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제323조제1항",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J323:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①유치권자는 유치물의 과실을 수취하여 다른 채권보다 먼저 그 채권의 변제에 충당할 수 있다. 그러나 과실이 금전이 아닌 때에는 경매하여야 한다.",
+      "quote_sha256": "f7dad65ff1e2ab2430b4b3daf527c3b22a2acb77b04de3f0fb2f2722d4fcb8e3",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제320조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J320:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①타인의 물건 또는 유가증권을 점유한 자는 그 물건이나 유가증권에 관하여 생긴 채권이 변제기에 있는 경우에는 변제를 받을 때까지 그 물건 또는 유가증권을 유치할 권리가 있다.",
+      "quote_sha256": "73c7506a870388939b90e1be31f26b886155d4de98df1b2ecb4878a49da705e5",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제328조",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J328:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "유치권은 점유의 상실로 인하여 소멸한다.",
+      "quote_sha256": "90fbbf0a1ac697e3163e47524d98ac4c5adc149346e5decd2a7ae3fafdbc8a7c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제192조제2항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J192:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②점유자가 물건에 대한 사실상의 지배를 상실한 때에는 점유권이 소멸한다. 그러나 제204조의 규정에 의하여 점유를 회수한 때에는 그러하지 아니하다.",
+      "quote_sha256": "8ad66d8d3b16653edc16dab66ac50f256741c653baa47598df78014db9431a81",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제204조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J204:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①점유자가 점유의 침탈을 당한 때에는 그 물건의 반환 및 손해의 배상을 청구할 수 있다.",
+      "quote_sha256": "59faa7f29a9cc004cc663c76c13f08176ef49906f79a2b24068e90c81b1f461c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제323조제1항",
+      "promulgation_number": "법률 제12777호",
+      "promulgated_on": "2014-10-15",
+      "effective_on": "2015-10-16",
+      "mst": "160862",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=160862&efYd=20151016#J323:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①유치권자는 유치물의 과실을 수취하여 다른 채권보다 먼저 그 채권의 변제에 충당할 수 있다. 그러나 과실이 금전이 아닌 때에는 경매하여야 한다.",
+      "quote_sha256": "f7dad65ff1e2ab2430b4b3daf527c3b22a2acb77b04de3f0fb2f2722d4fcb8e3",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2012-02-09",
+      "case_number": "2011다72189",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=160681",
+      "retrieved_at": "2026-11-21",
+      "quote": "甲 주식회사가 건물신축 공사대금 일부를 지급받지 못하자 건물을 점유하면서 유치권을 행사해 왔는데, 그 후 乙이 경매절차에서 건물 중 일부 상가를 매수하여 소유권이전등기를 마친 다음 甲 회사의 점유를 침탈하여 丙에게 임대한 사안에서, 乙의 점유침탈로 甲 회사가 점유를 상실한 이상 유치권은 소멸하고, 甲 회사가 점유회수의 소를 제기하여 승소판결을 받아 점유를 회복하면 점유를 상실하지 않았던 것으로 되어 유치권이 되살아나지만, 위와 같은 방법으로 점유를 회복하기 전에는 유치권이 되살아나는 것이 아님에도, 甲 회사가 상가에 대한 점유를 회복하였는지를 심리하지 아니한 채 점유회수의 소를 제기하여 점유를 회복할 수 있다는 사정만으로 甲 회사의 유치권이 소멸하지 않았다고 본 원심판결에 점유상실로 인한 유치권 소멸에 관한 법리오해의 위법이 있다고 한 사례.",
+      "quote_sha256": "73f8f042cb2bc5ec1b33d5d521b022fde3b44d6d27719479e1df67d1778b6c0d",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2018-01-24",
+      "case_number": "2016다234043",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193347",
+      "retrieved_at": "2026-11-21",
+      "quote": "유치권은 채권자의 이익을 보호하기 위한 법정담보물권으로서, 당사자는 미리 유치권의 발생을 막는 특약을 할 수 있고 이러한 특약은 유효하다.",
+      "quote_sha256": "45dbc9ea05e98d959a06059d33de5fe97ff8450f3c6716ce185de1a7976d5ed1",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1976-05-11",
+      "case_number": "75다1305",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=207310",
+      "retrieved_at": "2026-11-21",
+      "quote": "건물의 임대차에 있어서 임차인의 임대인에게 지급한 임차보증금반환청구권이나 임대인이 건물시설을 아니하기 때문에 임차인에게 건물을 임차목적대로 사용못한 것을 이유로 하는 손해배상청구권은 모두 민법 320조 소정 소위 그 건물에 관하여 생긴 채권이라 할 수 없다.",
+      "quote_sha256": "537081d6ad0db363334e155675438e973b3332d73722354ca5996fe396f04bc0",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 당시: 2015-12-11 공고일 현재 시행법. 현행 판단: 2026-11-21.",
+    "보증금과 목적물의 견련성은 권리금 사건이 아닌 75다1305로 확인했다. 점유회수의 소 제기만으로는 부족하고 실제 회수가 있어야 한다.",
+    "보기별 대조 (1·2·3·4·5 순, O 참 / X 거짓 / ? 직접 근거 미완): 공고일 O X ? O O; 현행 O X O O O.",
+    "후속 확인(2026-11-21): 국가법령정보센터 precSc.do의 인용 사건번호별 목록을 확인했다. 목록 조회는 후속 판결 전체의 부존재를 증명하지 않는다."
+  ],
+  "content_sha256": "8d8ebe01431daa39e465f733bcabc446a4e4f2f828d62e4eee0eadedfd87b1f6"
+}

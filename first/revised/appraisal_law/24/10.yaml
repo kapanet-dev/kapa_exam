@@ -1,0 +1,558 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "e0b6472a21f4322dc78de6260b07bfc923f34f9046b39192909fe7cea588371d",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 3,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제52조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2012-04-15",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J52:0",
+      "quote": "① 지구단위계획구역의 지정목적을 이루기 위하여 지구단위계획에는 다음 각 호의 사항 중 제2호와 제4호의 사항을 포함한 둘 이상의 사항이 포함되어야 한다. 다만, 제1호의2를 내용으로 하는 지구단위계획의 경우에는 그러하지 아니하다.",
+      "quote_sha256": "a15f650f6b74377204e5b304c435d84a5070aada5d46fb880d7ec8549959851c",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제52조제1항",
+      "promulgation_number": "법률 제11798호",
+      "promulgated_on": "2013-05-22",
+      "effective_on": "2012-04-15",
+      "mst": "140257",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140257&efYd=20130522#J52:0",
+      "quote": "① 지구단위계획구역의 지정목적을 이루기 위하여 지구단위계획에는 다음 각 호의 사항 중 제2호와 제4호의 사항을 포함한 둘 이상의 사항이 포함되어야 한다. 다만, 제1호의2를 내용으로 하는 지구단위계획의 경우에는 그러하지 아니하다.",
+      "quote_sha256": "a15f650f6b74377204e5b304c435d84a5070aada5d46fb880d7ec8549959851c",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제52조제1항제1호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J52:0",
+      "quote": "1. 용도지역이나 용도지구를 대통령령으로 정하는 범위에서 세분하거나 변경하는 사항",
+      "quote_sha256": "cb6b6e8e02cd07868c539782edb324937d6ff6d0879904f95474230c580f4848",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제52조제1항제1호",
+      "promulgation_number": "법률 제11798호",
+      "promulgated_on": "2013-05-22",
+      "effective_on": "2003-01-01",
+      "mst": "140257",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140257&efYd=20130522#J52:0",
+      "quote": "1. 용도지역이나 용도지구를 대통령령으로 정하는 범위에서 세분하거나 변경하는 사항",
+      "quote_sha256": "cb6b6e8e02cd07868c539782edb324937d6ff6d0879904f95474230c580f4848",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제52조제1항제5호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J52:0",
+      "quote": "5. 건축물의 배치ㆍ형태ㆍ색채 또는 건축선에 관한 계획",
+      "quote_sha256": "f10c881e2a5f048d5c414298bd983df0a4db5de6f9be2056a650a0db8289bbde",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제52조제1항제5호",
+      "promulgation_number": "법률 제11798호",
+      "promulgated_on": "2013-05-22",
+      "effective_on": "2003-01-01",
+      "mst": "140257",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140257&efYd=20130522#J52:0",
+      "quote": "5. 건축물의 배치ㆍ형태ㆍ색채 또는 건축선에 관한 계획",
+      "quote_sha256": "f10c881e2a5f048d5c414298bd983df0a4db5de6f9be2056a650a0db8289bbde",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제52조제1항제3호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J52:0",
+      "quote": "3. 도로로 둘러싸인 일단의 지역 또는 계획적인 개발ㆍ정비를 위하여 구획된 일단의 토지의 규모와 조성계획",
+      "quote_sha256": "ed0ae8ee4fc255400b920d727015baee37795c1ad5aed5e442ae1741ab69aab0",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제52조제1항제3호",
+      "promulgation_number": "법률 제11798호",
+      "promulgated_on": "2013-05-22",
+      "effective_on": "2003-01-01",
+      "mst": "140257",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140257&efYd=20130522#J52:0",
+      "quote": "3. 도로로 둘러싸인 일단의 지역 또는 계획적인 개발ㆍ정비를 위하여 구획된 일단의 토지의 규모와 조성계획",
+      "quote_sha256": "ed0ae8ee4fc255400b920d727015baee37795c1ad5aed5e442ae1741ab69aab0",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제52조제1항제4호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J52:0",
+      "quote": "4. 건축물의 용도제한, 건축물의 건폐율 또는 용적률, 건축물 높이의 최고한도 또는 최저한도",
+      "quote_sha256": "223237ca0e43b94f4f33e92ef6d40c3c6d898e3998de4c85f2310dc6fc94d14c",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제52조제1항제4호",
+      "promulgation_number": "법률 제11798호",
+      "promulgated_on": "2013-05-22",
+      "effective_on": "2003-01-01",
+      "mst": "140257",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140257&efYd=20130522#J52:0",
+      "quote": "4. 건축물의 용도제한, 건축물의 건폐율 또는 용적률, 건축물 높이의 최고한도 또는 최저한도",
+      "quote_sha256": "223237ca0e43b94f4f33e92ef6d40c3c6d898e3998de4c85f2310dc6fc94d14c",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제52조제1항제8호",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J52:0",
+      "quote": "8. 그 밖에 토지 이용의 합리화, 도시나 농ㆍ산ㆍ어촌의 기능 증진 등에 필요한 사항으로서 대통령령으로 정하는 사항",
+      "quote_sha256": "fc4000daeefc029c8ae3cfed29adc787144224d675e57033347951f2c93de370",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제52조제1항제8호",
+      "promulgation_number": "법률 제11798호",
+      "promulgated_on": "2013-05-22",
+      "effective_on": "2003-01-01",
+      "mst": "140257",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140257&efYd=20130522#J52:0",
+      "quote": "8. 그 밖에 토지 이용의 합리화, 도시나 농ㆍ산ㆍ어촌의 기능 증진 등에 필요한 사항으로서 대통령령으로 정하는 사항",
+      "quote_sha256": "fc4000daeefc029c8ae3cfed29adc787144224d675e57033347951f2c93de370",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제45조제4항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J45:0",
+      "quote": "④법 제52조제1항제8호에서 “대통령령으로 정하는 사항”이란 다음 각 호의 사항을 말한다.",
+      "quote_sha256": "9f17ee595a99d2b3c1eb8277deea7e0659d89322ac2d97eb4858e8ab25bab290",
+      "retrieved_at": "2026-12-08",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제45조제4항제3호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J45:0",
+      "quote": "3. 간판의 크기ㆍ형태ㆍ색채 또는 재질",
+      "quote_sha256": "953e2660a474567eea106a7f9b1007bee974ea326544d08c09a6a7f2491543a5",
+      "retrieved_at": "2026-12-08",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제45조제4항",
+      "promulgation_number": "대통령령 제24593호",
+      "promulgated_on": "2013-06-11",
+      "effective_on": "2003-01-01",
+      "mst": "141110",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=141110&efYd=20130611#J45:0",
+      "quote": "④법 제52조제1항제8호에서 “대통령령이 정하는 사항”이라 함은 다음 각호의 사항을 말한다.",
+      "quote_sha256": "26338f2efddcc28d653210b9dbc713d08e590c62734c9e54ae55d89de80f7d20",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제45조제4항제3호",
+      "promulgation_number": "대통령령 제24593호",
+      "promulgated_on": "2013-06-11",
+      "effective_on": "2003-01-01",
+      "mst": "141110",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=141110&efYd=20130611#J45:0",
+      "quote": "3. 간판의 크기ㆍ형태ㆍ색채 또는 재질",
+      "quote_sha256": "953e2660a474567eea106a7f9b1007bee974ea326544d08c09a6a7f2491543a5",
+      "retrieved_at": "2026-11-21",
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "보기별 진위(①–⑤ 또는 상자 명제 순서): 2013-06-29 원문 XXXOX / 2026-11-21 원문 XXXOX (O 참, X 거짓). 단서의 대체계획을 제외하면 제2호와 제4호가 필수이고 제4호에 해당하는 보기는 ④뿐이다.",
+    "이번 판의 작성자는 sol, 독립 검토자는 astra이다. 직전 승인판은 astra 작성·sol 검토였고, 판본이 바뀌지 않은 근거는 당시 두 사람이 확인한 발췌를 유지하고 이번 독립 검토에서 원문과 다시 대조했다.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "시행일 검토표 {\"ref\":\"basis:1\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제52조제1항\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2012-04-15\",\"citation\":\"법률 제10599호 부칙 제1조 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=112370&efYd=20120415\",\"note\":\"제2호·제4호를 포함한 두 항목 이상과 제1호의2 예외로 개편\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835429&chrClsCd=010202\",\"targets\":[\"choice:1\",\"choice:2\",\"choice:3\",\"choice:4\",\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:2\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제52조제1항\",\"mst\":\"140257\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2012-04-15\",\"citation\":\"법률 제10599호 부칙 제1조 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=112370&efYd=20120415\",\"note\":\"제2호·제4호를 포함한 두 항목 이상과 제1호의2 예외로 개편\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=140257&joSeq=60025601&chrClsCd=010202\",\"targets\":[\"choice:1\",\"choice:2\",\"choice:3\",\"choice:4\",\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:3\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제52조제1항제1호\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"용도지역·용도지구의 세분·변경 항목\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835429&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:4\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제52조제1항제1호\",\"mst\":\"140257\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"용도지역·용도지구의 세분·변경 항목\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=140257&joSeq=60025601&chrClsCd=010202\",\"targets\":[\"choice:1\"]}",
+    "시행일 검토표 {\"ref\":\"basis:5\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제52조제1항제5호\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"건축물 배치·형태·색채·건축선 항목\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835429&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:6\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제52조제1항제5호\",\"mst\":\"140257\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"건축물 배치·형태·색채·건축선 항목\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=140257&joSeq=60025601&chrClsCd=010202\",\"targets\":[\"choice:2\"]}",
+    "시행일 검토표 {\"ref\":\"basis:7\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제52조제1항제3호\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"일단의 토지의 규모 및 조성계획 항목\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835429&chrClsCd=010202\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:8\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제52조제1항제3호\",\"mst\":\"140257\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"일단의 토지의 규모 및 조성계획 항목\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=140257&joSeq=60025601&chrClsCd=010202\",\"targets\":[\"choice:3\"]}",
+    "시행일 검토표 {\"ref\":\"basis:9\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제52조제1항제4호\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"건축물의 용도·건폐율·용적률·높이 한도 항목\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835429&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:10\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제52조제1항제4호\",\"mst\":\"140257\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"건축물의 용도·건폐율·용적률·높이 한도 항목\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=140257&joSeq=60025601&chrClsCd=010202\",\"targets\":[\"choice:4\"]}",
+    "시행일 검토표 {\"ref\":\"basis:11\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제52조제1항제8호\",\"mst\":\"284013\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"토지이용 합리화 등 사항의 대통령령 위임\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835429&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:12\",\"law_name\":\"국토의 계획 및 이용에 관한 법률\",\"article\":\"제52조제1항제8호\",\"mst\":\"140257\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"법률 제6655호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101\",\"note\":\"토지이용 합리화 등 사항의 대통령령 위임\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=140257&joSeq=60025601&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:13\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제45조제4항\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"제52조제1항제8호 위임 내용의 열거; 종전 제5항에서 이동\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380049&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:14\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제45조제4항제3호\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"간판의 크기·형태·색채·재질; 종전 제5항제3호에서 이동\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100380049&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:15\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제45조제4항\",\"mst\":\"141110\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"제52조제1항제8호 위임 내용의 열거; 종전 제5항에서 이동\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=141110&joSeq=83659541&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "시행일 검토표 {\"ref\":\"basis:16\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제45조제4항제3호\",\"mst\":\"141110\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"간판의 크기·형태·색채·재질; 종전 제5항제3호에서 이동\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=141110&joSeq=83659541&chrClsCd=010202\",\"targets\":[\"choice:5\"]}",
+    "독립 검토 — model:gpt-6.2-astra가 판단 규범의 시행일, 부칙·연혁 및 정답을 대조하여 수락했다."
+  ],
+  "content_sha256": "04ba6077bc2b1c0aa52b8bfcd57cccadaf99fbfe425c75ad722428bd53f37606"
+}

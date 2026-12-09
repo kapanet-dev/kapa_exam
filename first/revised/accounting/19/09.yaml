@@ -1,0 +1,165 @@
+{
+  "status": "valid",
+  "answer": 3,
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1038",
+      "paragraph": "104",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49992031&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "자산의예상내용연수가과거의추정치와\n다르다면상각기간을이에따라변경한다.",
+      "quote_sha256": "dd220e73bdea9c247b8a8e51a6d0e57429b8d9cb90a9eac7c5b78a743149cc2d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1038",
+      "paragraph": "88",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49992031&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "무형자산의내용연수가유한한지또는비한정인지를평가",
+      "quote_sha256": "51b563cd4229ffc53c0a1b0399198f1b79727d05529e2406c636fa2e3c5d406c",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1038",
+      "paragraph": "97",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49992031&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "상각은자산을사용할수있는때\n부터시작한다.",
+      "quote_sha256": "aa86ea4844a20715ef7cadf4ac4f80bf6ccfd00a8877019ba41ad40264fd09d9",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1038",
+      "paragraph": "98",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49992031&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "이러한상각방법에는정액법, 체\n감잔액법과생산량비례법이있다.",
+      "quote_sha256": "c4e1607c2ffa0853d27f8151e419f03730525d876c287a90647bf1a3376fc550",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1038",
+      "paragraph": "99",
+      "amendment_year": 2007,
+      "effective_on": "2011-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49992031&fileSeq=2",
+      "retrieved_at": "2026-11-21",
+      "quote": "그자산의상각액은다른자산의원가를구성하여장부금액에포함\n한다.",
+      "quote_sha256": "9656fd3299f195d60bfe35443b23953afe3d7592b4fab1ae4ad2ae56e27401bd",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "당시 제03호와 현행 비교: ① 변경 금지 아님, ② 모든 자산 비한정 아님, ③ 상각대상 자산은 사용가능 시점부터, ④ 정액법 강제 아님, ⑤ 제조 관련 상각은 자산원가. 정답 양 시점 ③.",
+    "당시 처리 대조 위치: KASB 종전 제03호 54·61~62 — https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=915&fileSeq=2. 종전 K-GAAP 원문은 네 자리 K-IFRS 근거 필드와 구분하며, 통합 자료의 후일 수정사항은 출제기준으로 소급하지 않는다.",
+    "비교 기준: 당시 K-GAAP 2008-05-09(시행공고일; 시험 2008-07-06), 현행 K-IFRS 2026-11-21. 당시 기준서의 개별 판본이 확인되지 않은 부분은 공식 정답과 잠정 풀이를 구분해 적었다.",
+    "2026-12-07 독립 대조 완료 — ③. 상각대상 자산의 사용가능 시점이 기준이다. 종전 제3호 및 제1038호 88·97–99·104 대조."
+  ],
+  "as_of": "2026-11-21",
+  "original_sha256": "e26f5afb90e7b717e63679b92258e9530b9aa7f7fa0ab4927e02dd134ba6cd9b",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "content_sha256": "926779ed45ae13b7691328f6abf9de9617f48d119e236745dfee0c770fd6047e"
+}

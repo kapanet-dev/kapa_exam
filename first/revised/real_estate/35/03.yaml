@@ -1,0 +1,391 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "220be52de138c37e6f681c5ad08e4184bf65ec583266953744ad2e7b992cf2eb",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "주택법",
+      "article": "제2조제7호",
+      "promulgation_number": "법률 제21323호",
+      "promulgated_on": "2026-02-03",
+      "effective_on": "2026-08-04",
+      "mst": "283191",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283191&efYd=20260804#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. “민영주택”이란 국민주택을 제외한 주택을 말한다.",
+      "quote_sha256": "f37eeb2e54b6ee6ad3eb1659e82dfc6aa739af5eb72a02307304339ec1e53a9d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "주택법",
+      "article": "제2조제19호",
+      "promulgation_number": "법률 제21323호",
+      "promulgated_on": "2026-02-03",
+      "effective_on": "2026-08-04",
+      "mst": "283191",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283191&efYd=20260804#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "19. “세대구분형 공동주택”이란 공동주택의 주택 내부 공간의 일부를 세대별로 구분하여 생활이 가능한 구조로 하되, 그 구분된 공간의 일부를 구분소유 할 수 없는 주택으로서 대통령령으로 정하는 건설기준, 설치기준, 면적기준 등에 적합한 주택을 말한다.",
+      "quote_sha256": "99427a65b06baecb144ff288ff8dd4a45292440cc4c91d66a31fc840be0b6cc4",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "주택법",
+      "article": "제2조제20호",
+      "promulgation_number": "법률 제21323호",
+      "promulgated_on": "2026-02-03",
+      "effective_on": "2026-08-04",
+      "mst": "283191",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283191&efYd=20260804#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "20. “도시형 생활주택”이란 300세대 미만의 국민주택규모에 해당하는 주택으로서 대통령령으로 정하는 주택을 말한다.",
+      "quote_sha256": "691b40da906e943e835ba4e32ed91dc4c43eb6eff4d7167b16ad4f13de134a17",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "주택법",
+      "article": "제2조제21호",
+      "promulgation_number": "법률 제21323호",
+      "promulgated_on": "2026-02-03",
+      "effective_on": "2026-08-04",
+      "mst": "283191",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283191&efYd=20260804#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "21. “에너지절약형 친환경주택”이란 저에너지 건물 조성기술 등 대통령령으로 정하는 기술을 이용하여 에너지 사용량을 절감하거나 이산화탄소 배출량을 저감할 수 있도록 건설된 주택을 말하며, 그 종류와 범위는 대통령령으로 정한다.",
+      "quote_sha256": "eea27bdd6f10b69ec12119b80d8ef8fac528d7ebd3868974a3d5d4d3a1fd644d",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "주택법",
+      "article": "제2조제23호",
+      "promulgation_number": "법률 제21323호",
+      "promulgated_on": "2026-02-03",
+      "effective_on": "2026-08-04",
+      "mst": "283191",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=283191&efYd=20260804#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "23. “장수명 주택”이란 구조적으로 오랫동안 유지ㆍ관리될 수 있는 내구성을 갖추고, 입주자의 필요에 따라 내부 구조를 쉽게 변경할 수 있는 가변성과 수리 용이성 등이 우수한 주택을 말한다.",
+      "quote_sha256": "ff9fd46d6c4332cda292d96fd40216bf287b3d2be9d5d06dc9e97236471a08dc",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "주택법",
+      "article": "제2조제7호",
+      "promulgation_number": "법률 제19851호",
+      "promulgated_on": "2023-12-26",
+      "effective_on": "2024-03-27",
+      "mst": "257387",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=257387&efYd=20240327#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "7. “민영주택”이란 국민주택을 제외한 주택을 말한다.",
+      "quote_sha256": "f37eeb2e54b6ee6ad3eb1659e82dfc6aa739af5eb72a02307304339ec1e53a9d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "주택법",
+      "article": "제2조제19호",
+      "promulgation_number": "법률 제19851호",
+      "promulgated_on": "2023-12-26",
+      "effective_on": "2024-03-27",
+      "mst": "257387",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=257387&efYd=20240327#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "19. “세대구분형 공동주택”이란 공동주택의 주택 내부 공간의 일부를 세대별로 구분하여 생활이 가능한 구조로 하되, 그 구분된 공간의 일부를 구분소유 할 수 없는 주택으로서 대통령령으로 정하는 건설기준, 설치기준, 면적기준 등에 적합한 주택을 말한다.",
+      "quote_sha256": "99427a65b06baecb144ff288ff8dd4a45292440cc4c91d66a31fc840be0b6cc4",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "주택법",
+      "article": "제2조제20호",
+      "promulgation_number": "법률 제19851호",
+      "promulgated_on": "2023-12-26",
+      "effective_on": "2024-03-27",
+      "mst": "257387",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=257387&efYd=20240327#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "20. “도시형 생활주택”이란 300세대 미만의 국민주택규모에 해당하는 주택으로서 대통령령으로 정하는 주택을 말한다.",
+      "quote_sha256": "691b40da906e943e835ba4e32ed91dc4c43eb6eff4d7167b16ad4f13de134a17",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "주택법",
+      "article": "제2조제21호",
+      "promulgation_number": "법률 제19851호",
+      "promulgated_on": "2023-12-26",
+      "effective_on": "2024-03-27",
+      "mst": "257387",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=257387&efYd=20240327#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "21. “에너지절약형 친환경주택”이란 저에너지 건물 조성기술 등 대통령령으로 정하는 기술을 이용하여 에너지 사용량을 절감하거나 이산화탄소 배출량을 저감할 수 있도록 건설된 주택을 말하며, 그 종류와 범위는 대통령령으로 정한다.",
+      "quote_sha256": "eea27bdd6f10b69ec12119b80d8ef8fac528d7ebd3868974a3d5d4d3a1fd644d",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "주택법",
+      "article": "제2조제23호",
+      "promulgation_number": "법률 제19851호",
+      "promulgated_on": "2023-12-26",
+      "effective_on": "2024-03-27",
+      "mst": "257387",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=257387&efYd=20240327#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "23. “장수명 주택”이란 구조적으로 오랫동안 유지ㆍ관리될 수 있는 내구성을 갖추고, 입주자의 필요에 따라 내부 구조를 쉽게 변경할 수 있는 가변성과 수리 용이성 등이 우수한 주택을 말한다.",
+      "quote_sha256": "ff9fd46d6c4332cda292d96fd40216bf287b3d2be9d5d06dc9e97236471a08dc",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "content_sha256": "68cef1524e65efe8754f919c5d4d57a17680ad4ca22f9120ee12e89dee4335c7",
+  "pending_amendments": [
+    {
+      "type": "statute",
+      "law_name": "주택법",
+      "article": "제2조제20호",
+      "promulgation_number": "법률 제21902호",
+      "promulgated_on": "2026-09-08",
+      "effective_on": "2027-03-09",
+      "mst": "289171",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=289171&efYd=20270309#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "20. “도시형 생활주택”이란 다음 각 목의 어느 하나에 해당하는 세대수 미만의 국민주택규모에 해당하는 주택으로서 대통령령으로 정하는 주택을 말한다.",
+      "quote_sha256": "d05b61f39be1e44df65b299d72eb0431ec09fb4222ea9d1e52033e3bdf50c3a5",
+      "supports": [],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "주택법",
+      "article": "제2조제20호가목",
+      "promulgation_number": "법률 제21902호",
+      "promulgated_on": "2026-09-08",
+      "effective_on": "2027-03-09",
+      "mst": "289171",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=289171&efYd=20270309#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 「국토의 계획 및 이용에 관한 법률」에 따른 준주거지역, 상업지역 또는 공업지역에 건설하는 경우: 500세대. 다만, 「민간임대주택에 관한 특별법」 제2조제13호가목에 해당하는 시설로부터 500미터 거리 이내에 건설하는 경우에는 500세대 이상 700세대 미만의 세대수 중 특별시ㆍ통합특별시ㆍ광역시ㆍ특별자치시ㆍ도 또는 특별자치도(이하 “시ㆍ도”라 한다)의 조례로 달리 정하는 세대수",
+      "quote_sha256": "0492344bddd5b515c62829a7fe1d933e01001d202e7c718b20bc9008f9df10b9",
+      "supports": [],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "주택법",
+      "article": "제2조제20호나목",
+      "promulgation_number": "법률 제21902호",
+      "promulgated_on": "2026-09-08",
+      "effective_on": "2027-03-09",
+      "mst": "289171",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=289171&efYd=20270309#J2:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 가목에 해당하지 아니하는 지역에 건설하는 경우: 300세대",
+      "quote_sha256": "56e906660386f7e741902c4744212a81ad144f98c051a8933b1f9dabaaa4abdd",
+      "supports": [],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "open_points": [
+    "두 시점 ①× ②× ③○ ④× ⑤×. 선별 메모와 달리 세대수 제한 전면 폐지는 아니다. 제21902호 부칙 제1조: 제21조제1항을 제외하고 공포 후 6개월이 경과한 날부터 시행. 제2조제20호의 지역별 세대수는 2027-03-09부터 시행하고 부칙 제2조에 따라 2030-12-31까지 유효하다."
+  ]
+}

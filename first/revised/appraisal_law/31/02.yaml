@@ -1,0 +1,712 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "eb18f1769c8e5130610d8982f3df2b20fe6f111c251aeeea45566ce71d4f051d",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "53976809ca448bd70d5ea218928f534e7ad384dae6ebf701ae229a2cf5599c11",
+  "revision": 3,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제20조제3항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2015-07-07",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 도시ㆍ군기본계획 입안일부터 5년 이내에 토지적성평가를 실시한 경우 등 대통령령으로 정하는 경우에는 제2항에 따른 토지적성평가 또는 재해취약성분석을 하지 아니할 수 있다.",
+      "quote_sha256": "2d3186ea1d4b3dc9f6a31f6376a583158118f3d3aa50ca5af93fd2909a25feb2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제16조의3",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2015-07-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J16:3",
+      "retrieved_at": "2026-12-08",
+      "quote": "법 제20조제3항에서 “도시ㆍ군기본계획 입안일부터 5년 이내에 토지적성평가를 실시한 경우 등 대통령령으로 정하는 경우”란 다음 각 호의 구분에 따른 경우를 말한다.",
+      "quote_sha256": "29728971e3d8e222a58ee139886e7f415319d842c9fa6e1f571b0035135f475c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제16조의3제1호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2015-07-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J16:3",
+      "retrieved_at": "2026-12-08",
+      "quote": "1. 법 제20조제2항에 따른 토지의 적성에 대한 평가(이하 “토지적성평가”라 한다): 다음 각 목의 어느 하나에 해당하는 경우",
+      "quote_sha256": "8ccf3d41f3f1eb36b2c73d571176b22fd0e317d4277e224e5f52f5f9ae80263f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제16조의3제1호나목",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2015-07-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J16:3",
+      "retrieved_at": "2026-12-08",
+      "quote": "나. 다른 법률에 따른 지역ㆍ지구 등의 지정이나 개발계획 수립 등으로 인하여 도시ㆍ군기본계획의 변경이 필요한 경우",
+      "quote_sha256": "8e1e24bd6d7d28a2fccc93ba73bf034d6c497cb7aaf9c842fe3a41e6d9f42f5c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제20조제3항",
+      "promulgation_number": "법률 제17453호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2015-07-07",
+      "mst": "219237",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219237&efYd=20200609#J20:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "③ 도시ㆍ군기본계획 입안일부터 5년 이내에 토지적성평가를 실시한 경우 등 대통령령으로 정하는 경우에는 제2항에 따른 토지적성평가 또는 재해취약성분석을 하지 아니할 수 있다.",
+      "quote_sha256": "2d3186ea1d4b3dc9f6a31f6376a583158118f3d3aa50ca5af93fd2909a25feb2",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제16조의2",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2015-07-07",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J16:2",
+      "retrieved_at": "2026-11-21",
+      "quote": "법 제20조제3항에서 “도시ㆍ군기본계획 입안일부터 5년 이내에 토지적성평가를 실시한 경우 등 대통령령으로 정하는 경우”란 다음 각 호의 구분에 따른 경우를 말한다.",
+      "quote_sha256": "29728971e3d8e222a58ee139886e7f415319d842c9fa6e1f571b0035135f475c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제16조의2제1호",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2015-07-07",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J16:2",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 법 제20조제2항에 따른 토지의 적성에 대한 평가(이하 “토지적성평가”라 한다): 다음 각 목의 어느 하나에 해당하는 경우",
+      "quote_sha256": "8ccf3d41f3f1eb36b2c73d571176b22fd0e317d4277e224e5f52f5f9ae80263f",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제16조의2제1호나목",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2015-07-07",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J16:2",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 다른 법률에 따른 지역ㆍ지구 등의 지정이나 개발계획 수립 등으로 인하여 도시ㆍ군기본계획의 변경이 필요한 경우",
+      "quote_sha256": "8e1e24bd6d7d28a2fccc93ba73bf034d6c497cb7aaf9c842fe3a41e6d9f42f5c",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제22조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2009-08-07",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J22:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 특별시장ㆍ광역시장ㆍ특별자치시장 또는 특별자치도지사는 도시ㆍ군기본계획을 수립하거나 변경하려면 관계 행정기관의 장(국토교통부장관을 포함한다. 이하 이 조 및 제22조의2에서 같다)과 협의한 후 지방도시계획위원회의 심의를 거쳐야 한다.",
+      "quote_sha256": "a58859c3753d5c621bb37d7aeec84903f9e13f7fe81b5af77d482f4754dc24ae",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제22조제1항",
+      "promulgation_number": "법률 제17453호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2009-08-07",
+      "mst": "219237",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219237&efYd=20200609#J22:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 특별시장ㆍ광역시장ㆍ특별자치시장 또는 특별자치도지사는 도시ㆍ군기본계획을 수립하거나 변경하려면 관계 행정기관의 장(국토교통부장관을 포함한다. 이하 이 조 및 제22조의2에서 같다)과 협의한 후 지방도시계획위원회의 심의를 거쳐야 한다.",
+      "quote_sha256": "a58859c3753d5c621bb37d7aeec84903f9e13f7fe81b5af77d482f4754dc24ae",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제22조의2제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2005-07-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J22:2",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 시장 또는 군수는 도시ㆍ군기본계획을 수립하거나 변경하려면 대통령령으로 정하는 바에 따라 도지사의 승인을 받아야 한다.",
+      "quote_sha256": "1d83c8856e422b82d4ea4f9aff90bbccef51aaacf0d8b30c63d6646d4e2e2495",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제17조제1항",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2009-08-07",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J17:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "①시장 또는 군수는 법 제22조의2제1항에 따라 도시ㆍ군기본계획의 승인을 받으려면 도시ㆍ군기본계획안에 다음 각 호의 서류를 첨부하여 도지사에게 제출하여야 한다.",
+      "quote_sha256": "aafe81589c425582520ea486c6300c16c9842e4aab88e22205d5f6864dd32331",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제22조의2제1항",
+      "promulgation_number": "법률 제17453호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2005-07-01",
+      "mst": "219237",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219237&efYd=20200609#J22:2",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 시장 또는 군수는 도시ㆍ군기본계획을 수립하거나 변경하려면 대통령령으로 정하는 바에 따라 도지사의 승인을 받아야 한다.",
+      "quote_sha256": "1d83c8856e422b82d4ea4f9aff90bbccef51aaacf0d8b30c63d6646d4e2e2495",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제17조제1항",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2009-08-07",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J17:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①시장 또는 군수는 법 제22조의2제1항에 따라 도시ㆍ군기본계획의 승인을 받으려면 도시ㆍ군기본계획안에 다음 각 호의 서류를 첨부하여 도지사에게 제출하여야 한다.",
+      "quote_sha256": "aafe81589c425582520ea486c6300c16c9842e4aab88e22205d5f6864dd32331",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제23조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J23:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수는 5년마다 관할 구역의 도시ㆍ군기본계획에 대하여 타당성을 전반적으로 재검토하여 정비하여야 한다.",
+      "quote_sha256": "ea9be887c64214c2a5ee8c5560751c3d95cd9019373f785664968939154366fd",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제23조제1항",
+      "promulgation_number": "법률 제17453호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2003-01-01",
+      "mst": "219237",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219237&efYd=20200609#J23:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수는 5년마다 관할 구역의 도시ㆍ군기본계획에 대하여 타당성을 전반적으로 재검토하여 정비하여야 한다.",
+      "quote_sha256": "ea9be887c64214c2a5ee8c5560751c3d95cd9019373f785664968939154366fd",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제18조제1항",
+      "promulgation_number": "법률 제21447호",
+      "promulgated_on": "2026-03-05",
+      "effective_on": "2003-01-01",
+      "mst": "284013",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284013&efYd=20260701#J18:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수는 관할 구역에 대하여 도시ㆍ군기본계획을 수립하여야 한다. 다만, 시 또는 군의 위치, 인구의 규모, 인구감소율 등을 고려하여 대통령령으로 정하는 시 또는 군은 도시ㆍ군기본계획을 수립하지 아니할 수 있다.",
+      "quote_sha256": "f519f77ca624be43f4d4c4167595b6e58d6a365ce9a3e80c491ab291bf08a299",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제14조",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J14:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "법 제18조제1항 단서에서 “대통령령으로 정하는 시 또는 군”이란 다음 각 호의 어느 하나에 해당하는 시 또는 군을 말한다.",
+      "quote_sha256": "bd85c4562f9aa4596a6489ce7fb0628c9272683b55756f1a18cd691e4b1ce1b3",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제14조제1호",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "effective_on": "2003-01-01",
+      "mst": "292103",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J14:0",
+      "retrieved_at": "2026-12-08",
+      "quote": "1. 「수도권정비계획법」 제2조제1호의 규정에 의한 수도권(이하 “수도권”이라 한다)에 속하지 아니하고 광역시와 경계를 같이하지 아니한 시 또는 군으로서 인구 10만명 이하인 시 또는 군",
+      "quote_sha256": "f637efc16dfd7bdf1d53dadea123c81997f89df47f7b34cb93c6eb2bbeb7020b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률",
+      "article": "제18조제1항",
+      "promulgation_number": "법률 제17453호",
+      "promulgated_on": "2020-06-09",
+      "effective_on": "2003-01-01",
+      "mst": "219237",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=219237&efYd=20200609#J18:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "① 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ특별자치도지사ㆍ시장 또는 군수는 관할 구역에 대하여 도시ㆍ군기본계획을 수립하여야 한다. 다만, 시 또는 군의 위치, 인구의 규모, 인구감소율 등을 고려하여 대통령령으로 정하는 시 또는 군은 도시ㆍ군기본계획을 수립하지 아니할 수 있다.",
+      "quote_sha256": "f519f77ca624be43f4d4c4167595b6e58d6a365ce9a3e80c491ab291bf08a299",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제14조",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2003-01-01",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J14:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "법 제18조제1항 단서에서 “대통령령으로 정하는 시 또는 군”이란 다음 각 호의 어느 하나에 해당하는 시 또는 군을 말한다.",
+      "quote_sha256": "bd85c4562f9aa4596a6489ce7fb0628c9272683b55756f1a18cd691e4b1ce1b3",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "제14조제1호",
+      "promulgation_number": "대통령령 제30704호",
+      "promulgated_on": "2020-05-26",
+      "effective_on": "2003-01-01",
+      "mst": "218359",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=218359&efYd=20200527#J14:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "1. 「수도권정비계획법」 제2조제1호의 규정에 의한 수도권(이하 “수도권”이라 한다)에 속하지 아니하고 광역시와 경계를 같이하지 아니한 시 또는 군으로서 인구 10만명 이하인 시 또는 군",
+      "quote_sha256": "f637efc16dfd7bdf1d53dadea123c81997f89df47f7b34cb93c6eb2bbeb7020b",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 4,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "진위 비교(시험일 2020-06-13 → 2026-11-21, 보기 또는 개별 명제 순서): ○○○×○ → ○○○×○",
+    "토지적성평가 생략 요건은 영 제16조의2에서 제16조의3으로 이동하였다. 계획 타당성 재검토 주기는 5년이다.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "시행일 | basis[1] | 국토의 계획 및 이용에 관한 법률 제20조제3항 | choice:1:direct | 2015-07-07 | 법률 제12974호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=166507 | 토지적성평가의 5년 이내 실시 등에 따른 평가 생략을 제20조제3항에서 신설.",
+    "시행일 | basis[2] | 국토의 계획 및 이용에 관한 법률 시행령 제16조의3 | choice:1:direct | 2015-07-07 | 대통령령 제26381호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=172765 | 토지적성평가 면제요건 신설. 제16조의2에서 제16조의3으로 후속 이동; 다른 법률에 따른 지역·지구 지정 사유는 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379943&chrClsCd=010202",
+    "시행일 | basis[3] | 국토의 계획 및 이용에 관한 법률 시행령 제16조의3제1호 | choice:1:direct | 2015-07-07 | 대통령령 제26381호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=172765 | 토지적성평가 면제요건 신설. 제16조의2에서 제16조의3으로 후속 이동; 다른 법률에 따른 지역·지구 지정 사유는 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379943&chrClsCd=010202",
+    "시행일 | basis[4] | 국토의 계획 및 이용에 관한 법률 시행령 제16조의3제1호나목 | choice:1:direct | 2015-07-07 | 대통령령 제26381호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=172765 | 기초조사 중 토지적성평가 생략의 신설 근거 및 세부 조건; 후속 제16조의3으로 이동. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379943&chrClsCd=010202",
+    "시행일 | basis[5] | 국토의 계획 및 이용에 관한 법률 제20조제3항 | choice:1:historical | 2015-07-07 | 법률 제12974호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=166507 | 토지적성평가의 5년 이내 실시 등에 따른 평가 생략을 제20조제3항에서 신설.",
+    "시행일 | basis[6] | 국토의 계획 및 이용에 관한 법률 시행령 제16조의2 | choice:1:historical | 2015-07-07 | 대통령령 제26381호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=172765 | 토지적성평가 면제요건 신설. 제16조의2에서 제16조의3으로 후속 이동; 다른 법률에 따른 지역·지구 지정 사유는 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=228857&joSeq=72122467&chrClsCd=010202",
+    "시행일 | basis[7] | 국토의 계획 및 이용에 관한 법률 시행령 제16조의2제1호 | choice:1:historical | 2015-07-07 | 대통령령 제26381호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=172765 | 토지적성평가 면제요건 신설. 제16조의2에서 제16조의3으로 후속 이동; 다른 법률에 따른 지역·지구 지정 사유는 유지. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=228857&joSeq=72122467&chrClsCd=010202",
+    "시행일 | basis[8] | 국토의 계획 및 이용에 관한 법률 시행령 제16조의2제1호나목 | choice:1:historical | 2015-07-07 | 대통령령 제26381호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=172765 | 기초조사 중 토지적성평가 생략의 신설 근거 및 세부 조건; 후속 제16조의3으로 이동. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=228857&joSeq=72122467&chrClsCd=010202",
+    "시행일 | basis[9] | 국토의 계획 및 이용에 관한 법률 제22조제1항 | choice:2:direct | 2009-08-07 | 법률 제9442호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=91698 | 특별시장·광역시장이 기본계획을 수립·변경할 때 협의 및 지방도시계획위원회 심의를 거치는 규범. 제11690호는 중앙부처 명칭 변경. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835323&chrClsCd=010202",
+    "시행일 | basis[10] | 국토의 계획 및 이용에 관한 법률 제22조제1항 | choice:2:historical | 2009-08-07 | 법률 제9442호 부칙 제1조 단서 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=91698 | 특별시장·광역시장이 기본계획을 수립·변경할 때 협의 및 지방도시계획위원회 심의를 거치는 규범. 제11690호는 중앙부처 명칭 변경. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835323&chrClsCd=010202",
+    "시행일 | basis[11] | 국토의 계획 및 이용에 관한 법률 제22조의2제1항 | choice:3:direct | 2005-07-01 | 법률 제7470호 부칙 제1항 본문·제2항 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=67802&efYd=20050701 | 구 제22조제1항·제5항에 시장·군수의 도지사 승인 규범이 있었다. 부칙 제2항의 시행 후 최초 수립분은 건설교통부장관 승인을 받는다. 2009-08-07은 법률 제9442호에 따른 제22조의2 분리일이며, 그 부칙 제4조의 진행 중 승인신청에 대한 경과조치는 별개다.",
+    "시행일 | basis[12] | 국토의 계획 및 이용에 관한 법률 시행령 제17조제1항 | choice:3:direct | 2009-08-07 | 대통령령 제21669호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=95812 | 시장·군수가 승인 신청서를 도지사에게 제출하도록 제22조의2 신설에 맞춰 제17조를 개정. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379947&chrClsCd=010202",
+    "시행일 | basis[13] | 국토의 계획 및 이용에 관한 법률 제22조의2제1항 | choice:3:historical | 2005-07-01 | 법률 제7470호 부칙 제1항 본문·제2항 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=67802&efYd=20050701 | 구 제22조제1항·제5항에 시장·군수의 도지사 승인 규범이 있었다. 부칙 제2항의 시행 후 최초 수립분은 건설교통부장관 승인을 받는다. 2009-08-07은 법률 제9442호에 따른 제22조의2 분리일이며, 그 부칙 제4조의 진행 중 승인신청에 대한 경과조치는 별개다.",
+    "시행일 | basis[14] | 국토의 계획 및 이용에 관한 법률 시행령 제17조제1항 | choice:3:historical | 2009-08-07 | 대통령령 제21669호 부칙 제1조 | https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=95812 | 시장·군수가 승인 신청서를 도지사에게 제출하도록 제22조의2 신설에 맞춰 제17조를 개정. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379947&chrClsCd=010202",
+    "시행일 | basis[15] | 국토의 계획 및 이용에 관한 법률 제23조제1항 | choice:4:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 제정 시 제23조의 5년마다 재검토·정비 의무. 기간과 시장·군수의 의무는 이후 항 번호와 권한자 명칭의 변경과 무관. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835329&chrClsCd=010202",
+    "시행일 | basis[16] | 국토의 계획 및 이용에 관한 법률 제23조제1항 | choice:4:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 제정 시 제23조의 5년마다 재검토·정비 의무. 기간과 시장·군수의 의무는 이후 항 번호와 권한자 명칭의 변경과 무관. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835329&chrClsCd=010202",
+    "시행일 | basis[17] | 국토의 계획 및 이용에 관한 법률 제18조제1항 | choice:5:direct | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 시·군의 기본계획 수립 및 대통령령에 따른 면제의 원칙은 제정부터 동일. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835313&chrClsCd=010202",
+    "시행일 | basis[18] | 국토의 계획 및 이용에 관한 법률 시행령 제14조 | choice:5:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 제14조의 수립면제 규정 및 수도권·광역시 비인접과 인구 10만 이하 기준은 제정문에 존재. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379935&chrClsCd=010202",
+    "시행일 | basis[19] | 국토의 계획 및 이용에 관한 법률 시행령 제14조제1호 | choice:5:direct | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 제14조의 수립면제 규정 및 수도권·광역시 비인접과 인구 10만 이하 기준은 제정문에 존재. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379935&chrClsCd=010202",
+    "시행일 | basis[20] | 국토의 계획 및 이용에 관한 법률 제18조제1항 | choice:5:historical | 2003-01-01 | 법률 제6655호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=51459&efYd=20030101 | 시·군의 기본계획 수립 및 대통령령에 따른 면제의 원칙은 제정부터 동일. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009294&lsiSeq=284013&joSeq=97835313&chrClsCd=010202",
+    "시행일 | basis[21] | 국토의 계획 및 이용에 관한 법률 시행령 제14조 | choice:5:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 제14조의 수립면제 규정 및 수도권·광역시 비인접과 인구 10만 이하 기준은 제정문에 존재. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379935&chrClsCd=010202",
+    "시행일 | basis[22] | 국토의 계획 및 이용에 관한 법률 시행령 제14조제1호 | choice:5:historical | 2003-01-01 | 대통령령 제17816호 부칙 제1조 | https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101 | 제14조의 수립면제 규정 및 수도권·광역시 비인접과 인구 10만 이하 기준은 제정문에 존재. | 연혁 https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=292103&joSeq=100379935&chrClsCd=010202",
+    "독립 검토 — model:gpt-6.2-astra가 판단 규범의 시행일, 부칙·연혁 및 정답을 대조하여 수락했다."
+  ]
+}

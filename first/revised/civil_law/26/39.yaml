@@ -1,0 +1,334 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "75d206a8307e1073f891634919a21ab8b0624bfac0dcb65e781359f3815a83f4",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제320조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J320:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 규정은 그 점유가 불법행위로 인한 경우에 적용하지 아니한다.",
+      "quote_sha256": "f8ed4717457f3984502434aad9552ecfdc67197c5814aadb0ae8dfcc213decca",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제320조제2항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J320:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "②전항의 규정은 그 점유가 불법행위로 인한 경우에 적용하지 아니한다.",
+      "quote_sha256": "f8ed4717457f3984502434aad9552ecfdc67197c5814aadb0ae8dfcc213decca",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제326조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J326:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "유치권의 행사는 채권의 소멸시효의 진행에 영향을 미치지 아니한다.",
+      "quote_sha256": "53eb839f02128c81a383e795b3e3bf5b497c2a602d29d6ded43472bf988cff17",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제326조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J326:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "유치권의 행사는 채권의 소멸시효의 진행에 영향을 미치지 아니한다.",
+      "quote_sha256": "53eb839f02128c81a383e795b3e3bf5b497c2a602d29d6ded43472bf988cff17",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제322조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J322:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①유치권자는 채권의 변제를 받기 위하여 유치물을 경매할 수 있다.",
+      "quote_sha256": "8403f84894855d5192293b8d276467e0ce1d9ca432dca1b7ac7ec0a2597c4e17",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제322조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J322:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①유치권자는 채권의 변제를 받기 위하여 유치물을 경매할 수 있다.",
+      "quote_sha256": "8403f84894855d5192293b8d276467e0ce1d9ca432dca1b7ac7ec0a2597c4e17",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1994-10-14",
+      "case_number": "93다62119",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=110829",
+      "retrieved_at": "2026-11-21",
+      "quote": "다. 임대인과 임차인 사이에 건물명도시 권리금을 반환하기로 하는 약정이 있었다 하더라도 그와 같은 권리금반환청구권은 건물에 관하여 생긴 채권이라 할 수 없으므로 그와 같은 채권을 가지고 건물에 대한 유치권을 행사할 수 없다.",
+      "quote_sha256": "e4a52f3e3f380a0799aeaaab99cbd1542e8aa8427b534f954e2bfddf42d9e259",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2009-09-24",
+      "case_number": "2009다40684",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=139619",
+      "retrieved_at": "2026-11-21",
+      "quote": "공사대금채권에 기하여 유치권을 행사하는 자가 스스로 유치물인 주택에 거주하며 사용하는 것이 유치물의 보존에 필요한 사용에 해당하는지 여부(적극) 및 이 경우 차임 상당 이득을 소유자에게 반환할 의무가 있는지 여부(적극)",
+      "quote_sha256": "21d1d2c9c38c64805f3d0bb095b5a84896f9763bea5973e8566664bee51f9639",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제320조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J320:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①타인의 물건 또는 유가증권을 점유한 자는 그 물건이나 유가증권에 관하여 생긴 채권이 변제기에 있는 경우에는 변제를 받을 때까지 그 물건 또는 유가증권을 유치할 권리가 있다.",
+      "quote_sha256": "73c7506a870388939b90e1be31f26b886155d4de98df1b2ecb4878a49da705e5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제320조제1항",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "165484",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=165484&efYd=20141230#J320:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "①타인의 물건 또는 유가증권을 점유한 자는 그 물건이나 유가증권에 관하여 생긴 채권이 변제기에 있는 경우에는 변제를 받을 때까지 그 물건 또는 유가증권을 유치할 권리가 있다.",
+      "quote_sha256": "73c7506a870388939b90e1be31f26b886155d4de98df1b2ecb4878a49da705e5",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고일 2015-03-27 현재 시행법. 시험일 2015-06-27. 공식 정답 3.",
+    "①–⑤ 순 (O=참·해당, X=거짓·비해당, ?=직접 판단 유보). 공고일 원문 XXOXX / 기준일 원문 XXOXX.",
+    "권리금 회수기회 보호와 목적물에 관한 채권은 다르다. 주택을 보존하기 위한 사용이라도 사용이익의 반환은 별개다.",
+    "2026-11-21 국가법령정보센터 사건번호·쟁점별 판례 목록과 개별 판결 원문을 대조했다. 후속 선례 전수조사 및 독립 검토는 별개다."
+  ],
+  "content_sha256": "76f620c87985173320d69dd69fbd581f66b47ff63d7796780dfb124550e8c60c"
+}

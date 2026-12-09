@@ -1,0 +1,237 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-20",
+  "original_sha256": "63608dcf7f03dad54668f134684fe84e67973d97275b6d30739dbad5e33ba79b",
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "answer": 5,
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제197조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J197:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제197조(점유의 태양) ①점유자는 소유의 의사로 선의, 평온 및 공연하게 점유한 것으로 추정한다.",
+      "quote_sha256": "13cadbba8b623a3a98ce34554f799a709efc4e420309df375f29d3bc9fce6f65",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:4",
+          "role": "auxiliary"
+        },
+        {
+          "target": "choice:5",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제207조",
+      "promulgation_number": "법률 제21454호",
+      "promulgated_on": "2026-03-17",
+      "effective_on": "2026-03-17",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J207:0",
+      "retrieved_at": "2026-11-20",
+      "quote": "제207조(간접점유의 보호) ①전3조의 청구권은 제194조의 규정에 의한 간접점유자도 이를 행사할 수 있다.",
+      "quote_sha256": "2717f1fa5f62e85867a9493f2a24d47e3d51e977e1498e2c668395f2a2afb30d",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "auxiliary"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "92다5300",
+      "decision_on": "1993-03-09",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200985",
+      "retrieved_at": "2026-11-20",
+      "quote": "직접점유자가 임의로 점유를 타에 양도한 경우에는 점유이전이 간접점유자의 의사에 반한다 하더라도 간접점유자의 점유가 침탈된 경우에 해당하지 않는다.",
+      "quote_sha256": "565495f4df1f36b6a103947f7ba0f16f43228cedeb6cc1abe39cbee6e25cf4a4",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2004다27273",
+      "decision_on": "2004-09-24",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=83464",
+      "retrieved_at": "2026-11-20",
+      "quote": "[3] 상속에 의하여 점유권을 취득한 경우에는 상속인이 새로운 권원에 의하여 자기 고유의 점유를 시작하지 않는 한 피상속인의 점유를 떠나 자기만의 점유를 주장할 수 없고, 선대의 점유가 타주점유인 경우 선대로부터 상속에 의하여 점유를 승계한 자의 점유도 그 성질 내지 태양을 달리하는 것이 아니어서 특단의 사정이 없는 한 그 점유가 자주점유로 될 수 없고, 그 점유가 자주점유가 되기 위하여는 점유자가 소유자에 대하여 소유의 의사가 있는 것을 표시하거나 새로운 권원에 의하여 다시 소유의 의사로써 점유를 시작하여야 한다.",
+      "quote_sha256": "26da9b921c8c7ea84424dd22c3c2bd6b1f1d04eabe93d0286159f10763012f88",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "90다12977",
+      "decision_on": "1991-02-22",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=108182",
+      "retrieved_at": "2026-11-20",
+      "quote": "나. 취득시효 완성후에 매도하여 줄 것을 요청한 바 있으나, 매수대금에 대한 견해차로 매수교섭이 결렬된 바 있다는 사실만으로 시효이익을 포기하였다고 볼 수 없다.",
+      "quote_sha256": "7a603a0ff2ace4dedb0d5e742405d8f7c359c4107d339d503b5836cb6fe6ec42",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "99다5866, 5873",
+      "decision_on": "1999-06-25",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=195044",
+      "retrieved_at": "2026-11-20",
+      "quote": "[1] 지상 건물과 함께 그 대지를 매수 취득하여 점유를 개시함에 있어서 매수인이 인접 토지와의 경계선을 정확하게 확인하여 보지 아니하여 착오로 인접 토지의 일부를 그가 매수 취득한 대지에 속하는 것으로 믿고 위 인접 토지의 일부를 현실적으로 인도받아 점유하여 왔다면 특별한 사정이 없는 한 인접 토지에 대한 점유 역시 소유의 의사가 있는 자주점유라고 보아야 한다.",
+      "quote_sha256": "bd4a4d5f7dc501fd988ab96d6ea5fa9a70af232cdd5db58bf2e7eb1c2749973d",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "case_number": "2019다249428",
+      "decision_on": "2022-05-12",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=221749",
+      "retrieved_at": "2026-11-20",
+      "quote": "점유자의 점유가 소유의 의사가 있는 자주점유인지 아니면 소유의 의사가 없는 타주점유인지는 점유자 내심의 의사에 의하여 결정되는 것이 아니라 점유취득의 원인이 된 권원의 성질이나 점유와 관계가 있는 모든 사정에 의하여 외형적, 객관적으로 결정된다.",
+      "quote_sha256": "15628d7003ef36b418b5b795c3e1e034fb0bfc2760b0e632d13900445ee8631d",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "open_points": [
+    "보기 순서 ①–⑤ | 2008 원문: ○ ○ ○ ○ × | 2026-11-20 원문: ○ ○ ○ ○ × (○ 참, × 거짓).",
+    "⑤만 틀리다. 자주점유는 내심 아닌 권원의 성질과 외형적 사정으로 본다. 간접점유 침탈, 점유 성질 전환, 완성 후 매수교섭, 경계 착오의 판례를 대조했다. ③은 소멸시효 완성 후 채무승인의 문제가 아니다.",
+    "현행성 확인(2026-11-20): 국가법령정보센터 법령 연혁·시행본 및 판례 전체검색, 선고일 내림차순. 검색어 “취득시효 경계 착오 자주점유” (총 14건). 검색 결과와 인용 판결의 판단 범위를 대조한 것으로, 모든 후속 판결이 없다는 뜻은 아니다.",
+    "버전 대조(MST): 민법 79107 → 284415.",
+    "작성자 조치: ③은 90다12977 판결요지 나. 중 매수교섭과 시효이익 포기에 관한 문단만 발췌했다. 앞 문단의 담장 관련 사실은 인용하지 않았다."
+  ],
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "7da62368c2b2c5ebf147f3a2318a142cd81642cfa70915bb82551674647b07f7"
+}

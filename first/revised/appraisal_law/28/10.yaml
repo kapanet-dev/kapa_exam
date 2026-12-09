@@ -1,0 +1,944 @@
+{
+  "status": "valid",
+  "as_of": "2026-12-08",
+  "original_sha256": "2f8dc102a7095cf2f68403a4513b81cb5e696e958bbc06445da0b81f757fabba",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "content_sha256": "d433141e6dc0690267fc39bd0abffbd496aeaf5229c07eb463ca401b81f06895",
+  "revision": 2,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "mst": "292103",
+      "effective_on": "2003-01-01",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J71:0",
+      "article": "제71조제1항제5호",
+      "retrieved_at": "2026-12-08",
+      "quote": "5. 제3종일반주거지역안에서 건축할 수 있는 건축물 : 별표 6에 규정된 건축물",
+      "quote_sha256": "369149e5867a5a1c20bde18b10242df55c14df9893d2f21aedf4f2eb07d9d063",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "mst": "187344",
+      "effective_on": "2003-01-01",
+      "promulgation_number": "대통령령 제27570호",
+      "promulgated_on": "2016-11-01",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=187344&efYd=20161101#J71:0",
+      "article": "제71조제1항제5호",
+      "retrieved_at": "2026-11-21",
+      "quote": "5. 제3종일반주거지역안에서 건축할 수 있는 건축물 : 별표 6에 규정된 건축물",
+      "quote_sha256": "369149e5867a5a1c20bde18b10242df55c14df9893d2f21aedf4f2eb07d9d063",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "mst": "292103",
+      "effective_on": "2003-01-01",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J18650963",
+      "article": "별표 6 제1호가목",
+      "retrieved_at": "2026-12-08",
+      "quote": "가. 「건축법 시행령」 별표 1 제1호의 단독주택",
+      "quote_sha256": "d4ac00a503da1d7c4b901fb39ec45d69e275c1f339b550cc03c67868e1d86baf",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "mst": "187344",
+      "effective_on": "2003-01-01",
+      "promulgation_number": "대통령령 제27570호",
+      "promulgated_on": "2016-11-01",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=105626007&bylClsCd=110201",
+      "article": "별표 6 제1호가목",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 「건축법 시행령」 별표 1 제1호의 단독주택",
+      "quote_sha256": "d4ac00a503da1d7c4b901fb39ec45d69e275c1f339b550cc03c67868e1d86baf",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "mst": "292103",
+      "effective_on": "2003-01-01",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J18650963",
+      "article": "별표 6 제1호나목",
+      "retrieved_at": "2026-12-08",
+      "quote": "나. 「건축법 시행령」 별표 1 제2호의 공동주택",
+      "quote_sha256": "97ab95f53741d7c65f00532793e89e1bb757970c0928e4b09eab3fafa41b47f9",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "mst": "187344",
+      "effective_on": "2003-01-01",
+      "promulgation_number": "대통령령 제27570호",
+      "promulgated_on": "2016-11-01",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=105626007&bylClsCd=110201",
+      "article": "별표 6 제1호나목",
+      "retrieved_at": "2026-11-21",
+      "quote": "나. 「건축법 시행령」 별표 1 제2호의 공동주택",
+      "quote_sha256": "97ab95f53741d7c65f00532793e89e1bb757970c0928e4b09eab3fafa41b47f9",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "mst": "292103",
+      "effective_on": "2003-01-01",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J18650963",
+      "article": "별표 6 제1호다목",
+      "retrieved_at": "2026-12-08",
+      "quote": "다. 「건축법 시행령」 별표 1 제3호의 제1종 근린생활시설",
+      "quote_sha256": "c753c3fdc0e6090ec9b98f666ed54caa898cdc254fe4af6319e748842feb362c",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "mst": "187344",
+      "effective_on": "2003-01-01",
+      "promulgation_number": "대통령령 제27570호",
+      "promulgated_on": "2016-11-01",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=105626007&bylClsCd=110201",
+      "article": "별표 6 제1호다목",
+      "retrieved_at": "2026-11-21",
+      "quote": "다. 「건축법 시행령」 별표 1 제3호의 제1종 근린생활시설",
+      "quote_sha256": "c753c3fdc0e6090ec9b98f666ed54caa898cdc254fe4af6319e748842feb362c",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "mst": "292103",
+      "effective_on": "2006-08-17",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J18650963",
+      "article": "별표 6 제1호라목",
+      "retrieved_at": "2026-12-08",
+      "quote": "라. 「건축법 시행령」 별표 1 제6호의 종교시설",
+      "quote_sha256": "e45a64901e8882d0e6d601b0657b43c64038ef4d2ddda18ed9af0bc39960d956",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "mst": "187344",
+      "effective_on": "2006-08-17",
+      "promulgation_number": "대통령령 제27570호",
+      "promulgated_on": "2016-11-01",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=105626007&bylClsCd=110201",
+      "article": "별표 6 제1호라목",
+      "retrieved_at": "2026-11-21",
+      "quote": "라. 「건축법 시행령」 별표 1 제6호의 종교시설",
+      "quote_sha256": "e45a64901e8882d0e6d601b0657b43c64038ef4d2ddda18ed9af0bc39960d956",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "mst": "292103",
+      "effective_on": "2003-01-01",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J18650963",
+      "article": "별표 6 제1호바목",
+      "retrieved_at": "2026-12-08",
+      "quote": "바. 「건축법 시행령」 별표 1 제11호의 노유자시설",
+      "quote_sha256": "cbc001df787254db0a0f6aac8722b3afa80dd57b74c4ab194502d9575dfe229f",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "mst": "187344",
+      "effective_on": "2003-01-01",
+      "promulgation_number": "대통령령 제27570호",
+      "promulgated_on": "2016-11-01",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=105626007&bylClsCd=110201",
+      "article": "별표 6 제1호바목",
+      "retrieved_at": "2026-11-21",
+      "quote": "바. 「건축법 시행령」 별표 1 제11호의 노유자시설",
+      "quote_sha256": "cbc001df787254db0a0f6aac8722b3afa80dd57b74c4ab194502d9575dfe229f",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "mst": "292103",
+      "effective_on": "2003-01-01",
+      "promulgation_number": "대통령령 제36878호",
+      "promulgated_on": "2026-12-01",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292103&efYd=20261203#J18650963",
+      "article": "별표 6 제1호마목",
+      "retrieved_at": "2026-12-08",
+      "quote": "마. 「건축법 시행령」 별표 1 제10호의 교육연구시설 중 유치원ᆞ초등학\n    교·중학교 및 고등학교",
+      "quote_sha256": "de366d70f802071923f42fe4db70aa6b5b116157a14fec85733b2c6762621261",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "mst": "187344",
+      "effective_on": "2003-01-01",
+      "promulgation_number": "대통령령 제27570호",
+      "promulgated_on": "2016-11-01",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=105626007&bylClsCd=110201",
+      "article": "별표 6 제1호마목",
+      "retrieved_at": "2026-11-21",
+      "quote": "마. 「건축법 시행령」 별표 1 제10호의 교육연구시설 중 유치원ᆞ초등학\n    교·중학교 및 고등학교",
+      "quote_sha256": "de366d70f802071923f42fe4db70aa6b5b116157a14fec85733b2c6762621261",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        },
+        {
+          "target": "statement:ㅁ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "mst": "291715",
+      "effective_on": "1999-05-09",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=171317471&bylClsCd=110201",
+      "article": "별표 1 제1호다목",
+      "retrieved_at": "2026-11-21",
+      "quote": "다. 다가구주택:",
+      "quote_sha256": "0761e9e9f1b7d3da792db7f3a0e32a6330b69d1e59c864a74a9495c2ccb8c0f0",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "mst": "291715",
+      "effective_on": "1976-04-15",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=171317471&bylClsCd=110201",
+      "article": "별표 1 제2호가목",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 아파트",
+      "quote_sha256": "6bfeb1041592b9386df21949c7133bdddc983e2bde6579a5be6a4a2e4ec87607",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "mst": "291715",
+      "effective_on": "1999-05-09",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=171317471&bylClsCd=110201",
+      "article": "별표 1 제3호사목",
+      "retrieved_at": "2026-11-21",
+      "quote": "사. 마을회관, 마을공동작업소, 마을공동구판장, 공중화장실, 대피소,",
+      "quote_sha256": "cf8ce583e983e13c17773dc76e94ceb61266f220653dda286e9e3169bec60226",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "mst": "291715",
+      "effective_on": "1996-01-06",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=171317471&bylClsCd=110201",
+      "article": "별표 1 제4호더목",
+      "retrieved_at": "2026-11-21",
+      "quote": "더. 단란주점으로서 같은 건축물에 해당 용도로 쓰는 바닥면적의 합계가 150",
+      "quote_sha256": "53418a2eaaaead909c20855dc9047d418451f44063d6ee8385d3af0d63865815",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "mst": "291715",
+      "effective_on": "1993-08-09",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=171317471&bylClsCd=110201",
+      "article": "별표 1 제16호가목",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 단란주점으로서 제2종 근린생활시설에 해당하지 아니하는 것",
+      "quote_sha256": "46e88b5adfa617cf621e573e3d27bc2e3771aa9e2cccaa566157f75ddcce5c3d",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "mst": "291715",
+      "effective_on": "2013-05-31",
+      "promulgation_number": "대통령령 제36817호",
+      "promulgated_on": "2026-11-10",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=171317471&bylClsCd=110201",
+      "article": "별표 1 제15호가목",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 일반숙박시설 및 생활숙박시설",
+      "quote_sha256": "5baba2a743b6d251941eba00499825c5c8e5612dbac906e03e7d97e999b3fb11",
+      "supports": [
+        {
+          "target": "statement:ㅁ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "mst": "183204",
+      "effective_on": "1999-05-09",
+      "promulgation_number": "대통령령 제27175호",
+      "promulgated_on": "2016-05-17",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=24618641&bylClsCd=110201",
+      "article": "별표 1 제1호다목",
+      "retrieved_at": "2026-11-21",
+      "quote": "다. 다가구주택:",
+      "quote_sha256": "0761e9e9f1b7d3da792db7f3a0e32a6330b69d1e59c864a74a9495c2ccb8c0f0",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "mst": "183204",
+      "effective_on": "1976-04-15",
+      "promulgation_number": "대통령령 제27175호",
+      "promulgated_on": "2016-05-17",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=24618641&bylClsCd=110201",
+      "article": "별표 1 제2호가목",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 아파트",
+      "quote_sha256": "6bfeb1041592b9386df21949c7133bdddc983e2bde6579a5be6a4a2e4ec87607",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "mst": "183204",
+      "effective_on": "1999-05-09",
+      "promulgation_number": "대통령령 제27175호",
+      "promulgated_on": "2016-05-17",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=24618641&bylClsCd=110201",
+      "article": "별표 1 제3호사목",
+      "retrieved_at": "2026-11-21",
+      "quote": "사. 마을회관, 마을공동작업소, 마을공동구판장, 공중화장실, 대피소,",
+      "quote_sha256": "cf8ce583e983e13c17773dc76e94ceb61266f220653dda286e9e3169bec60226",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "mst": "183204",
+      "effective_on": "1996-01-06",
+      "promulgation_number": "대통령령 제27175호",
+      "promulgated_on": "2016-05-17",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=24618641&bylClsCd=110201",
+      "article": "별표 1 제4호더목",
+      "retrieved_at": "2026-11-21",
+      "quote": "더. 단란주점으로서 같은 건축물에 해당 용도로 쓰는 바닥면적의 합계가 150",
+      "quote_sha256": "53418a2eaaaead909c20855dc9047d418451f44063d6ee8385d3af0d63865815",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "mst": "183204",
+      "effective_on": "1993-08-09",
+      "promulgation_number": "대통령령 제27175호",
+      "promulgated_on": "2016-05-17",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=24618641&bylClsCd=110201",
+      "article": "별표 1 제16호가목",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 단란주점으로서 제2종 근린생활시설에 해당하지 아니하는 것",
+      "quote_sha256": "46e88b5adfa617cf621e573e3d27bc2e3771aa9e2cccaa566157f75ddcce5c3d",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "건축법 시행령",
+      "mst": "183204",
+      "effective_on": "2013-05-31",
+      "promulgation_number": "대통령령 제27175호",
+      "promulgated_on": "2016-05-17",
+      "source_url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=24618641&bylClsCd=110201",
+      "article": "별표 1 제15호가목",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 일반숙박시설 및 생활숙박시설",
+      "quote_sha256": "5baba2a743b6d251941eba00499825c5c8e5612dbac906e03e7d97e999b3fb11",
+      "supports": [
+        {
+          "target": "statement:ㅁ",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ],
+      "effective_on_basis": "provision"
+    }
+  ],
+  "answer": 1,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "진위 비교(공고일 2016-12-02 → 2026-11-21, 보기 또는 개별 명제 순서): ○○○×× → ○○○××",
+    "시행령 별표 6 제1호의 조례 없이 허용되는 시설 목록과 건축법 시행령 별표 1의 용도 분류를 대조했다.",
+    "판본 연속성 — 국토의 계획 및 이용에 관한 법률 시행령: 종전 2026-09-18 시행판(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288857&efYd=20260918)과 현행 인용판의 발췌 및 보기 판단에 쓰인 내용이 같다. 종전 판본 시행일은 해당 내용이 그날 이미 시행 중이었음을 보여 주며, 규범 도입일 자체를 증명하지는 않는다.",
+    "규범 시행일 — 제71조제1항제5호: 2003-01-01. 제정령 제71조 및 별표 연결. 대통령령 제17816호 부칙 제1조 및 본문(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101) 대조.",
+    "규범 시행일 — 별표 6 제1호가목, 별표 6 제1호나목, 별표 6 제1호다목, 별표 6 제1호마목: 2003-01-01. 제정령 별표 4·6 제1호의 해당 주택·근린생활시설 또는 고등학교 허용 여부; 인용 조호·다른 대상의 추가는 이 판단과 무관. 대통령령 제17816호 부칙 제1조 및 본문(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945275) 대조.",
+    "규범 시행일 — 별표 6 제1호바목: 2003-01-01. 제정령 별표 제1호에서 당시 건축법 시행령 별표 1 제8호사목의 아동·노인 및 그 밖의 복지시설을 허용. 대통령령 제17816호 부칙 제1조 및 본문(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945275) 대조.",
+    "별표 연혁 — 제19647호 부칙은 공포일인 2006-08-17부터 시행한다. 이 판본(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=75244&efYd=20060817#J14678649)에서 별표 4 제1호마목과 별표 6 제1호바목에 ‘노유자시설’을 별도로 열거했다. 직전 판본(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=75132&efYd=20060805#J14672743)과 제정령은 교육연구 및 복지시설의 세목을 인용했다. 제정 당시 건축법 시행령 별표 1 제8호사목(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=58267&efYd=20030101#J17305847)은 아동·노인 및 그 밖의 복지시설을 열거한다. 제19466호의 별표 1 제11호(https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=73934&efYd=20060509#J8207458)로 분리된 분류를 제19647호가 인용한 것으로, 보기의 해당 용도군 허용은 이미 제정령에 있었다.",
+    "시행일 검토표 {\"ref\":\"basis:1\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제71조제1항제5호\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"선행 대장의 제정령 대조 기록 보존\",\"targets\":[\"statement:ㄱ\",\"statement:ㄴ\",\"statement:ㄷ\",\"statement:ㄹ\",\"statement:ㅁ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:2\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"제71조제1항제5호\",\"mst\":\"187344\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"제3종일반주거지역의 별표 6 위임\",\"history_url\":\"https://www.law.go.kr/LSW/lsJoHstProc.do?lsId=009419&lsiSeq=187344&joSeq=71838373&chrClsCd=010202\",\"targets\":[\"statement:ㄱ\",\"statement:ㄴ\",\"statement:ㄷ\",\"statement:ㄹ\",\"statement:ㅁ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:3\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"별표 6 제1호가목\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945275\",\"note\":\"선행 대장의 제정령 대조 기록 보존\",\"targets\":[\"statement:ㄱ\",\"statement:ㄹ\",\"statement:ㅁ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:4\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"별표 6 제1호가목\",\"mst\":\"187344\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"제3종일반주거지역의 각 보기 대상 시설 허용 여부; 별표 6과 건축법 시행령 별표 1의 당시 인용을 대조\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=7873&chrClsCd=010202\",\"targets\":[\"statement:ㄱ\",\"statement:ㄹ\",\"statement:ㅁ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:5\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"별표 6 제1호나목\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945275\",\"note\":\"선행 대장의 제정령 대조 기록 보존\",\"targets\":[\"statement:ㄴ\",\"statement:ㄹ\",\"statement:ㅁ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:6\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"별표 6 제1호나목\",\"mst\":\"187344\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"제3종일반주거지역의 각 보기 대상 시설 허용 여부; 별표 6과 건축법 시행령 별표 1의 당시 인용을 대조\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=7873&chrClsCd=010202\",\"targets\":[\"statement:ㄴ\",\"statement:ㄹ\",\"statement:ㅁ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:7\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"별표 6 제1호다목\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945275\",\"note\":\"선행 대장의 제정령 대조 기록 보존\",\"targets\":[\"statement:ㄷ\",\"statement:ㄹ\",\"statement:ㅁ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:8\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"별표 6 제1호다목\",\"mst\":\"187344\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"제3종일반주거지역의 각 보기 대상 시설 허용 여부; 별표 6과 건축법 시행령 별표 1의 당시 인용을 대조\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=7873&chrClsCd=010202\",\"targets\":[\"statement:ㄷ\",\"statement:ㄹ\",\"statement:ㅁ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:9\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"별표 6 제1호라목\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2006-08-17\",\"citation\":\"대통령령 제19647호 부칙 시행문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=75244&efYd=20060817\",\"note\":\"종전의 문화·집회시설 중 종교집회장 인용을 개편하여 종교시설을 명시\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=75244&chrClsCd=010202\",\"targets\":[\"statement:ㄹ\",\"statement:ㅁ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:10\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"별표 6 제1호라목\",\"mst\":\"187344\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2006-08-17\",\"citation\":\"대통령령 제19647호 부칙 시행문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=75244&efYd=20060817\",\"note\":\"종전의 문화·집회시설 중 종교집회장 인용을 개편하여 종교시설을 명시\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=75244&chrClsCd=010202\",\"targets\":[\"statement:ㄹ\",\"statement:ㅁ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:11\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"별표 6 제1호바목\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945275\",\"note\":\"선행 대장의 제정령 대조 기록 보존\",\"targets\":[\"statement:ㄹ\",\"statement:ㅁ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:12\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"별표 6 제1호바목\",\"mst\":\"187344\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"제3종일반주거지역의 각 보기 대상 시설 허용 여부; 별표 6과 건축법 시행령 별표 1의 당시 인용을 대조\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=7873&chrClsCd=010202\",\"targets\":[\"statement:ㄹ\",\"statement:ㅁ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:13\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"별표 6 제1호마목\",\"mst\":\"292103\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101#J16945275\",\"note\":\"선행 대장의 제정령 대조 기록 보존\",\"targets\":[\"statement:ㄹ\",\"statement:ㅁ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:14\",\"law_name\":\"국토의 계획 및 이용에 관한 법률 시행령\",\"article\":\"별표 6 제1호마목\",\"mst\":\"187344\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2003-01-01\",\"citation\":\"대통령령 제17816호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=7873&efYd=20030101\",\"note\":\"제3종일반주거지역의 각 보기 대상 시설 허용 여부; 별표 6과 건축법 시행령 별표 1의 당시 인용을 대조\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=7873&chrClsCd=010202\",\"targets\":[\"statement:ㄹ\",\"statement:ㅁ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:15\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제1호다목\",\"mst\":\"291715\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"1999-05-09\",\"citation\":\"대통령령 제16284호 부칙 제1항 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8509&efYd=19990509\",\"note\":\"다가구주택을 별표 1의 단독주택으로 분류; 세부 요건과는 구별\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8509&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152785005&bylClsCd=110201\",\"targets\":[\"statement:ㄱ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:16\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제2호가목\",\"mst\":\"291715\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"1976-04-15\",\"citation\":\"대통령령 제8090호 제2조제12호 신설 및 부칙 제1항 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8240&efYd=19760415\",\"note\":\"ㄴ은 층수 요건 없이 아파트의 건축 허용 여부를 묻는다. 1976년 신설 제2조제12호는 아파트를 공동주택으로 정의했다. 1978-10-30(제9193호)에는 같은 분류가 부표 제2항제2호로 이어졌고, 1992년 전부개정 별표 1 제2호가목(제13655호)에도 유지되었다. 2000-07-01(제16874호 부칙 제1조)은 별표에 주택으로 쓰는 층수 5개 층 이상을 명시한 문언의 시행일일 뿐 분류 도입일이 아니다.\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8240&chrClsCd=010202\",\"targets\":[\"statement:ㄴ\"],\"successor_schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152357013&bylClsCd=110201\",\"wording_note_url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=54792&efYd=20000701\",\"transfer_history\":{\"date\":\"1978-10-30\",\"citation\":\"대통령령 제9193호 부칙 제1항·본문 부표 제2항제2호\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8242&efYd=19781030\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8242&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=140448183&bylClsCd=110201\"}}",
+    "시행일 검토표 {\"ref\":\"basis:17\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제3호사목\",\"mst\":\"291715\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"1999-05-09\",\"citation\":\"대통령령 제16284호 부칙 제1항 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8509&efYd=19990509\",\"note\":\"공중화장실을 제1종 근린생활시설에 분류; 구 아목에서 이동\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8509&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152785005&bylClsCd=110201\",\"targets\":[\"statement:ㄷ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:18\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제4호더목\",\"mst\":\"291715\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"1996-01-06\",\"citation\":\"대통령령 제14891호 부칙 제1조 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8390&efYd=19960106\",\"note\":\"제2종 근린생활시설 단란주점의 150㎡ 미만 기준을 같은 건축물 내 해당 용도 면적 합계로 명시.\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152764081&bylClsCd=110201\",\"targets\":[\"statement:ㄹ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:19\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제16호가목\",\"mst\":\"291715\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"1993-08-09\",\"citation\":\"대통령령 제13953호 부칙 제1항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8384&efYd=19930809\",\"note\":\"별표 1 제14호가목: 근린생활시설에 해당하지 않는 단란주점을 위락시설인 주점영업에 포함.\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152359349&bylClsCd=110201\",\"targets\":[\"statement:ㄹ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:20\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제15호가목\",\"mst\":\"291715\",\"roles\":[\"direct\"],\"state\":\"confirmed\",\"date\":\"2013-05-31\",\"citation\":\"대통령령 제24568호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140736&efYd=20130531\",\"note\":\"생활숙박시설을 숙박시설에 명시; 신고 요건 부가와 구별\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=140736&chrClsCd=010202\",\"targets\":[\"statement:ㅁ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:21\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제1호다목\",\"mst\":\"183204\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"1999-05-09\",\"citation\":\"대통령령 제16284호 부칙 제1항 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8509&efYd=19990509\",\"note\":\"다가구주택을 별표 1의 단독주택으로 분류; 세부 요건과는 구별\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8509&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152785005&bylClsCd=110201\",\"targets\":[\"statement:ㄱ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:22\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제2호가목\",\"mst\":\"183204\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"1976-04-15\",\"citation\":\"대통령령 제8090호 제2조제12호 신설 및 부칙 제1항 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8240&efYd=19760415\",\"note\":\"ㄴ은 층수 요건 없이 아파트의 건축 허용 여부를 묻는다. 1976년 신설 제2조제12호는 아파트를 공동주택으로 정의했다. 1978-10-30(제9193호)에는 같은 분류가 부표 제2항제2호로 이어졌고, 1992년 전부개정 별표 1 제2호가목(제13655호)에도 유지되었다. 2000-07-01(제16874호 부칙 제1조)은 별표에 주택으로 쓰는 층수 5개 층 이상을 명시한 문언의 시행일일 뿐 분류 도입일이 아니다.\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8240&chrClsCd=010202\",\"targets\":[\"statement:ㄴ\"],\"successor_schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152357013&bylClsCd=110201\",\"wording_note_url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=54792&efYd=20000701\",\"transfer_history\":{\"date\":\"1978-10-30\",\"citation\":\"대통령령 제9193호 부칙 제1항·본문 부표 제2항제2호\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8242&efYd=19781030\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8242&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=140448183&bylClsCd=110201\"}}",
+    "시행일 검토표 {\"ref\":\"basis:23\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제3호사목\",\"mst\":\"183204\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"1999-05-09\",\"citation\":\"대통령령 제16284호 부칙 제1항 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8509&efYd=19990509\",\"note\":\"공중화장실을 제1종 근린생활시설에 분류; 구 아목에서 이동\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=8509&chrClsCd=010202\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152785005&bylClsCd=110201\",\"targets\":[\"statement:ㄷ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:24\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제4호더목\",\"mst\":\"183204\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"1996-01-06\",\"citation\":\"대통령령 제14891호 부칙 제1조 본문\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8390&efYd=19960106\",\"note\":\"제2종 근린생활시설 단란주점의 150㎡ 미만 기준을 같은 건축물 내 해당 용도 면적 합계로 명시.\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152764081&bylClsCd=110201\",\"targets\":[\"statement:ㄹ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:25\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제16호가목\",\"mst\":\"183204\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"1993-08-09\",\"citation\":\"대통령령 제13953호 부칙 제1항\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=8384&efYd=19930809\",\"note\":\"별표 1 제14호가목: 근린생활시설에 해당하지 않는 단란주점을 위락시설인 주점영업에 포함.\",\"schedule_url\":\"https://www.law.go.kr/LSW/flDownload.do?flSeq=152359349&bylClsCd=110201\",\"targets\":[\"statement:ㄹ\"]}",
+    "시행일 검토표 {\"ref\":\"basis:26\",\"law_name\":\"건축법 시행령\",\"article\":\"별표 1 제15호가목\",\"mst\":\"183204\",\"roles\":[\"historical\"],\"state\":\"confirmed\",\"date\":\"2013-05-31\",\"citation\":\"대통령령 제24568호 부칙 제1조\",\"url\":\"https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=140736&efYd=20130531\",\"note\":\"생활숙박시설을 숙박시설에 명시; 신고 요건 부가와 구별\",\"amendment_url\":\"https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=140736&chrClsCd=010202\",\"targets\":[\"statement:ㅁ\"]}",
+    "독립 검토 — model:gpt-6.2-astra가 판단 규범의 시행일, 부칙·연혁 및 정답을 대조하여 수락했다."
+  ]
+}

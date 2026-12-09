@@ -1,0 +1,164 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "29d47190c876c0f4e9fc62eb508b37d7afb0c108786e7a637eaac3e9ed273fed",
+  "context_sha256": "ab6a7032f428962a621c8a9e02680e5e6208355bb2270a130f29fa4be8c38836",
+  "changes": [],
+  "basis": [
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "B4",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "기초자산이 소액인지는 절대적 기준에 따라 평가한다.",
+      "quote_sha256": "0f402d0771667c99eaa8004f0573a66e510a62cb1a48ae770fc0f6afc9e8f620",
+      "supports": [
+        {
+          "target": "statement:ㄱ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "8",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "소액 기초자산 리스에 대한 선택은\n리스별로 할 수 있다.",
+      "quote_sha256": "86d78a70011ef59abc9b9fe08d70374b36565ec717cb2ec899d1040b7e89632d",
+      "supports": [
+        {
+          "target": "statement:ㄴ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "부록 A (리스약정일)",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "리스계약일과 리스의 주요 조건에 대하여 계약당사\n자들이 합의한 날 중 이른 날",
+      "quote_sha256": "190ab9725f0973723a44e644ed9bcab4819596567765829ea451205cd4c361d0",
+      "supports": [
+        {
+          "target": "statement:ㄷ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "50⑴",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "리스부채의 원금에 해당하는 현금 지급액은 재무활동으로 분\n류",
+      "quote_sha256": "34f64aa4934274ba9755bc5e8a557daf870076ff7c621fcde0e29ea63cdf4e78",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    },
+    {
+      "type": "standard",
+      "standard_number": "1116",
+      "paragraph": "50⑶",
+      "amendment_year": 2017,
+      "effective_on": "2019-01-01",
+      "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993107&fileSeq=1",
+      "retrieved_at": "2026-11-21",
+      "quote": "리스부채 측정치에 포함되지 않은 단기리스료, 소액자산 리스\n료, 변동리스료는 영업활동으로 분류",
+      "quote_sha256": "204f784763d5688f459745fb70785a059a8412e49d38538b4d8a6beb0b881353",
+      "supports": [
+        {
+          "target": "statement:ㄹ",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-sol"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-astra"
+        }
+      ]
+    }
+  ],
+  "answer": 5,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-sol"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-astra"
+    }
+  ],
+  "review_state": "accepted",
+  "revision": 1,
+  "issue_history": [],
+  "open_points": [
+    "비교 기준: 시험일 2026-04-04 현재 시행 기준 / 현행 2026-11-21 기준.",
+    "두 시점 ㄱ× ㄴ× ㄷ○ ㄹ○(⑤). 소액은 절대 기준, 리스별 선택. ㄹ은 이자 분류가 아니라 원금과 측정 외 리스료에 한정. 공급자금융약정 공시나 2024년 판매후리스 개정은 이 분류에 닿지 않는다.",
+    "판본 대조 — 제1116호 8·50⑴·⑶, B4 및 부록 A 리스약정일 발췌는 시험 전 KASB 2022년 시행 중 통합본(https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=8077&fileSeq=1)과 현행에서 확인했다. C1(2019-01-01) 적용 발췌이며 판매후리스 및 다른 기준서의 현금흐름 공시 개정과는 구별된다."
+  ],
+  "content_sha256": "16711361509c55021f5f54a6a43e4e2fd93bb5ebc5253f53851f10c2c7085685"
+}

@@ -1,0 +1,190 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "6f2227383222cda9a64db9b496ecc56cdaaee82700dab79164b19e15ce309f50",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1998-11-19",
+      "case_number": "98다24105",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=195275",
+      "retrieved_at": "2026-11-21",
+      "quote": "가등기는 원래 순위를 확보하는 데에 그 목적이 있으나, 순위 보전의 대상이 되는 물권변동의 청구권은 그 성질상 양도될 수 있는 재산권일 뿐만 아니라 가등기로 인하여 그 권리가 공시되어 결과적으로 공시방법까지 마련된 셈이므로, 이를 양도한 경우에는 양도인과 양수인의 공동신청으로 그 가등기상의 권리의 이전등기를 가등기에 대한 부기등기의 형식으로 경료할 수 있다고 보아야 한다.",
+      "quote_sha256": "819aa3850efc8dcac83f2ad0e9b67bbf29a5a0c0b4f0e36857ed577d68e2ff2e",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1980-06-10",
+      "case_number": "79다1212",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=150171",
+      "retrieved_at": "2026-11-21",
+      "quote": "피고등이 본건 각 대지를 매수한 사실이 인정되는 이상 피고 등 명의의 각 소유권이전등기가 가사 피고중 1인에 의하여 위조된 문서로써 이루어졌다 하더라도 각 해당 소유권이전등기는 유효한 것이다.",
+      "quote_sha256": "8f49f9b427e08793919c774689f3dae7974906fc68e67cf692ea95b6b48490f2",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1996-10-17",
+      "case_number": "96다12511",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=197268",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 동일 부동산에 관하여 등기명의인을 달리하여 중복된 소유권보존등기가 경료된 경우에는, 먼저 이루어진 소유권보존등기가 원인무효가 되지 아니하는 한, 뒤에 된 소유권보존등기는 실체권리관계에 부합되는지의 여부를 따질 필요도 없이 무효이다.",
+      "quote_sha256": "711fee3edc03b284f0d5f222b5a9e0f6c921ab11350d34fef019adb0f35e4a90",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1992-10-27",
+      "case_number": "92다30047",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=202650",
+      "retrieved_at": "2026-11-21",
+      "quote": "가. 지분이전등기가 경료된 경우 그 등기는 적법하게 된 것으로서 진실한 권리상태를 공시하는 것이라고 추정되므로, 그 등기가 위법하게 된 것이라고 주장하는 상대방에게 그 추정력을 번복할 만한 반대사실을 입증할 책임이 있다.",
+      "quote_sha256": "576b1b18fca1e262e57a25681e9b8e92529f0a61338546a866bea08eedc35cb0",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1976-10-26",
+      "case_number": "75다2211",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=207306",
+      "retrieved_at": "2026-11-21",
+      "quote": "기존건물이 멸실된 후 그곳에 새로이 건축한 건물의 물권변동에 관한 등기를 멸실된 건물의 등기부에 하여도 이는 진실에 부합하지 아니하는 것이고 비록 당사자가 멸실건물의 등기로서 신축된 건물의 등기에 갈음할 의사를 가졌다 하여도 그 등기는 무효이니 이미 멸실된 건물에 대한 근저당권설정등기에 신축된 건물에 대한 근저당권이 설정되었다고는 할 수 없으며 그 등기에 기하여 진행된 경매에서 신축된 건물을 경락받았다 하더라도 그로써 소유권취득을 내세울 수는 없다.",
+      "quote_sha256": "6742ac53e4b5ca4d5fceaafdc4f471c8da27a0ed172a7fa120963490ea20c6ef",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 3,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "content_sha256": "5760a7d4f49da5adc532fa6d595640ca5ad31b8a24ab6f1ce128ef0ef535aef5",
+  "open_points": [
+    "제29회 시험일 2018-03-03, 적용 법령은 공고일 2017-11-29 현재 시행본. 공식 정답 3.",
+    "①–⑤ 순서(O=참·가능·해당, X=거짓·불가·비해당, ?=직접 판단 유보): 공고일 OOXOO / 2026-11-21 OOXOO.",
+    "구건물의 등기를 신축 건물에 유용할 수 없다. 실체관계에 맞는 등기의 효력, 가등기 이전의 부기등기, 후행 중복등기를 구분한다.",
+    "2026-11-21 국가법령정보센터 사건번호·쟁점어 목록 및 판결 상세 원문을 대조했다. 모든 후속 판결을 망라한 것은 아니다."
+  ]
+}

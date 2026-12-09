@@ -1,0 +1,191 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "88fafd90223bce23e904e6f5514bafbcb018067f6839bf3cff214411b505dd05",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-07-21",
+      "case_number": "2002다1178",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193822",
+      "retrieved_at": "2026-11-21",
+      "quote": "[2] 사회의 거듭된 관행으로 생성된 사회생활규범이 관습법으로 승인되었다고 하더라도 사회 구성원들이 그러한 관행의 법적 구속력에 대하여 확신을 갖지 않게 되었다거나, 사회를 지배하는 기본적 이념이나 사회질서의 변화로 인하여 그러한 관습법을 적용하여야 할 시점에 있어서의 전체 법질서에 부합하지 않게 되었다면 그러한 관습법은 법적 규범으로서의 효력이 부정될 수밖에 없다.",
+      "quote_sha256": "7e50ce3c43ad28ceeee1c2058ed7d5a4ccc62073cbb02e502cc57966b0baf30e",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2010-04-22",
+      "case_number": "2008다38288",
+      "en_banc": true,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=146571",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 헌법상의 기본권은 제1차적으로 개인의 자유로운 영역을 공권력의 침해로부터 보호하기 위한 방어적 권리이지만 다른 한편으로 헌법의 기본적인 결단인 객관적인 가치질서를 구체화한 것으로서, 사법(私法)을 포함한 모든 법 영역에 그 영향을 미치는 것이므로 사인간의 사적인 법률관계도 헌법상의 기본권 규정에 적합하게 규율되어야 한다. 다만 기본권 규정은 그 성질상 사법관계에 직접 적용될 수 있는 예외적인 것을 제외하고는 사법상의 일반원칙을 규정한 민법 제2조, 제103조, 제750조, 제751조 등의 내용을 형성하고 그 해석 기준이 되어 간접적으로 사법관계에 효력을 미치게 된다. 종교의 자유라는 기본권의 침해와 관련한 불법행위의 성립 여부도 위와 같은 일반규정을 통하여 사법상으로 보호되는 종교에 관한 인격적 법익침해 등의 형태로 구체화되어 논하여져야 한다.",
+      "quote_sha256": "778eb1ffc1d24fcd1785ffdc71ecd5974cf35458125224aa6b2a50b7b1252b90",
+      "supports": [
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1983-06-14",
+      "case_number": "80다3231",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=97725",
+      "retrieved_at": "2026-11-21",
+      "quote": "다. 법령과 같은 효력을 갖는 관습법은 당사자의 주장 입증을 기다림이 없이 법원이 직권으로 이를 확정하여야 하고 사실인 관습은 그 존재를 당사자가 주장 입증하여야 하나, 관습은 그 존부자체도 명확하지 않을 뿐만 아니라 그 관습이 사회의 법적 확신이나 법적 인식에 의하여 법적 규범으로까지 승인되었는지의 여부를 가리기는 더욱 어려운 일이므로, 법원이 이를 알 수 없는 경우 결국은 당사자가 이를 주장입증할 필요가 있다.",
+      "quote_sha256": "2637e093917585014e0ed05d17ad4cdeb5690b0de0010b41c622cc2cc7a29f78",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2016-03-24",
+      "case_number": "2013다81514",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=181692",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 우리나라가 가입한 국제조약은 일반적으로 민법이나 상법 또는 국제사법보다 우선적으로 적용되지만, 적용대상은 조약에서 정한 바에 따라 엄격하게 판단하여야 한다. 「국제항공운송에 있어서의 일부 규칙 통일에 관한 협약」(이하 ‘몬트리올 협약’이라 한다)은 우리나라도 가입하여 2007. 12. 29. 국내에서 발효되었는데, 이는 ‘항공기에 의하여 유상으로 수행되는 승객·수하물 또는 화물의 모든 국제운송’을 원칙적인 적용대상으로 하고(제1조 제1호), 여기에서 말하는 국제운송이란 ‘운송의 중단 또는 환적이 있는지를 불문하고 당사자 간 합의에 따라 출발지와 도착지가 두 개의 당사국의 영역 내에 있는 운송, 또는 출발지와 도착지가 단일의 당사국 영역 내에 있는 운송으로서 합의된 예정 기항지가 타 국가의 영역 내에 존재하는 운송을 말한다’고 규정되어 있다(제1조 제2호). 따라서 국제항공운송계약에 몬트리올 협약이 적용되려면 출발지와 도착지가 모두 협약 당사국이어야 한다.",
+      "quote_sha256": "93002b53afd35b061e1105d00a0c7a6d054ceaf9ee87d0122dcfe00bf52938ec",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2005-07-21",
+      "case_number": "2002다1178",
+      "en_banc": true,
+      "overrules": true,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=193822",
+      "retrieved_at": "2026-11-21",
+      "quote": "[1] 관습법이란 사회의 거듭된 관행으로 생성한 사회생활규범이 사회의 법적 확신과 인식에 의하여 법적 규범으로 승인·강행되기에 이른 것을 말하고, 그러한 관습법은 법원(法源)으로서 법령에 저촉되지 아니하는 한 법칙으로서의 효력이 있는 것이고, 또 사회의 거듭된 관행으로 생성한 어떤 사회생활규범이 법적 규범으로 승인되기에 이르렀다고 하기 위하여는 헌법을 최상위 규범으로 하는 전체 법질서에 반하지 아니하는 것으로서 정당성과 합리성이 있다고 인정될 수 있는 것이어야 하고, 그렇지 아니한 사회생활규범은 비록 그것이 사회의 거듭된 관행으로 생성된 것이라고 할지라도 이를 법적 규범으로 삼아 관습법으로서의 효력을 인정할 수 없다.",
+      "quote_sha256": "97ea47e58a3803130589c158b6ba9b3e382369ab40d5931ffde5550544cb7389",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        },
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "공고 제2020-053호로 연기된 2020-06-13 시험 시행일 현재 시행 중인 법률을 적용한다(당초 3월 7일이 아님). 원정답 2.",
+    "관습의 법적 확신·직권조사와 국제조약의 우선 적용 범위를 구별한다.",
+    "판단 순서 ①②③④⑤ (O=참·해당, X=거짓·비해당, ?=직접 판단 유보): 2020-06-13 OXOOO / 2026-11-21 OXOOO.",
+    "2026-11-21 국가법령정보센터의 공식 원문을 대조한 작성자 초안이다. 쟁점별로 확인한 범위이며 후속 판결을 망라한 독립 검증은 아니다.",
+    "다듬기 후보(선택): 조약의 우선 적용과 조약 자체의 적용대상 판단을 구별한다. 철회 이유: ‘일반적으로’는 조약 우선 원칙을 묻지 모든 사건이 조약 적용대상이라는 뜻이 아니다."
+  ],
+  "content_sha256": "cc20b67143c089a6ceef21be3a3b0674a151066ea461881232d0a7d17fbc71e2"
+}

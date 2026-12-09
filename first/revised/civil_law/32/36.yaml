@@ -1,0 +1,193 @@
+{
+  "status": "valid",
+  "as_of": "2026-11-21",
+  "original_sha256": "40a9dff5004d87bdbd41a48d149167d146f41787ca7f8bd6505c61c7c5fff8f0",
+  "context_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "revision": 1,
+  "issue_history": [],
+  "changes": [],
+  "basis": [
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1976-05-11",
+      "case_number": "75다1305",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=207310",
+      "retrieved_at": "2026-11-21",
+      "quote": "건물의 임대차에 있어서 임차인의 임대인에게 지급한 임차보증금반환청구권이나 임대인이 건물시설을 아니하기 때문에 임차인에게 건물을 임차목적대로 사용못한 것을 이유로 하는 손해배상청구권은 모두 민법 320조 소정 소위 그 건물에 관하여 생긴 채권이라 할 수 없다.",
+      "quote_sha256": "537081d6ad0db363334e155675438e973b3332d73722354ca5996fe396f04bc0",
+      "supports": [
+        {
+          "target": "choice:1",
+          "role": "direct"
+        },
+        {
+          "target": "choice:1",
+          "role": "historical"
+        },
+        {
+          "target": "choice:2",
+          "role": "direct"
+        },
+        {
+          "target": "choice:2",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "2008-04-11",
+      "case_number": "2007다27236",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=69376",
+      "retrieved_at": "2026-11-21",
+      "quote": "채무자를 직접점유자로 하여 채권자가 간접점유하는 경우에도 유치권이 성립하는지 여부(소극)",
+      "quote_sha256": "0a4e5e8b6a6dddf44bc4adfd7cfe5c4f679ade2c5c19db543e076f3b3dac062e",
+      "supports": [
+        {
+          "target": "choice:4",
+          "role": "direct"
+        },
+        {
+          "target": "choice:4",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제328조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "284415",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=284415&efYd=20260317#J328:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "유치권은 점유의 상실로 인하여 소멸한다.",
+      "quote_sha256": "90fbbf0a1ac697e3163e47524d98ac4c5adc149346e5decd2a7ae3fafdbc8a7c",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "direct"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "statute",
+      "law_name": "민법",
+      "article": "제328조",
+      "promulgation_number": "법률 제471호",
+      "promulgated_on": "1958-02-22",
+      "effective_on": "1960-01-01",
+      "mst": "228813",
+      "source_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=228813&efYd=20210126#J328:0",
+      "retrieved_at": "2026-11-21",
+      "quote": "유치권은 점유의 상실로 인하여 소멸한다.",
+      "quote_sha256": "90fbbf0a1ac697e3163e47524d98ac4c5adc149346e5decd2a7ae3fafdbc8a7c",
+      "supports": [
+        {
+          "target": "choice:5",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ],
+      "effective_on_basis": "provision"
+    },
+    {
+      "type": "case",
+      "court": "대법원",
+      "decision_on": "1993-03-26",
+      "case_number": "91다14116",
+      "en_banc": false,
+      "overrules": false,
+      "source_url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=200942",
+      "retrieved_at": "2026-11-21",
+      "quote": "바. 유치권은 타물권인 점에 비추어 볼 때 수급인의 재료와 노력으로 건축되었고 독립한 건물에 해당되는 기성부분은 수급인의 소유라 할 것이므로 수급인은 공사대금을 지급받을 때까지 이에 대하여 유치권을 가질 수 없다.",
+      "quote_sha256": "9353ed02aed68e8477d9a1229257d3e8b2365142f4c67b6d101c64123f2b2e12",
+      "supports": [
+        {
+          "target": "choice:3",
+          "role": "direct"
+        },
+        {
+          "target": "choice:3",
+          "role": "historical"
+        }
+      ],
+      "verified_by": [
+        {
+          "role": "author",
+          "id": "model:gpt-6.2-astra"
+        },
+        {
+          "role": "independent",
+          "id": "model:gpt-6.2-sol"
+        }
+      ]
+    }
+  ],
+  "answer": 2,
+  "reviewers": [
+    {
+      "role": "author",
+      "id": "model:gpt-6.2-astra"
+    },
+    {
+      "role": "independent",
+      "id": "model:gpt-6.2-sol"
+    }
+  ],
+  "review_state": "accepted",
+  "open_points": [
+    "출제 기준: 2021-04-24 시험일 현재 시행 법령. 공식 정답 2번.",
+    "①부터 차례로 O=참·해당, X=거짓·비해당, ?=미확정. 시험일 OXOOO / 2026-11-21 OXOOO.",
+    "보증금반환과 시설 미설치로 인한 손해배상채권은 모두 건물에 관하여 생긴 채권이 아니다. 수급인 소유 기성부분에는 유치권이 성립하지 않는다."
+  ],
+  "content_sha256": "cad3897984c1a44ffac9b7640f937a5b836a724c11229bc253badc442a1490dc"
+}
