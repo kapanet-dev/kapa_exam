@@ -5,7 +5,7 @@
 
 ## 무엇을 비교했나
 
-- 새 생산기: kapa_exam `53c04ab26b19ff3b71df809f2a54450c718c84fa`(`migrate/step2-publishing`)의 `publishing/hf-exam/build_exam.py`, release-compatibility 모드. 원문은 같은 커밋의 `first/`·`second/`에서만 읽습니다. 같은 커밋을 별도 worktree로 풀어 비공개 입력(`--private-labels`, 아래)을 주고 두 번 빌드했습니다(`output`, `repeat`).
+- 새 생산기: kapa_exam `af60fd7adccf1058e39a9af8264f308765600cb8`(`migrate/step2-publishing`)의 `publishing/hf-exam/build_exam.py`, release-compatibility 모드. 원문은 같은 커밋의 `first/`·`second/`에서만 읽습니다. 같은 커밋을 별도 worktree로 풀어 비공개 입력(`--private-labels`, 아래)을 주고 두 번 빌드했습니다(`output`, `repeat`).
 - 공개판: HF `kapanet-dev/kapa-exam-1st` `ffa4df8cf4dcc317d017dee183c29537e04cb710`, `kapanet-dev/kapa-exam-2nd` `60dca412fc71f012335c6421f3daafe650e9ce55`. 익명(토큰 없음)으로 그 리비전의 모든 파일을 받아 SHA-256을 쟀고, LFS/Xet 메타데이터 sha256과도 일치했습니다.
 - 구 생산기: 이동 전 `_orchestrator/hf-exam/build_exam.py`(publishing 사본과 바이트 동일)를 구 클론 `kapa_edu_1`·`kapa_edu_2`에서 실행했습니다(읽기 전용).
 - 통계: 이동한 `publishing/topic-stats/build_stats.py`(HF provenance에 해시 고정)로 새 빌드에서 SVG 16개·REPORT.md를 다시 만들어 검토 고정본 `publishing/topic-stats/out/`과 비교했습니다.
@@ -59,10 +59,12 @@
 
 - 2차 `original`은 제25–37회 156문항뿐입니다. 제19–24회는 `topic_stats_full`의 전수 집계(과목·회차·영역·leaf·count·share)로만 나오고, 원문과 문항별 라벨은 출력에 없습니다(REPORT.md·카드에도 19–24회 문항 ID 없음).
 - 기대 수량(동결 리비전): 1차 original/revised 2,520, 수락 개정 779, 2차 original 156, taxonomy 405, topic_stats 2,211/271, topic_stats_full 2,935/392.
-- 저장소 범위(결정 반영): 저장소도 3단계에서 공개되므로 2차 제19–24회 문항별 ID·라벨이 든 파일 135개는 이 저장소에 두지 않습니다(라벨 6단계·coverage 회차 파일 126개, 이해충돌 기록 3개, 그 행을 포함한 draft6 대장·coverage 요약·compare 요약 6개). 원본 `_orchestrator/exam-topics/`에 비공개 입력으로 남고 `shared/manifest.json` `publishing.private_inputs`에 SHA-256으로 고정되어 있습니다. `exam-topics/test_public_scope.py`가 추적 파일 전체를 검사합니다(이 결정 전 커밋 `33b5fe0`에서는 3건 실패함을 확인).
+- 저장소 범위(결정 반영): 저장소도 3단계에서 공개되므로 2차 제19–24회 문항별 ID·라벨이 든 파일 135개는 이 저장소에 두지 않습니다(라벨 6단계·coverage 회차 파일 126개, 이해충돌 기록 3개, 그 행을 포함한 draft6 대장·coverage 요약·compare 요약 6개). 원본 `_orchestrator/exam-topics/`에 비공개 입력으로 남고 `shared/manifest.json` `publishing.private_inputs`에 SHA-256으로 고정되어 있습니다. `exam-topics/test_public_scope.py`가 추적 파일 전체를 검사합니다(비공개 분리 전 트리에서는 3건 실패함을 확인).
 - 구조 전용 `subq/` 파일(`inventory.json`, `segment.py`, `construct-allowlist.json`, `test_segment.py`)의 2차 제19–24회 경로는 유지합니다. 이미 `second/`에 공개된 원문에서 나온 분할 구조(스팬·배점·노드 ID)이고, 주제 필드나 분류 leaf ID가 없음을 테스트가 확인합니다.
 
 ## 비공개 입력
+
+- 이력: 비공개 입력이 어떤 커밋에도 들어가지 않도록 이 브랜치를 `453b6f4` 위의 단일 커밋 `af60fd7adccf1058e39a9af8264f308765600cb8`로 다시 만들었습니다(트리는 재작성 전과 동일, 관문 3은 이 커밋에서 실행). `git rev-list --objects 453b6f4..HEAD`에 비공개 135개의 경로는 없고, blob은 내용이 빈 판정 파일 2개(`adjudicated/compensation_law/22·24.json`, `rows: []`)가 공개 `adjudicated/compensation_law/25.json`과 바이트가 같아 같은 blob을 가리킬 뿐입니다(문항 ID·라벨 없음).
 
 - 빌더가 쓰는 것은 그중 `labels/final`의 18개뿐이고, 2차 `topic_stats_full`, 2차 `stats/`(REPORT·SVG), 2차 `provenance.json`에만 필요합니다. `--private-labels <dir>`로 받으며, 없거나 SHA-256이 다르면 아무것도 쓰기 전에 실패합니다. 라벨 집합 해시(`LABELS_MANIFEST_SHA256`)는 공개 파일의 실제 해시와 비공개 파일의 고정 해시로 계속 대조합니다.
 - `--public-only` 빌드: 22개 파일이 전체 빌드와 바이트 동일, 보류 9개(`output-2nd/data/topic_stats_full/train.parquet`, `output-2nd/provenance.json`, `output-2nd/stats/2-appraisal_practice-areas.svg`, `output-2nd/stats/2-appraisal_practice-heatmap.svg`, `output-2nd/stats/2-appraisal_theory-areas.svg`, `output-2nd/stats/2-appraisal_theory-heatmap.svg`, `output-2nd/stats/2-compensation_law-areas.svg`, `output-2nd/stats/2-compensation_law-heatmap.svg`, `output-2nd/stats/REPORT.md`).
