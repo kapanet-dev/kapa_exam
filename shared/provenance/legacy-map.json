@@ -23,8 +23,9 @@
  "counts": {
   "mapped_rows": 5092,
   "mapped_new_paths": 5072,
+  "intentional_changes": 5,
   "dropped": 22,
-  "declared_new": 24
+  "declared_new": 35
  },
  "mapped": [
   {
@@ -37684,8 +37685,9 @@
    "old_blob_oid": "ea2d53b35afc77ed615e4fba73a71102ba784538",
    "old_bytes_sha256": "c343a27bb9b8202bd76e192b010fb97e83bf1a3105b328c8f9a7fec2a2b11d8b",
    "new_path": "first/revised/README.md",
-   "new_blob_oid": "ea2d53b35afc77ed615e4fba73a71102ba784538",
-   "new_bytes_sha256": "c343a27bb9b8202bd76e192b010fb97e83bf1a3105b328c8f9a7fec2a2b11d8b"
+   "new_blob_oid": "72a099f01da629c70228c4ae58c8983816065e33",
+   "new_bytes_sha256": "5109b5215f51dbffbb4a61960aa83d8237d009f8c59fd8c2df6d250bff9c4761",
+   "intentional_change": "관문 2: 대장 PR 검사 명령을 first/ 기준으로 갱신하고 폐기된 tools/ci_shared_tools.py 를 verify_legacy_map.py --new-only 로, changelog 조각 검사를 exam_layout.py --check-fragments 로 대체"
   },
   {
    "old_repo": "kapa_edu_1",
@@ -47174,8 +47176,9 @@
    "old_blob_oid": "c061e915c60e8b26da86f159624b9077241aa5cf",
    "old_bytes_sha256": "0b6332407ee1527bafc90306eba1ec981ac421491e2480f5357ec38662331d76",
    "new_path": "first/tools/ci_changes.py",
-   "new_blob_oid": "c061e915c60e8b26da86f159624b9077241aa5cf",
-   "new_bytes_sha256": "0b6332407ee1527bafc90306eba1ec981ac421491e2480f5357ec38662331d76"
+   "new_blob_oid": "92daddd96c73ca20e2903889dde39c77e28b7758",
+   "new_bytes_sha256": "e03ba376f0dc98322a9359879d101238a4689b40942934020631e994a3d56f70",
+   "intentional_change": "관문 2 레이아웃 어댑터: git diff 저장소 경로를 시험 상대 경로로 대응(shared/tools→tools/, shared/latex→latex/, 다른 시험·publishing/ 제외), ci_base.sh를 shared/tools/에서 찾음, 기준 대장 조회를 rev:./path(시험 루트 상대)로. 단독 checkout(접두 없음)에서는 동작 불변"
   },
   {
    "old_repo": "kapa_edu_1",
@@ -47424,8 +47427,9 @@
    "old_blob_oid": "2e6bc34b92c3a2e69454b97c80b30b623cccaed1",
    "old_bytes_sha256": "8aa3c1906f696b32ce6efc1e1ff6cbae120b13d558a756edc722e8c02bed1dda",
    "new_path": "first/tools/test_revised.py",
-   "new_blob_oid": "2e6bc34b92c3a2e69454b97c80b30b623cccaed1",
-   "new_bytes_sha256": "8aa3c1906f696b32ce6efc1e1ff6cbae120b13d558a756edc722e8c02bed1dda"
+   "new_blob_oid": "1fc06cc80a9d4ac88c96ff75b424e1882f676042",
+   "new_bytes_sha256": "09dd3b1f0479349095c336b5eb743b85dbf3a9cf370958426dc31fff5dd3ddca",
+   "intentional_change": "관문 2: PR 선택기 fixture가 ci_base.sh를 shared/tools/에서, .gitignore·.gitattributes를 루트 파일(/first/ 접두 제거)에서 가져오고, 이슈 양식을 루트 .github/ISSUE_TEMPLATE/first-revision.yml에서 읽음(구 위치가 있으면 그대로 사용)"
   },
   {
    "old_repo": "kapa_edu_1",
@@ -47444,8 +47448,9 @@
    "old_blob_oid": "1da061f08216a89902eb402f0feb4fe5b442e307",
    "old_bytes_sha256": "e403faa71145840bbb733bf0f5d16798991355771e0075e0ac793d98527b5992",
    "new_path": "first/tools/validate_revised.py",
-   "new_blob_oid": "1da061f08216a89902eb402f0feb4fe5b442e307",
-   "new_bytes_sha256": "e403faa71145840bbb733bf0f5d16798991355771e0075e0ac793d98527b5992"
+   "new_blob_oid": "8a09084fc36456c25fe144b15c5f6454ea3dcd3a",
+   "new_bytes_sha256": "51d13593720c4b756f272af67d89c3e8f9a97aa3bb725de88cab099c12d64775",
+   "intentional_change": "관문 2: --default-bound 의 CI 변경 대장 조회에 git diff --relative 를 더해 시험 루트 상대 경로(revised/...)를 받음. 저장소 루트에서는 동작 불변"
   },
   {
    "old_repo": "kapa_edu_2",
@@ -50754,8 +50759,9 @@
    "old_blob_oid": "b856eba17cf52cf922e4bbbb388de04dfb8e1243",
    "old_bytes_sha256": "f5dc92ef890e47a0ca8407c99d0576a732c81b144ed6fc23f31dc4f7ee3768a1",
    "new_path": "second/tools/ci_changes.py",
-   "new_blob_oid": "b856eba17cf52cf922e4bbbb388de04dfb8e1243",
-   "new_bytes_sha256": "f5dc92ef890e47a0ca8407c99d0576a732c81b144ed6fc23f31dc4f7ee3768a1"
+   "new_blob_oid": "76c14fe97c6e6c4d8e99daf1d5de48dbabc0c48d",
+   "new_bytes_sha256": "28be72ad2cbaf6590a55ca79c9e7e68d5d3cf7c5566fb980cf3123baa869a5f9",
+   "intentional_change": "관문 2 레이아웃 어댑터: git diff 저장소 경로를 시험 상대 경로로 대응(shared/ 변경은 양쪽 검사), ci_base.sh를 shared/tools/에서 찾음. 단독 checkout에서는 동작 불변"
   },
   {
    "old_repo": "kapa_edu_2",
@@ -51208,9 +51214,49 @@
    "reason": "이번 변경의 변경 기록 조각"
   },
   {
+   "path": "first/tools/build.py",
+   "category": "adapter",
+   "reason": "관문 2 시험 shim: 바이트 불변 shared/tools/build.py 를 first/ 루트 기준으로 실행(구 저장소와 같은 tools/build.py 경로 유지)"
+  },
+  {
+   "path": "first/tools/ci_layout_check.py",
+   "category": "adapter",
+   "reason": "관문 2 시험 shim: 바이트 불변 shared/tools/ci_layout_check.py 를 first/ 루트 기준으로 실행(구 저장소와 같은 tools/ci_layout_check.py 경로 유지)"
+  },
+  {
+   "path": "first/tools/ci_tests_supervise.py",
+   "category": "adapter",
+   "reason": "관문 2 시험 shim: 바이트 불변 shared/tools/ci_tests_supervise.py 를 first/ 루트 기준으로 실행(구 저장소와 같은 tools/ci_tests_supervise.py 경로 유지)"
+  },
+  {
+   "path": "first/tools/optimize_figures.py",
+   "category": "adapter",
+   "reason": "관문 2 시험 shim: 바이트 불변 shared/tools/optimize_figures.py 를 first/ 루트 기준으로 실행(구 저장소와 같은 tools/optimize_figures.py 경로 유지)"
+  },
+  {
    "path": "publishing/README.md",
    "category": "base",
    "reason": "기준 커밋 뼈대 파일(변경 없음)"
+  },
+  {
+   "path": "second/tools/build.py",
+   "category": "adapter",
+   "reason": "관문 2 시험 shim: 바이트 불변 shared/tools/build.py 를 second/ 루트 기준으로 실행(구 저장소와 같은 tools/build.py 경로 유지)"
+  },
+  {
+   "path": "second/tools/ci_layout_check.py",
+   "category": "adapter",
+   "reason": "관문 2 시험 shim: 바이트 불변 shared/tools/ci_layout_check.py 를 second/ 루트 기준으로 실행(구 저장소와 같은 tools/ci_layout_check.py 경로 유지)"
+  },
+  {
+   "path": "second/tools/ci_tests_supervise.py",
+   "category": "adapter",
+   "reason": "관문 2 시험 shim: 바이트 불변 shared/tools/ci_tests_supervise.py 를 second/ 루트 기준으로 실행(구 저장소와 같은 tools/ci_tests_supervise.py 경로 유지)"
+  },
+  {
+   "path": "second/tools/optimize_figures.py",
+   "category": "adapter",
+   "reason": "관문 2 시험 shim: 바이트 불변 shared/tools/optimize_figures.py 를 second/ 루트 기준으로 실행(구 저장소와 같은 tools/optimize_figures.py 경로 유지)"
   },
   {
    "path": "shared/README.md",
@@ -51231,6 +51277,21 @@
    "path": "shared/provenance/legacy-map.json",
    "category": "provenance",
    "reason": "관문 1 구↔새 경로 대응표(이 파일)"
+  },
+  {
+   "path": "shared/tools/build_exam.py",
+   "category": "adapter",
+   "reason": "관문 2 진입점: --exam first|second 로 cwd·ROOT 를 시험 루트로 두고 시험 shim(build/build_revised/optimize_figures)을 실행"
+  },
+  {
+   "path": "shared/tools/exam_layout.py",
+   "category": "adapter",
+   "reason": "관문 2 레이아웃 어댑터 본체: 바이트 불변 shared 도구를 시험 shim 이름공간에서 실행, build.py 는 manifest 해시 확인 후 shared/latex 를 TEXINPUTS·사전 검사에 연결"
+  },
+  {
+   "path": "shared/tools/test_exam_layout.py",
+   "category": "adapter",
+   "reason": "관문 2 어댑터 테스트(TeX 불필요)"
   },
   {
    "path": "shared/tools/verify_legacy_map.py",

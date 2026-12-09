@@ -1122,7 +1122,8 @@ def _review_diff_paths(root):
         return ()
     if not base or not base.strip('0'):
         return ()
-    paths = subprocess.check_output(['git', 'diff', '--no-renames', '--diff-filter=AM', '--name-only', '-z',
+    # --relative: names relative to root (the exam directory in kapa_exam), as load_overlay expects.
+    paths = subprocess.check_output(['git', 'diff', '--no-renames', '--diff-filter=AM', '--name-only', '-z', '--relative',
                                      '--end-of-options', base + separator + head, '--', 'revised'], cwd=root)
     return paths.decode('utf-8').split('\0') if paths else ()
 

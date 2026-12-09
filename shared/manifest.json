@@ -80,6 +80,14 @@
       ]
     },
     {
+      "path": "shared/tools/build_exam.py",
+      "blob_oid": "487a5e95100a10bb6ac576c4b3b9c0fd14219319",
+      "sha256": "ca36c8769317e96ace213add5d104f4334ded639a6e974353a4755c48ca3b27a",
+      "bytes": 1942,
+      "legacy": [],
+      "note": "관문 2 레이아웃 어댑터(신규). kapa_mcp 가 시험 레이아웃을 이 진입점으로 실행한다면 이 해시도 검토 대상"
+    },
+    {
       "path": "shared/tools/ci_base.sh",
       "blob_oid": "ed2f8e01b3d97224756882b5b87ede55fab29a02",
       "sha256": "d244f16ec5882cd345cc7c5ea1bd7275d70720f970e641f084e7b3906ffa1005",
@@ -118,6 +126,14 @@
         "kapa_edu_1:tools/ci_tests_supervise.py",
         "kapa_edu_2:tools/ci_tests_supervise.py"
       ]
+    },
+    {
+      "path": "shared/tools/exam_layout.py",
+      "blob_oid": "e99dd8d01af8e19d521279ed76c4e983bf24e055",
+      "sha256": "72f3c30a5e6ebc5fd081e455ccc9600be8aa8e1e7e1481f2edb8e737e7a1a40b",
+      "bytes": 5703,
+      "legacy": [],
+      "note": "관문 2 레이아웃 어댑터(신규). kapa_mcp 가 시험 레이아웃을 이 진입점으로 실행한다면 이 해시도 검토 대상"
     },
     {
       "path": "shared/tools/optimize_figures.py",
@@ -208,10 +224,11 @@
   },
   "verification": {
     "workflow": ".github/workflows/ci.yml",
-    "job": "validate",
+    "job": "shared (required aggregate: validate)",
     "step": "Check legacy map and shared manifest (offline)",
     "command": "python -I -B shared/tools/verify_legacy_map.py --new-only",
     "full_command": "python -I -B shared/tools/verify_legacy_map.py --old kapa_edu_1=<kapa_edu_1 checkout> --old kapa_edu_2=<kapa_edu_2 checkout>",
-    "note": "CI 는 오프라인 새 쪽 검사만 실행한다. 구 저장소 객체 대조(전체 모드)는 두 구 저장소 checkout 이 있는 곳에서 수동 실행한다."
+    "note": "CI(--new-only)는 새 저장소 쪽만 검사한다: 매핑 경로의 blob·SHA-256, intentional_change 허용 범위, 선언된 신규 파일, manifest 해시. 매핑 파일과 그 legacy-map 행을 함께 고친 변경은 --new-only 로 잡을 수 없다(행의 old_* 값은 구 저장소 없이는 확인 불가). 따라서 병합 전 최종 브랜치 head 에서 full_command(--old ...)를 관문 1 단계로 실행하고 결과를 shared/provenance/gate1-full.json 에 기록한다.",
+    "full_record": "shared/provenance/gate1-full.json"
   }
 }

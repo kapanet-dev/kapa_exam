@@ -148,15 +148,15 @@ python tools/revised_issue.py --queue
 
 ### 대장 PR 검사
 
-저장소 루트에서 실행합니다. `valid` 묶음 PR 하나에는 한 과목·회차의 대장 YAML과 `changes/<slug>.md` 만 넣습니다. `revised` 상태의 개정은 문항별 PR로 분리하며 해당 TeX 조각을 추가합니다. CI는 역색인을 강제로 추가한 PR도 거부합니다.
+`first/` 디렉터리(구 `kapa_edu_1` 저장소 루트)에서 실행합니다. `valid` 묶음 PR 하나에는 한 과목·회차의 대장 YAML과 `changes/<slug>.md` 만 넣습니다. `revised` 상태의 개정은 문항별 PR로 분리하며 해당 TeX 조각을 추가합니다. CI는 역색인을 강제로 추가한 PR도 거부합니다.
 
 ```sh
 python -I -B tools/validate.py
 python -I -B tools/validate_revised.py --default-bound
 python -I -B tools/revised_index.py --check
-bash tools/ci_tests.sh
-python -I -B tools/ci_shared_tools.py
-python tools/changelog_fragments.py --check
+bash ../shared/tools/ci_tests.sh
+python -I -B ../shared/tools/verify_legacy_map.py --new-only
+python -I -B ../shared/tools/exam_layout.py --exam first --check-fragments
 ```
 
 ## 시범 JSON 옮기기 및 블라인드 풀이

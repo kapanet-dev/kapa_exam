@@ -7,13 +7,20 @@ differences. Standard library only; run with ``python -I -B``.
   python -I -B shared/tools/verify_legacy_map.py --new-only
       Offline check of the new side (used in CI): every mapped new path holds the
       recorded blob OID and SHA-256, every other tracked file is a declared new file,
-      and shared/manifest.json hashes match the tree.
+      and shared/manifest.json hashes match the tree. It cannot detect a mapped file
+      edited together with its map row; the full check below must be run and recorded
+      (shared/provenance/) at the final branch head before merge.
 
   python -I -B shared/tools/verify_legacy_map.py --old kapa_edu_1=PATH --old kapa_edu_2=PATH
       Full check: additionally reads each old repo at the recorded commit and checks that
       every old path is mapped (identical bytes) or dropped with a reason, with nothing
       unmapped and no rows for paths that do not exist. Without --old, sibling checkouts
       ../<repo> next to the repository root are used.
+
+Mapped rows are byte-identical (old blob == new blob) unless the row carries
+``intentional_change`` (a reason): gate 1 allows recorded, intentional changes to tool
+code and tool documentation only (``first|second|shared/tools/**`` and ``*.md`` outside
+question round directories), never to question sources, figures, answers or ledgers.
 
 Exit status is non-zero on any discrepancy.
 """
@@ -40,7 +47,19 @@ NEW_RULES = {
     'readme': lambda p: PurePosixPath(p).name == 'README.md',
     'skill-entry': lambda p: re.fullmatch(r'skills/[a-z0-9-]+/SKILL\.md', p) is not None,
     'changes': lambda p: re.fullmatch(r'changes/[a-z0-9][a-z0-9._-]{0,79}\.md', p) is not None,
+    # Gate 2 layout adapters: exam shims for byte-unchanged shared tools and the shared adapter.
+    'adapter': lambda p: re.fullmatch(
+        r'(?:(?:first|second)/tools/(?:build|optimize_figures|ci_layout_check|ci_tests_supervise)'
+        r'|shared/tools/(?:exam_layout|build_exam|test_exam_layout))\.py', p) is not None,
 }
+
+
+def intentional_change_allowed(path):
+    """Tool code/tests and tool documentation only; never exam sources, answers or ledgers."""
+    if re.fullmatch(r'(?:first|second|shared)/tools/.+', path):
+        return True
+    return (path.endswith('.md') and not re.fullmatch(r'(?:first|second)/[^/]+/[0-9]+/.+', path)
+            and not re.fullmatch(r'first/revised/[^/]+/.+', path))
 
 
 class Repo:
@@ -127,13 +146,25 @@ def verify(root, rev, olds, new_only):
 
     # --- new side -----------------------------------------------------------------
     targets = {}
+    changed = 0
     for i, row in enumerate(mapped):
         label = f'mapped[{i}] {row.get("old_repo")}:{row.get("old_path")}'
         if not check_fields(row, ROW_FIELDS, label, errors):
             continue
         if sources.get(row['old_repo']) != row['old_commit']:
             errors.append(f'{label}: old_commit differs from sources entry')
-        if row['old_blob_oid'] != row['new_blob_oid'] or row['old_bytes_sha256'] != row['new_bytes_sha256']:
+        identical = (row['old_blob_oid'] == row['new_blob_oid']
+                     and row['old_bytes_sha256'] == row['new_bytes_sha256'])
+        change = row.get('intentional_change')
+        if change is not None:
+            if not isinstance(change, str) or not change.strip():
+                errors.append(f'{label}: intentional_change needs a reason')
+            elif identical:
+                errors.append(f'{label}: intentional_change recorded but bytes are identical')
+            elif not intentional_change_allowed(row['new_path']):
+                errors.append(f'{label}: intentional change not allowed for {row["new_path"]}')
+            changed += 1
+        elif not identical:
             errors.append(f'{label}: old and new blob/hash differ (bytes not identical)')
         prior = targets.setdefault(row['new_path'], row)
         if prior['new_blob_oid'] != row['new_blob_oid']:
@@ -235,7 +266,8 @@ def verify(root, rev, olds, new_only):
         old_checked += len(old_tree)
 
     summary = {
-        'mapped_rows': len(mapped), 'mapped_new_paths': len(targets), 'dropped': len(dropped),
+        'mapped_rows': len(mapped), 'mapped_new_paths': len(targets), 'intentional_changes': changed,
+        'dropped': len(dropped),
         'declared_new': len(new_paths), 'tracked': len(tracked), 'manifest_entries': len(entries),
         'old_paths_checked': old_checked, 'mode': 'new-only' if new_only else 'full',
     }

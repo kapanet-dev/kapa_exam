@@ -1870,9 +1870,20 @@ class OverlayTests(unittest.TestCase):
         tools = self.root / 'tools'
         tools.mkdir()
         for name in ('ci_changes.py', 'ci_base.sh', 'validate_revised.py'):
-            shutil.copyfile(v.ROOT / 'tools' / name, tools / name)
+            source = v.ROOT / 'tools' / name
+            if not source.exists():  # kapa_exam: shared tools live in <repo>/shared/tools/
+                source = v.ROOT.parent / 'shared' / 'tools' / name
+            shutil.copyfile(source, tools / name)
         for name in ('.gitignore', '.gitattributes'):
-            shutil.copyfile(v.ROOT / name, self.root / name)
+            source = v.ROOT / name
+            if source.exists():
+                shutil.copyfile(source, self.root / name)
+            else:
+                # kapa_exam: the exam's rules are in the repository root file, anchored at /first/.
+                text = (v.ROOT.parent / name).read_text(encoding='utf-8')
+                prefix = f'/{v.ROOT.name}/'
+                lines = ['/' + line[len(prefix):] if line.startswith(prefix) else line for line in text.split('\n')]
+                (self.root / name).write_text('\n'.join(lines), encoding='utf-8', newline='\n')
         other = ORIGINAL.replace('seq=4 number=4', 'seq=5 number=5').replace('{question}{4}', '{question}{5}')
         self.original.with_name('05.tex').write_bytes(other.encode('utf-8'))
         git('add', '.')
@@ -2248,7 +2259,10 @@ class WorkflowTests(unittest.TestCase):
 
     def test_issue_form_critical_fields_required(self):
         # The repository deliberately does not depend on a YAML parser.
-        form = (v.ROOT / '.github/ISSUE_TEMPLATE/revision.yml').read_text(encoding='utf-8')
+        form = v.ROOT / '.github/ISSUE_TEMPLATE/revision.yml'
+        if not form.exists():  # kapa_exam: repository-level template with an exam prefix
+            form = v.ROOT.parent / '.github/ISSUE_TEMPLATE' / f'{v.ROOT.name}-revision.yml'
+        form = form.read_text(encoding='utf-8')
         for field in ('question', 'as_of', 'original', 'proposed', 'answer', 'primary_ids', 'primary_source'):
             item = re.split(r'(?m)^  - type:', form)
             self.assertTrue(any(f'    id: {field}\n' in section and 'required: true' in section for section in item))

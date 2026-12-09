@@ -20,6 +20,47 @@ LOCAL_REVISED_INDEX = 'revised/index.json'
 CANONICAL_PATHS = GENERATED | {'revised/readme.md': 'revised/README.md'}
 
 
+# kapa_exam layout: this exam lives in <repo>/<exam>/ and shared tools in <repo>/shared/.
+# git diff reports repository-relative paths; map them to the exam-relative names the
+# rules below were written for. In a standalone checkout (no prefix) nothing changes.
+EXAMS = ('first', 'second')
+SHARED_PREFIXES = {'shared/tools/': 'tools/', 'shared/latex/': 'latex/'}
+
+
+def ci_base_script():
+    sibling = Path(__file__).with_name('ci_base.sh')
+    return sibling if sibling.exists() else Path(__file__).resolve().parents[2] / 'shared' / 'tools' / 'ci_base.sh'
+
+
+def exam_prefix(root=None):
+    return subprocess.check_output(['git', 'rev-parse', '--show-prefix'], cwd=root or ROOT, text=True).strip()
+
+
+def exam_paths(paths, prefix):
+    """Repository paths -> exam-relative paths; another exam's or publishing/ paths are dropped.
+
+    shared/tools and shared/latex map to the old tools/ and latex/ (a shared change selects
+    the same checks in both exams); other repository paths keep their name and fail open.
+    """
+    if not prefix:
+        return list(paths)
+    mapped = []
+    for path in paths:
+        if path.startswith(prefix):
+            mapped.append(path[len(prefix):])
+            continue
+        top = path.split('/', 1)[0]
+        if top in EXAMS or top == 'publishing':
+            continue
+        for old, new in SHARED_PREFIXES.items():
+            if path.startswith(old):
+                mapped.append(new + path[len(old):])
+                break
+        else:
+            mapped.append(path)
+    return mapped
+
+
 def overlay_path(path):
     path = path.casefold()
     return path == 'revised' or path.startswith('revised/')
@@ -38,7 +79,8 @@ def original_path(path):
 
 def changed_paths(revision):
     result = subprocess.check_output(['git', 'diff', '--no-renames', '--name-only', '-z', revision], cwd=ROOT)
-    return result.decode('utf-8').rstrip('\0').split('\0') if result else []
+    paths = result.decode('utf-8').rstrip('\0').split('\0') if result else []
+    return exam_paths(paths, exam_prefix())
 
 
 def protect_index():
@@ -66,7 +108,7 @@ def validate_bound_tree(target, default):
 
 def _baseline_ledger(revision, path, api, *, root=None):
     root = root or ROOT
-    ref = f'{revision}:{path}'
+    ref = f'{revision}:./{path}'  # relative to root (the exam directory in kapa_exam)
     probe = subprocess.run(['git', 'cat-file', '-s', ref], cwd=root, capture_output=True)
     if probe.returncode:
         return None
@@ -215,7 +257,7 @@ def classify(paths, all_checks=False, *, ledger_only_pr=False):
 def main():
     event = os.environ.get('CI_EVENT', '')
     resolved = dict(line.split('=', 1) for line in subprocess.check_output(
-        ['bash', str(Path(__file__).with_name('ci_base.sh'))], cwd=ROOT,
+        ['bash', str(ci_base_script())], cwd=ROOT,
         text=True).splitlines())
     start = resolved['base']
     all_checks = resolved['all'] == 'true'
@@ -284,7 +326,12 @@ def pr_diff(env, root):
         if not raw.endswith('\0'):
             return None
         fields = raw[:-1].split('\0')
-        return list(zip(fields[::2], fields[1::2], strict=True))
+        entries = list(zip(fields[::2], fields[1::2], strict=True))
+        prefix = subprocess.check_output(['git', 'rev-parse', '--show-prefix'], cwd=root).decode('utf-8').strip()
+        if not prefix:
+            return entries
+        # Records outside this exam are dropped; shared/ records get their old names.
+        return [(meta, name) for meta, path in entries for name in exam_paths([path], prefix)]
     except (OSError, subprocess.CalledProcessError, UnicodeError, ValueError):
         return None
 
