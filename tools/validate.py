@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 """Check SPDX headers on the Git-tracked own files."""
 
+import json
 import os
 from pathlib import Path
 import subprocess
@@ -12,10 +13,27 @@ SPDX = b"SPDX-License-Identifier: AGPL-3.0-only"
 # (tools/changelog_fragments.py), so only changes/README.md carries a header.
 HEADER_EXEMPT = {"LICENSE"}
 BINARY = {".png", ".jpg", ".pdf"}
+# Standard JSON has no comment syntax (see CONTRIBUTING.md).
+NO_COMMENT = {".json"}
+# Files moved byte-for-byte from kapa_edu_1/2 keep their original bytes and header policy.
+LEGACY_MAP = ROOT / "shared" / "provenance" / "legacy-map.json"
+
+
+def legacy_paths() -> set[str]:
+    try:
+        data = json.loads(LEGACY_MAP.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return set()
+    return {row["new_path"] for row in data["mapped"]}
+
+
+LEGACY = legacy_paths()
 
 
 def exempt(relative: Path) -> bool:
-    if relative.as_posix() in HEADER_EXEMPT or relative.suffix.lower() in BINARY:
+    if relative.as_posix() in HEADER_EXEMPT or relative.suffix.lower() in BINARY | NO_COMMENT:
+        return True
+    if relative.as_posix() in LEGACY:
         return True
     return relative.parts[0] == "changes" and relative.name != "README.md"
 
@@ -43,6 +61,9 @@ def main() -> int:
                 first = stream.readline()
                 if first.startswith(b"#!"):
                     first = stream.readline()
+                elif suffix == ".md" and first.rstrip(b"\r\n") == b"---":
+                    # YAML front matter (e.g. SKILL.md) must stay first; header is a YAML comment.
+                    first, header = stream.readline(), b"# " + SPDX
             if first.rstrip(b"\r\n") != header:
                 raise ValueError("missing or incorrect SPDX header")
             headers += 1

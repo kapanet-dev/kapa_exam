@@ -27,3 +27,7 @@ jobs:
         run: python3 -I -B tools/validate.py
       - name: Check changelog fragments
         run: python3 -I -B tools/changelog_fragments.py --check
+      # Offline gate 1 check: mapped legacy blobs, declared new files and shared/manifest.json
+      # hashes, read from Git objects. The full old-repository comparison runs locally.
+      - name: Check legacy map and shared manifest (offline)
+        run: python3 -I -B shared/tools/verify_legacy_map.py --new-only
