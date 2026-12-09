@@ -1,0 +1,217 @@
+{
+  "schema": "kapa-exam-shared-manifest/1",
+  "owner": "kapanet-dev/kapa_exam",
+  "owner_note": "shared/ 의 정본 소유자는 kapa_exam 이다. 이전 정본은 kapa_edu_1 tools/shared_tools.json(canonical_owner=kapa_edu_1)이었다.",
+  "layout": {
+    "version": 1,
+    "name": "kapa_exam-first-second-shared",
+    "roots": {
+      "first": "first/",
+      "second": "second/",
+      "shared": "shared/",
+      "publishing": "publishing/"
+    }
+  },
+  "inputs": [
+    {
+      "repo": "kapanet-dev/kapa_edu_1",
+      "commit": "21b6e8fe310c6e997053eafcb4530469edaa7d62",
+      "exam": "first"
+    },
+    {
+      "repo": "kapanet-dev/kapa_edu_2",
+      "commit": "994132808b383aa49bf025999a6955918c108722",
+      "exam": "second"
+    }
+  ],
+  "replaces": [
+    {
+      "repo": "kapanet-dev/kapa_edu_1",
+      "path": "tools/shared_tools.json",
+      "blob_oid": "f6028558d3abc67c02c1f2b38fb7c44312947918"
+    },
+    {
+      "repo": "kapanet-dev/kapa_edu_2",
+      "path": "tools/shared_tools.json",
+      "blob_oid": "f6028558d3abc67c02c1f2b38fb7c44312947918"
+    }
+  ],
+  "previous_shared_tools_sha256": {
+    "shared/tools/build.py": "2d05e0a5b9e33e4906283c85812d85e1bd4ab96de6ea7c02052f76453f4a3484",
+    "shared/tools/pipeline/qnet_fetch.py": "df9cfc27fd27cd663270ebb8a002946f417df4066308bc7a51aa2cc3128baa49",
+    "shared/tools/pipeline/rhwp_pages.py": "8add417b1b66c1d0f9f12d4d2e9949394b2dc6d9ba8b659a7731a355a574b2b8",
+    "shared/tools/pipeline/text_crosscheck.py": "5739ef062ebd208908832224e5edad390e8b8d2ce0757dde4627a2af30b555e7"
+  },
+  "builder": {
+    "path": "shared/tools/build.py",
+    "blob_oid": "098a52a2ffe40fcad6e9855d7ddec7e6b8b5cae0",
+    "sha256": "2d05e0a5b9e33e4906283c85812d85e1bd4ab96de6ea7c02052f76453f4a3484",
+    "note": "바이트 불변. kapa_mcp render.py _BUILD_HASHES 핀과 상대경로 갱신은 관문 2 레이아웃 어댑터에서 명시 검토한다."
+  },
+  "style": {
+    "path": "shared/latex/kapa-exam.sty",
+    "blob_oid": "261430aa2f9aa69344507e7371c14cb4d545624f",
+    "sha256": "5bdd7a5dcafae4e63302e28c2434bf83890f4e0a0d589c8b779d0713420276a3",
+    "bytes": 6326,
+    "legacy": [
+      "kapa_edu_1:latex/kapa-exam.sty",
+      "kapa_edu_2:latex/kapa-exam.sty"
+    ]
+  },
+  "tools": [
+    {
+      "path": "shared/tools/__init__.py",
+      "blob_oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "legacy": [
+        "kapa_edu_1:tools/__init__.py",
+        "kapa_edu_2:tools/__init__.py"
+      ]
+    },
+    {
+      "path": "shared/tools/build.py",
+      "blob_oid": "098a52a2ffe40fcad6e9855d7ddec7e6b8b5cae0",
+      "sha256": "2d05e0a5b9e33e4906283c85812d85e1bd4ab96de6ea7c02052f76453f4a3484",
+      "bytes": 12184,
+      "legacy": [
+        "kapa_edu_1:tools/build.py",
+        "kapa_edu_2:tools/build.py"
+      ]
+    },
+    {
+      "path": "shared/tools/ci_base.sh",
+      "blob_oid": "ed2f8e01b3d97224756882b5b87ede55fab29a02",
+      "sha256": "d244f16ec5882cd345cc7c5ea1bd7275d70720f970e641f084e7b3906ffa1005",
+      "bytes": 1668,
+      "legacy": [
+        "kapa_edu_1:tools/ci_base.sh",
+        "kapa_edu_2:tools/ci_base.sh"
+      ]
+    },
+    {
+      "path": "shared/tools/ci_layout_check.py",
+      "blob_oid": "8546763a2d02116d941c182141eecaabad21454e",
+      "sha256": "9560dd4f8629f70634b0f1951376a3d3ba92baf4e975aa3ad4cb29a26946cac1",
+      "bytes": 1467,
+      "legacy": [
+        "kapa_edu_1:tools/ci_layout_check.py",
+        "kapa_edu_2:tools/ci_layout_check.py"
+      ]
+    },
+    {
+      "path": "shared/tools/ci_tests.sh",
+      "blob_oid": "1f18018ef0191015b06e42fc20d7a3912173de72",
+      "sha256": "709f57204dc20ed1a77eabe7e998a8f815e1e94e91ee0605905e3929911ad32c",
+      "bytes": 232,
+      "legacy": [
+        "kapa_edu_1:tools/ci_tests.sh",
+        "kapa_edu_2:tools/ci_tests.sh"
+      ]
+    },
+    {
+      "path": "shared/tools/ci_tests_supervise.py",
+      "blob_oid": "09147abb73d635a5a933b1b49a3648d253453979",
+      "sha256": "3064a59bdf4edc18c93be9d36a5a44319346e8728fb422fbf7cf216caadf126a",
+      "bytes": 8860,
+      "legacy": [
+        "kapa_edu_1:tools/ci_tests_supervise.py",
+        "kapa_edu_2:tools/ci_tests_supervise.py"
+      ]
+    },
+    {
+      "path": "shared/tools/optimize_figures.py",
+      "blob_oid": "e3c147388fd623956fe2a62442825c03607b788c",
+      "sha256": "2fca867d75811c57f6e9a52fc1fcf3292af225c5a2227bebe2b5e7a3d6c755ff",
+      "bytes": 2004,
+      "legacy": [
+        "kapa_edu_1:tools/optimize_figures.py",
+        "kapa_edu_2:tools/optimize_figures.py"
+      ]
+    },
+    {
+      "path": "shared/tools/pipeline/qnet_fetch.py",
+      "blob_oid": "7255b7020649ddc422a0d8f58fcedef9ac11223c",
+      "sha256": "df9cfc27fd27cd663270ebb8a002946f417df4066308bc7a51aa2cc3128baa49",
+      "bytes": 3667,
+      "legacy": [
+        "kapa_edu_1:tools/pipeline/qnet_fetch.py",
+        "kapa_edu_2:tools/pipeline/qnet_fetch.py"
+      ]
+    },
+    {
+      "path": "shared/tools/pipeline/rhwp_pages.py",
+      "blob_oid": "8585f4ff36a368b728e5a1e051bdf158979408c5",
+      "sha256": "8add417b1b66c1d0f9f12d4d2e9949394b2dc6d9ba8b659a7731a355a574b2b8",
+      "bytes": 1468,
+      "legacy": [
+        "kapa_edu_1:tools/pipeline/rhwp_pages.py",
+        "kapa_edu_2:tools/pipeline/rhwp_pages.py"
+      ]
+    },
+    {
+      "path": "shared/tools/pipeline/text_crosscheck.py",
+      "blob_oid": "743e12530fe482019fca0dc7dbcaeda54b54fa1f",
+      "sha256": "5739ef062ebd208908832224e5edad390e8b8d2ce0757dde4627a2af30b555e7",
+      "bytes": 2754,
+      "legacy": [
+        "kapa_edu_1:tools/pipeline/text_crosscheck.py",
+        "kapa_edu_2:tools/pipeline/text_crosscheck.py"
+      ]
+    },
+    {
+      "path": "shared/tools/test_build.py",
+      "blob_oid": "ef5f05c94ea59a1dcb320b95019fba038c6bb1f1",
+      "sha256": "3b8310d3f01468c53413726e2f7d0d46760b473666a793ddd9662ed316decbc1",
+      "bytes": 11866,
+      "legacy": [
+        "kapa_edu_1:tools/test_build.py",
+        "kapa_edu_2:tools/test_build.py"
+      ]
+    },
+    {
+      "path": "shared/tools/test_ci_base.py",
+      "blob_oid": "3c9cc53747d9d575839fde8bdc36310e9b531058",
+      "sha256": "e98abbccd876ec9ea6d6312480f3a364b05d278ab038d6a9d418e439bcf355f8",
+      "bytes": 3502,
+      "legacy": [
+        "kapa_edu_1:tools/test_ci_base.py",
+        "kapa_edu_2:tools/test_ci_base.py"
+      ]
+    },
+    {
+      "path": "shared/tools/test_ci_discovery.py",
+      "blob_oid": "39b7965e0e2878229f403787e5f030b191f92d5f",
+      "sha256": "122391e75e4dbc849a225c254d7f6b297c04b5c53de55df883d3e957d761a5b9",
+      "bytes": 16737,
+      "legacy": [
+        "kapa_edu_1:tools/test_ci_discovery.py",
+        "kapa_edu_2:tools/test_ci_discovery.py"
+      ]
+    }
+  ],
+  "public_scope": {
+    "repository_visibility": "private (공개 전환은 이행 3단계)",
+    "allowed_public_when_opened": [
+      "first/",
+      "second/",
+      "shared/",
+      "publishing/",
+      "루트 정책 파일·skills/"
+    ],
+    "restrictions": [
+      "원자료 조건은 NOTICE.md 를 따른다: 제25–37회 공공누리 제1유형(출처표시), 제19–24회는 별도 이용허락 미확인",
+      "2차 공식 모범답안을 생성하지 않는다",
+      "HF 게시에서 2차 제19–24회 원문·문항 라벨은 비공개, 전수 집계만 공개(관문 3)",
+      "비밀값·자격 증명·로컬 경로는 어떤 범위에도 넣지 않는다"
+    ]
+  },
+  "verification": {
+    "workflow": ".github/workflows/ci.yml",
+    "job": "validate",
+    "step": "Check legacy map and shared manifest (offline)",
+    "command": "python -I -B shared/tools/verify_legacy_map.py --new-only",
+    "full_command": "python -I -B shared/tools/verify_legacy_map.py --old kapa_edu_1=<kapa_edu_1 checkout> --old kapa_edu_2=<kapa_edu_2 checkout>",
+    "note": "CI 는 오프라인 새 쪽 검사만 실행한다. 구 저장소 객체 대조(전체 모드)는 두 구 저장소 checkout 이 있는 곳에서 수동 실행한다."
+  }
+}
