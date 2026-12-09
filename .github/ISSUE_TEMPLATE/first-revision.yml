@@ -1,0 +1,63 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+name: 개정 제안
+description: 법령·판례·제도·회계기준·용어가 바뀐 기출문항 하나의 개정을 제안합니다.
+title: "[개정] <과목명> 제<회차>회 <번호>번"
+body:
+  - type: input
+    id: question
+    attributes:
+      label: 문항 ID
+      placeholder: civil_law/25/04
+    validations:
+      required: true
+  - type: input
+    id: as_of
+    attributes:
+      label: 검토 기준일 (YYYY-MM-DD)
+    validations:
+      required: true
+  - type: textarea
+    id: original
+    attributes:
+      label: 원문
+      description: 문두·보기와 Q-Net 출처를 적어 주세요. 수식은 LaTeX 코드 블록으로 표시할 수 있습니다.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: 개정안과 변경 표시
+      description: 바뀌는 문두·보기 번호와 바뀐 부분을 표시하거나 생략 사유를 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: 정답과 변경 종류
+      description: 원래 정답과 개정 후 정답을 구분하고 법령개정·판례변경·제도·IFRS·용어·문구명확화 중 해당 항목을 적어 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: primary_ids
+    attributes:
+      label: 1차 출처 식별자
+      description: "법령: 법령명·조항호·공포번호·공포일·시행일·MST 또는 영구 URL. 판례: 법원·선고일·사건번호·전원합의체 여부·판례 변경 여부. 제도: 고시 번호·시행일·기관. K-IFRS: 기준서 번호·문단·개정 연도·시행일. 공식 참고 자료: 기관·제목·절 또는 용어·발행일 또는 개정일. 법령해석례: 기관·안건번호·회신일."
+    validations:
+      required: true
+  - type: textarea
+    id: primary_source
+    attributes:
+      label: 1차 출처 URL·조회일·발췌·뒷받침 대상
+      description: 각 출처의 공식 HTTPS URL, 조회일, 원문 발췌, 뒷받침하는 변경과 보기 번호를 적어 주세요. K-IFRS 발췌는 최대 120자입니다.
+    validations:
+      required: true
+  - type: textarea
+    id: reviewers
+    attributes:
+      label: 작성·독립 검토
+      description: 작성자와 독립 확인자가 있으면 구분해 적어 주세요. 아직 확인하지 못했다면 그 사실을 적어 주세요.
+  - type: textarea
+    id: open_points
+    attributes:
+      label: 확인할 쟁점
+      description: 추가 검토 사항이나 시행 예정 변경을 적어 주세요.

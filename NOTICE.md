@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-only -->
 # 이용 조건 및 출처표시 (NOTICE)
 
-이 저장소(`kapa_exam`)는 감정평가사 제1차·제2차 시험 기출문제 자료의 통합 저장소가 될 예정입니다. 현재는 뼈대만 있으며, 아래 내용은 이전 대상인 [kapa_edu_1](https://github.com/kapanet-dev/kapa_edu_1/blob/main/NOTICE.md)과 [kapa_edu_2](https://github.com/kapanet-dev/kapa_edu_2/blob/main/NOTICE.md)의 NOTICE를 그대로 옮긴 요약입니다. 자료가 옮겨질 때 각 원문 조건을 다시 대조합니다.
+이 저장소(`kapa_exam`)는 감정평가사 제1차·제2차 시험 기출문제 자료의 통합 저장소입니다. 아래 내용은 [kapa_edu_1](https://github.com/kapanet-dev/kapa_edu_1/blob/main/NOTICE.md)과 [kapa_edu_2](https://github.com/kapanet-dev/kapa_edu_2/blob/main/NOTICE.md)의 NOTICE를 병합한 것입니다. 두 구 NOTICE의 저작권자 표기(pacappkor)는 현재 관리 계정인 kapanet-dev로 정정했습니다. 1차 자료는 `first/`, 2차 자료는 `second/`, 공통 도구·스타일은 `shared/`에 있습니다.
 
 ## 원자료의 출처
 
@@ -26,12 +26,12 @@
 - 위 공지의 인용은 2차 시험 공식 정답이 있다는 뜻이 아닙니다.
 - 저장소 관리자는 원자료에 새로운 이용 허락을 부여할 권한이 없으며, 저장소 공개 여부와 원자료의 이용허락 범위는 별개입니다.
 - 시험 그림과 PNG도 해당 회차의 원자료이며 AGPL 그림으로 취급하지 않습니다. 별도 권리표시가 있는 제3자 그림은 그 표시와 권리를 추가로 확인해야 합니다.
-- 게시글 번호·첨부파일명·SHA-256 같은 회차별 출처 기록은 자료 이전 때 `shared/`에 함께 옮깁니다.
+- 게시글 번호·첨부파일명·SHA-256 같은 회차별 출처 기록은 [first/docs/SOURCES.md](first/docs/SOURCES.md)·[second/docs/SOURCES.md](second/docs/SOURCES.md)와 각 문항의 `%% source:` 줄에 있습니다.
 
 ## 저장소 고유 부분: GNU Affero General Public License v3.0
 
 이 저장소가 더한 독자적인 작업물 중 권리를 보유한 부분에는 **[GNU Affero General Public License v3.0](LICENSE)(AGPL-3.0-only)** 을 적용합니다.
-- 문항의 LaTeX 변환·조판 코드와 `latex/` 스타일
+- 문항의 LaTeX 변환·조판 코드와 `shared/latex/` 스타일
 - 도구: 수집·변환·검증·빌드·게시 코드
 - 저장소의 구성: 폴더 체계, 메타데이터 형식
 - 문서: README, AGENTS, docs, skills
