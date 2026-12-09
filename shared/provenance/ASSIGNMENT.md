@@ -40,7 +40,7 @@
 | `.gitignore` | 루트 `.gitignore`에 병합(`/first/revised/index.json`, `.proofread-build/`) |
 | `CLAUDE.md` | 루트 `CLAUDE.md`에 병합 |
 | `SECURITY.md` | 루트 `SECURITY.md`로 대체(구 저장소 전용 제보 주소) |
-| `NOTICE.md` | 루트 `NOTICE.md`에 병합, 저작권자 `pacappkor` → `kapanet-dev` 정정 |
+| `NOTICE.md` | 루트 `NOTICE.md`에 병합, 저작권자 표기를 이전 계정에서 `kapanet-dev`로 정정 |
 | `.github/CODEOWNERS` | 루트 `CODEOWNERS`에 병합(`first/`·`second/`·`shared/`·`publishing/` 경로별 행) |
 | `.github/workflows/ci.yml` | 루트 `ci.yml`로 대체. 시험별 검사 잡 재구성은 관문 2 어댑터 |
 | `.github/workflows/codex-gate.yml` | 루트 `codex-gate.yml`(비공개 저장소용 중앙 SHA 고정)로 대체 |
@@ -81,7 +81,7 @@ legacy-map의 `declared_new`에 범주와 사유를 적었습니다. 범주는 `
 
 - 이슈 템플릿 `first-new-exam-round.md`·`second-new-exam-round.md`의 `name`이 같아 선택 화면에서 구분되지 않습니다(바이트 보존 때문). PR 템플릿은 `PULL_REQUEST_TEMPLATE/` 디렉터리라 기본 템플릿이 없습니다. 3단계 전에 이름·기본 템플릿을 정합니다.
 - `first/changes/`(207개 조각)·`second/changes/`(10개 조각)는 구 저장소의 미배포 변경 조각입니다. 루트 `tools/changelog_fragments.py --check`는 루트 `changes/`만 검사합니다. 시험별 `CHANGELOG.md`로 수집할지 3단계에서 결정합니다.
-- `first/CHANGELOG.md`·`second/CHANGELOG.md`의 과거 릴리스 링크에는 `pacappkor`가 남아 있습니다(역사 기록, 바이트 보존).
+- `first/CHANGELOG.md`·`second/CHANGELOG.md`의 과거 릴리스 링크에는 이전 계정 이름이 남아 있습니다(역사 기록, 바이트 보존).
 - §1 2단계의 `publishing/` 이동(`_orchestrator/exam-topics/`, `hf-exam/`, `topic-stats/`)과 관문 2·3은 이번 범위 밖입니다.
 
 ## 전체 배정표
@@ -195,7 +195,7 @@ legacy-map의 `declared_new`에 범주와 사유를 적었습니다. 범주는 `
 | kapa_edu_1 | `.github/workflows/codex-gate.yml` | 1 | 폐기 | — | 루트 codex-gate.yml(비공개 저장소용 중앙 SHA 고정)로 대체 |
 | kapa_edu_1 | `.gitignore` | 1 | 폐기 | — | 루트 .gitignore 에 병합(시험별 항목은 first/·second/ 경로로 옮겨 적음) |
 | kapa_edu_1 | `CLAUDE.md` | 1 | 폐기 | — | 루트 CLAUDE.md 에 병합(루트 AGENTS.md → first/·second/AGENTS.md 안내) |
-| kapa_edu_1 | `NOTICE.md` | 1 | 폐기 | — | 루트 NOTICE.md 에 병합(저작권자 pacappkor → kapanet-dev 정정) |
+| kapa_edu_1 | `NOTICE.md` | 1 | 폐기 | — | 루트 NOTICE.md 에 병합(저작권자 표기를 이전 계정에서 kapanet-dev 로 정정) |
 | kapa_edu_1 | `SECURITY.md` | 1 | 폐기 | — | 루트 SECURITY.md 로 대체(구 저장소 전용 제보 주소) |
 | kapa_edu_1 | `tools/ci_shared_tools.py` | 1 | 폐기 | — | tools/shared_tools.json 전용 검사기. shared/manifest.json 검사는 shared/tools/verify_legacy_map.py 가 대신함 |
 | kapa_edu_1 | `tools/shared_tools.json` | 1 | 폐기 | — | shared/manifest.json 로 명시 대체(§1 2단계) |
@@ -206,7 +206,7 @@ legacy-map의 `declared_new`에 범주와 사유를 적었습니다. 범주는 `
 | kapa_edu_2 | `.github/workflows/codex-gate.yml` | 1 | 폐기 | — | 루트 codex-gate.yml(비공개 저장소용 중앙 SHA 고정)로 대체 |
 | kapa_edu_2 | `.gitignore` | 1 | 폐기 | — | 루트 .gitignore 에 병합(시험별 항목은 first/·second/ 경로로 옮겨 적음) |
 | kapa_edu_2 | `CLAUDE.md` | 1 | 폐기 | — | 루트 CLAUDE.md 에 병합(루트 AGENTS.md → first/·second/AGENTS.md 안내) |
-| kapa_edu_2 | `NOTICE.md` | 1 | 폐기 | — | 루트 NOTICE.md 에 병합(저작권자 pacappkor → kapanet-dev 정정) |
+| kapa_edu_2 | `NOTICE.md` | 1 | 폐기 | — | 루트 NOTICE.md 에 병합(저작권자 표기를 이전 계정에서 kapanet-dev 로 정정) |
 | kapa_edu_2 | `SECURITY.md` | 1 | 폐기 | — | 루트 SECURITY.md 로 대체(구 저장소 전용 제보 주소) |
 | kapa_edu_2 | `tools/ci_shared_tools.py` | 1 | 폐기 | — | tools/shared_tools.json 전용 검사기. shared/manifest.json 검사는 shared/tools/verify_legacy_map.py 가 대신함 |
 | kapa_edu_2 | `tools/shared_tools.json` | 1 | 폐기 | — | shared/manifest.json 로 명시 대체(§1 2단계) |

@@ -13,8 +13,10 @@ SPDX = b"SPDX-License-Identifier: AGPL-3.0-only"
 # (tools/changelog_fragments.py), so only changes/README.md carries a header.
 HEADER_EXEMPT = {"LICENSE"}
 BINARY = {".png", ".jpg", ".pdf"}
-# Standard JSON has no comment syntax (see CONTRIBUTING.md).
-NO_COMMENT = {".json"}
+# Standard JSON has no comment syntax (see CONTRIBUTING.md). Only these new JSON files
+# are exempt; legacy-mapped JSON is exempt through LEGACY below. Any other new JSON
+# file must be added here explicitly.
+NO_COMMENT = {"shared/manifest.json", "shared/provenance/legacy-map.json"}
 # Files moved byte-for-byte from kapa_edu_1/2 keep their original bytes and header policy.
 LEGACY_MAP = ROOT / "shared" / "provenance" / "legacy-map.json"
 
@@ -31,7 +33,7 @@ LEGACY = legacy_paths()
 
 
 def exempt(relative: Path) -> bool:
-    if relative.as_posix() in HEADER_EXEMPT or relative.suffix.lower() in BINARY | NO_COMMENT:
+    if relative.as_posix() in HEADER_EXEMPT or relative.suffix.lower() in BINARY or relative.as_posix() in NO_COMMENT:
         return True
     if relative.as_posix() in LEGACY:
         return True
