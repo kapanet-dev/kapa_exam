@@ -59,6 +59,8 @@ NEW_RULES = {
     'adapter': lambda p: re.fullmatch(
         r'(?:(?:first|second)/tools/(?:build|optimize_figures|ci_layout_check|ci_tests_supervise)'
         r'|shared/tools/(?:exam_layout|build_exam|test_exam_layout))\.py', p) is not None,
+    # CI exemption for byte-preserved migration files (diff policy and whitespace) and its tests.
+    'migration-ci': lambda p: p in ('shared/tools/migration_exempt.py', 'shared/tools/test_migration_exempt.py'),
     # Producer tools and their inputs moved from _orchestrator (one row each in ORIGIN_PATH).
     'publishing': lambda p: p.startswith('publishing/'),
     # Files written for kapa_exam under publishing/ (no _orchestrator origin).

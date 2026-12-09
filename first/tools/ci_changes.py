@@ -32,6 +32,11 @@ def ci_base_script():
     return sibling if sibling.exists() else Path(__file__).resolve().parents[2] / 'shared' / 'tools' / 'ci_base.sh'
 
 
+def migration_exempt_script():
+    sibling = Path(__file__).with_name('migration_exempt.py')
+    return sibling if sibling.exists() else Path(__file__).resolve().parents[2] / 'shared' / 'tools' / 'migration_exempt.py'
+
+
 def exam_prefix(root=None):
     return subprocess.check_output(['git', 'rev-parse', '--show-prefix'], cwd=root or ROOT, text=True).strip()
 
@@ -77,9 +82,19 @@ def original_path(path):
     return path == 'answers/answers.csv' or (re.fullmatch(r'[^/]+/[0-9]+/.+', path) is not None and not overlay_path(path))
 
 
-def changed_paths(revision):
+def changed_paths(revision, *, migration=False):
+    """Exam-relative changed paths of BASE..HEAD.
+
+    With migration=True, repository paths that the legacy migration preserved byte for byte
+    are left out first (shared/tools/migration_exempt.py; absent in a standalone checkout).
+    """
     result = subprocess.check_output(['git', 'diff', '--no-renames', '--name-only', '-z', revision], cwd=ROOT)
     paths = result.decode('utf-8').rstrip('\0').split('\0') if result else []
+    script = migration_exempt_script()
+    if migration and paths and script.exists():
+        base, head = revision.split('..', 1)
+        exempt = runpy.run_path(str(script))['exempt_paths'](ROOT, base, head, paths)
+        paths = [path for path in paths if path not in exempt]
     return exam_paths(paths, exam_prefix())
 
 
@@ -202,7 +217,8 @@ def review_policy(paths, baseline, default_bound, *, enforce_pr_unit=True):
         _check_pr_unit(lower, entries)
     if not default_bound:
         return
-    endpoint_paths = lower | ({p.casefold() for p in changed_paths(f'{baseline}..HEAD')} if baseline else set())
+    endpoint_paths = lower | ({p.casefold() for p in changed_paths(f'{baseline}..HEAD', migration=True)}
+                              if baseline else set())
     if common_round and _context_refresh_round(endpoint_paths) != common_round:
         raise SystemExit('Common-file correction may only touch 00.tex and accepted ledgers of the same round')
     ledgers = {path.rsplit('.', 1)[0] + '.yaml' for path in endpoint_paths
@@ -262,6 +278,7 @@ def main():
     start = resolved['base']
     all_checks = resolved['all'] == 'true'
     paths = []
+    revision = None
     pull_request = event == 'pull_request'
     head = (os.environ.get('CI_PR_HEAD') if pull_request else None) or 'HEAD'
     if not start and pull_request and os.environ.get('CI_TARGET_BRANCH'):
@@ -270,18 +287,21 @@ def main():
         try:
             if pull_request:
                 start = subprocess.check_output(['git', 'merge-base', start, head], cwd=ROOT, text=True).strip()
-            paths = changed_paths(f'{start}..{head}')
+            revision = f'{start}..{head}'
+            paths = changed_paths(revision)
         except (OSError, subprocess.CalledProcessError, UnicodeError) as exc:
             raise SystemExit(f'Cannot enforce original/overlay isolation: {exc}') from exc
     elif event == 'push' and os.environ.get('CI_TARGET_BRANCH'):
         before = os.environ.get('CI_BEFORE', '')
         if not before or set(before) != {'0'}:
             raise SystemExit('Cannot enforce original/overlay isolation without the push base')
-        paths = changed_paths(f"{resolved['whitespace_base']}..HEAD")
+        revision = f"{resolved['whitespace_base']}..HEAD"
+        paths = changed_paths(revision)
     if event == 'push' and start and all_checks:
         # For force-pushes, compare what was actually replaced, not just the fork point.
         start = os.environ['CI_BEFORE']
-        paths = changed_paths(f'{start}..HEAD')
+        revision = f'{start}..HEAD'
+        paths = changed_paths(revision)
     # A manual validation run checks merged state, but does not represent a PR diff.
     target = os.environ.get('CI_TARGET_BRANCH')
     default = os.environ.get('CI_DEFAULT_BRANCH')
@@ -289,7 +309,13 @@ def main():
         raise SystemExit('CI_DEFAULT_BRANCH is required with CI_TARGET_BRANCH')
     protect_index()
     baseline = os.environ.get('CI_BASE') if pull_request and start else start
-    review_policy(paths, baseline, validate_bound_tree(target, default), enforce_pr_unit=pull_request)
+    # Files the legacy migration preserved byte for byte are not edits to review; every
+    # other path (new, intentionally changed or edited later) keeps the full policy.
+    try:
+        policy_paths = changed_paths(revision, migration=True) if revision else paths
+    except (OSError, subprocess.CalledProcessError, UnicodeError, ValueError, RuntimeError) as exc:
+        raise SystemExit(f'Cannot enforce original/overlay isolation: {exc}') from exc
+    review_policy(policy_paths, baseline, validate_bound_tree(target, default), enforce_pr_unit=pull_request)
     flags = classify(paths, all_checks, ledger_only_pr=(
         pull_request and os.environ.get('CI_LEDGER_ONLY') == 'true'))
     with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:

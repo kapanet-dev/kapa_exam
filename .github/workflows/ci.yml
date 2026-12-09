@@ -87,7 +87,8 @@ jobs:
           if [ "$base" = "$(git rev-parse HEAD)" ]; then
             echo 'Whitespace check skipped: no new commits (rewind or unchanged HEAD).'
           else
-            git diff --check "$base" HEAD -- . ':(exclude)first' ':(exclude)second'
+            # Files the legacy migration preserved byte for byte are exempt (see the helper).
+            python -I -B shared/tools/migration_exempt.py check-whitespace "$base" -- . ':(exclude)first' ':(exclude)second'
           fi
       - name: Check whole working tree
         run: python -I -B first/tools/ci_integrity.py

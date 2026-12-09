@@ -23,9 +23,9 @@
  "counts": {
   "mapped_rows": 5092,
   "mapped_new_paths": 5072,
-  "intentional_changes": 5,
+  "intentional_changes": 7,
   "dropped": 22,
-  "declared_new": 1004
+  "declared_new": 1006
  },
  "mapped": [
   {
@@ -47176,9 +47176,9 @@
    "old_blob_oid": "c061e915c60e8b26da86f159624b9077241aa5cf",
    "old_bytes_sha256": "0b6332407ee1527bafc90306eba1ec981ac421491e2480f5357ec38662331d76",
    "new_path": "first/tools/ci_changes.py",
-   "new_blob_oid": "92daddd96c73ca20e2903889dde39c77e28b7758",
-   "new_bytes_sha256": "e03ba376f0dc98322a9359879d101238a4689b40942934020631e994a3d56f70",
-   "intentional_change": "관문 2 레이아웃 어댑터: git diff 저장소 경로를 시험 상대 경로로 대응(shared/tools→tools/, shared/latex→latex/, 다른 시험·publishing/ 제외), ci_base.sh를 shared/tools/에서 찾음, 기준 대장 조회를 rev:./path(시험 루트 상대)로. 단독 checkout(접두 없음)에서는 동작 불변"
+   "new_blob_oid": "d1692a729e9b05aad751a2d697bd6cfceb673304",
+   "new_bytes_sha256": "4bcc44b609ffb90f25bbe4ec239e4c5c8684cd802547cfa3b6f7f63d9e1a3cb9",
+   "intentional_change": "관문 2 레이아웃 어댑터: git diff 저장소 경로를 시험 상대 경로로 대응(shared/tools→tools/, shared/latex→latex/, 다른 시험·publishing/ 제외), ci_base.sh를 shared/tools/에서 찾음, 기준 대장 조회를 rev:./path(시험 루트 상대)로. 단독 checkout(접두 없음)에서는 동작 불변 / PR #3 CI: 원문·overlay 격리 정책을 적용할 변경 경로에서 이행이 바이트 그대로 옮긴 파일(legacy-map mapped 행, old==new blob, intentional_change 없음, head blob 일치)을 shared/tools/migration_exempt.py 로 제외. 그 밖의 경로(신규·의도적 변경·이후 수정)는 전체 정책 유지, 검사 선택(classify)은 모든 경로 사용"
   },
   {
    "old_repo": "kapa_edu_1",
@@ -47227,8 +47227,9 @@
    "old_blob_oid": "a15e687963316f5dc4cd7723917b160fb403f8e6",
    "old_bytes_sha256": "c869770a9ffe309b55ae1abdbf50afa56a7f0d5bb0573b938ff06611ef6109e6",
    "new_path": "first/tools/ci_whitespace.sh",
-   "new_blob_oid": "a15e687963316f5dc4cd7723917b160fb403f8e6",
-   "new_bytes_sha256": "c869770a9ffe309b55ae1abdbf50afa56a7f0d5bb0573b938ff06611ef6109e6"
+   "new_blob_oid": "0fa59abc3f8ff7630a1b225d3e4ccc7002291279",
+   "new_bytes_sha256": "1b83ede0329e6e713d728a5c4208af02f2350e3cded1938c8ce1f7dc7673d857",
+   "intentional_change": "이행 2단계 PR #3 CI: git diff --check 를 shared/tools/migration_exempt.py check-whitespace 로 실행해 이행이 바이트 그대로 옮긴 파일(legacy-map mapped 행, old==new blob, intentional_change 없음, head blob 일치)만 제외. 신규·의도적 변경·이후 수정 파일은 그대로 검사, 빈 트리 기준의 기존 제외 목록 유지, 도우미가 없는 단독 checkout 에서는 종전 동작"
   },
   {
    "old_repo": "kapa_edu_1",
@@ -50810,8 +50811,9 @@
    "old_blob_oid": "a42808480e5a0840e7d467bc9d2ec36df7ff63fb",
    "old_bytes_sha256": "529acdf1dc836f7e2a7f278946d56597494160b91d993b7ea42664ec23c94f69",
    "new_path": "second/tools/ci_whitespace.sh",
-   "new_blob_oid": "a42808480e5a0840e7d467bc9d2ec36df7ff63fb",
-   "new_bytes_sha256": "529acdf1dc836f7e2a7f278946d56597494160b91d993b7ea42664ec23c94f69"
+   "new_blob_oid": "17655db801163b5ba93773332ac25b070eb3a300",
+   "new_bytes_sha256": "032b6aba875945a191ce559542b38a910b41e0021075187bf4f42e7949791e6e",
+   "intentional_change": "이행 2단계 PR #3 CI: git diff --check 를 shared/tools/migration_exempt.py check-whitespace 로 실행해 이행이 바이트 그대로 옮긴 파일(legacy-map mapped 행, old==new blob, intentional_change 없음, head blob 일치)만 제외. 신규·의도적 변경·이후 수정 파일은 그대로 검사, 빈 트리 기준의 기존 제외 목록 유지, 도우미가 없는 단독 checkout 에서는 종전 동작"
   },
   {
    "old_repo": "kapa_edu_2",
@@ -51146,7 +51148,7 @@
   {
    "path": ".github/workflows/ci.yml",
    "category": "base",
-   "reason": "기준 커밋 뼈대 파일, 수정: 관문 1 오프라인 검사 단계 추가"
+   "reason": "기준 커밋 뼈대 파일, 수정: 관문 1 오프라인 검사 단계 추가, 공유 작업 공백 검사를 shared/tools/migration_exempt.py check-whitespace 로 실행(이행 보존 파일 제외)"
   },
   {
    "path": ".github/workflows/codex-gate.yml",
@@ -56134,9 +56136,19 @@
    "reason": "관문 2 레이아웃 어댑터 본체: 바이트 불변 shared 도구를 시험 shim 이름공간에서 실행, build.py 는 manifest 해시 확인 후 shared/latex 를 TEXINPUTS·사전 검사에 연결"
   },
   {
+   "path": "shared/tools/migration_exempt.py",
+   "category": "migration-ci",
+   "reason": "PR #3 CI: 이행이 바이트 그대로 옮긴 파일만 diff 정책·공백 검사에서 제외하는 도우미(legacy-map mapped 행 old==new blob, intentional_change 없음, head blob 일치; 기준에 map 이 있으면 기준의 map 사용)"
+  },
+  {
    "path": "shared/tools/test_exam_layout.py",
    "category": "adapter",
    "reason": "관문 2 어댑터 테스트(TeX 불필요)"
+  },
+  {
+   "path": "shared/tools/test_migration_exempt.py",
+   "category": "migration-ci",
+   "reason": "migration_exempt.py 테스트(이행 모양 diff 통과, 매핑 파일 수정 시 정책 실패, 신규 파일 공백 실패, 의도적 변경 비면제)"
   },
   {
    "path": "shared/tools/verify_legacy_map.py",

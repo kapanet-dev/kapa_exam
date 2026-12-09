@@ -8,6 +8,8 @@ import os
 from pathlib import Path
 import runpy
 import subprocess
+import sys
+import types
 import unittest
 from unittest import mock
 
@@ -81,9 +83,14 @@ class BuildShimTests(unittest.TestCase):
         self.assertTrue(seen['TEXINPUTS'].endswith(separator))
 
     def test_other_shims_use_exam_root(self):
+        # Layout only: optimize_figures.py imports Pillow at module level, which CI does not
+        # install (nor did the old repositories' CI). A stub PIL keeps this test offline.
+        pil = types.ModuleType('PIL')
+        pil.Image = types.ModuleType('PIL.Image')
         for exam in exam_layout.EXAMS:
             with self.subTest(exam=exam):
-                self.assertEqual(shim(exam, 'optimize_figures.py')['ROOT'], REPO / exam)
+                with mock.patch.dict(sys.modules, {'PIL': pil, 'PIL.Image': pil.Image}):
+                    self.assertEqual(shim(exam, 'optimize_figures.py')['ROOT'], REPO / exam)
                 for name in ('ci_layout_check.py', 'ci_tests_supervise.py'):
                     self.assertEqual(Path(shim(exam, name)['__file__']).resolve().parents[1], REPO / exam)
 
