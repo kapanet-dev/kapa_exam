@@ -25,7 +25,7 @@
   "mapped_new_paths": 5072,
   "intentional_changes": 5,
   "dropped": 22,
-  "declared_new": 35
+  "declared_new": 37
  },
  "mapped": [
   {
@@ -51209,6 +51209,11 @@
    "reason": "기준 커밋 뼈대 파일(변경 없음)"
   },
   {
+   "path": "changes/step2-gate2.md",
+   "category": "changes",
+   "reason": "관문 2 변경 조각"
+  },
+  {
    "path": "changes/step2-shadow.md",
    "category": "changes",
    "reason": "이번 변경의 변경 기록 조각"
@@ -51272,6 +51277,11 @@
    "path": "shared/provenance/ASSIGNMENT.md",
    "category": "provenance",
    "reason": "이행 2단계 배정표"
+  },
+  {
+   "path": "shared/provenance/GATE2.md",
+   "category": "provenance",
+   "reason": "관문 2 기록: 어댑터 방식, CI 구성, 실제 조판 PDF 비교 결과, MCP 변경 목록"
   },
   {
    "path": "shared/provenance/legacy-map.json",

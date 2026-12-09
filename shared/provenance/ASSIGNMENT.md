@@ -59,23 +59,27 @@
 
 legacy-map의 `declared_new`에 범주와 사유를 적었습니다. 범주는 `base`(기준 커밋의 뼈대 파일, 병합으로 수정 가능), `manifest`, `provenance`(이 디렉터리와 검증기), `readme`, `skill-entry`, `changes`뿐이며, 검증기는 이 밖의 파일이 생기면 실패합니다.
 
-## 관문 2 어댑터 필요 (이번 단계에서 고치지 않음)
+## 관문 2 어댑터 (처리 결과)
 
-| 위치 | 깨지는 가정 |
-|---|---|
-| `shared/tools/build.py` | `ROOT = parent.parent`(이제 `shared/`)에서 `subjects.json`, 과목 디렉터리, `latex/`(`TEXINPUTS`, `ROOT/'latex'/'kapa-exam.sty'` 사전 검사)를 찾음. 시험 루트와 `shared/latex/`를 분리해 넘기는 어댑터 필요. 바이트를 바꾸면 MCP `_BUILD_HASHES`도 바뀜 |
-| `shared/tools/test_build.py` | `from . import build`/`import build`와 `ROOT/latex` 구조 가정 |
-| `shared/tools/optimize_figures.py` | `ROOT.glob('*/*/figures/*.png')`가 `shared/` 기준이라 대상 0건 |
-| `shared/tools/ci_tests.sh`, `ci_tests_supervise.py`, `ci_layout_check.py`, `test_ci_discovery.py` | 저장소 루트의 `tools/`를 전제(`-s tools -t .`, `from tools import …`, cwd 상대 `tools/ci_tests_supervise.py`). 세 디렉터리(`first/tools`, `second/tools`, `shared/tools`) 테스트 탐색 어댑터 필요 |
-| `first/tools/build_revised.py` | `runpy.run_path(TOOLS / 'build.py')` — `build.py`가 `shared/tools/`로 이동 |
-| `first/tools/test_revised.py` | `from . import build` — 같은 이유 |
-| `first/tools/ci_changes.py`, `second/tools/ci_changes.py`와 테스트 | 저장소 루트 기준 경로 분류(`latex/`, `tools/build.py`, `subjects.json`, `.gitattributes`, `latex/kapa-exam.sty`)와 `cwd=ROOT` git 호출. `first/`·`second/`·`shared/` 접두 분류와 "shared 변경 = 양쪽 검사" 규칙 필요 |
-| `first/tools/ci_integrity.py`, `ci_whitespace.sh`(양쪽) | 저장소 전체 `git status`/diff 기준. 루트 CI에서 시험별로 호출하는 방식 정리 필요 |
-| 구 `.github/workflows/ci.yml`(폐기) | 시험별 검사(validate `--write-status`·`revised_index --check`·`apply_answers --check`·단위 테스트·빌드 구문 검사·생성물 동일성)를 루트 `ci.yml`의 first/second/shared 경로별 필수 결과로 재구성 |
-| `first/tools/validate.py`·`apply_answers.py`·`revised_*`·`validate_revised.py`, `second/tools/validate.py` | 시험 디렉터리를 루트로 써서 그 자리에서 동작함(그림자 브랜치에서 `first/tools/validate.py` 오류 0·경고 1,072, `second/tools/validate.py` 오류 0 확인). `SKIP`의 `latex`는 이제 무의미. 어댑터 불필요하나 관문 2에서 재확인 |
-| `first/tools/pipeline/gen1.py`, `second/tools/pipeline/gen2.py` | `from mdtex import …`(같은 디렉터리) — 유지됨. 공통 `qnet_fetch.py`·`rhwp_pages.py`는 `shared/tools/pipeline/`에 있으므로 문서의 실행 경로 갱신 필요 |
-| kapa_mcp `render.py` `_BUILD_HASHES`(578, 766)·`render.py:817` 상대경로, `readers.py`의 `repo = f"kapa_edu_{exam}"`, `setup.py`, `upstream_pins.json` | §5: 두 레이아웃 어댑터로 명시 갱신·검토. `build.py` 바이트는 불변이라 해시값 자체는 유지 |
-| 문서 내 상대 경로 | `first/README.md`·`second/README.md`·`first/AGENTS.md`·`second/AGENTS.md`·`skills/kapa-practice-set/SKILL.md`·시험별 스킬 안내의 `tools/`·`latex/`·`docs/` 경로와 배지·구 저장소 링크 |
+관문 1 시점에 깨지는 가정으로 기록한 항목과 관문 1 검토에서 추가된 항목(†)의 처리 결과입니다. 방식·CI·조판 비교·MCP 변경 목록은 [GATE2.md](GATE2.md)에 있습니다. 매핑 파일을 고친 경우 legacy-map 행에 `intentional_change`로 사유를 기록했습니다.
+
+| 위치 | 깨지는 가정 | 처리 |
+|---|---|---|
+| `shared/tools/build.py` | `ROOT = parent.parent`(이제 `shared/`)에서 `subjects.json`, 과목 디렉터리, `latex/`(`TEXINPUTS`, `ROOT/'latex'/'kapa-exam.sty'` 사전 검사)를 찾음 | 바이트 불변. 시험 shim `first·second/tools/build.py` + `shared/tools/exam_layout.py`(TEXINPUTS·사전 검사를 `shared/latex`로), 진입점 `shared/tools/build_exam.py --exam` |
+| `shared/tools/test_build.py` | `from . import build`와 `ROOT/latex` 구조 가정 | 무수정. `shared/`에서 실행하면 `ROOT/latex` = `shared/latex`라 그대로 통과 |
+| `shared/tools/optimize_figures.py` | `ROOT.glob('*/*/figures/*.png')`가 `shared/` 기준 | 바이트 불변. 시험 shim `first·second/tools/optimize_figures.py` |
+| `shared/tools/ci_tests.sh`, `ci_tests_supervise.py`, `ci_layout_check.py`, `test_ci_discovery.py` | 저장소 루트의 `tools/` 전제 | 바이트 불변. 시험 shim(`ci_tests_supervise.py`·`ci_layout_check.py`)으로 각 시험 디렉터리에서 `bash ../shared/tools/ci_tests.sh`, `shared/`에서 `bash tools/ci_tests.sh` |
+| `first/tools/build_revised.py` | `runpy.run_path(TOOLS / 'build.py')` | 무수정(시험 shim이 같은 경로에 있음) |
+| `first/tools/test_revised.py` | `from . import build`; † `:1872` fixture가 자기 디렉터리의 `ci_base.sh`를 복사, `.gitignore`·`.gitattributes`·이슈 양식 위치 | `from . import build`는 shim으로 해결. fixture·양식 위치만 의도적 변경 |
+| `first/tools/ci_changes.py`, `second/tools/ci_changes.py` | 저장소 루트 기준 경로 분류와 `cwd=ROOT` git 호출; † `Path(__file__).with_name('ci_base.sh')`(first `:218`, second `:39`) | 의도적 변경: 저장소 경로→시험 상대 경로 대응(`shared/` 변경 = 양쪽 전체 검사), `ci_base.sh`를 `shared/tools/`에서 찾음, 기준 대장 `rev:./path` |
+| `first/tools/validate_revised.py` | `--default-bound`의 변경 대장 diff가 저장소 경로를 돌려줌 | 의도적 변경: `git diff --relative` |
+| `first/tools/ci_integrity.py`, `ci_whitespace.sh`(양쪽) | 저장소 전체 `git status`/diff 기준 | 무수정. 생성물 검사는 저장소 루트에서 `first/docs/…` 인자로, 공백 검사는 시험 디렉터리에서 실행(빈 트리 대체 경로의 제외 목록이 시험 상대) |
+| 구 `.github/workflows/ci.yml`(폐기) | 시험별 검사 재구성 | 루트 `ci.yml`: `first-pr-impact`·`shared`·`first`·`second` 잡, 필수 집계 `validate` |
+| `first/tools/validate.py`·`apply_answers.py`·`revised_*`, `second/tools/validate.py` | 시험 디렉터리를 루트로 사용 | 재확인: 오류 0(1차 경고 1,072), 상태 파일 변경 없음 |
+| † `first/revised/README.md:158` | 폐기된 `tools/ci_shared_tools.py` 참조 | 의도적 변경: `first/` 기준 명령, `verify_legacy_map.py --new-only`·`exam_layout.py --check-fragments`로 대체 |
+| `first/tools/pipeline/gen1.py`, `second/tools/pipeline/gen2.py` | 공통 `qnet_fetch.py`·`rhwp_pages.py`가 `shared/tools/pipeline/`에 있음 | 남음: 문서의 실행 경로 갱신(3단계 전) |
+| kapa_mcp `render.py`·`readers.py`·`setup.py`·`upstream_pins.json` | 구 저장소 이름·레이아웃 | 범위 밖. [GATE2.md](GATE2.md) §5 변경 목록 |
+| 문서 내 상대 경로 | `first·second/README.md`·`AGENTS.md`·스킬 안내의 `tools/`·`latex/`·`docs/` 경로와 배지·구 저장소 링크 | 남음(3단계 전). 시험 디렉터리 기준 `tools/…` 명령은 shim으로 동작 |
 
 ## 그 밖의 후속 확인
 

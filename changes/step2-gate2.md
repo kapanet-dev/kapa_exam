@@ -1,0 +1,1 @@
+- 이행 2단계 관문 2(kapa_exam 쪽): 바이트 불변 `shared/tools/build.py`를 시험별로 실행하는 레이아웃 어댑터(`shared/tools/exam_layout.py`, `build_exam.py --exam`, `first|second/tools/` shim)를 추가하고, 루트 CI를 `first`·`second`·`shared` 잡과 필수 집계 `validate`로 재구성했습니다. 구 저장소와 새 레이아웃의 실제 조판 PDF 9건이 SHA-256까지 같았습니다(`shared/provenance/GATE2.md`).
