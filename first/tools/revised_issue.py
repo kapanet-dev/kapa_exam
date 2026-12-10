@@ -160,7 +160,10 @@ def render(qid, ledger, original, revised, subject_name):
     old_body = _body(original)
     lines = [f'# [개정] {title_subject} 제{rnd}회 {number}번', '', f'- 문항 ID: `{qid}`',
              f'- 출처: 한국산업인력공단 Q-Net, 제{rnd}회 {title_subject} {number}번',
-             f'- 기준일: {ledger["as_of"]}', f'- 검토 상태: `{ledger["review_state"]}`',
+             f'- 기준일: {ledger["as_of"]}',
+             f'- 기준 시점: 원문은 출제 당시의 문구·공식 정답을 그대로 보존합니다. 개정안은 기준일 {ledger["as_of"]} '
+             '현재의 최신 법령·판례·기준에 따르며, 그 이후의 변경은 반영되지 않았을 수 있습니다.',
+             f'- 검토 상태: `{ledger["review_state"]}`',
              f'- 개정 번호: {ledger["revision"]}', f'- 내용 SHA-256: `{ledger["content_sha256"]}`',
              '- 제안 라벨: ' + ', '.join(labels)]
     # The CLI renders only after load_overlay has confirmed the CSV match.

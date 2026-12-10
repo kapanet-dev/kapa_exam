@@ -8,6 +8,13 @@ def _line(text):
     return r'\par\noindent{\small ' + text + r'}\par\nopagebreak'
 
 
+# Owner rule (2026-12-10); canonical wording: revised/README.md "원본과 개정 문항의 기준 시점".
+REVISED_NOTICE = ('개정판: 개정 문항은 문항마다 표시한 기준일 현재의 최신 법령·판례·기준에 따라 수정했으며, '
+                  '그 이후의 변경은 반영되지 않았을 수 있습니다. 「원문 유지」 문항은 기준일 현재 원문·원정답이 '
+                  '그대로 유효하다고 판단한 문항이고, 「현행 기준 미검토」 문항은 출제 당시의 원문·원정답입니다.')
+PREVIEW_NOTICE = ' 미승인 미리보기에는 검토가 끝나지 않은 초안·제안이 포함됩니다.'
+
+
 def _import(relative):
     return r'\subimport{../%s/}{%s}' % (relative.parent.as_posix(), relative.name)
 
@@ -43,7 +50,8 @@ def revised_wrapper(root, rd, noanswers, name, ledgers, *, preview=False):
     has_citations = False
     answer_citations = (None if noanswers else runpy.run_path(
         str(Path(__file__).with_name('validate_revised.py')))['answer_citations'])
-    body = [r'\section*{제%s회 감정평가사 시험 — %s (%s)}' % (rd.name, name, title)]
+    body = [r'\section*{제%s회 감정평가사 시험 — %s (%s)}' % (rd.name, name, title),
+            r'\noindent{\small ' + REVISED_NOTICE + (PREVIEW_NOTICE if preview else '') + r'}\par\medskip']
     for original, entry in resolve_round(root, rd, ledgers, preview=preview):
         if original.stem == '00':
             body.append(_import(original))
@@ -65,7 +73,7 @@ def revised_wrapper(root, rd, noanswers, name, ledgers, *, preview=False):
             changes = ', '.join(label for key, label in labels if key in targets)
             body.append(_line(r'\textbf{개정(기준일 %s)} — 원본 대비 변경: %s%s' % (day, changes, mark)))
         else:
-            body.append(_line(f'원문 유지(검토 기준일 {day})'))
+            body.append(_line(f'원문 유지(기준일 {day} 현재 원문·원정답 유효){mark}'))
         if status == 'revised':
             # Shared figures remain in the original round; no duplicate assets in the overlay.
             body.extend([r'\begingroup', r'\graphicspath{{../%s/}}' % original.parent.as_posix(),

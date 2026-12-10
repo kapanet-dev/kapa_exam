@@ -20,7 +20,7 @@ Q-Net(한국산업인력공단)에 공개된 **감정평가사 제1차 시험** 
 ## 바로 공부하기
 
 1. 빌드 없이 GitHub에서 [민법 제37회 1번](civil_law/37/01.tex)을 열어 문항과 보기를 읽습니다. LaTeX 원문이며 파일 끝의 `\answer{2}`가 전사된 최종정답입니다. 전체 정답은 [정답표](answers/answers.csv)에서도 확인할 수 있습니다.
-2. 원본은 당시 시험과 공식 정답을 보존합니다. 개정판은 기준일에 맞춰 판단하거나 문구·정답을 바꿀 수 있는 별도 자료입니다. [개정판 안내](revised/README.md)와 `revised/<과목>/<회차>/NN.yaml` 대장에서 상태·기준일·근거·검토자를 확인하고, 수정 문안이 있으면 같은 위치의 `NN.tex`를 봅니다. 모든 문항이 개정 완료된 것은 아닙니다.
+2. **원본 문항은 출제 당시의 문구와 공식 정답을 그대로 보존하며, 현행 법령·판례·기준과 다를 수 있습니다. 개정 문항은 개정 시점(기준일 `as_of`)의 최신 법령·판례·기준에 따라 수정했으며, 그 이후의 변경은 반영되지 않았을 수 있습니다.** 자세한 기준과 조판 표시는 [원본과 개정 문항의 기준 시점](revised/README.md#원본과-개정-문항의-기준-시점)을 보세요. [개정판 안내](revised/README.md)와 `revised/<과목>/<회차>/NN.yaml` 대장에서 상태·기준일·근거·검토자를 확인하고, 수정 문안이 있으면 같은 위치의 `NN.tex`를 봅니다. 모든 문항이 개정 완료된 것은 아닙니다.
 3. 파일 상단 `%% source:`의 게시글 번호와 파일명을 [출처 목록](docs/SOURCES.md)에서 찾아 Q-Net 원본 시험지와 정답표를 확인하세요. 전사 오류가 있을 수 있습니다.
 4. 개정판의 독립 에이전트 검토는 사람의 표본 검수와 다릅니다. 검토 기준과 기록은 [개정판 안내](revised/README.md), 진행 논의는 [kapa_exam Issues](https://github.com/kapanet-dev/kapa_exam/issues)에서 합니다(이전 논의는 구 저장소의 보관된 [개정판 추적 이슈](https://github.com/kapanet-dev/kapa_edu_1/issues/2)). 오류는 문항 경로와 근거를 적어 [kapa_exam Issues](https://github.com/kapanet-dev/kapa_exam/issues)에 제보해 주세요.
 
@@ -268,7 +268,7 @@ if [ -d "$repo" ] && [ ! -e "$repo.saved" ]; then mv "$repo" "$repo.saved"; fi
 
 ## 개정판
 
-현행 기준을 검토한 문항은 원본과 별도로 관리합니다. [개정판 대장·근거 형식](revised/README.md)과 [작업 규칙](AGENTS.md#개정판revised-작업-규칙)을 확인하세요. `python tools/build_revised.py --revised civil_law/37` 로 개정판 회차를 별도 조판합니다. [연습문제 조판 skill](../skills/kapa-practice-set/SKILL.md)은 초안입니다. 검증기는 구조와 근거의 존재·형식만 확인합니다. 법적 정확성, 실질적 정답 유일성, 출제 의도·난이도는 독립 검토와 문항별 이슈 검토에서 판단합니다.
+현행 기준을 검토한 문항은 원본과 별도로 관리합니다. 원본은 출제 당시 기준, 개정 문항은 기준일 `as_of` 현재의 최신 기준을 따릅니다([기준 시점](revised/README.md#원본과-개정-문항의-기준-시점)). 원본 조판 PDF와 개정판 조판 PDF에는 이 기준이 회차 제목 아래와 문항별 표시로 인쇄됩니다. [개정판 대장·근거 형식](revised/README.md)과 [작업 규칙](AGENTS.md#개정판revised-작업-규칙)을 확인하세요. `python tools/build_revised.py --revised civil_law/37` 로 개정판 회차를 별도 조판합니다. [연습문제 조판 skill](../skills/kapa-practice-set/SKILL.md)은 초안입니다. 검증기는 구조와 근거의 존재·형식만 확인합니다. 법적 정확성, 실질적 정답 유일성, 출제 의도·난이도는 독립 검토와 문항별 이슈 검토에서 판단합니다.
 
 ## CI
 

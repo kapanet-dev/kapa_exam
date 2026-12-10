@@ -20,7 +20,8 @@ Q-Net(한국산업인력공단)에 공개된 **감정평가사 제2차 시험** 
 
 1. 빌드 없이 GitHub에서 [감정평가실무 제19회](appraisal_practice/19/)를 열고 [공통 유의사항](appraisal_practice/19/00.tex)과 [문제 1](appraisal_practice/19/01.tex)을 차례로 읽습니다. 파일은 LaTeX 원문입니다. 공통 유의사항은 과목·회차마다 확인하세요.
 2. 배점은 문제 본문과 파일 상단의 `points` 메타데이터에서 확인합니다. **공식 정답은 제공되지 않으며**, 이 저장소에도 정답·해설이 없습니다.
-3. 파일 상단 `%% source:`의 게시글 번호와 파일명을 [출처 목록](docs/SOURCES.md)에서 찾아 Q-Net 원본 시험지와 대조하세요. 변환 오류가 있을 수 있습니다. 오류는 문제 경로와 근거를 적어 [kapa_exam Issues](https://github.com/kapanet-dev/kapa_exam/issues)에 제보해 주세요.
+3. **모든 문제는 원본입니다.** 출제 당시의 문구를 그대로 보존하며, 현행 법령·판례·기준과 다를 수 있습니다. 2차 시험에는 개정판(현행화) 대장이 없으며, 조판 PDF의 회차 제목 아래에도 이 안내가 인쇄됩니다. 1차의 원본·개정 기준은 [원본과 개정 문항의 기준 시점](../first/revised/README.md#원본과-개정-문항의-기준-시점)을 보세요.
+4. 파일 상단 `%% source:`의 게시글 번호와 파일명을 [출처 목록](docs/SOURCES.md)에서 찾아 Q-Net 원본 시험지와 대조하세요. 변환 오류가 있을 수 있습니다. 오류는 문제 경로와 근거를 적어 [kapa_exam Issues](https://github.com/kapanet-dev/kapa_exam/issues)에 제보해 주세요.
 
 ## 자료 출처와 이용 조건
 - 기출문제: Q-Net 감정평가사 › 기출문제 내려받기 <https://www.q-net.or.kr/cst003.do?id=cst00309&gSite=L&gId=60>

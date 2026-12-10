@@ -3,6 +3,10 @@ name: 개정 제안
 description: 법령·판례·제도·회계기준·용어가 바뀐 기출문항 하나의 개정을 제안합니다.
 title: "[개정] <과목명> 제<회차>회 <번호>번"
 body:
+  - type: markdown
+    attributes:
+      value: |
+        **기준 시점**: 원본 문항은 출제 당시의 문구와 공식 정답을 그대로 보존하며 바꾸지 않습니다. 개정안은 아래 검토 기준일(`as_of`) 현재의 최신 법령·판례·기준에 따라 작성하며, 그 이후의 변경은 반영되지 않을 수 있습니다. 자세한 기준: [원본과 개정 문항의 기준 시점](https://github.com/kapanet-dev/kapa_exam/blob/main/first/revised/README.md#원본과-개정-문항의-기준-시점)
   - type: input
     id: question
     attributes:
