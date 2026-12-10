@@ -1,0 +1,217 @@
+{
+ "schema": "kapa-exam-release/1",
+ "release": "v2",
+ "description": "마지막 공개판(v2) 기록: kapa_exam d055672에서 --release next로 빌드해 2026-12-10(UTC) 업로드한 HF 커밋의 모든 파일 SHA-256. build_exam.py --release v2가 이 기록과 오프라인 대조한다. 설명: publishing/hf-exam/BUILD.md",
+ "date": "2026-12-11",
+ "kapa_exam_commit": "d055672ebb9582580cc28af23f53bfb34d17449b",
+ "built_with": "python -I -B publishing/hf-exam/build_exam.py --release next --exam-commit d055672ebb9582580cc28af23f53bfb34d17449b --private-labels <private exam-topics directory>",
+ "card_templates": {
+  "publishing/hf-exam/release-v2/dataset_card_1.md": "96471fd55f3d20068cba21310bfada8939eb5cd616ecf529dcd99317a85ab349",
+  "publishing/hf-exam/release-v2/dataset_card_2.md": "a3d5386afe825780345021ffd3fadf1e220d23b7bfbad0bfe1c59edcfefec10a"
+ },
+ "supersedes": {
+  "release": "v1",
+  "record": "shared/provenance/gate3.json",
+  "revisions": {
+   "kapanet-dev/kapa-exam-1st": "ffa4df8cf4dcc317d017dee183c29537e04cb710",
+   "kapanet-dev/kapa-exam-2nd": "60dca412fc71f012335c6421f3daafe650e9ce55"
+  }
+ },
+ "verification": "익명으로 각 리비전의 파일 목록(list_repo_tree expand)을 읽고 모든 파일을 그 리비전에서 내려받아 SHA-256·크기를 쟀다. LFS 파일은 LFS sha256, 그 외 파일은 Git blob OID와 일치했다. 직전 리비전(v1) 대비 README.md·provenance.json만 바뀌었고 data/·stats/와 .gitattributes는 같은 바이트다.",
+ "platform_files": [
+  ".gitattributes"
+ ],
+ "published": {
+  "kapanet-dev/kapa-exam-1st": {
+   "revision": "b07e9da9a21aa7cfddb416a5dee0cf9d23204407",
+   "parent": "ffa4df8cf4dcc317d017dee183c29537e04cb710",
+   "created_at": "2026-12-10 15:10:22+00:00",
+   "commit_title": "Source moved to kapa_exam@d055672; cards cite kapa_exam",
+   "access": "anonymous",
+   "changed_from_parent": [
+    "README.md",
+    "provenance.json"
+   ],
+   "files": {
+    ".gitattributes": {
+     "sha256": "9e75dd981de037ec3769f24f790e126bc5a160b6871f510214e68dc70649aeeb",
+     "bytes": 2504,
+     "git_blob_oid_matches": true
+    },
+    "README.md": {
+     "sha256": "578bbcf8580441f8a89bd6001f311360f4f7bca3165870cc343bd1de30b16bba",
+     "bytes": 14931,
+     "git_blob_oid_matches": true
+    },
+    "data/original/train.parquet": {
+     "sha256": "a2bb8116d1138e3b916d14b289328a41ab44154486d14d7b82f3c908065b4d64",
+     "bytes": 614570,
+     "lfs_sha256_matches": true
+    },
+    "data/revised/train.parquet": {
+     "sha256": "1a48e17e010ed62f42243245cc19d632c90c76b51d3ac40fc88bf456464ddd2a",
+     "bytes": 725174,
+     "lfs_sha256_matches": true
+    },
+    "data/taxonomy/train.parquet": {
+     "sha256": "38cb16161889f7f37a09efa517ee292cfe4711bb1db53c87f09c56f3c6dad615",
+     "bytes": 23090,
+     "lfs_sha256_matches": true
+    },
+    "data/topic_stats/train.parquet": {
+     "sha256": "53ed4260c5061fe92b25ef52791f6ce05edb4f8eb3e3195cade898aa671bc44d",
+     "bytes": 9126,
+     "lfs_sha256_matches": true
+    },
+    "data/topic_stats_full/train.parquet": {
+     "sha256": "4d7e70ac6338971ac7d341766f834ff7fe2708194ae44f86e549bb1d77ffc76b",
+     "bytes": 10624,
+     "lfs_sha256_matches": true
+    },
+    "provenance.json": {
+     "sha256": "35bb6376c296b63da1263f83c1af8ebe277d6134158ba6e08d81692e05eef1b8",
+     "bytes": 5009,
+     "git_blob_oid_matches": true
+    },
+    "stats/1-accounting-areas.svg": {
+     "sha256": "22f055ca4bed2b7708b1ac9350b9bb85039bb38a30ecb8f03fbc2a53224482a4",
+     "bytes": 8352,
+     "git_blob_oid_matches": true
+    },
+    "stats/1-accounting-heatmap.svg": {
+     "sha256": "aa57c7dcd50f1aa4a28db36b462c603c7a8f202cb7f73ca41258c580bd220669",
+     "bytes": 113236,
+     "git_blob_oid_matches": true
+    },
+    "stats/1-appraisal_law-areas.svg": {
+     "sha256": "ea731218b5fd99c6008c8e8d84bb87f4872256f205bc6f6972a593ff5558f30f",
+     "bytes": 42991,
+     "git_blob_oid_matches": true
+    },
+    "stats/1-appraisal_law-heatmap.svg": {
+     "sha256": "25873b42bf9d41961c555b25b67daa519014e12cac48fc44ca214653e20856dc",
+     "bytes": 119026,
+     "git_blob_oid_matches": true
+    },
+    "stats/1-civil_law-areas.svg": {
+     "sha256": "4a0b08bc155babe3785fc391aa30f09cb826646caba7356ed7f59460ae61e900",
+     "bytes": 8200,
+     "git_blob_oid_matches": true
+    },
+    "stats/1-civil_law-heatmap.svg": {
+     "sha256": "a260c1938540581f2b649e8129c4d55b88fdb2d793f132d1ac8c2deca1533a70",
+     "bytes": 114310,
+     "git_blob_oid_matches": true
+    },
+    "stats/1-economics-areas.svg": {
+     "sha256": "8cbc221ff617085d45fbb1ff66187d58a8b843bfc58d7e62b6b940a44d907bc5",
+     "bytes": 12255,
+     "git_blob_oid_matches": true
+    },
+    "stats/1-economics-heatmap.svg": {
+     "sha256": "a20c779fd2d9657adf30c184061a551ce24c2b13b0cc8530050d69c1e982db73",
+     "bytes": 116128,
+     "git_blob_oid_matches": true
+    },
+    "stats/1-real_estate-areas.svg": {
+     "sha256": "587deaa3277e50f550e1aabe3563cfb85696921bf0b2f9add0d46a124337ac09",
+     "bytes": 26713,
+     "git_blob_oid_matches": true
+    },
+    "stats/1-real_estate-heatmap.svg": {
+     "sha256": "d19a3bb6d083a4cb0103ecc59c39cc72b14b8fcd4abf8ec1993c0a801944be1f",
+     "bytes": 67958,
+     "git_blob_oid_matches": true
+    },
+    "stats/REPORT.md": {
+     "sha256": "19dd5eb57ab602f99516bc16f129fd775da387f2cc99b0d294115866cd90ef54",
+     "bytes": 19870,
+     "git_blob_oid_matches": true
+    }
+   }
+  },
+  "kapanet-dev/kapa-exam-2nd": {
+   "revision": "3e4fec0e40d56269a384dbb929b12cbb23e36379",
+   "parent": "60dca412fc71f012335c6421f3daafe650e9ce55",
+   "created_at": "2026-12-10 15:10:40+00:00",
+   "commit_title": "Source moved to kapa_exam@d055672; cards cite kapa_exam",
+   "access": "anonymous",
+   "changed_from_parent": [
+    "README.md",
+    "provenance.json"
+   ],
+   "files": {
+    ".gitattributes": {
+     "sha256": "9e75dd981de037ec3769f24f790e126bc5a160b6871f510214e68dc70649aeeb",
+     "bytes": 2504,
+     "git_blob_oid_matches": true
+    },
+    "README.md": {
+     "sha256": "d474a0397ce5167e51d07fb7ce5268cf3d1ddf707a2ce863cbe510ea20deadc5",
+     "bytes": 9451,
+     "git_blob_oid_matches": true
+    },
+    "data/original/train.parquet": {
+     "sha256": "2f406d0d000e47e44b6766e5271fca76beab0ac3a1443b7dab6ab421610c4d58",
+     "bytes": 173258,
+     "lfs_sha256_matches": true
+    },
+    "data/taxonomy/train.parquet": {
+     "sha256": "38cb16161889f7f37a09efa517ee292cfe4711bb1db53c87f09c56f3c6dad615",
+     "bytes": 23090,
+     "lfs_sha256_matches": true
+    },
+    "data/topic_stats/train.parquet": {
+     "sha256": "e97ff83b787d4c2d4840a54b2027d554ab6ead7cd9cd462f4a13a410097a6ea3",
+     "bytes": 3334,
+     "lfs_sha256_matches": true
+    },
+    "data/topic_stats_full/train.parquet": {
+     "sha256": "a027f8a88f8274f6d2a9cdb725ebaa9cf68d37a1182800655808e8d56e139be0",
+     "bytes": 3727,
+     "lfs_sha256_matches": true
+    },
+    "provenance.json": {
+     "sha256": "c24be073c5d3fce5052f4aa931948d9a36883e8a147c2fcf81eab4c47836a1d2",
+     "bytes": 4292,
+     "git_blob_oid_matches": true
+    },
+    "stats/2-appraisal_practice-areas.svg": {
+     "sha256": "cb05bb6ff861d5d280c245a8615b5bb7fd1301f9992130b0c2176f7f1bdaa0e7",
+     "bytes": 16807,
+     "git_blob_oid_matches": true
+    },
+    "stats/2-appraisal_practice-heatmap.svg": {
+     "sha256": "5c15a47059ad09d38f97341a963384c111ef93a312b52d338c3bc32c8fbcc32f",
+     "bytes": 117614,
+     "git_blob_oid_matches": true
+    },
+    "stats/2-appraisal_theory-areas.svg": {
+     "sha256": "5636c9685b6e1c3c94b575a85bc57e63dc7607d5bb7e42ad7a2a408f868dcc07",
+     "bytes": 24976,
+     "git_blob_oid_matches": true
+    },
+    "stats/2-appraisal_theory-heatmap.svg": {
+     "sha256": "09760632330b1ef523dbf7a407b0aace651bd6089b3c4702293644319c39178a",
+     "bytes": 118554,
+     "git_blob_oid_matches": true
+    },
+    "stats/2-compensation_law-areas.svg": {
+     "sha256": "48a8d47f820833853b61a40bc8a354f8caf7d30859a9bf1bd8b52a64a8e83bfa",
+     "bytes": 27091,
+     "git_blob_oid_matches": true
+    },
+    "stats/2-compensation_law-heatmap.svg": {
+     "sha256": "94c65b09ae3fb11771567d917e21c6b201ec1b1296fffbab26642f2a10dfffa1",
+     "bytes": 116053,
+     "git_blob_oid_matches": true
+    },
+    "stats/REPORT.md": {
+     "sha256": "b37f48b4d55468ec66b4d0d687c726a7b92f4e64ad2c9c46f9f190f549691cbf",
+     "bytes": 14607,
+     "git_blob_oid_matches": true
+    }
+   }
+  }
+ }
+}

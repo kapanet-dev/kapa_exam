@@ -232,7 +232,7 @@
     "full_record": "shared/provenance/gate1-full.json"
   },
   "publishing": {
-    "note": "publishing/ 은 _orchestrator 에서 옮긴 시험 생산 도구다. 원본 기록: shared/provenance/publishing-origin.json. --release v1 은 마지막 공개판(구 고정 커밋 SHA 유지)과 바이트 동일해야 하며 shared/provenance/gate3.json 의 공개판 SHA-256 과 오프라인 대조한다(관문 3). --release next 는 kapanet-dev/kapa_exam 커밋과 first/·second/ 경로를 인용한다. 구 저장소 kapa_edu_1·kapa_edu_2 는 삭제되었고 빌드·검증에 필요하지 않다.",
+    "note": "publishing/ 은 _orchestrator 에서 옮긴 시험 생산 도구다. 원본 기록: shared/provenance/publishing-origin.json. --release v2 는 마지막 공개판(kapa_exam d055672 에서 빌드)과 바이트 동일해야 하며 shared/provenance/release-v2.json 의 공개판 SHA-256 과 오프라인 대조한다. 대체된 v1 공개판 기록은 shared/provenance/gate3.json(관문 3)에 남는다. --release next 는 kapanet-dev/kapa_exam 커밋과 first/·second/ 경로를 인용한다. 구 저장소 kapa_edu_1·kapa_edu_2 는 삭제되었고 빌드·검증에 필요하지 않다.",
     "origin_record": "shared/provenance/publishing-origin.json",
     "release_compat": {
       "module": "publishing/release_compat.py",
@@ -251,7 +251,7 @@
     "hf_datasets": [
       {
         "repo": "kapanet-dev/kapa-exam-1st",
-        "revision": "ffa4df8cf4dcc317d017dee183c29537e04cb710",
+        "revision": "b07e9da9a21aa7cfddb416a5dee0cf9d23204407",
         "configs": [
           "original",
           "revised",
@@ -262,7 +262,7 @@
       },
       {
         "repo": "kapanet-dev/kapa-exam-2nd",
-        "revision": "60dca412fc71f012335c6421f3daafe650e9ce55",
+        "revision": "3e4fec0e40d56269a384dbb929b12cbb23e36379",
         "configs": [
           "original",
           "taxonomy",

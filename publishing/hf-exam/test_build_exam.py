@@ -1,9 +1,9 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 """Integration tests against the release pins served from kapa_exam first/ second/, plus fail-closed unit tests.
 
-``--release v1`` must reproduce the last published release byte for byte (checked offline against
-shared/provenance/gate3.json); ``--release next`` must cite kapanet-dev/kapa_exam and never a link to
-the removed kapa_edu_1/kapa_edu_2 repositories.
+``--release v2`` must reproduce the last published release byte for byte from its pinned kapa_exam
+commit (checked offline against shared/provenance/release-v2.json); ``--release next`` must cite
+kapanet-dev/kapa_exam and never a link to the removed kapa_edu_1/kapa_edu_2 repositories.
 
 The exam sources are read from one kapa_exam commit (KAPA_EXAM_COMMIT, default HEAD) under the
 release-pin prefixes; the independent checks below resolve ``<commit>:<prefix><path>`` directly
@@ -56,7 +56,8 @@ CONFIG_COUNTS = (
     {"original": 2520, "revised": 2520, "taxonomy": 405, "topic_stats": 2211, "topic_stats_full": 2935},
     {"original": 156, "taxonomy": 405, "topic_stats": 271, "topic_stats_full": 392},
 )
-GATE3 = EXAM_REPO / "shared" / "provenance" / "gate3.json"
+GATE3 = EXAM_REPO / "shared" / "provenance" / "gate3.json"  # superseded release v1 (frozen record)
+RELEASE_V2 = EXAM_REPO / "shared" / "provenance" / "release-v2.json"
 NICKNAMES = {1: "1st", 2: "2nd"}
 TOPIC_COLUMNS = ("topic_primary_id", "topic_primary_path_ko", "topic_secondary_ids", "taxonomy_version")
 
@@ -109,11 +110,13 @@ def repos(exam_repo):
     return exam_repo, exam_repo
 
 
-def run_build(exam_repo, out, *extra, release="v1"):
+def run_build(exam_repo, out, *extra, release="next", commit=None):
+    """``next`` builds KAPA_EXAM_COMMIT; ``v2`` builds its pinned commit unless ``commit`` is given."""
     release_args = () if release is None else ("--release", release)
+    commit = commit or (build_exam.V2_EXAM_COMMIT if release == "v2" else exam_repo.commit)
     return subprocess.run(
         [sys.executable, "-I", "-B", str(HERE / "build_exam.py"), "--exam-repo", str(exam_repo.root),
-         "--exam-commit", exam_repo.commit, *release_args, *map(str, extra), "--out-1st", str(out / "output-1st"),
+         "--exam-commit", commit, *release_args, *map(str, extra), "--out-1st", str(out / "output-1st"),
          "--out-2nd", str(out / "output-2nd")], capture_output=True, text=True,
     )
 
@@ -128,10 +131,10 @@ def output(exam_repo, tmp_path_factory):
     assert run.returncode == 0, run.stderr
     proof = json.loads(receipt.read_bytes())
     assert proof["kapa_exam_commit"] == exam_repo.commit and proof["mode"] == "release-compatibility"
-    assert proof["release"] == "v1"
+    assert proof["release"] == "next"
     assert proof["legacy_map_checked_blobs"] > 0 and proof["release_source_shas"] == {
         "kapa_edu_1": PINS[0], "kapa_edu_2": PINS[1]}
-    assert json.loads(run.stdout) == {"release": "v1", "first_exam": CONFIG_COUNTS[0], "second_exam": CONFIG_COUNTS[1],
+    assert json.loads(run.stdout) == {"release": "next", "first_exam": CONFIG_COUNTS[0], "second_exam": CONFIG_COUNTS[1],
                                       "revision_counts": {"accepted": 779, "revised_tex": 0}}
     return out
 
@@ -385,7 +388,7 @@ def test_schema_rights_and_compression(output, rows):
 
 
 @pytest.mark.parametrize("exam,nickname", ((1, "1st"), (2, "2nd")))
-def test_provenance_and_config_card(output, exam, nickname):
+def test_provenance_and_config_card(exam_repo, output, exam, nickname):
     root = output / f"output-{nickname}"
     counts = CONFIG_COUNTS[exam - 1]
     card = (root / "README.md").read_text(encoding="utf-8")
@@ -393,11 +396,11 @@ def test_provenance_and_config_card(output, exam, nickname):
     assert front["license"] == "agpl-3.0" and front["language"] == ["ko"]
     assert front["configs"] == [dict(config_name=c, data_files=[dict(split="train", path=f"data/{c}/train.parquet")],
                                      **({"default": True} if c == "original" else {})) for c in counts]
-    assert PINS[exam - 1] in card
+    assert f"kapanet-dev/kapa_exam@{exam_repo.commit}" in card
     manifest = json.loads((root / "provenance.json").read_bytes())
-    assert manifest["source_shas"] == {f"kapa_edu_{exam}": PINS[exam - 1]} and manifest["counts"] == counts
+    assert manifest["source_shas"] == {"kapa_exam": exam_repo.commit} and manifest["counts"] == counts
     if exam == 1:
-        assert manifest["revised_source_sha"] == REVISED_PIN
+        assert manifest["revised_source_sha"] == exam_repo.commit
     else:
         assert "revised_source_sha" not in manifest
     payloads = {c.relative_to(root).as_posix(): sha256(c.read_bytes()).hexdigest()
@@ -691,19 +694,60 @@ def file_digests(root):
     return {p.relative_to(root).as_posix(): sha256(p.read_bytes()).hexdigest() for p in root.rglob("*") if p.is_file()}
 
 
-def test_v1_public_build_matches_published_release(public_builds):
-    published = json.loads(GATE3.read_bytes())["published"]
+def published_digests(nickname):
+    files = json.loads(RELEASE_V2.read_bytes())["published"][f"kapanet-dev/kapa-exam-{nickname}"]["files"]
+    return {name: entry["sha256"] for name, entry in files.items() if name != ".gitattributes"}
+
+
+def test_v2_public_build_matches_published_release(public_builds):
     for exam, nickname in NICKNAMES.items():
-        files = {name: entry["sha256"] for name, entry in published[f"kapanet-dev/kapa-exam-{nickname}"]["files"].items()
-                 if name != ".gitattributes"}
-        produced = file_digests(public_builds["v1"] / f"output-{nickname}")
+        files = published_digests(nickname)
+        produced = file_digests(public_builds["v2"] / f"output-{nickname}")
         if exam == 1:
             assert produced == files
         else:  # public-only withholds topic_stats_full, stats/ and provenance.json
             assert {"README.md", "data/original/train.parquet"} <= produced.keys() < files.keys()
             assert all(files[name] == digest for name, digest in produced.items())
-    card = (public_builds["v1"] / "output-1st" / "README.md").read_text(encoding="utf-8")
-    assert f"kapanet-dev/kapa_edu_1@{PINS[0]}" in card  # the published card is frozen as released
+    card = (public_builds["v2"] / "output-1st" / "README.md").read_text(encoding="utf-8")
+    assert f"kapanet-dev/kapa_exam@{build_exam.V2_EXAM_COMMIT}" in card  # the published card is frozen as released
+
+
+@needs_private
+def test_v2_full_build_reproduces_published_release(exam_repo, output, tmp_path):
+    receipt = tmp_path / "receipt.json"
+    run = run_build(exam_repo, tmp_path / "out", "--receipt", receipt, "--private-labels", PRIVATE_DIR, release="v2")
+    assert run.returncode == 0, run.stderr
+    assert json.loads(receipt.read_bytes())["kapa_exam_commit"] == build_exam.V2_EXAM_COMMIT
+    for nickname in NICKNAMES.values():
+        root = tmp_path / "out" / f"output-{nickname}"
+        assert file_digests(root) == published_digests(nickname)  # every uploaded file, byte for byte
+        provenance = json.loads((root / "provenance.json").read_bytes())
+        assert provenance["source_shas"] == {"kapa_exam": build_exam.V2_EXAM_COMMIT}
+        for path in (root / "data").rglob("*.parquet"):  # same data as the current next build
+            assert path.read_bytes() == (output / f"output-{nickname}" / path.relative_to(root)).read_bytes()
+
+
+def test_v2_rejects_another_exam_commit(exam_repo, tmp_path):
+    other = git(exam_repo.root, "rev-parse", f"{build_exam.V2_EXAM_COMMIT}^").decode().strip()
+    run = run_build(exam_repo, tmp_path / "out", "--public-only", release="v2", commit=other)
+    assert run.returncode == 1 and "--release v2 reproduces kapa_exam" in run.stderr
+    assert not (tmp_path / "out").exists()
+
+
+def test_v2_record_is_consistent_and_continues_v1():
+    record = json.loads(RELEASE_V2.read_bytes())
+    assert record["release"] == "v2" and record["kapa_exam_commit"] == build_exam.V2_EXAM_COMMIT
+    assert record["card_templates"] == {f"publishing/hf-exam/release-v2/dataset_card_{exam}.md": digest
+                                        for exam, digest in build_exam.V2_CARD_SHA256.items()}
+    for exam in NICKNAMES:  # the frozen cards are the templates of the pinned commit
+        blob = git(EXAM_REPO, "cat-file", "blob", f"{build_exam.V2_EXAM_COMMIT}:publishing/hf-exam/dataset_card_{exam}.md")
+        assert (build_exam.V2_CARDS / f"dataset_card_{exam}.md").read_bytes() == blob
+    v1 = json.loads(GATE3.read_bytes())["published"]
+    assert set(record["published"]) == set(v1) == set(build_exam.HF_REPOS.values())
+    for repo, release in record["published"].items():
+        assert release["parent"] == v1[repo]["revision"]
+        changed = {name for name, entry in release["files"].items() if v1[repo]["files"][name]["sha256"] != entry["sha256"]}
+        assert release["files"].keys() == v1[repo]["files"].keys() and changed == {"README.md", "provenance.json"}
 
 
 def test_next_release_cites_kapa_exam(exam_repo, public_builds):
@@ -717,9 +761,9 @@ def test_next_release_cites_kapa_exam(exam_repo, public_builds):
         assert f"github.com/kapanet-dev/kapa_exam/blob/{commit}/{prefix}docs/SOURCES.md" in card
         assert "github.com/kapanet-dev/kapa_edu" not in card and "{{" not in card
         assert PINS[exam - 1] not in card
-        v1 = public_builds["v1"] / f"output-{nickname}"
+        v2 = public_builds["v2"] / f"output-{nickname}"
         for path in (root / "data").rglob("*.parquet"):  # same data, only the citation changes
-            assert path.read_bytes() == (v1 / path.relative_to(root)).read_bytes()
+            assert path.read_bytes() == (v2 / path.relative_to(root)).read_bytes()
     root = public_builds["next"] / "output-1st"
     provenance = json.loads((root / "provenance.json").read_bytes())
     assert provenance["source_shas"] == {"kapa_exam": commit}
@@ -730,40 +774,54 @@ def test_next_release_cites_kapa_exam(exam_repo, public_builds):
     assert provenance["file_sha256"] == {k: v for k, v in file_digests(root).items() if k != "provenance.json"}
 
 
-def test_next_and_v1_source_records():
-    assert build_exam.source_record("v1", 2, "c" * 40) == (PINS[1], {"source_shas": {"kapa_edu_2": PINS[1]}}, REVISED_PIN)
+def test_next_and_v2_source_records():
+    assert build_exam.source_record("v2", 2, "c" * 40) == build_exam.source_record("next", 2, "c" * 40)
+    with pytest.raises(ValueError, match="Unknown release"):
+        build_exam.source_record("v1", 2, "c" * 40)
     sha, record, revised = build_exam.source_record("next", 2, "c" * 40)
     assert sha == revised == "c" * 40 and record["source_shas"] == {"kapa_exam": "c" * 40}
     assert record["source_paths"] == {"kapa_exam": "second/"} and record["legacy_source_shas"] == {"kapa_edu_2": PINS[1]}
 
 
-def test_v1_output_differing_from_published_fails_closed(tmp_path):
+def test_v2_output_differing_from_published_fails_closed(tmp_path):
     (tmp_path / "README.md").write_text("changed", encoding="utf-8")
     published = {"kapanet-dev/kapa-exam-1st": {"files": {".gitattributes": {"sha256": "0" * 64},
                                                          "README.md": {"sha256": "1" * 64}}}}
     with pytest.raises(ValueError, match="README.md"):
-        build_exam.check_published_v1(tmp_path, 1, False, published)
+        build_exam.check_published_v2(tmp_path, 1, False, published)
     published["kapanet-dev/kapa-exam-1st"]["files"]["README.md"]["sha256"] = sha256(b"changed").hexdigest()
-    build_exam.check_published_v1(tmp_path, 1, False, published)
+    build_exam.check_published_v2(tmp_path, 1, False, published)
     (tmp_path / "extra.json").write_text("{}", encoding="utf-8")
     with pytest.raises(ValueError, match="extra.json"):
-        build_exam.check_published_v1(tmp_path, 1, False, published)
+        build_exam.check_published_v2(tmp_path, 1, False, published)
 
 
-def test_frozen_v1_card_and_record_are_pinned(tmp_path, monkeypatch):
-    for exam in NICKNAMES:
-        assert build_exam.card_template("v1", exam)
-    shutil.copytree(build_exam.V1_CARDS, tmp_path / "cards")
-    card = tmp_path / "cards" / "dataset_card_1.md"
-    card.write_bytes(card.read_bytes() + b"\n")
-    monkeypatch.setattr(build_exam, "V1_CARDS", tmp_path / "cards")
-    with pytest.raises(ValueError, match="Frozen v1 card"):
-        build_exam.card_template("v1", 1)
-    record = tmp_path / "gate3.json"
-    record.write_bytes(GATE3.read_bytes() + b" ")
-    monkeypatch.setattr(build_exam, "V1_PUBLISHED", record)
-    with pytest.raises(ValueError, match="Published-release record"):
-        build_exam.published_v1()
+@pytest.mark.parametrize("exam", (1, 2))
+def test_frozen_v2_card_is_pinned(tmp_path, monkeypatch, exam):
+    assert build_exam.card_template("v2", exam) == (build_exam.V2_CARDS / f"dataset_card_{exam}.md").read_text(encoding="utf-8")
+    shutil.copytree(build_exam.V2_CARDS, tmp_path / "cards")
+    card = tmp_path / "cards" / f"dataset_card_{exam}.md"
+    card.write_bytes(card.read_bytes().replace(b"kapa_exam", b"kapa_edu_1", 1))
+    monkeypatch.setattr(build_exam, "V2_CARDS", tmp_path / "cards")
+    with pytest.raises(ValueError, match="Frozen v2 card"):
+        build_exam.card_template("v2", exam)
+
+
+def test_published_v2_record_is_pinned(tmp_path, monkeypatch):
+    assert set(build_exam.published_v2()) == set(build_exam.HF_REPOS.values())
+    record = tmp_path / "release-v2.json"
+    raw = RELEASE_V2.read_bytes()
+    for tampered in (raw + b" ", raw.replace(b'"sha256": "a', b'"sha256": "b', 1)):
+        record.write_bytes(tampered)
+        monkeypatch.setattr(build_exam, "V2_PUBLISHED", record)
+        with pytest.raises(ValueError, match="Published-release record SHA-256 mismatch"):
+            build_exam.published_v2()
+    # A record re-pinned for another commit is still rejected.
+    other = raw.replace(build_exam.V2_EXAM_COMMIT.encode(), b"0" * 40)
+    record.write_bytes(other)
+    monkeypatch.setattr(build_exam, "V2_PUBLISHED_SHA256", sha256(other).hexdigest())
+    with pytest.raises(ValueError, match="not v2 at"):
+        build_exam.published_v2()
 
 
 def test_release_must_be_explicit(exam_repo, tmp_path):

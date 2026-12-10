@@ -18,11 +18,12 @@ BINARY = {".png", ".jpg", ".pdf"}
 # are exempt; legacy-mapped JSON is exempt through LEGACY below. Any other new JSON
 # file must be added here explicitly.
 NO_COMMENT = {"shared/manifest.json", "shared/provenance/legacy-map.json", "shared/provenance/gate1-full.json",
-              "shared/provenance/publishing-origin.json", "shared/provenance/gate3.json"}
+              "shared/provenance/publishing-origin.json", "shared/provenance/gate3.json",
+              "shared/provenance/release-v2.json"}
 # Frozen byte copies of the last published HF dataset card templates (SHA-256 pinned in
 # publishing/hf-exam/build_exam.py); a header would change the reproduced release bytes.
-FROZEN_RELEASE = {"publishing/hf-exam/release-v1/dataset_card_1.md",
-                  "publishing/hf-exam/release-v1/dataset_card_2.md"}
+FROZEN_RELEASE = {"publishing/hf-exam/release-v2/dataset_card_1.md",
+                  "publishing/hf-exam/release-v2/dataset_card_2.md"}
 # Files moved byte-for-byte from kapa_edu_1/2 keep their original bytes and header policy.
 LEGACY_MAP = ROOT / "shared" / "provenance" / "legacy-map.json"
 
