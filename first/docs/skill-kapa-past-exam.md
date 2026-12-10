@@ -12,7 +12,7 @@ description: 감정평가사(1차·2차) 기출문제와 최종 정답을 Q-Net 
 
 ## 입력
 - 대상: 시험(1차/2차), 회차, (선택) 과목·문항 범위
-- 저장소: 1차 `kapanet-dev/kapa_edu_1`, 2차 `kapanet-dev/kapa_edu_2` (각 저장소는 관리자 결정에 따라 공개 가능, 자격 증명은 절대 커밋하지 않음)
+- 저장소: `kapanet-dev/kapa_exam`(1차 `first/`, 2차 `second/`; 구 `kapa_edu_1`·`kapa_edu_2`는 읽기 전용 보관). 공개 저장소이므로 자격 증명은 절대 커밋하지 않음
 
 ## 절차
 1. **사전 확인**
