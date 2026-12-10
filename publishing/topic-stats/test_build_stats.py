@@ -24,7 +24,7 @@ def setUpModule():
         raise unittest.SkipTest('needs the private 2nd-exam round 19-24 label inputs: set KAPA_EXAM_PRIVATE_LABELS')
     _BUILD = tempfile.TemporaryDirectory()
     out = Path(_BUILD.name)
-    subprocess.run([sys.executable, '-I', '-B', str(b.SOURCE / 'build_exam.py'), '--private-labels', private,
+    subprocess.run([sys.executable, '-I', '-B', str(b.SOURCE / 'build_exam.py'), '--release', 'v1', '--private-labels', private,
                     '--out-1st', str(out / 'output-1st'), '--out-2nd', str(out / 'output-2nd')],
                    check=True, capture_output=True)
     b.SOURCE = out
