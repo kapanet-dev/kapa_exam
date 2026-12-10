@@ -4,7 +4,7 @@
 >
 > *Unofficial project — not affiliated with or endorsed by HRDK (Q-Net), the Ministry of Land, Infrastructure and Transport (MOLIT), or the Korea Association of Property Appraisers.*
 
-이 문서는 [kapa_exam](https://github.com/kapanet-dev/kapa_exam)의 `second/` 디렉터리 안내입니다. 이 자료의 편집 정본은 kapa_exam이며, 구 저장소 [kapa_edu_2](https://github.com/kapanet-dev/kapa_edu_2)는 읽기 전용으로 보관된 이력입니다. 저장소 전체 안내는 [루트 README](../README.md)를 보세요. 이 문서의 명령은 별도 언급이 없으면 `second/` 디렉터리에서 실행합니다.
+이 문서는 [kapa_exam](https://github.com/kapanet-dev/kapa_exam)의 `second/` 디렉터리 안내입니다. 이 자료의 편집 정본은 kapa_exam이며, 자료는 구 저장소 kapa_edu_2에서 옮겨 왔고 구 저장소는 삭제되었습니다(구 경로 대응: [legacy-map.json](../shared/provenance/legacy-map.json)). 저장소 전체 안내는 [루트 README](../README.md)를 보세요. 이 문서의 명령은 별도 언급이 없으면 `second/` 디렉터리에서 실행합니다.
 
 Q-Net(한국산업인력공단)에 공개된 **감정평가사 제2차 시험** 기출문제를 과목별·회차별·문제별 LaTeX 조각 파일로
 정리한 저장소입니다. 2차 시험은 논술형이므로 공식 정답이 공개되지 않으며, 이 저장소에도 정답·해설은 없습니다.

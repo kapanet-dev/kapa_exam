@@ -232,7 +232,7 @@
     "full_record": "shared/provenance/gate1-full.json"
   },
   "publishing": {
-    "note": "publishing/ 은 _orchestrator 에서 옮긴 시험 생산 도구다. 원본 기록: shared/provenance/publishing-origin.json. HF 출력은 release-compat 모드(구 고정 커밋 SHA 유지)로 공개판과 바이트 동일해야 한다(관문 3).",
+    "note": "publishing/ 은 _orchestrator 에서 옮긴 시험 생산 도구다. 원본 기록: shared/provenance/publishing-origin.json. --release v1 은 마지막 공개판(구 고정 커밋 SHA 유지)과 바이트 동일해야 하며 shared/provenance/gate3.json 의 공개판 SHA-256 과 오프라인 대조한다(관문 3). --release next 는 kapanet-dev/kapa_exam 커밋과 first/·second/ 경로를 인용한다. 구 저장소 kapa_edu_1·kapa_edu_2 는 삭제되었고 빌드·검증에 필요하지 않다.",
     "origin_record": "shared/provenance/publishing-origin.json",
     "release_compat": {
       "module": "publishing/release_compat.py",
@@ -245,7 +245,8 @@
         "kapa_edu_1": "first/",
         "kapa_edu_2": "second/"
       },
-      "check_command": "python -I -B publishing/release_compat.py --old kapa_edu_1=<checkout> --old kapa_edu_2=<checkout>"
+      "check_command": "python -I -B publishing/release_compat.py",
+      "optional_audit_command": "python -I -B publishing/release_compat.py --old kapa_edu_1=<local full-history backup> --old kapa_edu_2=<local full-history backup>"
     },
     "hf_datasets": [
       {

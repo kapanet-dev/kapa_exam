@@ -21,8 +21,12 @@ kapa_exam commit and proves, before any byte is read, that the view is the old o
    ``old_commit`` = the map's source commit for that repository (the bridge below),
    no ``intentional_change``, and ``old_blob_oid == new_blob_oid ==`` the blob read.
 3. Bridge. The recorded OIDs hold at both the release pin and the legacy-map source
-   commit; ``python -I -B publishing/release_compat.py --old kapa_edu_1=PATH --old
-   kapa_edu_2=PATH`` re-derives them from old clones (read-only).
+   commit. This was verified once from the old repositories at migration gate 3
+   (shared/provenance/GATE3.md); the recorded constants below are the result, so the proof
+   above runs offline from kapa_exam alone. The old GitHub repositories kapa_edu_1 and
+   kapa_edu_2 have been removed and nothing here fetches them. ``--old kapa_edu_1=PATH --old
+   kapa_edu_2=PATH`` is an optional offline audit that re-derives the constants from a local
+   full-history backup that still contains those commits (read-only); CI never needs it.
 
 Producers record ``receipt()`` (kapa_exam commit, roots, OIDs, legacy-map hash) outside
 the HF output, so the published files stay byte-identical (release-compatibility mode).
@@ -231,7 +235,8 @@ def main():
     parser.add_argument("--repo", type=Path, default=REPO_ROOT, help="kapa_exam checkout")
     parser.add_argument("--commit", default="HEAD", help="kapa_exam commit to prove")
     parser.add_argument("--old", action="append", default=[], metavar="NAME=PATH",
-                        help="old clone (kapa_edu_1=PATH, kapa_edu_2=PATH) to re-derive the record")
+                        help="optional offline audit: local full-history backup of a removed legacy "
+                             "repository (kapa_edu_1=PATH, kapa_edu_2=PATH) to re-derive the record")
     args = parser.parse_args()
     olds = {}
     for item in args.old:

@@ -74,7 +74,7 @@ original = pd.read_parquet("hf://datasets/kapanet-dev/kapa-exam-2nd/data/origina
 ## 출처 및 인용
 
 - [Q-Net 기출문제](https://www.q-net.or.kr/cst003.do?id=cst00309&gSite=L&gId=60) · [공공누리 적용 공지(5259147)](https://www.q-net.or.kr/cst003.do?id=cst00309&gSite=L&gId=60&artlSeq=5259147)
-- [kapanet-dev/kapa_edu_2@{{source_sha}}](https://github.com/kapanet-dev/kapa_edu_2/tree/{{source_sha}}) · [원자료 목록](https://github.com/kapanet-dev/kapa_edu_2/blob/{{source_sha}}/docs/SOURCES.md)
+- [kapanet-dev/kapa_exam@{{source_sha}}](https://github.com/kapanet-dev/kapa_exam/tree/{{source_sha}}/second) (`second/`) · [원자료 목록](https://github.com/kapanet-dev/kapa_exam/blob/{{source_sha}}/second/docs/SOURCES.md) · 구 저장소 kapa_edu_2(삭제됨)에서 옮긴 경로 대응: [`shared/provenance/legacy-map.json`](https://github.com/kapanet-dev/kapa_exam/blob/{{source_sha}}/shared/provenance/legacy-map.json)
 - `provenance.json`에 원본 커밋과 파일 해시를 기록합니다. 인용할 때 데이터셋 커밋 SHA를 명시하세요: KAPA, *KAPA 감정평가사 제2차 시험*, `kapanet-dev/kapa-exam-2nd`, `original`, revision `<HF_COMMIT_SHA>`, 제25회 감정평가실무 1번. 출처: 한국산업인력공단(Q-Net).
 
 ## 주제별 출제 통계 / Topic statistics

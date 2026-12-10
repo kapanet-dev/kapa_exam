@@ -1,12 +1,20 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: AGPL-3.0-only
-"""Build the local v1 Hugging Face export from one kapa_exam commit (release-compatibility mode).
+"""Build the local Hugging Face export of the exam datasets from one kapa_exam commit.
 
 The exam sources are read from ``first/`` and ``second/`` of a kapa_exam commit through
-``publishing/release_compat.py``, which proves (subtree OIDs + legacy-map rows) that they are
-the bytes of the release pins below. The HF files, including provenance.json, keep the
-release-pin SHAs, so a rebuild is byte-identical to the published release; the kapa_exam
-commit and the proofs go to the separate ``--receipt`` file.
+``publishing/release_compat.py``, which proves offline (subtree OIDs + legacy-map rows) that
+they are the bytes of the label-source pins below. ``--release`` selects what the output cites:
+
+* ``v1`` reproduces the last published release (HF kapa-exam-1st ffa4df8, kapa-exam-2nd
+  60dca41) byte for byte: the frozen cards in ``release-v1/`` and provenance.json keep the
+  legacy pin SHAs, and every output file is checked against the published SHA-256s recorded
+  in ``shared/provenance/gate3.json`` before the build succeeds. No old repository is needed.
+* ``next`` is the next release: the cards (``dataset_card_{1,2}.md``) and provenance.json cite
+  ``kapanet-dev/kapa_exam`` at the kapa_exam commit with the ``first/``/``second/`` paths;
+  the legacy pins appear only as recorded label-source IDs (see the legacy map).
+
+The kapa_exam commit and the proofs go to the separate ``--receipt`` file.
 
 Per-question labels for 2nd-exam rounds 19-24 are private inputs (publishing/private_inputs.py):
 they are needed only for the 2nd-exam ``topic_stats_full`` config, its ``stats/`` files and its
@@ -40,6 +48,16 @@ PINS = {
     "kapa_edu_2": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
 }
 REVISED_PIN = "21b6e8fe310c6e997053eafcb4530469edaa7d62"
+RELEASE_MODES = ("v1", "next")
+EXAM_PREFIX = {1: "first/", 2: "second/"}
+# Last published release (v1): frozen card templates and the published file SHA-256s (gate 3).
+V1_CARDS = Path(__file__).resolve().parent / "release-v1"
+V1_CARD_SHA256 = {1: "0834178830efa1d67417cbc4877a3e414f7c5688dba29f98a47d0741d8e40914",
+                  2: "94763acb474c6315ddd47a29aa4b2d83f3a971079d0ec667764edad7986a3849"}
+V1_PUBLISHED = REPO_ROOT / "shared" / "provenance" / "gate3.json"
+V1_PUBLISHED_SHA256 = "ccd409f5085fc416c3c7c557f8340a0f8e7e53928562d3e787e21bb518598976"
+V1_HF_REPOS = {1: "kapanet-dev/kapa-exam-1st", 2: "kapanet-dev/kapa-exam-2nd"}
+V1_PLATFORM_FILES = {".gitattributes"}  # created by HF, not by this builder
 ROUNDS = range(25, 38)
 SUBJECTS = (
     ("civil_law", "economics", "real_estate", "appraisal_law", "accounting"),
@@ -489,7 +507,46 @@ def load_stats(root, exam):
     return result
 
 
-def write_dataset(out, exam, tables, stats=None, withhold=False):
+def card_template(release, exam):
+    if release == "v1":
+        path = V1_CARDS / f"dataset_card_{exam}.md"
+        raw = path.read_bytes()
+        require(sha256(raw).hexdigest() == V1_CARD_SHA256[exam], f"Frozen v1 card SHA-256 mismatch: {path}")
+        return raw.decode("utf-8")
+    return Path(__file__).with_name(f"dataset_card_{exam}.md").read_text(encoding="utf-8")
+
+
+def source_record(release, exam, commit):
+    """Card substitution and provenance source fields for the selected release."""
+    legacy = f"kapa_edu_{exam}"
+    if release == "v1":
+        record = dict(source_shas={legacy: PINS[legacy]})
+        return PINS[legacy], record, REVISED_PIN
+    record = dict(source_shas={"kapa_exam": commit}, source_paths={"kapa_exam": EXAM_PREFIX[exam]},
+                  legacy_source_shas={legacy: PINS[legacy], **({f"{legacy}_revised": REVISED_PIN} if exam == 1 else {})},
+                  legacy_map="shared/provenance/legacy-map.json")
+    return commit, record, commit
+
+
+def published_v1():
+    raw = V1_PUBLISHED.read_bytes()
+    require(sha256(raw).hexdigest() == V1_PUBLISHED_SHA256, f"Published-release record SHA-256 mismatch: {V1_PUBLISHED}")
+    return json.loads(raw)["published"]
+
+
+def check_published_v1(out, exam, withhold, published=None):
+    """Require every v1 output file to equal the published release file (offline, gate 3 record)."""
+    files = (published or published_v1())[V1_HF_REPOS[exam]]["files"]
+    expected = {name: entry["sha256"] for name, entry in files.items() if name not in V1_PLATFORM_FILES}
+    actual = {path.relative_to(out).as_posix(): sha256(path.read_bytes()).hexdigest()
+              for path in sorted(out.rglob("*")) if path.is_file()}
+    if withhold:
+        expected = {name: digest for name, digest in expected.items() if name in actual}
+    differ = sorted(name for name in expected.keys() | actual.keys() if expected.get(name) != actual.get(name))
+    require(not differ, f"v1 output differs from the published {V1_HF_REPOS[exam]} release: {differ}")
+
+
+def write_dataset(out, exam, tables, stats=None, withhold=False, release="v1", commit=None):
     """``withhold``: public-only 2nd exam; no stats files and no provenance (incomplete release)."""
     stats_files = {} if withhold else load_stats(STATS_ROOT, exam)
     counts = {name: table.num_rows for name, table in tables.items()}
@@ -507,14 +564,13 @@ def write_dataset(out, exam, tables, stats=None, withhold=False):
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(data)
         files[f"stats/{name}"] = sha256(data).hexdigest()
-    repo = f"kapa_edu_{exam}"
-    card = Path(__file__).with_name(f"dataset_card_{exam}.md").read_text(encoding="utf-8")
-    card = card.replace("{{source_sha}}", PINS[repo])
+    source_sha, source, revised_sha = source_record(release, exam, commit)
+    card = card_template(release, exam).replace("{{source_sha}}", source_sha)
     (out / "README.md").write_bytes(card.encode("utf-8"))
     files["README.md"] = sha256((out / "README.md").read_bytes()).hexdigest()
     if withhold:
         return counts
-    provenance = dict(source_shas={repo: PINS[repo]}, counts=counts, file_sha256=files, topics={
+    provenance = dict(source, counts=counts, file_sha256=files, topics={
         "taxonomy_version": TAXONOMY_VERSION,
         "taxonomy_sha256": TAXONOMY_SHA256,
         "taxonomy_acceptance_sha256": ACCEPTANCE_SHA256,
@@ -526,13 +582,15 @@ def write_dataset(out, exam, tables, stats=None, withhold=False):
     provenance["topic_statistics"] = {"reviewed_source_sha256": STATS_SHA256,
                                       "generator_sha256": STATS_GENERATOR_SHA256}
     if stats is not None:
-        provenance["revised_source_sha"] = REVISED_PIN
+        provenance["revised_source_sha"] = revised_sha
         provenance["revision_counts"] = stats
     (out / "provenance.json").write_bytes((json.dumps(provenance, indent=2, sort_keys=True) + "\n").encode("utf-8"))
     return counts
 
 
-def build(exam_repo, exam_commit, out_1st, out_2nd, receipt=None, private_labels=None, public_only=False):
+def build(exam_repo, exam_commit, out_1st, out_2nd, receipt=None, private_labels=None, public_only=False,
+          release="v1"):
+    require(release in RELEASE_MODES, f"Unknown release {release!r}; expected one of {RELEASE_MODES}")
     exam_repo, out_1st, out_2nd = (Path(p).resolve() for p in (exam_repo, out_1st, out_2nd))
     outputs = (out_1st, out_2nd)
     for i, out in enumerate(outputs):
@@ -580,22 +638,27 @@ def build(exam_repo, exam_commit, out_1st, out_2nd, receipt=None, private_labels
         "original": pa.Table.from_pylist(first, schema=FIRST_ORIGINAL_SCHEMA),
         "revised": pa.Table.from_pylist(revised, schema=REVISED_SCHEMA),
         **topic_tables(1, first),
-    }, stats)
+    }, stats, release=release, commit=view.commit)
     second_counts = write_dataset(out_2nd, 2, {
         "original": pa.Table.from_pylist(second, schema=SECOND_ORIGINAL_SCHEMA),
         **topic_tables(2, second),
-    }, withhold=withhold)
+    }, withhold=withhold, release=release, commit=view.commit)
+    if release == "v1":
+        published = published_v1()
+        check_published_v1(out_1st, 1, False, published)
+        check_published_v1(out_2nd, 2, withhold, published)
     if receipt is not None:
         files = {name: json.loads((out / "provenance.json").read_bytes())["file_sha256"]
                  for name, out in (("output-1st", out_1st), ("output-2nd", out_2nd))
                  if (out / "provenance.json").exists()}
-        receipt.write_bytes((json.dumps({**view.receipt(), "release_source_shas": PINS,
+        receipt.write_bytes((json.dumps({**view.receipt(), "release": release, "release_source_shas": PINS,
                                          "revised_source_sha": REVISED_PIN, "output_file_sha256": files,
                                          "private_labels": {"supplied": private is not None,
                                                             "files": len(PRIVATE_LABELS),
                                                             "pins_from": private_inputs.MANIFEST}},
                                         indent=2, sort_keys=True) + "\n").encode("utf-8"))
-    result = {"first_exam": first_counts, "second_exam": second_counts, "revision_counts": stats}
+    result = {"release": release, "first_exam": first_counts, "second_exam": second_counts,
+              "revision_counts": stats}
     if withhold:
         result["withheld"] = list(WITHHELD_WITHOUT_PRIVATE)
     return result
@@ -605,6 +668,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--exam-repo", type=Path, default=REPO_ROOT, help="kapa_exam checkout (default: this one)")
     parser.add_argument("--exam-commit", default="HEAD", help="kapa_exam commit to read (default: HEAD)")
+    parser.add_argument("--release", choices=RELEASE_MODES, required=True,
+                        help="v1: reproduce the last published release byte for byte (legacy pins, checked "
+                             "against shared/provenance/gate3.json); next: cite kapanet-dev/kapa_exam at --exam-commit")
     parser.add_argument("--receipt", type=Path, help="write the release-compat proof receipt here (new file)")
     parser.add_argument("--private-labels", type=Path, metavar="DIR",
                         help="private exam-topics directory with the 2nd-exam round 19-24 labels (outside the repo)")
@@ -617,7 +683,7 @@ def main():
         if args.private_labels is not None and args.public_only:
             parser.error("--private-labels and --public-only are mutually exclusive")
         counts = build(args.exam_repo, args.exam_commit, args.out_1st, args.out_2nd, args.receipt,
-                       args.private_labels, args.public_only)
+                       args.private_labels, args.public_only, args.release)
     except (ValueError, OSError, subprocess.CalledProcessError, KeyError) as exc:
         parser.exit(1, f"Build failed: {exc}\n")
     print(json.dumps(counts))

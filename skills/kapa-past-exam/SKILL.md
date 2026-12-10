@@ -10,7 +10,7 @@ description: 감정평가사 1차·2차 기출문제(1차는 최종 정답 포�
 
 ## 1. 대상 확인
 - 시험(1차/2차), 회차, (선택) 과목·문항 범위를 확인합니다.
-- 편집 정본은 `kapanet-dev/kapa_exam`입니다(1차 `first/`, 2차 `second/`). 구 저장소 `kapanet-dev/kapa_edu_1`·`kapa_edu_2`는 읽기 전용으로 보관된 이력이므로 작업·이슈는 kapa_exam에서 합니다.
+- 편집 정본은 `kapanet-dev/kapa_exam`입니다(1차 `first/`, 2차 `second/`). 자료는 구 저장소 `kapa_edu_1`·`kapa_edu_2`(삭제됨)에서 옮겨 왔으며 구 경로 대응은 `shared/provenance/legacy-map.json`에 있습니다. 작업·이슈는 kapa_exam에서 합니다.
 - 자격 증명은 작업 파일·로그·커밋에 남기지 않습니다. 원자료의 회차별 이용 조건은 [NOTICE.md](../../NOTICE.md)를 확인합니다. 2차 제19–24회는 별도 재이용 허락 미확인 상태이며, Q-Net 공지의 2014년 이후 개방을 소급 적용하지 않습니다.
 
 ## 2. 시험별 안내

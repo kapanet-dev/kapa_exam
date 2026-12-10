@@ -18,9 +18,10 @@ $python = "$scratch/venv/Scripts/python.exe"
 $env:PIP_CONFIG_FILE = 'nul'
 & $python -I -m pip --isolated install --disable-pip-version-check --no-cache-dir --index-url https://pypi.org/simple -r "$src/requirements.txt"
 if ($LASTEXITCODE) { throw 'Dependency installation failed' }
-& $python -I -B "$src/build_exam.py" --private-labels $private --receipt "$scratch/receipt.json" --out-1st "$scratch/output/output-1st" --out-2nd "$scratch/output/output-2nd"
+$release = 'v1'  # v1: reproduce the last published release; next: the next release citing kapa_exam
+& $python -I -B "$src/build_exam.py" --release $release --private-labels $private --receipt "$scratch/receipt.json" --out-1st "$scratch/output/output-1st" --out-2nd "$scratch/output/output-2nd"
 if ($LASTEXITCODE) { throw 'First build failed' }
-& $python -I -B "$src/build_exam.py" --private-labels $private --out-1st "$scratch/repeat/output-1st" --out-2nd "$scratch/repeat/output-2nd"
+& $python -I -B "$src/build_exam.py" --release $release --private-labels $private --out-1st "$scratch/repeat/output-1st" --out-2nd "$scratch/repeat/output-2nd"
 if ($LASTEXITCODE) { throw 'Repeat build failed' }
 $env:HF_HOME = "$scratch/hf"
 $env:HF_HUB_OFFLINE = '1'
@@ -32,7 +33,7 @@ $env:KAPA_EXAM_PRIVATE_LABELS = $private
 if ($LASTEXITCODE) { throw 'Tests failed' }
 ```
 
-Use new or empty directories for `--out-1st` and `--out-2nd`. To test another commit, set `KAPA_EXAM_COMMIT` before running pytest and pass the same value as `--exam-commit`. After checking or saving the results, remove this run's scratch directory with `Remove-Item -LiteralPath $scratch -Recurse -Force -Confirm:$false`. No command uploads data. Matching SHA-256s are expected for repeated builds on the same platform with the pinned PyArrow wheel.
+`--release` is required. `v1` must reproduce the published files byte for byte and fails otherwise (see below); `next` builds the next release, whose cards and `provenance.json` cite `kapanet-dev/kapa_exam` at `--exam-commit`. Use new or empty directories for `--out-1st` and `--out-2nd`. To test another commit, set `KAPA_EXAM_COMMIT` before running pytest and pass the same value as `--exam-commit`. After checking or saving the results, remove this run's scratch directory with `Remove-Item -LiteralPath $scratch -Recurse -Force -Confirm:$false`. No command uploads data. Matching SHA-256s are expected for repeated builds on the same platform with the pinned PyArrow wheel.
 
 ## Private inputs (2nd-exam rounds 19–24)
 
@@ -43,15 +44,20 @@ Only aggregates are published for 2nd-exam rounds 19–24, and this repository b
 - Tests that need the private files read `KAPA_EXAM_PRIVATE_LABELS` and are skipped without it. The label-pipeline CLIs (`finalize_labels.py`, `compare_labels.py`, `build_proposed_labels.py`) rewrite every round, so they refuse a root without the private files: run them on the private directory or on `publishing/private_inputs.py` `merged_root()`.
 - `publishing/exam-topics/test_public_scope.py` checks that no tracked `publishing/` file has a round 19–24 question ID, per-round file or subject/round-keyed row for the 2nd exam. The frozen segmenter's `subq/` files keep those questions' segmentation structure (spans, points, node IDs) because it derives from the already-public `.tex` in `second/`; the test checks they carry no topic fields.
 
-## Release-compatibility mode
+## Releases and release compatibility
 
-The published datasets, their `provenance.json` and the approved label shards cite the old source commits: `kapa_edu_1` `b82ed982e5dc6f01a3bd65553846e4bd5516e329` (original), `kapa_edu_1` `21b6e8fe310c6e997053eafcb4530469edaa7d62` (revised ledgers) and `kapa_edu_2` `1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd`. The builder keeps those SHAs in every output file, so a rebuild is byte-identical to the published release; the pinned input is now the kapa_exam commit plus the path. `publishing/release_compat.py` proves before reading that the new-layout bytes are the old pinned blobs:
+The exam materials were moved from the former repositories kapa_edu_1 and kapa_edu_2, which have been removed; `shared/provenance/legacy-map.json` records the old-to-new path mapping. The approved label shards (and the last published release) cite the old source commits as IDs: `kapa_edu_1` `b82ed982e5dc6f01a3bd65553846e4bd5516e329` (original), `kapa_edu_1` `21b6e8fe310c6e997053eafcb4530469edaa7d62` (revised ledgers) and `kapa_edu_2` `1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd`. The input is always the kapa_exam commit plus the path; nothing reads or links the old repositories.
+
+- **`--release v1`** (last published release: HF `kapa-exam-1st` `ffa4df8cf4dcc317d017dee183c29537e04cb710`, `kapa-exam-2nd` `60dca412fc71f012335c6421f3daafe650e9ce55`). The cards come from the frozen templates in `release-v1/` (SHA-256 pinned; byte copies of the published templates, so they still show the old links as released) and `provenance.json` keeps the old SHAs. After writing, every output file must match the published SHA-256 recorded in `shared/provenance/gate3.json` (itself SHA-256 pinned in the builder), or the build fails. With `--public-only` the produced files are checked the same way. This gate is offline.
+- **`--release next`** (next upload). The cards (`dataset_card_1.md`, `dataset_card_2.md`) link `kapanet-dev/kapa_exam@<kapa_exam commit>` with `first/` or `second/` paths and the legacy map. `provenance.json` has `source_shas: {"kapa_exam": <commit>}`, `source_paths`, `revised_source_sha` (1st exam, the same commit), `legacy_source_shas` (the old pin IDs the label shards cite) and `legacy_map`. The data files are the same bytes as `v1` as long as the proofs below hold.
+
+`publishing/release_compat.py` proves before reading that the new-layout bytes are the pinned blobs:
 
 1. **Subtree OIDs.** For each listed root, `<kapa_exam commit>:first/<root>` (or `second/<root>`) must be the same Git object as `<release pin>:<root>` recorded in `RELEASES`. Git tree and blob OIDs hash names, modes and bytes, so equal OIDs mean identical subtrees. `revised/` is only path-listed (its ledgers changed between b82ed98 and 21b6e8fe, and `first/revised/README.md` was edited in gate 2): its sorted path list must match, and no blob under it may be read unless it lies under a proven `revised/<subject>` subtree.
 2. **legacy-map rows.** Every blob read must have a `shared/provenance/legacy-map.json` row of the same commit with `old_path` = the release path, `new_path` = prefix + path, `old_commit` = the map's source commit, no `intentional_change`, and `old_blob_oid == new_blob_oid ==` the blob read.
-3. **Bridge.** The legacy map's source commits are 21b6e8fe (kapa_edu_1) and 994132808b383aa49bf025999a6955918c108722 (kapa_edu_2). `python -I -B publishing/release_compat.py --old kapa_edu_1=PATH --old kapa_edu_2=PATH` re-derives every recorded OID and listing at both the release pin and the bridge commit from old clones (read-only).
+3. **Bridge.** The legacy map's source commits are 21b6e8fe (kapa_edu_1) and 994132808b383aa49bf025999a6955918c108722 (kapa_edu_2). That the recorded OIDs and listings hold at both the release pin and the bridge commit was verified from the old repositories at migration gate 3 (`shared/provenance/GATE3.md`); the recorded constants make the proof offline. `python -I -B publishing/release_compat.py` runs the proof at a kapa_exam commit. The optional `--old kapa_edu_1=PATH --old kapa_edu_2=PATH` audit re-derives the constants from a local full-history backup (read-only); the old GitHub repositories no longer exist and CI does not need it.
 
-`--receipt FILE` records the kapa_exam commit, the proofs, the legacy-map SHA-256 and the output hashes outside the dataset directories. New provenance fields, IDs or configs belong to a later, non-compatible release.
+`--receipt FILE` records the release mode, the kapa_exam commit, the proofs, the legacy-map SHA-256 and the output hashes outside the dataset directories. New provenance fields, IDs or configs belong to `--release next`, never to `v1`.
 
 ## Reviewed topics (L4)
 

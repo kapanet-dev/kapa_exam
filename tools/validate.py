@@ -19,6 +19,10 @@ BINARY = {".png", ".jpg", ".pdf"}
 # file must be added here explicitly.
 NO_COMMENT = {"shared/manifest.json", "shared/provenance/legacy-map.json", "shared/provenance/gate1-full.json",
               "shared/provenance/publishing-origin.json", "shared/provenance/gate3.json"}
+# Frozen byte copies of the last published HF dataset card templates (SHA-256 pinned in
+# publishing/hf-exam/build_exam.py); a header would change the reproduced release bytes.
+FROZEN_RELEASE = {"publishing/hf-exam/release-v1/dataset_card_1.md",
+                  "publishing/hf-exam/release-v1/dataset_card_2.md"}
 # Files moved byte-for-byte from kapa_edu_1/2 keep their original bytes and header policy.
 LEGACY_MAP = ROOT / "shared" / "provenance" / "legacy-map.json"
 
@@ -51,7 +55,7 @@ MOVED = moved_publishing_paths()
 def exempt(relative: Path) -> bool:
     if relative.as_posix() in HEADER_EXEMPT or relative.suffix.lower() in BINARY or relative.as_posix() in NO_COMMENT:
         return True
-    if relative.as_posix() in LEGACY or relative.as_posix() in MOVED:
+    if relative.as_posix() in LEGACY or relative.as_posix() in MOVED or relative.as_posix() in FROZEN_RELEASE:
         return True
     # Changelog fragments (root changes/ and the per-exam first/changes, second/changes).
     parts = relative.parts

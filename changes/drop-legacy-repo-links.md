@@ -1,0 +1,2 @@
+- 구 저장소 `kapa_edu_1`·`kapa_edu_2` 삭제에 대비해 README·AGENTS·NOTICE·스킬의 구 저장소 링크를 없애고, 자료를 구 저장소(삭제됨)에서 옮겨 왔으며 구 경로 대응은 `shared/provenance/legacy-map.json`에 있다는 평문으로 바꿨습니다.
+- HF 빌더 `publishing/hf-exam/build_exam.py`에 필수 인자 `--release`를 추가했습니다. `v1`은 마지막 공개판을 동결 카드(`publishing/hf-exam/release-v1/`)로 바이트 그대로 재현하고 `shared/provenance/gate3.json`의 공개판 SHA-256과 오프라인 대조하며, `next`는 카드·`provenance.json`이 `kapanet-dev/kapa_exam` 커밋과 `first/`·`second/` 경로를 인용합니다. `release_compat.py`·`verify_legacy_map.py`의 `--old` 검사는 로컬 전체 이력 백업용 선택 감사로 문서화했습니다.
