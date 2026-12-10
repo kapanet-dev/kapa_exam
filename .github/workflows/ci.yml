@@ -76,6 +76,12 @@ jobs:
         run: |
           python3 -I -B shared/tools/verify_legacy_map.py --new-only --rev "$MIGRATION_COMMIT"
           git diff --exit-code "$MIGRATION_COMMIT" HEAD -- shared/provenance/legacy-map.json
+      # Withheld private inputs (2nd-exam round 19-24 per-question labels) must stay out of
+      # every later revision, independent of the frozen map check above.
+      - name: Check withheld private inputs and public scope at HEAD
+        run: |
+          python3 -I -B shared/tools/verify_legacy_map.py --private-only --rev HEAD
+          python3 -I -B -m unittest discover -s publishing/exam-topics -p test_public_scope.py
       - name: Root tool unit tests
         run: python -I -B -m unittest discover -s tools -p 'test_*.py'
       - name: Shared unit tests and package layout (build preflight, layout adapters, CI helpers)
