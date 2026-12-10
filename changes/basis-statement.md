@@ -1,0 +1,1 @@
+- 원본·개정 문항의 기준 시점(원본은 출제 당시 문구·공식 정답, 개정 문항은 기준일 `as_of` 현재의 최신 기준)을 루트 README·NOTICE·스킬·이슈/PR 양식·Hugging Face 카드에 명시하고, 원본 조판 PDF의 회차 제목 아래에 원본 안내를 넣도록 `shared/tools/exam_layout.py` 의 빌드 어댑터를 확장했습니다(`shared/tools/build.py` 바이트 불변).

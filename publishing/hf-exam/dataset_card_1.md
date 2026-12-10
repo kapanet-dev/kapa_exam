@@ -43,6 +43,10 @@ KAPA의 편집·편성, 데이터 구조, LaTeX 전사·마크업 및 카드는 
 
 ## 원본과 개정판
 
+> **기준 시점**: 원본 문항(`original`)은 출제 당시의 문구와 공식 정답을 그대로 보존하며, 현행 법령·판례·기준과 다를 수 있습니다. 개정 문항(`revised`)은 개정 시점(기준일 `as_of`)의 최신 법령·판례·기준에 따라 수정했으며, 그 이후의 변경은 반영되지 않았을 수 있습니다. 자세한 기준: [원본과 개정 문항의 기준 시점](https://github.com/kapanet-dev/kapa_exam/blob/main/first/revised/README.md#원본과-개정-문항의-기준-시점).
+>
+> *Original questions keep the wording and official answer as set at the exam and may differ from current law and standards. Revised questions follow the latest law, precedents and standards as of their revision date (`as_of`); later changes may not be reflected.*
+
 - **`original` (기본)**: 당시 시험지의 LaTeX와 공식 정답을 보존합니다. 공식 CSV의 `3`, `1|4`, `1|2|3|4|5`는 각각 단일, 복수, 전원 정답입니다. 정답표와 문제지의 인쇄 번호가 다를 수 있어 회차·교시·과목과 과목 내 순번으로 연결합니다.
 - **`revised`**: 원본 문항과 1:1로 대응하는 조판용 뷰입니다. 원문·주제 분류 기준 커밋은 `{{source_sha}}`, 개정 대장 기준 커밋은 `21b6e8fe310c6e997053eafcb4530469edaa7d62`입니다. 공개 범위 2,520문항 중 수락된 대장은 779건입니다. 수락된 대장(`review_state: accepted`)에서 `status: revised`이면 `revised/<과목>/<회차>/NN.tex`를 선택합니다. `valid` 및 `answer-changed`는 문안은 원본, 답은 대장 값을 사용합니다. 수락된 대장이 없거나 `unreviewed`이면 원문·원정답과 미검토 안내를 제공합니다. 초안과 제안은 반영하지 않습니다. `has_accepted_revision`은 대장 수락 여부이며, 문안이 바뀌었다는 뜻은 아닙니다.
 

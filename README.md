@@ -22,6 +22,8 @@
 | [`publishing/`](publishing/README.md) | 주제 분류·통계·Hugging Face 게시 도구 |
 | [`skills/`](skills/) | 공용 진입 스킬 `kapa-past-exam`, 1차 연습 문제지 스킬 `kapa-practice-set` |
 
+**원본과 개정 문항의 기준 시점**: 원본 문항은 출제 당시의 문구와 공식 정답을 그대로 보존하며, 현행 법령·판례·기준과 다를 수 있습니다. 개정 문항(1차만)은 개정 시점(기준일 `as_of`)의 최신 법령·판례·기준에 따라 수정했으며, 그 이후의 변경은 반영되지 않았을 수 있습니다. 2차 문제는 모두 원본입니다. 자세한 내용: [first/revised/README.md](first/revised/README.md#원본과-개정-문항의-기준-시점).
+
 시험별 사용법(복제·조판·검증 명령)은 각 디렉터리의 README와 AGENTS.md를 보세요. 그 안의 명령은 해당 디렉터리(`first/`, `second/`)에서 실행합니다.
 
 [기여 안내](CONTRIBUTING.md) · [보안 신고](SECURITY.md) · [이용 조건·출처 (NOTICE)](NOTICE.md)
@@ -33,3 +35,5 @@
 ## English summary
 
 **Live state.** This repository is the canonical edit source for the 1st- and 2nd-stage appraiser exam materials: `first/`, `second/`, `shared/` and `publishing/`. Make changes, issues and pull requests here. The former repositories [kapa_edu_1](https://github.com/kapanet-dev/kapa_edu_1) and [kapa_edu_2](https://github.com/kapanet-dev/kapa_edu_2) are archived read-only history, linked for reference only. Exam IDs (`edu/1/...`, `edu/2/...`) and the Hugging Face dataset IDs (`kapanet-dev/kapa-exam-1st`, `kapanet-dev/kapa-exam-2nd`) are unchanged.
+
+**Basis dates.** Original questions keep the wording and official answer as set at the exam and may differ from current law and standards. Revised questions (1st stage only) follow the latest law, precedents and standards as of their revision date (the ledger's `as_of`); later changes may not be reflected. All 2nd-stage questions are originals. See [first/revised/README.md](first/revised/README.md#원본과-개정-문항의-기준-시점).

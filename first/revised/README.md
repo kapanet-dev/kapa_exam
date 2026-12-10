@@ -1,6 +1,18 @@
 # 제1차 시험 개정판 대장
 
-원본 문항과 `answers/answers.csv` 는 당시 시험을 보존합니다. 이 디렉터리에는 도구와 형식만 있으며 아직 검토를 마친 문항은 없습니다. 영어는 대상이 아닙니다.
+원본 문항과 `answers/answers.csv` 는 당시 시험을 보존합니다. 이 디렉터리에는 문항별 개정 대장과 그 형식이 있습니다. 영어는 대상이 아닙니다.
+
+## 원본과 개정 문항의 기준 시점
+
+관리자 결정(2026-12-10): 문항을 보여 주는 모든 곳(README·조판 PDF·이슈 초안·게시 데이터셋)에 다음 기준을 밝힙니다.
+
+- **원본 문항**은 출제 당시의 문구와 공식 정답을 그대로 보존하며, 현행 법령·판례·기준과 다를 수 있습니다.
+- **개정 문항**은 개정 시점(대장의 기준일 `as_of`)의 최신 법령·판례·기준에 따라 수정했으며, 그 이후의 변경은 반영되지 않았을 수 있습니다.
+- `valid` 대장의 문항은 기준일 현재 원문·원정답이 그대로 유효하다고 판단한 것입니다. 대장이 없거나 `unreviewed` 인 문항은 현행 기준으로 검토하지 않은 출제 당시의 원문·원정답입니다.
+
+조판 표시: 원본 조판(`tools/build.py`)은 회차 제목 아래에 원본 문항 안내를 넣습니다. 개정판 조판(`tools/build_revised.py --revised`·`--preview`, 문제지 `--noanswers` 포함)은 회차 제목 아래에 기준 시점 안내를 넣고, 문항마다 `개정(기준일 YYYY-MM-DD)`, `원문 유지(기준일 YYYY-MM-DD 현재 원문·원정답 유효)` 또는 `현행 기준 미검토 — 기출 원문·원정답` 표시를 붙입니다. 이슈 초안(`tools/revised_issue.py`)은 `기준 시점` 항목에 같은 내용을 적습니다.
+
+*Original questions keep the wording and official answer as set at the exam and may differ from current law and standards. Revised questions follow the latest law, precedents and standards as of their revision date (the ledger's `as_of`); later changes may not be reflected.*
 
 ## 파일과 판단
 
@@ -140,7 +152,7 @@ python tools/revised_issue.py civil_law/25/04
 python tools/revised_issue.py --queue
 ```
 
-`--revised` 는 승인된 대장만 적용해 `build/revised_*.pdf` 에 조판합니다. `--preview` 는 `build/preview_*.pdf` 에 초안·제안을 **미승인 미리보기**로 표시합니다. `--noanswers` 는 별도 이름으로 정답을 숨깁니다. `tools/build.py` 의 기본 원본 조판과 정답표는 바뀌지 않습니다.
+`--revised` 는 승인된 대장만 적용해 `build/revised_*.pdf` 에 조판합니다. `--preview` 는 `build/preview_*.pdf` 에 초안·제안을 **미승인 미리보기**로 표시합니다. `--noanswers` 는 별도 이름으로 정답을 숨깁니다. 모든 모드에 [기준 시점 표시](#원본과-개정-문항의-기준-시점)가 들어갑니다. `tools/build.py` 의 기본 원본 조판과 정답표의 문항·정답은 바뀌지 않으며, 원본 조판에는 원본 문항 안내만 더해집니다.
 
 `revised/index.json` 은 대장 건수와 근거 역색인입니다(기억 기반·시행 예정 근거 제외; `basis` 는 직접 근거, `basis_by_role` 은 역할별 근거). 파일은 필요할 때 대장에서 생성하며 커밋하지 않습니다. `--check` 는 기존 파일을 읽거나 갱신하지 않고 메모리에서만 생성해 검증합니다. 이 파일이 없어도 조판과 이슈 초안 생성은 대장에서 직접 동작합니다.
 
