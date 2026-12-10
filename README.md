@@ -8,9 +8,9 @@
 [![visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/kapanet-dev/kapa_exam/traffic/.traffic/badge-views.json)](https://github.com/kapanet-dev/kapa_exam)
 [![clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/kapanet-dev/kapa_exam/traffic/.traffic/badge-clones.json)](https://github.com/kapanet-dev/kapa_exam)
 
-## 이행 중
+## 현재 상태
 
-이 저장소는 감정평가사 제1차·제2차 시험 자료의 통합 저장소입니다. 지금은 이행 2단계 그림자 구축 중으로, [kapa_edu_1](https://github.com/kapanet-dev/kapa_edu_1)과 [kapa_edu_2](https://github.com/kapanet-dev/kapa_edu_2)의 자료를 바이트 그대로 옮겨 두었습니다. 조판·MCP 재현(관문 2)과 Hugging Face 출력 동일성(관문 3)을 통과하고 전환이 끝나기 전까지는 두 구 저장소가 원본입니다.
+이 저장소는 감정평가사 제1차·제2차 시험 자료의 통합 저장소입니다. 이 저장소가 1차·2차 시험 자료의 **편집 정본**입니다. 문항·정답·개정 대장·도구의 수정, 이슈·PR은 모두 여기서 합니다. 이전의 [kapa_edu_1](https://github.com/kapanet-dev/kapa_edu_1)과 [kapa_edu_2](https://github.com/kapanet-dev/kapa_edu_2)는 읽기 전용으로 보관된 이력이며, 과거 커밋과 이슈를 찾아볼 때만 참고하세요. 시험 ID(`edu/1/…`, `edu/2/…`)와 Hugging Face 데이터셋 ID(`kapanet-dev/kapa-exam-1st`, `kapanet-dev/kapa-exam-2nd`)는 그대로입니다.
 
 ## 구성
 
@@ -19,10 +19,10 @@
 | [`first/`](first/README.md) | 1차 시험 문항·최종 정답·개정 대장과 1차 전용 도구 |
 | [`second/`](second/README.md) | 2차 시험 문항과 2차 전용 도구 (공식 모범답안 없음) |
 | [`shared/`](shared/README.md) | 1차·2차 공통 도구·LaTeX 스타일·[manifest](shared/manifest.json)·[이동 기록](shared/provenance/ASSIGNMENT.md) |
-| [`publishing/`](publishing/README.md) | 주제 분류·통계·Hugging Face 게시 도구 (이행 2단계 후속) |
+| [`publishing/`](publishing/README.md) | 주제 분류·통계·Hugging Face 게시 도구 |
 | [`skills/`](skills/) | 공용 진입 스킬 `kapa-past-exam`, 1차 연습 문제지 스킬 `kapa-practice-set` |
 
-`first/README.md`와 `second/README.md`는 구 저장소 README를 그대로 옮긴 것이라 그 안의 배지·상대 경로는 구 저장소 기준입니다.
+시험별 사용법(복제·조판·검증 명령)은 각 디렉터리의 README와 AGENTS.md를 보세요. 그 안의 명령은 해당 디렉터리(`first/`, `second/`)에서 실행합니다.
 
 [기여 안내](CONTRIBUTING.md) · [보안 신고](SECURITY.md) · [이용 조건·출처 (NOTICE)](NOTICE.md)
 
@@ -32,4 +32,4 @@
 
 ## English summary
 
-**Migration in progress (step 2 shadow build).** This repository is the merged home of the 1st- and 2nd-stage appraiser exam materials: `first/`, `second/`, `shared/` and `publishing/`. The content of [kapa_edu_1](https://github.com/kapanet-dev/kapa_edu_1) and [kapa_edu_2](https://github.com/kapanet-dev/kapa_edu_2) has been copied byte-for-byte; those repositories remain the source until the switch.
+**Live state.** This repository is the canonical edit source for the 1st- and 2nd-stage appraiser exam materials: `first/`, `second/`, `shared/` and `publishing/`. Make changes, issues and pull requests here. The former repositories [kapa_edu_1](https://github.com/kapanet-dev/kapa_edu_1) and [kapa_edu_2](https://github.com/kapanet-dev/kapa_edu_2) are archived read-only history, linked for reference only. Exam IDs (`edu/1/...`, `edu/2/...`) and the Hugging Face dataset IDs (`kapanet-dev/kapa-exam-1st`, `kapanet-dev/kapa-exam-2nd`) are unchanged.

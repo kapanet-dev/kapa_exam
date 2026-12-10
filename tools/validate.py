@@ -10,7 +10,8 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 SPDX = b"SPDX-License-Identifier: AGPL-3.0-only"
 # The verbatim license has no header; changelog fragments must start with a bullet
-# (tools/changelog_fragments.py), so only changes/README.md carries a header.
+# (tools/changelog_fragments.py, shared/tools/exam_layout.py --check-fragments), so only the
+# changes/README.md files carry a header; this covers changes/, first/changes/ and second/changes/.
 HEADER_EXEMPT = {"LICENSE"}
 BINARY = {".png", ".jpg", ".pdf"}
 # Standard JSON has no comment syntax (see CONTRIBUTING.md). Only these new JSON files
@@ -52,7 +53,12 @@ def exempt(relative: Path) -> bool:
         return True
     if relative.as_posix() in LEGACY or relative.as_posix() in MOVED:
         return True
-    return relative.parts[0] == "changes" and relative.name != "README.md"
+    # Changelog fragments (root changes/ and the per-exam first/changes, second/changes).
+    parts = relative.parts
+    if relative.name == "README.md" or relative.suffix != ".md":
+        return False
+    return (len(parts) == 2 and parts[0] == "changes") or (
+        len(parts) == 3 and parts[0] in ("first", "second") and parts[1] == "changes")
 
 
 def main() -> int:
