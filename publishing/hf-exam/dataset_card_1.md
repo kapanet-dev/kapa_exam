@@ -48,15 +48,15 @@ KAPA의 편집·편성, 데이터 구조, LaTeX 전사·마크업 및 카드는 
 > *Original questions keep the wording and official answer as set at the exam and may differ from current law and standards. Revised questions follow the latest law, precedents and standards as of their revision date (`as_of`); later changes may not be reflected.*
 
 - **`original` (기본)**: 당시 시험지의 LaTeX와 공식 정답을 보존합니다. 공식 CSV의 `3`, `1|4`, `1|2|3|4|5`는 각각 단일, 복수, 전원 정답입니다. 정답표와 문제지의 인쇄 번호가 다를 수 있어 회차·교시·과목과 과목 내 순번으로 연결합니다.
-- **`revised`**: 원본 문항과 1:1로 대응하는 조판용 뷰입니다. 원문·주제 분류 기준 커밋은 `{{source_sha}}`, 개정 대장 기준 커밋은 `21b6e8fe310c6e997053eafcb4530469edaa7d62`입니다. 공개 범위 2,520문항 중 수락된 대장은 779건입니다. 수락된 대장(`review_state: accepted`)에서 `status: revised`이면 `revised/<과목>/<회차>/NN.tex`를 선택합니다. `valid` 및 `answer-changed`는 문안은 원본, 답은 대장 값을 사용합니다. 수락된 대장이 없거나 `unreviewed`이면 원문·원정답과 미검토 안내를 제공합니다. 초안과 제안은 반영하지 않습니다. `has_accepted_revision`은 대장 수락 여부이며, 문안이 바뀌었다는 뜻은 아닙니다.
+- **`revised`**: 원본 문항과 1:1로 대응하는 조판용 뷰입니다. 원문·주제 분류·개정 대장의 기준은 `kapanet-dev/kapa_exam` 커밋 `{{source_sha}}`입니다(원문 `first/`, 개정 대장 `first/revised/`). 공개 범위 2,520문항 중 수락된 대장은 779건입니다. 수락된 대장(`review_state: accepted`)에서 `status: revised`이면 `revised/<과목>/<회차>/NN.tex`를 선택합니다. `valid` 및 `answer-changed`는 문안은 원본, 답은 대장 값을 사용합니다. 수락된 대장이 없거나 `unreviewed`이면 원문·원정답과 미검토 안내를 제공합니다. 초안과 제안은 반영하지 않습니다. `has_accepted_revision`은 대장 수락 여부이며, 문안이 바뀌었다는 뜻은 아닙니다.
 
 ### 개정판 조판과 업데이트
 
-`(round, subject, question_no)`로 행을 선택하거나 원본과 연결하세요. `common_instructions_latex`가 있으면 과목·회차별로 한 번 넣고, 이어 `revised_latex`를 원본의 [`kapa-exam.sty`](https://github.com/kapanet-dev/kapa_edu_1/blob/{{source_sha}}/latex/kapa-exam.sty)를 사용하는 문서에 삽입합니다. 이 조각 선택은 upstream `--revised` 조판([`tools/build_revised.py --revised`](https://github.com/kapanet-dev/kapa_edu_1/blob/{{source_sha}}/tools/build_revised.py), `tools/build.py`의 공용 조판 도구 사용)과 같습니다. 전체 PDF 래퍼는 포함하지 않습니다. 외부 PNG 참조에는 별도 권리 확인과 원본 회차 기준의 파일 경로가 필요합니다.
+`(round, subject, question_no)`로 행을 선택하거나 원본과 연결하세요. `common_instructions_latex`가 있으면 과목·회차별로 한 번 넣고, 이어 `revised_latex`를 원본의 [`kapa-exam.sty`](https://github.com/kapanet-dev/kapa_exam/blob/{{source_sha}}/shared/latex/kapa-exam.sty)를 사용하는 문서에 삽입합니다. 이 조각 선택은 upstream `--revised` 조판([`first/tools/build_revised.py --revised`](https://github.com/kapanet-dev/kapa_exam/blob/{{source_sha}}/first/tools/build_revised.py), `shared/tools/build.py`의 공용 조판 도구 사용)과 같습니다. 전체 PDF 래퍼는 포함하지 않습니다. 외부 PNG 참조에는 별도 권리 확인과 원본 회차 기준의 파일 경로가 필요합니다.
 
 답안을 조판할 때는 `revised_answer`를 사용하세요. `revised_latex`가 원본 조각이면 공식 정답 매크로가 남아 있으므로, 새 답을 표시하기 전에 그 매크로(`\answer`, `\answerall`, `\answerunknown`, `\answernote`)를 조각 안에서 숨겨 중복 또는 오래된 답 표시를 피하세요. 개정 대장은 공식 정오표가 아닙니다. `as_of`는 개별 대장이 판단한 기준일이며 최신 법령 적용을 보장하지 않습니다. `pending_amendments`는 예정 근거로, 현재 답에 적용된 근거가 아닙니다.
 
-법령 개정 등으로 `kapa_edu_1`의 수락된 대장이 바뀌면 개정 부분을 다시 생성합니다. 릴리스마다 원본 Git 커밋을 `provenance.json`에 기록합니다. 같은 조판 결과를 재현하려면 `load_dataset`의 `revision`에 **Hugging Face 데이터셋 커밋 SHA**를 고정하세요.
+법령 개정 등으로 `kapa_exam` `first/revised/`의 수락된 대장이 바뀌면 개정 부분을 다시 생성합니다. 릴리스마다 원본 Git 커밋을 `provenance.json`에 기록합니다. 같은 조판 결과를 재현하려면 `load_dataset`의 `revision`에 **Hugging Face 데이터셋 커밋 SHA**를 고정하세요.
 
 ## 열 사전
 
@@ -103,7 +103,7 @@ original = pd.read_parquet("hf://datasets/kapanet-dev/kapa-exam-1st/data/origina
 ## 출처 및 인용
 
 - [Q-Net 기출문제](https://www.q-net.or.kr/cst003.do?id=cst00309&gSite=L&gId=60) · [최종 정답](https://www.q-net.or.kr/cst003.do?id=cst00310&gSite=L&gId=60) · [공공누리 적용 공지(5259147)](https://www.q-net.or.kr/cst003.do?id=cst00309&gSite=L&gId=60&artlSeq=5259147)
-- [kapanet-dev/kapa_edu_1@{{source_sha}}](https://github.com/kapanet-dev/kapa_edu_1/tree/{{source_sha}}) · [원자료 목록](https://github.com/kapanet-dev/kapa_edu_1/blob/{{source_sha}}/docs/SOURCES.md)
+- [kapanet-dev/kapa_exam@{{source_sha}}](https://github.com/kapanet-dev/kapa_exam/tree/{{source_sha}}/first) (`first/`) · [원자료 목록](https://github.com/kapanet-dev/kapa_exam/blob/{{source_sha}}/first/docs/SOURCES.md) · 구 저장소 kapa_edu_1(삭제됨)에서 옮긴 경로 대응: [`shared/provenance/legacy-map.json`](https://github.com/kapanet-dev/kapa_exam/blob/{{source_sha}}/shared/provenance/legacy-map.json)
 - 인용 예시: KAPA, *KAPA 감정평가사 제1차 시험*, `kapanet-dev/kapa-exam-1st`, `revised`, revision `<HF_COMMIT_SHA>`, 제25회 민법 19번. 출처: 한국산업인력공단(Q-Net).
 
 ## 주제별 출제 통계 / Topic statistics

@@ -10,7 +10,7 @@
 
 ## 현재 상태
 
-이 저장소는 감정평가사 제1차·제2차 시험 자료의 통합 저장소입니다. 이 저장소가 1차·2차 시험 자료의 **편집 정본**입니다. 문항·정답·개정 대장·도구의 수정, 이슈·PR은 모두 여기서 합니다. 이전의 [kapa_edu_1](https://github.com/kapanet-dev/kapa_edu_1)과 [kapa_edu_2](https://github.com/kapanet-dev/kapa_edu_2)는 읽기 전용으로 보관된 이력이며, 과거 커밋과 이슈를 찾아볼 때만 참고하세요. 시험 ID(`edu/1/…`, `edu/2/…`)와 Hugging Face 데이터셋 ID(`kapanet-dev/kapa-exam-1st`, `kapanet-dev/kapa-exam-2nd`)는 그대로입니다.
+이 저장소는 감정평가사 제1차·제2차 시험 자료의 통합 저장소입니다. 이 저장소가 1차·2차 시험 자료의 **편집 정본**입니다. 문항·정답·개정 대장·도구의 수정, 이슈·PR은 모두 여기서 합니다. 자료는 이전 저장소 kapa_edu_1(1차)·kapa_edu_2(2차)에서 옮겨 왔으며, 두 저장소는 삭제되었습니다. 구 경로와 새 경로의 대응은 [`shared/provenance/legacy-map.json`](shared/provenance/legacy-map.json)에 기록되어 있습니다. 시험 ID(`edu/1/…`, `edu/2/…`)와 Hugging Face 데이터셋 ID(`kapanet-dev/kapa-exam-1st`, `kapanet-dev/kapa-exam-2nd`)는 그대로입니다.
 
 ## 구성
 
@@ -34,6 +34,6 @@
 
 ## English summary
 
-**Live state.** This repository is the canonical edit source for the 1st- and 2nd-stage appraiser exam materials: `first/`, `second/`, `shared/` and `publishing/`. Make changes, issues and pull requests here. The former repositories [kapa_edu_1](https://github.com/kapanet-dev/kapa_edu_1) and [kapa_edu_2](https://github.com/kapanet-dev/kapa_edu_2) are archived read-only history, linked for reference only. Exam IDs (`edu/1/...`, `edu/2/...`) and the Hugging Face dataset IDs (`kapanet-dev/kapa-exam-1st`, `kapanet-dev/kapa-exam-2nd`) are unchanged.
+**Live state.** This repository is the canonical edit source for the 1st- and 2nd-stage appraiser exam materials: `first/`, `second/`, `shared/` and `publishing/`. Make changes, issues and pull requests here. The materials were moved here from the former repositories kapa_edu_1 (1st stage) and kapa_edu_2 (2nd stage), which have been removed; [`shared/provenance/legacy-map.json`](shared/provenance/legacy-map.json) records the old-to-new path mapping. Exam IDs (`edu/1/...`, `edu/2/...`) and the Hugging Face dataset IDs (`kapanet-dev/kapa-exam-1st`, `kapanet-dev/kapa-exam-2nd`) are unchanged.
 
 **Basis dates.** Original questions keep the wording and official answer as set at the exam and may differ from current law and standards. Revised questions (1st stage only) follow the latest law, precedents and standards as of their revision date (the ledger's `as_of`); later changes may not be reflected. All 2nd-stage questions are originals. See [first/revised/README.md](first/revised/README.md#원본과-개정-문항의-기준-시점).

@@ -4,7 +4,7 @@
 >
 > *Unofficial project — not affiliated with or endorsed by HRDK (Q-Net), the Ministry of Land, Infrastructure and Transport (MOLIT), or the Korea Association of Property Appraisers.*
 
-이 문서는 [kapa_exam](https://github.com/kapanet-dev/kapa_exam)의 `first/` 디렉터리 안내입니다. 이 자료의 편집 정본은 kapa_exam이며, 구 저장소 [kapa_edu_1](https://github.com/kapanet-dev/kapa_edu_1)는 읽기 전용으로 보관된 이력입니다. 저장소 전체 안내는 [루트 README](../README.md)를 보세요. 이 문서의 명령은 별도 언급이 없으면 `first/` 디렉터리에서 실행합니다.
+이 문서는 [kapa_exam](https://github.com/kapanet-dev/kapa_exam)의 `first/` 디렉터리 안내입니다. 이 자료의 편집 정본은 kapa_exam이며, 자료는 구 저장소 kapa_edu_1에서 옮겨 왔고 구 저장소는 삭제되었습니다(구 경로 대응: [legacy-map.json](../shared/provenance/legacy-map.json)). 저장소 전체 안내는 [루트 README](../README.md)를 보세요. 이 문서의 명령은 별도 언급이 없으면 `first/` 디렉터리에서 실행합니다.
 
 Q-Net(한국산업인력공단)에 공개된 **감정평가사 제1차 시험** 기출문제와 최종 정답을
 과목별·회차별·문항별 LaTeX 조각 파일로 정리한 저장소입니다.
@@ -22,7 +22,7 @@ Q-Net(한국산업인력공단)에 공개된 **감정평가사 제1차 시험** 
 1. 빌드 없이 GitHub에서 [민법 제37회 1번](civil_law/37/01.tex)을 열어 문항과 보기를 읽습니다. LaTeX 원문이며 파일 끝의 `\answer{2}`가 전사된 최종정답입니다. 전체 정답은 [정답표](answers/answers.csv)에서도 확인할 수 있습니다.
 2. **원본 문항은 출제 당시의 문구와 공식 정답을 그대로 보존하며, 현행 법령·판례·기준과 다를 수 있습니다. 개정 문항은 개정 시점(기준일 `as_of`)의 최신 법령·판례·기준에 따라 수정했으며, 그 이후의 변경은 반영되지 않았을 수 있습니다.** 자세한 기준과 조판 표시는 [원본과 개정 문항의 기준 시점](revised/README.md#원본과-개정-문항의-기준-시점)을 보세요. [개정판 안내](revised/README.md)와 `revised/<과목>/<회차>/NN.yaml` 대장에서 상태·기준일·근거·검토자를 확인하고, 수정 문안이 있으면 같은 위치의 `NN.tex`를 봅니다. 모든 문항이 개정 완료된 것은 아닙니다.
 3. 파일 상단 `%% source:`의 게시글 번호와 파일명을 [출처 목록](docs/SOURCES.md)에서 찾아 Q-Net 원본 시험지와 정답표를 확인하세요. 전사 오류가 있을 수 있습니다.
-4. 개정판의 독립 에이전트 검토는 사람의 표본 검수와 다릅니다. 검토 기준과 기록은 [개정판 안내](revised/README.md), 진행 논의는 [kapa_exam Issues](https://github.com/kapanet-dev/kapa_exam/issues)에서 합니다(이전 논의는 구 저장소의 보관된 [개정판 추적 이슈](https://github.com/kapanet-dev/kapa_edu_1/issues/2)). 오류는 문항 경로와 근거를 적어 [kapa_exam Issues](https://github.com/kapanet-dev/kapa_exam/issues)에 제보해 주세요.
+4. 개정판의 독립 에이전트 검토는 사람의 표본 검수와 다릅니다. 검토 기준과 기록은 [개정판 안내](revised/README.md), 진행 논의는 [kapa_exam Issues](https://github.com/kapanet-dev/kapa_exam/issues)에서 합니다(구 저장소 kapa_edu_1의 개정판 추적 이슈 #2에서 하던 이전 논의는 구 저장소 삭제로 더는 열람할 수 없습니다). 오류는 문항 경로와 근거를 적어 [kapa_exam Issues](https://github.com/kapanet-dev/kapa_exam/issues)에 제보해 주세요.
 
 ## 자료 출처와 이용 조건
 

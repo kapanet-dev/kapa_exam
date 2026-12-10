@@ -21,7 +21,10 @@ differences. Standard library only; run with ``python -I -B``.
       Full check: additionally reads each old repo at the recorded commit and checks that
       every old path is mapped (identical bytes) or dropped with a reason, with nothing
       unmapped and no rows for paths that do not exist. Without --old, sibling checkouts
-      ../<repo> next to the repository root are used.
+      ../<repo> next to the repository root are used. The full check was run and recorded
+      at the migration (shared/provenance/gate1-full.json). The old GitHub repositories have
+      since been removed, so a re-run is an optional offline audit against a local
+      full-history backup; CI and the legacy map's frozen check do not need it.
 
 Mapped rows are byte-identical (old blob == new blob) unless the row carries
 ``intentional_change`` (a reason): gate 1 allows recorded, intentional changes to tool
@@ -406,7 +409,7 @@ def main():
     parser.add_argument('--rev', default='HEAD', help='new-repository revision to check')
     parser.add_argument('--new-only', action='store_true', help='skip old repositories (offline CI)')
     parser.add_argument('--old', action='append', default=[], metavar='NAME=PATH',
-                        help='old repository checkout, e.g. kapa_edu_1=../kapa_edu_1')
+                        help='local full-history backup of a removed old repository, e.g. kapa_edu_1=../kapa_edu_1')
     parser.add_argument('--orchestrator', type=Path, metavar='PATH',
                         help='_orchestrator directory: re-hash the publishing/ origin files')
     parser.add_argument('--private-only', action='store_true',

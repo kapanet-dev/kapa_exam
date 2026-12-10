@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-only -->
 # 이용 조건 및 출처표시 (NOTICE)
 
-이 저장소(`kapa_exam`)는 감정평가사 제1차·제2차 시험 기출문제 자료의 통합 저장소입니다. 아래 내용은 [kapa_edu_1](https://github.com/kapanet-dev/kapa_edu_1/blob/main/NOTICE.md)과 [kapa_edu_2](https://github.com/kapanet-dev/kapa_edu_2/blob/main/NOTICE.md)의 NOTICE를 병합한 것입니다. 두 구 NOTICE의 저작권자 표기(이전 계정)는 현재 관리 계정인 kapanet-dev로 정정했습니다. 1차 자료는 `first/`, 2차 자료는 `second/`, 공통 도구·스타일은 `shared/`에 있습니다.
+이 저장소(`kapa_exam`)는 감정평가사 제1차·제2차 시험 기출문제 자료의 통합 저장소입니다. 아래 내용은 이전 저장소 kapa_edu_1과 kapa_edu_2(현재 삭제됨)의 NOTICE를 병합한 것입니다. 두 구 NOTICE의 저작권자 표기(이전 계정)는 현재 관리 계정인 kapanet-dev로 정정했습니다. 1차 자료는 `first/`, 2차 자료는 `second/`, 공통 도구·스타일은 `shared/`에 있습니다.
 
 ## 원자료의 출처
 

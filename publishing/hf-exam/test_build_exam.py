@@ -1,6 +1,10 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 """Integration tests against the release pins served from kapa_exam first/ second/, plus fail-closed unit tests.
 
+``--release v1`` must reproduce the last published release byte for byte (checked offline against
+shared/provenance/gate3.json); ``--release next`` must cite kapanet-dev/kapa_exam and never a link to
+the removed kapa_edu_1/kapa_edu_2 repositories.
+
 The exam sources are read from one kapa_exam commit (KAPA_EXAM_COMMIT, default HEAD) under the
 release-pin prefixes; the independent checks below resolve ``<commit>:<prefix><path>`` directly
 with Git, not through the builder's release_compat view."""
@@ -29,6 +33,7 @@ import release_compat
 from release_compat import ReleaseView
 import private_inputs
 from build_exam import PRIVATE_LABELS
+import build_exam
 
 PINS = (
     "b82ed982e5dc6f01a3bd65553846e4bd5516e329",
@@ -51,6 +56,8 @@ CONFIG_COUNTS = (
     {"original": 2520, "revised": 2520, "taxonomy": 405, "topic_stats": 2211, "topic_stats_full": 2935},
     {"original": 156, "taxonomy": 405, "topic_stats": 271, "topic_stats_full": 392},
 )
+GATE3 = EXAM_REPO / "shared" / "provenance" / "gate3.json"
+NICKNAMES = {1: "1st", 2: "2nd"}
 TOPIC_COLUMNS = ("topic_primary_id", "topic_primary_path_ko", "topic_secondary_ids", "taxonomy_version")
 
 
@@ -102,10 +109,11 @@ def repos(exam_repo):
     return exam_repo, exam_repo
 
 
-def run_build(exam_repo, out, *extra):
+def run_build(exam_repo, out, *extra, release="v1"):
+    release_args = () if release is None else ("--release", release)
     return subprocess.run(
         [sys.executable, "-I", "-B", str(HERE / "build_exam.py"), "--exam-repo", str(exam_repo.root),
-         "--exam-commit", exam_repo.commit, *map(str, extra), "--out-1st", str(out / "output-1st"),
+         "--exam-commit", exam_repo.commit, *release_args, *map(str, extra), "--out-1st", str(out / "output-1st"),
          "--out-2nd", str(out / "output-2nd")], capture_output=True, text=True,
     )
 
@@ -120,9 +128,10 @@ def output(exam_repo, tmp_path_factory):
     assert run.returncode == 0, run.stderr
     proof = json.loads(receipt.read_bytes())
     assert proof["kapa_exam_commit"] == exam_repo.commit and proof["mode"] == "release-compatibility"
+    assert proof["release"] == "v1"
     assert proof["legacy_map_checked_blobs"] > 0 and proof["release_source_shas"] == {
         "kapa_edu_1": PINS[0], "kapa_edu_2": PINS[1]}
-    assert json.loads(run.stdout) == {"first_exam": CONFIG_COUNTS[0], "second_exam": CONFIG_COUNTS[1],
+    assert json.loads(run.stdout) == {"release": "v1", "first_exam": CONFIG_COUNTS[0], "second_exam": CONFIG_COUNTS[1],
                                       "revision_counts": {"accepted": 779, "revised_tex": 0}}
     return out
 
@@ -663,3 +672,101 @@ def test_private_label_in_public_tree_is_rejected(tmp_path):
     leaked.write_text("{}", encoding="utf-8")
     with pytest.raises(ValueError, match="must not be in"):
         load_reviewed_topics(tmp_path)
+
+
+@pytest.fixture(scope="session")
+def public_builds(exam_repo, tmp_path_factory):
+    """Public-only builds of both releases; no private input needed."""
+    outs = {}
+    for release in build_exam.RELEASE_MODES:
+        out = tmp_path_factory.mktemp(f"public-{release}") / "out"
+        run = run_build(exam_repo, out, "--public-only", release=release)
+        assert run.returncode == 0, run.stderr
+        assert json.loads(run.stdout)["release"] == release
+        outs[release] = out
+    return outs
+
+
+def file_digests(root):
+    return {p.relative_to(root).as_posix(): sha256(p.read_bytes()).hexdigest() for p in root.rglob("*") if p.is_file()}
+
+
+def test_v1_public_build_matches_published_release(public_builds):
+    published = json.loads(GATE3.read_bytes())["published"]
+    for exam, nickname in NICKNAMES.items():
+        files = {name: entry["sha256"] for name, entry in published[f"kapanet-dev/kapa-exam-{nickname}"]["files"].items()
+                 if name != ".gitattributes"}
+        produced = file_digests(public_builds["v1"] / f"output-{nickname}")
+        if exam == 1:
+            assert produced == files
+        else:  # public-only withholds topic_stats_full, stats/ and provenance.json
+            assert {"README.md", "data/original/train.parquet"} <= produced.keys() < files.keys()
+            assert all(files[name] == digest for name, digest in produced.items())
+    card = (public_builds["v1"] / "output-1st" / "README.md").read_text(encoding="utf-8")
+    assert f"kapanet-dev/kapa_edu_1@{PINS[0]}" in card  # the published card is frozen as released
+
+
+def test_next_release_cites_kapa_exam(exam_repo, public_builds):
+    commit = exam_repo.commit
+    for exam, nickname in NICKNAMES.items():
+        root = public_builds["next"] / f"output-{nickname}"
+        prefix = build_exam.EXAM_PREFIX[exam]
+        card = (root / "README.md").read_text(encoding="utf-8")
+        assert f"kapanet-dev/kapa_exam@{commit}" in card
+        assert f"github.com/kapanet-dev/kapa_exam/tree/{commit}/{prefix.rstrip('/')}" in card
+        assert f"github.com/kapanet-dev/kapa_exam/blob/{commit}/{prefix}docs/SOURCES.md" in card
+        assert "github.com/kapanet-dev/kapa_edu" not in card and "{{" not in card
+        assert PINS[exam - 1] not in card
+        v1 = public_builds["v1"] / f"output-{nickname}"
+        for path in (root / "data").rglob("*.parquet"):  # same data, only the citation changes
+            assert path.read_bytes() == (v1 / path.relative_to(root)).read_bytes()
+    root = public_builds["next"] / "output-1st"
+    provenance = json.loads((root / "provenance.json").read_bytes())
+    assert provenance["source_shas"] == {"kapa_exam": commit}
+    assert provenance["source_paths"] == {"kapa_exam": "first/"}
+    assert provenance["revised_source_sha"] == commit
+    assert provenance["legacy_source_shas"] == {"kapa_edu_1": PINS[0], "kapa_edu_1_revised": REVISED_PIN}
+    assert provenance["legacy_map"] == "shared/provenance/legacy-map.json"
+    assert provenance["file_sha256"] == {k: v for k, v in file_digests(root).items() if k != "provenance.json"}
+
+
+def test_next_and_v1_source_records():
+    assert build_exam.source_record("v1", 2, "c" * 40) == (PINS[1], {"source_shas": {"kapa_edu_2": PINS[1]}}, REVISED_PIN)
+    sha, record, revised = build_exam.source_record("next", 2, "c" * 40)
+    assert sha == revised == "c" * 40 and record["source_shas"] == {"kapa_exam": "c" * 40}
+    assert record["source_paths"] == {"kapa_exam": "second/"} and record["legacy_source_shas"] == {"kapa_edu_2": PINS[1]}
+
+
+def test_v1_output_differing_from_published_fails_closed(tmp_path):
+    (tmp_path / "README.md").write_text("changed", encoding="utf-8")
+    published = {"kapanet-dev/kapa-exam-1st": {"files": {".gitattributes": {"sha256": "0" * 64},
+                                                         "README.md": {"sha256": "1" * 64}}}}
+    with pytest.raises(ValueError, match="README.md"):
+        build_exam.check_published_v1(tmp_path, 1, False, published)
+    published["kapanet-dev/kapa-exam-1st"]["files"]["README.md"]["sha256"] = sha256(b"changed").hexdigest()
+    build_exam.check_published_v1(tmp_path, 1, False, published)
+    (tmp_path / "extra.json").write_text("{}", encoding="utf-8")
+    with pytest.raises(ValueError, match="extra.json"):
+        build_exam.check_published_v1(tmp_path, 1, False, published)
+
+
+def test_frozen_v1_card_and_record_are_pinned(tmp_path, monkeypatch):
+    for exam in NICKNAMES:
+        assert build_exam.card_template("v1", exam)
+    shutil.copytree(build_exam.V1_CARDS, tmp_path / "cards")
+    card = tmp_path / "cards" / "dataset_card_1.md"
+    card.write_bytes(card.read_bytes() + b"\n")
+    monkeypatch.setattr(build_exam, "V1_CARDS", tmp_path / "cards")
+    with pytest.raises(ValueError, match="Frozen v1 card"):
+        build_exam.card_template("v1", 1)
+    record = tmp_path / "gate3.json"
+    record.write_bytes(GATE3.read_bytes() + b" ")
+    monkeypatch.setattr(build_exam, "V1_PUBLISHED", record)
+    with pytest.raises(ValueError, match="Published-release record"):
+        build_exam.published_v1()
+
+
+def test_release_must_be_explicit(exam_repo, tmp_path):
+    run = run_build(exam_repo, tmp_path / "out", "--public-only", release=None)
+    assert run.returncode == 2 and "--release" in run.stderr
+    assert not (tmp_path / "out").exists()
