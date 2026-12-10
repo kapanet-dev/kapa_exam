@@ -12,7 +12,7 @@ if ($LASTEXITCODE) { throw 'venv creation failed' }
 $python = "$scratch/venv/Scripts/python.exe"
 & $python -m pip --isolated install -r publishing/hf-exam/requirements.txt
 if ($LASTEXITCODE) { throw 'Dependency installation failed' }
-& $python -I -B publishing/hf-exam/build_exam.py --release v1 --out-1st "$scratch/build/output-1st" --out-2nd "$scratch/build/output-2nd"
+& $python -I -B publishing/hf-exam/build_exam.py --release v2 --private-labels "<private exam-topics directory>" --out-1st "$scratch/build/output-1st" --out-2nd "$scratch/build/output-2nd"
 if ($LASTEXITCODE) { throw 'Exam build failed' }
 & $python -B publishing/topic-stats/build_stats.py --source "$scratch/build" --out "$scratch/stats"
 if ($LASTEXITCODE) { throw 'Build failed' }
