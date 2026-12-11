@@ -39,7 +39,7 @@ configs:
 
 제25–37회(2014–2026) 2,520문항을 구성별로 수록합니다. 제25–26회는 4과목, 제27–37회는 5과목이며 과목당 40문항입니다. A형(유형 구분이 없는 회차는 해당 문제지 그대로)을 수록합니다. 제19–24회(2008–2013)는 Q-Net 개방 공지 범위 밖이며 재배포 허락이 확인되지 않아 제외했습니다. `train`은 전체 데이터의 저장 분할명입니다.
 
-KAPA의 편집·편성, 데이터 구조, LaTeX 전사·마크업 및 카드는 **AGPL-3.0-only**입니다. 시험 원문과 공식 정답은 [공공누리 제1유형](https://www.kogl.or.kr/info/licenseType1.do)을 유지하며 AGPL로 재라이선스되지 않습니다. 이용·재배포 시 **출처: 한국산업인력공단(Q-Net)** 을 표시하세요. 별도 제3자 권리표시는 텍스트 검색으로 신뢰성 있게 확인할 수 없어, 권리 확인 전까지 PNG 파일은 제외합니다. TikZ/`picture` 코드는 보존하지만 그림 내용에 별도 권리를 부여하지 않습니다.
+KAPANET-DEV의 편집·편성, 데이터 구조, LaTeX 전사·마크업 및 카드는 **AGPL-3.0-only**입니다. 시험 원문과 공식 정답은 [공공누리 제1유형](https://www.kogl.or.kr/info/licenseType1.do)을 유지하며 AGPL로 재라이선스되지 않습니다. 이용·재배포 시 **출처: 한국산업인력공단(Q-Net)** 을 표시하세요. 별도 제3자 권리표시는 텍스트 검색으로 신뢰성 있게 확인할 수 없어, 권리 확인 전까지 PNG 파일은 제외합니다. TikZ/`picture` 코드는 보존하지만 그림 내용에 별도 권리를 부여하지 않습니다.
 
 ## 원본과 개정판
 
@@ -66,7 +66,7 @@ KAPA의 편집·편성, 데이터 구조, LaTeX 전사·마크업 및 카드는 
 | `question_no`, `printed_question_no`, `source_path` | 과목 내 순번(조인 키), 인쇄 번호, 원본 TeX의 저장소 상대경로. |
 | `common_instructions_latex` | 같은 과목·회차의 원본 `00.tex`, 없으면 null. |
 | `has_figure`, `figure_paths`, `figures_included` | 조각 또는 공통 지시문에 그림 참조/환경이 있으면 참. 경로는 원본 저장소 기준 PNG 목록(참고용)이며 `figures_included=false`. |
-| `license`, `source_license`, `attribution` | KAPA 라이선스, 원문 이용 조건, 필수 출처표시. |
+| `license`, `source_license`, `attribution` | KAPANET-DEV 라이선스, 원문 이용 조건, 필수 출처표시. |
 
 | 구성 | 추가 열과 의미 |
 |---|---|
@@ -104,7 +104,7 @@ original = pd.read_parquet("hf://datasets/kapanet-dev/kapa-exam-1st/data/origina
 
 - [Q-Net 기출문제](https://www.q-net.or.kr/cst003.do?id=cst00309&gSite=L&gId=60) · [최종 정답](https://www.q-net.or.kr/cst003.do?id=cst00310&gSite=L&gId=60) · [공공누리 적용 공지(5259147)](https://www.q-net.or.kr/cst003.do?id=cst00309&gSite=L&gId=60&artlSeq=5259147)
 - [kapanet-dev/kapa_exam@{{source_sha}}](https://github.com/kapanet-dev/kapa_exam/tree/{{source_sha}}/first) (`first/`) · [원자료 목록](https://github.com/kapanet-dev/kapa_exam/blob/{{source_sha}}/first/docs/SOURCES.md) · 구 저장소 kapa_edu_1(삭제됨)에서 옮긴 경로 대응: [`shared/provenance/legacy-map.json`](https://github.com/kapanet-dev/kapa_exam/blob/{{source_sha}}/shared/provenance/legacy-map.json)
-- 인용 예시: KAPA, *KAPA 감정평가사 제1차 시험*, `kapanet-dev/kapa-exam-1st`, `revised`, revision `<HF_COMMIT_SHA>`, 제25회 민법 19번. 출처: 한국산업인력공단(Q-Net).
+- 인용 예시: KAPANET-DEV, *KAPA 감정평가사 제1차 시험*, `kapanet-dev/kapa-exam-1st`, `revised`, revision `<HF_COMMIT_SHA>`, 제25회 민법 19번. 출처: 한국산업인력공단(Q-Net).
 
 ## 주제별 출제 통계 / Topic statistics
 
