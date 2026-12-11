@@ -22,6 +22,8 @@ NO_COMMENT = {"shared/manifest.json", "shared/provenance/legacy-map.json", "shar
               "shared/provenance/release-v2.json"}
 # Frozen byte copies of the last published HF dataset card templates (SHA-256 pinned in
 # publishing/hf-exam/build_exam.py); a header would change the reproduced release bytes.
+# Generated, hash-pinned statistics (SVG/CSV/report cannot carry a header) and the frozen v2 copies.
+GENERATED_PREFIXES = ("publishing/topic-stats/out/", "publishing/topic-stats/release-v2/")
 FROZEN_RELEASE = {"publishing/hf-exam/release-v2/dataset_card_1.md",
                   "publishing/hf-exam/release-v2/dataset_card_2.md"}
 # Files moved byte-for-byte from kapa_edu_1/2 keep their original bytes and header policy.
@@ -55,6 +57,8 @@ MOVED = moved_publishing_paths()
 
 def exempt(relative: Path) -> bool:
     if relative.as_posix() in HEADER_EXEMPT or relative.suffix.lower() in BINARY or relative.as_posix() in NO_COMMENT:
+        return True
+    if relative.as_posix().startswith(GENERATED_PREFIXES):
         return True
     if relative.as_posix() in LEGACY or relative.as_posix() in MOVED or relative.as_posix() in FROZEN_RELEASE:
         return True

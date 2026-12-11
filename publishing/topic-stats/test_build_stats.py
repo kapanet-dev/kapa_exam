@@ -5,6 +5,8 @@ import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 import build_stats as b
+import csv
+import json
 import os
 import subprocess
 import sys
@@ -64,7 +66,7 @@ class StatsTests(unittest.TestCase):
             x=Path(tmp)/'a'; y=Path(tmp)/'b'; b.build(b.SOURCE,x); b.build(b.SOURCE,y)
             one={p.name:hashlib.sha256(p.read_bytes()).digest() for p in x.iterdir()}
             two={p.name:hashlib.sha256(p.read_bytes()).digest() for p in y.iterdir()}
-            self.assertEqual(one,two); self.assertEqual(len(one),17)
+            self.assertEqual(one,two); self.assertEqual(len(one),25)  # 16 SVG + REPORT.md + 8 topic-matrix CSV
             for p in x.glob('*.svg'):
                 root=ET.parse(p).getroot(); ns='{http://www.w3.org/2000/svg}'
                 self.assertEqual(root.attrib['role'],'img'); self.assertIsNotNone(root.find(ns+'title')); self.assertIsNotNone(root.find(ns+'desc'))
@@ -94,5 +96,49 @@ class StatsTests(unittest.TestCase):
                     self.assertGreaterEqual(float(line.attrib['x1']) - (float(label.attrib['x']) + 16*len(label.text)), 45, (p.name,label.text))
             report=(x/'REPORT.md').read_text(encoding='utf-8')
             self.assertIn('AGPL-3.0-only',report); self.assertIn('does not predict',report)
+
+    def test_matrix_rows_grouped_by_major_in_taxonomy_order(self):
+        rows,tax,_=b.load(b.SOURCE,1)
+        area_rank,leaf_rank=b.load_order(tax)
+        rr,areas,area,leaf=b.subject_data(rows,tax,'economics')
+        mrows=b.matrix_rows(rr,leaf,tax,leaf_rank,area_rank)
+        keys=[leaf_rank[l] for _,_,l,_,_ in mrows]
+        self.assertEqual(keys,sorted(keys))  # (대분류 order, 소분류 order) strictly ascending
+        self.assertEqual(len(set(keys)),len(keys))
+        majors=[ar for ar,*_ in mrows]
+        self.assertEqual([m for i,m in enumerate(majors) if i==0 or m!=majors[i-1]],list(dict.fromkeys(majors)))  # each major contiguous
+        self.assertEqual(len(set(majors)),len(set(a for a,_ in area)))
+        table=b.matrix_table(rr,mrows).split('\n')[2:]
+        shown=[line.split(' | ')[0].lstrip('| ').strip() for line in table]
+        self.assertEqual(sum(1 for x in shown if x),len(set(majors)))  # 대분류 shown once per group
+        self.assertTrue(shown[0])
+        order=json.loads(b.TAXONOMY.read_bytes())['subjects']
+        expect=[t['id'] for s in order if s['id']=='economics' for a in s['areas'] for t in a['topics'] if t['id'] in {l for l,_ in leaf}]
+        self.assertEqual([l for _,_,l,_,_ in mrows],expect)  # equals the versioned taxonomy's own order
+        total={l:sum(c) for _,_,l,_,c in mrows}
+        self.assertEqual(total,{l:sum(v['count'] for (ll,_),v in leaf.items() if ll==l) for l,_ in leaf})
+
+    def test_order_fails_closed_on_wrong_release_or_config(self):
+        rows,tax,_=b.load(b.SOURCE,1)
+        with tempfile.TemporaryDirectory() as tmp:
+            bad=Path(tmp)/'t.json'; bad.write_bytes(b.TAXONOMY.read_bytes()+b' ')
+            with self.assertRaises(ValueError): b.load_order(tax,bad)
+        broken={k:dict(v) for k,v in tax.items()}; next(iter(broken.values()))['label_ko']+='x'
+        with self.assertRaises(ValueError): b.load_order(broken)
+
+    def test_published_surfaces_carry_major_column_and_group_headers(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            x=Path(tmp)/'o'; b.build(b.SOURCE,x)
+            for p in x.glob('*-topic-matrix.csv'):
+                with p.open(encoding='utf-8',newline='') as f: data=list(csv.DictReader(f))
+                self.assertTrue(data and all(r['major'] and r['minor'] and r['major_id'] and r['minor_id'] for r in data))
+                keys=[(int(r['major_order']),int(r['minor_order'])) for r in data]
+                self.assertEqual(keys,sorted(keys))
+            ns='{http://www.w3.org/2000/svg}'
+            for p in x.glob('*-heatmap.svg'):
+                bold=[t.text for t in ET.parse(p).getroot().iter(ns+'text') if t.attrib.get('font-weight')=='bold']
+                self.assertTrue(bold and len(bold)==len(set(bold)),p.name)  # one 대분류 header per group
+            report=(x/'REPORT.md').read_text(encoding='utf-8')
+            self.assertEqual(report.count('#### 대분류·소분류별 회차 문항 수'),8)
 
 if __name__=='__main__': unittest.main()
