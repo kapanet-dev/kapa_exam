@@ -406,7 +406,7 @@ def test_provenance_and_config_card(exam_repo, output, exam, nickname):
     payloads = {c.relative_to(root).as_posix(): sha256(c.read_bytes()).hexdigest()
                 for c in root.rglob("*") if c.is_file() and c.name != "provenance.json"}
     from build_exam import STATS_SHA256
-    expected_stats = {f"stats/{name}" for name in STATS_SHA256 if name.startswith(f"{exam}-")}
+    expected_stats = {f"stats/{name}" for name in STATS_SHA256 if name.startswith(f"{exam}-") and name.endswith((".svg", ".md"))}
     assert set(payloads) == {"README.md", "stats/REPORT.md", *expected_stats,
                              *(f"data/{c}/train.parquet" for c in counts)}
     assert manifest["file_sha256"] == payloads

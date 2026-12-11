@@ -75,9 +75,15 @@ TAXONOMY_SHA256 = "8915efe41126ac662a694c117b0e2d1eb92176674d785da2234f5f655b7c1
 ACCEPTANCE_SHA256 = "0a702c5cc0c5b6d7fed52f21081195cf02565cadaa55ce472c92fbd06fd71134"
 OVERLAY_SHA256 = "d70ee904c693fcf192b7c4ca33c1280bccba432a744b8d77bb621e6c832aa9e1"
 LABELS_MANIFEST_SHA256 = "7b97c9a5f2a91d327ecc54703056de16bd8aa1ec696858c39873ba6114c99390"
+# Reviewed statistics: v2 is the frozen published release (topic-stats/release-v2); next uses the current generator
+# (대분류-grouped matrix, topic-stats/out). The .csv matrices are reviewed outputs that are not copied into the HF repos.
 STATS_ROOT = Path(__file__).resolve().parent.parent / "topic-stats"
-STATS_SHA256 = {'1-accounting-areas.svg': '22f055ca4bed2b7708b1ac9350b9bb85039bb38a30ecb8f03fbc2a53224482a4', '1-accounting-heatmap.svg': 'aa57c7dcd50f1aa4a28db36b462c603c7a8f202cb7f73ca41258c580bd220669', '1-appraisal_law-areas.svg': 'ea731218b5fd99c6008c8e8d84bb87f4872256f205bc6f6972a593ff5558f30f', '1-appraisal_law-heatmap.svg': '25873b42bf9d41961c555b25b67daa519014e12cac48fc44ca214653e20856dc', '1-civil_law-areas.svg': '4a0b08bc155babe3785fc391aa30f09cb826646caba7356ed7f59460ae61e900', '1-civil_law-heatmap.svg': 'a260c1938540581f2b649e8129c4d55b88fdb2d793f132d1ac8c2deca1533a70', '1-economics-areas.svg': '8cbc221ff617085d45fbb1ff66187d58a8b843bfc58d7e62b6b940a44d907bc5', '1-economics-heatmap.svg': 'a20c779fd2d9657adf30c184061a551ce24c2b13b0cc8530050d69c1e982db73', '1-real_estate-areas.svg': '587deaa3277e50f550e1aabe3563cfb85696921bf0b2f9add0d46a124337ac09', '1-real_estate-heatmap.svg': 'd19a3bb6d083a4cb0103ecc59c39cc72b14b8fcd4abf8ec1993c0a801944be1f', '2-appraisal_practice-areas.svg': 'cb05bb6ff861d5d280c245a8615b5bb7fd1301f9992130b0c2176f7f1bdaa0e7', '2-appraisal_practice-heatmap.svg': '5c15a47059ad09d38f97341a963384c111ef93a312b52d338c3bc32c8fbcc32f', '2-appraisal_theory-areas.svg': '5636c9685b6e1c3c94b575a85bc57e63dc7607d5bb7e42ad7a2a408f868dcc07', '2-appraisal_theory-heatmap.svg': '09760632330b1ef523dbf7a407b0aace651bd6089b3c4702293644319c39178a', '2-compensation_law-areas.svg': '48a8d47f820833853b61a40bc8a354f8caf7d30859a9bf1bd8b52a64a8e83bfa', '2-compensation_law-heatmap.svg': '94c65b09ae3fb11771567d917e21c6b201ec1b1296fffbab26642f2a10dfffa1', 'REPORT.md': '30d23efb4a9b67b6da82d778422f3a1bd6bd90f211275e0b47db54c4b1581dfd'}
-STATS_GENERATOR_SHA256 = {'build_stats.py': '3e003b849a187275ca873d24a6341dfdf3b63617d3c2a1f8ade1946ed6704aa8', 'requirements.txt': '0f53f66c64af2a3eafd35c242e7ab9798f81025eaa1071b05fac61000c8edcb5'}
+STATS_V2_ROOT = STATS_ROOT / "release-v2"
+STATS_V2_SHA256 = {'1-accounting-areas.svg': '22f055ca4bed2b7708b1ac9350b9bb85039bb38a30ecb8f03fbc2a53224482a4', '1-accounting-heatmap.svg': 'aa57c7dcd50f1aa4a28db36b462c603c7a8f202cb7f73ca41258c580bd220669', '1-appraisal_law-areas.svg': 'ea731218b5fd99c6008c8e8d84bb87f4872256f205bc6f6972a593ff5558f30f', '1-appraisal_law-heatmap.svg': '25873b42bf9d41961c555b25b67daa519014e12cac48fc44ca214653e20856dc', '1-civil_law-areas.svg': '4a0b08bc155babe3785fc391aa30f09cb826646caba7356ed7f59460ae61e900', '1-civil_law-heatmap.svg': 'a260c1938540581f2b649e8129c4d55b88fdb2d793f132d1ac8c2deca1533a70', '1-economics-areas.svg': '8cbc221ff617085d45fbb1ff66187d58a8b843bfc58d7e62b6b940a44d907bc5', '1-economics-heatmap.svg': 'a20c779fd2d9657adf30c184061a551ce24c2b13b0cc8530050d69c1e982db73', '1-real_estate-areas.svg': '587deaa3277e50f550e1aabe3563cfb85696921bf0b2f9add0d46a124337ac09', '1-real_estate-heatmap.svg': 'd19a3bb6d083a4cb0103ecc59c39cc72b14b8fcd4abf8ec1993c0a801944be1f', '2-appraisal_practice-areas.svg': 'cb05bb6ff861d5d280c245a8615b5bb7fd1301f9992130b0c2176f7f1bdaa0e7', '2-appraisal_practice-heatmap.svg': '5c15a47059ad09d38f97341a963384c111ef93a312b52d338c3bc32c8fbcc32f', '2-appraisal_theory-areas.svg': '5636c9685b6e1c3c94b575a85bc57e63dc7607d5bb7e42ad7a2a408f868dcc07', '2-appraisal_theory-heatmap.svg': '09760632330b1ef523dbf7a407b0aace651bd6089b3c4702293644319c39178a', '2-compensation_law-areas.svg': '48a8d47f820833853b61a40bc8a354f8caf7d30859a9bf1bd8b52a64a8e83bfa', '2-compensation_law-heatmap.svg': '94c65b09ae3fb11771567d917e21c6b201ec1b1296fffbab26642f2a10dfffa1', 'REPORT.md': '30d23efb4a9b67b6da82d778422f3a1bd6bd90f211275e0b47db54c4b1581dfd'}
+STATS_V2_GENERATOR_SHA256 = {'build_stats.py': '3e003b849a187275ca873d24a6341dfdf3b63617d3c2a1f8ade1946ed6704aa8', 'requirements.txt': '0f53f66c64af2a3eafd35c242e7ab9798f81025eaa1071b05fac61000c8edcb5'}
+STATS_SHA256 = {'1-accounting-areas.svg': '22f055ca4bed2b7708b1ac9350b9bb85039bb38a30ecb8f03fbc2a53224482a4', '1-accounting-heatmap.svg': '6d7f9db97478fb5648225184b2073441bac5b6c092a0866bed704c527249acd7', '1-accounting-topic-matrix.csv': '813f36c7504bdb6b3a9ba2a17f0aa96bf87d9cfdb3177ff8d4232bddf46959f2', '1-appraisal_law-areas.svg': 'b161f3bdec4b5560a3ec16dd332d3703932822b252010006c821a07cadf8b822', '1-appraisal_law-heatmap.svg': '675dac58a6f1683543924e38a400821f5539a90643a6a11cda21f2bcc7ed8165', '1-appraisal_law-topic-matrix.csv': 'b78d5b2ee4c3fdb1bf2c3cb1a7fc932c49c5911b24b61a623f222fe1ec1aaec9', '1-civil_law-areas.svg': '4a0b08bc155babe3785fc391aa30f09cb826646caba7356ed7f59460ae61e900', '1-civil_law-heatmap.svg': 'cc28108820bc43bb07c7af9b4f04fbdc647c4fcf9e315de26bdd584fb3d7b138', '1-civil_law-topic-matrix.csv': '8d1b4412c6e1c8ead893253cc72fd8d005c69a2d7757b53b1beb3057c90e5b6f', '1-economics-areas.svg': '87987d1e7747b00bd006207012a45e58592af48b27eb8eb1d549d958516fa995', '1-economics-heatmap.svg': 'e8741cb712aad002651bddce360b53b561b5823617e7849f2dba5bec47ef0c50', '1-economics-topic-matrix.csv': 'afe87a9346924c421991e0bd9fffa855019e83a01d95883ba16ab54158e53798', '1-real_estate-areas.svg': '58fccd39c94d2e4a025aeb44cc3617d8054349e6e94042ff36efe442ed864947', '1-real_estate-heatmap.svg': '50c4d14d455ef4dda20cee34903f0944608f2f4c2957dd60e837aded533008ac', '1-real_estate-topic-matrix.csv': '232fcaaad490d021bd034c29809b21ef5dfe6b46d290f4a13eef7d7995949e35', '2-appraisal_practice-areas.svg': '4869e8b37b381daf0040d6a227e06076e3e95be855bb4dc43e2f6acc2f9c7701', '2-appraisal_practice-heatmap.svg': '82ddfb6dac4aadc7a8dff8d689e8edcfa98e74ffd9790a155942dde4126418fa', '2-appraisal_practice-topic-matrix.csv': '5d9c5be7b3553549623f1759663c3473cc650e712e215677d484470f21674a8c', '2-appraisal_theory-areas.svg': 'b4b00399d0a36920c2b363228e7129bea4eb7e07523ac27172172c3ed90cc33f', '2-appraisal_theory-heatmap.svg': '95c0e7f86b9b2fd2f0f008a3dfe6d6504a2350c4c19a896ff8d712de84a5cffd', '2-appraisal_theory-topic-matrix.csv': '0b583c344601aa05fb54dc1705b5397b1e316e8b6dec81e9d4f4860ab603758b', '2-compensation_law-areas.svg': '514e3a7a6ccb656e127f12d303b3fbfb6895fa94ee641962077dd00f3713920b', '2-compensation_law-heatmap.svg': '002809cc296b2aee84ccf5ffc28234faf8d0d1b48a7db4b257542e6acf61c747', '2-compensation_law-topic-matrix.csv': 'e553b8f346edc5b1a74d349c2e117ee65e1126c454dc6bfa8cf0005c8bc9ea43', 'REPORT.md': 'fc51af69abe818968d01c9fc9e9e48420cfe7378aa6733648572d1994db0c1e4'}
+STATS_GENERATOR_SHA256 = {'build_stats.py': '73dd84733ba998cdff99c3b1755091041bb1e7002fc62ad39d78042e07962e61', 'requirements.txt': '0f53f66c64af2a3eafd35c242e7ab9798f81025eaa1071b05fac61000c8edcb5'}
+STATS_PUBLISHED_SUFFIXES = (".svg", ".md")
 PRIVATE_LABEL_SUBJECTS, PRIVATE_LABEL_ROUNDS = SUBJECTS[1], range(19, 25)
 PRIVATE_LABELS = tuple(f"labels/final/{subject}/{round_no}.json"
                        for subject in PRIVATE_LABEL_SUBJECTS for round_no in PRIVATE_LABEL_ROUNDS)
@@ -491,13 +497,15 @@ def collect(exam, view, leaves, assignments):
     return questions, revised
 
 
-def load_stats(root, exam):
+def load_stats(root, exam, release="next"):
     """Validate the frozen reviewed outputs and generator before copying anything."""
-    for name, digest in STATS_GENERATOR_SHA256.items():
+    generator, outputs = ((STATS_V2_GENERATOR_SHA256, STATS_V2_SHA256) if release == "v2"
+                          else (STATS_GENERATOR_SHA256, STATS_SHA256))
+    for name, digest in generator.items():
         require(sha256((root / name).read_bytes()).hexdigest() == digest,
                 f"Stats generator SHA-256 mismatch: {name}")
     raw = {}
-    for name, digest in STATS_SHA256.items():
+    for name, digest in outputs.items():
         data = (root / "out" / name).read_bytes()
         require(sha256(data).hexdigest() == digest, f"Stats SHA-256 mismatch: {name}")
         raw[name] = data
@@ -505,7 +513,8 @@ def load_stats(root, exam):
     header, first = report.split("## 1차 시험\n", 1)
     first, second = first.split("## 2차 시험\n", 1)
     section = ("## 1차 시험\n" + first) if exam == 1 else ("## 2차 시험\n" + second)
-    result = {name: data for name, data in raw.items() if name.startswith(f"{exam}-")}
+    result = {name: data for name, data in raw.items()
+              if name.startswith(f"{exam}-") and name.endswith(STATS_PUBLISHED_SUFFIXES)}
     result["REPORT.md"] = (header + section).encode("utf-8")
     return result
 
@@ -552,7 +561,7 @@ def check_published_v2(out, exam, withhold, published=None):
 
 def write_dataset(out, exam, tables, stats=None, withhold=False, release="next", commit=None):
     """``withhold``: public-only 2nd exam; no stats files and no provenance (incomplete release)."""
-    stats_files = {} if withhold else load_stats(STATS_ROOT, exam)
+    stats_files = {} if withhold else load_stats(STATS_V2_ROOT if release == "v2" else STATS_ROOT, exam, release)
     counts = {name: table.num_rows for name, table in tables.items()}
     expected = QUESTION_COUNTS[exam - 1]
     require(all(counts[name] == count for name, count in expected.items()), f"Unexpected exam {exam} row counts: {counts}")
@@ -583,8 +592,9 @@ def write_dataset(out, exam, tables, stats=None, withhold=False, release="next",
         "final_labels_manifest_sha256": LABELS_MANIFEST_SHA256,
         "overlay_sha256": OVERLAY_SHA256,
     })
-    provenance["topic_statistics"] = {"reviewed_source_sha256": STATS_SHA256,
-                                      "generator_sha256": STATS_GENERATOR_SHA256}
+    provenance["topic_statistics"] = {
+        "reviewed_source_sha256": STATS_V2_SHA256 if release == "v2" else STATS_SHA256,
+        "generator_sha256": STATS_V2_GENERATOR_SHA256 if release == "v2" else STATS_GENERATOR_SHA256}
     if stats is not None:
         provenance["revised_source_sha"] = revised_sha
         provenance["revision_counts"] = stats
