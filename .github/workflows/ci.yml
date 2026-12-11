@@ -68,8 +68,20 @@ jobs:
       # Offline gate 1 check: mapped legacy blobs, intentional changes, declared new files and
       # shared/manifest.json hashes, read from Git objects. The full old-repository comparison
       # (--old ...) is a recorded local gate step; see shared/manifest.json verification.note.
-      - name: Check legacy map and shared manifest (offline)
-        run: python3 -I -B shared/tools/verify_legacy_map.py --new-only
+      # The map is a frozen migration record: it is verified at the migration commit (step 2,
+      # kapa_exam #3) and must stay byte-identical afterwards, so later PRs may add or edit files.
+      - name: Check legacy map and shared manifest at the migration commit (offline)
+        env:
+          MIGRATION_COMMIT: 435100a9da142f1a3f4b54d887f3d4f8a4ccb510
+        run: |
+          python3 -I -B shared/tools/verify_legacy_map.py --new-only --rev "$MIGRATION_COMMIT"
+          git diff --exit-code "$MIGRATION_COMMIT" HEAD -- shared/provenance/legacy-map.json
+      # Withheld private inputs (2nd-exam round 19-24 per-question labels) must stay out of
+      # every later revision, independent of the frozen map check above.
+      - name: Check withheld private inputs and public scope at HEAD
+        run: |
+          python3 -I -B shared/tools/verify_legacy_map.py --private-only --rev HEAD
+          python3 -I -B -m unittest discover -s publishing/exam-topics -p test_public_scope.py
       - name: Root tool unit tests
         run: python -I -B -m unittest discover -s tools -p 'test_*.py'
       - name: Shared unit tests and package layout (build preflight, layout adapters, CI helpers)

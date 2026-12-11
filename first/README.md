@@ -1,13 +1,10 @@
-# kapa_edu_1 — 감정평가사 제1차 시험 기출문제 (LaTeX)
+# kapa_exam/first — 감정평가사 제1차 시험 기출문제 (LaTeX)
 
 > **비공식 프로젝트입니다.** 한국산업인력공단(Q-Net), 국토교통부, 한국감정평가사협회와 무관하며, 이들 기관의 승인·후원을 받지 않았습니다. 공식 정답·법령 해석·감정평가 결과를 보증하지 않으니 중요한 판단은 원문과 공식 자료로 확인하세요.
 >
 > *Unofficial project — not affiliated with or endorsed by HRDK (Q-Net), the Ministry of Land, Infrastructure and Transport (MOLIT), or the Korea Association of Property Appraisers.*
 
-[![visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/kapanet-dev/kapa_edu_1/traffic/.traffic/badge-views.json)](https://github.com/kapanet-dev/kapa_edu_1)
-[![clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/kapanet-dev/kapa_edu_1/traffic/.traffic/badge-clones.json)](https://github.com/kapanet-dev/kapa_edu_1)
-
-배지는 GitHub traffic 조회·clone 집계이며, 공개 전환 및 첫 집계 성공 전에는 표시되지 않을 수 있습니다.
+이 문서는 [kapa_exam](https://github.com/kapanet-dev/kapa_exam)의 `first/` 디렉터리 안내입니다. 이 자료의 편집 정본은 kapa_exam이며, 자료는 구 저장소 kapa_edu_1에서 옮겨 왔고 구 저장소는 삭제되었습니다(구 경로 대응: [legacy-map.json](../shared/provenance/legacy-map.json)). 저장소 전체 안내는 [루트 README](../README.md)를 보세요. 이 문서의 명령은 별도 언급이 없으면 `first/` 디렉터리에서 실행합니다.
 
 Q-Net(한국산업인력공단)에 공개된 **감정평가사 제1차 시험** 기출문제와 최종 정답을
 과목별·회차별·문항별 LaTeX 조각 파일로 정리한 저장소입니다.
@@ -15,7 +12,7 @@ Q-Net(한국산업인력공단)에 공개된 **감정평가사 제1차 시험** 
 - 범위: 제19회(2008) – 제37회(2026), 19개 회차 · 3,520문항 (A형 기준)
 - 정답: 회차별 **최종 정답**을 문항 파일과 `answers/answers.csv` 에 함께 기록
 - 처리 현황: [`docs/STATUS.md`](docs/STATUS.md) (자동 생성) · 출처 목록: [`docs/SOURCES.md`](docs/SOURCES.md)
-- 작업 절차(사람·에이전트 공통): [`AGENTS.md`](AGENTS.md) · 재사용 skill 초안: [`skills/kapa-past-exam/SKILL.md`](skills/kapa-past-exam/SKILL.md)
+- 작업 절차(사람·에이전트 공통): [`AGENTS.md`](AGENTS.md) · 재사용 skill 초안: [`skills/kapa-past-exam/SKILL.md`](../skills/kapa-past-exam/SKILL.md)
 
 > ℹ️ 3,520문항 모두 원본(시험지 PDF/HWP 페이지 이미지)과 대조 교정을 마쳤습니다(`review=proofread-*`). 교정은 AI 에이전트가 수행했으며
 > 사람의 표본 검수는 아직입니다. 원문 오탈자는 고치지 않고 `% [원문 그대로]` 주석으로 표시합니다.
@@ -23,9 +20,9 @@ Q-Net(한국산업인력공단)에 공개된 **감정평가사 제1차 시험** 
 ## 바로 공부하기
 
 1. 빌드 없이 GitHub에서 [민법 제37회 1번](civil_law/37/01.tex)을 열어 문항과 보기를 읽습니다. LaTeX 원문이며 파일 끝의 `\answer{2}`가 전사된 최종정답입니다. 전체 정답은 [정답표](answers/answers.csv)에서도 확인할 수 있습니다.
-2. 원본은 당시 시험과 공식 정답을 보존합니다. 개정판은 기준일에 맞춰 판단하거나 문구·정답을 바꿀 수 있는 별도 자료입니다. [개정판 안내](revised/README.md)와 `revised/<과목>/<회차>/NN.yaml` 대장에서 상태·기준일·근거·검토자를 확인하고, 수정 문안이 있으면 같은 위치의 `NN.tex`를 봅니다. 모든 문항이 개정 완료된 것은 아닙니다.
+2. **원본 문항은 출제 당시의 문구와 공식 정답을 그대로 보존하며, 현행 법령·판례·기준과 다를 수 있습니다. 개정 문항은 개정 시점(기준일 `as_of`)의 최신 법령·판례·기준에 따라 수정했으며, 그 이후의 변경은 반영되지 않았을 수 있습니다.** 자세한 기준과 조판 표시는 [원본과 개정 문항의 기준 시점](revised/README.md#원본과-개정-문항의-기준-시점)을 보세요. [개정판 안내](revised/README.md)와 `revised/<과목>/<회차>/NN.yaml` 대장에서 상태·기준일·근거·검토자를 확인하고, 수정 문안이 있으면 같은 위치의 `NN.tex`를 봅니다. 모든 문항이 개정 완료된 것은 아닙니다.
 3. 파일 상단 `%% source:`의 게시글 번호와 파일명을 [출처 목록](docs/SOURCES.md)에서 찾아 Q-Net 원본 시험지와 정답표를 확인하세요. 전사 오류가 있을 수 있습니다.
-4. 개정판의 독립 에이전트 검토는 사람의 표본 검수와 다릅니다. 검토 기준과 기록은 [개정판 안내](revised/README.md), 진행 논의는 [개정판 추적 이슈](https://github.com/kapanet-dev/kapa_edu_1/issues/2)를 참고하세요. 오류는 문항 경로와 근거를 적어 [Issues](https://github.com/kapanet-dev/kapa_edu_1/issues)에 제보해 주세요.
+4. 개정판의 독립 에이전트 검토는 사람의 표본 검수와 다릅니다. 검토 기준과 기록은 [개정판 안내](revised/README.md), 진행 논의는 [kapa_exam Issues](https://github.com/kapanet-dev/kapa_exam/issues)에서 합니다(구 저장소 kapa_edu_1의 개정판 추적 이슈 #2에서 하던 이전 논의는 구 저장소 삭제로 더는 열람할 수 없습니다). 오류는 문항 경로와 근거를 적어 [kapa_exam Issues](https://github.com/kapanet-dev/kapa_exam/issues)에 제보해 주세요.
 
 ## 자료 출처와 이용 조건
 
@@ -35,8 +32,8 @@ Q-Net(한국산업인력공단)에 공개된 **감정평가사 제1차 시험** 
 | 최종 정답 | Q-Net 감정평가사 › 최종 정답 <https://www.q-net.or.kr/cst003.do?id=cst00310&gSite=L&gId=60> |
 
 - 게시글 번호(artlSeq), 첨부파일명, SHA-256 은 `docs/SOURCES.md` 와 각 문항 파일의 `%% source:` 줄에 기록합니다.
-- **이용 조건**: 제25–37회(2014–2026) 문항·최종 정답은 Q-Net 공지(artlSeq=5259147)에 따른 **공공누리 제1유형(출처표시)** 대상입니다. 제19–24회(2008–2013)는 한국산업인력공단이 Q-Net 에 공개한 공식 기출문제·정답 자료이며, 위 공지의 적용 범위에 포함되지 않습니다. 이 저장소는 해당 기간 자료에 별도의 이용허락을 부여하거나 공공누리 적용을 주장하지 않습니다. 저장소 고유의 변환·조판 코드·도구·문서는 **[AGPL-3.0-only](LICENSE)** 입니다. 출처와 범위별 조건은 [`NOTICE.md`](NOTICE.md)를 확인하세요.
-- **공개 정책**: 저장소는 관리자 결정에 따라 공개할 수 있습니다. 공개 여부와 관계없이 토큰·비밀번호 등 자격 증명은 절대 커밋하지 않습니다. 취약점 제보는 [`SECURITY.md`](SECURITY.md)를 따릅니다.
+- **이용 조건**: 제25–37회(2014–2026) 문항·최종 정답은 Q-Net 공지(artlSeq=5259147)에 따른 **공공누리 제1유형(출처표시)** 대상입니다. 제19–24회(2008–2013)는 한국산업인력공단이 Q-Net 에 공개한 공식 기출문제·정답 자료이며, 위 공지의 적용 범위에 포함되지 않습니다. 이 저장소는 해당 기간 자료에 별도의 이용허락을 부여하거나 공공누리 적용을 주장하지 않습니다. 저장소 고유의 변환·조판 코드·도구·문서는 **[AGPL-3.0-only](../LICENSE)** 입니다. 출처와 범위별 조건은 [`NOTICE.md`](../NOTICE.md)를 확인하세요.
+- **공개 정책**: 이 저장소는 공개 저장소입니다. 토큰·비밀번호 등 자격 증명은 절대 커밋하지 않습니다. 취약점 제보는 [`SECURITY.md`](../SECURITY.md)를 따릅니다.
 - **정확성 안내**: 수록 정답은 Q-Net 공식 최종 정답을 전사한 것이지만, 이 저장소는 공식 배포본이 아니며 변환·전사 오류가 있을 수 있습니다. 별도로 추가하는 해설은 공식 해설이 아니며, 정답 전사와 해설의 정확성을 보증하지 않습니다. 시험지·정답표 원본을 최종 기준으로 확인하세요.
 - 원본 시험지 파일(PDF/HWP)은 용량 문제로 저장소에 넣지 않습니다. 필요하면 위 게시판에서 다시 내려받고 SHA-256 으로 확인하세요.
 
@@ -47,14 +44,14 @@ Q-Net(한국산업인력공단)에 공개된 **감정평가사 제1차 시험** 
 <subject>/<round>/00.tex      (있을 때) 과목 공통 지시문 — 예: 회계학 앞의 ※ 안내문
 <subject>/<round>/figures/    문항 그림 (NN-k.png) — TikZ 로 재현하지 못한 그림만(사진·지적도 등)
 answers/answers.csv           최종 정답표 (정답의 기준 자료)
-latex/kapa-exam.sty           공통 스타일 (문항·선택지·정답·보기 상자 매크로)
-tools/build.py                회차·과목별 묶음 PDF 빌드 / 컴파일 검증
+../shared/latex/kapa-exam.sty    공통 스타일 (문항·선택지·정답·보기 상자 매크로)
+tools/build.py                회차·과목별 묶음 PDF 빌드 / 컴파일 검증 (본체는 ../shared/tools/build.py, 이 파일은 first/ 기준 실행 래퍼)
 tools/validate.py             구조 검증 + docs/STATUS.md 생성
 tools/optimize_figures.py     남은 PNG 그림 용량 최적화
 tools/apply_answers.py        answers.csv → 문항 파일 정답 줄 반영
 subjects.json                 폴더명 ↔ 과목명 대응표
 docs/                         처리 현황, 출처 목록
-skills/kapa-past-exam/        수집·변환·검증 절차 skill 초안
+../skills/kapa-past-exam/     수집·변환·검증 절차 skill 초안
 ```
 
 ### 과목 폴더 대응표
@@ -91,7 +88,7 @@ skills/kapa-past-exam/        수집·변환·검증 절차 skill 초안
 
 - **파일명** `NN.tex` 는 과목 내 순번(01–40)입니다. 시험지에 인쇄된 번호(예: 2교시 회계학 41–80)는
   `\begin{question}{번호}` 와 메타데이터 `number` 에 보존합니다. 순번 = (인쇄 번호 − 1) mod 40 + 1.
-- **프리앰블 없음**: 문항 파일은 조각(fragment)이며 `latex/kapa-exam.sty` 매크로만 사용합니다.
+- **프리앰블 없음**: 문항 파일은 조각(fragment)이며 `shared/latex/kapa-exam.sty` 매크로만 사용합니다.
   다른 문서에 넣을 때는 `\usepackage{kapa-exam}` 후 `\subimport{<subject>/<round>/}{NN.tex}`(import 패키지)로
   포함합니다. 그림 경로가 문항 파일 기준 상대경로(`figures/…`)이므로 `\input` 대신 `\subimport` 를 사용합니다.
 - **A형만** 정리합니다(A/B형 구분이 없는 회차는 해당 문제지 그대로).
@@ -157,19 +154,19 @@ sudo apt-get update && sudo apt-get install -y git
 Windows PowerShell:
 
 ```powershell
-$repo = Join-Path $env:USERPROFILE 'KAPA-local/kapa_edu_1'
-$url = 'https://github.com/kapanet-dev/kapa_edu_1.git'
+$repo = Join-Path $env:USERPROFILE 'KAPA-local/kapa_exam'
+$url = 'https://github.com/kapanet-dev/kapa_exam.git'
 if (-not (Test-Path -LiteralPath $repo)) { git clone --depth 1 $url $repo }
 if ((git -C $repo remote get-url origin) -ne $url) { throw 'Unexpected checkout' }
-Set-Location -LiteralPath $repo
+Set-Location -LiteralPath (Join-Path $repo 'first')
 ```
 
 macOS·Linux (bash/zsh):
 
 ```bash
-repo="$HOME/KAPA-local/kapa_edu_1"
-url='https://github.com/kapanet-dev/kapa_edu_1.git'
-mkdir -p "$HOME/KAPA-local" && { test -d "$repo" || git clone --depth 1 "$url" "$repo"; } && test "$(git -C "$repo" remote get-url origin)" = "$url" && cd "$repo"
+repo="$HOME/KAPA-local/kapa_exam"
+url='https://github.com/kapanet-dev/kapa_exam.git'
+mkdir -p "$HOME/KAPA-local" && { test -d "$repo" || git clone --depth 1 "$url" "$repo"; } && test "$(git -C "$repo" remote get-url origin)" = "$url" && cd "$repo/first"
 ```
 
 문항 원문 확인 (37회 1번):
@@ -238,7 +235,7 @@ kpsewhich kotex.sty
 Windows PowerShell:
 
 ```powershell
-Set-Location (Join-Path $env:USERPROFILE "KAPA-local/kapa_edu_1")
+Set-Location (Join-Path $env:USERPROFILE "KAPA-local/kapa_exam/first")
 python tools/build.py civil_law/37
 if ($LASTEXITCODE -ne 0) { throw "PDF build failed" }
 Get-Item build/civil_law_37.pdf
@@ -247,7 +244,7 @@ Get-Item build/civil_law_37.pdf
 macOS·Linux (bash/zsh):
 
 ```bash
-cd "$HOME/KAPA-local/kapa_edu_1" && python3 tools/build.py civil_law/37 && ls -lh build/civil_law_37.pdf
+cd "$HOME/KAPA-local/kapa_exam/first" && python3 tools/build.py civil_law/37 && ls -lh build/civil_law_37.pdf
 ```
 
 ### 사용 중지
@@ -258,24 +255,24 @@ Windows PowerShell:
 
 ```powershell
 Set-Location $env:USERPROFILE
-$repo = Join-Path $env:USERPROFILE 'KAPA-local/kapa_edu_1'
+$repo = Join-Path $env:USERPROFILE 'KAPA-local/kapa_exam'
 if ((Test-Path -LiteralPath $repo) -and -not (Test-Path -LiteralPath "$repo.saved")) { Move-Item -LiteralPath $repo -Destination "$repo.saved" }
 ```
 
 macOS·Linux (bash/zsh):
 
 ```bash
-cd "$HOME" && repo="$HOME/KAPA-local/kapa_edu_1"
+cd "$HOME" && repo="$HOME/KAPA-local/kapa_exam"
 if [ -d "$repo" ] && [ ! -e "$repo.saved" ]; then mv "$repo" "$repo.saved"; fi
 ```
 
 ## 개정판
 
-현행 기준을 검토한 문항은 원본과 별도로 관리합니다. [개정판 대장·근거 형식](revised/README.md)과 [작업 규칙](AGENTS.md#개정판revised-작업-규칙)을 확인하세요. `python tools/build_revised.py --revised civil_law/37` 로 개정판 회차를 별도 조판합니다. [연습문제 조판 skill](skills/kapa-practice-set/SKILL.md)은 초안입니다. 검증기는 구조와 근거의 존재·형식만 확인합니다. 법적 정확성, 실질적 정답 유일성, 출제 의도·난이도는 독립 검토와 문항별 이슈 검토에서 판단합니다.
+현행 기준을 검토한 문항은 원본과 별도로 관리합니다. 원본은 출제 당시 기준, 개정 문항은 기준일 `as_of` 현재의 최신 기준을 따릅니다([기준 시점](revised/README.md#원본과-개정-문항의-기준-시점)). 원본 조판 PDF와 개정판 조판 PDF에는 이 기준이 회차 제목 아래와 문항별 표시로 인쇄됩니다. [개정판 대장·근거 형식](revised/README.md)과 [작업 규칙](AGENTS.md#개정판revised-작업-규칙)을 확인하세요. `python tools/build_revised.py --revised civil_law/37` 로 개정판 회차를 별도 조판합니다. [연습문제 조판 skill](../skills/kapa-practice-set/SKILL.md)은 초안입니다. 검증기는 구조와 근거의 존재·형식만 확인합니다. 법적 정확성, 실질적 정답 유일성, 출제 의도·난이도는 독립 검토와 문항별 이슈 검토에서 판단합니다.
 
 ## CI
 
-GitHub Actions 는 PR, `main` 푸시, 수동 실행에서 Python 3.12 로 다음을 검사합니다.
+GitHub Actions 는 PR, `main` 푸시, 수동 실행에서 Python 3.12 로 다음을 검사합니다. 워크플로는 kapa_exam 루트의 [`ci.yml`](../.github/workflows/ci.yml)이며, `first/`용 작업(`first`)이 아래 검사를 `first/`에서 실행합니다.
 
 - `python tools/validate.py --write-status`: 구조·정답 일치와 Markdown 본문 범위 표기 검사
 - 생성한 `docs/STATUS.md` · `docs/status.json` 이 커밋된 내용과 같은지 확인
@@ -288,7 +285,7 @@ GitHub Actions 는 PR, `main` 푸시, 수동 실행에서 Python 3.12 로 다음
 
 한 작업 안에서 변경 경로에 따라 검사를 선택하고 실행 요약에 표시합니다. Markdown 만 바뀌면
 본문 검사를 포함한 구조 검증·현황표 확인만 실행하고, 문항·정답 변경은 구조·정답 검사를,
-`latex/` 변경은 빌드 도구 구문 검사를 실행합니다. `tools/` · 워크플로·분류 불명 경로 변경,
+`shared/latex/` 변경은 빌드 도구 구문 검사를 실행합니다. `tools/` · 워크플로·분류 불명 경로 변경,
 PR 은 존재하는 기준 SHA, 일반 푸시는 조상인 `before` 를 사용합니다. 강제 푸시는 공통 조상을 사용하되 전체 검사합니다.
 수동 실행·기준 누락·공통 조상 없음·변경 조회 실패도 전체 검사합니다. 공백 검사는 같은 기준을 사용하며 기준이 없으면 빈 트리, 수동 실행에 부모가 있으면 `HEAD^`, 부모 없는 HEAD 는 항상 빈 트리와 비교합니다.
 
@@ -297,7 +294,7 @@ PDF 컴파일·글꼴 검사·원본 대조는 로컬 검토 절차로 남깁니
 
 ### 표준 테스트 탐색과 위협 모델
 
-저장소 루트에서 `python -I -B tools/ci_tests_supervise.py` 를 실행한다.
+`first/` 디렉터리에서 `python -I -B tools/ci_tests_supervise.py` 를 실행한다.
 감독 실행기는 먼저 `python -I -B tools/ci_layout_check.py` 로 구조만 검사한다.
 이 검사는 tools 코드를 import하지 않으며, `tools/**/test_*.py` 파일이 없거나
 테스트 파일명이 unittest의 파일명 정규식에 맞지 않으면 실패한다.
@@ -305,13 +302,13 @@ PDF 컴파일·글꼴 검사·원본 대조는 로컬 검토 절차로 남깁니
 (`class`, `my-pkg`, `123abc`도 허용).
 테스트 폴더에서 `tools/` 까지의 각 폴더에는 `__init__.py` 파일이 있어야 한다.
 
-그다음 저장소 루트에서 다음 **표준 명령을 그대로** 별도 프로세스로 실행한다.
+그다음 `first/` 디렉터리에서 다음 **표준 명령을 그대로** 별도 프로세스로 실행한다.
 
 ```sh
 python -I -B -m unittest discover -s tools -t . -p "test_*.py" -v
 ```
 
-Python 3.12·3.14에서 `-I` 와 함께 사용해도 unittest의 `-t .` 가 저장소 루트를
+Python 3.12·3.14에서 `-I` 와 함께 사용해도 unittest의 `-t .` 가 `first/` 디렉터리를
 검색 경로에 추가하므로 tools 패키지를 탐색한다. 별도 로더, import 도달 관찰자,
 import 캐시 조작, 완료 표지 없이 표준 unittest의 import·load_tests·skip 동작을 따른다.
 테스트는 패키지 import 또는 테스트 파일 자체의 최소한의 형제 경로 설정을 사용한다.

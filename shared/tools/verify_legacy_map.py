@@ -21,7 +21,10 @@ differences. Standard library only; run with ``python -I -B``.
       Full check: additionally reads each old repo at the recorded commit and checks that
       every old path is mapped (identical bytes) or dropped with a reason, with nothing
       unmapped and no rows for paths that do not exist. Without --old, sibling checkouts
-      ../<repo> next to the repository root are used.
+      ../<repo> next to the repository root are used. The full check was run and recorded
+      at the migration (shared/provenance/gate1-full.json). The old GitHub repositories have
+      since been removed, so a re-run is an optional offline audit against a local
+      full-history backup; CI and the legacy map's frozen check do not need it.
 
 Mapped rows are byte-identical (old blob == new blob) unless the row carries
 ``intentional_change`` (a reason): gate 1 allows recorded, intentional changes to tool
@@ -381,16 +384,40 @@ def verify(root, rev, olds, new_only, orchestrator=None):
     return errors, notes, summary
 
 
+def check_private_only(root, rev):
+    """Withheld private inputs (2nd-exam round 19-24 labels) stay out of ``rev``.
+
+    The legacy map itself is a frozen migration record checked at the migration commit; this
+    check runs on every later revision so a PR cannot re-add a withheld private input.
+    """
+    errors = []
+    try:
+        new = Repo(root)
+        verify_private(json.loads(new.blob(f'{rev}:{ORIGIN_PATH}')),
+                       json.loads(new.blob(f'{rev}:{MANIFEST_PATH}')), new.tree(rev), None, errors)
+    except (OSError, ValueError, KeyError, TypeError, RuntimeError) as exc:
+        print(f'private input check error: {exc}', file=sys.stderr)
+        return 1
+    for error in errors:
+        print(f'ERROR {error}', file=sys.stderr)
+    print('private inputs: ' + ('FAILED' if errors else 'OK'))
+    return 1 if errors else 0
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
     parser.add_argument('--rev', default='HEAD', help='new-repository revision to check')
     parser.add_argument('--new-only', action='store_true', help='skip old repositories (offline CI)')
     parser.add_argument('--old', action='append', default=[], metavar='NAME=PATH',
-                        help='old repository checkout, e.g. kapa_edu_1=../kapa_edu_1')
+                        help='local full-history backup of a removed old repository, e.g. kapa_edu_1=../kapa_edu_1')
     parser.add_argument('--orchestrator', type=Path, metavar='PATH',
                         help='_orchestrator directory: re-hash the publishing/ origin files')
+    parser.add_argument('--private-only', action='store_true',
+                        help='only check that withheld private inputs stay out of --rev')
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[2]
+    if args.private_only:
+        return check_private_only(root, args.rev)
     olds = {}
     for item in args.old:
         name, sep, path = item.partition('=')

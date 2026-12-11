@@ -115,7 +115,3 @@
   - 페이지 폭을 넘던 줄 5곳을 고쳤다.
   - 가운뎃점 ㆍ/․ 이 쉼표(、)처럼 보이던 문제를 고쳤다.
   - 결과: 전 과목 빌드 88/88, Overfull 5pt 초과 0
-
-[Unreleased]: https://github.com/kapanet-dev/kapa_edu_1/compare/v0.1.0...HEAD
-[v0.1.0]: https://github.com/pacappkor/kapa_edu_1/compare/v0.0.0...v0.1.0
-[v0.0.0]: https://github.com/pacappkor/kapa_edu_1/releases/tag/v0.0.0

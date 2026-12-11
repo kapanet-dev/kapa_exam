@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-only -->
 # 이용 조건 및 출처표시 (NOTICE)
 
-이 저장소(`kapa_exam`)는 감정평가사 제1차·제2차 시험 기출문제 자료의 통합 저장소입니다. 아래 내용은 [kapa_edu_1](https://github.com/kapanet-dev/kapa_edu_1/blob/main/NOTICE.md)과 [kapa_edu_2](https://github.com/kapanet-dev/kapa_edu_2/blob/main/NOTICE.md)의 NOTICE를 병합한 것입니다. 두 구 NOTICE의 저작권자 표기(이전 계정)는 현재 관리 계정인 kapanet-dev로 정정했습니다. 1차 자료는 `first/`, 2차 자료는 `second/`, 공통 도구·스타일은 `shared/`에 있습니다.
+이 저장소(`kapa_exam`)는 감정평가사 제1차·제2차 시험 기출문제 자료의 통합 저장소입니다. 아래 내용은 이전 저장소 kapa_edu_1과 kapa_edu_2(현재 삭제됨)의 NOTICE를 병합한 것입니다. 두 구 NOTICE의 저작권자 표기(이전 계정)는 현재 관리 계정인 kapanet-dev로 정정했습니다. 1차 자료는 `first/`, 2차 자료는 `second/`, 공통 도구·스타일은 `shared/`에 있습니다.
 
 ## 원자료의 출처
 
@@ -12,6 +12,7 @@
 - 회차·교시별 게시글 번호(artlSeq)·첨부파일명·SHA-256 같은 출처 기록은 [first/docs/SOURCES.md](first/docs/SOURCES.md)·[second/docs/SOURCES.md](second/docs/SOURCES.md)에, 문항별 출처는 각 파일의 `%% source:` 줄에 기록합니다.
 - 이 저장소의 자료를 이용·재배포할 때는 위 출처(한국산업인력공단, Q-Net)를 함께 표시해 주세요. 출처표시 자체가 별도 이용허락을 뜻하지는 않습니다.
 - 공개된 자료라는 사실과 재이용 허락은 구분해야 합니다. 원자료의 이용 조건은 아래 회차(연도)별 범위를 구분해야 합니다.
+- 원본 문항은 출제 당시의 문구와 공식 정답을 그대로 보존하며, 현행 법령·판례·기준과 다를 수 있습니다. 1차의 개정 문항은 개정 시점(기준일 `as_of`)의 최신 법령·판례·기준에 따라 수정한 비공식 자료이며, 그 이후의 변경은 반영되지 않았을 수 있습니다([기준 시점](first/revised/README.md#원본과-개정-문항의-기준-시점)).
 
 ## 원자료의 회차별 이용 조건과 근거
 

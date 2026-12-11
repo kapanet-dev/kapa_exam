@@ -43,13 +43,35 @@ class BuildShimTests(unittest.TestCase):
                 self.assertEqual(ns['ROOT'], root)
                 self.assertEqual(ns['BUILD'], root / 'build')
                 rd = root / subject / '36'
-                # The unchanged builder with ROOT at the exam root produces the same wrapper.
+                # The unchanged builder with ROOT at the exam root produces the same wrapper,
+                # plus the exam's original-question notice right under the heading.
                 with mock.patch.object(build, 'ROOT', root):
-                    self.assertEqual(ns['wrapper'](rd, False), build.wrapper(rd, False))
+                    old = build.wrapper(rd, False)
+                    self.assertEqual(ns['wrapper'](rd, False),
+                                     exam_layout.with_notice(old, exam_layout.ORIGINAL_NOTICE[exam]))
+                    self.assertEqual(ns['wrapper'].__wrapped__(rd, False), old)
+                new = ns['wrapper'](rd, True)
+                heading = new.index('\\section*{')
+                notice = new.index(exam_layout.ORIGINAL_NOTICE[exam])
+                self.assertLess(heading, notice)
+                self.assertLess(notice, new.index('\\subimport'))
+                self.assertIn('출제 당시', exam_layout.ORIGINAL_NOTICE[exam])
                 self.assertIn(f'\\subimport{{../{subject}/36/}}{{01.tex}}', ns['wrapper'](rd, True))
                 ns['load_subjects']()
                 self.assertIn(subject, ns['SUBJECT_KO'])
                 self.assertTrue(any(d == rd for d in ns['question_dirs']([f'{subject}/36'])))
+
+    def test_notice_only_for_exam_shims(self):
+        self.assertIsNone(exam_layout.exam_of({'__file__': str(SHARED / 'tools' / 'build.py')}))
+        self.assertIsNone(exam_layout.exam_of({}))
+        ns = exam_layout.adopt({'__name__': 'x', '__file__': str(SHARED / 'tools' / 'build.py')}, 'build.py')
+        self.assertFalse(hasattr(ns['wrapper'], '__wrapped__'))
+        self.assertEqual(exam_layout.exam_of({'__file__': str(REPO / 'second/tools/build.py')}), 'second')
+        # --single keeps the notice after commenting out the heading.
+        ns = shim('first', 'build.py')
+        rd = REPO / 'first' / 'civil_law' / '36'
+        single = ns['wrapper'](rd, False).split('\\subimport')[0].replace('\\section*', '%')
+        self.assertIn(exam_layout.ORIGINAL_NOTICE['first'], single)
 
     def test_preflight_reads_shared_style(self):
         for exam in exam_layout.EXAMS:

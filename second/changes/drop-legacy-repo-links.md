@@ -1,0 +1,1 @@
+- 구 저장소 `kapa_edu_2` 삭제에 대비해 README·skill 문서의 구 저장소 링크를 평문으로 바꾸고, CHANGELOG의 구 저장소 버전 비교 링크를 제거했습니다(kapa_exam에는 대응 태그 없음).

@@ -1960,6 +1960,35 @@ class OverlayTests(unittest.TestCase):
             self.assertIn(text, result)
         self.assertEqual(self.original.read_bytes(), ORIGINAL.encode())
 
+    def test_wrapper_states_basis_dates(self):
+        # Owner rule 2026-12-10: originals keep exam-time standards; revised questions follow
+        # the latest standards as of their 기준일, shown per question in both answer modes.
+        rd = self.original.parent
+        for n in ('05', '06'):
+            (rd / f'{n}.tex').write_bytes(ORIGINAL.encode())
+        ledgers = {QID: self.data | {'review_state': 'accepted'},
+                   QID[:-2] + '05': self.data | {'status': 'valid', 'answer': 1, 'changes': [], 'as_of': '2026-12-01',
+                                                 'review_state': 'accepted'}}
+        for noanswers in (False, True):
+            with self.subTest(noanswers=noanswers):
+                result = revised_build.revised_wrapper(self.root, rd, noanswers, '민법', ledgers)
+                preview = revised_build.revised_wrapper(self.root, rd, noanswers, '민법', ledgers, preview=True)
+                notice = result.index(revised_build.REVISED_NOTICE)
+                self.assertLess(result.index(r'\section*{'), notice)
+                self.assertLess(notice, result.index(r'\subimport'))
+                self.assertNotIn(revised_build.PREVIEW_NOTICE, result)
+                self.assertIn(revised_build.REVISED_NOTICE + revised_build.PREVIEW_NOTICE, preview)
+                self.assertIn('개정(기준일 2026-11-20)', result)
+                self.assertIn('원문 유지(기준일 2026-12-01 현재 원문·원정답 유효)', result)
+                self.assertIn('현행 기준 미검토 — 기출 원문·원정답', result)
+                # Marks are plain paragraphs, not hidden by the noanswers toggle.
+                mark = result.index('개정(기준일 2026-11-20)')
+                self.assertNotIn(r'\ifkapashowanswers', result[result.rindex('\n', 0, mark):mark])
+        with patch.object(build, 'ROOT', self.root), patch.dict(build.SUBJECT_KO, {'civil_law': '민법'}):
+            original = build.wrapper(rd, True)
+        self.assertIn('원본 문항: 출제 당시의 문구와 공식 정답을 그대로 보존', original)
+        self.assertNotIn(revised_build.REVISED_NOTICE, original)
+
 
 class WorkflowTests(unittest.TestCase):
     def test_combination_labels_cover_original_corpus(self):
@@ -2273,6 +2302,7 @@ DEFAULT_WRAPPER = r'''\documentclass[10pt,a4paper]{article}
 \usepackage{kapa-exam}
 \begin{document}
 \section*{제25회 감정평가사 시험 — 민법}
+\noindent{\small 원본 문항: 출제 당시의 문구와 공식 정답을 그대로 보존하며, 현행 법령·판례·기준과 다를 수 있습니다.}\par\medskip
 \subimport{../civil_law/25/}{00.tex}
 \subimport{../civil_law/25/}{04.tex}
 \subimport{../civil_law/25/}{05.tex}
@@ -2289,6 +2319,7 @@ GOLDEN = r'''# [개정] 민법 제25회 4번
 - 문항 ID: `civil_law/25/04`
 - 출처: 한국산업인력공단 Q-Net, 제25회 민법 4번
 - 기준일: 2026-11-20
+- 기준 시점: 원문은 출제 당시의 문구·공식 정답을 그대로 보존합니다. 개정안은 기준일 2026-11-20 현재의 최신 법령·판례·기준에 따르며, 그 이후의 변경은 반영되지 않았을 수 있습니다.
 - 검토 상태: `draft`
 - 개정 번호: 1
 - 내용 SHA-256: `687d16d3d3d0900607198b25dd2eb33b595de57156d45e60fdd6de0d86ebc0ac`

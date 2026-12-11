@@ -10,14 +10,22 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 SPDX = b"SPDX-License-Identifier: AGPL-3.0-only"
 # The verbatim license has no header; changelog fragments must start with a bullet
-# (tools/changelog_fragments.py), so only changes/README.md carries a header.
+# (tools/changelog_fragments.py, shared/tools/exam_layout.py --check-fragments), so only the
+# changes/README.md files carry a header; this covers changes/, first/changes/ and second/changes/.
 HEADER_EXEMPT = {"LICENSE"}
 BINARY = {".png", ".jpg", ".pdf"}
 # Standard JSON has no comment syntax (see CONTRIBUTING.md). Only these new JSON files
 # are exempt; legacy-mapped JSON is exempt through LEGACY below. Any other new JSON
 # file must be added here explicitly.
 NO_COMMENT = {"shared/manifest.json", "shared/provenance/legacy-map.json", "shared/provenance/gate1-full.json",
-              "shared/provenance/publishing-origin.json", "shared/provenance/gate3.json"}
+              "shared/provenance/publishing-origin.json", "shared/provenance/gate3.json",
+              "shared/provenance/release-v2.json"}
+# Frozen byte copies of the last published HF dataset card templates (SHA-256 pinned in
+# publishing/hf-exam/build_exam.py); a header would change the reproduced release bytes.
+# Generated, hash-pinned statistics (SVG/CSV/report cannot carry a header) and the frozen v2 copies.
+GENERATED_PREFIXES = ("publishing/topic-stats/out/", "publishing/topic-stats/release-v2/")
+FROZEN_RELEASE = {"publishing/hf-exam/release-v2/dataset_card_1.md",
+                  "publishing/hf-exam/release-v2/dataset_card_2.md"}
 # Files moved byte-for-byte from kapa_edu_1/2 keep their original bytes and header policy.
 LEGACY_MAP = ROOT / "shared" / "provenance" / "legacy-map.json"
 
@@ -50,9 +58,16 @@ MOVED = moved_publishing_paths()
 def exempt(relative: Path) -> bool:
     if relative.as_posix() in HEADER_EXEMPT or relative.suffix.lower() in BINARY or relative.as_posix() in NO_COMMENT:
         return True
-    if relative.as_posix() in LEGACY or relative.as_posix() in MOVED:
+    if relative.as_posix().startswith(GENERATED_PREFIXES):
         return True
-    return relative.parts[0] == "changes" and relative.name != "README.md"
+    if relative.as_posix() in LEGACY or relative.as_posix() in MOVED or relative.as_posix() in FROZEN_RELEASE:
+        return True
+    # Changelog fragments (root changes/ and the per-exam first/changes, second/changes).
+    parts = relative.parts
+    if relative.name == "README.md" or relative.suffix != ".md":
+        return False
+    return (len(parts) == 2 and parts[0] == "changes") or (
+        len(parts) == 3 and parts[0] in ("first", "second") and parts[1] == "changes")
 
 
 def main() -> int:
