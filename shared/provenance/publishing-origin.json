@@ -7536,15 +7536,15 @@
    "origin_bytes_sha256": "1aef04049aa6d422a0ea64241e7989192c42c7684b0eb99f6baace1b7c7fa775",
    "origin_size": 1735,
    "new_path": "publishing/topic-stats/README.md",
-   "new_blob_oid": "229f7b9554fd9f0c14cd6c9e323f8a4fa1e0db23",
-   "new_bytes_sha256": "684c830a95a9d3d5c70654d007133e9a772370d2895f118f1e0d545292f5201b",
-   "intentional_change": "실행 절차를 kapa_exam 루트·--source 빌드 디렉터리 기준으로 갱신, SPDX 헤더; 대분류·소분류 행렬(분류표 순서, 2단 축, CSV)과 release-v2 동결본 안내"
+   "new_blob_oid": "1e19f54b6642ba78062be337342006ebc3903bcd",
+   "new_bytes_sha256": "f7d293eedff4021840eb2dc54927bb9a8b9125e96afdcecd846b769edd704d61",
+   "intentional_change": "실행 절차를 kapa_exam 루트·--source 빌드 디렉터리 기준으로 갱신, SPDX 헤더"
   },
   {
    "origin_path": "_orchestrator/topic-stats/build_stats.py",
    "origin_bytes_sha256": "3e003b849a187275ca873d24a6341dfdf3b63617d3c2a1f8ade1946ed6704aa8",
    "origin_size": 11635,
-   "new_path": "publishing/topic-stats/release-v2/build_stats.py",
+   "new_path": "publishing/topic-stats/build_stats.py",
    "new_blob_oid": "911a242677dbc844f63e5090b953f6f73feac729",
    "new_bytes_sha256": "3e003b849a187275ca873d24a6341dfdf3b63617d3c2a1f8ade1946ed6704aa8"
   },
@@ -7552,7 +7552,7 @@
    "origin_path": "_orchestrator/topic-stats/out/1-accounting-areas.svg",
    "origin_bytes_sha256": "22f055ca4bed2b7708b1ac9350b9bb85039bb38a30ecb8f03fbc2a53224482a4",
    "origin_size": 8352,
-   "new_path": "publishing/topic-stats/release-v2/out/1-accounting-areas.svg",
+   "new_path": "publishing/topic-stats/out/1-accounting-areas.svg",
    "new_blob_oid": "29300e67079a639482d4abd497836d2c61eb49eb",
    "new_bytes_sha256": "22f055ca4bed2b7708b1ac9350b9bb85039bb38a30ecb8f03fbc2a53224482a4"
   },
@@ -7560,7 +7560,7 @@
    "origin_path": "_orchestrator/topic-stats/out/1-accounting-heatmap.svg",
    "origin_bytes_sha256": "aa57c7dcd50f1aa4a28db36b462c603c7a8f202cb7f73ca41258c580bd220669",
    "origin_size": 113236,
-   "new_path": "publishing/topic-stats/release-v2/out/1-accounting-heatmap.svg",
+   "new_path": "publishing/topic-stats/out/1-accounting-heatmap.svg",
    "new_blob_oid": "fbea03ff7584c1101734a8d48a622137c65ffab2",
    "new_bytes_sha256": "aa57c7dcd50f1aa4a28db36b462c603c7a8f202cb7f73ca41258c580bd220669"
   },
@@ -7568,7 +7568,7 @@
    "origin_path": "_orchestrator/topic-stats/out/1-appraisal_law-areas.svg",
    "origin_bytes_sha256": "ea731218b5fd99c6008c8e8d84bb87f4872256f205bc6f6972a593ff5558f30f",
    "origin_size": 42991,
-   "new_path": "publishing/topic-stats/release-v2/out/1-appraisal_law-areas.svg",
+   "new_path": "publishing/topic-stats/out/1-appraisal_law-areas.svg",
    "new_blob_oid": "e839d1ba457dab29bf29d74526faf4c833b36fed",
    "new_bytes_sha256": "ea731218b5fd99c6008c8e8d84bb87f4872256f205bc6f6972a593ff5558f30f"
   },
@@ -7576,7 +7576,7 @@
    "origin_path": "_orchestrator/topic-stats/out/1-appraisal_law-heatmap.svg",
    "origin_bytes_sha256": "25873b42bf9d41961c555b25b67daa519014e12cac48fc44ca214653e20856dc",
    "origin_size": 119026,
-   "new_path": "publishing/topic-stats/release-v2/out/1-appraisal_law-heatmap.svg",
+   "new_path": "publishing/topic-stats/out/1-appraisal_law-heatmap.svg",
    "new_blob_oid": "51f82beca3a31ba8c7c678b95728f6ece81693e1",
    "new_bytes_sha256": "25873b42bf9d41961c555b25b67daa519014e12cac48fc44ca214653e20856dc"
   },
@@ -7584,7 +7584,7 @@
    "origin_path": "_orchestrator/topic-stats/out/1-civil_law-areas.svg",
    "origin_bytes_sha256": "4a0b08bc155babe3785fc391aa30f09cb826646caba7356ed7f59460ae61e900",
    "origin_size": 8200,
-   "new_path": "publishing/topic-stats/release-v2/out/1-civil_law-areas.svg",
+   "new_path": "publishing/topic-stats/out/1-civil_law-areas.svg",
    "new_blob_oid": "b2f526c7bc738db02b9cc6205faaabe132a3b9d3",
    "new_bytes_sha256": "4a0b08bc155babe3785fc391aa30f09cb826646caba7356ed7f59460ae61e900"
   },
@@ -7592,7 +7592,7 @@
    "origin_path": "_orchestrator/topic-stats/out/1-civil_law-heatmap.svg",
    "origin_bytes_sha256": "a260c1938540581f2b649e8129c4d55b88fdb2d793f132d1ac8c2deca1533a70",
    "origin_size": 114310,
-   "new_path": "publishing/topic-stats/release-v2/out/1-civil_law-heatmap.svg",
+   "new_path": "publishing/topic-stats/out/1-civil_law-heatmap.svg",
    "new_blob_oid": "584f5b9cc49c4844207cbe8a1ec3b2cf71830231",
    "new_bytes_sha256": "a260c1938540581f2b649e8129c4d55b88fdb2d793f132d1ac8c2deca1533a70"
   },
@@ -7600,7 +7600,7 @@
    "origin_path": "_orchestrator/topic-stats/out/1-economics-areas.svg",
    "origin_bytes_sha256": "8cbc221ff617085d45fbb1ff66187d58a8b843bfc58d7e62b6b940a44d907bc5",
    "origin_size": 12255,
-   "new_path": "publishing/topic-stats/release-v2/out/1-economics-areas.svg",
+   "new_path": "publishing/topic-stats/out/1-economics-areas.svg",
    "new_blob_oid": "9c3659b9883e8c9c64c8174a45df52802d7cc54a",
    "new_bytes_sha256": "8cbc221ff617085d45fbb1ff66187d58a8b843bfc58d7e62b6b940a44d907bc5"
   },
@@ -7608,7 +7608,7 @@
    "origin_path": "_orchestrator/topic-stats/out/1-economics-heatmap.svg",
    "origin_bytes_sha256": "a20c779fd2d9657adf30c184061a551ce24c2b13b0cc8530050d69c1e982db73",
    "origin_size": 116128,
-   "new_path": "publishing/topic-stats/release-v2/out/1-economics-heatmap.svg",
+   "new_path": "publishing/topic-stats/out/1-economics-heatmap.svg",
    "new_blob_oid": "17dd6ae54b99db8c6d52487b5d4b6afc9c57540b",
    "new_bytes_sha256": "a20c779fd2d9657adf30c184061a551ce24c2b13b0cc8530050d69c1e982db73"
   },
@@ -7616,7 +7616,7 @@
    "origin_path": "_orchestrator/topic-stats/out/1-real_estate-areas.svg",
    "origin_bytes_sha256": "587deaa3277e50f550e1aabe3563cfb85696921bf0b2f9add0d46a124337ac09",
    "origin_size": 26713,
-   "new_path": "publishing/topic-stats/release-v2/out/1-real_estate-areas.svg",
+   "new_path": "publishing/topic-stats/out/1-real_estate-areas.svg",
    "new_blob_oid": "9ee128b4452eaa01f7c97424ab065f86aeb4f241",
    "new_bytes_sha256": "587deaa3277e50f550e1aabe3563cfb85696921bf0b2f9add0d46a124337ac09"
   },
@@ -7624,7 +7624,7 @@
    "origin_path": "_orchestrator/topic-stats/out/1-real_estate-heatmap.svg",
    "origin_bytes_sha256": "d19a3bb6d083a4cb0103ecc59c39cc72b14b8fcd4abf8ec1993c0a801944be1f",
    "origin_size": 67958,
-   "new_path": "publishing/topic-stats/release-v2/out/1-real_estate-heatmap.svg",
+   "new_path": "publishing/topic-stats/out/1-real_estate-heatmap.svg",
    "new_blob_oid": "b5113f8dffbc00d502dd8396f86f142d77d4f1bb",
    "new_bytes_sha256": "d19a3bb6d083a4cb0103ecc59c39cc72b14b8fcd4abf8ec1993c0a801944be1f"
   },
@@ -7632,7 +7632,7 @@
    "origin_path": "_orchestrator/topic-stats/out/2-appraisal_practice-areas.svg",
    "origin_bytes_sha256": "cb05bb6ff861d5d280c245a8615b5bb7fd1301f9992130b0c2176f7f1bdaa0e7",
    "origin_size": 16807,
-   "new_path": "publishing/topic-stats/release-v2/out/2-appraisal_practice-areas.svg",
+   "new_path": "publishing/topic-stats/out/2-appraisal_practice-areas.svg",
    "new_blob_oid": "24eef77e3048963922f60bb6f057b1f7669a15a2",
    "new_bytes_sha256": "cb05bb6ff861d5d280c245a8615b5bb7fd1301f9992130b0c2176f7f1bdaa0e7"
   },
@@ -7640,7 +7640,7 @@
    "origin_path": "_orchestrator/topic-stats/out/2-appraisal_practice-heatmap.svg",
    "origin_bytes_sha256": "5c15a47059ad09d38f97341a963384c111ef93a312b52d338c3bc32c8fbcc32f",
    "origin_size": 117614,
-   "new_path": "publishing/topic-stats/release-v2/out/2-appraisal_practice-heatmap.svg",
+   "new_path": "publishing/topic-stats/out/2-appraisal_practice-heatmap.svg",
    "new_blob_oid": "d063334c57f336bf3fd57f80e0135e0ab8508351",
    "new_bytes_sha256": "5c15a47059ad09d38f97341a963384c111ef93a312b52d338c3bc32c8fbcc32f"
   },
@@ -7648,7 +7648,7 @@
    "origin_path": "_orchestrator/topic-stats/out/2-appraisal_theory-areas.svg",
    "origin_bytes_sha256": "5636c9685b6e1c3c94b575a85bc57e63dc7607d5bb7e42ad7a2a408f868dcc07",
    "origin_size": 24976,
-   "new_path": "publishing/topic-stats/release-v2/out/2-appraisal_theory-areas.svg",
+   "new_path": "publishing/topic-stats/out/2-appraisal_theory-areas.svg",
    "new_blob_oid": "e1c6bca1149f91c7f555413ee86850aa3ddf5a83",
    "new_bytes_sha256": "5636c9685b6e1c3c94b575a85bc57e63dc7607d5bb7e42ad7a2a408f868dcc07"
   },
@@ -7656,7 +7656,7 @@
    "origin_path": "_orchestrator/topic-stats/out/2-appraisal_theory-heatmap.svg",
    "origin_bytes_sha256": "09760632330b1ef523dbf7a407b0aace651bd6089b3c4702293644319c39178a",
    "origin_size": 118554,
-   "new_path": "publishing/topic-stats/release-v2/out/2-appraisal_theory-heatmap.svg",
+   "new_path": "publishing/topic-stats/out/2-appraisal_theory-heatmap.svg",
    "new_blob_oid": "3b7484263333e5625072626eef93b01c3f2bb6b0",
    "new_bytes_sha256": "09760632330b1ef523dbf7a407b0aace651bd6089b3c4702293644319c39178a"
   },
@@ -7664,7 +7664,7 @@
    "origin_path": "_orchestrator/topic-stats/out/2-compensation_law-areas.svg",
    "origin_bytes_sha256": "48a8d47f820833853b61a40bc8a354f8caf7d30859a9bf1bd8b52a64a8e83bfa",
    "origin_size": 27091,
-   "new_path": "publishing/topic-stats/release-v2/out/2-compensation_law-areas.svg",
+   "new_path": "publishing/topic-stats/out/2-compensation_law-areas.svg",
    "new_blob_oid": "967bbade7271e5b2cd1f8523308276de455955ec",
    "new_bytes_sha256": "48a8d47f820833853b61a40bc8a354f8caf7d30859a9bf1bd8b52a64a8e83bfa"
   },
@@ -7672,7 +7672,7 @@
    "origin_path": "_orchestrator/topic-stats/out/2-compensation_law-heatmap.svg",
    "origin_bytes_sha256": "94c65b09ae3fb11771567d917e21c6b201ec1b1296fffbab26642f2a10dfffa1",
    "origin_size": 116053,
-   "new_path": "publishing/topic-stats/release-v2/out/2-compensation_law-heatmap.svg",
+   "new_path": "publishing/topic-stats/out/2-compensation_law-heatmap.svg",
    "new_blob_oid": "7ef6a0822cfaf8f68b49e77e4d481e599722f0cb",
    "new_bytes_sha256": "94c65b09ae3fb11771567d917e21c6b201ec1b1296fffbab26642f2a10dfffa1"
   },
@@ -7680,7 +7680,7 @@
    "origin_path": "_orchestrator/topic-stats/out/REPORT.md",
    "origin_bytes_sha256": "30d23efb4a9b67b6da82d778422f3a1bd6bd90f211275e0b47db54c4b1581dfd",
    "origin_size": 32779,
-   "new_path": "publishing/topic-stats/release-v2/out/REPORT.md",
+   "new_path": "publishing/topic-stats/out/REPORT.md",
    "new_blob_oid": "2df72cf1f321923caa0521b7a3eea8d1d26ca672",
    "new_bytes_sha256": "30d23efb4a9b67b6da82d778422f3a1bd6bd90f211275e0b47db54c4b1581dfd"
   },
@@ -7697,9 +7697,9 @@
    "origin_bytes_sha256": "0d7226449ae167ad327012cfa0174aefdb011059c6c08008a78a83050aef589e",
    "origin_size": 3905,
    "new_path": "publishing/topic-stats/test_build_stats.py",
-   "new_blob_oid": "71f33c3f48cebfd8d8f2d0647f5df298739fe732",
-   "new_bytes_sha256": "a6e6539a566e0d3833ae8b7dd14f1e0beeef54526301c8c90e2adc4411f6e192",
-   "intentional_change": "빌드 출력이 없으면 현재 커밋에서 임시 빌드해 b.SOURCE 로 사용(build_stats.py 는 HF provenance 에 해시 고정이라 불변), SPDX 헤더; 임시 빌드에 비공개 입력 필요(없으면 건너뜀); 행렬의 대분류 묶음·분류표 순서·CSV 검사 추가"
+   "new_blob_oid": "ca9ced9d0f7a45d1d87511c3c6bf45d204113503",
+   "new_bytes_sha256": "a99aa9cf7804e54988a2cf3eb2bbd462290f0ed066a03b84d4eb90fda01291e8",
+   "intentional_change": "빌드 출력이 없으면 현재 커밋에서 임시 빌드해 b.SOURCE 로 사용(build_stats.py 는 HF provenance 에 해시 고정이라 불변), SPDX 헤더; 임시 빌드에 비공개 입력 필요(없으면 건너뜀)"
   }
  ],
  "excluded": [
