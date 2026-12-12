@@ -35,7 +35,7 @@ configs:
 
 `original`은 제25–37회(2014–2026)의 서술형 156문항을 수록합니다. 회차당 감정평가실무·감정평가이론·감정평가 및 보상법규 3과목이며 과목당 4문항입니다. 제19–24회(2008–2013)는 Q-Net 개방 공지 범위 밖이고 재배포 허락이 확인되지 않아 제외했습니다. 공식 모범답안은 공개되지 않았으며 이 데이터셋은 정답·해설·개정판을 제공하지 않습니다. **모든 문항은 원본입니다.** 출제 당시의 문구를 그대로 보존하며, 현행 법령·판례·기준과 다를 수 있습니다(*all questions are originals as set at the exam and may differ from current law and standards*). `train`은 전체 데이터의 저장 분할명입니다.
 
-KAPA의 편집·편성, 데이터 구조, LaTeX 전사·마크업과 카드는 **AGPL-3.0-only**입니다. 시험 원문은 [공공누리 제1유형](https://www.kogl.or.kr/info/licenseType1.do)을 유지하며 AGPL로 재라이선스되지 않습니다. 이용·재배포 시 **출처: 한국산업인력공단(Q-Net)** 을 표시하세요. 별도 제3자 권리표시는 텍스트 검색으로 신뢰성 있게 확인할 수 없어, 권리 확인 전까지 그림 PNG 파일은 제외합니다. TikZ/`picture` 환경은 LaTeX에 보존되며 코드의 라이선스가 그림 내용의 권리를 바꾸지 않습니다.
+KAPANET-DEV의 편집·편성, 데이터 구조, LaTeX 전사·마크업과 카드는 **AGPL-3.0-only**입니다. 시험 원문은 [공공누리 제1유형](https://www.kogl.or.kr/info/licenseType1.do)을 유지하며 AGPL로 재라이선스되지 않습니다. 이용·재배포 시 **출처: 한국산업인력공단(Q-Net)** 을 표시하세요. 별도 제3자 권리표시는 텍스트 검색으로 신뢰성 있게 확인할 수 없어, 권리 확인 전까지 그림 PNG 파일은 제외합니다. TikZ/`picture` 환경은 LaTeX에 보존되며 코드의 라이선스가 그림 내용의 권리를 바꾸지 않습니다.
 
 | 열 | 의미 |
 |---|---|
@@ -45,7 +45,7 @@ KAPA의 편집·편성, 데이터 구조, LaTeX 전사·마크업과 카드는 *
 | `has_figure`, `figure_paths`, `figures_included` | 조각 또는 공통 지시문의 그림 존재 여부와 참고용 원본 저장소 상대경로. PNG 파일은 제공하지 않아 `figures_included=false`입니다. |
 | `official_answer`, `official_answer_set`, `official_answer_note` | 모두 null. 2차 시험의 공식 정답을 제공하지 않습니다. |
 | `revised_answer`, `revised_status`, `ledger_path`, `ledger_revision`, `revised_note` | 개정 관련 필드는 null; `revised_note`는 대장 미제공 안내입니다. |
-| `license`, `source_license`, `attribution` | KAPA 라이선스, 원문 이용 조건, 필수 출처표시. |
+| `license`, `source_license`, `attribution` | KAPANET-DEV 라이선스, 원문 이용 조건, 필수 출처표시. |
 
 ## 주제 분류와 회차별 통계
 
@@ -75,7 +75,7 @@ original = pd.read_parquet("hf://datasets/kapanet-dev/kapa-exam-2nd/data/origina
 
 - [Q-Net 기출문제](https://www.q-net.or.kr/cst003.do?id=cst00309&gSite=L&gId=60) · [공공누리 적용 공지(5259147)](https://www.q-net.or.kr/cst003.do?id=cst00309&gSite=L&gId=60&artlSeq=5259147)
 - [kapanet-dev/kapa_exam@{{source_sha}}](https://github.com/kapanet-dev/kapa_exam/tree/{{source_sha}}/second) (`second/`) · [원자료 목록](https://github.com/kapanet-dev/kapa_exam/blob/{{source_sha}}/second/docs/SOURCES.md) · 구 저장소 kapa_edu_2(삭제됨)에서 옮긴 경로 대응: [`shared/provenance/legacy-map.json`](https://github.com/kapanet-dev/kapa_exam/blob/{{source_sha}}/shared/provenance/legacy-map.json)
-- `provenance.json`에 원본 커밋과 파일 해시를 기록합니다. 인용할 때 데이터셋 커밋 SHA를 명시하세요: KAPA, *KAPA 감정평가사 제2차 시험*, `kapanet-dev/kapa-exam-2nd`, `original`, revision `<HF_COMMIT_SHA>`, 제25회 감정평가실무 1번. 출처: 한국산업인력공단(Q-Net).
+- `provenance.json`에 원본 커밋과 파일 해시를 기록합니다. 인용할 때 데이터셋 커밋 SHA를 명시하세요: KAPANET-DEV, *KAPA 감정평가사 제2차 시험*, `kapanet-dev/kapa-exam-2nd`, `original`, revision `<HF_COMMIT_SHA>`, 제25회 감정평가실무 1번. 출처: 한국산업인력공단(Q-Net).
 
 ## 주제별 출제 통계 / Topic statistics
 
