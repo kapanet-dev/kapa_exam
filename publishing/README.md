@@ -10,7 +10,7 @@
 | 경로 | 내용 |
 |---|---|
 | `exam-topics/` | 주제 분류표(`releases/`, `history/`, `taxonomy.*.json`), 라벨 단계별 기록(`labels/`, 승인본 `labels/final`·`labels/final-0.1.1`), 재생·검증 도구(`replay.py`, `finalize_labels.py`, `compare_labels.py`, `build_proposed_labels.py`, `check_sample.py`)와 테스트, 수락 기록이 인용하는 검토 근거, 동결 분할기 `subq/` |
-| `hf-exam/` | HF 데이터셋 빌더 `build_exam.py`, 재현·로드 검사 `verify_exam.py`, 다음 릴리스 카드 템플릿, 마지막 공개판(v2) 카드 동결본 `release-v2/`, 업로드 도구 `hf_exam_upload.py`(비밀값 없음, 토큰은 `HF_TOKEN` 또는 `--token-file`), 실행 절차 [BUILD.md](hf-exam/BUILD.md) |
+| `hf-exam/` | HF 데이터셋 빌더 `build_exam.py`, 재현·로드 검사 `verify_exam.py`, 다음 릴리스 카드 템플릿, 마지막 공개판(v2) 카드 동결본 `release-v2/`, 업로드 도구 `hf_exam_upload.py`(비밀값 없음, 토큰은 `HF_TOKEN` 또는 `--token-file`; 중단 후 같은 명령으로 재실행하면 이미 반영된 자기 커밋을 메타데이터로 확인해 다시 커밋하지 않고 검증만 함, 오프라인 테스트 `test_hf_exam_upload.py`), 실행 절차 [BUILD.md](hf-exam/BUILD.md) |
 | `topic-stats/` | 통계 생성기 `build_stats.py`(HF provenance에 해시 고정)와 테스트, 검토 고정 산출물 `out/`(대분류·소분류 행렬 포함), 게시된 v2의 동결 생성기·산출물 `release-v2/` |
 | `private_inputs.py` | 비공개 입력(2차 제19–24회 문항별 라벨) 검증·병합, 없거나 다르면 실패 |
 | `release_compat.py` | kapa_exam `first/`·`second/`의 바이트가 승인 라벨·마지막 공개판이 인용하는 구 고정 커밋(ID)과 같음을 기록된 OID로 오프라인 증명하며 제공 |
