@@ -35,6 +35,18 @@ if ($LASTEXITCODE) { throw 'Tests failed' }
 
 `--release` is required. `v2` must reproduce the published files byte for byte and fails otherwise (see below); it always reads its pinned kapa_exam commit (`d055672`), so the checkout needs that commit in its history (full clone, not shallow). `next` builds the next release, whose cards and `provenance.json` cite `kapanet-dev/kapa_exam` at `--exam-commit` (default `HEAD`). Use new or empty directories for `--out-1st` and `--out-2nd`. The tests build `next` at `KAPA_EXAM_COMMIT` (default `HEAD`) and `v2` at its pinned commit; to test another commit, set `KAPA_EXAM_COMMIT` before running pytest and pass the same value as `--exam-commit` with `--release next`. After checking or saving the results, remove this run's scratch directory with `Remove-Item -LiteralPath $scratch -Recurse -Force -Confirm:$false`. No command uploads data. Matching SHA-256s are expected for repeated builds on the same platform with the pinned PyArrow wheel.
 
+## Upload and resume
+
+Uploads go through the orchestrator's approval procedure only. `hf_exam_upload.py --repo <dataset> --source <build>/output-1st --parent <40-hex head> --message "<message>"` checks the build against its `provenance.json`; with `--upload` it creates one HF commit pinned to `--parent` and then verifies the remote LFS/Xet sha256 (or the bytes of small non-LFS files) against the local files. The token comes from `--token-file` or `HF_TOKEN` and is never printed.
+
+Stopping and rerunning loses nothing. Rerun the same command with the same `--parent` and `--message`:
+
+- Stopped before the commit landed: the dataset is unchanged, so the rerun uploads again (already uploaded LFS/Xet objects are deduplicated) and creates the commit once.
+- Stopped after the commit landed (for example during verification): the rerun finds the head moved and reports `already landed` without committing again, but only if the head is exactly this upload: its parent is `--parent`, its title is `--message` with no description, its only author is the token's account, its file list is the parent's plus the uploaded files, each uploaded file matches the local size and SHA-256 (LFS/Xet metadata) or Git blob OID (non-LFS), and every other file is unchanged from the parent. This check reads file metadata only. The normal verification then runs against that head.
+- Any other head (a foreign commit, another message or author, a later commit, a differing file) stops with `nothing uploaded`; inspect the dataset before choosing a new `--parent`.
+
+`test_hf_exam_upload.py` covers these cases offline with a fake `HfApi`: `& $python -I -B -m pytest -q -p no:cacheprovider --basetemp "$scratch/pytest-upload" "$src/test_hf_exam_upload.py"`.
+
 ## Private inputs (2nd-exam rounds 19–24)
 
 Only aggregates are published for 2nd-exam rounds 19–24, and this repository becomes public, so every file with a per-question ID or label for those rounds stays outside it: 135 files (all label stages and coverage files of those rounds, conflict-of-interest notes, and the whole draft.6 ledgers, coverage summaries and compare summary that contain such rows). They are pinned by SHA-256 in `shared/manifest.json` `publishing.private_inputs` (paths relative to the private exam-topics directory) and listed in `shared/provenance/publishing-origin.json` `withheld_private`.
