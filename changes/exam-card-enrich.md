@@ -1,0 +1,2 @@
+- HF 시험 데이터셋 카드(`--release next` 템플릿) 보강: `pretty_name`에 "(비공식)", `tags`, 빌드 때 `original` 행 수로 채우는 `size_categories`(`{{size_category}}`), 대상과 용도·개인정보 없음·영어 요약, `provenance.json` 해시와 HF LFS/Xet 메타데이터로 다시 내려받지 않고 확인하는 무결성 절차, 인용(BibTeX, `<HF_COMMIT_SHA>` 채우는 방법), 관련 자료, 오류 신고 링크를 추가했습니다. `build_exam.py` 변경에 맞춰 `shared/manifest.json`의 producer 해시와 `BUILD.md`를 갱신했습니다.
+- 2차 카드에 `revised_*` 열이 모두 null인 이유(1차 `revised` 구성과 같은 열 이름 유지)를 적고, 두 카드의 영역 표를 분류표(0.1.1) 대분류 순서로 맞추고 2단 히트맵을 설명했습니다. 동결된 `release-v2/` 카드는 바뀌지 않습니다.

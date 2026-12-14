@@ -761,6 +761,10 @@ def test_next_release_cites_kapa_exam(exam_repo, public_builds):
         assert f"github.com/kapanet-dev/kapa_exam/blob/{commit}/{prefix}docs/SOURCES.md" in card
         assert "github.com/kapanet-dev/kapa_edu" not in card and "{{" not in card
         assert PINS[exam - 1] not in card
+        front = yaml.safe_load(card.split("---", maxsplit=2)[1])
+        assert front["size_categories"] == [("1K<n<10K", "n<1K")[exam - 1]]  # rendered from the original row count
+        assert front["tags"] == ["real-estate", "korea", "appraisal", "exam"] and "(비공식)" in front["pretty_name"]
+        assert "https://github.com/kapanet-dev/kapa_exam/issues" in card and "## 무결성 확인" in card
         v2 = public_builds["v2"] / f"output-{nickname}"
         for path in (root / "data").rglob("*.parquet"):  # same data, only the citation changes
             assert path.read_bytes() == (v2 / path.relative_to(root)).read_bytes()
@@ -794,6 +798,11 @@ def test_v2_output_differing_from_published_fails_closed(tmp_path):
     (tmp_path / "extra.json").write_text("{}", encoding="utf-8")
     with pytest.raises(ValueError, match="extra.json"):
         build_exam.check_published_v2(tmp_path, 1, False, published)
+
+
+def test_size_category_buckets():
+    assert [build_exam.size_category(n) for n in (0, 156, 999, 1000, 2520, 9999, 10_000)] == [
+        "n<1K", "n<1K", "n<1K", "1K<n<10K", "1K<n<10K", "1K<n<10K", "10K<n<100K"]
 
 
 @pytest.mark.parametrize("exam", (1, 2))

@@ -2,9 +2,16 @@
 language:
 - ko
 license: agpl-3.0
-pretty_name: KAPA 감정평가사 제1차 시험
+pretty_name: KAPA 감정평가사 제1차 시험 (비공식)
 task_categories:
 - question-answering
+tags:
+- real-estate
+- korea
+- appraisal
+- exam
+size_categories:
+- {{size_category}}
 configs:
 - config_name: original
   default: true
@@ -34,6 +41,20 @@ configs:
 > **비공식 프로젝트입니다.** 한국산업인력공단(Q-Net), 국토교통부, 한국감정평가사협회와 무관하며, 이들 기관의 승인·후원을 받지 않았습니다. 공식 정답·법령 해석·감정평가 결과를 보증하지 않으니 중요한 판단은 원문과 공식 자료로 확인하세요.
 >
 > *Unofficial project — not affiliated with or endorsed by HRDK (Q-Net), the Ministry of Land, Infrastructure and Transport (MOLIT), or the Korea Association of Property Appraisers.*
+
+## 대상과 용도
+
+- **수험생**: 회차·과목·주제별로 기출 원문을 찾아 풀고 공식 정답과 개정 대장 기준의 답을 비교하며, 주제별 출제 통계로 학습 범위를 점검합니다.
+- **감정평가 실무자**: 시험에서 다룬 법령·이론·실무 쟁점을 원문으로 찾아보고 사내 교육·자료 정리에 활용합니다.
+- **연구자·개발자**: 출제 경향 분석, 검색·분류 모델과 문서 조판 도구의 평가용 자료로 씁니다.
+
+이 데이터셋이 **아닌 것**: 공식 자료 자체나 공식 정오표가 아닙니다. `original`의 정답은 Q-Net 최종 정답을 옮긴 것이지만 `revised`의 개정 대장은 KAPANET-DEV의 편집 판단이며, 법령 해석·법률 검증 결과나 감정평가 결과도 아닙니다. 주제 라벨과 통계는 검토된 편집 분류이며 공식 분류가 아닙니다. 실제 업무·소송·시험 대응에서는 현행 법령과 공식 자료를 직접 확인하세요.
+
+**개인정보**: 시험 문제지·정답표 등 공개 시험 자료만 수록하며 응시자 정보, 성명, 연락처 등 개인정보는 포함하지 않습니다.
+
+## English summary
+
+Unofficial dataset by KAPANET-DEV of the Korean Certified Appraiser exam (1st exam: 2,520 multiple-choice questions with official answers and a separate `revised` view following accepted revision ledgers), rounds 25–37 (2014–2026), transcribed in LaTeX with reviewed topic labels (taxonomy 0.1.1) and per-round topic statistics. Exam text and official answers come from HRDK (Q-Net) under KOGL Type 1 and require the attribution "출처: 한국산업인력공단(Q-Net)"; KAPANET-DEV's transcription, structure and card are AGPL-3.0-only. Originals keep the wording at exam time and may differ from current law. Not official answers, not legal verification, no personal data. Verify files with `provenance.json` hashes and pin a dataset commit (`revision`) for reproducibility.
 
 ## 범위와 이용 조건
 
@@ -100,17 +121,66 @@ import pandas as pd
 original = pd.read_parquet("hf://datasets/kapanet-dev/kapa-exam-1st/data/original/train.parquet")
 ```
 
-## 출처 및 인용
+## 무결성 확인
+
+`provenance.json`은 원본 `kapanet-dev/kapa_exam` 커밋(`source_shas`)과 이 저장소의 각 파일 SHA-256(`file_sha256`, `provenance.json` 자신은 제외)을 기록합니다. Parquet 같은 LFS/Xet 파일은 Hugging Face가 파일 메타데이터에 SHA-256을 함께 제공하므로, 데이터를 다시 내려받지 않고 비교할 수 있습니다. 웹에서는 **Files and versions** 탭에서 파일을 열어 LFS의 SHA256 값을 확인하세요.
+
+```python
+import json
+from huggingface_hub import HfApi, hf_hub_download
+
+repo, rev = "kapanet-dev/kapa-exam-1st", "<HF_COMMIT_SHA>"  # 확인할 데이터셋 커밋
+manifest = json.load(open(hf_hub_download(repo, "provenance.json", repo_type="dataset", revision=rev), encoding="utf-8"))
+infos = HfApi().get_paths_info(repo, sorted(manifest["file_sha256"]), repo_type="dataset", revision=rev, expand=True)
+for info in infos:
+    expected = manifest["file_sha256"][info.path]
+    if info.lfs is not None:  # LFS/Xet: 메타데이터의 sha256만 비교(다운로드 없음)
+        print(info.path, "OK" if info.lfs.sha256 == expected else "MISMATCH")
+    else:  # README.md 등 작은 일반 파일은 Git blob ID만 제공 → 내려받아 SHA-256 비교
+        print(info.path, "작은 일반 파일: 내려받아 hashlib.sha256으로 확인")
+```
+
+받은 파일이 한 릴리스와 같은지 재현하려면 위와 같이 `revision`에 데이터셋 커밋 SHA를 고정하고, `load_dataset("kapanet-dev/kapa-exam-1st", "revised", revision="<HF_COMMIT_SHA>")`처럼 같은 값을 계속 사용하세요. `main`은 다음 릴리스에서 바뀔 수 있습니다.
+
+## 출처
 
 - [Q-Net 기출문제](https://www.q-net.or.kr/cst003.do?id=cst00309&gSite=L&gId=60) · [최종 정답](https://www.q-net.or.kr/cst003.do?id=cst00310&gSite=L&gId=60) · [공공누리 적용 공지(5259147)](https://www.q-net.or.kr/cst003.do?id=cst00309&gSite=L&gId=60&artlSeq=5259147)
 - [kapanet-dev/kapa_exam@{{source_sha}}](https://github.com/kapanet-dev/kapa_exam/tree/{{source_sha}}/first) (`first/`) · [원자료 목록](https://github.com/kapanet-dev/kapa_exam/blob/{{source_sha}}/first/docs/SOURCES.md) · 구 저장소 kapa_edu_1(삭제됨)에서 옮긴 경로 대응: [`shared/provenance/legacy-map.json`](https://github.com/kapanet-dev/kapa_exam/blob/{{source_sha}}/shared/provenance/legacy-map.json)
-- 인용 예시: KAPANET-DEV, *KAPA 감정평가사 제1차 시험*, `kapanet-dev/kapa-exam-1st`, `revised`, revision `<HF_COMMIT_SHA>`, 제25회 민법 19번. 출처: 한국산업인력공단(Q-Net).
+- `provenance.json`에 원본 커밋과 파일 해시를 기록합니다([무결성 확인](#무결성-확인)).
+
+## 인용
+
+데이터셋 커밋 SHA는 업로드 때 Hugging Face에서 정해지므로 빌드 시점의 카드에는 넣을 수 없습니다. 아래 `<HF_COMMIT_SHA>`는 사용한 버전의 40자리 커밋 SHA로 바꾸세요. 데이터셋 페이지 **Files and versions** → **History**에서 커밋을 고르거나, `HfApi().dataset_info("kapanet-dev/kapa-exam-1st").sha`로 현재 `main`의 커밋을 확인할 수 있습니다. 원본 기준은 `kapanet-dev/kapa_exam` 커밋 `{{source_sha}}`입니다.
+
+인용 예시: KAPANET-DEV, *KAPA 감정평가사 제1차 시험*, `kapanet-dev/kapa-exam-1st`, `revised`, revision `<HF_COMMIT_SHA>`, 제25회 민법 19번. 출처: 한국산업인력공단(Q-Net).
+
+```bibtex
+@misc{kapanet_dev_kapa_exam_1st,
+  author = {KAPANET-DEV},
+  title = {KAPA 감정평가사 제1차 시험 (비공식)},
+  howpublished = {\url{https://huggingface.co/datasets/kapanet-dev/kapa-exam-1st}},
+  note = {Hugging Face dataset, revision <HF_COMMIT_SHA>. 출처: 한국산업인력공단(Q-Net), 공공누리 제1유형}
+}
+```
+
+## 관련 자료
+
+- [kapanet-dev/kapa-exam-2nd](https://huggingface.co/datasets/kapanet-dev/kapa-exam-2nd): 감정평가사 제2차 시험 데이터셋(같은 분류표·통계 형식).
+- [kapanet-dev/kapa-market-data](https://huggingface.co/datasets/kapanet-dev/kapa-market-data): 공공데이터 기반 부동산 실거래 관측 자료.
+- [kapanet-dev/rone-stats](https://huggingface.co/datasets/kapanet-dev/rone-stats): 한국부동산원 R-ONE 주간 아파트 가격지수·월간 지가변동률.
+- GitHub: [kapanet-dev/kapa_exam](https://github.com/kapanet-dev/kapa_exam)(시험 원문·이 데이터셋의 빌드 도구) · [kapanet-dev/kapa_skills](https://github.com/kapanet-dev/kapa_skills)(감정평가 작업 절차·비교 자료) · [kapanet-dev/kapa_knowledge](https://github.com/kapanet-dev/kapa_knowledge)(법령·기준 등 근거 자료 저장소) · [kapanet-dev/kapa_mcp](https://github.com/kapanet-dev/kapa_mcp)(기출·근거 검색용 MCP 서버)
+
+## 문의·오류 신고
+
+전사 오류, 정답·분류 오류, 권리 문제는 [kapanet-dev/kapa_exam 이슈](https://github.com/kapanet-dev/kapa_exam/issues)에 회차·과목·문항 번호와 데이터셋 커밋 SHA를 적어 알려 주세요.
 
 ## 주제별 출제 통계 / Topic statistics
 
 과거 원문 문항의 대표 주제를 집계한 기술통계입니다. 최근 5회는 33–37회이며 전체 평균에 포함됩니다. 1차는 문항, 2차는 대문항 기준이고 소문항·배점은 세지 않습니다. 1차 부동산학은 27–37회, 나머지는 19–37회입니다. 라벨은 공식 분류가 아닌 검토된 편집 분류입니다.
 
 Descriptive statistics of primary editorial topic labels, not an official classification. The last five rounds (33–37) are included in the overall average. First-exam counts use questions; second-exam counts use main questions, not subquestions or scores. Real estate covers rounds 27–37; other subjects cover 19–37.
+
+아래 영역 표는 분류표(0.1.1)의 대분류(영역) 순서이며, 히트맵은 대분류 머리 행 아래 소분류(말단 주제)를 묶은 2단 세로축으로 상위 주제를 보여 줍니다. Area tables follow the taxonomy order; heatmaps group leaf topics under their area on a two-level axis.
 
 **과거 빈도는 미래 출제를 예측하지 않습니다. / Past frequency does not predict future questions.** 자세한 방법과 수치는 [통계 보고서 / statistics report](stats/REPORT.md)를 참조하세요.
 
@@ -129,16 +199,16 @@ Descriptive statistics of primary editorial topic labels, not an official classi
 
 | 영역 / Area | 전체 평균 / All rounds | 최근 5회 / Last 5 |
 | --- | ---: | ---: |
-| 감정평가 및 감정평가사에 관한 법률 | 3.95% | 7.50% |
+| 국토의 계획 및 이용에 관한 법률 | 32.24% | 31.50% |
 | 건축법 | 10.00% | 10.00% |
 | 공간정보의 구축 및 관리 등에 관한 법률 | 5.79% | 10.00% |
-| 부동산 가격공시에 관한 법률 | 3.95% | 7.50% |
-| 구법(출제 당시) | 17.37% | 1.00% |
-| 국토의 계획 및 이용에 관한 법률 | 32.24% | 31.50% |
-| 부동산등기법 | 9.87% | 10.00% |
-| 도시 및 주거환경정비법 | 5.39% | 10.00% |
-| 동산·채권 등의 담보에 관한 법률 | 1.45% | 2.50% |
 | 국유재산법 | 10.00% | 10.00% |
+| 도시 및 주거환경정비법 | 5.39% | 10.00% |
+| 부동산등기법 | 9.87% | 10.00% |
+| 감정평가 및 감정평가사에 관한 법률 | 3.95% | 7.50% |
+| 부동산 가격공시에 관한 법률 | 3.95% | 7.50% |
+| 동산·채권 등의 담보에 관한 법률 | 1.45% | 2.50% |
+| 구법(출제 당시) | 17.37% | 1.00% |
 
 ![감정평가관계법규 영역별 회차 비중](stats/1-appraisal_law-areas.svg)
 
@@ -159,9 +229,9 @@ Descriptive statistics of primary editorial topic labels, not an official classi
 
 | 영역 / Area | 전체 평균 / All rounds | 최근 5회 / Last 5 |
 | --- | ---: | ---: |
-| 국제경제학 | 7.89% | 7.50% |
-| 거시경제학 | 40.92% | 43.00% |
 | 미시경제학 | 51.18% | 49.50% |
+| 거시경제학 | 40.92% | 43.00% |
+| 국제경제학 | 7.89% | 7.50% |
 
 ![경제학원론 영역별 회차 비중](stats/1-economics-areas.svg)
 
@@ -171,17 +241,17 @@ Descriptive statistics of primary editorial topic labels, not an official classi
 
 | 영역 / Area | 전체 평균 / All rounds | 최근 5회 / Last 5 |
 | --- | ---: | ---: |
-| 부동산중개 | 4.32% | 4.50% |
-| 부동산개발·관리 | 13.18% | 12.50% |
-| 부동산경제 | 5.00% | 6.50% |
-| 부동산금융 | 12.95% | 13.00% |
 | 부동산학 총론 | 11.14% | 11.50% |
-| 부동산투자 | 11.36% | 10.00% |
 | 부동산시장 | 6.59% | 6.50% |
 | 부동산정책 | 6.82% | 6.50% |
-| 부동산권리분석 | 5.00% | 5.50% |
+| 부동산투자 | 11.36% | 10.00% |
+| 부동산금융 | 12.95% | 13.00% |
+| 부동산개발·관리 | 13.18% | 12.50% |
+| 부동산중개 | 4.32% | 4.50% |
 | 부동산조세 | 5.00% | 5.00% |
 | 부동산감정평가 | 18.64% | 18.50% |
+| 부동산경제 | 5.00% | 6.50% |
+| 부동산권리분석 | 5.00% | 5.50% |
 
 ![부동산학원론 영역별 회차 비중](stats/1-real_estate-areas.svg)
 
