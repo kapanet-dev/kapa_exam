@@ -19,13 +19,16 @@ BINARY = {".png", ".jpg", ".pdf"}
 # file must be added here explicitly.
 NO_COMMENT = {"shared/manifest.json", "shared/provenance/legacy-map.json", "shared/provenance/gate1-full.json",
               "shared/provenance/publishing-origin.json", "shared/provenance/gate3.json",
-              "shared/provenance/release-v2.json"}
-# Frozen byte copies of the last published HF dataset card templates (SHA-256 pinned in
+              "shared/provenance/release-v2.json", "shared/provenance/release-v3.json"}
+# Frozen byte copies of the published HF dataset card templates (v3, v2) (SHA-256 pinned in
 # publishing/hf-exam/build_exam.py); a header would change the reproduced release bytes.
-# Generated, hash-pinned statistics (SVG/CSV/report cannot carry a header) and the frozen v2 copies.
-GENERATED_PREFIXES = ("publishing/topic-stats/out/", "publishing/topic-stats/release-v2/")
+# Generated, hash-pinned statistics (SVG/CSV/report cannot carry a header) and the frozen v2/v3 copies.
+GENERATED_PREFIXES = ("publishing/topic-stats/out/", "publishing/topic-stats/release-v2/",
+                      "publishing/topic-stats/release-v3/")
 FROZEN_RELEASE = {"publishing/hf-exam/release-v2/dataset_card_1.md",
-                  "publishing/hf-exam/release-v2/dataset_card_2.md"}
+                  "publishing/hf-exam/release-v2/dataset_card_2.md",
+                  "publishing/hf-exam/release-v3/dataset_card_1.md",
+                  "publishing/hf-exam/release-v3/dataset_card_2.md"}
 # Files moved byte-for-byte from kapa_edu_1/2 keep their original bytes and header policy.
 LEGACY_MAP = ROOT / "shared" / "provenance" / "legacy-map.json"
 
