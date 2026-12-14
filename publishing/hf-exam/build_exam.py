@@ -6,11 +6,15 @@ The exam sources are read from ``first/`` and ``second/`` of a kapa_exam commit 
 ``publishing/release_compat.py``, which proves offline (subtree OIDs + legacy-map rows) that
 they are the bytes of the label-source pins below. ``--release`` selects what the output cites:
 
-* ``v2`` reproduces the last published release (HF kapa-exam-1st b07e9da, kapa-exam-2nd
-  3e4fec0, built with ``next`` at kapa_exam d055672) byte for byte: it reads that pinned
-  kapa_exam commit, uses the frozen cards in ``release-v2/``, and checks every output file
-  against the published SHA-256s recorded in ``shared/provenance/release-v2.json`` before the
+* ``v3`` reproduces the last published release (HF kapa-exam-1st 4917790, kapa-exam-2nd
+  6bc2f1b, built with ``next`` at kapa_exam fdbc173) byte for byte: it reads that pinned
+  kapa_exam commit, uses the frozen cards in ``release-v3/`` and statistics in
+  ``topic-stats/release-v3``, and checks every output file
+  against the published SHA-256s recorded in ``shared/provenance/release-v3.json`` before the
   build succeeds. The check is offline.
+* ``v2`` reproduces the previous release (HF kapa-exam-1st b07e9da, kapa-exam-2nd 3e4fec0,
+  built with ``next`` at kapa_exam d055672) the same way (``release-v2/``,
+  ``topic-stats/release-v2``, ``shared/provenance/release-v2.json``).
 * ``next`` is the next release: the cards (``dataset_card_{1,2}.md``) and provenance.json cite
   ``kapanet-dev/kapa_exam`` at the kapa_exam commit with the ``first/``/``second/`` paths;
   the legacy pins appear only as recorded label-source IDs (see the legacy map).
@@ -49,10 +53,18 @@ PINS = {
     "kapa_edu_2": "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
 }
 REVISED_PIN = "21b6e8fe310c6e997053eafcb4530469edaa7d62"
-RELEASE_MODES = ("v2", "next")
+RELEASE_MODES = ("v3", "v2", "next")
 EXAM_PREFIX = {1: "first/", 2: "second/"}
-# Last published release (v2 = ``next`` built at V2_EXAM_COMMIT): the kapa_exam commit it cites,
+# Frozen published releases (each = ``next`` built at its exam commit): the kapa_exam commit it cites,
 # byte copies of that commit's card templates, and the published file SHA-256s.
+# Last published release: v3.
+V3_EXAM_COMMIT = "fdbc173042c1b728985cd1308f797cc72d099a04"
+V3_CARDS = Path(__file__).resolve().parent / "release-v3"
+V3_CARD_SHA256 = {1: "0e69f98c4d031eec31f9b8c5ccaad46bb6a6b288576fdf650df18cc940ca829a",
+                  2: "bbfef37d264ed1a3b00b6d2bc2639b5cdfc7bde42c5a5c31450c43de6fc19d7f"}
+V3_PUBLISHED = REPO_ROOT / "shared" / "provenance" / "release-v3.json"
+V3_PUBLISHED_SHA256 = "c3b9a2ba1e537f0780ff6cd70ef5a09d841577c288f11a6f97e34004dcd6eadc"
+# Previous release: v2.
 V2_EXAM_COMMIT = "d055672ebb9582580cc28af23f53bfb34d17449b"
 V2_CARDS = Path(__file__).resolve().parent / "release-v2"
 V2_CARD_SHA256 = {1: "96471fd55f3d20068cba21310bfada8939eb5cd616ecf529dcd99317a85ab349",
@@ -75,7 +87,7 @@ TAXONOMY_SHA256 = "8915efe41126ac662a694c117b0e2d1eb92176674d785da2234f5f655b7c1
 ACCEPTANCE_SHA256 = "0a702c5cc0c5b6d7fed52f21081195cf02565cadaa55ce472c92fbd06fd71134"
 OVERLAY_SHA256 = "d70ee904c693fcf192b7c4ca33c1280bccba432a744b8d77bb621e6c832aa9e1"
 LABELS_MANIFEST_SHA256 = "7b97c9a5f2a91d327ecc54703056de16bd8aa1ec696858c39873ba6114c99390"
-# Reviewed statistics: v2 is the frozen published release (topic-stats/release-v2); next uses the current generator
+# Reviewed statistics: v2 and v3 are frozen published releases (topic-stats/release-v2, release-v3); next uses the current generator
 # (대분류-grouped matrix, topic-stats/out). The .csv matrices are reviewed outputs that are not copied into the HF repos.
 STATS_ROOT = Path(__file__).resolve().parent.parent / "topic-stats"
 STATS_V2_ROOT = STATS_ROOT / "release-v2"
@@ -83,6 +95,11 @@ STATS_V2_SHA256 = {'1-accounting-areas.svg': '22f055ca4bed2b7708b1ac9350b9bb8503
 STATS_V2_GENERATOR_SHA256 = {'build_stats.py': '3e003b849a187275ca873d24a6341dfdf3b63617d3c2a1f8ade1946ed6704aa8', 'requirements.txt': '0f53f66c64af2a3eafd35c242e7ab9798f81025eaa1071b05fac61000c8edcb5'}
 STATS_SHA256 = {'1-accounting-areas.svg': '22f055ca4bed2b7708b1ac9350b9bb85039bb38a30ecb8f03fbc2a53224482a4', '1-accounting-heatmap.svg': '6d7f9db97478fb5648225184b2073441bac5b6c092a0866bed704c527249acd7', '1-accounting-topic-matrix.csv': '813f36c7504bdb6b3a9ba2a17f0aa96bf87d9cfdb3177ff8d4232bddf46959f2', '1-appraisal_law-areas.svg': 'b161f3bdec4b5560a3ec16dd332d3703932822b252010006c821a07cadf8b822', '1-appraisal_law-heatmap.svg': '675dac58a6f1683543924e38a400821f5539a90643a6a11cda21f2bcc7ed8165', '1-appraisal_law-topic-matrix.csv': 'b78d5b2ee4c3fdb1bf2c3cb1a7fc932c49c5911b24b61a623f222fe1ec1aaec9', '1-civil_law-areas.svg': '4a0b08bc155babe3785fc391aa30f09cb826646caba7356ed7f59460ae61e900', '1-civil_law-heatmap.svg': 'cc28108820bc43bb07c7af9b4f04fbdc647c4fcf9e315de26bdd584fb3d7b138', '1-civil_law-topic-matrix.csv': '8d1b4412c6e1c8ead893253cc72fd8d005c69a2d7757b53b1beb3057c90e5b6f', '1-economics-areas.svg': '87987d1e7747b00bd006207012a45e58592af48b27eb8eb1d549d958516fa995', '1-economics-heatmap.svg': 'e8741cb712aad002651bddce360b53b561b5823617e7849f2dba5bec47ef0c50', '1-economics-topic-matrix.csv': 'afe87a9346924c421991e0bd9fffa855019e83a01d95883ba16ab54158e53798', '1-real_estate-areas.svg': '58fccd39c94d2e4a025aeb44cc3617d8054349e6e94042ff36efe442ed864947', '1-real_estate-heatmap.svg': '50c4d14d455ef4dda20cee34903f0944608f2f4c2957dd60e837aded533008ac', '1-real_estate-topic-matrix.csv': '232fcaaad490d021bd034c29809b21ef5dfe6b46d290f4a13eef7d7995949e35', '2-appraisal_practice-areas.svg': '4869e8b37b381daf0040d6a227e06076e3e95be855bb4dc43e2f6acc2f9c7701', '2-appraisal_practice-heatmap.svg': '82ddfb6dac4aadc7a8dff8d689e8edcfa98e74ffd9790a155942dde4126418fa', '2-appraisal_practice-topic-matrix.csv': '5d9c5be7b3553549623f1759663c3473cc650e712e215677d484470f21674a8c', '2-appraisal_theory-areas.svg': 'b4b00399d0a36920c2b363228e7129bea4eb7e07523ac27172172c3ed90cc33f', '2-appraisal_theory-heatmap.svg': '95c0e7f86b9b2fd2f0f008a3dfe6d6504a2350c4c19a896ff8d712de84a5cffd', '2-appraisal_theory-topic-matrix.csv': '0b583c344601aa05fb54dc1705b5397b1e316e8b6dec81e9d4f4860ab603758b', '2-compensation_law-areas.svg': '514e3a7a6ccb656e127f12d303b3fbfb6895fa94ee641962077dd00f3713920b', '2-compensation_law-heatmap.svg': '002809cc296b2aee84ccf5ffc28234faf8d0d1b48a7db4b257542e6acf61c747', '2-compensation_law-topic-matrix.csv': 'e553b8f346edc5b1a74d349c2e117ee65e1126c454dc6bfa8cf0005c8bc9ea43', 'REPORT.md': 'fc51af69abe818968d01c9fc9e9e48420cfe7378aa6733648572d1994db0c1e4'}
 STATS_GENERATOR_SHA256 = {'build_stats.py': '73dd84733ba998cdff99c3b1755091041bb1e7002fc62ad39d78042e07962e61', 'requirements.txt': '0f53f66c64af2a3eafd35c242e7ab9798f81025eaa1071b05fac61000c8edcb5'}
+# v3 is frozen like v2: byte copies of topic-stats/out (including the reviewed .csv matrices, which the published
+# provenance pins cite but the HF repos do not carry), build_stats.py and requirements.txt at kapa_exam fdbc173.
+STATS_V3_ROOT = STATS_ROOT / "release-v3"
+STATS_V3_SHA256 = {'1-accounting-areas.svg': '22f055ca4bed2b7708b1ac9350b9bb85039bb38a30ecb8f03fbc2a53224482a4', '1-accounting-heatmap.svg': '6d7f9db97478fb5648225184b2073441bac5b6c092a0866bed704c527249acd7', '1-accounting-topic-matrix.csv': '813f36c7504bdb6b3a9ba2a17f0aa96bf87d9cfdb3177ff8d4232bddf46959f2', '1-appraisal_law-areas.svg': 'b161f3bdec4b5560a3ec16dd332d3703932822b252010006c821a07cadf8b822', '1-appraisal_law-heatmap.svg': '675dac58a6f1683543924e38a400821f5539a90643a6a11cda21f2bcc7ed8165', '1-appraisal_law-topic-matrix.csv': 'b78d5b2ee4c3fdb1bf2c3cb1a7fc932c49c5911b24b61a623f222fe1ec1aaec9', '1-civil_law-areas.svg': '4a0b08bc155babe3785fc391aa30f09cb826646caba7356ed7f59460ae61e900', '1-civil_law-heatmap.svg': 'cc28108820bc43bb07c7af9b4f04fbdc647c4fcf9e315de26bdd584fb3d7b138', '1-civil_law-topic-matrix.csv': '8d1b4412c6e1c8ead893253cc72fd8d005c69a2d7757b53b1beb3057c90e5b6f', '1-economics-areas.svg': '87987d1e7747b00bd006207012a45e58592af48b27eb8eb1d549d958516fa995', '1-economics-heatmap.svg': 'e8741cb712aad002651bddce360b53b561b5823617e7849f2dba5bec47ef0c50', '1-economics-topic-matrix.csv': 'afe87a9346924c421991e0bd9fffa855019e83a01d95883ba16ab54158e53798', '1-real_estate-areas.svg': '58fccd39c94d2e4a025aeb44cc3617d8054349e6e94042ff36efe442ed864947', '1-real_estate-heatmap.svg': '50c4d14d455ef4dda20cee34903f0944608f2f4c2957dd60e837aded533008ac', '1-real_estate-topic-matrix.csv': '232fcaaad490d021bd034c29809b21ef5dfe6b46d290f4a13eef7d7995949e35', '2-appraisal_practice-areas.svg': '4869e8b37b381daf0040d6a227e06076e3e95be855bb4dc43e2f6acc2f9c7701', '2-appraisal_practice-heatmap.svg': '82ddfb6dac4aadc7a8dff8d689e8edcfa98e74ffd9790a155942dde4126418fa', '2-appraisal_practice-topic-matrix.csv': '5d9c5be7b3553549623f1759663c3473cc650e712e215677d484470f21674a8c', '2-appraisal_theory-areas.svg': 'b4b00399d0a36920c2b363228e7129bea4eb7e07523ac27172172c3ed90cc33f', '2-appraisal_theory-heatmap.svg': '95c0e7f86b9b2fd2f0f008a3dfe6d6504a2350c4c19a896ff8d712de84a5cffd', '2-appraisal_theory-topic-matrix.csv': '0b583c344601aa05fb54dc1705b5397b1e316e8b6dec81e9d4f4860ab603758b', '2-compensation_law-areas.svg': '514e3a7a6ccb656e127f12d303b3fbfb6895fa94ee641962077dd00f3713920b', '2-compensation_law-heatmap.svg': '002809cc296b2aee84ccf5ffc28234faf8d0d1b48a7db4b257542e6acf61c747', '2-compensation_law-topic-matrix.csv': 'e553b8f346edc5b1a74d349c2e117ee65e1126c454dc6bfa8cf0005c8bc9ea43', 'REPORT.md': 'fc51af69abe818968d01c9fc9e9e48420cfe7378aa6733648572d1994db0c1e4'}
+STATS_V3_GENERATOR_SHA256 = {'build_stats.py': '73dd84733ba998cdff99c3b1755091041bb1e7002fc62ad39d78042e07962e61', 'requirements.txt': '0f53f66c64af2a3eafd35c242e7ab9798f81025eaa1071b05fac61000c8edcb5'}
 STATS_PUBLISHED_SUFFIXES = (".svg", ".md")
 PRIVATE_LABEL_SUBJECTS, PRIVATE_LABEL_ROUNDS = SUBJECTS[1], range(19, 25)
 PRIVATE_LABELS = tuple(f"labels/final/{subject}/{round_no}.json"
@@ -95,6 +112,29 @@ RIGHTS = {
     "source_license": "KOGL Type 1 (공공누리 제1유형)",
     "attribution": "출처: 한국산업인력공단(Q-Net)",
 }
+
+
+def frozen(release):
+    """Pins of a frozen published release (looked up at call time so tests can patch the module globals)."""
+    g = globals()
+    tag = {"v2": "V2", "v3": "V3"}[release]
+    return {"commit": g[f"{tag}_EXAM_COMMIT"], "cards": g[f"{tag}_CARDS"], "card_sha256": g[f"{tag}_CARD_SHA256"],
+            "record": g[f"{tag}_PUBLISHED"], "record_sha256": g[f"{tag}_PUBLISHED_SHA256"],
+            "stats_root": g[f"STATS_{tag}_ROOT"], "stats_sha256": g[f"STATS_{tag}_SHA256"],
+            "generator_sha256": g[f"STATS_{tag}_GENERATOR_SHA256"]}
+
+
+FROZEN_RELEASES = ("v3", "v2")
+
+
+def stats_pins(release):
+    """(stats root, generator SHA-256s, reviewed output SHA-256s) used by ``release``."""
+    if release in FROZEN_RELEASES:
+        pins = frozen(release)
+        return pins["stats_root"], pins["generator_sha256"], pins["stats_sha256"]
+    return STATS_ROOT, STATS_GENERATOR_SHA256, STATS_SHA256
+
+
 NO_ACCEPTED_LEDGER = "현행 기준 미검토 — 기출 원문·원정답"
 SECOND_EXAM_NOTE = "2차 시험 개정 대장 미제공"
 
@@ -499,8 +539,7 @@ def collect(exam, view, leaves, assignments):
 
 def load_stats(root, exam, release="next"):
     """Validate the frozen reviewed outputs and generator before copying anything."""
-    generator, outputs = ((STATS_V2_GENERATOR_SHA256, STATS_V2_SHA256) if release == "v2"
-                          else (STATS_GENERATOR_SHA256, STATS_SHA256))
+    _, generator, outputs = stats_pins(release)
     for name, digest in generator.items():
         require(sha256((root / name).read_bytes()).hexdigest() == digest,
                 f"Stats generator SHA-256 mismatch: {name}")
@@ -520,10 +559,11 @@ def load_stats(root, exam, release="next"):
 
 
 def card_template(release, exam):
-    if release == "v2":
-        path = V2_CARDS / f"dataset_card_{exam}.md"
+    if release in FROZEN_RELEASES:
+        pins = frozen(release)
+        path = pins["cards"] / f"dataset_card_{exam}.md"
         raw = path.read_bytes()
-        require(sha256(raw).hexdigest() == V2_CARD_SHA256[exam], f"Frozen v2 card SHA-256 mismatch: {path}")
+        require(sha256(raw).hexdigest() == pins["card_sha256"][exam], f"Frozen {release} card SHA-256 mismatch: {path}")
         return raw.decode("utf-8")
     return Path(__file__).with_name(f"dataset_card_{exam}.md").read_text(encoding="utf-8")
 
@@ -537,7 +577,7 @@ def size_category(rows):
 
 
 def source_record(release, exam, commit):
-    """Card substitution and provenance source fields (v2 and next differ only in the cards and the commit)."""
+    """Card substitution and provenance source fields (frozen releases and next differ only in the cards and the commit)."""
     require(release in RELEASE_MODES, f"Unknown release {release!r}")
     legacy = f"kapa_edu_{exam}"
     record = dict(source_shas={"kapa_exam": commit}, source_paths={"kapa_exam": EXAM_PREFIX[exam]},
@@ -546,30 +586,41 @@ def source_record(release, exam, commit):
     return commit, record, commit
 
 
-def published_v2():
-    raw = V2_PUBLISHED.read_bytes()
-    require(sha256(raw).hexdigest() == V2_PUBLISHED_SHA256, f"Published-release record SHA-256 mismatch: {V2_PUBLISHED}")
+def published_release(release):
+    pins = frozen(release)
+    path, commit = pins["record"], pins["commit"]
+    raw = path.read_bytes()
+    require(sha256(raw).hexdigest() == pins["record_sha256"], f"Published-release record SHA-256 mismatch: {path}")
     record = json.loads(raw)
-    require(record["release"] == "v2" and record["kapa_exam_commit"] == V2_EXAM_COMMIT,
-            f"Published-release record is not v2 at {V2_EXAM_COMMIT}: {V2_PUBLISHED}")
+    require(record["release"] == release and record["kapa_exam_commit"] == commit,
+            f"Published-release record is not {release} at {commit}: {path}")
     return record["published"]
 
 
-def check_published_v2(out, exam, withhold, published=None):
-    """Require every v2 output file to equal the published release file (offline, release-v2.json)."""
-    files = (published or published_v2())[HF_REPOS[exam]]["files"]
+def published_v2():
+    return published_release("v2")
+
+
+def check_published(out, exam, withhold, published=None, release="v3"):
+    """Require every output file of a frozen release to equal the published file (offline, release-v<N>.json)."""
+    files = (published or published_release(release))[HF_REPOS[exam]]["files"]
     expected = {name: entry["sha256"] for name, entry in files.items() if name not in PLATFORM_FILES}
     actual = {path.relative_to(out).as_posix(): sha256(path.read_bytes()).hexdigest()
               for path in sorted(out.rglob("*")) if path.is_file()}
     if withhold:
         expected = {name: digest for name, digest in expected.items() if name in actual}
     differ = sorted(name for name in expected.keys() | actual.keys() if expected.get(name) != actual.get(name))
-    require(not differ, f"v2 output differs from the published {HF_REPOS[exam]} release: {differ}")
+    require(not differ, f"{release} output differs from the published {HF_REPOS[exam]} release: {differ}")
+
+
+def check_published_v2(out, exam, withhold, published=None):
+    check_published(out, exam, withhold, published, "v2")
 
 
 def write_dataset(out, exam, tables, stats=None, withhold=False, release="next", commit=None):
     """``withhold``: public-only 2nd exam; no stats files and no provenance (incomplete release)."""
-    stats_files = {} if withhold else load_stats(STATS_V2_ROOT if release == "v2" else STATS_ROOT, exam, release)
+    stats_root, stats_generator, stats_outputs = stats_pins(release)
+    stats_files = {} if withhold else load_stats(stats_root, exam, release)
     counts = {name: table.num_rows for name, table in tables.items()}
     expected = QUESTION_COUNTS[exam - 1]
     require(all(counts[name] == count for name, count in expected.items()), f"Unexpected exam {exam} row counts: {counts}")
@@ -586,7 +637,8 @@ def write_dataset(out, exam, tables, stats=None, withhold=False, release="next",
         path.write_bytes(data)
         files[f"stats/{name}"] = sha256(data).hexdigest()
     source_sha, source, revised_sha = source_record(release, exam, commit)
-    # The frozen v2 cards have no {{size_category}}, so that substitution leaves them byte-identical.
+    # The frozen v2 cards have no {{size_category}}, so that substitution leaves them byte-identical
+    # (the v3 cards have it, as their ``next`` build did).
     card = (card_template(release, exam).replace("{{source_sha}}", source_sha)
             .replace("{{size_category}}", size_category(counts["original"])))
     (out / "README.md").write_bytes(card.encode("utf-8"))
@@ -603,8 +655,7 @@ def write_dataset(out, exam, tables, stats=None, withhold=False, release="next",
         "overlay_sha256": OVERLAY_SHA256,
     })
     provenance["topic_statistics"] = {
-        "reviewed_source_sha256": STATS_V2_SHA256 if release == "v2" else STATS_SHA256,
-        "generator_sha256": STATS_V2_GENERATOR_SHA256 if release == "v2" else STATS_GENERATOR_SHA256}
+        "reviewed_source_sha256": stats_outputs, "generator_sha256": stats_generator}
     if stats is not None:
         provenance["revised_source_sha"] = revised_sha
         provenance["revision_counts"] = stats
@@ -614,7 +665,7 @@ def write_dataset(out, exam, tables, stats=None, withhold=False, release="next",
 
 def build(exam_repo, exam_commit, out_1st, out_2nd, receipt=None, private_labels=None, public_only=False,
           release="next"):
-    """``exam_commit`` None: HEAD for ``next``, the pinned V2_EXAM_COMMIT for ``v2`` (which accepts no other)."""
+    """``exam_commit`` None: HEAD for ``next``, the pinned commit for a frozen release (which accepts no other)."""
     require(release in RELEASE_MODES, f"Unknown release {release!r}; expected one of {RELEASE_MODES}")
     exam_repo, out_1st, out_2nd = (Path(p).resolve() for p in (exam_repo, out_1st, out_2nd))
     outputs = (out_1st, out_2nd)
@@ -632,11 +683,12 @@ def build(exam_repo, exam_commit, out_1st, out_2nd, receipt=None, private_labels
             "Private inputs missing: per-question labels for 2nd-exam rounds 19-24 are not in this repository. "
             "Pass --private-labels <dir> (pinned in shared/manifest.json publishing.private_inputs) for the full "
             "release, or --public-only to build without " + ", ".join(WITHHELD_WITHOUT_PRIVATE))
+    pinned = frozen(release)["commit"] if release in FROZEN_RELEASES else None
     if exam_commit is None:
-        exam_commit = V2_EXAM_COMMIT if release == "v2" else "HEAD"
+        exam_commit = pinned or "HEAD"
     view = ReleaseView(exam_repo, exam_commit)
-    require(release != "v2" or view.commit == V2_EXAM_COMMIT,
-            f"--release v2 reproduces kapa_exam {V2_EXAM_COMMIT}; --exam-commit resolved to {view.commit}")
+    require(pinned is None or view.commit == pinned,
+            f"--release {release} reproduces kapa_exam {pinned}; --exam-commit resolved to {view.commit}")
     manifest_bytes = git(view.repo, "cat-file", "blob", f"{view.commit}:{private_inputs.MANIFEST}")
     private_pins = private_inputs.pins(manifest_bytes)
     private = (private_inputs.load(private_labels, PRIVATE_LABELS, manifest_bytes)
@@ -672,10 +724,10 @@ def build(exam_repo, exam_commit, out_1st, out_2nd, receipt=None, private_labels
         "original": pa.Table.from_pylist(second, schema=SECOND_ORIGINAL_SCHEMA),
         **topic_tables(2, second),
     }, withhold=withhold, release=release, commit=view.commit)
-    if release == "v2":
-        published = published_v2()
-        check_published_v2(out_1st, 1, False, published)
-        check_published_v2(out_2nd, 2, withhold, published)
+    if release in FROZEN_RELEASES:
+        published = published_release(release)
+        check_published(out_1st, 1, False, published, release)
+        check_published(out_2nd, 2, withhold, published, release)
     if receipt is not None:
         files = {name: json.loads((out / "provenance.json").read_bytes())["file_sha256"]
                  for name, out in (("output-1st", out_1st), ("output-2nd", out_2nd))
@@ -697,10 +749,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--exam-repo", type=Path, default=REPO_ROOT, help="kapa_exam checkout (default: this one)")
     parser.add_argument("--exam-commit", help="kapa_exam commit to read (default: HEAD for next; "
-                                              "v2 reads and accepts only its pinned commit)")
+                                              "v3 and v2 read and accept only their pinned commits)")
     parser.add_argument("--release", choices=RELEASE_MODES, required=True,
-                        help="v2: reproduce the last published release byte for byte (kapa_exam "
-                             f"{V2_EXAM_COMMIT[:7]}, checked against shared/provenance/release-v2.json); "
+                        help="v3: reproduce the last published release byte for byte (kapa_exam "
+                             f"{V3_EXAM_COMMIT[:7]}, checked against shared/provenance/release-v3.json); "
+                             f"v2: the previous release (kapa_exam {V2_EXAM_COMMIT[:7]}, release-v2.json); "
                              "next: cite kapanet-dev/kapa_exam at --exam-commit")
     parser.add_argument("--receipt", type=Path, help="write the release-compat proof receipt here (new file)")
     parser.add_argument("--private-labels", type=Path, metavar="DIR",
