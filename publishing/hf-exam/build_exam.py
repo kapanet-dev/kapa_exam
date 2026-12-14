@@ -528,6 +528,14 @@ def card_template(release, exam):
     return Path(__file__).with_name(f"dataset_card_{exam}.md").read_text(encoding="utf-8")
 
 
+def size_category(rows):
+    """Hugging Face ``size_categories`` bucket for the number of question rows (``original``)."""
+    for limit, bucket in ((1_000, "n<1K"), (10_000, "1K<n<10K"), (100_000, "10K<n<100K"), (1_000_000, "100K<n<1M")):
+        if rows < limit:
+            return bucket
+    raise ValueError(f"No size category for {rows} rows")
+
+
 def source_record(release, exam, commit):
     """Card substitution and provenance source fields (v2 and next differ only in the cards and the commit)."""
     require(release in RELEASE_MODES, f"Unknown release {release!r}")
@@ -578,7 +586,9 @@ def write_dataset(out, exam, tables, stats=None, withhold=False, release="next",
         path.write_bytes(data)
         files[f"stats/{name}"] = sha256(data).hexdigest()
     source_sha, source, revised_sha = source_record(release, exam, commit)
-    card = card_template(release, exam).replace("{{source_sha}}", source_sha)
+    # The frozen v2 cards have no {{size_category}}, so that substitution leaves them byte-identical.
+    card = (card_template(release, exam).replace("{{source_sha}}", source_sha)
+            .replace("{{size_category}}", size_category(counts["original"])))
     (out / "README.md").write_bytes(card.encode("utf-8"))
     files["README.md"] = sha256((out / "README.md").read_bytes()).hexdigest()
     if withhold:
