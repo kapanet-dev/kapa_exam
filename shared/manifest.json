@@ -225,10 +225,11 @@
   "verification": {
     "workflow": ".github/workflows/ci.yml",
     "job": "shared (required aggregate: validate)",
-    "step": "Check legacy map and shared manifest (offline)",
-    "command": "python -I -B shared/tools/verify_legacy_map.py --new-only",
-    "full_command": "python -I -B shared/tools/verify_legacy_map.py --old kapa_edu_1=<kapa_edu_1 checkout> --old kapa_edu_2=<kapa_edu_2 checkout>",
-    "note": "CI(--new-only)는 새 저장소 쪽만 검사한다: 매핑 경로의 blob·SHA-256, intentional_change 허용 범위, 선언된 신규 파일, manifest 해시. 매핑 파일과 그 legacy-map 행을 함께 고친 변경은 --new-only 로 잡을 수 없다(행의 old_* 값은 구 저장소 없이는 확인 불가). 따라서 병합 전 최종 브랜치 head 에서 full_command(--old ...)를 관문 1 단계로 실행하고 결과를 shared/provenance/gate1-full.json 에 기록한다.",
+    "steps": [
+      "Check legacy map is unchanged since the migration commit",
+      "Check withheld private inputs and public scope at HEAD"
+    ],
+    "note": "구 저장소 대응 검증기(verify_legacy_map.py)는 이행 완료·구 저장소 삭제 후 제거했다. 관문 1 전체 대조 결과는 shared/provenance/gate1-full.json 에 기록으로 남는다. CI 는 legacy-map.json 이 이행 커밋(435100a)과 바이트 동일한지(release_compat.py·migration_exempt.py 가 그 행을 사용)와, publishing/exam-topics/test_public_scope.py 로 비공개 입력(publishing.private_inputs)이 어디에도 추적되지 않고 publishing-origin.json withheld_private 와 같은지를 검사한다.",
     "full_record": "shared/provenance/gate1-full.json"
   },
   "publishing": {

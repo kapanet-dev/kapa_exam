@@ -1,0 +1,1 @@
+- `revised/README.md` 대장 PR 검사 명령에서 제거된 `../shared/tools/verify_legacy_map.py --new-only`를 뺐습니다.
