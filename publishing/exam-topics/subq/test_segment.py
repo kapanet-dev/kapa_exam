@@ -1,6 +1,8 @@
+# SPDX-License-Identifier: AGPL-3.0-only
 """Golden fixtures and AST-enumerated guard disabling mutations."""
 import ast
 from decimal import Decimal
+from functools import lru_cache
 import importlib.util
 from pathlib import Path
 import unittest
@@ -11,13 +13,19 @@ SRC = HERE / 'segment.py'
 SPEC = importlib.util.spec_from_file_location('segment', SRC)
 S = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(S)
-REPO = HERE.parents[2] / 'kapa_edu_2'
+REPO = HERE.parents[2]
 P, T, L = 'appraisal_practice', 'appraisal_theory', 'compensation_law'
 PATH = f'{T}/30/01.tex'
 
 
+@lru_cache(maxsize=None)
+def source():
+    # PIN's view from this kapa_exam checkout (publishing/release_compat.py), as segment.inventory reads it.
+    return S.source_tree(REPO)
+
+
 def blob(path):
-    return S.git(REPO, 'show', f'{S.PIN}:{path}')
+    return S.git(REPO, 'cat-file', 'blob', source()[path])
 
 
 def tex(*body, points=20):
@@ -69,7 +77,7 @@ class Golden(unittest.TestCase):
     def fixture(self, rel):
         path = rel + '.tex'
         raw = blob(path)
-        row = S.segment(path, raw, resolve_asset=S.asset_resolver(REPO, S.pinned_tree(REPO, S.PIN)))
+        row = S.segment(path, raw, resolve_asset=S.asset_resolver(REPO, source()))
         self.assertNotEqual(row['status'],'quarantined',row['reason_codes'])
         text = raw.decode()
         spans = [x['span'] for x in row['stem_spans']] + [ab for n in row['nodes'] for ab in n['owned_spans']]
@@ -188,7 +196,8 @@ def corpus_guard(module, mode):
         by_path.pop(PATH)
     def git(_repo, cmd, *args):
         return b''.join(f'100644 blob {p}\t{p}\0'.encode() for p in by_path) if cmd=='ls-tree' else args[-1]
-    with patch.object(module,'git',git),patch.object(module,'segment',lambda p,_blob,**kw:by_path[p]):
+    with patch.object(module,'git',git),patch.object(module,'segment',lambda p,_blob,**kw:by_path[p]),\
+         patch.object(module,'source_tree',lambda repo:module.pinned_tree(repo,module.PIN)):
         return direct(module.inventory,REPO)
 
 
@@ -407,7 +416,7 @@ class RoundTwoRegressions(unittest.TestCase):
         for path, (_, edges) in S.REVIEWED_DEPS.items():
             raw = blob(path)
             text = raw.decode()
-            resolver = S.asset_resolver(REPO,S.pinned_tree(REPO,S.PIN))
+            resolver = S.asset_resolver(REPO,source())
             nodes = leaves(S.segment(path,raw,resolve_asset=resolver))
             for consumer, producer, start, stop, *extra in edges:
                 producer_id = nodes[f'q{producer}']['id']
@@ -818,7 +827,7 @@ class RoundTenRegressions(unittest.TestCase):
         self.assertTrue(any(instruction in raw.decode()[a:b] for a,b in nodes['q2']['dependency_evidence'][producer]))
 
     def test_full_dependency_sets(self):
-        resolver = S.asset_resolver(REPO,S.pinned_tree(REPO,S.PIN))
+        resolver = S.asset_resolver(REPO,source())
         for file, consumer, expected in [('19/02','q5',{'q1','q2','q3'}),('21/01','q2',{'q1'}),
                                           ('34/01','q6',{'q4','q5'}),('36/02','q2',{'q1'})]:
             path=f'{P}/{file}.tex'

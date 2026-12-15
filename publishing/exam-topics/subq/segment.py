@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: AGPL-3.0-only
 """Lossless second-exam segmentation of pinned UTF-8 Git blobs."""
 import argparse
 from collections import Counter
@@ -8,6 +9,7 @@ import json
 from pathlib import Path, PurePosixPath
 import re
 import subprocess
+import sys
 
 PIN = '1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd'
 VERSION = '1.0.10'
@@ -947,6 +949,23 @@ def pinned_tree(repo, pin):
     return tree
 
 
+# PIN roots the segmenter reads: the three subjects' .tex files and figures.
+SOURCE_ROOTS = ('appraisal_practice', 'appraisal_theory', 'compensation_law')
+
+
+def source_tree(repo):
+    """{kapa_edu_2 path: blob OID} of PIN under SOURCE_ROOTS, read from a kapa_exam checkout.
+
+    kapa_exam does not contain the legacy commit PIN. publishing/release_compat.py serves its
+    view from second/ after proving that each root's tree OID at the checkout's HEAD equals
+    the one recorded for PIN (Git OIDs are content hashes, so the bytes are PIN's).
+    """
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+    from release_compat import ReleaseView
+    blobs = ReleaseView(repo).snapshot(PIN, SOURCE_ROOTS).blobs
+    return {path: oid.decode('ascii') for path, oid in blobs.items()}
+
+
 def asset_resolver(repo, tree):
     cache = {}
     def resolve(path):
@@ -960,7 +979,7 @@ def asset_resolver(repo, tree):
 
 
 def inventory(repo):
-    tree = pinned_tree(repo, PIN)
+    tree = source_tree(repo)
     paths = sorted(p for p in tree if PATH.fullmatch(p))
     resolve = asset_resolver(repo, tree)
     rows = [segment(p, git(repo, 'cat-file', 'blob', tree[p]), resolve_asset=resolve) for p in paths]
@@ -995,7 +1014,7 @@ def inventory(repo):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--repo', type=Path, default=Path(__file__).resolve().parents[3]/'kapa_edu_2')
+    p.add_argument('--repo', type=Path, default=Path(__file__).resolve().parents[3])
     p.add_argument('--output', type=Path, required=True)
     args = p.parse_args()
     data = inventory(args.repo)

@@ -167,7 +167,6 @@ python -I -B tools/validate.py
 python -I -B tools/validate_revised.py --default-bound
 python -I -B tools/revised_index.py --check
 bash ../shared/tools/ci_tests.sh
-python -I -B ../shared/tools/verify_legacy_map.py --new-only
 python -I -B ../shared/tools/exam_layout.py --exam first --check-fragments
 ```
 

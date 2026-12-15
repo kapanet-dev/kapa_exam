@@ -1,0 +1,257 @@
+{
+ "schema": "kapa-exam-release/1",
+ "release": "v3",
+ "description": "마지막 공개판(v3) 기록: kapa_exam fdbc173에서 --release next로 빌드해 2026-12-14(UTC) 업로드한 HF 커밋의 모든 파일 SHA-256. build_exam.py --release v3가 이 기록과 오프라인 대조한다. 설명: publishing/hf-exam/BUILD.md",
+ "date": "2026-12-14",
+ "kapa_exam_commit": "fdbc173042c1b728985cd1308f797cc72d099a04",
+ "built_with": "python -I -B publishing/hf-exam/build_exam.py --release next --exam-commit fdbc173042c1b728985cd1308f797cc72d099a04 --private-labels <private exam-topics directory>",
+ "card_templates": {
+  "publishing/hf-exam/release-v3/dataset_card_1.md": "0e69f98c4d031eec31f9b8c5ccaad46bb6a6b288576fdf650df18cc940ca829a",
+  "publishing/hf-exam/release-v3/dataset_card_2.md": "bbfef37d264ed1a3b00b6d2bc2639b5cdfc7bde42c5a5c31450c43de6fc19d7f"
+ },
+ "supersedes": {
+  "release": "v2",
+  "record": "shared/provenance/release-v2.json",
+  "revisions": {
+   "kapanet-dev/kapa-exam-1st": "b07e9da9a21aa7cfddb416a5dee0cf9d23204407",
+   "kapanet-dev/kapa-exam-2nd": "3e4fec0e40d56269a384dbb929b12cbb23e36379"
+  }
+ },
+ "verification": "익명으로 각 리비전의 파일 목록(list_repo_tree expand, paths-info와 교차 확인)과 커밋 기록을 읽었다. 업로드한 로컬 빌드 파일의 SHA-256·크기를 쟀고 HF가 만든 .gitattributes만 그 리비전에서 내려받았다. LFS 파일은 LFS sha256·크기, 그 외 파일은 Git blob OID·크기와 일치했다. 직전 리비전(v2) 대비 README.md·provenance.json과 stats/의 SVG·REPORT.md만 바뀌었고(대분류 2단 행렬; 1차 1-accounting-areas.svg·1-civil_law-areas.svg는 같은 바이트) data/와 .gitattributes는 같은 바이트다.",
+ "platform_files": [
+  ".gitattributes"
+ ],
+ "published": {
+  "kapanet-dev/kapa-exam-1st": {
+   "revision": "491779036a96755e532bc79ce7b72263db93cf8d",
+   "parent": "b07e9da9a21aa7cfddb416a5dee0cf9d23204407",
+   "created_at": "2026-12-14 07:12:03+00:00",
+   "commit_title": "Release v3: enriched card, two-level topic matrix",
+   "access": "anonymous",
+   "changed_from_parent": [
+    "README.md",
+    "provenance.json",
+    "stats/1-accounting-heatmap.svg",
+    "stats/1-appraisal_law-areas.svg",
+    "stats/1-appraisal_law-heatmap.svg",
+    "stats/1-civil_law-heatmap.svg",
+    "stats/1-economics-areas.svg",
+    "stats/1-economics-heatmap.svg",
+    "stats/1-real_estate-areas.svg",
+    "stats/1-real_estate-heatmap.svg",
+    "stats/REPORT.md"
+   ],
+   "files": {
+    ".gitattributes": {
+     "sha256": "9e75dd981de037ec3769f24f790e126bc5a160b6871f510214e68dc70649aeeb",
+     "bytes": 2504,
+     "git_blob_oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a",
+     "git_blob_oid_matches": true
+    },
+    "README.md": {
+     "sha256": "15415e209585316e097bbe850abf35e78b3a047c223250767c5fa3cd812183e7",
+     "bytes": 21186,
+     "git_blob_oid": "b3193c50cbfff5398097f2bd4b38ccd9db67f72e",
+     "git_blob_oid_matches": true
+    },
+    "data/original/train.parquet": {
+     "sha256": "a2bb8116d1138e3b916d14b289328a41ab44154486d14d7b82f3c908065b4d64",
+     "bytes": 614570,
+     "lfs_sha256_matches": true
+    },
+    "data/revised/train.parquet": {
+     "sha256": "1a48e17e010ed62f42243245cc19d632c90c76b51d3ac40fc88bf456464ddd2a",
+     "bytes": 725174,
+     "lfs_sha256_matches": true
+    },
+    "data/taxonomy/train.parquet": {
+     "sha256": "38cb16161889f7f37a09efa517ee292cfe4711bb1db53c87f09c56f3c6dad615",
+     "bytes": 23090,
+     "lfs_sha256_matches": true
+    },
+    "data/topic_stats/train.parquet": {
+     "sha256": "53ed4260c5061fe92b25ef52791f6ce05edb4f8eb3e3195cade898aa671bc44d",
+     "bytes": 9126,
+     "lfs_sha256_matches": true
+    },
+    "data/topic_stats_full/train.parquet": {
+     "sha256": "4d7e70ac6338971ac7d341766f834ff7fe2708194ae44f86e549bb1d77ffc76b",
+     "bytes": 10624,
+     "lfs_sha256_matches": true
+    },
+    "provenance.json": {
+     "sha256": "4483ba76865ed5fdcb5b4595b8f4f442aec992e9a61bd9910876526bfdce6790",
+     "bytes": 5887,
+     "git_blob_oid": "dfe29df18971e0d1b86f561cc7aa68d71509a601",
+     "git_blob_oid_matches": true
+    },
+    "stats/1-accounting-areas.svg": {
+     "sha256": "22f055ca4bed2b7708b1ac9350b9bb85039bb38a30ecb8f03fbc2a53224482a4",
+     "bytes": 8352,
+     "git_blob_oid": "29300e67079a639482d4abd497836d2c61eb49eb",
+     "git_blob_oid_matches": true
+    },
+    "stats/1-accounting-heatmap.svg": {
+     "sha256": "6d7f9db97478fb5648225184b2073441bac5b6c092a0866bed704c527249acd7",
+     "bytes": 122717,
+     "git_blob_oid": "d3cb08dafa3a0c8d12ca1cf5b3ef954257862aff",
+     "git_blob_oid_matches": true
+    },
+    "stats/1-appraisal_law-areas.svg": {
+     "sha256": "b161f3bdec4b5560a3ec16dd332d3703932822b252010006c821a07cadf8b822",
+     "bytes": 42991,
+     "git_blob_oid": "84d7c3bdb8c9b38913db2319c73dcfdcda96a2c9",
+     "git_blob_oid_matches": true
+    },
+    "stats/1-appraisal_law-heatmap.svg": {
+     "sha256": "675dac58a6f1683543924e38a400821f5539a90643a6a11cda21f2bcc7ed8165",
+     "bytes": 137517,
+     "git_blob_oid": "ad61fcaa134ad9a2bb5a264c8c86ce860fba012e",
+     "git_blob_oid_matches": true
+    },
+    "stats/1-civil_law-areas.svg": {
+     "sha256": "4a0b08bc155babe3785fc391aa30f09cb826646caba7356ed7f59460ae61e900",
+     "bytes": 8200,
+     "git_blob_oid": "b2f526c7bc738db02b9cc6205faaabe132a3b9d3",
+     "git_blob_oid_matches": true
+    },
+    "stats/1-civil_law-heatmap.svg": {
+     "sha256": "cc28108820bc43bb07c7af9b4f04fbdc647c4fcf9e315de26bdd584fb3d7b138",
+     "bytes": 122300,
+     "git_blob_oid": "44aa8caeb750ba80c4fdfb7dc3cbd75d66a966a7",
+     "git_blob_oid_matches": true
+    },
+    "stats/1-economics-areas.svg": {
+     "sha256": "87987d1e7747b00bd006207012a45e58592af48b27eb8eb1d549d958516fa995",
+     "bytes": 12241,
+     "git_blob_oid": "4d9c4adeafc2972ce700ec6e4f01d531982f4f70",
+     "git_blob_oid_matches": true
+    },
+    "stats/1-economics-heatmap.svg": {
+     "sha256": "e8741cb712aad002651bddce360b53b561b5823617e7849f2dba5bec47ef0c50",
+     "bytes": 126433,
+     "git_blob_oid": "939385915945a18e708c1b539c661262ed6f882b",
+     "git_blob_oid_matches": true
+    },
+    "stats/1-real_estate-areas.svg": {
+     "sha256": "58fccd39c94d2e4a025aeb44cc3617d8054349e6e94042ff36efe442ed864947",
+     "bytes": 26713,
+     "git_blob_oid": "ec771d6c6bf8ae30063acb026c76398426242f2f",
+     "git_blob_oid_matches": true
+    },
+    "stats/1-real_estate-heatmap.svg": {
+     "sha256": "50c4d14d455ef4dda20cee34903f0944608f2f4c2957dd60e837aded533008ac",
+     "bytes": 76619,
+     "git_blob_oid": "62c0dcb46879cd9519a3c2847ac5c9b253e41a22",
+     "git_blob_oid_matches": true
+    },
+    "stats/REPORT.md": {
+     "sha256": "a861d0fa3578fbf96b86f1046012f38a29b0c98f79edbff190513e59ce3a4df4",
+     "bytes": 57174,
+     "git_blob_oid": "a584dc06f81080f61b569aa833c6cc1ff1b6c777",
+     "git_blob_oid_matches": true
+    }
+   }
+  },
+  "kapanet-dev/kapa-exam-2nd": {
+   "revision": "6bc2f1b5353e09b7096c30261b9db53a95cbad41",
+   "parent": "3e4fec0e40d56269a384dbb929b12cbb23e36379",
+   "created_at": "2026-12-14 07:12:16+00:00",
+   "commit_title": "Release v3: enriched card, two-level topic matrix",
+   "access": "anonymous",
+   "changed_from_parent": [
+    "README.md",
+    "provenance.json",
+    "stats/2-appraisal_practice-areas.svg",
+    "stats/2-appraisal_practice-heatmap.svg",
+    "stats/2-appraisal_theory-areas.svg",
+    "stats/2-appraisal_theory-heatmap.svg",
+    "stats/2-compensation_law-areas.svg",
+    "stats/2-compensation_law-heatmap.svg",
+    "stats/REPORT.md"
+   ],
+   "files": {
+    ".gitattributes": {
+     "sha256": "9e75dd981de037ec3769f24f790e126bc5a160b6871f510214e68dc70649aeeb",
+     "bytes": 2504,
+     "git_blob_oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a",
+     "git_blob_oid_matches": true
+    },
+    "README.md": {
+     "sha256": "ce14f8a2ebabc699b028dbcc77f3eb550db732d06ce542e31582466d4771ce8a",
+     "bytes": 15740,
+     "git_blob_oid": "76593cfbb26a1f3c67f72f06928a95159f25409c",
+     "git_blob_oid_matches": true
+    },
+    "data/original/train.parquet": {
+     "sha256": "2f406d0d000e47e44b6766e5271fca76beab0ac3a1443b7dab6ab421610c4d58",
+     "bytes": 173258,
+     "lfs_sha256_matches": true
+    },
+    "data/taxonomy/train.parquet": {
+     "sha256": "38cb16161889f7f37a09efa517ee292cfe4711bb1db53c87f09c56f3c6dad615",
+     "bytes": 23090,
+     "lfs_sha256_matches": true
+    },
+    "data/topic_stats/train.parquet": {
+     "sha256": "e97ff83b787d4c2d4840a54b2027d554ab6ead7cd9cd462f4a13a410097a6ea3",
+     "bytes": 3334,
+     "lfs_sha256_matches": true
+    },
+    "data/topic_stats_full/train.parquet": {
+     "sha256": "a027f8a88f8274f6d2a9cdb725ebaa9cf68d37a1182800655808e8d56e139be0",
+     "bytes": 3727,
+     "lfs_sha256_matches": true
+    },
+    "provenance.json": {
+     "sha256": "7ec35f0c8dadedae6964044012db3f285d8f8a80f009e44b1c1b691523c673c3",
+     "bytes": 5170,
+     "git_blob_oid": "feb2d38f27670fcc1a227fc61b2a90e027ef8e41",
+     "git_blob_oid_matches": true
+    },
+    "stats/2-appraisal_practice-areas.svg": {
+     "sha256": "4869e8b37b381daf0040d6a227e06076e3e95be855bb4dc43e2f6acc2f9c7701",
+     "bytes": 16807,
+     "git_blob_oid": "68e98e30f34817d29e6272aea6e2159b884ffdc9",
+     "git_blob_oid_matches": true
+    },
+    "stats/2-appraisal_practice-heatmap.svg": {
+     "sha256": "82ddfb6dac4aadc7a8dff8d689e8edcfa98e74ffd9790a155942dde4126418fa",
+     "bytes": 132159,
+     "git_blob_oid": "3205fd18771e91601107ae8702b6b0b3c6d57dab",
+     "git_blob_oid_matches": true
+    },
+    "stats/2-appraisal_theory-areas.svg": {
+     "sha256": "b4b00399d0a36920c2b363228e7129bea4eb7e07523ac27172172c3ed90cc33f",
+     "bytes": 24982,
+     "git_blob_oid": "e4fb7b6a07a93adacdee6f7a25ab48607222fce7",
+     "git_blob_oid_matches": true
+    },
+    "stats/2-appraisal_theory-heatmap.svg": {
+     "sha256": "95c0e7f86b9b2fd2f0f008a3dfe6d6504a2350c4c19a896ff8d712de84a5cffd",
+     "bytes": 134923,
+     "git_blob_oid": "3c48b19951f363abd667aeb5425c6342e601b8ee",
+     "git_blob_oid_matches": true
+    },
+    "stats/2-compensation_law-areas.svg": {
+     "sha256": "514e3a7a6ccb656e127f12d303b3fbfb6895fa94ee641962077dd00f3713920b",
+     "bytes": 27085,
+     "git_blob_oid": "950039dddea97bcd0a6bd39e71e412691b16c382",
+     "git_blob_oid_matches": true
+    },
+    "stats/2-compensation_law-heatmap.svg": {
+     "sha256": "002809cc296b2aee84ccf5ffc28234faf8d0d1b48a7db4b257542e6acf61c747",
+     "bytes": 142856,
+     "git_blob_oid": "1d7438ce850182f5e691c43758d4c9937e7bd2e5",
+     "git_blob_oid_matches": true
+    },
+    "stats/REPORT.md": {
+     "sha256": "44bae3b4021618bdacdd203da325a184ac0d84319f59c3aacaa10fa50a9462e1",
+     "bytes": 26977,
+     "git_blob_oid": "248428980eca7bd43ffbce7cc2a8e92b11e7b72a",
+     "git_blob_oid_matches": true
+    }
+   }
+  }
+ }
+}

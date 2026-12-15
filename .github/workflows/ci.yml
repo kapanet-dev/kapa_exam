@@ -47,7 +47,8 @@ jobs:
           CI_PR_HEAD: ${{ github.event.pull_request.head.sha }}
         run: python -I -B first/tools/ci_changes.py --pr-impact
 
-  # Repository-level and shared/ checks; always run in full (offline, seconds).
+  # Repository-level and shared/ checks; always run in full (offline, seconds), except the
+  # path-selected segmenter tests below.
   shared:
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -65,23 +66,38 @@ jobs:
         run: python3 -I -B tools/validate.py
       - name: Check changelog fragments
         run: python3 -I -B tools/changelog_fragments.py --check
-      # Offline gate 1 check: mapped legacy blobs, intentional changes, declared new files and
-      # shared/manifest.json hashes, read from Git objects. The full old-repository comparison
-      # (--old ...) is a recorded local gate step; see shared/manifest.json verification.note.
-      # The map is a frozen migration record: it is verified at the migration commit (step 2,
-      # kapa_exam #3) and must stay byte-identical afterwards, so later PRs may add or edit files.
-      - name: Check legacy map and shared manifest at the migration commit (offline)
+      # The legacy map is a frozen migration record (kapa_exam #3). release_compat.py proves the
+      # frozen HF releases from its rows and migration_exempt.py exempts byte-preserved files
+      # with it, so it must stay byte-identical to the migration commit.
+      - name: Check legacy map is unchanged since the migration commit
         env:
           MIGRATION_COMMIT: 435100a9da142f1a3f4b54d887f3d4f8a4ccb510
-        run: |
-          python3 -I -B shared/tools/verify_legacy_map.py --new-only --rev "$MIGRATION_COMMIT"
-          git diff --exit-code "$MIGRATION_COMMIT" HEAD -- shared/provenance/legacy-map.json
-      # Withheld private inputs (2nd-exam round 19-24 per-question labels) must stay out of
-      # every later revision, independent of the frozen map check above.
+        run: git diff --exit-code "$MIGRATION_COMMIT" HEAD -- shared/provenance/legacy-map.json
+      # Public scope: no 2nd-exam round 19-24 per-question IDs or labels in publishing/, the
+      # withheld private inputs (manifest publishing.private_inputs) tracked nowhere, and the
+      # pins identical to the withheld_private record.
       - name: Check withheld private inputs and public scope at HEAD
+        run: python3 -I -B -m unittest discover -s publishing/exam-topics -p test_public_scope.py
+      # Frozen sub-question segmenter (~80 s): selected like the exam jobs' steps, failing open
+      # (no usable base, rewritten history or workflow_dispatch runs it). It reads the legacy
+      # source pin's view from second/ through publishing/release_compat.py.
+      - name: Select segmenter check from changed paths
+        id: subq
+        env:
+          CI_EVENT: ${{ github.event_name }}
+          CI_BASE: ${{ github.event.pull_request.base.sha }}
+          CI_BEFORE: ${{ github.event.before }}
         run: |
-          python3 -I -B shared/tools/verify_legacy_map.py --private-only --rev HEAD
-          python3 -I -B -m unittest discover -s publishing/exam-topics -p test_public_scope.py
+          eval "$(bash shared/tools/ci_base.sh | grep -E '^(base|all)=')"
+          if [ "$all" = true ] || [ -z "$base" ] ||
+             [ -n "$(git diff --name-only "$base" HEAD -- publishing/exam-topics/subq .github/workflows)" ]; then
+            echo run=true >> "$GITHUB_OUTPUT"
+          else
+            echo run=false >> "$GITHUB_OUTPUT"
+          fi
+      - name: Segmenter golden and mutation tests (subq/)
+        if: steps.subq.outputs.run == 'true'
+        run: python3 -I -B -m unittest discover -s publishing/exam-topics/subq -p test_segment.py
       - name: Root tool unit tests
         run: python -I -B -m unittest discover -s tools -p 'test_*.py'
       - name: Shared unit tests and package layout (build preflight, layout adapters, CI helpers)

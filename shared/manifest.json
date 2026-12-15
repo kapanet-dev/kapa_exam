@@ -225,14 +225,15 @@
   "verification": {
     "workflow": ".github/workflows/ci.yml",
     "job": "shared (required aggregate: validate)",
-    "step": "Check legacy map and shared manifest (offline)",
-    "command": "python -I -B shared/tools/verify_legacy_map.py --new-only",
-    "full_command": "python -I -B shared/tools/verify_legacy_map.py --old kapa_edu_1=<kapa_edu_1 checkout> --old kapa_edu_2=<kapa_edu_2 checkout>",
-    "note": "CI(--new-only)는 새 저장소 쪽만 검사한다: 매핑 경로의 blob·SHA-256, intentional_change 허용 범위, 선언된 신규 파일, manifest 해시. 매핑 파일과 그 legacy-map 행을 함께 고친 변경은 --new-only 로 잡을 수 없다(행의 old_* 값은 구 저장소 없이는 확인 불가). 따라서 병합 전 최종 브랜치 head 에서 full_command(--old ...)를 관문 1 단계로 실행하고 결과를 shared/provenance/gate1-full.json 에 기록한다.",
+    "steps": [
+      "Check legacy map is unchanged since the migration commit",
+      "Check withheld private inputs and public scope at HEAD"
+    ],
+    "note": "구 저장소 대응 검증기(verify_legacy_map.py)는 이행 완료·구 저장소 삭제 후 제거했다. 관문 1 전체 대조 결과는 shared/provenance/gate1-full.json 에 기록으로 남는다. CI 는 legacy-map.json 이 이행 커밋(435100a)과 바이트 동일한지(release_compat.py·migration_exempt.py 가 그 행을 사용)와, publishing/exam-topics/test_public_scope.py 로 비공개 입력(publishing.private_inputs)이 어디에도 추적되지 않고 publishing-origin.json withheld_private 와 같은지를 검사한다.",
     "full_record": "shared/provenance/gate1-full.json"
   },
   "publishing": {
-    "note": "publishing/ 은 _orchestrator 에서 옮긴 시험 생산 도구다. 원본 기록: shared/provenance/publishing-origin.json. --release v2 는 마지막 공개판(kapa_exam d055672 에서 빌드)과 바이트 동일해야 하며 shared/provenance/release-v2.json 의 공개판 SHA-256 과 오프라인 대조한다. 대체된 v1 공개판 기록은 shared/provenance/gate3.json(관문 3)에 남는다. --release next 는 kapanet-dev/kapa_exam 커밋과 first/·second/ 경로를 인용한다. 구 저장소 kapa_edu_1·kapa_edu_2 는 삭제되었고 빌드·검증에 필요하지 않다.",
+    "note": "publishing/ 은 _orchestrator 에서 옮긴 시험 생산 도구다. 원본 기록: shared/provenance/publishing-origin.json. --release v3 는 마지막 공개판(kapa_exam fdbc173 에서 빌드)과 바이트 동일해야 하며 shared/provenance/release-v3.json 의 공개판 SHA-256 과 오프라인 대조한다. --release v2 는 직전 공개판(kapa_exam d055672)을 shared/provenance/release-v2.json 과 같은 방식으로 대조해 재현한다. 대체된 v1 공개판 기록은 shared/provenance/gate3.json(관문 3)에 남는다. --release next 는 kapanet-dev/kapa_exam 커밋과 first/·second/ 경로를 인용한다. 구 저장소 kapa_edu_1·kapa_edu_2 는 삭제되었고 빌드·검증에 필요하지 않다.",
     "origin_record": "shared/provenance/publishing-origin.json",
     "release_compat": {
       "module": "publishing/release_compat.py",
@@ -251,7 +252,7 @@
     "hf_datasets": [
       {
         "repo": "kapanet-dev/kapa-exam-1st",
-        "revision": "b07e9da9a21aa7cfddb416a5dee0cf9d23204407",
+        "revision": "491779036a96755e532bc79ce7b72263db93cf8d",
         "configs": [
           "original",
           "revised",
@@ -262,7 +263,7 @@
       },
       {
         "repo": "kapanet-dev/kapa-exam-2nd",
-        "revision": "3e4fec0e40d56269a384dbb929b12cbb23e36379",
+        "revision": "6bc2f1b5353e09b7096c30261b9db53a95cbad41",
         "configs": [
           "original",
           "taxonomy",
@@ -288,9 +289,9 @@
       },
       {
         "path": "publishing/hf-exam/build_exam.py",
-        "blob_oid": "c1250da408ac7e599ac6d36509a656b4e6d039b6",
-        "sha256": "cddd66561c0d06c30eea3001f6894209004b3807a91cc9f29b63ee9bbe5f51c3",
-        "bytes": 45219
+        "blob_oid": "09c5b163ec52f9c85e81af421a430a0f03bda56c",
+        "sha256": "b6ec388b8ad7dcff0abfcfd75d0edb3a24644b1f064e9fac58b512d43c7c8f08",
+        "bytes": 50878
       },
       {
         "path": "publishing/hf-exam/verify_exam.py",
@@ -312,9 +313,9 @@
       },
       {
         "path": "publishing/exam-topics/subq/segment.py",
-        "blob_oid": "637fecf46f530e48646ac24245776de3365a46c0",
-        "sha256": "48899a46750e3a4fa48e2461c375605f4fdeaafe9308d74f9ca29f8eceacf383",
-        "bytes": 49884
+        "blob_oid": "56fc82aedd9ec6cdf8bd42e92b4e202e1c4525f9",
+        "sha256": "8bca6015eda9fb41f370a100fbaf465056aaba383907966cb498019a6595e6ab",
+        "bytes": 50715
       }
     ],
     "private_inputs": {
