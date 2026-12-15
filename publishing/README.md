@@ -19,7 +19,7 @@
 
 ### 동결 분할기 `exam-topics/subq/` (Q2b 승인 2026-12-15)
 
-- 2차 3과목 제19–37회 원문을 소문항(물음) 노드로 나눈 구조 데이터입니다(주제 라벨 없음). 분할기 `segment.py` 1.0.10은 kapa_exam 이력에 있는 원문 핀 `1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd`(구 kapa_edu_2 커밋, 현 `second/` 세 과목 원문과 동일)를 이 저장소에서 읽습니다. 재생성: `python -I -B publishing/exam-topics/subq/segment.py --output <새 파일>`(기본 `--repo`는 이 저장소), 테스트: `python -I -B -m unittest discover -s publishing/exam-topics/subq -p test_segment.py`(CI `shared` 잡이 `subq/`·워크플로 변경 시 실행). `segment.py` SHA-256은 `shared/manifest.json` `publishing.producers`에 고정합니다.
+- 2차 3과목 제19–37회 원문을 소문항(물음) 노드로 나눈 구조 데이터입니다(주제 라벨 없음). 분할기 `segment.py` 1.0.10의 원문 핀 `1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd`는 삭제된 구 kapa_edu_2의 커밋이라 이 저장소에는 없습니다. 분할기는 `release_compat.py` 보기로 그 핀의 세 과목 트리를 `second/`에서 읽으며, 읽기 전에 각 과목 트리 OID가 핀의 기록값과 같음을 증명합니다(`source_tree()`). 재생성: `python -I -B publishing/exam-topics/subq/segment.py --output <새 파일>`(기본 `--repo`는 이 저장소), 테스트: `python -I -B -m unittest discover -s publishing/exam-topics/subq -p test_segment.py`(CI `shared` 잡이 `subq/`·워크플로 변경 시 실행). `segment.py` SHA-256은 `shared/manifest.json` `publishing.producers`에 고정합니다.
 - **기준선 고정**: `inventory.json`(SHA-256 `20fcdd80c1fc381f1fa2056d15ad63558be1f0e87f45b2ef659cc841d3aaeef5`)이 노드 맵의 첫 공개 기준선입니다. 이후 공개 ID 변경은 검토된 구→신 대응표(`old_ids → new_ids`: 유지·대체·분할·통합·폐기, 근거, 재라벨 범위)로만 하며, 같은 ID를 다른 요구에 재사용하지 않습니다. 라벨 단계에서 분할 결함이 나와도 같은 절차로만 고칩니다.
 - **규모**: 스냅숏 286행(지시문 57 + 문항 229), 노드 471 = 잎 466(실무 185·이론 154·법규 127) + 그룹 5, 격리 0. 문항 총점 5,700 = 잎에 확인된 배점 5,630 + 미배정 70.
 - **검토된 예외(공식)**: 실무 21/02 q1과 33/02 q3는 배점이 인쇄된 부모(그룹, 각 10점) 아래 무배점 자식 2개로 나눕니다. 33/02 q3의 자식 2개는 표기 없는 두 독립 요구를 해시 고정 문장 분할로 나눈 것입니다. 그룹 점수 20점은 자식에 나누지 않고 미배정에 포함합니다.

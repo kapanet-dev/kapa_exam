@@ -7376,16 +7376,18 @@
    "origin_bytes_sha256": "48899a46750e3a4fa48e2461c375605f4fdeaafe9308d74f9ca29f8eceacf383",
    "origin_size": 49884,
    "new_path": "publishing/exam-topics/subq/segment.py",
-   "new_blob_oid": "637fecf46f530e48646ac24245776de3365a46c0",
-   "new_bytes_sha256": "48899a46750e3a4fa48e2461c375605f4fdeaafe9308d74f9ca29f8eceacf383"
+   "new_blob_oid": "56fc82aedd9ec6cdf8bd42e92b4e202e1c4525f9",
+   "new_bytes_sha256": "8bca6015eda9fb41f370a100fbaf465056aaba383907966cb498019a6595e6ab",
+   "intentional_change": "kapa_exam 레이아웃(Q2b 결정 4, 2026-12-15): 원문 핀 1cdd53d 를 구 kapa_edu_2 클론 대신 publishing/release_compat.py 보기(second/ 하위 트리 OID 증명)로 읽는 source_tree(), --repo 기본값을 이 저장소로, SPDX 헤더. VERSION 1.0.10 유지, 재생성 inventory.json 바이트 동일(SHA-256 20fcdd80…aef5)"
   },
   {
    "origin_path": "_orchestrator/exam-topics/subq/test_segment.py",
    "origin_bytes_sha256": "4d0f67c3f1d2ec4410d1dea5564b537a79226294040b691fc80e0cf13fc644d0",
    "origin_size": 45761,
    "new_path": "publishing/exam-topics/subq/test_segment.py",
-   "new_blob_oid": "7c7a5378dabb4b95f735b1d34e7cfa7e6b5ae5c5",
-   "new_bytes_sha256": "4d0f67c3f1d2ec4410d1dea5564b537a79226294040b691fc80e0cf13fc644d0"
+   "new_blob_oid": "450536ba2f9cd9f08ffe12a64fc6ba2f09779055",
+   "new_bytes_sha256": "584074ccee83432206a9027b96f04573b3d0c542f2da3ed238bc56614c7932e1",
+   "intentional_change": "kapa_exam 레이아웃(Q2b 결정 4, 2026-12-15): REPO 를 이 저장소로, 고정 원문 읽기를 segment.source_tree()(release_compat 보기)로, SPDX 헤더. 38개 테스트 내용은 그대로"
   },
   {
    "origin_path": "_orchestrator/exam-topics/taxonomy.changelog.json",
