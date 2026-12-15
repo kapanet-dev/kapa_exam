@@ -47,7 +47,8 @@ jobs:
           CI_PR_HEAD: ${{ github.event.pull_request.head.sha }}
         run: python -I -B first/tools/ci_changes.py --pr-impact
 
-  # Repository-level and shared/ checks; always run in full (offline, seconds).
+  # Repository-level and shared/ checks; always run in full (offline, seconds), except the
+  # path-selected segmenter tests below.
   shared:
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -77,6 +78,26 @@ jobs:
       # pins identical to the withheld_private record.
       - name: Check withheld private inputs and public scope at HEAD
         run: python3 -I -B -m unittest discover -s publishing/exam-topics -p test_public_scope.py
+      # Frozen sub-question segmenter (~80 s): selected like the exam jobs' steps, failing open
+      # (no usable base, rewritten history or workflow_dispatch runs it). It reads the source
+      # pin from this checkout's history (fetch-depth 0).
+      - name: Select segmenter check from changed paths
+        id: subq
+        env:
+          CI_EVENT: ${{ github.event_name }}
+          CI_BASE: ${{ github.event.pull_request.base.sha }}
+          CI_BEFORE: ${{ github.event.before }}
+        run: |
+          eval "$(bash shared/tools/ci_base.sh | grep -E '^(base|all)=')"
+          if [ "$all" = true ] || [ -z "$base" ] ||
+             [ -n "$(git diff --name-only "$base" HEAD -- publishing/exam-topics/subq .github/workflows)" ]; then
+            echo run=true >> "$GITHUB_OUTPUT"
+          else
+            echo run=false >> "$GITHUB_OUTPUT"
+          fi
+      - name: Segmenter golden and mutation tests (subq/)
+        if: steps.subq.outputs.run == 'true'
+        run: python3 -I -B -m unittest discover -s publishing/exam-topics/subq -p test_segment.py
       - name: Root tool unit tests
         run: python -I -B -m unittest discover -s tools -p 'test_*.py'
       - name: Shared unit tests and package layout (build preflight, layout adapters, CI helpers)

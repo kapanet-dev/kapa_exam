@@ -11,7 +11,7 @@ SRC = HERE / 'segment.py'
 SPEC = importlib.util.spec_from_file_location('segment', SRC)
 S = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(S)
-REPO = HERE.parents[2] / 'kapa_edu_2'
+REPO = HERE.parents[2]
 P, T, L = 'appraisal_practice', 'appraisal_theory', 'compensation_law'
 PATH = f'{T}/30/01.tex'
 

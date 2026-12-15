@@ -995,7 +995,7 @@ def inventory(repo):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--repo', type=Path, default=Path(__file__).resolve().parents[3]/'kapa_edu_2')
+    p.add_argument('--repo', type=Path, default=Path(__file__).resolve().parents[3])
     p.add_argument('--output', type=Path, required=True)
     args = p.parse_args()
     data = inventory(args.repo)
