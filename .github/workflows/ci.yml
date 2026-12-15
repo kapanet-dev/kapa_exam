@@ -79,8 +79,8 @@ jobs:
       - name: Check withheld private inputs and public scope at HEAD
         run: python3 -I -B -m unittest discover -s publishing/exam-topics -p test_public_scope.py
       # Frozen sub-question segmenter (~80 s): selected like the exam jobs' steps, failing open
-      # (no usable base, rewritten history or workflow_dispatch runs it). It reads the source
-      # pin from this checkout's history (fetch-depth 0).
+      # (no usable base, rewritten history or workflow_dispatch runs it). It reads the legacy
+      # source pin's view from second/ through publishing/release_compat.py.
       - name: Select segmenter check from changed paths
         id: subq
         env:
