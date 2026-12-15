@@ -1,0 +1,1 @@
+- 다음 HF 판 카드(`publishing/hf-exam/dataset_card_{1,2}.md`)의 관련 자료에 이용 안내 허브(kapanet-dev.github.io) 링크와 기본 `kapa`·선택 `kapa-data` 구분 안내를 추가했다. 고정 판(v2·v3) 카드는 바뀌지 않는다.
