@@ -5,6 +5,12 @@ Only aggregates are published for those rounds. Their .tex sources are already p
 second/, so this test covers labels and derived per-question data, not the source text. The
 frozen segmenter's structural files (subq/) may name those questions: they hold segmentation
 structure derived from the public .tex (spans, points, node IDs) and must carry no topic fields.
+
+The withheld private inputs themselves (all 135 label-pipeline files with per-question data for
+those rounds, including summaries such as coverage/*.summary.json that the per-round patterns do
+not match) are pinned in shared/manifest.json publishing.private_inputs and recorded as
+withheld_private in shared/provenance/publishing-origin.json; none of them may be tracked anywhere
+in the repository, and the two lists must stay identical so a pin cannot be dropped silently.
 """
 import json
 from pathlib import Path, PurePosixPath
@@ -32,9 +38,26 @@ TOPIC_KEYS = {'primary', 'secondary', 'secondary_accepted', 'secondary_pending',
               'labeler', 'adjudicator', 'decision', 'classification'}
 
 
-def tracked():
-    out = subprocess.check_output(['git', '-C', str(REPO), 'ls-files', '-z', '--', 'publishing'])
+MANIFEST = 'shared/manifest.json'
+ORIGIN = 'shared/provenance/publishing-origin.json'
+TOPICS_PREFIX = 'publishing/exam-topics/'
+
+
+def tracked(*pathspec):
+    out = subprocess.check_output(['git', '-C', str(REPO), 'ls-files', '-z', '--', *(pathspec or ('publishing',))])
     return [p for p in out.decode('utf-8').split('\0') if p]
+
+
+def private_pins():
+    """{repository path: sha256} of the withheld inputs pinned in the manifest."""
+    files = json.loads((REPO / MANIFEST).read_bytes())['publishing']['private_inputs']['files']
+    return {TOPICS_PREFIX + f['path']: f['sha256'] for f in files}
+
+
+def withheld_record():
+    """{former repository path: sha256} of the withheld inputs in the publishing origin record."""
+    rows = json.loads((REPO / ORIGIN).read_bytes())['withheld_private']
+    return {w['former_path']: w['origin_bytes_sha256'] for w in rows}
 
 
 def walk(node):
@@ -89,6 +112,15 @@ class PublicScopeTests(unittest.TestCase):
             text = (REPO / path).read_text(encoding='utf-8')
             # Taxonomy leaf IDs of the 2nd-exam subjects look like "<subject>-<slug>".
             self.assertIsNone(re.search(rf'"(?:{_S})-[a-z]', text), path)
+
+    def test_private_pins_match_withheld_record(self):
+        pinned, recorded = private_pins(), withheld_record()
+        self.assertTrue(pinned, f'{MANIFEST} publishing.private_inputs is empty')
+        self.assertEqual(pinned, recorded, f'{MANIFEST} private_inputs and {ORIGIN} withheld_private differ')
+
+    def test_private_inputs_not_tracked(self):
+        everywhere = set(tracked('.'))
+        self.assertEqual(sorted((set(private_pins()) | set(withheld_record())) & everywhere), [])
 
     def test_detectors_fire_on_known_patterns(self):
         sample = 'x ' + SUBJECTS[1] + '/' + ROUNDS[0] + '/02 y'
