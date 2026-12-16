@@ -21,3 +21,17 @@ if ($LASTEXITCODE) { throw 'Tests failed' }
 ```
 
 `--source`로 `output-1st`와 `output-2nd`의 부모 디렉터리를, `--out`으로 출력 위치를 바꿀 수 있습니다. 보고서의 상대 SVG 링크는 파일들과 함께 유지해야 합니다. 동일 입력·실행환경에서 출력 바이트가 같습니다. 이 프로젝트는 비공식이며 Q-Net(한국산업인력공단)·국토교통부·한국감정평가사협회와 무관합니다. Unofficial; not affiliated with Q-Net (HRD Korea), MOLIT, or the Korea Association of Property Appraisers. 산출물 AGPL-3.0-only; 원자료에는 별도 조건이 적용됩니다.
+
+## 구법 지적 문항의 현행 법령 체계별 통계
+
+`build_cadastre_stats.py`는 제19–37회 감정평가관계법규 승인 라벨에 0.1.1 승인 오버레이를 적용한 다음, [통계 분류 revision 대장](../exam-topics/cadastre-statistics-revision.json)에 따라 집계합니다. 원래 주분류가 구법 지적인 32문항을 모두 공간정보관리법 대분류에 합산합니다. 29문항은 대응 소분류로 집계하고, 벌칙·손해배상 보장·구 기관 업무 문항 3개는 CSV의 `leaf`에 `구법 전용·현행 소분류 미대응`으로 표시합니다. 이 표시는 통계 전용이며 대장에 해당 3문항의 현행 소분류와 대응 조문은 비워 둡니다. 공간정보관리법 계열은 제19–37회에서 회차별 4문항, 총 76문항입니다. 합계와 비중의 분모는 매 회차 40문항입니다. CSV에서 빈 `leaf`는 대분류 소계입니다. 문항 수를 더할 때는 한 분류 수준만 사용합니다.
+
+대장은 문항 ID, 원문의 법령명, 원문 SHA-256(LF 기준), 대응 조문과 판단 사유를 기록합니다. 제26회 원문은 제명 변경 전 명칭을 쓰므로 대장에도 그 표기를 남겼습니다. 법률 제12738호에 따른 새 제명은 2015년 6월 4일부터 시행됐습니다. [제명 변경 판본](https://www.law.go.kr/lsEfInfoP.do?lsiSeq=155005)
+
+`statistics_mapping`은 원문·원정답·최종 승인 라벨을 보존한 집계용 revision입니다. 문항을 현행화하려면 [개정판 대장](../../first/revised/README.md)의 출제 당시·기준일 근거와 보기별 판단을 갖추고, 문안 변경 시 개정 TeX를 검토합니다. 통계 생성기는 그 개정판을 입력으로 읽지 않으므로 개정 전후 문항이 함께 집계되지 않습니다. 이 CSV는 기존 HF 공개판과 독립적으로 생성합니다.
+
+```powershell
+python -I -B publishing/topic-stats/build_cadastre_stats.py --check
+python -I -B publishing/topic-stats/build_cadastre_stats.py --out appraisal-law-current-framework.csv
+python -I -B -m unittest discover -s publishing/topic-stats -p test_build_cadastre_stats.py
+```
