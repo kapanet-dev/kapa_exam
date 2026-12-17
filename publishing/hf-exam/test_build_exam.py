@@ -599,6 +599,36 @@ def test_changed_reviewed_stats_fail_closed(tmp_path):
         load_stats(tmp_path, 1)
 
 
+def test_next_pr35_exact_scope_and_blob_guard(exam_repo):
+    commit = "5a9b3ed3809b7a97a46f8c0501e16140a77794d4"
+    pin, root = PINS[1], "appraisal_practice"
+    with pytest.raises(ValueError, match=root):
+        ReleaseView(exam_repo.root, commit).prove(pin, root)
+    view = ReleaseView(exam_repo.root, commit, hf_next=True)
+    snap = view.snapshot(pin, (root,))
+    proof = view.receipt()["proofs"][f"{pin}:{root}"]
+    assert proof["oid"] == "07b352ab89c5548f12ae09c8badf088c72fd1a22"
+    assert proof["legacy_oid"] == "c5e0bd49195dcf8d501c0d9c9fad7dc0234005e4"
+    with pytest.raises(ValueError, match="legacy-map row does not prove"):
+        snap.read(["appraisal_practice/20/figures/01-1.png"])
+    assert ReleaseView(exam_repo.root, commit + "^", hf_next=True).prove(pin, root)
+
+
+def test_next_pr35_rejects_changed_tree(exam_repo, monkeypatch):
+    view = ReleaseView(exam_repo.root, exam_repo.commit, hf_next=True)
+    real_git = release_compat.git
+
+    def altered(repo, *args, **kwargs):
+        if args == ("rev-parse", "--verify", f"{view.commit}:second/appraisal_practice"):
+            return b"07b352ab89c5548f12ae09c8badf088c72fd1a23"
+        return real_git(repo, *args, **kwargs)
+
+    monkeypatch.setattr(release_compat, "git", altered)
+    with pytest.raises(ValueError, match="appraisal_practice"):
+        view.prove(PINS[1], "appraisal_practice")
+    assert not view.proofs
+
+
 def test_release_view_rejects_wrong_subtree(exam_repo, monkeypatch):
     spec = release_compat.RELEASES[PINS[1]]
     trees = {**spec["trees"], "appraisal_theory": spec["trees"]["compensation_law"]}
