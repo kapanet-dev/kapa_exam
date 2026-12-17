@@ -19,7 +19,8 @@ BINARY = {".png", ".jpg", ".pdf"}
 # file must be added here explicitly.
 NO_COMMENT = {"shared/manifest.json", "shared/provenance/legacy-map.json", "shared/provenance/gate1-full.json",
               "shared/provenance/publishing-origin.json", "shared/provenance/gate3.json",
-              "shared/provenance/release-v2.json", "shared/provenance/release-v3.json"}
+              "shared/provenance/release-v2.json", "shared/provenance/release-v3.json",
+              "publishing/exam-topics/cadastre-statistics-revision.json"}
 # Frozen byte copies of the published HF dataset card templates (v3, v2) (SHA-256 pinned in
 # publishing/hf-exam/build_exam.py); a header would change the reproduced release bytes.
 # Generated, hash-pinned statistics (SVG/CSV/report cannot carry a header) and the frozen v2/v3 copies.

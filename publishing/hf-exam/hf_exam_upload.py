@@ -142,6 +142,10 @@ def main():
                              f'upload ({"; ".join(problems)}); nothing uploaded')
         new, state = head, 'already landed: commit'
     bad = verify(api, args.repo, new, base, local, token, hf_hub_download)
+    if not bad:
+        current = api.dataset_info(args.repo).sha
+        if current != new:
+            raise SystemExit(f'{args.repo}: head changed during verification: expected {new}, got {current}')
     print(f'{args.repo}: {state} {new} files {len(local)} verify {"OK" if not bad else "MISMATCH " + str(bad)}')
     if bad:
         raise SystemExit(1)

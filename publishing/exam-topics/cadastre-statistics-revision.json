@@ -1,0 +1,293 @@
+{
+  "kind": "statistics_mapping",
+  "revision": 2,
+  "taxonomy_version": "0.1.1",
+  "source_leaf": "appraisal-law-old-cadastre",
+  "target_area": "appraisal-law-cadastre",
+  "law_lineage": [
+    {
+      "law": "지적법",
+      "promulgation_number": "법률 제9774호",
+      "provision": "부칙 제1조·제2조",
+      "source_url": "https://law.go.kr/LSW/lsSideInfoP.do?chrClsCd=010202&docCls=&joBrNo=&joNo=&lsiSeq=94463&urlMode=lsRvsDocInfoR",
+      "reason": "측량ㆍ수로조사 및 지적에 관한 법률 제정에 따라 지적법 폐지"
+    },
+    {
+      "law": "측량ㆍ수로조사 및 지적에 관한 법률",
+      "promulgation_number": "법률 제12738호",
+      "effective_on": "2015-06-04",
+      "source_url": "https://www.law.go.kr/lsEfInfoP.do?lsiSeq=155005",
+      "reason": "공간정보의 구축 및 관리 등에 관한 법률로 제명 변경"
+    }
+  ],
+  "topic_reference": {
+    "law": "공간정보의 구축 및 관리 등에 관한 법률",
+    "source_url": "https://www.law.go.kr/LSW/lsLinkProc.do?ancYnChk=0&chrClsCd=010202&lsNm=%EA%B3%B5%EA%B0%84%EC%A0%95%EB%B3%B4%EC%9D%98+%EA%B5%AC%EC%B6%95+%EB%B0%8F+%EA%B4%80%EB%A6%AC+%EB%93%B1%EC%97%90+%EA%B4%80%ED%95%9C+%EB%B2%95%EB%A5%A0&mode=20",
+    "purpose": "주제 대응을 추적하기 위한 조문 위치이며 개별 보기·정답의 현행성 판정에는 사용하지 않는다.",
+    "promulgation_number": "21447",
+    "effective_on": "2026-07-01"
+  },
+  "unmapped_policy": {
+    "area": "appraisal-law-cadastre",
+    "label": "구법 전용·현행 소분류 미대응",
+    "reason": "공간정보관리법 계열 통계에 합산한다. 해당 문항에는 현행 소분류나 대응 조문을 부여하지 않는다."
+  },
+  "rows": [
+    {
+      "id": "appraisal_law/19/33",
+      "statistics_leaf": "appraisal-law-parcel",
+      "related_articles": "제64조·제67조",
+      "reason": "양입지와 1필지 획정 요건",
+      "original_sha256": "4538added6d78f8d05618d0d9d7bf2799f59475995ce7d19fb739f57e09974d0",
+      "source_law_name": "지적법"
+    },
+    {
+      "id": "appraisal_law/19/34",
+      "statistics_leaf": "appraisal-law-rescale",
+      "related_articles": "제83조",
+      "reason": "축척변경에 따른 청산금 부족분",
+      "original_sha256": "7a8ccc5ededd70fde567a72cba4d8c0f757e9450a41f92ca4a9fe4d247ece0dc",
+      "source_law_name": "지적법"
+    },
+    {
+      "id": "appraisal_law/19/35",
+      "statistics_leaf": null,
+      "related_articles": null,
+      "reason": "구법상 지적측량업 등록증 대여 등 벌칙 비교. 기존 현행 소분류에 직접 대응하는 벌칙 항목이 없음",
+      "original_sha256": "d1a92e14ba361e7009d793ea86f0b44b859122707f5e03ab6a3a1edcc0e050ba",
+      "source_law_name": "지적법"
+    },
+    {
+      "id": "appraisal_law/19/36",
+      "statistics_leaf": "appraisal-law-mutation",
+      "related_articles": "제77조~제82조",
+      "reason": "토지이동 신청과 바다로 된 토지의 말소",
+      "original_sha256": "4e7f9c042ec009ce054508590a3a66d0d078021b1c20384d4eef385df1fbb2b8",
+      "source_law_name": "지적법"
+    },
+    {
+      "id": "appraisal_law/20/33",
+      "statistics_leaf": "appraisal-law-parcel",
+      "related_articles": "제64조",
+      "reason": "도곽선 보정을 포함한 면적 측정·등록 기준",
+      "original_sha256": "d7304ebdf615f663d42a4e8cd6ad5613c4d1064754b0e207228909012006f654",
+      "source_law_name": "지적법"
+    },
+    {
+      "id": "appraisal_law/20/34",
+      "statistics_leaf": "appraisal-law-parcel",
+      "related_articles": "제66조",
+      "reason": "분할 시 지번 부여",
+      "original_sha256": "6b6999bdad8d7f14d6bddd9e6c4a59e3908128e40111d7b3d15b36e9e883d724",
+      "source_law_name": "지적법"
+    },
+    {
+      "id": "appraisal_law/20/35",
+      "statistics_leaf": "appraisal-law-survey",
+      "related_articles": "제23조",
+      "reason": "지적측량에 따른 경계점·좌표 결정",
+      "original_sha256": "0e2c66728f7626850c854711b0f7de3e3bc5ea11f957c2fabc509598c60ec3a7",
+      "source_law_name": "지적법"
+    },
+    {
+      "id": "appraisal_law/20/36",
+      "statistics_leaf": "appraisal-law-parcel",
+      "related_articles": "제67조",
+      "reason": "법정 지목의 구분과 설정",
+      "original_sha256": "a9c67526f0a7495f2d86ffe81a332485bde1fdac7a140f884d81fbf33997ba3b",
+      "source_law_name": "지적법"
+    },
+    {
+      "id": "appraisal_law/21/33",
+      "statistics_leaf": "appraisal-law-mutation",
+      "related_articles": "제89조",
+      "reason": "토지 표시 변경에 따른 등기촉탁 사유",
+      "original_sha256": "608ef17a7f00c25713702903a64f1349fbfc9adf8552672a5bed5bab11232606",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/21/34",
+      "statistics_leaf": null,
+      "related_articles": null,
+      "reason": "지적측량 손해배상 보장과 보증보험. 기존 현행 소분류에 직접 대응하는 보장 항목이 없음",
+      "original_sha256": "bc2c93fd5f8e8babfd632e84e7707a476899943f15cb4dcd53812ba2def90de2",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/21/35",
+      "statistics_leaf": "appraisal-law-mutation",
+      "related_articles": "제80조",
+      "reason": "합병 신청 제한",
+      "original_sha256": "82a69277cca29639cf463884bbc9e70ec04d928a17d28fd79401922bfd8702e0",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/21/36",
+      "statistics_leaf": "appraisal-law-map",
+      "related_articles": "제88조",
+      "reason": "지적공부의 토지소유자 정리",
+      "original_sha256": "08d78263f0587f9f296a5e5054c7c467bc9870286b438fc56ae2a8753e8dd6a9",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/22/33",
+      "statistics_leaf": null,
+      "related_articles": null,
+      "reason": "당시 대한지적공사의 업무범위. 기존 현행 소분류에 직접 대응하는 기관 업무 항목이 없음",
+      "original_sha256": "1edd32f7ec00404fa1a5d0ff3802a8fd9f97dee0185691151a0e30aca2bab8f7",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/22/34",
+      "statistics_leaf": "appraisal-law-map",
+      "related_articles": "제71조·제72조",
+      "reason": "토지대장과 지적도의 공통 등록사항",
+      "original_sha256": "119d5e41cff48831fb5f514842000588367194b7415682d820ad0ed907a570fa",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/22/35",
+      "statistics_leaf": "appraisal-law-parcel",
+      "related_articles": "제67조",
+      "reason": "지목별 토지 이용 기준",
+      "original_sha256": "bbd13551f3b47a4fd7d97508ec4e1988bf13856398d735138cdfa1e37ddbb80d",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/22/36",
+      "statistics_leaf": "appraisal-law-mutation",
+      "related_articles": "제84조",
+      "reason": "직권 조사·측량에 의한 등록사항 정정",
+      "original_sha256": "e355673f0a0689e654ebe58f70fa5571cb627d1bdefb4b338b072df338c06eab",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/23/33",
+      "statistics_leaf": "appraisal-law-parcel",
+      "related_articles": "제66조",
+      "reason": "지번의 구성과 부여",
+      "original_sha256": "468d41a8ef24a151c5b2a6799b761cc3ed238582c7b198d55f9fd3b6a5c4cd5f",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/23/34",
+      "statistics_leaf": "appraisal-law-survey",
+      "related_articles": "제23조",
+      "reason": "지적측량 실시 사유",
+      "original_sha256": "a3a0525799bbc016545b993e138fa4cfa6ff2552141c787f56056ab41bcb9b12",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/23/35",
+      "statistics_leaf": "appraisal-law-parcel",
+      "related_articles": "제67조",
+      "reason": "지목별 토지 이용 기준",
+      "original_sha256": "a9a4a8cc3caa8bd6cfab6ace519239c7c2d008ea9433c9df5220592bd8589b6b",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/23/36",
+      "statistics_leaf": "appraisal-law-map",
+      "related_articles": "제71조",
+      "reason": "지적공부의 공시지가 등록 항목",
+      "original_sha256": "237192766d3e54bfb41d3825c84a58218d08dbd090dc42f3f9421ba7ee8427dc",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/24/33",
+      "statistics_leaf": "appraisal-law-parcel",
+      "related_articles": "제64조",
+      "reason": "지상 경계의 결정 기준",
+      "original_sha256": "e474a1fe4c4cc316d334659c3aff655271e3c42e4e19a99b5b85490e62e4ff47",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/24/34",
+      "statistics_leaf": "appraisal-law-map",
+      "related_articles": "제71조",
+      "reason": "토지대장 등록사항",
+      "original_sha256": "bff3c45a64276b231501db1c1241fa74cd0da53d5055bbafd4fc77db555334d3",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/24/35",
+      "statistics_leaf": "appraisal-law-parcel",
+      "related_articles": "제67조",
+      "reason": "지목별 토지 이용 기준",
+      "original_sha256": "e0ebc62a8432046bc21a317200c1eeee7e9400bcb2d4001f21b8279786f7f338",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/24/36",
+      "statistics_leaf": "appraisal-law-mutation",
+      "related_articles": "제87조",
+      "reason": "토지이동 신청의 대위",
+      "original_sha256": "440316d98b8dbd07874e06c77b7db5b75e657d12a48cc968c0e4bd4deeeb1d93",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/25/33",
+      "statistics_leaf": "appraisal-law-parcel",
+      "related_articles": "제67조",
+      "reason": "토지 용도와 지목의 연결",
+      "original_sha256": "36b24ac8fe40f1a66bcf83c4a79f2a0a4d92f5eadf0fb8754ba0508a3149f483",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/25/34",
+      "statistics_leaf": "appraisal-law-map",
+      "related_articles": "제76조의2~제76조의5",
+      "reason": "부동산종합공부 관리와 보존",
+      "original_sha256": "d446d7079506ee228dfd3bfc453cc75794f8c0bdaa7527ebf10131dcea737b53",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/25/35",
+      "statistics_leaf": "appraisal-law-map",
+      "related_articles": "제71조",
+      "reason": "토지대장과 공유지연명부의 등록사항",
+      "original_sha256": "add78baa66a0e2c9b308dbe2a73d8ccd3034322d2796193b36705c3e8d145af3",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/25/36",
+      "statistics_leaf": "appraisal-law-parcel",
+      "related_articles": "제66조",
+      "reason": "합병 후 필지에 부여할 지번",
+      "original_sha256": "2310cdf4d83c35ceda587ec64a53a8cbf450f80cad958ac79529320ce082e2fb",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/26/33",
+      "statistics_leaf": "appraisal-law-map",
+      "related_articles": "제75조",
+      "reason": "지적공부 등본 발급 기관",
+      "original_sha256": "3e6211e6f23eb541df8a7376b40ea04a20fea7c4b0ae324b01d117038f0bdb20",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/26/34",
+      "statistics_leaf": "appraisal-law-map",
+      "related_articles": "제71조~제73조",
+      "reason": "지적공부 종류별 등록사항",
+      "original_sha256": "6b58326351d5049f1e0e24e81386d03bc0d77e37a34af0b9f488cacbe98ee0c9",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/26/35",
+      "statistics_leaf": "appraisal-law-mutation",
+      "related_articles": "제89조",
+      "reason": "토지이동 후 등기촉탁 대상",
+      "original_sha256": "cbb273778862dbde7c28448c617679f8ec003832296ef66e795cdf20b6156e2a",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    },
+    {
+      "id": "appraisal_law/26/36",
+      "statistics_leaf": "appraisal-law-parcel",
+      "related_articles": "제67조",
+      "reason": "지목 구분과 설정방법",
+      "original_sha256": "eb9dae5344eceb763dd2b4806661789d583d4b8ff160cb16d1445155989b4ffe",
+      "source_law_name": "측량ㆍ수로조사 및 지적에 관한 법률"
+    }
+  ]
+}

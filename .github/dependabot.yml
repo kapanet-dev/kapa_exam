@@ -13,3 +13,19 @@ updates:
       github-actions:
         patterns:
           - "*"
+  # Keep the Parquet writer pinned. topic-stats is hash-checked, including
+  # its current requirements.txt. Never include frozen release-v2/v3 trees.
+  - package-ecosystem: pip
+    directory: /publishing/hf-exam
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: deps
+    allow:
+      - dependency-name: pyyaml
+      - dependency-name: datasets
+      - dependency-name: pytest
+    groups:
+      python-dependencies:
+        patterns: ["*"]
