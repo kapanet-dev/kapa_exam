@@ -170,6 +170,20 @@ bash ../shared/tools/ci_tests.sh
 python -I -B ../shared/tools/exam_layout.py --exam first --check-fragments
 ```
 
+#### 개정 TeX가 있는 PR의 검토 순서
+
+1. 문항마다 이슈와 PR을 하나씩 만들고 PR 본문에 `Closes #이슈번호`를 적습니다. 예를 들어 `revised/civil_law/25/04.yaml`과 같은 경로의 `04.tex`, `changes/<slug>.md`만 함께 제출합니다. 원문·그림·원정답은 그대로 둡니다.
+2. 위 검사 후 `python tools/build_revised.py --preview civil_law/25`로 문항과 보기를 대조합니다. 독립 검토자는 기준일의 1차 출처와 시행일, 개정 후 정답의 유일성을 확인합니다. 미확인 항목은 사유와 함께 `unreviewed`로 남기고 병합을 보류합니다.
+3. 아래 표와 CI 결과를 대조합니다. 검토를 마친 `accepted` 대장은 CODEOWNER가 병합해 승인합니다. 초안은 공개 대상에서 제외하고 승인된 판본만 후속 공개 검토에 넘깁니다.
+
+| 변경 예시 | 일반 PR에서 1차 단위 테스트 선택 |
+|---|---|
+| 같은 과목·회차의 `valid` YAML 묶음과 변경 기록 | 대장 전용 판정에 성공하면 단위 테스트를 생략합니다. 대장과 이력 검증은 유지합니다. |
+| 한 문항의 YAML과 개정 TeX, 변경 기록 | TeX가 포함되므로 단위 테스트를 실행합니다. |
+| 여러 문항 중 하나라도 개정 TeX 포함 | PR 단위 검사에서 거부합니다. 개정 문항을 각각 분리합니다. |
+
+[CI 판정 코드](../tools/ci_changes.py)의 `ledger_only`는 파일 경로만 봅니다. 대장 상태와 묶음 허용 여부는 `_check_pr_unit`에서 별도로 검사합니다. 전체 검사 모드에서는 대장 전용 PR도 단위 테스트를 실행합니다.
+
 ## 시범 JSON 옮기기 및 블라인드 풀이
 
 자동 변환 대신 시범 자료를 원문과 대조해 옮깁니다. `number` 를 과목 내 파일 순번과 확인하고 `current_answer` 를 `answer` 에 넣습니다. `문두`·`보기 ③` 등은 `stem`·`choice:3` 으로 바꿉니다. 출처 필드 `statute`, `promulgation_date`, `enforcement_date`, `decision_date`, `overruled_prior_doctrine` 은 각각 `law_name`, `promulgated_on`, `effective_on`, `decision_on`, `overrules` 로 옮깁니다. `note` 는 검토자용 `open_points`, 부족한 근거는 `unreviewed_reason` 으로 기록합니다. 번호가 있거나 `전체` 라고 쓰인 근거를 일괄 `direct` 로 바꾸지 않습니다. 각 선택지와 변경별로 역할을 판정하고 직접 근거가 부족하면 `unreviewed` 로 남깁니다.
