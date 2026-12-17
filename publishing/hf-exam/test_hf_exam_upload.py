@@ -230,3 +230,41 @@ def test_matching_head_from_fresh_state_is_accepted(setup, capsys):
     landed = land(hub, src)
     run()
     assert hub.commit_calls == 0 and f'already landed: commit {landed}' in capsys.readouterr().out
+
+
+@pytest.mark.parametrize('stage', ['1st', '2nd'])
+@pytest.mark.parametrize('advance', [False, True])
+def test_response_loss(setup, monkeypatch, capsys, stage, advance):
+    hub, src, _ = setup
+    mod = sys.modules['huggingface_hub']
+    repo = 'kapanet-dev/kapa-exam-' + stage
+    monkeypatch.setattr(sys, 'argv', ['upload', '--repo', repo, '--source', str(src),
+                                     '--parent', PARENT, '--message', MESSAGE, '--upload'])
+    original = mod.HfApi.create_commit
+
+    def lost(self, **kwargs):
+        assert kwargs['repo_id'] == repo
+        original(self, **kwargs)
+        raise TimeoutError('response lost')
+
+    monkeypatch.setattr(mod.HfApi, 'create_commit', lost)
+    with pytest.raises(TimeoutError):
+        hf_exam_upload.main()
+    landed = hub.head.oid
+    if advance:
+        download = mod.hf_hub_download
+
+        def race(*args, **kwargs):
+            if hub.head.oid == landed:
+                hub.add(landed, 'other', ['someone'], dict(hub.head.tree))
+            return download(*args, **kwargs)
+
+        monkeypatch.setattr(mod, 'hf_hub_download', race)
+        with pytest.raises(SystemExit, match='head changed'):
+            hf_exam_upload.main()
+        assert 'verify OK' not in capsys.readouterr().out
+    else:
+        hf_exam_upload.main()
+        assert 'already landed: commit ' + landed in capsys.readouterr().out
+    assert hub.commit_calls == 1
+    assert hub.downloads and all(rev == landed for rev, _ in hub.downloads)
