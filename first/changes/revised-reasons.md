@@ -1,0 +1,1 @@
+- 개정 대장에서 검토 보류(`unreviewed`) 문항의 ID를 사유별로 묶어 JSON으로 출력하는 읽기 전용 도구 `tools/revised_reasons.py`를 추가했습니다.
