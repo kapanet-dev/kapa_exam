@@ -15,6 +15,9 @@ kapa_exam commit and proves, before any byte is read, that the view is the old o
    21b6e8fe, and ``first/revised/README.md``) are ``listed`` roots: only their sorted path
    list is proven (SHA-256 below), and no blob under them may be read unless it also lies
    under a proven root.
+   HF next alone also accepts the exact #35 tree below (ten unused PNGs,
+   see second/changes/lossless-figures.md). Its receipt records both OIDs.
+   This does not authorize reading any changed blob.
 2. legacy-map cross-check. Every blob that is read must have a row in
    ``shared/provenance/legacy-map.json`` of the same kapa_exam commit with
    ``old_repo``/``old_path`` = the release view path, ``new_path`` = prefix + path,
@@ -107,10 +110,19 @@ def under(path, root):
     return path == root or path.startswith(root + "/")
 
 
+# PR #35 (5a9b3ed3809b7a97a46f8c0501e16140a77794d4) recompressed ten PNGs.
+# Only HF next may use this exact replacement tree. Reads still require legacy blob equality.
+_NEXT_PNG_TREE = (
+    "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd", "second/appraisal_practice",
+    "c5e0bd49195dcf8d501c0d9c9fad7dc0234005e4", "07b352ab89c5548f12ae09c8badf088c72fd1a22",
+)
+
+
 class ReleaseView:
     """Serve release-pin views from one kapa_exam commit (see module docstring)."""
 
-    def __init__(self, repo=REPO_ROOT, commit="HEAD"):
+    def __init__(self, repo=REPO_ROOT, commit="HEAD", *, hf_next=False):
+        self.hf_next = hf_next
         self.repo = Path(repo).resolve()
         self.commit = git(self.repo, "rev-parse", "--verify", f"{commit}^{{commit}}").decode().strip()
         raw = git(self.repo, "cat-file", "blob", f"{self.commit}:{LEGACY_MAP}")
@@ -135,7 +147,12 @@ class ReleaseView:
         if key is not None:
             target = f"{spec['prefix']}{key}"
             actual = git(self.repo, "rev-parse", "--verify", f"{self.commit}:{target}").decode().strip()
-            require(actual == spec["trees"][key],
+            expected = spec["trees"][key]
+            if self.hf_next and (pin, target, expected, actual) == _NEXT_PNG_TREE:
+                self.proofs[f"{pin}:{key}"] = dict(new_path=target, oid=actual, kind="hf-next-pr35",
+                                                   legacy_oid=expected)
+                return True
+            require(actual == expected,
                     f"{self.commit}:{target} is {actual}, release pin {pin}:{key} is {spec['trees'][key]}")
             self.proofs[f"{pin}:{key}"] = dict(new_path=target, oid=actual, kind="object")
             return True

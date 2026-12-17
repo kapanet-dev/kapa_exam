@@ -686,7 +686,7 @@ def build(exam_repo, exam_commit, out_1st, out_2nd, receipt=None, private_labels
     pinned = frozen(release)["commit"] if release in FROZEN_RELEASES else None
     if exam_commit is None:
         exam_commit = pinned or "HEAD"
-    view = ReleaseView(exam_repo, exam_commit)
+    view = ReleaseView(exam_repo, exam_commit, hf_next=release == "next")
     require(pinned is None or view.commit == pinned,
             f"--release {release} reproduces kapa_exam {pinned}; --exam-commit resolved to {view.commit}")
     manifest_bytes = git(view.repo, "cat-file", "blob", f"{view.commit}:{private_inputs.MANIFEST}")
