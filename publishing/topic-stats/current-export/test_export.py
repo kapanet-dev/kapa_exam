@@ -16,13 +16,13 @@ class ExportTests(unittest.TestCase):
         import hashlib
         legacy = {
             "admin_topics.csv": "1ca7eecd72ecb919157ba3b06d074ae7df96f2258c0e0f8907784005e508938b",
-            "categories.csv": "6733f1abb5e87ae6c57d0cc17ed5af071e6ea1fd4750d9e1d2e8605b3c875bc8",
+            "categories.csv": "77d16cbd3203a6e444f3a52846368eab6d3573220dff4d304841f73725cc8287",
             "first.csv": "52d2fc2e1b971b7dde77e2a6993a0f460072afb5a4e522179a9c133ed3841a90",
             "law.csv": "ce09f49d8672e70ddeca6cb7f79992a465bef4ff02801414e254b29d4739a153",
-            "second_items.csv": "b7c72504bcf09cad64ee35ff0f29bbb6e12a81ff1965e02c5e35c26d6cdb3435",
-            "second_topics.csv": "be3f5265cc648626a1f8f56c7a941b38a5f3e1197a537c84dddcdd318f477109",
+            "second_items.csv": "d58e2a41656398ab0b9532921c3f5df7f80be7d69ecca4b050b04bd746f9cb2b",
+            "second_topics.csv": "49d18c0afdb4308c29d2e97f197724f376b5d6293551a7140b44c12d11ecbadb",
             "totals.csv": "ee687222b620038718ff2f7a77c83658c2ff07bfc5e428904b31fe7a8e0b2399",
-            "valuation.csv": "56cd4b15769172027e06c82c8eff42d1f9eed5f889ba6a769395dbcf666d5d67"
+            "valuation.csv": "02877922a08a61c3281bed077b30c8e0aa48bc1f51a76438a2879984c3a8dd16"
         }
         lookup = export.crosswalk(export.HERE / "toc.csv")
         self.assertEqual(export.Counter(k[0] for k in lookup), {
@@ -42,7 +42,7 @@ class ExportTests(unittest.TestCase):
                     self.assertEqual(row[-6:], lookup.get(key, [""] * 6))
                 data = export.encode([header[:-6], *(row[:-6] for row in rows)])
             self.assertEqual(hashlib.sha256(data).hexdigest(), digest, name)
-        self.assertEqual(len(keys), 438)
+        self.assertEqual(len(keys), 431)
         self.assertFalse(lookup.keys() - keys)
 
     def test_topic_level_basis_and_sections(self):
@@ -84,6 +84,7 @@ class ExportTests(unittest.TestCase):
         self.assertEqual(sum(int(r["points"] or 0) for r in items), 3890)
         self.assertTrue(all(not r["points"] for r in items if r["unit"] == "questions"))
         topics = read("second_topics.csv")
+        self.assertTrue(all(int(r["questions"]) or int(r["subquestions"] or 0) for r in topics))
         self.assertEqual(sum(int(r["questions"]) for r in topics), 229)
         self.assertEqual(sum(int(r["subquestions"] or 0) for r in topics), 323)
         self.assertTrue(all(not r["subquestions"] and not r["known_points"]
