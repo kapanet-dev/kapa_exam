@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 import csv
+import runpy
 import hashlib
 import io
 import json
@@ -8,6 +9,7 @@ from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+GROUP = runpy.run_path(str(HERE.parent / "group_points.py"))
 ROOT = HERE.parents[2]
 ROUNDS = range(19, 38)
 LAWS = dict(토="토지보상법", 공="부동산 가격공시에 관한 법률",
@@ -115,7 +117,9 @@ def build():
         totals[number] += total
         subtotal = 0
         counts["questions"][number, codes[0]] += 1
-        for node, code, anchor in zip(item["nodes"], codes[1:], anchors.split(","), strict=True):
+        nodes = [n for n in item["nodes"] if n["kind"] == "leaf"]
+        buckets = {}
+        for node, code, anchor in zip(nodes, codes[1:], anchors.split(","), strict=True):
             if not node["id"].startswith(key + "#"):
                 raise ValueError("leaf outside question")
             if node["kind"] != "leaf" or node["id"] in seen:
@@ -128,12 +132,19 @@ def build():
                 raise ValueError((key, anchor))
             counts["subquestions"][number, code] += 1
             evidence.append([path, LAWS[codes[0]], node["id"], LAWS[code], anchor, "|".join(lines), issue])
-            points, point_line = leaf_points(text, item, node)
             bucket = MIXED if code == "외" else LAWS[code]
+            buckets[node["id"]] = bucket
+            if node["points"] is None:
+                audit.append([node["id"], path, line, total, "", node["points_origin"], "", bucket])
+                continue
+            points, point_line = leaf_points(text, item, node)
             scores[number, bucket] += points
             subtotal += points
             audit.append([node["id"], path, line, total, point_line,
                           node["points_origin"], points, bucket])
+        for _, children, points, _ in GROUP["groups"](item, text):
+            scores[number, GROUP["common"](children, buckets) or MIXED] += points
+            subtotal += points
         if subtotal != total:
             raise ValueError(key + " points")
     if review or set(before) != set(leaves) or set(before) != set(ROUNDS):

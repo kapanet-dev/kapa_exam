@@ -15,14 +15,15 @@ class ExportTests(unittest.TestCase):
         import csv
         import hashlib
         legacy = {
+            "group_points.csv": "51ec39556f6f9eb09e0423bc542a07b07bd493eb1937cb9d8e50523d870051e1",
             "admin_topics.csv": "1ca7eecd72ecb919157ba3b06d074ae7df96f2258c0e0f8907784005e508938b",
-            "categories.csv": "77d16cbd3203a6e444f3a52846368eab6d3573220dff4d304841f73725cc8287",
+            "categories.csv": "e328fce6d123e379f58bb6e4ebd2aedd70059e73563a29c48065367fdbac12f1",
             "first.csv": "52d2fc2e1b971b7dde77e2a6993a0f460072afb5a4e522179a9c133ed3841a90",
             "law.csv": "ce09f49d8672e70ddeca6cb7f79992a465bef4ff02801414e254b29d4739a153",
             "second_items.csv": "d58e2a41656398ab0b9532921c3f5df7f80be7d69ecca4b050b04bd746f9cb2b",
-            "second_topics.csv": "49d18c0afdb4308c29d2e97f197724f376b5d6293551a7140b44c12d11ecbadb",
-            "totals.csv": "ee687222b620038718ff2f7a77c83658c2ff07bfc5e428904b31fe7a8e0b2399",
-            "valuation.csv": "02877922a08a61c3281bed077b30c8e0aa48bc1f51a76438a2879984c3a8dd16"
+            "second_topics.csv": "60f580feddf1ace4db42f7518372e63047a2dacb48066972fba46e9bcbdd0784",
+            "totals.csv": "f4625cf82596a8b6a1033c9c5f6e1f6a2030eb0b747b8aaac0bdd161a6b6ec4a",
+            "valuation.csv": "62654a76819e33f09bb5bc410ca4e141553dcce51e32d30ef7963133bb7a153c"
         }
         lookup = export.crosswalk(export.HERE / "toc.csv")
         self.assertEqual(export.Counter(k[0] for k in lookup), {
@@ -84,12 +85,19 @@ class ExportTests(unittest.TestCase):
         self.assertEqual(sum(int(r["points"] or 0) for r in items), 3890)
         self.assertTrue(all(not r["points"] for r in items if r["unit"] == "questions"))
         topics = read("second_topics.csv")
+        group, = read("group_points.csv")
+        self.assertEqual((group["group_id"], group["source_line"], group["allocation"], group["points"]),
+                         ("appraisal_practice/33/02#q3", "24", "topic", "10"))
+        children = group["child_ids"].split("|")
+        self.assertEqual([r["points"] for r in items if r["id"] in children], ["", ""])
+        row, = [r for r in topics if all(r[k] == group[k] for k in ("subject", "round", "major", "minor"))]
+        self.assertEqual((row["subquestions"], row["known_points"]), ("3", "20"))
         self.assertTrue(all(int(r["questions"]) or int(r["subquestions"] or 0) for r in topics))
         self.assertEqual(sum(int(r["questions"]) for r in topics), 229)
         self.assertEqual(sum(int(r["subquestions"] or 0) for r in topics), 323)
         self.assertTrue(all(not r["subquestions"] and not r["known_points"]
                             for r in topics if int(r["round"]) < 25))
-        self.assertEqual(sum(int(r["known_points"] or 0) for r in topics), 3890)
+        self.assertEqual(sum(int(r["known_points"] or 0) for r in topics), 3900)
 
     def test_lock(self):
         self.assertEqual(self.files["manifest.json"], (export.HERE / "expected.txt").read_bytes().removeprefix(export.HEADER.encode()))
@@ -107,10 +115,10 @@ class ExportTests(unittest.TestCase):
                 self.assertEqual(counts["compensation_law", "questions"], 72)
                 self.assertEqual(counts["compensation_law", "subquestions"], 127)
                 self.assertEqual(counts["appraisal_law", "questions"], 760)
-                self.assertEqual(counts["appraisal_practice", "unallocated_points"], 10)
+                self.assertEqual(counts["appraisal_practice", "unallocated_points"], 0)
                 self.assertEqual(counts["compensation_law", "known_points"], 1300)
                 self.assertEqual(counts["compensation_law", "unallocated_points"], 0)
-                self.assertEqual(sum(n for (_, m), n in counts.items() if m == "known_points"), 3890)
+                self.assertEqual(sum(n for (_, m), n in counts.items() if m == "known_points"), 3900)
             for row in export.rows(root / "valuation.csv"):
                 if int(row["round"]) < 25:
                     self.assertFalse(row["subquestions"] or row["known_points"] or row["unallocated_points"])

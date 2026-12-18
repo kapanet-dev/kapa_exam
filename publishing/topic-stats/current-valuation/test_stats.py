@@ -94,6 +94,24 @@ class Statistics(unittest.TestCase):
         self.assertEqual(sum(x[-1] for x in self.data["aggregate_only"][1]
                              if tuple(x[:3]) == ("appraisal_practice", 22, "유형별")), 1)
 
+    def test_group_points(self):
+        import json
+        questions = json.loads((build.DATA / "subq/inventory.json").read_bytes())["rows"]
+        def evidence(key):
+            q = next(q for q in questions if q["question_id"] == key)
+            text = (build.ROOT / "second" / (key + ".tex")).read_text("utf8")
+            return build.GROUP["groups"](q, text)
+        self.assertEqual(evidence("appraisal_practice/25/04"), [])
+        self.assertEqual(evidence("appraisal_practice/26/03"), [])
+        key = "appraisal_practice/33/02#q3"
+        self.assertEqual(evidence("appraisal_practice/33/02"),
+                         [(key, {key + ".1", key + ".2"}, 10, 24)])
+        for second, expected in [(("A", "x"), ("topic", "A", "x")),
+                                 (("A", "y"), ("area", "A", "")),
+                                 (("B", "x"), ("unallocated", "", ""))]:
+            labels = {"1": ("A", "x"), "2": second}
+            self.assertEqual(build.GROUP["allocation"](set(labels), labels), expected)
+
     def test_rounds(self):
         for subject in (build.P, build.T):
             for r in range(25, 38):
@@ -104,7 +122,7 @@ class Statistics(unittest.TestCase):
                 self.assertEqual(Counter({x[2]: x[3] for x in rows}), parents)
                 self.assertEqual(Counter({x[2]: x[4] for x in rows}), leaves)
                 self.assertEqual(sum(x[5] for x in rows), Decimal(100))
-                self.assertEqual(rows[-1][-1], 10 if subject == build.P and r == 33 else 0)
+                self.assertEqual(rows[-1][-1], 0)
 
     def test_repurchase_right(self):
         parents = {r[0]: r[2] for r in self.data["parents"][1]}

@@ -26,7 +26,8 @@ class CurrentStats(unittest.TestCase):
         source = json.loads(lock)["source_commit"]
         inputs = [f"publishing/topic-stats/{area}/*.csv" for area in
                   ("current-first", "current-law", "current-valuation", "second-details", "out")]
-        inputs.append(f"{export}/toc.csv")
+        inputs.extend([f"{export}/toc.csv", "publishing/topic-stats/group_points.py",
+                       "publishing/exam-topics/subq/inventory.json"])
         inputs.extend(f"publishing/topic-stats/{area}/build.py" for area in
                       ("current-first", "current-law", "current-valuation"))
         for role, sha in (("source", source), ("generator", stats.GENERATOR)):
@@ -68,12 +69,23 @@ class CurrentStats(unittest.TestCase):
                 self.assertIn("| 국토의 계획 및 이용에 관한 법률 | 251 |", text)
                 self.assertNotIn("혼합미배분", text)
             else:
-                self.assertIn("| 기초 | 17 | 32 | 279 |  |", text)
-                self.assertIn("| 혼합미배분 |  |  |  | 0 |", text)
-                self.assertIn("| 미배분 | 0 | 0 |  | 0 |", text)
-                self.assertIn("확인 3,890점과 미배분 10점", text)
+                self.assertIn("| 기초 | 17 | 32 | 289 |  |", text)
+                self.assertNotIn("| 혼합미배분 |", text)
+                self.assertNotIn("| 미배분 |", text)
+                self.assertIn("확인 3,900점, 미배분 0점", text)
                 self.assertIn("| 행정법 일반 | 5 | 9 | 75 |  |", text)
                 self.assertNotIn("재무회계", text)
+
+    def test_empty_area_rows(self):
+        categories = ["# SPDX", "subject,category,metric,total"]
+        for name in stats.SUBJECTS["2nd"]:
+            categories.extend([f"{name},empty,questions,", f"{name},zero,questions,0",
+                               f"{name},keep,questions,0", f"{name},keep,unallocated_points,5"])
+        text = stats.area_tables({"categories.csv": "\n".join(categories).encode(),
+                                  "first.csv": b"# SPDX\nsubject,major_id,major"}, "2nd")
+        self.assertNotIn("| empty |", text)
+        self.assertNotIn("| zero |", text)
+        self.assertEqual(text.count("| keep | 0 |  |  | 5 |"), 3)
 
     def test_closed_tree(self):
         with TemporaryDirectory() as tmp:
