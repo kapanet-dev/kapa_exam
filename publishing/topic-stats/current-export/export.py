@@ -11,7 +11,7 @@ import runpy
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
-SOURCE = "005fa34fab14978e17cf74ddec294b952aecbf94"
+SOURCE = "c90d4fdd23436bae0dd32a0ebec29812bef247b6"
 ROUNDS = range(19, 38)
 HEADER = "# SPDX-License-Identifier: AGPL-3.0-only\n"
 
@@ -94,6 +94,102 @@ def tables():
     yield "law.csv", "subject law round questions subquestions known_points unallocated_points", records
 
 
+def second_details(files):
+    # Areas and points come from the same decisions used by the headline tables.
+    valuation = BASE / "current-valuation"
+    law = BASE / "current-law"
+    subjects = ("appraisal_practice", "appraisal_theory", "compensation_law")
+    source = {}
+
+    def add(key, major, points=""):
+        subject, year, _ = key.split("/")
+        require(subject in subjects and 25 <= int(year) <= 37, key)
+        require(key not in source and major.strip(), key)
+        source[key] = major, points
+
+    for record in rows(valuation / "parents.csv"):
+        add(record["id"], record["major"])
+    for record in rows(valuation / "leaves.csv"):
+        add(record["id"], record["major"], record["points"])
+    scores = {row["leaf_id"]: row["points"] for row in rows(law / "points-evidence.csv")}
+    for record in rows(law / "evidence.csv"):
+        leaf = record["leaf_id"]
+        parent = leaf.split("#")[0]
+        if parent not in source:
+            add(parent, record["question_law"])
+        require(source[parent][0] == record["question_law"], parent)
+        add(leaf, record["leaf_law"], scores.pop(leaf))
+    require(not scores, "orphan scores")
+
+    items = [["subject", "round", "id", "unit", "major", "minor", "points", "detail"]]
+    counts = {}
+    for subject in subjects:
+        for record in rows(BASE / "second-details" / (subject + ".csv")):
+            key, topic = record["id"], record["topic"]
+            require(key in source and key.startswith(subject + "/"), key)
+            require(topic and topic == topic.strip() and topic[0] not in "=+-@" and
+                    not any(x in topic for x in ("구법", "미분류", "대응 보류", "<", ">", "\n")), topic)
+            detail = record.get("detail", "")
+            require(detail and detail == detail.strip() and detail[0] not in "=+-@" and
+                    not any(x in detail for x in ("<", ">", "\n")), key)
+            major, points = source.pop(key)
+            if topic == "행정입법":
+                require(major == "행정법 일반", key)
+            year = int(key.split("/")[1])
+            unit = "subquestions" if "#" in key else "questions"
+            items.append([subject, year, key, unit, major, topic, points, detail])
+            cell = counts.setdefault((subject, major, topic, year), Counter())
+            cell[unit] += 1
+            cell["known_points"] += int(points or 0)
+    require(not source, ("missing topics", list(source)[:3]))
+
+    # Only published round totals and topic matrices are used for earlier rounds.
+    historical = runpy.run_path(str(valuation / "build.py"))["historical_area"]
+    areas = {
+        "taking": "토지보상법", "adjudication": "토지보상법", "appeal": "토지보상법",
+        "livelihood": "토지보상법", "repurchase": "토지보상법",
+        "old-price": "부동산 가격공시에 관한 법률", "damages": "국가배상법",
+        "litigation": "행정구제법(행정소송법)", "acts": "행정구제법(행정소송법)",
+        "procedure": "행정법 일반", "compulsory-enforcement": "행정법 일반",
+        "sanctions": "감정평가 및 감정평가사에 관한 법률",
+        "rulemaking": "감정평가 및 감정평가사에 관한 법률",
+        "remedies": "감정평가 및 감정평가사에 관한 법률",
+    }
+    names = {"old-price": "공시가격 결정과 불복", "procedure": "행정계획",
+             "compulsory-enforcement": "사실행위·대집행"}
+    for subject in subjects:
+        for record in rows(BASE / "out" / ("2-" + subject + "-topic-matrix.csv")):
+            year, n = int(record["round"]), int(record["count"])
+            if year >= 25 or not n:
+                continue
+            code = record["minor_id"].split("-", 2)[2]
+            if subject == "compensation_law":
+                major = areas[code]
+                topic = names.get(code, record["minor"])
+            else:
+                major = historical(subject, code)
+                topic = "오염물건" if code == "damage" else record["minor"]
+            counts.setdefault((subject, major, topic, year), Counter())["questions"] += n
+
+    fields = ["questions", "subquestions", "known_points"]
+    detail = [["subject", "major", "minor", "round", *fields]]
+    actual, expected = Counter(), Counter()
+    for key, values in sorted(counts.items()):
+        subject, major, _, year = key
+        detail.append([*key, *(values[m] if year >= 25 or m == "questions" else "" for m in fields)])
+        for m in fields:
+            actual[subject, major, year, m] += values[m]
+    for name in ("valuation.csv", "law.csv"):
+        for row in csv.DictReader(files[name].decode().splitlines()[1:]):
+            year = int(row["round"])
+            for m in fields:
+                if year >= 25 or m == "questions":
+                    expected[row["subject"], row.get("major") or row.get("law"), year, m] += int(row[m] or 0)
+    require(expected == actual, ("detail mismatch", expected - actual, actual - expected))
+    files["second_items.csv"] = encode(items)
+    files["second_topics.csv"] = encode(detail)
+
+
 def bundle():
     reproduce()
     files = {}
@@ -139,7 +235,8 @@ def bundle():
     # Reference taxonomy only. Never add topic rows to frequency counters.
     topics = BASE / "current-law" / "admin_topics.csv"
     files["admin_topics.csv"] = topics.read_text(encoding="utf8").encode()
-    manifest = {"schema": 2, "source_commit": SOURCE,
+    second_details(files)
+    manifest = {"schema": 3, "source_commit": SOURCE,
                 "sha256": {k: hashlib.sha256(v).hexdigest() for k, v in files.items()}}
     files["manifest.json"] = (json.dumps(manifest, sort_keys=True, indent=2) + "\n").encode()
     return files

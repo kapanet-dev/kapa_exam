@@ -55,7 +55,7 @@ def check(ok, key):
         raise ValueError(key)
 
 
-def historical(subject, matrix):
+def historical_area(subject, topic):
     groups = {
         P: {"B": "comparison income investigation reconcile mass review",
             "A": "buildings factory forest damage", "C": "comp-land",
@@ -66,16 +66,20 @@ def historical(subject, matrix):
             "P": "disclosure presale-price-cap purpose-app"},
     }
     lookup = {topic: code for code, topics in groups[subject].items() for topic in topics.split()}
+    return NAMES[lookup[topic]]
+
+
+def historical(subject, matrix):
     totals = [5, 4, 5, 6, 4, 4] if subject == P else [5, 5, 3, 4, 4, 4]
     for r, expected in enumerate(totals, 19):
         counts = Counter()
         for x in matrix:
             if int(x["round"]) == r and int(x["count"]):
                 topic = x["minor_id"].split("-", 2)[2]
-                counts[lookup[topic]] += int(x["count"])
+                counts[historical_area(subject, topic)] += int(x["count"])
         check(counts.total() == expected, (subject, r))
         for code in ("BPAC" if subject == P else "FVMDRPAX"):
-            yield [subject, r, NAMES[code], counts[code]]
+            yield [subject, r, NAMES[code], counts[NAMES[code]]]
 
 
 def build():

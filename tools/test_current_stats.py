@@ -32,7 +32,7 @@ class CurrentStats(unittest.TestCase):
             for stale in ("구법", ".svg", "stats/REPORT", "주제 분류와 회차별 통계",
                           "Topic statistics", "0.1.1"):
                 self.assertNotIn(stale, text)
-            self.assertIn("/tree/1387e7b1bebb5fc62ae6b214fa8fc27ff78aa0b3/publishing/topic-stats/current-export", text)
+            self.assertIn("/tree/7f4b7c286bd712fe753cb3e84731458fc469e301/publishing/topic-stats/current-export", text)
             self.assertIn("## 불러오기", text)
             self.assertIn("v3/README.md", text)
             self.assertEqual(text.count("| 영역 |"), 5 if number == 1 else 3)

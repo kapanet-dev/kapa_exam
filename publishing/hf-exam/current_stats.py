@@ -7,8 +7,8 @@ import json
 from pathlib import Path
 import stat
 
-GENERATOR = "1387e7b1bebb5fc62ae6b214fa8fc27ff78aa0b3"
-MANIFEST = "d32ccd7c5bed1cff86e3b98d906e6ce57b6b312a4951c3ed7f83de8cf9b5ba0a"
+GENERATOR = "7f4b7c286bd712fe753cb3e84731458fc469e301"
+MANIFEST = "e90b917d3e0b81914278bce30b9e4234c3741c268f23e21e6589bd7c4eab6e35"
 BASES = {
     "1st": ("491779036a96755e532bc79ce7b72263db93cf8d",
             "4483ba76865ed5fdcb5b4595b8f4f442aec992e9a61bd9910876526bfdce6790"),
@@ -103,20 +103,21 @@ def area_tables(common, exam):
 def card(original, exam, source, common):
     url = f"https://huggingface.co/datasets/kapanet-dev/kapa-exam-{exam}/resolve/main/stats/current"
     labels = {"first.csv": "1차 5과목", "valuation.csv": "2차 실무·이론",
+              "second_topics.csv": "2차 영역·주제별 회차 통계", "second_items.csv": "2차 문항별 분류와 세부 쟁점",
               "admin_topics.csv": "행정법 세부주제 대응표(빈도 제외)",
               "law.csv": "2차 보상법규", "categories.csv": "분류별 합계",
               "totals.csv": "회차별 합계", "manifest.json": "SHA-256 목록"}
     links = " · ".join(f"[{label}]({url}/{name})" for name, label in labels.items())
-    intro = f"""## 최신 분류 통계 다운로드 (스키마 2)
+    intro = f"""## 최신 분류 통계 다운로드 (스키마 3)
 
 {links}
 
 두 시험 저장소의 `stats/current/`는 같은 집계입니다. 한 곳에서 한 번만 받으세요.
-1차는 문항 수, 2차는 대문항과 소문항을 따로 봅니다. 제19~24회 2차는 대문항 집계만 있습니다.
+1차는 문항 수, 2차는 대문항과 소문항을 따로 봅니다. 2차 세부 주제별 대문항은 19~37회, 소문항·확인 배점과 문항별 분류는 25~37회를 제공합니다. 19~24회 법규 소문항은 영역별 합계만 있습니다.
 제25~37회 2차 배점은 확인 3,890점과 미배분 10점입니다. 빈칸은 값 없음이며 0과 구별합니다.
 
 [생성기와 열 설명](https://github.com/kapanet-dev/kapa_exam/tree/{GENERATOR}/publishing/topic-stats/current-export)
-· 입력 커밋 `{source}`. 재현할 때는 같은 HF 커밋에서 여섯 파일을 받고 manifest와 대조하세요.
+· 입력 커밋 `{source}`. 재현할 때는 같은 HF 커밋에서 아홉 파일을 받고 manifest와 대조하세요.
 
 현행 통계는 `categories.csv`의 전체 기간 합계이며 1차 영역명은 `first.csv` 기준입니다.
 부동산학원론은 제27~37회, 나머지 과목은 제19~37회입니다. 소문항과 배점은 제25~37회만 집계합니다.
@@ -153,7 +154,7 @@ def assemble(base, current):
         files["README.md"] = card(files["README.md"], exam, source, common)
         files.update({"stats/current/" + k: v for k, v in common.items()})
         provenance["current_stats"] = dict(generator_commit=GENERATOR, source_commit=source,
-                                           schema=2, manifest_sha256=MANIFEST, base_revision=revision)
+                                           schema=3, manifest_sha256=MANIFEST, base_revision=revision)
         provenance["file_sha256"] = {k: digest(v) for k, v in files.items()}
         files["provenance.json"] = (json.dumps(provenance, ensure_ascii=False,
                                                indent=2, sort_keys=True) + "\n").encode()
