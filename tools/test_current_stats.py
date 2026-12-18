@@ -20,6 +20,30 @@ class CurrentStats(unittest.TestCase):
         lock = ROOT / "publishing/topic-stats/current-export/expected.txt"
         self.assertEqual(stats.digest(lock.read_bytes().split(b"\n", 1)[1]), stats.MANIFEST)
 
+    def test_cards(self):
+        export = ROOT / "publishing/topic-stats/current-export/export.py"
+        with TemporaryDirectory() as tmp:
+            current = Path(tmp) / "current"
+            subprocess.run([sys.executable, "-I", "-B", export, "--build", current], check=True)
+            common = stats.pinned(current, "manifest.json", stats.MANIFEST)
+        for number, exam in enumerate(stats.BASES, 1):
+            original = (SCRIPT.parent / f"release-v3/dataset_card_{number}.md").read_bytes()
+            text = stats.card(original, exam, "source", common).decode()
+            for stale in ("구법", ".svg", "stats/REPORT", "주제 분류와 회차별 통계",
+                          "Topic statistics", "0.1.1"):
+                self.assertNotIn(stale, text)
+            self.assertIn("## 불러오기", text)
+            self.assertIn("v3/README.md", text)
+            self.assertEqual(text.count("| 영역 |"), 5 if number == 1 else 3)
+            if number == 1:
+                self.assertIn("| 국토의 계획 및 이용에 관한 법률 | 251 |", text)
+                self.assertNotIn("혼합미배분", text)
+            else:
+                self.assertIn("| 기초 | 17 | 32 | 279 |  |", text)
+                self.assertIn("| 혼합미배분 |  |  |  | 25 |", text)
+                self.assertIn("| 미배분 | 0 | 0 |  | 0 |", text)
+                self.assertNotIn("재무회계", text)
+
     def test_closed_tree(self):
         with TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -50,7 +74,8 @@ class CurrentStats(unittest.TestCase):
                 self.assertEqual(card.split(b"\n---\n")[0],
                                  (old / "README.md").read_bytes().split(b"\n---\n")[0])
                 self.assertLess(card.index("최신 분류".encode()), card.index("대상과 용도".encode()))
-                self.assertEqual(card.count("## 기존 v3".encode()), 2)
+                self.assertNotIn(b".svg", card)
+                self.assertEqual((folder / "v3/README.md").read_bytes(), (old / "README.md").read_bytes())
                 for item in current.iterdir():
                     self.assertIn(f"kapa-exam-{exam}/resolve/main/stats/current/{item.name}".encode(), card)
                     self.assertEqual((folder / "stats/current" / item.name).read_bytes(), item.read_bytes())

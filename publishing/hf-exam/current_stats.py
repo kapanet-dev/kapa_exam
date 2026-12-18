@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 """Offline paired HF staging. No upload or repository credentials."""
 import argparse
+import csv
 import hashlib
 import json
 from pathlib import Path
@@ -62,7 +63,44 @@ def pinned(root, name, sha):
     return files
 
 
-def card(original, exam, source):
+SUBJECTS = {
+    "1st": {"accounting": "회계학", "appraisal_law": "부동산관계법규",
+            "civil_law": "민법", "economics": "경제학원론", "real_estate": "부동산학원론"},
+    "2nd": {"appraisal_practice": "감정평가실무", "appraisal_theory": "감정평가이론",
+            "compensation_law": "감정평가 및 보상법규"},
+}
+
+
+def area_tables(common, exam):
+    def rows(name):
+        return csv.DictReader(common[name].decode().splitlines()[1:])
+
+    labels = {(r["subject"], r["major_id"]): r["major"] for r in rows("first.csv")}
+    groups = {subject: {} for subject in SUBJECTS[exam]}
+    for row in rows("categories.csv"):
+        subject = row["subject"]
+        if subject in groups:
+            values = groups[subject].setdefault(row["category"], {})
+            values[row["metric"]] = row["total"]
+
+    metrics = {"questions": "문항 수"}
+    if exam == "2nd":
+        metrics = {"questions": "대문항 수", "subquestions": "소문항 수",
+                   "known_points": "확인 배점", "unallocated_points": "미배분 배점"}
+    lines = ["## 현행법 기준 영역별 합계", ""]
+    for subject, title in SUBJECTS[exam].items():
+        check(groups[subject], subject)
+        lines.extend([f"### {title}", "", "| 영역 | " + " | ".join(metrics.values()) + " |",
+                      "|---|" + "---:|" * len(metrics)])
+        for category, values in groups[subject].items():
+            label = labels[subject, category] if exam == "1st" else category
+            cells = [values.get(metric, "") for metric in metrics]
+            lines.append("| " + " | ".join([label, *cells]) + " |")
+        lines.append("")
+    return "\n".join(lines)
+
+
+def card(original, exam, source, common):
     url = f"https://huggingface.co/datasets/kapanet-dev/kapa-exam-{exam}/resolve/main/stats/current"
     labels = {"first.csv": "1차 5과목", "valuation.csv": "2차 실무·이론",
               "law.csv": "2차 보상법규", "categories.csv": "분류별 합계",
@@ -79,16 +117,23 @@ def card(original, exam, source):
 [생성기와 열 설명](https://github.com/kapanet-dev/kapa_exam/tree/{GENERATOR}/publishing/topic-stats/current-export)
 · 입력 커밋 `{source}`. 재현할 때는 같은 HF 커밋에서 여섯 파일을 받고 manifest와 대조하세요.
 
-**기존 데이터셋(v3)** 아래 소개와 불러오기 예시, Parquet 주제 열, `taxonomy`,
-`topic_stats`, `topic_stats_full`, 기존 보고서와 그림은 분류표 0.1.1 기준입니다.
-최신 CSV와 합산하거나 누락값을 서로 보충하지 마세요.
+현행 통계는 `categories.csv`의 전체 기간 합계이며 1차 영역명은 `first.csv` 기준입니다.
+부동산학원론은 제27~37회, 나머지 과목은 제19~37회입니다. 소문항과 배점은 제25~37회만 집계합니다.
+현행법 분류는 학습용 편집 기준입니다. 원문은 출제 당시 기준을 유지합니다.
+Parquet 주제 열과 통계 설정은 동결된 분류이므로 현행 CSV와 합산하지 마세요.
+동결판 설명은 [보관 카드](v3/README.md)에서 확인하세요.
 
-Current aggregates are CSV downloads only. All dataset configurations and charts retain v3 labels.
+Current tables use the CSV classification. Parquet topic labels remain frozen.
 
+{area_tables(common, exam)}
 """
     text = original.decode()
-    for heading in ("주제 분류와 회차별 통계", "주제별 출제 통계 / Topic statistics"):
-        text = text.replace("## " + heading, "## 기존 v3 · " + heading)
+    start = text.index("## 주제 분류와 회차별 통계")
+    resume = text.index("## 불러오기", start)
+    end = text.index("## 주제별 출제 통계 / Topic statistics", resume)
+    text = (text[:start] + text[resume:end]).rstrip() + "\n"
+    text = text.replace("reviewed topic labels (taxonomy 0.1.1) and per-round topic statistics",
+                        "frozen Parquet topic labels and separate current CSV statistics")
     return text.replace("## 대상과 용도", intro + "## 대상과 용도", 1).encode()
 
 
@@ -104,7 +149,7 @@ def assemble(base, current):
         provenance = json.loads(original)
         files["v3/provenance.json"] = original
         files["v3/README.md"] = files["README.md"]
-        files["README.md"] = card(files["README.md"], exam, source)
+        files["README.md"] = card(files["README.md"], exam, source, common)
         files.update({"stats/current/" + k: v for k, v in common.items()})
         provenance["current_stats"] = dict(generator_commit=GENERATOR, source_commit=source,
                                            schema=2, manifest_sha256=MANIFEST, base_revision=revision)
