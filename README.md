@@ -8,6 +8,12 @@
 [![visitors](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/kapanet-dev/kapa_exam/traffic/.traffic/badge-views.json)](https://github.com/kapanet-dev/kapa_exam)
 [![clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/kapanet-dev/kapa_exam/traffic/.traffic/badge-clones.json)](https://github.com/kapanet-dev/kapa_exam)
 
+## 최신 분류 통계 다운로드
+
+[1차 HF](https://huggingface.co/datasets/kapanet-dev/kapa-exam-1st) 또는 [2차 HF](https://huggingface.co/datasets/kapanet-dev/kapa-exam-2nd)의 카드에서 **최신 분류 통계 다운로드**를 확인하세요. 두 곳의 `stats/current/`는 동일한 CSV 5개와 검증용 manifest입니다. 해당 안내가 아직 없으면 [고정판 생성 방법](publishing/topic-stats/current-export/README.md)을 이용하세요. 기존 Parquet·보고서·그림은 v3 분류표 0.1.1 기준입니다.
+
+[HF 카드와 전체 배포 후보 검증](publishing/hf-exam/current-stats.md)
+
 ## 현재 상태
 
 이 저장소는 감정평가사 제1차·제2차 시험 자료의 통합 저장소입니다. 이 저장소가 1차·2차 시험 자료의 **편집 정본**입니다. 문항·정답·개정 대장·도구의 수정, 이슈·PR은 모두 여기서 합니다. 자료는 이전 저장소 kapa_edu_1(1차)·kapa_edu_2(2차)에서 옮겨 왔으며, 두 저장소는 삭제되었습니다. 구 경로와 새 경로의 대응은 [`shared/provenance/legacy-map.json`](shared/provenance/legacy-map.json)에 기록되어 있습니다. 시험 ID(`edu/1/…`, `edu/2/…`)와 Hugging Face 데이터셋 ID(`kapanet-dev/kapa-exam-1st`, `kapanet-dev/kapa-exam-2nd`)는 그대로입니다.
