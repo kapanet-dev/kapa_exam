@@ -23,3 +23,10 @@
 python -I -B publishing/topic-stats/current-law/build.py
 python -I -B -m unittest discover -s publishing/topic-stats/current-law
 ```
+
+## 변경이력
+
+- 25~37회 법규 소문항 배점표(points.csv)와 원문 대조표(points-evidence.csv)를 추가했다. before는 대문항 원문 총점, after는 법별 점수와 혼합미배분의 합이다. 회차마다 100점, 전체 1,300점이다.
+- leaf_id로 evidence.csv와 연결한다. points만 합산한다. question_points는 검산용으로 반복된다. question_line과 points_line은 TeX 원문의 1부터 세는 행 번호다.
+- printed 72건은 물음의 명시 점수, question_total 21건은 물음이 하나뿐인 원문의 명시 총점이다. 근거가 없거나 합계가 다르면 생성을 중단한다. 법별 구분은 기존 물음별 현행 주제 분류이며 공식 법별 채점기준을 뜻하지 않는다.
+- 대응을 보류한 27회 2번 첫 물음(권리구제 10점)과 30회 1번 셋째 물음(하자 치유 15점)은 혼합미배분으로만 센다. 대문항 대표 법으로 넘기거나 균등 분할하지 않는다.
