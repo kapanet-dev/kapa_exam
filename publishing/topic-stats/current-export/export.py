@@ -11,7 +11,7 @@ import runpy
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
-SOURCE = "a1adb42831d62b97859f1ff96b566181ec66a16f"
+SOURCE = "d8a741b00b4854c35675823f77e3a8c8fa449e97"
 ROUNDS = range(19, 38)
 HEADER = "# SPDX-License-Identifier: AGPL-3.0-only\n"
 
@@ -94,6 +94,23 @@ def tables():
     yield "law.csv", "subject law round questions subquestions known_points unallocated_points", records
 
 
+def group_rows(labels):
+    rules = runpy.run_path(str(BASE / "group_points.py"))
+    inventory = BASE.parent / "exam-topics/subq/inventory.json"
+    for q in json.loads(inventory.read_bytes())["rows"]:
+        if not any(n["kind"] == "group" for n in q["nodes"]):
+            continue
+        subject, year, _ = q["question_id"].split("/")
+        if not 25 <= int(year) <= 37:
+            continue
+        path = "second/" + q["question_id"] + ".tex"
+        raw = (BASE.parents[1] / path).read_bytes()
+        require(hashlib.sha256(raw).hexdigest() == q["source_sha256"], path)
+        for key, children, score, line in rules["groups"](q, raw.decode()):
+            allocation = rules["allocation"](children, labels)
+            yield [subject, int(year), key, "|".join(sorted(children)), score, path, line, *allocation]
+
+
 def second_details(files):
     # Areas and points come from the same decisions used by the headline tables.
     valuation = BASE / "current-valuation"
@@ -143,6 +160,20 @@ def second_details(files):
             cell["known_points"] += int(points or 0)
     require(not source, ("missing topics", list(source)[:3]))
 
+    labels = {row[2]: (row[4], row[5]) for row in items[1:] if row[3] == "subquestions"}
+    groups = list(group_rows(labels))
+    files["group_points.csv"] = encode([
+        "subject round group_id child_ids points source source_line allocation major minor".split(),
+        *groups])
+    area_only, mixed = Counter(), Counter()
+    for subject, year, _, _, points, _, _, level, area, topic in groups:
+        if level == "topic":
+            counts[subject, area, topic, year]["known_points"] += points
+        elif level == "area":
+            area_only[subject, area, year, "known_points"] += points
+        else:
+            mixed[subject, year] += points
+
     # Only published round totals and topic matrices are used for earlier rounds.
     historical = runpy.run_path(str(valuation / "build.py"))["historical_area"]
     areas = {
@@ -185,9 +216,11 @@ def second_details(files):
             for m in fields:
                 if year >= 25 or m == "questions":
                     expected[row["subject"], row.get("major") or row.get("law"), year, m] += int(row[m] or 0)
+    actual.update(area_only)
     require(expected == actual, ("detail mismatch", expected - actual, actual - expected))
     files["second_items.csv"] = encode(items)
     files["second_topics.csv"] = encode(detail)
+    return mixed
 
 
 TOC_FIELDS = "authority part chapter section source_url basis".split()
@@ -246,20 +279,16 @@ def bundle():
     for subject in ("accounting", "appraisal_law", "civil_law", "economics", "real_estate"):
         for r in (range(27, 38) if subject == "real_estate" else ROUNDS):
             require(totals[subject, r, "questions"] == 40, (subject, r))
-    pending_by_subject = {
-        "appraisal_practice": {33: 10},
-        "appraisal_theory": {},
-        "compensation_law": {},
-    }
-    for subject, amounts in pending_by_subject.items():
+    mixed = second_details(files)
+    for subject in ("appraisal_practice", "appraisal_theory", "compensation_law"):
         for r in range(19, 25):
             for metric in ("known_points", "unallocated_points"):
                 require((subject, r, metric) not in totals, (subject, r, metric))
         for r in range(25, 38):
-            pending = amounts.get(r, 0)
+            pending = mixed[subject, r]
             require(totals[subject, r, "known_points"] == 100 - pending
                     and totals[subject, r, "unallocated_points"] == pending, (subject, r))
-    for metric, expected in (("known_points", 3890), ("unallocated_points", 10)):
+    for metric, expected in (("known_points", 3900 - mixed.total()), ("unallocated_points", mixed.total())):
         require(sum(v for (_, _, m), v in totals.items() if m == metric) == expected, metric)
     files["categories.csv"] = encode([["subject", "category", "metric", "total"],
                                       *[(*k, categories[k]) for k in sorted(categories)]])
@@ -268,9 +297,8 @@ def bundle():
     # Reference taxonomy only. Never add topic rows to frequency counters.
     topics = BASE / "current-law" / "admin_topics.csv"
     files["admin_topics.csv"] = topics.read_text(encoding="utf8").encode()
-    second_details(files)
     append_crosswalk(files, crosswalk(HERE / "toc.csv"))
-    manifest = {"schema": 3, "source_commit": SOURCE,
+    manifest = {"schema": 4, "source_commit": SOURCE,
                 "sha256": {k: hashlib.sha256(v).hexdigest() for k, v in files.items()}}
     files["manifest.json"] = (json.dumps(manifest, sort_keys=True, indent=2) + "\n").encode()
     return files
