@@ -35,12 +35,25 @@ def build():
         if line.startswith("#"):
             continue
         number, *entries = line.split()
+        if int(number) not in range(25, 38):
+            raise ValueError("nonpublic review")
         for i, entry in enumerate(entries, 1):
             key = f"compensation_law/{number}/{i:02}"
             if key in review:
                 raise ValueError(key)
             review[key] = entry.split(":")
     counts = {unit: Counter() for unit in ("questions", "subquestions")}
+    with (HERE / "aggregates.csv").open(encoding="utf8") as stream:
+        next(stream)
+        rows = csv.reader(stream)
+        if next(rows) != ["unit", "law", *map(str, range(19, 25))]:
+            raise ValueError("aggregate header")
+        expected = [(unit, code) for unit in counts for code in LAWS]
+        for (unit, code), row in zip(expected, rows, strict=True):
+            if row[:2] != [unit, LAWS[code]] or not all(v.isdecimal() for v in row[2:]):
+                raise ValueError("aggregate row")
+            for number, value in zip(range(19, 25), row[2:], strict=True):
+                counts[unit][number, code] = int(value)
     leaves = Counter()
     evidence = [["source", "question_law", "leaf_id", "leaf_law", "anchor", "lines", "question_issue"]]
     seen = set()
@@ -48,16 +61,21 @@ def build():
         key = item["question_id"] or ""
         if not key.startswith("compensation_law/") or item["status"] == "instructions":
             continue
+        number = int(key.split("/")[1])
+        if number in range(19, 25):
+            leaves[number] += sum(n["kind"] == "leaf" for n in item["nodes"])
+            continue
         if item["status"] != "segmented" or key not in review:
             raise ValueError(key)
         codes, anchors, issue = review.pop(key)
-        number = int(key.split("/")[1])
         path = "second/" + item["source_path"]
         text = (ROOT / path).read_text("utf8")
         if path != f"second/{key}.tex" or hashlib.sha256(text.encode()).hexdigest() != item["source_sha256"]:
             raise ValueError(path)
         counts["questions"][number, codes[0]] += 1
         for node, code, anchor in zip(item["nodes"], codes[1:], anchors.split(","), strict=True):
+            if not node["id"].startswith(key + "#"):
+                raise ValueError("leaf outside question")
             if node["kind"] != "leaf" or node["id"] in seen:
                 raise ValueError(key)
             seen.add(node["id"])

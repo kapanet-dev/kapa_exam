@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 import csv
 import unittest
+from unittest.mock import patch
 import build
 
 
@@ -22,12 +23,19 @@ class CurrentLaw(unittest.TestCase):
 
     def test_original_issues(self):
         rows = list(csv.DictReader(build.build()["evidence.csv"].decode().splitlines()[1:]))
-        self.assertEqual(len({r["source"] for r in rows}), 72)
-        self.assertEqual(len({r["leaf_id"] for r in rows}), 127)
+        self.assertEqual(len({r["source"] for r in rows}), 52)
+        self.assertEqual(len({r["leaf_id"] for r in rows}), 93)
         for r in rows:
+            for field in ("source", "leaf_id"):
+                self.assertIn(int(r[field].split("compensation_law/")[1][:2]), range(25, 38))
             key = r["source"][-9:-4]
-            if key in ("19/02", "21/02", "25/02"):
+            if key == "25/02":
                 self.assertIn("가격공시", r["question_law"])
-            if key in ("20/03", "21/03", "24/03", "27/04"):
+            if key == "27/04":
                 self.assertIn("감정평가사", r["question_law"])
         self.assertEqual([r["anchor"] for r in rows if r["leaf_law"] == "행정기본법"], ["불가쟁력"])
+
+    def test_reject_private_input(self):
+        with patch.object(build.Path, "read_text", return_value="24 forbidden"):
+            with self.assertRaisesRegex(ValueError, "nonpublic review"):
+                build.build()
