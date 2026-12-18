@@ -6,7 +6,7 @@ Python 3.12 이상에서 저장소 루트를 기준으로 실행한다. v3는 �
 - [1차](https://huggingface.co/datasets/kapanet-dev/kapa-exam-1st/tree/491779036a96755e532bc79ce7b72263db93cf8d)
 - [2차](https://huggingface.co/datasets/kapanet-dev/kapa-exam-2nd/tree/6bc2f1b5353e09b7096c30261b9db53a95cbad41)
 
-[공통 번들](../topic-stats/current-export/README.md)은 생성기 6a7f52ae79a38eeaa6a6bb608ce1e8f9011eb1ba 기준이다. manifest의 source_commit은 입력 판본 3f243bfcf8dab890ac6f45638c914e05db0c2032이다.
+[공통 번들](../topic-stats/current-export/README.md)은 생성기 e0348a12f2a2153ef23ba4a37d3e7dccb064bf85 기준이다. manifest의 source_commit은 입력 판본 d0f8a71377d3f4d0eeb5a239f105e2f45c6e982a이다.
 
 입력 변경을 먼저 커밋하고 그 SHA로 SOURCE와 expected.txt를 갱신한다. 이 두 파일을 커밋한 뒤 그 커밋을 GENERATOR로 고정하고 manifest.json의 SHA-256을 MANIFEST에 반영한다. 잠근 커밋은 재작성하지 않는다. 허브도 같은 생성기와 manifest 해시를 함께 갱신한다. 얕은 복제에서 검증할 때는 두 커밋을 먼저 git fetch origin <SHA>로 가져온다.
 

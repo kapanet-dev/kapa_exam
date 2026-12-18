@@ -26,6 +26,7 @@ class CurrentStats(unittest.TestCase):
         source = json.loads(lock)["source_commit"]
         inputs = [f"publishing/topic-stats/{area}/*.csv" for area in
                   ("current-first", "current-law", "current-valuation", "second-details", "out")]
+        inputs.append(f"{export}/toc.csv")
         inputs.extend(f"publishing/topic-stats/{area}/build.py" for area in
                       ("current-first", "current-law", "current-valuation"))
         for role, sha in (("source", source), ("generator", stats.GENERATOR)):
@@ -54,7 +55,7 @@ class CurrentStats(unittest.TestCase):
             for stale in ("구법", ".svg", "stats/REPORT", "주제 분류와 회차별 통계",
                           "Topic statistics", "0.1.1"):
                 self.assertNotIn(stale, text)
-            self.assertIn("/tree/6a7f52ae79a38eeaa6a6bb608ce1e8f9011eb1ba/publishing/topic-stats/current-export", text)
+            self.assertIn(f"/tree/{stats.GENERATOR}/publishing/topic-stats/current-export", text)
             self.assertIn("## 불러오기", text)
             self.assertIn("v3/README.md", text)
             self.assertEqual(text.count("| 영역 |"), 5 if number == 1 else 3)

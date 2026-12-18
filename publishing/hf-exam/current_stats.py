@@ -7,8 +7,8 @@ import json
 from pathlib import Path
 import stat
 
-GENERATOR = "6a7f52ae79a38eeaa6a6bb608ce1e8f9011eb1ba"
-MANIFEST = "fc3ec8e25904573b83b934d4f1f7c9acb72319df28b5ed63f04579f975728f7d"
+GENERATOR = "e0348a12f2a2153ef23ba4a37d3e7dccb064bf85"
+MANIFEST = "921751498d1111138f504fb852562796f772ada83bdfe3b49b331eee6e0ba929"
 BASES = {
     "1st": ("491779036a96755e532bc79ce7b72263db93cf8d",
             "4483ba76865ed5fdcb5b4595b8f4f442aec992e9a61bd9910876526bfdce6790"),
@@ -119,6 +119,12 @@ def card(original, exam, source, common):
 [생성기와 열 설명](https://github.com/kapanet-dev/kapa_exam/tree/{GENERATOR}/publishing/topic-stats/current-export)
 · 입력 커밋 `{source}`. 재현할 때는 같은 HF 커밋에서 아홉 파일을 받고 manifest와 대조하세요.
 
+`first.csv`와 `second_topics.csv` 끝의 여섯 열은 공식 자료의 목차를 참고한 편집 분류입니다.
+`authority`는 법령·기준명, `part`·`chapter`·`section`은 목차 위치, `source_url`은 참고 링크, `basis`는 대응 근거나 보류 사유입니다.
+법령 링크는 조회 시점의 본문을 가리키며 시험 당시 적용 조문이나 공식 출제 분류를 뜻하지 않습니다.
+실무기준은 국토교통부고시 제2023-522호를 참고했고 K-IFRS의 chapter는 기준서 번호입니다.
+대응이 불명확하면 해당 위치를 비워 둡니다. 기존 major와 minor를 그대로 사용하세요.
+
 현행 통계는 `categories.csv`의 전체 기간 합계이며 1차 영역명은 `first.csv` 기준입니다.
 부동산학원론은 제27~37회, 나머지 과목은 제19~37회입니다. 소문항과 배점은 제25~37회만 집계합니다.
 현행법 분류는 학습용 편집 기준입니다. 원문은 출제 당시 기준을 유지합니다.
@@ -154,6 +160,9 @@ def assemble(base, current):
         files["README.md"] = card(files["README.md"], exam, source, common)
         files.update({"stats/current/" + k: v for k, v in common.items()})
         provenance["current_stats"] = dict(generator_commit=GENERATOR, source_commit=source,
+                                           toc=dict(input="publishing/topic-stats/current-export/toc.csv",
+                                                    key=["subject", "major", "minor"],
+                                                    tables=["first.csv", "second_topics.csv"]),
                                            schema=3, manifest_sha256=MANIFEST, base_revision=revision)
         provenance["file_sha256"] = {k: digest(v) for k, v in files.items()}
         files["provenance.json"] = (json.dumps(provenance, ensure_ascii=False,
