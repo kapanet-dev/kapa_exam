@@ -104,9 +104,7 @@ def validate_revision(repo, registry, areas, assignments):
     return mappings
 
 
-def statistics(assignments, areas, mappings):
-    totals = Counter()
-    counts = Counter()
+def classifications(assignments, areas, mappings):
     for key, primary in assignments.items():
         round_no = int(key.split("/")[1])
         if key in mappings:
@@ -115,6 +113,23 @@ def statistics(assignments, areas, mappings):
         else:
             area = areas[primary]
             leaf = primary
+        yield key, round_no, primary, area, leaf
+
+
+def audit_rows(registry, assignments, areas, mappings):
+    evidence = {row["id"]: row for row in registry["rows"]}
+    for key, rnd, primary, area, leaf in classifications(assignments, areas, mappings):
+        record = evidence.get(key, {})
+        yield (key, rnd, areas[primary], primary, area, leaf,
+               registry["revision"] if record else None, record.get("source_law_name"),
+               registry["topic_reference"]["law"] if record else None,
+               record.get("original_sha256"))
+
+
+def statistics(assignments, areas, mappings):
+    totals = Counter()
+    counts = Counter()
+    for _, round_no, _, area, leaf in classifications(assignments, areas, mappings):
         totals[round_no] += 1
         counts[round_no, area, ""] += 1
         counts[round_no, area, leaf] += 1
@@ -127,6 +142,7 @@ def main(argv=None):
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--check", action="store_true", help="validate inputs only")
     mode.add_argument("--out", type=Path, help="write current-framework CSV to a new file")
+    mode.add_argument("--audit", type=Path, help="write one original and counted classification per ID")
     args = parser.parse_args(argv)
 
     try:
@@ -134,6 +150,13 @@ def main(argv=None):
         mappings = validate_revision(REPO, registry, areas, assignments)
         rows = list(statistics(assignments, areas, mappings))
         cadastre_count = sum(count for _, _, area, leaf, count, _ in rows if area == CADASTRE and not leaf)
+        if args.audit:
+            with args.audit.open("x", encoding="utf-8", newline="") as stream:
+                writer = csv.writer(stream, lineterminator="\n")
+                writer.writerow(("id", "round", "original_area", "original_leaf", "counted_area",
+                                 "counted_leaf", "mapping_revision", "source_law_name",
+                                 "target_law", "original_sha256"))
+                writer.writerows(audit_rows(registry, assignments, areas, mappings))
         if args.out:
             with args.out.open("x", encoding="utf-8", newline="") as stream:
                 writer = csv.writer(stream, lineterminator="\n")
