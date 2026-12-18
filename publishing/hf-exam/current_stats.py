@@ -7,8 +7,8 @@ import json
 from pathlib import Path
 import stat
 
-GENERATOR = "427a87090491ab8bd9dbd0c320c5b10ab97f7064"
-MANIFEST = "57504b6fbc592d541b48fd94af6ff7a00139cfa1819deb4c35919fdb86ccb1f6"
+GENERATOR = "2ea4481c7ffdc88ed2c328d83361b101a33a5f99"
+MANIFEST = "9fc0969e48c6c43e3ed0a06821a9bd71882b33e27388c5ba05f1a9c2064c5228"
 BASES = {
     "1st": ("491779036a96755e532bc79ce7b72263db93cf8d",
             "4483ba76865ed5fdcb5b4595b8f4f442aec992e9a61bd9910876526bfdce6790"),
@@ -95,6 +95,8 @@ def area_tables(common, exam):
         for category, values in groups[subject].items():
             label = labels[subject, category] if exam == "1st" else category
             cells = [values.get(metric, "") for metric in metrics]
+            if not any(int(cell or 0) for cell in cells):
+                continue
             lines.append("| " + " | ".join([label, *cells]) + " |")
         lines.append("")
     return "\n".join(lines)
@@ -104,20 +106,21 @@ def card(original, exam, source, common):
     url = f"https://huggingface.co/datasets/kapanet-dev/kapa-exam-{exam}/resolve/main/stats/current"
     labels = {"first.csv": "1차 5과목", "valuation.csv": "2차 실무·이론",
               "second_topics.csv": "2차 영역·주제별 회차 통계", "second_items.csv": "2차 문항별 분류와 세부 쟁점",
+              "group_points.csv": "공동배점과 원문 근거",
               "admin_topics.csv": "행정법 세부주제 대응표(빈도 제외)",
               "law.csv": "2차 보상법규", "categories.csv": "분류별 합계",
               "totals.csv": "회차별 합계", "manifest.json": "SHA-256 목록"}
     links = " · ".join(f"[{label}]({url}/{name})" for name, label in labels.items())
-    intro = f"""## 최신 분류 통계 다운로드 (스키마 3)
+    intro = f"""## 최신 분류 통계 다운로드 (스키마 4)
 
 {links}
 
 두 시험 저장소의 `stats/current/`는 같은 집계입니다. 한 곳에서 한 번만 받으세요.
 1차는 문항 수를 집계합니다. 2차는 세부 주제별 대문항 수를 제19회부터 제37회까지 집계합니다. 소문항 수와 확인 배점, 문항별 분류는 제25회부터 제37회까지 제공합니다. 제19회부터 제24회까지의 법규 소문항은 영역별 합계만 제공합니다.
-제25회부터 제37회까지의 2차 배점은 확인 3,890점과 미배분 10점입니다. 빈칸은 값 없음이며 0과 구별합니다.
+제25회부터 제37회까지의 2차 배점은 확인 3,900점, 미배분 0점입니다. 개별 배점 3,890점과 공동배점 10점을 합한 값입니다. 공동배점은 자식에게 나누지 않고 공통 주제와 영역에 각각 한 번만 반영합니다. 빈칸은 값 없음이며 0과 구별합니다.
 
 [생성기와 열 설명](https://github.com/kapanet-dev/kapa_exam/tree/{GENERATOR}/publishing/topic-stats/current-export)
-· 입력 커밋 `{source}`. 재현할 때는 같은 HF 커밋에서 아홉 파일을 받고 manifest와 대조하세요.
+· 입력 커밋 `{source}`. 재현할 때는 같은 HF 커밋에서 열 파일을 받고 manifest와 대조하세요.
 
 `first.csv`와 `second_topics.csv` 끝의 여섯 열은 공식 자료의 목차를 참고한 편집 분류입니다.
 `authority`는 법령·기준명, `part`·`chapter`·`section`은 목차 위치, `source_url`은 참고 링크, `basis`는 대응 근거나 보류 사유입니다.
@@ -163,7 +166,7 @@ def assemble(base, current):
                                            toc=dict(input="publishing/topic-stats/current-export/toc.csv",
                                                     key=["subject", "major", "minor"],
                                                     tables=["first.csv", "second_topics.csv"]),
-                                           schema=3, manifest_sha256=MANIFEST, base_revision=revision)
+                                           schema=4, manifest_sha256=MANIFEST, base_revision=revision)
         provenance["file_sha256"] = {k: digest(v) for k, v in files.items()}
         files["provenance.json"] = (json.dumps(provenance, ensure_ascii=False,
                                                indent=2, sort_keys=True) + "\n").encode()
