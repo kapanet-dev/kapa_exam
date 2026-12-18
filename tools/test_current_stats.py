@@ -32,8 +32,7 @@ class CurrentStats(unittest.TestCase):
             with self.subTest(role=role):
                 self.assertRegex(sha, r"^[0-9a-f]{40}\Z")
                 # Squashed PR commits may be absent even in a full checkout.
-                if os.getenv("GITHUB_ACTIONS") and subprocess.call(
-                        ["git", "cat-file", "-e", sha], cwd=ROOT):
+                if os.getenv("GITHUB_ACTIONS") == "true":
                     subprocess.run(["git", "fetch", "--no-tags",
                                     "https://github.com/kapanet-dev/kapa_exam.git", sha],
                                    cwd=ROOT, check=True)
