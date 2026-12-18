@@ -18,11 +18,11 @@ class ExportTests(unittest.TestCase):
         legacy = {
             "group_points.csv": "51ec39556f6f9eb09e0423bc542a07b07bd493eb1937cb9d8e50523d870051e1",
             "admin_topics.csv": "1ca7eecd72ecb919157ba3b06d074ae7df96f2258c0e0f8907784005e508938b",
-            "categories.csv": "e328fce6d123e379f58bb6e4ebd2aedd70059e73563a29c48065367fdbac12f1",
-            "first.csv": "52d2fc2e1b971b7dde77e2a6993a0f460072afb5a4e522179a9c133ed3841a90",
-            "law.csv": "ce09f49d8672e70ddeca6cb7f79992a465bef4ff02801414e254b29d4739a153",
-            "second_items.csv": "d58e2a41656398ab0b9532921c3f5df7f80be7d69ecca4b050b04bd746f9cb2b",
-            "second_topics.csv": "60f580feddf1ace4db42f7518372e63047a2dacb48066972fba46e9bcbdd0784",
+            "categories.csv": "3c624cd006c12d1f6f373c1f6c77140027ae59bbad2e4b56fd49e2ec375760a1",
+            "first.csv": "3fff6ae9cfc4abaf200dd29068d9b8b8dec37086a3ead4215cb5c58ee008217b",
+            "law.csv": "51247c0f147e90c82e21520730890c1c133c368164f9f813859712029f749068",
+            "second_items.csv": "4b6d5e1975732f7fcd4fb5469863f4edb7a58cc74e472bee5cc11cdce8dc953c",
+            "second_topics.csv": "31fd6dca54b5912005118642b74948611ce2df18b9e24ae19087b820dd6e54e5",
             "totals.csv": "f4625cf82596a8b6a1033c9c5f6e1f6a2030eb0b747b8aaac0bdd161a6b6ec4a",
             "valuation.csv": "62654a76819e33f09bb5bc410ca4e141553dcce51e32d30ef7963133bb7a153c",
         }
@@ -31,10 +31,10 @@ class ExportTests(unittest.TestCase):
             export.Counter(k[0] for k in lookup),
             {
                 "accounting": 23,
-                "civil_law": 46,
-                "appraisal_practice": 50,
+                "civil_law": 48,
+                "appraisal_practice": 48,
                 "appraisal_law": 71,
-                "compensation_law": 49,
+                "compensation_law": 52,
             },
         )
         self.assertEqual(set(self.files), set(legacy) | {"manifest.json"})
@@ -52,7 +52,7 @@ class ExportTests(unittest.TestCase):
                     self.assertEqual(row[-6:], lookup.get(key, [""] * 6))
                 data = export.encode([header[:-6], *(row[:-6] for row in rows)])
             self.assertEqual(hashlib.sha256(data).hexdigest(), digest, name)
-        self.assertEqual(len(keys), 431)
+        self.assertEqual(len(keys), 434)
         self.assertFalse(lookup.keys() - keys)
 
     def test_topic_level_basis_and_sections(self):
@@ -69,6 +69,72 @@ class ExportTests(unittest.TestCase):
             if subject == "appraisal_law" and topic in expected:
                 self.assertEqual(fields[3], expected.pop(topic))
         self.assertFalse(expected)
+
+    def test_statute_areas(self):
+        import csv
+        from collections import defaultdict
+
+        areas = defaultdict(set)
+        for row in csv.DictReader(self.files["first.csv"].decode().splitlines()[1:]):
+            if row["major"] in ("민사특별법", "도시정비법/소규모주택정비법"):
+                areas[row["subject"], row["major"]].add(row["authority"])
+                self.assertTrue(row["source_url"].startswith("https://www.law.go.kr/"))
+        self.assertEqual(
+            areas["civil_law", "민사특별법"],
+            {
+                "집합건물의 소유 및 관리에 관한 법률",
+                "부동산 실권리자명의 등기에 관한 법률",
+                "가등기담보 등에 관한 법률",
+            },
+        )
+        self.assertEqual(
+            areas["appraisal_law", "도시정비법/소규모주택정비법"],
+            {
+                "도시 및 주거환경정비법",
+                "빈집 및 소규모주택 정비에 관한 특례법",
+            },
+        )
+        self.assertNotIn(
+            "정비사업·환지와 청산금", self.files["second_topics.csv"].decode()
+        )
+
+    def test_renewal_and_replotting(self):
+        import csv
+
+        topics = list(
+            csv.DictReader(self.files["second_topics.csv"].decode().splitlines()[1:])
+        )
+        for topic, years in {
+            "정비사업평가": {21, 22, 25, 34},
+            "환지와 청산금": {35, 37},
+            "경매평가": {24, 26, 36},
+        }.items():
+            self.assertEqual(
+                {
+                    int(row["round"])
+                    for row in topics
+                    if row["subject"] == "appraisal_practice"
+                    and row["minor"] == topic
+                    and int(row["questions"])
+                    and int(row["round"]) <= 37
+                },
+                years,
+            )
+        renewal = [
+            r
+            for r in topics
+            if r["subject"] == "compensation_law"
+            and r["major"] == "도시 및 주거환경정비법"
+            and int(r["round"]) <= 37
+        ]
+        self.assertEqual(
+            [
+                sum(int(r[k] or 0) for r in renewal)
+                for k in ("questions", "subquestions", "known_points")
+            ],
+            [2, 4, 50],
+        )
+        self.assertTrue(all(r["authority"] == r["major"] for r in renewal))
 
     def test_invalid_crosswalk(self):
         with tempfile.TemporaryDirectory() as tmp:
