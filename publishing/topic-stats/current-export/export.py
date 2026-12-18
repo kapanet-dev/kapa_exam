@@ -11,7 +11,7 @@ import runpy
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
-SOURCE = "44994444c7feea2967f5bf4be9a22d62490242d7"
+SOURCE = "ff598c4e5572dc88b5cf58d05d513121c67ef260"
 ROUNDS = range(19, 38)
 HEADER = "# SPDX-License-Identifier: AGPL-3.0-only\n"
 
@@ -120,7 +120,7 @@ def bundle():
     pending_by_subject = {
         "appraisal_practice": {33: 10},
         "appraisal_theory": {},
-        "compensation_law": {27: 10, 30: 15},
+        "compensation_law": {},
     }
     for subject, amounts in pending_by_subject.items():
         for r in range(19, 25):
@@ -130,7 +130,7 @@ def bundle():
             pending = amounts.get(r, 0)
             require(totals[subject, r, "known_points"] == 100 - pending
                     and totals[subject, r, "unallocated_points"] == pending, (subject, r))
-    for metric, expected in (("known_points", 3865), ("unallocated_points", 35)):
+    for metric, expected in (("known_points", 3890), ("unallocated_points", 10)):
         require(sum(v for (_, _, m), v in totals.items() if m == metric) == expected, metric)
     files["categories.csv"] = encode([["subject", "category", "metric", "total"],
                                       *[(*k, categories[k]) for k in sorted(categories)]])

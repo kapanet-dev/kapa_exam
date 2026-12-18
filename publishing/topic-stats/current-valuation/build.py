@@ -58,9 +58,8 @@ def check(ok, key):
 def historical(subject, matrix):
     groups = {
         P: {"B": "comparison income investigation reconcile mass review",
-            "A": "buildings factory forest", "C": "comp-land",
-            "P": "auction development-charge disclosure investment renewal security",
-            "?": "damage"},
+            "A": "buildings factory forest damage", "C": "comp-land",
+            "P": "auction development-charge disclosure investment renewal security"},
         T: {"X": "advisory statistics", "A": "asset securities",
             "D": "comparison income", "R": "data", "V": "formation highest types",
             "M": "market-analysis market-finance",
@@ -75,8 +74,8 @@ def historical(subject, matrix):
                 topic = x["minor_id"].split("-", 2)[2]
                 counts[lookup[topic]] += int(x["count"])
         check(counts.total() == expected, (subject, r))
-        for code in ("BPAC?" if subject == P else "FVMDRPAX"):
-            yield [subject, r, NAMES.get(code, "미확정"), counts[code]]
+        for code in ("BPAC" if subject == P else "FVMDRPAX"):
+            yield [subject, r, NAMES[code], counts[code]]
 
 
 def build():

@@ -28,9 +28,9 @@ class ExportTests(unittest.TestCase):
                 self.assertEqual(counts["compensation_law", "subquestions"], 127)
                 self.assertEqual(counts["appraisal_law", "questions"], 760)
                 self.assertEqual(counts["appraisal_practice", "unallocated_points"], 10)
-                self.assertEqual(counts["compensation_law", "known_points"], 1275)
-                self.assertEqual(counts["compensation_law", "unallocated_points"], 25)
-                self.assertEqual(sum(n for (_, m), n in counts.items() if m == "known_points"), 3865)
+                self.assertEqual(counts["compensation_law", "known_points"], 1300)
+                self.assertEqual(counts["compensation_law", "unallocated_points"], 0)
+                self.assertEqual(sum(n for (_, m), n in counts.items() if m == "known_points"), 3890)
             for row in export.rows(root / "valuation.csv"):
                 if int(row["round"]) < 25:
                     self.assertFalse(row["subquestions"] or row["known_points"] or row["unallocated_points"])
@@ -62,5 +62,5 @@ class ExportTests(unittest.TestCase):
             else:
                 self.assertFalse(row["unallocated_points"])
                 known[r] += int(row["known_points"])
-        self.assertEqual(pending, {r: {27: 10, 30: 15}.get(r, 0) for r in range(25, 38)})
+        self.assertEqual(pending, {r: 0 for r in range(25, 38)})
         self.assertEqual(known, {r: 100 - n for r, n in pending.items()})
