@@ -11,6 +11,23 @@ class ExportTests(unittest.TestCase):
     def setUpClass(cls):
         cls.files = export.bundle()
 
+    def test_second_details(self):
+        import csv
+        def read(name):
+            return list(csv.DictReader(self.files[name].decode().splitlines()[1:]))
+        items = read("second_items.csv")
+        self.assertEqual(len({r["id"] for r in items}), len(items))
+        self.assertTrue(all(25 <= int(r["round"]) <= 37 and r["minor"] and r["detail"] for r in items))
+        self.assertEqual(export.Counter(r["unit"] for r in items), {"questions": 156, "subquestions": 323})
+        self.assertEqual(sum(int(r["points"] or 0) for r in items), 3890)
+        self.assertTrue(all(not r["points"] for r in items if r["unit"] == "questions"))
+        topics = read("second_topics.csv")
+        self.assertEqual(sum(int(r["questions"]) for r in topics), 229)
+        self.assertEqual(sum(int(r["subquestions"] or 0) for r in topics), 323)
+        self.assertTrue(all(not r["subquestions"] and not r["known_points"]
+                            for r in topics if int(r["round"]) < 25))
+        self.assertEqual(sum(int(r["known_points"] or 0) for r in topics), 3890)
+
     def test_lock(self):
         self.assertEqual(self.files["manifest.json"], (export.HERE / "expected.txt").read_bytes().removeprefix(export.HEADER.encode()))
 
