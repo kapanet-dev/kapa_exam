@@ -52,6 +52,11 @@ class CurrentStats(unittest.TestCase):
         for number, exam in enumerate(stats.BASES, 1):
             original = (SCRIPT.parent / f"release-v3/dataset_card_{number}.md").read_bytes()
             text = stats.card(original, exam, "source", common).decode()
+            for line_no, line in enumerate(text.splitlines(), 1):
+                self.assertNotIn("~", line, f"{exam}:{line_no} {line}")
+            for span in ("제19회부터 제37회까지", "제25회부터 제37회까지",
+                         "제19회부터 제24회까지", "제27회부터 제37회까지"):
+                self.assertIn(span, text)
             for stale in ("구법", ".svg", "stats/REPORT", "주제 분류와 회차별 통계",
                           "Topic statistics", "0.1.1"):
                 self.assertNotIn(stale, text)
