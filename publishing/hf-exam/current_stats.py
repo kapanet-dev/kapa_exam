@@ -1,0 +1,191 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+"""Offline paired HF staging. No upload or repository credentials."""
+import argparse
+import csv
+import hashlib
+import json
+from pathlib import Path
+import stat
+
+GENERATOR = "7f4b7c286bd712fe753cb3e84731458fc469e301"
+MANIFEST = "e90b917d3e0b81914278bce30b9e4234c3741c268f23e21e6589bd7c4eab6e35"
+BASES = {
+    "1st": ("491779036a96755e532bc79ce7b72263db93cf8d",
+            "4483ba76865ed5fdcb5b4595b8f4f442aec992e9a61bd9910876526bfdce6790"),
+    "2nd": ("6bc2f1b5353e09b7096c30261b9db53a95cbad41",
+            "7ec35f0c8dadedae6964044012db3f285d8f8a80f009e44b1c1b691523c673c3"),
+}
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def check(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def regular(path, directory=False):
+    info = path.lstat()
+    kind = stat.S_ISDIR if directory else stat.S_ISREG
+    check(kind(info.st_mode) and not getattr(info, "st_file_attributes", 0) &
+          stat.FILE_ATTRIBUTE_REPARSE_POINT, path)
+
+
+def inventory(root, names):
+    """Check exact case, even on Windows. Reject links and empty extra folders."""
+    regular(root, True)
+    for entry in root.iterdir():
+        if entry.name in names:
+            regular(entry)
+            names.remove(entry.name)
+        else:
+            prefix = entry.name + "/"
+            children = {n for n in names if n.startswith(prefix)}
+            check(children, entry)
+            inventory(entry, {n[len(prefix):] for n in children})
+            names.difference_update(children)
+    check(not names, sorted(names))
+
+
+def pinned(root, name, sha):
+    regular(root, True)
+    regular(root / name)
+    raw = (root / name).read_bytes()
+    check(digest(raw) == sha, name)
+    hashes = json.loads(raw)["sha256" if name == "manifest.json" else "file_sha256"]
+    inventory(root, {name, *hashes})
+    files = {name: raw}
+    for key, expected in hashes.items():
+        files[key] = (root / key).read_bytes()
+        check(digest(files[key]) == expected, key)
+    return files
+
+
+SUBJECTS = {
+    "1st": {"accounting": "회계학", "appraisal_law": "부동산관계법규",
+            "civil_law": "민법", "economics": "경제학원론", "real_estate": "부동산학원론"},
+    "2nd": {"appraisal_practice": "감정평가실무", "appraisal_theory": "감정평가이론",
+            "compensation_law": "감정평가 및 보상법규"},
+}
+
+
+def area_tables(common, exam):
+    def rows(name):
+        return csv.DictReader(common[name].decode().splitlines()[1:])
+
+    labels = {(r["subject"], r["major_id"]): r["major"] for r in rows("first.csv")}
+    groups = {subject: {} for subject in SUBJECTS[exam]}
+    for row in rows("categories.csv"):
+        subject = row["subject"]
+        if subject in groups:
+            values = groups[subject].setdefault(row["category"], {})
+            values[row["metric"]] = row["total"]
+
+    metrics = {"questions": "문항 수"}
+    if exam == "2nd":
+        metrics = {"questions": "대문항 수", "subquestions": "소문항 수",
+                   "known_points": "확인 배점", "unallocated_points": "미배분 배점"}
+    lines = ["## 현행법 기준 영역별 합계", ""]
+    for subject, title in SUBJECTS[exam].items():
+        check(groups[subject], subject)
+        lines.extend([f"### {title}", "", "| 영역 | " + " | ".join(metrics.values()) + " |",
+                      "|---|" + "---:|" * len(metrics)])
+        for category, values in groups[subject].items():
+            label = labels[subject, category] if exam == "1st" else category
+            cells = [values.get(metric, "") for metric in metrics]
+            lines.append("| " + " | ".join([label, *cells]) + " |")
+        lines.append("")
+    return "\n".join(lines)
+
+
+def card(original, exam, source, common):
+    url = f"https://huggingface.co/datasets/kapanet-dev/kapa-exam-{exam}/resolve/main/stats/current"
+    labels = {"first.csv": "1차 5과목", "valuation.csv": "2차 실무·이론",
+              "second_topics.csv": "2차 영역·주제별 회차 통계", "second_items.csv": "2차 문항별 분류와 세부 쟁점",
+              "admin_topics.csv": "행정법 세부주제 대응표(빈도 제외)",
+              "law.csv": "2차 보상법규", "categories.csv": "분류별 합계",
+              "totals.csv": "회차별 합계", "manifest.json": "SHA-256 목록"}
+    links = " · ".join(f"[{label}]({url}/{name})" for name, label in labels.items())
+    intro = f"""## 최신 분류 통계 다운로드 (스키마 3)
+
+{links}
+
+두 시험 저장소의 `stats/current/`는 같은 집계입니다. 한 곳에서 한 번만 받으세요.
+1차는 문항 수, 2차는 대문항과 소문항을 따로 봅니다. 2차 세부 주제별 대문항은 19~37회, 소문항·확인 배점과 문항별 분류는 25~37회를 제공합니다. 19~24회 법규 소문항은 영역별 합계만 있습니다.
+제25~37회 2차 배점은 확인 3,890점과 미배분 10점입니다. 빈칸은 값 없음이며 0과 구별합니다.
+
+[생성기와 열 설명](https://github.com/kapanet-dev/kapa_exam/tree/{GENERATOR}/publishing/topic-stats/current-export)
+· 입력 커밋 `{source}`. 재현할 때는 같은 HF 커밋에서 아홉 파일을 받고 manifest와 대조하세요.
+
+현행 통계는 `categories.csv`의 전체 기간 합계이며 1차 영역명은 `first.csv` 기준입니다.
+부동산학원론은 제27~37회, 나머지 과목은 제19~37회입니다. 소문항과 배점은 제25~37회만 집계합니다.
+현행법 분류는 학습용 편집 기준입니다. 원문은 출제 당시 기준을 유지합니다.
+Parquet 주제 열과 통계 설정은 동결된 분류이므로 현행 CSV와 합산하지 마세요.
+동결판 설명은 [보관 카드](v3/README.md)에서 확인하세요.
+
+Current tables use the CSV classification. Parquet topic labels remain frozen.
+
+{area_tables(common, exam)}
+"""
+    text = original.decode()
+    start = text.index("## 주제 분류와 회차별 통계")
+    resume = text.index("## 불러오기", start)
+    end = text.index("## 주제별 출제 통계 / Topic statistics", resume)
+    text = (text[:start] + text[resume:end]).rstrip() + "\n"
+    text = text.replace("reviewed topic labels (taxonomy 0.1.1) and per-round topic statistics",
+                        "frozen Parquet topic labels and separate current CSV statistics")
+    return text.replace("## 대상과 용도", intro + "## 대상과 용도", 1).encode()
+
+
+def assemble(base, current):
+    common = pinned(current, "manifest.json", MANIFEST)
+    source = json.loads(common["manifest.json"])["source_commit"]
+    regular(base, True)
+    result = {}
+    for exam, (revision, sha) in BASES.items():
+        folder = "output-" + exam
+        files = pinned(base / folder, "provenance.json", sha)
+        original = files.pop("provenance.json")
+        provenance = json.loads(original)
+        files["v3/provenance.json"] = original
+        files["v3/README.md"] = files["README.md"]
+        files["README.md"] = card(files["README.md"], exam, source, common)
+        files.update({"stats/current/" + k: v for k, v in common.items()})
+        provenance["current_stats"] = dict(generator_commit=GENERATOR, source_commit=source,
+                                           schema=3, manifest_sha256=MANIFEST, base_revision=revision)
+        provenance["file_sha256"] = {k: digest(v) for k, v in files.items()}
+        files["provenance.json"] = (json.dumps(provenance, ensure_ascii=False,
+                                               indent=2, sort_keys=True) + "\n").encode()
+        result.update({folder + "/" + k: v for k, v in files.items()})
+    return result
+
+
+def verify(root, files):
+    inventory(root, set(files))
+    for name, data in files.items():
+        check((root / name).read_bytes() == data, name)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("base", type=Path)
+    parser.add_argument("current", type=Path)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--build", type=Path)
+    mode.add_argument("--verify", type=Path)
+    args = parser.parse_args()
+    files = assemble(args.base, args.current)
+    if args.build:
+        args.build.mkdir()
+        for name, data in files.items():
+            path = args.build / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            with path.open("xb") as stream:
+                stream.write(data)
+    verify(args.build or args.verify, files)
+
+
+if __name__ == "__main__":
+    main()
