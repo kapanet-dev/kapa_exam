@@ -1,0 +1,1 @@
+- Pin the shared Codex gate to 9ebe2b5 to require Dependabot review and grant read access to contents and issues.
