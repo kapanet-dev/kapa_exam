@@ -23,7 +23,7 @@ concurrency:
 jobs:
   # Former kapa_edu_1 `changes` job: ledger-only PR detection from the exact merge tree.
   first-pr-impact:
-    if: github.event_name == 'pull_request'
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
@@ -50,6 +50,7 @@ jobs:
   # Repository-level and shared/ checks; always run in full (offline, seconds), except the
   # path-selected segmenter tests below.
   shared:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
@@ -62,6 +63,10 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
+      - name: Check changed Python sources with Ruff
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before || 'HEAD^' }}
+        run: bash tools/ruff-changed.sh "$BASE"
       - name: Check SPDX headers
         run: python3 -I -B tools/validate.py
       - name: Verify current statistics and both Git pins
@@ -131,7 +136,7 @@ jobs:
   # Former kapa_edu_1 `offline-checks`, run from first/ (the old repository root).
   first:
     needs: first-pr-impact
-    if: ${{ !cancelled() }}
+    if: ${{ !cancelled() && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository) }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
@@ -198,6 +203,7 @@ jobs:
 
   # Former kapa_edu_2 `offline-checks`, run from second/ (the old repository root).
   second:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:

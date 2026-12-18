@@ -43,3 +43,27 @@
 **Live state.** This repository is the canonical edit source for the 1st- and 2nd-stage appraiser exam materials: `first/`, `second/`, `shared/` and `publishing/`. Make changes, issues and pull requests here. The materials were moved here from the former repositories kapa_edu_1 (1st stage) and kapa_edu_2 (2nd stage), which have been removed; [`shared/provenance/legacy-map.json`](shared/provenance/legacy-map.json) records the old-to-new path mapping. Exam IDs (`edu/1/...`, `edu/2/...`) and the Hugging Face dataset IDs (`kapanet-dev/kapa-exam-1st`, `kapanet-dev/kapa-exam-2nd`) are unchanged.
 
 **Basis dates.** Original questions keep the wording and official answer as set at the exam and may differ from current law and standards. Revised questions (1st stage only) follow the latest law, precedents and standards as of their revision date (the ledger's `as_of`); later changes may not be reflected. All 2nd-stage questions are originals. See [first/revised/README.md](first/revised/README.md#원본과-개정-문항의-기준-시점).
+
+## 변경된 Python 검사
+
+Python 3.12(venv·pip), Git과 Bash 4.4 이상에서 저장소 루트 기준으로 실행합니다.
+Windows에서는 Git Bash를 사용합니다. 변경을 커밋하고 최신 origin/main을 반영한 뒤 실행하세요.
+
+```bash
+bash tools/ruff-changed.sh origin/main
+bash tools/smoke-ruff.sh
+```
+
+첫 명령은 기준 커밋과 HEAD 사이에서 추가·수정된 수기 Python 파일 전체를 검사합니다.
+이름 변경은 새 경로를 검사하며 삭제와 미추적 파일은 제외합니다. 선택 파일에 미커밋 변경이 있거나
+기준 커밋이 없으면 실패합니다. CI의 shared 작업은 PR 병합 트리와 base SHA, main 푸시와
+직전 SHA, 수동 실행과 HEAD^를 각각 비교합니다. 포크 PR은 코드 실행 작업을 건너뛰므로
+필수 validate가 실패합니다. 워크플로 자체를 바꾸는 외부 기여는 저장소 승인 정책으로도 통제해야 합니다.
+
+대상이 있을 때만 임시 환경에 고정된 Ruff 휠을 설치해 check와 format --check를 실행합니다.
+두 검사 모두 자동 수정 없이 실행하며 저장소 설정을 읽지 않습니다. 두 번째 명령은 임시 Git 저장소에서
+제외·삭제·무변경, 정상 파일, 미사용 import와 형식 오류를 검증합니다.
+
+다른 저장소에서는 tools/ruff-changed.sh의 paths 목록을 해당 수기 경로로 교체합니다.
+여기서는 루트·시험별·공용 도구와 pipeline, 게시 도구 및 현행 통계 코드를 포함합니다.
+시험 원문·대장·생성 자료·동결 subq 및 release-v*는 범위 밖입니다. 대장 내용 검증은 별도로 유지합니다.
