@@ -12,10 +12,19 @@ HERE = Path(__file__).resolve().parent
 GROUP = runpy.run_path(str(HERE.parent / "group_points.py"))
 ROOT = HERE.parents[2]
 ROUNDS = range(19, 38)
-LAWS = dict(토="토지보상법", 공="부동산 가격공시에 관한 법률",
-            감="감정평가 및 감정평가사에 관한 법률", 기="행정기본법",
-            절="행정절차법", 소="행정구제법(행정소송법)", 심="행정구제법(행정심판법)",
-            배="국가배상법", 일="행정법 일반", 외="기타·대응 보류")
+LAWS = dict(
+    토="토지보상법",
+    도="도시 및 주거환경정비법",
+    공="부동산 가격공시에 관한 법률",
+    감="감정평가 및 감정평가사에 관한 법률",
+    기="행정기본법",
+    절="행정절차법",
+    소="행정구제법(행정소송법)",
+    심="행정구제법(행정심판법)",
+    배="국가배상법",
+    일="행정법 일반",
+    외="기타·대응 보류",
+)
 
 
 def render(rows):
@@ -32,7 +41,11 @@ MIXED = "혼합미배분"
 def printed(text, span, expected):
     start, end = span
     matches = list(re.finditer(r"(\d+)\s*점", text[start:end]))
-    if not 0 <= start < end <= len(text) or len(matches) != 1 or matches[0][1] != expected:
+    if (
+        not 0 <= start < end <= len(text)
+        or len(matches) != 1
+        or matches[0][1] != expected
+    ):
         raise ValueError("printed points")
     return int(expected), text.count("\n", 0, start + matches[0].start()) + 1
 
@@ -93,10 +106,30 @@ def build():
             for number, value in zip(range(19, 25), row[2:], strict=True):
                 counts[unit][number, code] = int(value)
     leaves = Counter()
-    evidence = [["source", "question_law", "leaf_id", "leaf_law", "anchor", "lines", "question_issue"]]
+    evidence = [
+        [
+            "source",
+            "question_law",
+            "leaf_id",
+            "leaf_law",
+            "anchor",
+            "lines",
+            "question_issue",
+        ]
+    ]
     scores, totals = Counter(), Counter()
-    audit = [["leaf_id", "source", "question_line", "question_points", "points_line",
-              "origin", "points", "bucket"]]
+    audit = [
+        [
+            "leaf_id",
+            "source",
+            "question_line",
+            "question_points",
+            "points_line",
+            "origin",
+            "points",
+            "bucket",
+        ]
+    ]
     seen = set()
     for item in items:
         key = item["question_id"] or ""
@@ -111,37 +144,78 @@ def build():
         codes, anchors, issue = review.pop(key)
         path = "second/" + item["source_path"]
         text = (ROOT / path).read_text("utf8")
-        if path != f"second/{key}.tex" or hashlib.sha256(text.encode()).hexdigest() != item["source_sha256"]:
+        if (
+            path != f"second/{key}.tex"
+            or hashlib.sha256(text.encode()).hexdigest() != item["source_sha256"]
+        ):
             raise ValueError(path)
-        total, line = printed(text, item["question_points_evidence"], item["question_points"])
+        total, line = printed(
+            text, item["question_points_evidence"], item["question_points"]
+        )
         totals[number] += total
         subtotal = 0
         counts["questions"][number, codes[0]] += 1
         nodes = [n for n in item["nodes"] if n["kind"] == "leaf"]
         buckets = {}
-        for node, code, anchor in zip(nodes, codes[1:], anchors.split(","), strict=True):
+        for node, code, anchor in zip(
+            nodes, codes[1:], anchors.split(","), strict=True
+        ):
             if not node["id"].startswith(key + "#"):
                 raise ValueError("leaf outside question")
             if node["kind"] != "leaf" or node["id"] in seen:
                 raise ValueError(key)
             seen.add(node["id"])
             leaves[number] += 1
-            lines = [str(text.count("\n", 0, i + text[i:j].index(anchor)) + 1)
-                     for i, j in node["demand_spans"] if anchor and anchor in text[i:j]]
+            lines = [
+                str(text.count("\n", 0, i + text[i:j].index(anchor)) + 1)
+                for i, j in node["demand_spans"]
+                if anchor and anchor in text[i:j]
+            ]
             if not lines:
                 raise ValueError((key, anchor))
             counts["subquestions"][number, code] += 1
-            evidence.append([path, LAWS[codes[0]], node["id"], LAWS[code], anchor, "|".join(lines), issue])
+            evidence.append(
+                [
+                    path,
+                    LAWS[codes[0]],
+                    node["id"],
+                    LAWS[code],
+                    anchor,
+                    "|".join(lines),
+                    issue,
+                ]
+            )
             bucket = MIXED if code == "외" else LAWS[code]
             buckets[node["id"]] = bucket
             if node["points"] is None:
-                audit.append([node["id"], path, line, total, "", node["points_origin"], "", bucket])
+                audit.append(
+                    [
+                        node["id"],
+                        path,
+                        line,
+                        total,
+                        "",
+                        node["points_origin"],
+                        "",
+                        bucket,
+                    ]
+                )
                 continue
             points, point_line = leaf_points(text, item, node)
             scores[number, bucket] += points
             subtotal += points
-            audit.append([node["id"], path, line, total, point_line,
-                          node["points_origin"], points, bucket])
+            audit.append(
+                [
+                    node["id"],
+                    path,
+                    line,
+                    total,
+                    point_line,
+                    node["points_origin"],
+                    points,
+                    bucket,
+                ]
+            )
         for _, children, points, _ in GROUP["groups"](item, text):
             scores[number, GROUP["common"](children, buckets) or MIXED] += points
             subtotal += points
@@ -160,7 +234,13 @@ def build():
         totals = list(map(sum, zip(*(row[1:] for row in table[1:]))))
         if totals[:-1] != [baseline[r] for r in ROUNDS]:
             raise ValueError(unit)
-        result[unit + ".csv"] = render(table + [["before", *[baseline[r] for r in ROUNDS], sum(baseline.values())], ["after", *totals]])
+        result[unit + ".csv"] = render(
+            table
+            + [
+                ["before", *[baseline[r] for r in ROUNDS], sum(baseline.values())],
+                ["after", *totals],
+            ]
+        )
     return result
 
 

@@ -177,6 +177,50 @@ class Statistics(unittest.TestCase):
                 {f"{key}#q{i}": "보상평가" for i in range(1, count + 1)},
             )
 
+    def test_public_topics(self):
+        areas = {r[0]: r[2] for r in self.data["parents"][1]}
+        areas.update({r[0]: r[1] for r in self.data["leaves"][1]})
+        expected = {
+            "appraisal_practice/25/01": "정비사업평가",
+            "appraisal_practice/34/02": "정비사업평가",
+            "appraisal_practice/35/03": "환지와 청산금",
+            "appraisal_practice/37/04": "환지와 청산금",
+            "appraisal_theory/28/03": "정비사업의 종전·종후자산 평가",
+            "appraisal_theory/31/03": "정비사업의 종전·종후자산 평가",
+        }
+        for subject in (build.P, build.T):
+            path = build.HERE.parent / "second-details" / (subject + ".csv")
+            with path.open(encoding="utf8") as stream:
+                next(stream)
+                rows = list(csv.DictReader(stream))
+            self.assertCountEqual(
+                [r["id"] for r in rows],
+                [k for k in areas if k.startswith(subject + "/")],
+            )
+            assigned = {}
+            for row in rows:
+                key, topic = row["id"], row["topic"]
+                parent = key.split("#")[0]
+                self.assertEqual(
+                    assigned.setdefault(topic, areas[key]), areas[key], key
+                )
+                if parent in expected or topic in expected.values():
+                    self.assertEqual(topic, expected[parent], key)
+                    self.assertEqual(areas[key], "목적별")
+                if topic == "환지와 청산금":
+                    stage = (
+                        "환지확정처분조서"
+                        if parent.endswith("/35/03")
+                        else "환지예정지"
+                    )
+                    self.assertIn(stage, row["detail"])
+                if "청산금" in row["detail"]:
+                    self.assertIn(
+                        parent, {"appraisal_practice/35/03", "appraisal_practice/37/04"}
+                    )
+                if key == "appraisal_practice/37/01":
+                    self.assertEqual(topic, "소송평가")
+
     def test_decisions(self):
         parents = {x[0]: x[2] for x in self.data["parents"][1]}
         self.assertEqual(parents["appraisal_practice/35/01"], "보상평가")

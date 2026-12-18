@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 """Reproduce the public aggregate bundle without running a publication build."""
+
 import argparse
 from collections import Counter
 import csv
@@ -11,7 +12,7 @@ import runpy
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
-SOURCE = "d8a741b00b4854c35675823f77e3a8c8fa449e97"
+SOURCE = "9329b639550ab4765ae6c458ee63e992a0e97abe"
 ROUNDS = range(19, 38)
 HEADER = "# SPDX-License-Identifier: AGPL-3.0-only\n"
 
@@ -49,10 +50,26 @@ def rows(path):
 def tables():
     first = []
     for old in sorted((BASE / "out").glob("1-*-topic-matrix.csv")):
-        path = BASE / "current-first" / old.name if old.name.startswith("1-appraisal_law-") else old
+        path = (
+            BASE / "current-first" / old.name
+            if old.name.startswith(("1-appraisal_law-", "1-civil_law-"))
+            else old
+        )
         for row in rows(path):
-            first.append([row[k] for k in ("subject", "major_id", "major", "minor_id", "minor",
-                                          "round", "count")])
+            first.append(
+                [
+                    row[k]
+                    for k in (
+                        "subject",
+                        "major_id",
+                        "major",
+                        "minor_id",
+                        "minor",
+                        "round",
+                        "count",
+                    )
+                ]
+            )
     yield "first.csv", "subject major_id major minor_id minor round questions", first
 
     valuation = []
@@ -60,10 +77,22 @@ def tables():
         for row in rows(BASE / "current-valuation" / filename):
             value = row.get("known_or_unallocated_points", "")
             pending = row["major"] == "미배분"
-            valuation.append([row["subject"], row["major"], row["round"], row["parents"],
-                              row.get("leaves", ""), "" if pending else value,
-                              value if pending else ""])
-    yield "valuation.csv", "subject major round questions subquestions known_points unallocated_points", valuation
+            valuation.append(
+                [
+                    row["subject"],
+                    row["major"],
+                    row["round"],
+                    row["parents"],
+                    row.get("leaves", ""),
+                    "" if pending else value,
+                    value if pending else "",
+                ]
+            )
+    yield (
+        "valuation.csv",
+        "subject major round questions subquestions known_points unallocated_points",
+        valuation,
+    )
 
     law = {}
     for unit in ("questions", "subquestions"):
@@ -77,7 +106,9 @@ def tables():
         label = row["law"]
         if label in ("before", "after"):
             continue
-        require(sum(int(row[str(r)]) for r in range(25, 38)) == int(row["total"]), label)
+        require(
+            sum(int(row[str(r)]) for r in range(25, 38)) == int(row["total"]), label
+        )
         for r in range(25, 38):
             key = label, r
             require(key not in points, key)
@@ -88,10 +119,23 @@ def tables():
         known = "" if r < 25 or label == "기타·대응 보류" else points.pop((label, r))
         records.append(["compensation_law", label, r, *values, known, ""])
     for r in range(25, 38):
-        records.append(["compensation_law", "혼합미배분", r, "", "", "",
-                        points.pop(("혼합미배분", r))])
+        records.append(
+            [
+                "compensation_law",
+                "혼합미배분",
+                r,
+                "",
+                "",
+                "",
+                points.pop(("혼합미배분", r)),
+            ]
+        )
     require(not points, "unmatched law points")
-    yield "law.csv", "subject law round questions subquestions known_points unallocated_points", records
+    yield (
+        "law.csv",
+        "subject law round questions subquestions known_points unallocated_points",
+        records,
+    )
 
 
 def group_rows(labels):
@@ -108,7 +152,16 @@ def group_rows(labels):
         require(hashlib.sha256(raw).hexdigest() == q["source_sha256"], path)
         for key, children, score, line in rules["groups"](q, raw.decode()):
             allocation = rules["allocation"](children, labels)
-            yield [subject, int(year), key, "|".join(sorted(children)), score, path, line, *allocation]
+            yield [
+                subject,
+                int(year),
+                key,
+                "|".join(sorted(children)),
+                score,
+                path,
+                line,
+                *allocation,
+            ]
 
 
 def second_details(files):
@@ -128,7 +181,9 @@ def second_details(files):
         add(record["id"], record["major"])
     for record in rows(valuation / "leaves.csv"):
         add(record["id"], record["major"], record["points"])
-    scores = {row["leaf_id"]: row["points"] for row in rows(law / "points-evidence.csv")}
+    scores = {
+        row["leaf_id"]: row["points"] for row in rows(law / "points-evidence.csv")
+    }
     for record in rows(law / "evidence.csv"):
         leaf = record["leaf_id"]
         parent = leaf.split("#")[0]
@@ -144,11 +199,23 @@ def second_details(files):
         for record in rows(BASE / "second-details" / (subject + ".csv")):
             key, topic = record["id"], record["topic"]
             require(key in source and key.startswith(subject + "/"), key)
-            require(topic and topic == topic.strip() and topic[0] not in "=+-@" and
-                    not any(x in topic for x in ("구법", "미분류", "대응 보류", "<", ">", "\n")), topic)
+            require(
+                topic
+                and topic == topic.strip()
+                and topic[0] not in "=+-@"
+                and not any(
+                    x in topic for x in ("구법", "미분류", "대응 보류", "<", ">", "\n")
+                ),
+                topic,
+            )
             detail = record.get("detail", "")
-            require(detail and detail == detail.strip() and detail[0] not in "=+-@" and
-                    not any(x in detail for x in ("<", ">", "\n")), key)
+            require(
+                detail
+                and detail == detail.strip()
+                and detail[0] not in "=+-@"
+                and not any(x in detail for x in ("<", ">", "\n")),
+                key,
+            )
             major, points = source.pop(key)
             if topic == "행정입법":
                 require(major == "행정법 일반", key)
@@ -162,9 +229,12 @@ def second_details(files):
 
     labels = {row[2]: (row[4], row[5]) for row in items[1:] if row[3] == "subquestions"}
     groups = list(group_rows(labels))
-    files["group_points.csv"] = encode([
-        "subject round group_id child_ids points source source_line allocation major minor".split(),
-        *groups])
+    files["group_points.csv"] = encode(
+        [
+            "subject round group_id child_ids points source source_line allocation major minor".split(),
+            *groups,
+        ]
+    )
     area_only, mixed = Counter(), Counter()
     for subject, year, _, _, points, _, _, level, area, topic in groups:
         if level == "topic":
@@ -177,17 +247,26 @@ def second_details(files):
     # Only published round totals and topic matrices are used for earlier rounds.
     historical = runpy.run_path(str(valuation / "build.py"))["historical_area"]
     areas = {
-        "taking": "토지보상법", "adjudication": "토지보상법", "appeal": "토지보상법",
-        "livelihood": "토지보상법", "repurchase": "토지보상법",
-        "old-price": "부동산 가격공시에 관한 법률", "damages": "국가배상법",
-        "litigation": "행정구제법(행정소송법)", "acts": "행정구제법(행정소송법)",
-        "procedure": "행정법 일반", "compulsory-enforcement": "행정법 일반",
+        "taking": "토지보상법",
+        "adjudication": "토지보상법",
+        "appeal": "토지보상법",
+        "livelihood": "토지보상법",
+        "repurchase": "토지보상법",
+        "old-price": "부동산 가격공시에 관한 법률",
+        "damages": "국가배상법",
+        "litigation": "행정구제법(행정소송법)",
+        "acts": "행정구제법(행정소송법)",
+        "procedure": "행정법 일반",
+        "compulsory-enforcement": "행정법 일반",
         "sanctions": "감정평가 및 감정평가사에 관한 법률",
         "rulemaking": "감정평가 및 감정평가사에 관한 법률",
         "remedies": "감정평가 및 감정평가사에 관한 법률",
     }
-    names = {"old-price": "공시가격 결정과 불복", "procedure": "행정계획",
-             "compulsory-enforcement": "사실행위·대집행"}
+    names = {
+        "old-price": "공시가격 결정과 불복",
+        "procedure": "행정계획",
+        "compulsory-enforcement": "사실행위·대집행",
+    }
     for subject in subjects:
         for record in rows(BASE / "out" / ("2-" + subject + "-topic-matrix.csv")):
             year, n = int(record["round"]), int(record["count"])
@@ -200,14 +279,28 @@ def second_details(files):
             else:
                 major = historical(subject, code, record["minor"])
                 topic = "오염물건" if code == "damage" else record["minor"]
-            counts.setdefault((subject, major, topic, year), Counter())["questions"] += n
+                if subject == "appraisal_practice" and code in {"renewal", "auction"}:
+                    # The archived titles span multiple purposes. Match only reviewed rounds.
+                    topic = {
+                        ("renewal", 21): "정비사업평가",
+                        ("renewal", 22): "정비사업평가",
+                        ("auction", 24): "경매평가",
+                    }[code, year]
+            counts.setdefault((subject, major, topic, year), Counter())[
+                "questions"
+            ] += n
 
     fields = ["questions", "subquestions", "known_points"]
     detail = [["subject", "major", "minor", "round", *fields]]
     actual, expected = Counter(), Counter()
     for key, values in sorted(counts.items()):
         subject, major, _, year = key
-        detail.append([*key, *(values[m] if year >= 25 or m == "questions" else "" for m in fields)])
+        detail.append(
+            [
+                *key,
+                *(values[m] if year >= 25 or m == "questions" else "" for m in fields),
+            ]
+        )
         for m in fields:
             actual[subject, major, year, m] += values[m]
     for name in ("valuation.csv", "law.csv"):
@@ -215,9 +308,13 @@ def second_details(files):
             year = int(row["round"])
             for m in fields:
                 if year >= 25 or m == "questions":
-                    expected[row["subject"], row.get("major") or row.get("law"), year, m] += int(row[m] or 0)
+                    expected[
+                        row["subject"], row.get("major") or row.get("law"), year, m
+                    ] += int(row[m] or 0)
     actual.update(area_only)
-    require(expected == actual, ("detail mismatch", expected - actual, actual - expected))
+    require(
+        expected == actual, ("detail mismatch", expected - actual, actual - expected)
+    )
     files["second_items.csv"] = encode(items)
     files["second_topics.csv"] = encode(detail)
     return mixed
@@ -276,8 +373,14 @@ def bundle():
                     categories[key[0], key[1], metric] += int(value)
                     totals[key[0], int(key[-1]), metric] += int(value)
         files[name] = encode([fields, *records])
-    for subject in ("accounting", "appraisal_law", "civil_law", "economics", "real_estate"):
-        for r in (range(27, 38) if subject == "real_estate" else ROUNDS):
+    for subject in (
+        "accounting",
+        "appraisal_law",
+        "civil_law",
+        "economics",
+        "real_estate",
+    ):
+        for r in range(27, 38) if subject == "real_estate" else ROUNDS:
             require(totals[subject, r, "questions"] == 40, (subject, r))
     mixed = second_details(files)
     for subject in ("appraisal_practice", "appraisal_theory", "compensation_law"):
@@ -286,29 +389,55 @@ def bundle():
                 require((subject, r, metric) not in totals, (subject, r, metric))
         for r in range(25, 38):
             pending = mixed[subject, r]
-            require(totals[subject, r, "known_points"] == 100 - pending
-                    and totals[subject, r, "unallocated_points"] == pending, (subject, r))
-    for metric, expected in (("known_points", 3900 - mixed.total()), ("unallocated_points", mixed.total())):
-        require(sum(v for (_, _, m), v in totals.items() if m == metric) == expected, metric)
-    files["categories.csv"] = encode([["subject", "category", "metric", "total"],
-                                      *[(*k, categories[k]) for k in sorted(categories)]])
-    files["totals.csv"] = encode([["subject", "round", "metric", "total"],
-                                  *[(*key, totals[key]) for key in sorted(totals)]])
+            require(
+                totals[subject, r, "known_points"] == 100 - pending
+                and totals[subject, r, "unallocated_points"] == pending,
+                (subject, r),
+            )
+    for metric, expected in (
+        ("known_points", 3900 - mixed.total()),
+        ("unallocated_points", mixed.total()),
+    ):
+        require(
+            sum(v for (_, _, m), v in totals.items() if m == metric) == expected, metric
+        )
+    files["categories.csv"] = encode(
+        [
+            ["subject", "category", "metric", "total"],
+            *[(*k, categories[k]) for k in sorted(categories)],
+        ]
+    )
+    files["totals.csv"] = encode(
+        [
+            ["subject", "round", "metric", "total"],
+            *[(*key, totals[key]) for key in sorted(totals)],
+        ]
+    )
     # Reference taxonomy only. Never add topic rows to frequency counters.
     topics = BASE / "current-law" / "admin_topics.csv"
     files["admin_topics.csv"] = topics.read_text(encoding="utf8").encode()
     append_crosswalk(files, crosswalk(HERE / "toc.csv"))
-    manifest = {"schema": 4, "source_commit": SOURCE,
-                "sha256": {k: hashlib.sha256(v).hexdigest() for k, v in files.items()}}
-    files["manifest.json"] = (json.dumps(manifest, sort_keys=True, indent=2) + "\n").encode()
+    manifest = {
+        "schema": 4,
+        "source_commit": SOURCE,
+        "sha256": {k: hashlib.sha256(v).hexdigest() for k, v in files.items()},
+    }
+    files["manifest.json"] = (
+        json.dumps(manifest, sort_keys=True, indent=2) + "\n"
+    ).encode()
     return files
 
 
 def verify(folder, files):
-    require(not folder.is_symlink() and {p.name for p in folder.iterdir()} == files.keys(), "file set")
+    require(
+        not folder.is_symlink() and {p.name for p in folder.iterdir()} == files.keys(),
+        "file set",
+    )
     for name, data in files.items():
         path = folder / name
-        require(not path.is_symlink() and path.is_file() and path.read_bytes() == data, name)
+        require(
+            not path.is_symlink() and path.is_file() and path.read_bytes() == data, name
+        )
 
 
 def main():
@@ -318,7 +447,11 @@ def main():
     mode.add_argument("--verify", type=Path)
     args = parser.parse_args()
     files = bundle()
-    require(files["manifest.json"] == (HERE / "expected.txt").read_bytes().removeprefix(HEADER.encode()), "source or totals drift")
+    require(
+        files["manifest.json"]
+        == (HERE / "expected.txt").read_bytes().removeprefix(HEADER.encode()),
+        "source or totals drift",
+    )
     if args.build:
         args.build.mkdir()
         for name, data in files.items():
