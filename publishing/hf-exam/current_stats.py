@@ -7,8 +7,8 @@ import json
 from pathlib import Path
 import stat
 
-GENERATOR = "7f4b7c286bd712fe753cb3e84731458fc469e301"
-MANIFEST = "85b9bccfc2987b7d90573cfaecf9e5b21aedf79187c545d0bd7e8f563efd062b"
+GENERATOR = "6a7f52ae79a38eeaa6a6bb608ce1e8f9011eb1ba"
+MANIFEST = "fc3ec8e25904573b83b934d4f1f7c9acb72319df28b5ed63f04579f975728f7d"
 BASES = {
     "1st": ("491779036a96755e532bc79ce7b72263db93cf8d",
             "4483ba76865ed5fdcb5b4595b8f4f442aec992e9a61bd9910876526bfdce6790"),
