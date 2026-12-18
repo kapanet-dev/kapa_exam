@@ -64,3 +64,19 @@ class ExportTests(unittest.TestCase):
                 known[r] += int(row["known_points"])
         self.assertEqual(pending, {r: 0 for r in range(25, 38)})
         self.assertEqual(known, {r: 100 - n for r, n in pending.items()})
+
+class AdminTopics(unittest.TestCase):
+    def test_reference_and_counts(self):
+        import csv
+        files = export.bundle()
+        def read(name):
+            return list(csv.DictReader(files[name].decode().splitlines()[1:]))
+        topics = read("admin_topics.csv")
+        self.assertEqual(list(topics[0]), ["law", "category", "topic", "criterion"])
+        self.assertEqual(len(topics), 18)
+        self.assertEqual({r["topic"] for r in topics if r["law"] == "행정기본법"},
+                         set("신뢰보호/평등의 원칙/권한남용금지 원칙/법치행정/비례/성실의무/부당결부금지".split("/")))
+        for label, q, s in [("행정법 일반", "000101", "002201"), ("기타·대응 보류", "000000", "000000")]:
+            rows = [r for r in read("law.csv") if r["law"] == label and int(r["round"]) <= 24]
+            self.assertEqual("".join(r["questions"] for r in rows), q)
+            self.assertEqual("".join(r["subquestions"] for r in rows), s)
