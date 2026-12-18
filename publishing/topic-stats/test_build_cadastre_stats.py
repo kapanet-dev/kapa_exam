@@ -5,7 +5,7 @@ from copy import deepcopy
 import unittest
 
 from build_cadastre_stats import (
-    CADASTRE, HISTORICAL, REPO, UNMAPPED, load_inputs, statistics, validate_revision,
+    CADASTRE, HISTORICAL, REPO, UNMAPPED, audit_rows, load_inputs, statistics, validate_revision,
 )
 
 
@@ -46,6 +46,25 @@ class CadastreStatisticsTests(unittest.TestCase):
             moved = before.get((round_no, historical_area, HISTORICAL), 0)
             self.assertEqual(cadastre_counts[round_no] - before.get((round_no, CADASTRE, ""), 0), moved)
         self.assertEqual(self.assignments["appraisal_law/19/33"], HISTORICAL)
+
+    def test_audit_reconciles_with_statistics(self):
+        mappings = self.validate(self.registry)
+        rows = list(audit_rows(self.registry, self.assignments, self.areas, mappings))
+        self.assertCountEqual([r[0] for r in rows], list(self.assignments))
+        self.assertEqual(Counter(r[1:2] + r[4:6] for r in rows),
+                         {(rnd, area, leaf): n for _, rnd, area, leaf, n, _ in
+                          statistics(self.assignments, self.areas, mappings) if leaf})
+        self.assertEqual(Counter(r[7] for r in rows if r[7]),
+                         {"지적법": 8, "측량ㆍ수로조사 및 지적에 관한 법률": 24})
+        for key, _, area, primary, counted, leaf, revision, law, target, digest in rows:
+            self.assertEqual(primary, self.assignments[key])
+            if primary == HISTORICAL:
+                self.assertEqual((counted, revision, target),
+                                 (CADASTRE, 2, "공간정보의 구축 및 관리 등에 관한 법률"))
+                self.assertTrue(law and digest)
+            else:
+                self.assertEqual((area, primary), (counted, leaf))
+                self.assertEqual((revision, law, target, digest), (None,) * 4)
 
     def test_invalid_revision_records_fail_before_aggregation(self):
         cases = (

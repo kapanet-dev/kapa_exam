@@ -35,3 +35,5 @@ python -I -B publishing/topic-stats/build_cadastre_stats.py --check
 python -I -B publishing/topic-stats/build_cadastre_stats.py --out appraisal-law-current-framework.csv
 python -I -B -m unittest discover -s publishing/topic-stats -p test_build_cadastre_stats.py
 ```
+
+허브 검증용으로 `python -I -B publishing/topic-stats/build_cadastre_stats.py --audit audit.csv`를 실행하면 승인 문항 ID별 한 행을 생성합니다. 원분류(`original_*`)와 집계 분류(`counted_*`)를 같은 행에 보존합니다. 구법 32건에만 통계 revision, 원법명, 대응 법명과 원문 해시를 기록합니다. 회차별로 `counted_area`와 `counted_leaf`를 묶어 행 수를 세면 `--out`의 소분류 수와 일치합니다. 미대응 표시는 통계용입니다. 원분류나 개정 문항을 추가 합산하지 않습니다.
