@@ -16,6 +16,9 @@ class ExportTests(unittest.TestCase):
         def read(name):
             return list(csv.DictReader(self.files[name].decode().splitlines()[1:]))
         items = read("second_items.csv")
+        topics_by_id = {r["id"]: r["minor"] for r in items}
+        self.assertIn("증감소송", topics_by_id["compensation_law/26/01#q2"])
+        self.assertIn("행정심판", topics_by_id["compensation_law/33/02#q2"])
         self.assertEqual(len({r["id"] for r in items}), len(items))
         self.assertTrue(all(25 <= int(r["round"]) <= 37 and r["minor"] and r["detail"] for r in items))
         self.assertEqual(export.Counter(r["unit"] for r in items), {"questions": 156, "subquestions": 323})

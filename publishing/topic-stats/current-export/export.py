@@ -11,7 +11,7 @@ import runpy
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
-SOURCE = "4827ec5526f1cfeac5f6ecfe25b3c26fd7d81779"
+SOURCE = "c90d4fdd23436bae0dd32a0ebec29812bef247b6"
 ROUNDS = range(19, 38)
 HEADER = "# SPDX-License-Identifier: AGPL-3.0-only\n"
 
@@ -133,6 +133,8 @@ def second_details(files):
             require(detail and detail == detail.strip() and detail[0] not in "=+-@" and
                     not any(x in detail for x in ("<", ">", "\n")), key)
             major, points = source.pop(key)
+            if topic == "행정입법":
+                require(major == "행정법 일반", key)
             year = int(key.split("/")[1])
             unit = "subquestions" if "#" in key else "questions"
             items.append([subject, year, key, unit, major, topic, points, detail])
