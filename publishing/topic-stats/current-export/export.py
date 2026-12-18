@@ -11,7 +11,7 @@ import runpy
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
-SOURCE = "3757bb71b8bbd98349c2c82b3c3cfb3739b7c6a4"
+SOURCE = "a1adb42831d62b97859f1ff96b566181ec66a16f"
 ROUNDS = range(19, 38)
 HEADER = "# SPDX-License-Identifier: AGPL-3.0-only\n"
 
@@ -167,7 +167,7 @@ def second_details(files):
                 major = areas[code]
                 topic = names.get(code, record["minor"])
             else:
-                major = historical(subject, code)
+                major = historical(subject, code, record["minor"])
                 topic = "오염물건" if code == "damage" else record["minor"]
             counts.setdefault((subject, major, topic, year), Counter())["questions"] += n
 
