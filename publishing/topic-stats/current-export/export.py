@@ -11,7 +11,7 @@ import runpy
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
-SOURCE = "3f243bfcf8dab890ac6f45638c914e05db0c2032"
+SOURCE = "d0f8a71377d3f4d0eeb5a239f105e2f45c6e982a"
 ROUNDS = range(19, 38)
 HEADER = "# SPDX-License-Identifier: AGPL-3.0-only\n"
 
@@ -190,6 +190,39 @@ def second_details(files):
     files["second_topics.csv"] = encode(detail)
 
 
+TOC_FIELDS = "authority part chapter section source_url basis".split()
+TOC_KEY = ["subject", "major", "topic"]
+
+
+def crosswalk(path):
+    result = {}
+    with path.open(encoding="utf8", newline="") as stream:
+        require(stream.readline() == HEADER, path)
+        reader = csv.reader(stream)
+        require(next(reader) == TOC_KEY + TOC_FIELDS, path)
+        for row in reader:
+            key = tuple(row[:3])
+            require(len(row) == 9 and all(key) and row[-1], key)
+            require(key not in result, ("duplicate topic", key))
+            result[key] = row[3:]
+    return result
+
+
+def append_crosswalk(files, lookup):
+    unused = set(lookup)
+    for name in ("first.csv", "second_topics.csv"):
+        reader = csv.reader(io.StringIO(files[name].decode().removeprefix(HEADER)))
+        fields = next(reader)
+        indices = [fields.index(k) for k in ("subject", "major", "minor")]
+        output = [fields + TOC_FIELDS]
+        for row in reader:
+            key = tuple(row[i] for i in indices)
+            unused.discard(key)
+            output.append(row + lookup.get(key, [""] * len(TOC_FIELDS)))
+        files[name] = encode(output)
+    require(not unused, ("unmatched topic", sorted(unused)))
+
+
 def bundle():
     reproduce()
     files = {}
@@ -236,6 +269,7 @@ def bundle():
     topics = BASE / "current-law" / "admin_topics.csv"
     files["admin_topics.csv"] = topics.read_text(encoding="utf8").encode()
     second_details(files)
+    append_crosswalk(files, crosswalk(HERE / "toc.csv"))
     manifest = {"schema": 3, "source_commit": SOURCE,
                 "sha256": {k: hashlib.sha256(v).hexdigest() for k, v in files.items()}}
     files["manifest.json"] = (json.dumps(manifest, sort_keys=True, indent=2) + "\n").encode()

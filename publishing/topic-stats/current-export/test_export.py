@@ -11,6 +11,50 @@ class ExportTests(unittest.TestCase):
     def setUpClass(cls):
         cls.files = export.bundle()
 
+    def test_crosswalk_and_legacy_bytes(self):
+        import csv
+        import hashlib
+        legacy = {
+            "admin_topics.csv": "1ca7eecd72ecb919157ba3b06d074ae7df96f2258c0e0f8907784005e508938b",
+            "categories.csv": "6733f1abb5e87ae6c57d0cc17ed5af071e6ea1fd4750d9e1d2e8605b3c875bc8",
+            "first.csv": "52d2fc2e1b971b7dde77e2a6993a0f460072afb5a4e522179a9c133ed3841a90",
+            "law.csv": "ce09f49d8672e70ddeca6cb7f79992a465bef4ff02801414e254b29d4739a153",
+            "second_items.csv": "b7c72504bcf09cad64ee35ff0f29bbb6e12a81ff1965e02c5e35c26d6cdb3435",
+            "second_topics.csv": "be3f5265cc648626a1f8f56c7a941b38a5f3e1197a537c84dddcdd318f477109",
+            "totals.csv": "ee687222b620038718ff2f7a77c83658c2ff07bfc5e428904b31fe7a8e0b2399",
+            "valuation.csv": "56cd4b15769172027e06c82c8eff42d1f9eed5f889ba6a769395dbcf666d5d67"
+        }
+        lookup = export.crosswalk(export.HERE / "toc.csv")
+        self.assertEqual(export.Counter(k[0] for k in lookup), {
+            "accounting": 23, "civil_law": 46, "appraisal_practice": 50,
+            "appraisal_law": 71, "compensation_law": 49,
+        })
+        self.assertEqual(set(self.files), set(legacy) | {"manifest.json"})
+        keys = set()
+        for name, digest in legacy.items():
+            data = self.files[name]
+            if name in ("first.csv", "second_topics.csv"):
+                header, *rows = csv.reader(data.decode().splitlines()[1:])
+                self.assertEqual(header[-6:], export.TOC_FIELDS)
+                for row in rows:
+                    key = tuple(row[header.index(k)] for k in ("subject", "major", "minor"))
+                    keys.add(key)
+                    self.assertEqual(row[-6:], lookup.get(key, [""] * 6))
+                data = export.encode([header[:-6], *(row[:-6] for row in rows)])
+            self.assertEqual(hashlib.sha256(data).hexdigest(), digest, name)
+        self.assertEqual(len(keys), 438)
+        self.assertFalse(lookup.keys() - keys)
+
+    def test_invalid_crosswalk(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "duplicate.csv"
+            row = ["a"] * 9
+            path.write_bytes(export.encode([export.TOC_KEY + export.TOC_FIELDS, row, row]))
+            with self.assertRaisesRegex(ValueError, "duplicate topic"):
+                export.crosswalk(path)
+        with self.assertRaisesRegex(ValueError, "unmatched topic"):
+            export.append_crosswalk(self.files.copy(), {("x", "x", "x"): [""] * 6})
+
     def test_second_details(self):
         import csv
         def read(name):
