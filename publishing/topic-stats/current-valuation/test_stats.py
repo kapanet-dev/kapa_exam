@@ -56,20 +56,33 @@ class Statistics(unittest.TestCase):
             "평가의 의의·기능과 제도": "감정평가의 기초·기능",
             "환경오염 부동산 평가": "유형별",
         }
-        areas = {row[0]: row[col] for table, col in (("parents", 2), ("leaves", 1))
-                 for row in self.data[table][1] if row[0].startswith(build.T + "/")}
+        areas = {
+            row[0]: row[col]
+            for table, col in (("parents", 2), ("leaves", 1))
+            for row in self.data[table][1]
+            if row[0].startswith(build.T + "/")
+        }
         seen = set()
-        with (build.HERE.parent / "second-details/appraisal_theory.csv").open(encoding="utf8") as f:
+        with (build.HERE.parent / "second-details/appraisal_theory.csv").open(
+            encoding="utf8"
+        ) as f:
             next(f)
             for row in csv.DictReader(f):
-                self.assertEqual(areas.pop(row["id"]), expected[row["topic"]], row["id"])
+                self.assertEqual(
+                    areas.pop(row["id"]), expected[row["topic"]], row["id"]
+                )
                 seen.add(row["topic"])
         self.assertFalse(areas)
-        with (build.HERE.parent / "out/2-appraisal_theory-topic-matrix.csv").open(encoding="utf8") as f:
+        with (build.HERE.parent / "out/2-appraisal_theory-topic-matrix.csv").open(
+            encoding="utf8"
+        ) as f:
             for row in csv.DictReader(f):
                 if int(row["round"]) < 25 and int(row["count"]):
                     code = row["minor_id"].split("-", 2)[2]
-                    self.assertEqual(build.historical_area(build.T, code, row["minor"]), expected[row["minor"]])
+                    self.assertEqual(
+                        build.historical_area(build.T, code, row["minor"]),
+                        expected[row["minor"]],
+                    )
                     seen.add(row["minor"])
         self.assertEqual(seen, set(expected))
 
@@ -80,9 +93,14 @@ class Statistics(unittest.TestCase):
     def test_reproduce(self):
         for name, (header, rows) in self.data.items():
             with (build.HERE / (name + ".csv")).open(encoding="utf8") as f:
-                self.assertEqual(next(f).strip(), "# SPDX-License-Identifier: AGPL-3.0-only")
-                self.assertEqual(list(csv.reader(f)), [header] + [
-                    [str(x) if x is not None else "" for x in row] for row in rows])
+                self.assertEqual(
+                    next(f).strip(), "# SPDX-License-Identifier: AGPL-3.0-only"
+                )
+                self.assertEqual(
+                    list(csv.reader(f)),
+                    [header]
+                    + [[str(x) if x is not None else "" for x in row] for row in rows],
+                )
 
     def test_units(self):
         for name, size in (("parents", 104), ("leaves", 230)):
@@ -91,24 +109,39 @@ class Statistics(unittest.TestCase):
             self.assertEqual(len(set(ids)), size)
             self.assertTrue(all(25 <= int(k.split("/")[1]) <= 37 for k in ids))
         self.assertEqual(sum(x[-1] for x in self.data["aggregate_only"][1]), 53)
-        self.assertEqual(sum(x[-1] for x in self.data["aggregate_only"][1]
-                             if tuple(x[:3]) == ("appraisal_practice", 22, "유형별")), 1)
+        self.assertEqual(
+            sum(
+                x[-1]
+                for x in self.data["aggregate_only"][1]
+                if tuple(x[:3]) == ("appraisal_practice", 22, "유형별")
+            ),
+            1,
+        )
 
     def test_group_points(self):
         import json
-        questions = json.loads((build.DATA / "subq/inventory.json").read_bytes())["rows"]
+
+        questions = json.loads((build.DATA / "subq/inventory.json").read_bytes())[
+            "rows"
+        ]
+
         def evidence(key):
             q = next(q for q in questions if q["question_id"] == key)
             text = (build.ROOT / "second" / (key + ".tex")).read_text("utf8")
             return build.GROUP["groups"](q, text)
+
         self.assertEqual(evidence("appraisal_practice/25/04"), [])
         self.assertEqual(evidence("appraisal_practice/26/03"), [])
         key = "appraisal_practice/33/02#q3"
-        self.assertEqual(evidence("appraisal_practice/33/02"),
-                         [(key, {key + ".1", key + ".2"}, 10, 24)])
-        for second, expected in [(("A", "x"), ("topic", "A", "x")),
-                                 (("A", "y"), ("area", "A", "")),
-                                 (("B", "x"), ("unallocated", "", ""))]:
+        self.assertEqual(
+            evidence("appraisal_practice/33/02"),
+            [(key, {key + ".1", key + ".2"}, 10, 24)],
+        )
+        for second, expected in [
+            (("A", "x"), ("topic", "A", "x")),
+            (("A", "y"), ("area", "A", "")),
+            (("B", "x"), ("unallocated", "", "")),
+        ]:
             labels = {"1": ("A", "x"), "2": second}
             self.assertEqual(build.GROUP["allocation"](set(labels), labels), expected)
 
@@ -117,8 +150,12 @@ class Statistics(unittest.TestCase):
             for r in range(25, 38):
                 prefix = f"{subject}/{r}/"
                 rows = [x for x in self.data["rounds"][1] if x[:2] == [subject, r]]
-                parents = Counter(x[2] for x in self.data["parents"][1] if x[0].startswith(prefix))
-                leaves = Counter(x[1] for x in self.data["leaves"][1] if x[0].startswith(prefix))
+                parents = Counter(
+                    x[2] for x in self.data["parents"][1] if x[0].startswith(prefix)
+                )
+                leaves = Counter(
+                    x[1] for x in self.data["leaves"][1] if x[0].startswith(prefix)
+                )
                 self.assertEqual(Counter({x[2]: x[3] for x in rows}), parents)
                 self.assertEqual(Counter({x[2]: x[4] for x in rows}), leaves)
                 self.assertEqual(sum(x[5] for x in rows), Decimal(100))
@@ -126,16 +163,27 @@ class Statistics(unittest.TestCase):
 
     def test_repurchase_right(self):
         parents = {r[0]: r[2] for r in self.data["parents"][1]}
-        for key, count in (("appraisal_practice/25/02", 4), ("appraisal_practice/36/03", 2)):
+        for key, count in (
+            ("appraisal_practice/25/02", 4),
+            ("appraisal_practice/36/03", 2),
+        ):
             self.assertEqual(parents[key], "보상평가")
-            self.assertEqual({r[0]: r[1] for r in self.data["leaves"][1] if r[0].startswith(key + "#")},
-                             {f"{key}#q{i}": "보상평가" for i in range(1, count + 1)})
+            self.assertEqual(
+                {
+                    r[0]: r[1]
+                    for r in self.data["leaves"][1]
+                    if r[0].startswith(key + "#")
+                },
+                {f"{key}#q{i}": "보상평가" for i in range(1, count + 1)},
+            )
 
     def test_decisions(self):
         parents = {x[0]: x[2] for x in self.data["parents"][1]}
         self.assertEqual(parents["appraisal_practice/35/01"], "보상평가")
         self.assertEqual(parents["appraisal_theory/26/01"], "유형별")
         self.assertEqual(parents["appraisal_theory/26/02"], "목적별")
-        with patch.dict(build.REVIEW, {build.P: build.REVIEW[build.P].replace("PP:", "P:", 1)}):
+        with patch.dict(
+            build.REVIEW, {build.P: build.REVIEW[build.P].replace("PP:", "P:", 1)}
+        ):
             with self.assertRaises(ValueError):
                 build.build()

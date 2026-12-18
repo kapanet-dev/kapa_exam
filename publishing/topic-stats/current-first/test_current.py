@@ -24,7 +24,7 @@ class CurrentFirst(unittest.TestCase):
             self.assertEqual(sum(counts), 40)
             self.assertEqual(counts[7], {22: 4, 26: 5}.get(r, 3))
             self.assertEqual(counts[8], 5 if r < 26 and r != 22 else 3)
-            self.assertEqual(counts[10], ([2,4,3,2,3,1,1,2,2] + [0]*10)[i])
+            self.assertEqual(counts[10], ([2, 4, 3, 2, 3, 1, 1, 2, 2] + [0] * 10)[i])
             if r <= 26:
                 self.assertEqual(counts[3], 4)
 
