@@ -47,6 +47,16 @@ class Review(unittest.TestCase):
         for key in ("33/04", "35/04"):
             self.assertNotEqual(rows[key]["counted"], "국가배상법")
 
+    def test_appeal_decision_types(self):
+        issues = {r["id"]: r["issue"] for r in read("classification.csv")}
+        direct = "compensation_law/31/02"
+        order = "compensation_law/36/03"
+        self.assertIn("2,000,000원으로 하는 변경재결", source(direct))
+        self.assertIn("변경재결", issues[direct])
+        self.assertNotIn("변경명령재결", issues[direct])
+        self.assertIn("변경하라”는 재결", source(order))
+        self.assertIn("변경명령재결", issues[order])
+
     def test_crosswalk(self):
         rows = read("crosswalk.csv")
         expected = {"25/02": "부동산 가격공시에 관한 법률", "27/02": "",
