@@ -32,7 +32,7 @@ class CurrentStats(unittest.TestCase):
             for stale in ("구법", ".svg", "stats/REPORT", "주제 분류와 회차별 통계",
                           "Topic statistics", "0.1.1"):
                 self.assertNotIn(stale, text)
-            self.assertIn("/tree/22b352c6c3007061156a96ba44a262435c06d3de/publishing/topic-stats/current-export", text)
+            self.assertIn("/tree/0367a1a7953b7ac50f5048b735efe476b3878056/publishing/topic-stats/current-export", text)
             self.assertIn("## 불러오기", text)
             self.assertIn("v3/README.md", text)
             self.assertEqual(text.count("| 영역 |"), 5 if number == 1 else 3)
@@ -44,7 +44,7 @@ class CurrentStats(unittest.TestCase):
                 self.assertIn("| 혼합미배분 |  |  |  | 0 |", text)
                 self.assertIn("| 미배분 | 0 | 0 |  | 0 |", text)
                 self.assertIn("확인 3,890점과 미배분 10점", text)
-                self.assertIn("| 행정법 일반 | 0 | 1 | 15 |  |", text)
+                self.assertIn("| 행정법 일반 | 2 | 6 | 15 |  |", text)
                 self.assertNotIn("재무회계", text)
 
     def test_closed_tree(self):
@@ -88,7 +88,7 @@ class CurrentStats(unittest.TestCase):
                     self.assertEqual(len(data), count)
                 self.assertEqual(load_dataset(str(folder), split="train").config_name, "original")
             files = stats.assemble(base, current)
-            for rel in ("README.md", "stats/current/manifest.json", "stats/current/law.csv",
+            for rel in ("README.md", "stats/current/manifest.json", "stats/current/law.csv", "stats/current/admin_topics.csv",
                         "provenance.json", "data/original/train.parquet"):
                 path = folder / rel
                 raw = path.read_bytes()
