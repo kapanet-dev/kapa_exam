@@ -28,7 +28,7 @@ class Statistics(unittest.TestCase):
             self.assertTrue(all(25 <= int(k.split("/")[1]) <= 37 for k in ids))
         self.assertEqual(sum(x[-1] for x in self.data["aggregate_only"][1]), 53)
         self.assertEqual(sum(x[-1] for x in self.data["aggregate_only"][1]
-                             if x[2] == "미확정"), 1)
+                             if tuple(x[:3]) == ("appraisal_practice", 22, "유형별")), 1)
 
     def test_rounds(self):
         for subject in (build.P, build.T):
