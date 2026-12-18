@@ -11,7 +11,7 @@ import runpy
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
-SOURCE = "d0f8a71377d3f4d0eeb5a239f105e2f45c6e982a"
+SOURCE = "3757bb71b8bbd98349c2c82b3c3cfb3739b7c6a4"
 ROUNDS = range(19, 38)
 HEADER = "# SPDX-License-Identifier: AGPL-3.0-only\n"
 

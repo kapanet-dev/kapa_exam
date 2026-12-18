@@ -45,6 +45,21 @@ class ExportTests(unittest.TestCase):
         self.assertEqual(len(keys), 438)
         self.assertFalse(lookup.keys() - keys)
 
+    def test_topic_level_basis_and_sections(self):
+        lookup = export.crosswalk(export.HERE / "toc.csv")
+        expected = {
+            "필지·지목·경계·면적": "제1절 토지의 등록",
+            "지적공부의 작성·관리": "제2절 지적공부",
+            "축척변경·청산": "제3절 토지의 이동 신청 및 지적정리 등",
+            "토지이동과 등록사항 정정": "제3절 토지의 이동 신청 및 지적정리 등",
+            "기반시설 부담·개발밀도 관리": "제2절 개발행위에 따른 기반시설의 설치",
+        }
+        for (subject, major, topic), fields in lookup.items():
+            self.assertNotRegex(fields[-1], r"[0-9]+회")
+            if subject == "appraisal_law" and topic in expected:
+                self.assertEqual(fields[3], expected.pop(topic))
+        self.assertFalse(expected)
+
     def test_invalid_crosswalk(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "duplicate.csv"
