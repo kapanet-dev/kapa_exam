@@ -12,6 +12,57 @@ class CurrentLaw(unittest.TestCase):
                 (build.HERE / name).read_bytes().replace(b"\r\n", b"\n"), data
             )
 
+    def test_renewal_scope(self):
+        files = build.build()
+
+        def rows(name):
+            return csv.DictReader(files[name + ".csv"].decode().splitlines()[1:])
+
+        law = "도시 및 주거환경정비법"
+        parents = {"25/01": "조합설립인가", "28/03": "매도청구와 수용재결"}
+        leaves = {
+            "25/01#q1": (parents["25/01"], "20"),
+            "28/03#q1": (parents["28/03"], "10"),
+            "28/03#q2": (parents["28/03"], "10"),
+            "33/01#q1": ("분양신청 통지와 이전고시", "10"),
+        }
+        with (build.HERE.parent / "second-details/compensation_law.csv").open(
+            encoding="utf8"
+        ) as stream:
+            next(stream)
+            details = list(csv.DictReader(stream))
+        topics = {r["id"]: r["topic"] for r in details}
+        by_detail = {}
+        for row in details:
+            self.assertEqual(
+                by_detail.setdefault(row["detail"], row["topic"]),
+                row["topic"],
+                row["id"],
+            )
+        areas = {}
+        for row in rows("evidence"):
+            key = row["leaf_id"]
+            areas[key] = row["leaf_law"]
+            areas[key.split("#")[0]] = row["question_law"]
+        self.assertCountEqual([r["id"] for r in details], list(areas))
+        expected = parents | {k: v[0] for k, v in leaves.items()}
+        for key, area in areas.items():
+            short = key.split("/", 1)[1]
+            if area == law or short in expected or topics[key] in expected.values():
+                self.assertEqual(area, law)
+                self.assertEqual(topics[key], expected[short])
+        self.assertEqual(
+            {
+                r["leaf_id"].split("/", 1)[1]: r["points"]
+                for r in rows("points-evidence")
+                if r["bucket"] == law
+            },
+            {k: v[1] for k, v in leaves.items()},
+        )
+        for unit in ("questions", "subquestions"):
+            row = next(r for r in rows(unit) if r["law"] == law)
+            self.assertEqual([row[str(i)] for i in range(19, 25)], ["0"] * 6)
+
     def test_rounds(self):
         for unit, expected in (
             ("questions", [3] * 4 + [4] * 15),
@@ -61,7 +112,7 @@ class Points(unittest.TestCase):
         self.assertEqual(rows[0][1:-1], list(map(str, range(25, 38))))
         self.assertEqual(
             [int(row[-1]) for row in rows[1:]],
-            [445, 45, 140, 15, 40, 480, 25, 35, 75, 0, 1300, 1300],
+            [425, 50, 45, 140, 15, 40, 450, 25, 35, 75, 0, 1300, 1300],
         )
         audit = list(
             csv.DictReader(files["points-evidence.csv"].decode().splitlines()[1:])

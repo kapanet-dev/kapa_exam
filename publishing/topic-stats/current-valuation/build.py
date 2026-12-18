@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 """Reviewed parent and leaf decisions, in frozen inventory order."""
+
 from collections import Counter
 import csv
 import runpy
@@ -14,9 +15,18 @@ DATA = HERE.parents[1] / "exam-topics"
 ROOT = DATA.parents[1]
 P = "appraisal_practice"
 T = "appraisal_theory"
-NAMES = dict(B="기초", P="목적별", A="유형별", C="보상평가", X="응용",
-             F="감정평가의 기초·기능", V="가치이론", M="시장·지역·개별분석",
-             D="감정평가방식", R="감정평가절차·보고")
+NAMES = dict(
+    B="기초",
+    P="목적별",
+    A="유형별",
+    C="보상평가",
+    X="응용",
+    F="감정평가의 기초·기능",
+    V="가치이론",
+    M="시장·지역·개별분석",
+    D="감정평가방식",
+    R="감정평가절차·보고",
+)
 THEORY = {
     "가격공시제도·표준지 평가기준": "P",
     "담보·보상·경매·정비·재무보고의 평가목적": "P",
@@ -80,9 +90,9 @@ AAA:인수합병영업권 PPP:담보제공 CCC:수용보상소송 CC:영업손�
 BBBBB:방식별시산과조정 PPPPB:소송임료와적산법 CC:토지보상 CC:지장물
 CCCCCC:토지지장물양봉보상 BBBBB:사례보정 AAAAB:장기임차권과복수평가 PP:명도소송권리금
 BBBBBBB:방식조정과최유효이용 PPPP:가로주택정비 PPP:개발시기 CC:도로개설보상
-CCCCC:수용토지와지장물 BBBB:평가액적정성과수익법 PPP:환지청산 AAA:영업권초과수익
+CCCCC:수용토지와지장물 BBBB:평가액적정성과수익법 PPP:환지확정청산금정산여부 AAA:영업권초과수익
 AAAP:공사중단부동산과투자지표 AAA:기업과영업권 CCC:환매권손해 PPP:분묘소재토지경매
-PPPBB:정비사업법원감정과방식비교 PPPB:오염피해액과성실의무 AAA:과수원과과수 PPP:환지예정지
+PPPBB:정비사업법원감정과방식비교 PPPB:오염피해액과성실의무 AAA:과수원과과수 PPP:환지예정지지정전후
 """,
     T: """
 평가조건과처리 시산조정 평가검토 상가권리금
@@ -91,14 +101,14 @@ PPPBB:정비사업법원감정과방식비교 PPPB:오염피해액과성실의�
 최유효이용과방식 시산조정 정비사업 영업권권리금
 가격원리와방식 지역분석 가치개념 윤리
 조성택지 가치비교 시장가치 가격공시
-평가필요성 보상액산정질의 재개발보상 평가조건
+평가필요성 보상액산정질의 재개발종전자산과현금청산 평가조건
 시장영향 절차와윤리 광평수토지 검토
 지식재산권 환원과조정 손해액 초과토지와잉여토지
 현금흐름 택지비기준가치와심사 담보평가독립성과심사 자료조사
 감가 개별일괄평가 자문 가치형성
-일단지와최유효이용및지가 재개발보상 금융위험 시장규제
+일단지와최유효이용및지가 평가목적별경제적가치판정 금융위험 시장규제
 지역분석과표준지공시 시차와시장가치 가치결정 자료처리
-"""
+""",
 }
 
 
@@ -111,11 +121,18 @@ def historical_area(subject, topic, minor):
     if subject == T:
         return NAMES[theory_code(minor)]
     groups = {
-        P: {"B": "comparison income investigation reconcile mass review",
-            "A": "buildings factory forest damage", "C": "comp-land",
-            "P": "auction development-charge disclosure investment renewal security"},
+        P: {
+            "B": "comparison income investigation reconcile mass review",
+            "A": "buildings factory forest damage",
+            "C": "comp-land",
+            "P": "auction development-charge disclosure investment renewal security",
+        },
     }
-    lookup = {topic: code for code, topics in groups[subject].items() for topic in topics.split()}
+    lookup = {
+        topic: code
+        for code, topics in groups[subject].items()
+        for topic in topics.split()
+    }
     return NAMES[lookup[topic]]
 
 
@@ -128,31 +145,43 @@ def historical(subject, matrix):
                 topic = x["minor_id"].split("-", 2)[2]
                 counts[historical_area(subject, topic, x["minor"])] += int(x["count"])
         check(counts.total() == expected, (subject, r))
-        for code in ("BPAC" if subject == P else "FVMDRPAX"):
+        for code in "BPAC" if subject == P else "FVMDRPAX":
             yield [subject, r, NAMES[code], counts[NAMES[code]]]
 
 
 def build():
     theory = {}
-    with (HERE.parent / "second-details/appraisal_theory.csv").open(encoding="utf8") as f:
+    with (HERE.parent / "second-details/appraisal_theory.csv").open(
+        encoding="utf8"
+    ) as f:
         next(f)
         for row in csv.DictReader(f):
             check(row["id"] not in theory, row["id"])
             theory[row["id"]] = theory_code(row["topic"])
     early = []
-    questions = {q["question_id"]: q for q in
-                 json.loads((DATA / "subq/inventory.json").read_bytes())["rows"]}
+    questions = {
+        q["question_id"]: q
+        for q in json.loads((DATA / "subq/inventory.json").read_bytes())["rows"]
+    }
     parents, leaves, rounds = [], [], []
     for subject, decisions in REVIEW.items():
         items = decisions.split()
         check(len(items) == 52, subject)
-        with (HERE.parent / "out" / f"2-{subject}-topic-matrix.csv").open(encoding="utf-8-sig") as f:
+        with (HERE.parent / "out" / f"2-{subject}-topic-matrix.csv").open(
+            encoding="utf-8-sig"
+        ) as f:
             matrix = list(csv.DictReader(f))
         early.extend(historical(subject, matrix))
         for r in range(25, 38):
-            expected = Counter({x["minor_id"]: int(x["count"]) for x in matrix if int(x["round"]) == r})
-            rows = json.loads((DATA / f"labels/final/{subject}/{r}.json").read_bytes())["rows"]
-            check(Counter(x["primary"] for x in rows) == expected, (subject, r, "matrix"))
+            expected = Counter(
+                {x["minor_id"]: int(x["count"]) for x in matrix if int(x["round"]) == r}
+            )
+            rows = json.loads((DATA / f"labels/final/{subject}/{r}.json").read_bytes())[
+                "rows"
+            ]
+            check(
+                Counter(x["primary"] for x in rows) == expected, (subject, r, "matrix")
+            )
             main, sub, points = Counter(), Counter(), Counter()
             total = 0
             for i, row in enumerate(rows, 1):
@@ -162,10 +191,12 @@ def build():
                 source = (ROOT / "second" / (key + ".tex")).read_bytes()
                 check(hashlib.sha256(source).hexdigest() == q["source_sha256"], key)
                 nodes = [n for n in q["nodes"] if n["kind"] == "leaf"]
-                item = items[(r-25)*4+i-1]
+                item = items[(r - 25) * 4 + i - 1]
                 if subject == T:
                     reason = item
-                    codes = theory.pop(key) + "".join(theory.pop(n["id"]) for n in nodes)
+                    codes = theory.pop(key) + "".join(
+                        theory.pop(n["id"]) for n in nodes
+                    )
                 else:
                     codes, reason = item.split(":")
                 check(set(codes) <= set("BPAC" if subject == P else "PAXFVMDR"), key)
@@ -180,9 +211,19 @@ def build():
                         score = Decimal(n["points"])
                         points[code] += score
                         known += score
-                    leaves.append([n["id"], NAMES[code], n["points"], n["points_origin"],
-                                   reason, json.dumps(n["demand_spans"])])
-                areas = {n["id"]: code for n, code in zip(nodes, codes[1:], strict=True)}
+                    leaves.append(
+                        [
+                            n["id"],
+                            NAMES[code],
+                            n["points"],
+                            n["points_origin"],
+                            reason,
+                            json.dumps(n["demand_spans"]),
+                        ]
+                    )
+                areas = {
+                    n["id"]: code for n, code in zip(nodes, codes[1:], strict=True)
+                }
                 for _, children, score, _ in GROUP["groups"](q, source.decode()):
                     area = GROUP["common"](children, areas)
                     if area is not None:
@@ -190,15 +231,30 @@ def build():
                     known += score
                 check(known == value, key)
             check(total == 100 and main.total() == expected.total() == 4, r)
-            for code in ("BPAC" if subject == P else "FVMDRPAX"):
-                rounds.append([subject, r, NAMES[code], main[code], sub[code], points[code]])
-            rounds.append([subject, r, "미배분", 0, 0, total-points.total()])
+            for code in "BPAC" if subject == P else "FVMDRPAX":
+                rounds.append(
+                    [subject, r, NAMES[code], main[code], sub[code], points[code]]
+                )
+            rounds.append([subject, r, "미배분", 0, 0, total - points.total()])
     check(not theory, "unused theory decisions")
     return {
-        "aggregate_only": (["subject","round","major","parents"], early),
-        "parents": (["id","previous_primary","major","points","basis"], parents),
-        "leaves": (["id","major","points","origin","context","demand_spans"], leaves),
-        "rounds": (["subject","round","major","parents","leaves","known_or_unallocated_points"], rounds),
+        "aggregate_only": (["subject", "round", "major", "parents"], early),
+        "parents": (["id", "previous_primary", "major", "points", "basis"], parents),
+        "leaves": (
+            ["id", "major", "points", "origin", "context", "demand_spans"],
+            leaves,
+        ),
+        "rounds": (
+            [
+                "subject",
+                "round",
+                "major",
+                "parents",
+                "leaves",
+                "known_or_unallocated_points",
+            ],
+            rounds,
+        ),
     }
 
 

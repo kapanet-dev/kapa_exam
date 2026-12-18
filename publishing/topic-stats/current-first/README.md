@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-only -->
-# 1차 부동산관계법규 회차별 통계
+# 1차 민법·감정평가관계법규 회차별 통계
 
-[법률별 표](REPORT.md) · [소분류 행렬](1-appraisal_law-topic-matrix.csv) · [문항별 배분](issues.csv)
+[민법 행렬](1-civil_law-topic-matrix.csv) · [공통 영역과 변경 문항 근거](law-evidence.csv) · [영역별 표](REPORT.md) · [소분류 행렬](1-appraisal_law-topic-matrix.csv) · [문항별 배분](issues.csv)
 
 19–37회 각 40문항을 현행 법률별 학습 주제로 한 번씩 센다. 조문 승계나 현행 정답을 판정하지 않는다. 기준 입력은 상위 out의 1차 5과목 행렬과 final + 0.1.1 overlay다. 재분류 대상이 있는 과목만 별도로 생성한다. 추가 ID는 이 표에서만 쓴다.
 
@@ -16,4 +16,12 @@ issues.csv의 seq는 회차/원문 파일 번호, topic은 appraisal-law- 뒤의
     python -I -B publishing/topic-stats/current-first/build.py
     python -I -B -m unittest discover -s publishing/topic-stats/current-first
 
-두 CSV의 첫 줄은 SPDX 주석이다. 첫 줄을 건너뛰고 둘째 줄을 열 이름으로 읽는다.
+각 CSV의 첫 줄은 SPDX 주석이다. 첫 줄을 건너뛰고 둘째 줄을 열 이름으로 읽는다.
+
+## 원문 검증과 분류 경계
+
+두 과목의 first/{civil_law,appraisal_law}/{19..37}/{01..40}.tex와 labels/final의 같은 두 과목 회차별 JSON 전체가 필요하다. AUDIT는 회차·번호순으로 각 원문의 CRLF를 LF로 통일한 SHA-256을 구해 ID, 공백, 해시, LF를 이어 붙인 뒤 다시 SHA-256을 구한 값이다. 원문 변경 시 분류를 재검토한다.
+
+law-evidence.csv는 두 공통 영역 및 주제 ID 변경 문항을 기록한다. law는 공통 영역에서만 현행 학습 근거를 표시한다. 도시정비법/소규모주택정비법 중 가로주택정비사업 두 건은 출제 당시 도시정비법에서 현행 특례법으로 구분한다.
+
+민사특별법은 명의신탁 약정과 등기 효력(21/35·30/33 포함), 집합건물 전유·공용부분, 가등기담보법 적용과 실행을 구분한다. 25/40은 법 적용을 명시한 양도담보다. 일반 양도담보와 동산·집합물 양도담보는 물권법에 남긴다. 25/27은 소유권 일반, 31/31은 공유물 분할금지, 36/09는 물건 일반, 34/21·37/21은 물권의 객체를 묻는다. 보기 하나의 용어로 특별법에 편입하지 않는다.
