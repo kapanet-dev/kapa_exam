@@ -11,7 +11,7 @@ import runpy
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
-SOURCE = "6b56a699b35d7a89d3f554b67763af2dc5ceb46f"
+SOURCE = "44994444c7feea2967f5bf4be9a22d62490242d7"
 ROUNDS = range(19, 38)
 HEADER = "# SPDX-License-Identifier: AGPL-3.0-only\n"
 
@@ -72,9 +72,26 @@ def tables():
                 continue
             for r in ROUNDS:
                 law.setdefault((row["law"], r), []).append(row[str(r)])
-    yield "law.csv", "subject law round questions subquestions", [
-        ["compensation_law", label, r, *values] for (label, r), values in law.items()
-    ]
+    points = {}
+    for row in rows(BASE / "current-law" / "points.csv"):
+        label = row["law"]
+        if label in ("before", "after"):
+            continue
+        require(sum(int(row[str(r)]) for r in range(25, 38)) == int(row["total"]), label)
+        for r in range(25, 38):
+            key = label, r
+            require(key not in points, key)
+            points[key] = row[str(r)]
+
+    records = []
+    for (label, r), values in law.items():
+        known = "" if r < 25 or label == "기타·대응 보류" else points.pop((label, r))
+        records.append(["compensation_law", label, r, *values, known, ""])
+    for r in range(25, 38):
+        records.append(["compensation_law", "혼합미배분", r, "", "", "",
+                        points.pop(("혼합미배분", r))])
+    require(not points, "unmatched law points")
+    yield "law.csv", "subject law round questions subquestions known_points unallocated_points", records
 
 
 def bundle():
@@ -100,16 +117,26 @@ def bundle():
     for subject in ("accounting", "appraisal_law", "civil_law", "economics", "real_estate"):
         for r in (range(27, 38) if subject == "real_estate" else ROUNDS):
             require(totals[subject, r, "questions"] == 40, (subject, r))
-    for subject in ("appraisal_practice", "appraisal_theory"):
+    pending_by_subject = {
+        "appraisal_practice": {33: 10},
+        "appraisal_theory": {},
+        "compensation_law": {27: 10, 30: 15},
+    }
+    for subject, amounts in pending_by_subject.items():
+        for r in range(19, 25):
+            for metric in ("known_points", "unallocated_points"):
+                require((subject, r, metric) not in totals, (subject, r, metric))
         for r in range(25, 38):
-            pending = 10 if subject == "appraisal_practice" and r == 33 else 0
+            pending = amounts.get(r, 0)
             require(totals[subject, r, "known_points"] == 100 - pending
                     and totals[subject, r, "unallocated_points"] == pending, (subject, r))
+    for metric, expected in (("known_points", 3865), ("unallocated_points", 35)):
+        require(sum(v for (_, _, m), v in totals.items() if m == metric) == expected, metric)
     files["categories.csv"] = encode([["subject", "category", "metric", "total"],
                                       *[(*k, categories[k]) for k in sorted(categories)]])
     files["totals.csv"] = encode([["subject", "round", "metric", "total"],
                                   *[(*key, totals[key]) for key in sorted(totals)]])
-    manifest = {"schema": 1, "source_commit": SOURCE,
+    manifest = {"schema": 2, "source_commit": SOURCE,
                 "sha256": {k: hashlib.sha256(v).hexdigest() for k, v in files.items()}}
     files["manifest.json"] = (json.dumps(manifest, sort_keys=True, indent=2) + "\n").encode()
     return files
