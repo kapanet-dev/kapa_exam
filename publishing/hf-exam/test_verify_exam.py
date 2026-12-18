@@ -21,13 +21,23 @@ class ParityTests(unittest.TestCase):
             for config in ("topic_stats", "topic_stats_full"):
                 if exam == 2 and config == "topic_stats_full":
                     continue
-                items = ((s, n, row["primary"]) for (n, s, _), row in labels.items()
-                         if s in builder["SUBJECTS"][exam - 1] and (n >= 25 or config.endswith("_full")))
-                check(config, ref[config], builder["topic_stats"](items, leaves).to_pylist())
+                items = (
+                    (s, n, row["primary"])
+                    for (n, s, _), row in labels.items()
+                    if s in builder["SUBJECTS"][exam - 1]
+                    and (n >= 25 or config.endswith("_full"))
+                )
+                check(
+                    config,
+                    ref[config],
+                    builder["topic_stats"](items, leaves).to_pylist(),
+                )
 
     def test_corruption(self):
-        for config, fields in (("taxonomy", ("id", "label_ko", "path_ko", "area", "subject")),
-                               ("topic_stats_full", ("leaf", "area", "count", "share"))):
+        for config, fields in (
+            ("taxonomy", ("id", "label_ko", "path_ko", "area", "subject")),
+            ("topic_stats_full", ("leaf", "area", "count", "share")),
+        ):
             expected = self.second[config]
             rows = list(expected.values())
             check(config, expected, rows)
@@ -41,12 +51,24 @@ class ParityTests(unittest.TestCase):
 
     def test_question_scope(self):
         expected = self.second["original"]
-        rows = [dict(round=n, subject=s, question_no=q, **v) for (n, s, q), v in expected.items()]
+        rows = [
+            dict(round=n, subject=s, question_no=q, **v)
+            for (n, s, q), v in expected.items()
+        ]
         check("original", expected, rows)
-        for change in ({"round": 19}, {"round": 24}, {"topic_primary_id": "wrong"},
-                       {"topic_primary_path_ko": "wrong"}, {"topic_secondary_ids": ["wrong"]}):
+        for change in (
+            {"round": 19},
+            {"round": 24},
+            {"topic_primary_id": "wrong"},
+            {"topic_primary_path_ko": "wrong"},
+            {"topic_secondary_ids": ["wrong"]},
+        ):
             with self.assertRaises(ValueError):
                 check("original", expected, [{**rows[0], **change}, *rows[1:]])
         full = self.second["topic_stats_full"]
         with self.assertRaises(ValueError):
-            check("topic_stats_full", full, [dict(row, question_no=1) for row in full.values()])
+            check(
+                "topic_stats_full",
+                full,
+                [dict(row, question_no=1) for row in full.values()],
+            )

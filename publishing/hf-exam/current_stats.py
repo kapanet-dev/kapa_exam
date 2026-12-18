@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 """Offline paired HF staging. No upload or repository credentials."""
+
 import argparse
 import csv
 import hashlib
@@ -10,10 +11,14 @@ import stat
 GENERATOR = "2ea4481c7ffdc88ed2c328d83361b101a33a5f99"
 MANIFEST = "9fc0969e48c6c43e3ed0a06821a9bd71882b33e27388c5ba05f1a9c2064c5228"
 BASES = {
-    "1st": ("491779036a96755e532bc79ce7b72263db93cf8d",
-            "4483ba76865ed5fdcb5b4595b8f4f442aec992e9a61bd9910876526bfdce6790"),
-    "2nd": ("6bc2f1b5353e09b7096c30261b9db53a95cbad41",
-            "7ec35f0c8dadedae6964044012db3f285d8f8a80f009e44b1c1b691523c673c3"),
+    "1st": (
+        "491779036a96755e532bc79ce7b72263db93cf8d",
+        "4483ba76865ed5fdcb5b4595b8f4f442aec992e9a61bd9910876526bfdce6790",
+    ),
+    "2nd": (
+        "6bc2f1b5353e09b7096c30261b9db53a95cbad41",
+        "7ec35f0c8dadedae6964044012db3f285d8f8a80f009e44b1c1b691523c673c3",
+    ),
 }
 
 
@@ -29,8 +34,12 @@ def check(condition, message):
 def regular(path, directory=False):
     info = path.lstat()
     kind = stat.S_ISDIR if directory else stat.S_ISREG
-    check(kind(info.st_mode) and not getattr(info, "st_file_attributes", 0) &
-          stat.FILE_ATTRIBUTE_REPARSE_POINT, path)
+    check(
+        kind(info.st_mode)
+        and not getattr(info, "st_file_attributes", 0)
+        & stat.FILE_ATTRIBUTE_REPARSE_POINT,
+        path,
+    )
 
 
 def inventory(root, names):
@@ -44,7 +53,7 @@ def inventory(root, names):
             prefix = entry.name + "/"
             children = {n for n in names if n.startswith(prefix)}
             check(children, entry)
-            inventory(entry, {n[len(prefix):] for n in children})
+            inventory(entry, {n[len(prefix) :] for n in children})
             names.difference_update(children)
     check(not names, sorted(names))
 
@@ -64,10 +73,18 @@ def pinned(root, name, sha):
 
 
 SUBJECTS = {
-    "1st": {"accounting": "회계학", "appraisal_law": "부동산관계법규",
-            "civil_law": "민법", "economics": "경제학원론", "real_estate": "부동산학원론"},
-    "2nd": {"appraisal_practice": "감정평가실무", "appraisal_theory": "감정평가이론",
-            "compensation_law": "감정평가 및 보상법규"},
+    "1st": {
+        "accounting": "회계학",
+        "appraisal_law": "부동산관계법규",
+        "civil_law": "민법",
+        "economics": "경제학원론",
+        "real_estate": "부동산학원론",
+    },
+    "2nd": {
+        "appraisal_practice": "감정평가실무",
+        "appraisal_theory": "감정평가이론",
+        "compensation_law": "감정평가 및 보상법규",
+    },
 }
 
 
@@ -85,13 +102,23 @@ def area_tables(common, exam):
 
     metrics = {"questions": "문항 수"}
     if exam == "2nd":
-        metrics = {"questions": "대문항 수", "subquestions": "소문항 수",
-                   "known_points": "확인 배점", "unallocated_points": "미배분 배점"}
+        metrics = {
+            "questions": "대문항 수",
+            "subquestions": "소문항 수",
+            "known_points": "확인 배점",
+            "unallocated_points": "미배분 배점",
+        }
     lines = ["## 현행법 기준 영역별 합계", ""]
     for subject, title in SUBJECTS[exam].items():
         check(groups[subject], subject)
-        lines.extend([f"### {title}", "", "| 영역 | " + " | ".join(metrics.values()) + " |",
-                      "|---|" + "---:|" * len(metrics)])
+        lines.extend(
+            [
+                f"### {title}",
+                "",
+                "| 영역 | " + " | ".join(metrics.values()) + " |",
+                "|---|" + "---:|" * len(metrics),
+            ]
+        )
         for category, values in groups[subject].items():
             label = labels[subject, category] if exam == "1st" else category
             cells = [values.get(metric, "") for metric in metrics]
@@ -104,12 +131,18 @@ def area_tables(common, exam):
 
 def card(original, exam, source, common):
     url = f"https://huggingface.co/datasets/kapanet-dev/kapa-exam-{exam}/resolve/main/stats/current"
-    labels = {"first.csv": "1차 5과목", "valuation.csv": "2차 실무·이론",
-              "second_topics.csv": "2차 영역·주제별 회차 통계", "second_items.csv": "2차 문항별 분류와 세부 쟁점",
-              "group_points.csv": "공동배점과 원문 근거",
-              "admin_topics.csv": "행정법 세부주제 대응표(빈도 제외)",
-              "law.csv": "2차 보상법규", "categories.csv": "분류별 합계",
-              "totals.csv": "회차별 합계", "manifest.json": "SHA-256 목록"}
+    labels = {
+        "first.csv": "1차 5과목",
+        "valuation.csv": "2차 실무·이론",
+        "second_topics.csv": "2차 영역·주제별 회차 통계",
+        "second_items.csv": "2차 문항별 분류와 세부 쟁점",
+        "group_points.csv": "공동배점과 원문 근거",
+        "admin_topics.csv": "행정법 세부주제 대응표(빈도 제외)",
+        "law.csv": "2차 보상법규",
+        "categories.csv": "분류별 합계",
+        "totals.csv": "회차별 합계",
+        "manifest.json": "SHA-256 목록",
+    }
     links = " · ".join(f"[{label}]({url}/{name})" for name, label in labels.items())
     intro = f"""## 최신 분류 통계 다운로드 (스키마 4)
 
@@ -143,8 +176,10 @@ Current tables use the CSV classification. Parquet topic labels remain frozen.
     resume = text.index("## 불러오기", start)
     end = text.index("## 주제별 출제 통계 / Topic statistics", resume)
     text = (text[:start] + text[resume:end]).rstrip() + "\n"
-    text = text.replace("reviewed topic labels (taxonomy 0.1.1) and per-round topic statistics",
-                        "frozen Parquet topic labels and separate current CSV statistics")
+    text = text.replace(
+        "reviewed topic labels (taxonomy 0.1.1) and per-round topic statistics",
+        "frozen Parquet topic labels and separate current CSV statistics",
+    )
     return text.replace("## 대상과 용도", intro + "## 대상과 용도", 1).encode()
 
 
@@ -162,14 +197,22 @@ def assemble(base, current):
         files["v3/README.md"] = files["README.md"]
         files["README.md"] = card(files["README.md"], exam, source, common)
         files.update({"stats/current/" + k: v for k, v in common.items()})
-        provenance["current_stats"] = dict(generator_commit=GENERATOR, source_commit=source,
-                                           toc=dict(input="publishing/topic-stats/current-export/toc.csv",
-                                                    key=["subject", "major", "minor"],
-                                                    tables=["first.csv", "second_topics.csv"]),
-                                           schema=4, manifest_sha256=MANIFEST, base_revision=revision)
+        provenance["current_stats"] = dict(
+            generator_commit=GENERATOR,
+            source_commit=source,
+            toc=dict(
+                input="publishing/topic-stats/current-export/toc.csv",
+                key=["subject", "major", "minor"],
+                tables=["first.csv", "second_topics.csv"],
+            ),
+            schema=4,
+            manifest_sha256=MANIFEST,
+            base_revision=revision,
+        )
         provenance["file_sha256"] = {k: digest(v) for k, v in files.items()}
-        files["provenance.json"] = (json.dumps(provenance, ensure_ascii=False,
-                                               indent=2, sort_keys=True) + "\n").encode()
+        files["provenance.json"] = (
+            json.dumps(provenance, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+        ).encode()
         result.update({folder + "/" + k: v for k, v in files.items()})
     return result
 

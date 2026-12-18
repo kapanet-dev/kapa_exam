@@ -39,8 +39,12 @@ class Review(unittest.TestCase):
 
     def test_boundaries(self):
         rows = {r["id"][17:]: r for r in read("classification.csv")}
-        for key, law in [("34/02", "행정심판법"), ("34/03", "행정소송법"),
-                         ("27/01", "행정절차법"), ("31/02", "국가배상법")]:
+        for key, law in [
+            ("34/02", "행정심판법"),
+            ("34/03", "행정소송법"),
+            ("27/01", "행정절차법"),
+            ("31/02", "국가배상법"),
+        ]:
             self.assertEqual(rows[key]["counted"], law)
         self.assertIn("행정소송법", rows["34/02"]["related"])
         self.assertIn("행정기본법", rows["35/01"]["related"])
@@ -59,9 +63,14 @@ class Review(unittest.TestCase):
 
     def test_crosswalk(self):
         rows = read("crosswalk.csv")
-        expected = {"25/02": "부동산 가격공시에 관한 법률", "27/02": "",
-                    "27/04": "감정평가 및 감정평가사에 관한 법률"}
-        self.assertEqual([r["id"] for r in rows], ["compensation_law/" + k for k in expected])
+        expected = {
+            "25/02": "부동산 가격공시에 관한 법률",
+            "27/02": "",
+            "27/04": "감정평가 및 감정평가사에 관한 법률",
+        }
+        self.assertEqual(
+            [r["id"] for r in rows], ["compensation_law/" + k for k in expected]
+        )
         for row in rows:
             self.assertIn(row["as_printed"], source(row["id"]))
             target = expected[row["id"][17:]]

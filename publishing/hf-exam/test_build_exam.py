@@ -28,8 +28,17 @@ import pyarrow.parquet as pq
 import pytest
 import yaml
 
-from build_exam import (accepted_ledger, figure_info, load_reviewed_topics, revised_row,
-                        taxonomy_leaves, topic_columns, validate_topic_assignment, verify_topic_source, grid)
+from build_exam import (
+    accepted_ledger,
+    figure_info,
+    load_reviewed_topics,
+    revised_row,
+    taxonomy_leaves,
+    topic_columns,
+    validate_topic_assignment,
+    verify_topic_source,
+    grid,
+)
 import release_compat
 from release_compat import ReleaseView
 import private_inputs
@@ -54,30 +63,56 @@ needs_private = pytest.mark.skipif(not PRIVATE_DIR, reason=private_inputs.SKIP_R
 PREFIX = {PINS[0]: "first/", REVISED_PIN: "first/", PINS[1]: "second/"}
 TOPICS = HERE.parent / "exam-topics"
 CONFIG_COUNTS = (
-    {"original": 2520, "revised": 2520, "taxonomy": 405, "topic_stats": 2211, "topic_stats_full": 2935},
+    {
+        "original": 2520,
+        "revised": 2520,
+        "taxonomy": 405,
+        "topic_stats": 2211,
+        "topic_stats_full": 2935,
+    },
     {"original": 156, "taxonomy": 405, "topic_stats": 271, "topic_stats_full": 392},
 )
-GATE3 = EXAM_REPO / "shared" / "provenance" / "gate3.json"  # superseded release v1 (frozen record)
+GATE3 = (
+    EXAM_REPO / "shared" / "provenance" / "gate3.json"
+)  # superseded release v1 (frozen record)
 RELEASE_V2 = EXAM_REPO / "shared" / "provenance" / "release-v2.json"
 RELEASE_V3 = EXAM_REPO / "shared" / "provenance" / "release-v3.json"
 RELEASE_RECORDS = {"v2": RELEASE_V2, "v3": RELEASE_V3}
 NICKNAMES = {1: "1st", 2: "2nd"}
-TOPIC_COLUMNS = ("topic_primary_id", "topic_primary_path_ko", "topic_secondary_ids", "taxonomy_version")
+TOPIC_COLUMNS = (
+    "topic_primary_id",
+    "topic_primary_path_ko",
+    "topic_secondary_ids",
+    "taxonomy_version",
+)
 
 
 def git(repo, *args, data=None):
     return subprocess.run(
         ["git", "--no-replace-objects", "-C", str(repo), *args],
-        input=data, capture_output=True, check=True,
+        input=data,
+        capture_output=True,
+        check=True,
         env={**os.environ, "GIT_NO_LAZY_FETCH": "1", "GIT_OPTIONAL_LOCKS": "0"},
     ).stdout
 
 
 def ls_names(repo, pin, roots):
     prefix = PREFIX[pin]
-    names = git(repo.root, "ls-tree", "-rz", "--name-only", repo.commit, "--",
-                *(prefix + r for r in roots)).decode("utf-8").split("\0")
-    return {name[len(prefix):] for name in names if name}
+    names = (
+        git(
+            repo.root,
+            "ls-tree",
+            "-rz",
+            "--name-only",
+            repo.commit,
+            "--",
+            *(prefix + r for r in roots),
+        )
+        .decode("utf-8")
+        .split("\0")
+    )
+    return {name[len(prefix) :] for name in names if name}
 
 
 def source_blobs(repo, pin, paths):
@@ -85,7 +120,9 @@ def source_blobs(repo, pin, paths):
     paths = sorted(set(paths))
     if not paths:
         return {}
-    queries = "".join(f"{repo.commit}:{PREFIX[pin]}{path}\n" for path in paths).encode("utf-8")
+    queries = "".join(f"{repo.commit}:{PREFIX[pin]}{path}\n" for path in paths).encode(
+        "utf-8"
+    )
     stream = io.BytesIO(git(repo.root, "cat-file", "--batch", data=queries))
     blobs = {}
     for path in paths:
@@ -100,7 +137,9 @@ def source_blobs(repo, pin, paths):
 class ExamCommit:
     def __init__(self, root, rev):
         self.root = root
-        self.commit = git(root, "rev-parse", "--verify", f"{rev}^{{commit}}").decode().strip()
+        self.commit = (
+            git(root, "rev-parse", "--verify", f"{rev}^{{commit}}").decode().strip()
+        )
 
 
 @pytest.fixture(scope="session")
@@ -116,12 +155,30 @@ def repos(exam_repo):
 def run_build(exam_repo, out, *extra, release="next", commit=None):
     """``next`` builds KAPA_EXAM_COMMIT; a frozen release builds its pinned commit unless ``commit`` is given."""
     release_args = () if release is None else ("--release", release)
-    commit = commit or (build_exam.frozen(release)["commit"] if release in build_exam.FROZEN_RELEASES
-                        else exam_repo.commit)
+    commit = commit or (
+        build_exam.frozen(release)["commit"]
+        if release in build_exam.FROZEN_RELEASES
+        else exam_repo.commit
+    )
     return subprocess.run(
-        [sys.executable, "-I", "-B", str(HERE / "build_exam.py"), "--exam-repo", str(exam_repo.root),
-         "--exam-commit", commit, *release_args, *map(str, extra), "--out-1st", str(out / "output-1st"),
-         "--out-2nd", str(out / "output-2nd")], capture_output=True, text=True,
+        [
+            sys.executable,
+            "-I",
+            "-B",
+            str(HERE / "build_exam.py"),
+            "--exam-repo",
+            str(exam_repo.root),
+            "--exam-commit",
+            commit,
+            *release_args,
+            *map(str, extra),
+            "--out-1st",
+            str(out / "output-1st"),
+            "--out-2nd",
+            str(out / "output-2nd"),
+        ],
+        capture_output=True,
+        text=True,
     )
 
 
@@ -131,15 +188,26 @@ def output(exam_repo, tmp_path_factory):
         pytest.skip(private_inputs.SKIP_REASON)
     out = tmp_path_factory.mktemp("exam") / "output"
     receipt = out.parent / "receipt.json"
-    run = run_build(exam_repo, out, "--receipt", receipt, "--private-labels", PRIVATE_DIR)
+    run = run_build(
+        exam_repo, out, "--receipt", receipt, "--private-labels", PRIVATE_DIR
+    )
     assert run.returncode == 0, run.stderr
     proof = json.loads(receipt.read_bytes())
-    assert proof["kapa_exam_commit"] == exam_repo.commit and proof["mode"] == "release-compatibility"
+    assert (
+        proof["kapa_exam_commit"] == exam_repo.commit
+        and proof["mode"] == "release-compatibility"
+    )
     assert proof["release"] == "next"
     assert proof["legacy_map_checked_blobs"] > 0 and proof["release_source_shas"] == {
-        "kapa_edu_1": PINS[0], "kapa_edu_2": PINS[1]}
-    assert json.loads(run.stdout) == {"release": "next", "first_exam": CONFIG_COUNTS[0], "second_exam": CONFIG_COUNTS[1],
-                                      "revision_counts": {"accepted": 779, "revised_tex": 0}}
+        "kapa_edu_1": PINS[0],
+        "kapa_edu_2": PINS[1],
+    }
+    assert json.loads(run.stdout) == {
+        "release": "next",
+        "first_exam": CONFIG_COUNTS[0],
+        "second_exam": CONFIG_COUNTS[1],
+        "revision_counts": {"accepted": 779, "revised_tex": 0},
+    }
     return out
 
 
@@ -161,11 +229,16 @@ def row_key(row):
 @pytest.mark.parametrize("exam", (1, 2))
 def test_question_grid_and_order(rows, exam):
     data = rows[CONFIGS[exam - 1]]
-    expected = {(r, s): 40 if exam == 1 else 4 for r in range(25, 38) for s in SUBJECTS[exam - 1]
-                if (r, s) not in ((25, "real_estate"), (26, "real_estate"))}
+    expected = {
+        (r, s): 40 if exam == 1 else 4
+        for r in range(25, 38)
+        for s in SUBJECTS[exam - 1]
+        if (r, s) not in ((25, "real_estate"), (26, "real_estate"))
+    }
     assert Counter((row["round"], row["subject"]) for row in data) == expected
-    assert [row_key(row) for row in data] == [(*pair, n) for pair, count in expected.items()
-                                               for n in range(1, count + 1)]
+    assert [row_key(row) for row in data] == [
+        (*pair, n) for pair, count in expected.items() for n in range(1, count + 1)
+    ]
     assert all(row["year"] == row["round"] + 1989 for row in data)
 
 
@@ -183,20 +256,30 @@ def test_latex_git_byte_roundtrip_and_figures(repos, rows, exam):
         assert row["source_path"] == path
         assert row["question_latex"].encode("utf-8") == originals[path], path
         common = row["common_instructions_latex"]
-        assert (None if common is None else common.encode("utf-8")) == originals.get(f"{s}/{r:02}/00.tex")
+        assert (None if common is None else common.encode("utf-8")) == originals.get(
+            f"{s}/{r:02}/00.tex"
+        )
         tex = originals[path] + b"\n" + originals.get(f"{s}/{r:02}/00.tex", b"")
-        pngs = {f"{s}/{r:02}/{ref.decode('utf-8')}" for ref in re.findall(rb"\{(figures/[^{}]+\.png)\}", tex)}
+        pngs = {
+            f"{s}/{r:02}/{ref.decode('utf-8')}"
+            for ref in re.findall(rb"\{(figures/[^{}]+\.png)\}", tex)
+        }
         assert pngs <= tree
         assert row["figure_paths"] == sorted(pngs)
-        assert row["has_figure"] == bool(pngs or b"\\begin{tikzpicture}" in tex or b"\\begin{picture}" in tex)
+        assert row["has_figure"] == bool(
+            pngs or b"\\begin{tikzpicture}" in tex or b"\\begin{picture}" in tex
+        )
         assert row["figures_included"] is False
 
 
 def test_official_answers_match_csv(repos, rows):
     paths = ["answers/answers.csv", "subjects.json"]
     files = source_blobs(repos[0], PINS[0], paths)
-    subjects = {alias: entry["folder"] for entry in json.loads(files[paths[1]])["subjects"]
-                for alias in entry["aliases"]}
+    subjects = {
+        alias: entry["folder"]
+        for entry in json.loads(files[paths[1]])["subjects"]
+        for alias in entry["aliases"]
+    }
     ordinals = defaultdict(int)
     expected = {}
     for row in csv.DictReader(io.StringIO(files[paths[0]].decode("utf-8"))):
@@ -215,10 +298,15 @@ def test_official_answers_match_csv(repos, rows):
         assert row["period"] == int(source["period"])
         if len(row["official_answer_set"]) > 1:
             specials["all" if len(row["official_answer_set"]) == 5 else "multiple"] += 1
-            assert ("전원 정답" if len(row["official_answer_set"]) == 5 else "복수 정답") in row["official_answer_note"]
+            assert (
+                "전원 정답" if len(row["official_answer_set"]) == 5 else "복수 정답"
+            ) in row["official_answer_note"]
     assert sum(specials.values()) == 19 and set(specials) == {"all", "multiple"}
-    assert all(row[field] is None for row in rows["second_exam"]
-               for field in ("official_answer", "official_answer_set", "official_answer_note"))
+    assert all(
+        row[field] is None
+        for row in rows["second_exam"]
+        for field in ("official_answer", "official_answer_set", "official_answer_note")
+    )
 
 
 def test_topic_source_identity_and_fail_closed(exam_repo):
@@ -242,12 +330,23 @@ def upstream(repos, tmp_path_factory, rows):
     root = tmp_path_factory.mktemp("upstream")
     repo, pin = repos[0], REVISED_PIN
     tree = ls_names(repo, pin, ("revised",))
-    paths = {p for p in tree if re.fullmatch(r"revised/(?:[^/]+/)?(?:2[5-9]|3[0-7])/\d{2}\.(?:tex|yaml)", p)
-             or re.fullmatch(r"revised/[^/]+\.json", p)}
+    paths = {
+        p
+        for p in tree
+        if re.fullmatch(r"revised/(?:[^/]+/)?(?:2[5-9]|3[0-7])/\d{2}\.(?:tex|yaml)", p)
+        or re.fullmatch(r"revised/[^/]+\.json", p)
+    }
     # Upstream tools come from kapa_exam first/tools (validate_revised.py differs from 21b6e8fe
     # only by the recorded `git diff --relative` change, which ledger loading does not use).
-    paths.update(("subjects.json", "answers/answers.csv", "tools/revised_build.py", "tools/validate_revised.py",
-                  "tools/validate.py"))
+    paths.update(
+        (
+            "subjects.json",
+            "answers/answers.csv",
+            "tools/revised_build.py",
+            "tools/validate_revised.py",
+            "tools/validate.py",
+        )
+    )
     for row in rows["first_exam"]:
         paths.add(row["source_path"])
         if row["common_instructions_latex"] is not None:
@@ -291,52 +390,114 @@ def test_revised_join_and_upstream_selection(rows, upstream):
         if not accepted:
             assert row["revised_answer"] == original["official_answer"]
             assert row["revised_note"]
-            assert all(row[k] is None for k in ("ledger_path", "ledger_status", "ledger_revision", "as_of", "content_sha256"))
+            assert all(
+                row[k] is None
+                for k in (
+                    "ledger_path",
+                    "ledger_status",
+                    "ledger_revision",
+                    "as_of",
+                    "content_sha256",
+                )
+            )
             assert row["changes"] == row["basis"] == row["pending_amendments"] == []
             continue
         assert row["ledger_path"] == f"revised/{qid}.yaml"
-        for dest, field in (("ledger_status", "status"), ("ledger_revision", "revision"),
-                            ("as_of", "as_of"), ("content_sha256", "content_sha256"), ("changes", "changes")):
+        for dest, field in (
+            ("ledger_status", "status"),
+            ("ledger_revision", "revision"),
+            ("as_of", "as_of"),
+            ("content_sha256", "content_sha256"),
+            ("changes", "changes"),
+        ):
             assert row[dest] == entry[field]
-        assert row["revised_answer"] == (original["official_answer"] if entry["status"] == "unreviewed" else str(entry["answer"]))
+        assert row["revised_answer"] == (
+            original["official_answer"]
+            if entry["status"] == "unreviewed"
+            else str(entry["answer"])
+        )
         for name in ("basis", "pending_amendments"):
             want = []
             for evidence in entry.get(name, []):
-                who, locator = {"statute": ("law_name", "article"), "case": ("court", "case_number"),
-                                "rule": ("agency", "notice_number"), "standard": ("standard_number", "paragraph")}[evidence["type"]]
-                for role in list(dict.fromkeys(x["role"] for x in evidence["supports"])) or [None]:
-                    want.append(dict(law=evidence[who], article=evidence.get(locator),
-                                     effective_on=evidence.get("effective_on"), effective_on_basis=evidence.get("effective_on_basis"),
-                                     role=role, source_url=evidence["source_url"]))
+                who, locator = {
+                    "statute": ("law_name", "article"),
+                    "case": ("court", "case_number"),
+                    "rule": ("agency", "notice_number"),
+                    "standard": ("standard_number", "paragraph"),
+                }[evidence["type"]]
+                for role in list(
+                    dict.fromkeys(x["role"] for x in evidence["supports"])
+                ) or [None]:
+                    want.append(
+                        dict(
+                            law=evidence[who],
+                            article=evidence.get(locator),
+                            effective_on=evidence.get("effective_on"),
+                            effective_on_basis=evidence.get("effective_on_basis"),
+                            role=role,
+                            source_url=evidence["source_url"],
+                        )
+                    )
             assert row[name] == want
 
 
-@pytest.mark.parametrize("state,status,applies,uses_overlay", [
-    ("accepted", "revised", True, True), ("accepted", "answer-changed", True, False),
-    ("accepted", "valid", True, False), ("accepted", "unreviewed", True, False),
-    ("draft", "revised", False, False), ("proposed", "revised", False, False),
-])
-def test_overlay_branches_against_upstream(state, status, applies, uses_overlay, upstream, rows):
+@pytest.mark.parametrize(
+    "state,status,applies,uses_overlay",
+    [
+        ("accepted", "revised", True, True),
+        ("accepted", "answer-changed", True, False),
+        ("accepted", "valid", True, False),
+        ("accepted", "unreviewed", True, False),
+        ("draft", "revised", False, False),
+        ("proposed", "revised", False, False),
+    ],
+)
+def test_overlay_branches_against_upstream(
+    state, status, applies, uses_overlay, upstream, rows
+):
     root, api, _ = upstream
     original = rows["first_exam"][0]
     path = original["source_path"]
     qid = path.removesuffix(".tex")
     raw = original["question_latex"].encode()
     common = (original["common_instructions_latex"] or "").encode()
-    entry = dict(review_state=state, status=status, answer=5, as_of="2026-12-08", changes=[], basis=[],
-                 revision=2, content_sha256="a" * 64, original_sha256=sha256(raw).hexdigest(),
-                 context_sha256=sha256(common).hexdigest())
+    entry = dict(
+        review_state=state,
+        status=status,
+        answer=5,
+        as_of="2026-12-08",
+        changes=[],
+        basis=[],
+        revision=2,
+        content_sha256="a" * 64,
+        original_sha256=sha256(raw).hexdigest(),
+        context_sha256=sha256(common).hexdigest(),
+    )
     if applies and status == "revised":
-        entry["changes"] = [{"kind": "clarification", "target": "stem", "summary": "synthetic"}]
+        entry["changes"] = [
+            {"kind": "clarification", "target": "stem", "summary": "synthetic"}
+        ]
     ledger = accepted_ledger(json.dumps(entry).encode(), row_key(original), raw, common)
-    selected = revised_row(original, f"revised/{qid}.yaml", ledger, b"revised TeX" if uses_overlay else None, {})
-    wrapper = api["revised_wrapper"](root, (root / path).parent, True, "test", {qid: entry})
+    selected = revised_row(
+        original,
+        f"revised/{qid}.yaml",
+        ledger,
+        b"revised TeX" if uses_overlay else None,
+        {},
+    )
+    wrapper = api["revised_wrapper"](
+        root, (root / path).parent, True, "test", {qid: entry}
+    )
     rd = str(PurePosixPath(path).parent)
     assert (rf"\subimport{{../revised/{rd}/}}{{01.tex}}" in wrapper) is uses_overlay
     assert (rf"\subimport{{../{rd}/}}{{01.tex}}" in wrapper) is not uses_overlay
     assert selected["has_accepted_revision"] is applies
-    assert selected["revised_latex"] == ("revised TeX" if uses_overlay else original["question_latex"])
-    assert selected["revised_answer"] == ("5" if applies and status != "unreviewed" else original["official_answer"])
+    assert selected["revised_latex"] == (
+        "revised TeX" if uses_overlay else original["question_latex"]
+    )
+    assert selected["revised_answer"] == (
+        "5" if applies and status != "unreviewed" else original["official_answer"]
+    )
     if not applies:
         assert selected["ledger_status"] is None and "ledger_path" not in selected
     if uses_overlay:
@@ -351,43 +512,122 @@ def test_ledger_gate_rejects_wrong_original_hash():
 
 
 def test_inline_picture_without_png():
-    assert figure_info("civil_law/25/01.tex", "", r"\begin{picture}(1,1)", {}) == (True, [])
+    assert figure_info("civil_law/25/01.tex", "", r"\begin{picture}(1,1)", {}) == (
+        True,
+        [],
+    )
 
 
 def test_schema_rights_and_compression(output, rows):
     s, i, b = pa.string(), pa.int32(), pa.bool_()
-    rights = {"license": "AGPL-3.0-only", "source_license": "KOGL Type 1 (공공누리 제1유형)",
-              "attribution": "출처: 한국산업인력공단(Q-Net)"}
+    rights = {
+        "license": "AGPL-3.0-only",
+        "source_license": "KOGL Type 1 (공공누리 제1유형)",
+        "attribution": "출처: 한국산업인력공단(Q-Net)",
+    }
     question_fields = [
-        ("round", i), ("year", i), ("subject", s), ("subject_ko", s), ("period", i),
-        ("question_no", i), ("printed_question_no", i), ("source_path", s), ("question_latex", s),
-        ("common_instructions_latex", s), ("has_figure", b), ("figure_paths", pa.list_(s)),
-        ("figures_included", b), ("official_answer", s), ("official_answer_set", pa.list_(i)),
-        ("official_answer_note", s), ("revised_answer", s), ("revised_status", s),
-        ("ledger_path", s), ("ledger_revision", i), ("revised_note", s),
+        ("round", i),
+        ("year", i),
+        ("subject", s),
+        ("subject_ko", s),
+        ("period", i),
+        ("question_no", i),
+        ("printed_question_no", i),
+        ("source_path", s),
+        ("question_latex", s),
+        ("common_instructions_latex", s),
+        ("has_figure", b),
+        ("figure_paths", pa.list_(s)),
+        ("figures_included", b),
+        ("official_answer", s),
+        ("official_answer_set", pa.list_(i)),
+        ("official_answer_note", s),
+        ("revised_answer", s),
+        ("revised_status", s),
+        ("ledger_path", s),
+        ("ledger_revision", i),
+        ("revised_note", s),
     ]
-    revised_fields = [(name, dtype) for name, dtype in question_fields[:13] if name != "question_latex"]
-    basis = pa.list_(pa.struct([(k, s) for k in ("law", "article", "effective_on", "effective_on_basis", "role", "source_url")]))
-    revised_fields += [("revised_latex", s), ("revised_answer", s), ("has_accepted_revision", b),
-                       ("ledger_status", s), ("changes", pa.list_(pa.struct([(k, s) for k in ("kind", "target", "summary")]))),
-                       ("basis", basis), ("pending_amendments", basis), ("as_of", s), ("ledger_revision", i),
-                       ("content_sha256", s), ("ledger_path", s), ("revised_note", s)]
+    revised_fields = [
+        (name, dtype)
+        for name, dtype in question_fields[:13]
+        if name != "question_latex"
+    ]
+    basis = pa.list_(
+        pa.struct(
+            [
+                (k, s)
+                for k in (
+                    "law",
+                    "article",
+                    "effective_on",
+                    "effective_on_basis",
+                    "role",
+                    "source_url",
+                )
+            ]
+        )
+    )
+    revised_fields += [
+        ("revised_latex", s),
+        ("revised_answer", s),
+        ("has_accepted_revision", b),
+        ("ledger_status", s),
+        (
+            "changes",
+            pa.list_(pa.struct([(k, s) for k in ("kind", "target", "summary")])),
+        ),
+        ("basis", basis),
+        ("pending_amendments", basis),
+        ("as_of", s),
+        ("ledger_revision", i),
+        ("content_sha256", s),
+        ("ledger_path", s),
+        ("revised_note", s),
+    ]
     for config in CONFIGS:
         if config == "revised":
-            nullable = {"common_instructions_latex", "ledger_status", "as_of", "ledger_revision", "content_sha256",
-                        "ledger_path", "revised_note"}
+            nullable = {
+                "common_instructions_latex",
+                "ledger_status",
+                "as_of",
+                "ledger_revision",
+                "content_sha256",
+                "ledger_path",
+                "revised_note",
+            }
             fields = revised_fields
         else:
-            nullable = {"common_instructions_latex", "official_answer", "official_answer_set", "official_answer_note",
-                        "revised_answer", "revised_status", "ledger_path", "ledger_revision", "revised_note"}
-            fields = question_fields if config == "second_exam" else question_fields[:16]
+            nullable = {
+                "common_instructions_latex",
+                "official_answer",
+                "official_answer_set",
+                "official_answer_note",
+                "revised_answer",
+                "revised_status",
+                "ledger_path",
+                "ledger_revision",
+                "revised_note",
+            }
+            fields = (
+                question_fields if config == "second_exam" else question_fields[:16]
+            )
         topics = list(zip(TOPIC_COLUMNS, (s, s, pa.list_(s), s), strict=True))
-        expected = pa.schema([pa.field(name, dtype, nullable=name in nullable or name in TOPIC_COLUMNS)
-                              for name, dtype in fields + topics + [(k, s) for k in rights]])
+        expected = pa.schema(
+            [
+                pa.field(
+                    name, dtype, nullable=name in nullable or name in TOPIC_COLUMNS
+                )
+                for name, dtype in fields + topics + [(k, s) for k in rights]
+            ]
+        )
         pf = pq.ParquetFile(parquet(output, config))
         assert pf.schema_arrow.equals(expected) and pf.schema_arrow.metadata is None
         for group in range(pf.num_row_groups):
-            assert {pf.metadata.row_group(group).column(c).compression for c in range(pf.metadata.num_columns)} == {"ZSTD"}
+            assert {
+                pf.metadata.row_group(group).column(c).compression
+                for c in range(pf.metadata.num_columns)
+            } == {"ZSTD"}
         assert all(row[k] == v for row in rows[config] for k, v in rights.items())
 
 
@@ -398,21 +638,42 @@ def test_provenance_and_config_card(exam_repo, output, exam, nickname):
     card = (root / "README.md").read_text(encoding="utf-8")
     front = yaml.safe_load(card.split("---", maxsplit=2)[1])
     assert front["license"] == "agpl-3.0" and front["language"] == ["ko"]
-    assert front["configs"] == [dict(config_name=c, data_files=[dict(split="train", path=f"data/{c}/train.parquet")],
-                                     **({"default": True} if c == "original" else {})) for c in counts]
+    assert front["configs"] == [
+        dict(
+            config_name=c,
+            data_files=[dict(split="train", path=f"data/{c}/train.parquet")],
+            **({"default": True} if c == "original" else {}),
+        )
+        for c in counts
+    ]
     assert f"kapanet-dev/kapa_exam@{exam_repo.commit}" in card
     manifest = json.loads((root / "provenance.json").read_bytes())
-    assert manifest["source_shas"] == {"kapa_exam": exam_repo.commit} and manifest["counts"] == counts
+    assert (
+        manifest["source_shas"] == {"kapa_exam": exam_repo.commit}
+        and manifest["counts"] == counts
+    )
     if exam == 1:
         assert manifest["revised_source_sha"] == exam_repo.commit
     else:
         assert "revised_source_sha" not in manifest
-    payloads = {c.relative_to(root).as_posix(): sha256(c.read_bytes()).hexdigest()
-                for c in root.rglob("*") if c.is_file() and c.name != "provenance.json"}
+    payloads = {
+        c.relative_to(root).as_posix(): sha256(c.read_bytes()).hexdigest()
+        for c in root.rglob("*")
+        if c.is_file() and c.name != "provenance.json"
+    }
     from build_exam import STATS_SHA256
-    expected_stats = {f"stats/{name}" for name in STATS_SHA256 if name.startswith(f"{exam}-") and name.endswith((".svg", ".md"))}
-    assert set(payloads) == {"README.md", "stats/REPORT.md", *expected_stats,
-                             *(f"data/{c}/train.parquet" for c in counts)}
+
+    expected_stats = {
+        f"stats/{name}"
+        for name in STATS_SHA256
+        if name.startswith(f"{exam}-") and name.endswith((".svg", ".md"))
+    }
+    assert set(payloads) == {
+        "README.md",
+        "stats/REPORT.md",
+        *expected_stats,
+        *(f"data/{c}/train.parquet" for c in counts),
+    }
     assert manifest["file_sha256"] == payloads
 
 
@@ -425,7 +686,9 @@ def accepted_topics():
     for path in (topics / "labels/final").glob("*/*.json"):
         for row in json.loads(path.read_bytes())["rows"]:
             rows[row["id"]] = row if row["state"] == "accepted" else None
-    for row in json.loads((TOPICS / "labels/final-0.1.1/overlay.json").read_bytes())["rows"]:
+    for row in json.loads((TOPICS / "labels/final-0.1.1/overlay.json").read_bytes())[
+        "rows"
+    ]:
         assert row["id"] in rows
         rows[row["id"]] = row
     assert len(rows) == 3709 and all(rows.values())
@@ -442,30 +705,61 @@ def leaves_from_release():
                 scope = leaf.get("scope_kind", area["scope_kind"])
                 assert leaf["id"] not in taxonomy["retired_ids"]
                 expected[leaf["id"]] = dict(
-                    id=leaf["id"], subject=subject["id"], area=area["id"], label_ko=leaf["name_ko"],
+                    id=leaf["id"],
+                    subject=subject["id"],
+                    area=area["id"],
+                    label_ko=leaf["name_ko"],
                     path_ko=f"{subject['name_ko']} > {area['name_ko']} > {leaf['name_ko']}",
-                    scope_kind=scope, historical=scope == "historical",
+                    scope_kind=scope,
+                    historical=scope == "historical",
                 )
     assert len(expected) == 405
     return expected
 
 
 def read_config(output, exam, config):
-    return pq.read_table(output / f"output-{('1st', '2nd')[exam - 1]}" / "data" / config / "train.parquet")
+    return pq.read_table(
+        output
+        / f"output-{('1st', '2nd')[exam - 1]}"
+        / "data"
+        / config
+        / "train.parquet"
+    )
 
 
 @pytest.mark.parametrize("exam", [1, 2])
 def test_taxonomy_config(output, exam, leaves_from_release):
     table = read_config(output, exam, "taxonomy")
-    schema = pa.schema([pa.field(k, pa.bool_() if k == "historical" else pa.string(), nullable=False)
-                        for k in ("id", "subject", "area", "label_ko", "path_ko", "scope_kind", "historical")])
+    schema = pa.schema(
+        [
+            pa.field(
+                k, pa.bool_() if k == "historical" else pa.string(), nullable=False
+            )
+            for k in (
+                "id",
+                "subject",
+                "area",
+                "label_ko",
+                "path_ko",
+                "scope_kind",
+                "historical",
+            )
+        ]
+    )
     assert table.schema.equals(schema)
-    assert table.to_pylist() == [leaves_from_release[k] for k in sorted(leaves_from_release)]
-    assert leaves_from_release["economics-indifference"]["path_ko"] == "경제학원론 > 미시경제학 > 무차별곡선"
+    assert table.to_pylist() == [
+        leaves_from_release[k] for k in sorted(leaves_from_release)
+    ]
+    assert (
+        leaves_from_release["economics-indifference"]["path_ko"]
+        == "경제학원론 > 미시경제학 > 무차별곡선"
+    )
     assert leaves_from_release["appraisal-law-old-aesthetic-districts"]["historical"]
 
 
-def test_all_question_topics_match_base_plus_overlay(rows, accepted_topics, leaves_from_release):
+def test_all_question_topics_match_base_plus_overlay(
+    rows, accepted_topics, leaves_from_release
+):
     for config, data in rows.items():
         for question in data:
             key = question["source_path"].removesuffix(".tex")
@@ -473,90 +767,171 @@ def test_all_question_topics_match_base_plus_overlay(rows, accepted_topics, leav
             assert question["topic_primary_id"] == label["primary"]
             assert question["topic_secondary_ids"] == label["secondary"]
             assert question["taxonomy_version"] == "0.1.1"
-            assert question["topic_primary_path_ko"] == leaves_from_release[label["primary"]]["path_ko"]
-            assert all(leaves_from_release[v]["subject"] == question["subject"]
-                       for v in (label["primary"], *label["secondary"]))
-    assert accepted_topics["appraisal_law/29/32"]["primary"] == "appraisal-law-trust-registration"
+            assert (
+                question["topic_primary_path_ko"]
+                == leaves_from_release[label["primary"]]["path_ko"]
+            )
+            assert all(
+                leaves_from_release[v]["subject"] == question["subject"]
+                for v in (label["primary"], *label["secondary"])
+            )
+    assert (
+        accepted_topics["appraisal_law/29/32"]["primary"]
+        == "appraisal-law-trust-registration"
+    )
 
 
 @pytest.mark.parametrize("exam", [1, 2])
 @pytest.mark.parametrize("config", ["topic_stats", "topic_stats_full"])
-def test_stats_counts_areas_and_shares(output, rows, exam, config, accepted_topics, leaves_from_release):
+def test_stats_counts_areas_and_shares(
+    output, rows, exam, config, accepted_topics, leaves_from_release
+):
     table = read_config(output, exam, config)
-    schema = pa.schema([pa.field(k, t, nullable=k == "leaf") for k, t in (
-        ("subject", pa.string()), ("round", pa.int32()), ("area", pa.string()), ("leaf", pa.string()),
-        ("count", pa.int32()), ("share", pa.float64()),
-    )])
+    schema = pa.schema(
+        [
+            pa.field(k, t, nullable=k == "leaf")
+            for k, t in (
+                ("subject", pa.string()),
+                ("round", pa.int32()),
+                ("area", pa.string()),
+                ("leaf", pa.string()),
+                ("count", pa.int32()),
+                ("share", pa.float64()),
+            )
+        ]
+    )
     assert table.schema.equals(schema)
     if config == "topic_stats":
-        entries = [(r["subject"], r["round"], r["topic_primary_id"]) for r in rows[CONFIGS[exam - 1]]]
+        entries = [
+            (r["subject"], r["round"], r["topic_primary_id"])
+            for r in rows[CONFIGS[exam - 1]]
+        ]
     else:
-        entries = [(part[0], int(part[1]), label["primary"]) for key, label in accepted_topics.items()
-                   if (part := key.split("/"))[0] in SUBJECTS[exam - 1]]
+        entries = [
+            (part[0], int(part[1]), label["primary"])
+            for key, label in accepted_topics.items()
+            if (part := key.split("/"))[0] in SUBJECTS[exam - 1]
+        ]
         assert len(entries) == (3480 if exam == 1 else 229)
     blocks = Counter((subject, rnd) for subject, rnd, _ in entries)
-    per_leaf = Counter((subject, rnd, leaves_from_release[leaf]["area"], leaf) for subject, rnd, leaf in entries)
-    per_area = Counter((subject, rnd, leaves_from_release[leaf]["area"], None) for subject, rnd, leaf in entries)
+    per_leaf = Counter(
+        (subject, rnd, leaves_from_release[leaf]["area"], leaf)
+        for subject, rnd, leaf in entries
+    )
+    per_area = Counter(
+        (subject, rnd, leaves_from_release[leaf]["area"], None)
+        for subject, rnd, leaf in entries
+    )
     stats = table.to_pylist()
-    actual = {(r["subject"], r["round"], r["area"], r["leaf"]): r["count"] for r in stats}
+    actual = {
+        (r["subject"], r["round"], r["area"], r["leaf"]): r["count"] for r in stats
+    }
     assert len(actual) == len(stats) and actual == per_leaf | per_area
     assert min(r["round"] for r in stats) == (25 if config == "topic_stats" else 19)
     assert max(r["round"] for r in stats) == 37
-    assert all(r["share"] == pytest.approx(r["count"] / blocks[r["subject"], r["round"]]) for r in stats)
+    assert all(
+        r["share"] == pytest.approx(r["count"] / blocks[r["subject"], r["round"]])
+        for r in stats
+    )
 
 
-@pytest.mark.parametrize("filename,action,pattern", [
-    ("releases/taxonomy-0.1.1.json", "modify", "SHA-256 mismatch"),
-    ("releases/taxonomy-0.1.1.accepted.json", "modify", "SHA-256 mismatch"),
-    ("labels/final-0.1.1/overlay.json", "modify", "SHA-256 mismatch"),
-    ("labels/final/civil_law/25.json", "modify", "Final-label manifest SHA-256 mismatch"),
-    ("labels/final/civil_law/25.json", "delete", "Final-label manifest SHA-256 mismatch"),
-])
+@pytest.mark.parametrize(
+    "filename,action,pattern",
+    [
+        ("releases/taxonomy-0.1.1.json", "modify", "SHA-256 mismatch"),
+        ("releases/taxonomy-0.1.1.accepted.json", "modify", "SHA-256 mismatch"),
+        ("labels/final-0.1.1/overlay.json", "modify", "SHA-256 mismatch"),
+        (
+            "labels/final/civil_law/25.json",
+            "modify",
+            "Final-label manifest SHA-256 mismatch",
+        ),
+        (
+            "labels/final/civil_law/25.json",
+            "delete",
+            "Final-label manifest SHA-256 mismatch",
+        ),
+    ],
+)
 def test_modified_topic_inputs_fail_closed(tmp_path, filename, action, pattern):
     shutil.copytree(TOPICS / "releases", tmp_path / "releases")
     for folder in ("final", "final-0.1.1"):
         shutil.copytree(TOPICS / "labels" / folder, tmp_path / "labels" / folder)
     path = tmp_path / filename
     if action == "modify":
-        path.write_bytes(path.read_bytes() + b"\n")  # Semantically identical JSON still fails the byte pin.
+        path.write_bytes(
+            path.read_bytes() + b"\n"
+        )  # Semantically identical JSON still fails the byte pin.
     else:
         path.unlink()
     with pytest.raises(ValueError, match=pattern):
         load_reviewed_topics(tmp_path)
 
 
-@pytest.mark.parametrize("primary,secondary,pattern", [
-    (None, [], "Missing accepted primary"),
-    ("economics-micro", [], "Not an active same-subject leaf"),  # Area, not leaf.
-    ("accounting-decision-uncertainty", [], "Not an active same-subject leaf"),
-    ("economics-indifference", ["retired"], "Not an active same-subject leaf"),
-    ("economics-indifference", ["appraisal-law-trust-registration"], "Not an active same-subject leaf"),
-    ("economics-indifference", ["economics-indifference"], "Duplicate topics"),
-])
-def test_invalid_topic_assignments_fail_closed(primary, secondary, pattern, leaves_from_release):
+@pytest.mark.parametrize(
+    "primary,secondary,pattern",
+    [
+        (None, [], "Missing accepted primary"),
+        ("economics-micro", [], "Not an active same-subject leaf"),  # Area, not leaf.
+        ("accounting-decision-uncertainty", [], "Not an active same-subject leaf"),
+        ("economics-indifference", ["retired"], "Not an active same-subject leaf"),
+        (
+            "economics-indifference",
+            ["appraisal-law-trust-registration"],
+            "Not an active same-subject leaf",
+        ),
+        ("economics-indifference", ["economics-indifference"], "Duplicate topics"),
+    ],
+)
+def test_invalid_topic_assignments_fail_closed(
+    primary, secondary, pattern, leaves_from_release
+):
     with pytest.raises(ValueError, match=pattern):
-        validate_topic_assignment(dict(primary=primary, secondary=secondary), (25, "economics", 1),
-                                  leaves_from_release, accepted=True)
+        validate_topic_assignment(
+            dict(primary=primary, secondary=secondary),
+            (25, "economics", 1),
+            leaves_from_release,
+            accepted=True,
+        )
 
 
 def test_retired_taxonomy_id_cannot_be_a_leaf():
-    taxonomy = dict(retired_ids=["retired"], subjects=[dict(areas=[dict(topics=[dict(id="retired")])])])
+    taxonomy = dict(
+        retired_ids=["retired"],
+        subjects=[dict(areas=[dict(topics=[dict(id="retired")])])],
+    )
     with pytest.raises(ValueError, match="retired taxonomy leaf"):
         taxonomy_leaves(taxonomy)
 
 
-def test_missing_topic_and_wrong_printed_source_fail_closed_but_english_is_null(leaves_from_release):
+def test_missing_topic_and_wrong_printed_source_fail_closed_but_english_is_null(
+    leaves_from_release,
+):
     assert topic_columns((25, "english", 1), 1, {}, {}) == dict.fromkeys(TOPIC_COLUMNS)
     key = (25, "economics", 1)
     with pytest.raises(ValueError, match="Missing accepted primary"):
         topic_columns(key, 41, leaves_from_release, {})
-    labels = {key: dict(state="accepted", primary="economics-indifference", secondary=[], printed=1)}
+    labels = {
+        key: dict(
+            state="accepted", primary="economics-indifference", secondary=[], printed=1
+        )
+    }
     with pytest.raises(ValueError, match="printed numbers disagree"):
         topic_columns(key, 41, leaves_from_release, labels)
 
 
 # Frozen Parquet baseline; revised hash updated for the 21b6e8fe ledger snapshot.
-PARQUET_BASELINE = {'output-1st/data/original/train.parquet': 'a2bb8116d1138e3b916d14b289328a41ab44154486d14d7b82f3c908065b4d64', 'output-1st/data/revised/train.parquet': '1a48e17e010ed62f42243245cc19d632c90c76b51d3ac40fc88bf456464ddd2a', 'output-1st/data/taxonomy/train.parquet': '38cb16161889f7f37a09efa517ee292cfe4711bb1db53c87f09c56f3c6dad615', 'output-1st/data/topic_stats/train.parquet': '53ed4260c5061fe92b25ef52791f6ce05edb4f8eb3e3195cade898aa671bc44d', 'output-1st/data/topic_stats_full/train.parquet': '4d7e70ac6338971ac7d341766f834ff7fe2708194ae44f86e549bb1d77ffc76b', 'output-2nd/data/original/train.parquet': '2f406d0d000e47e44b6766e5271fca76beab0ac3a1443b7dab6ab421610c4d58', 'output-2nd/data/taxonomy/train.parquet': '38cb16161889f7f37a09efa517ee292cfe4711bb1db53c87f09c56f3c6dad615', 'output-2nd/data/topic_stats/train.parquet': 'e97ff83b787d4c2d4840a54b2027d554ab6ead7cd9cd462f4a13a410097a6ea3', 'output-2nd/data/topic_stats_full/train.parquet': 'a027f8a88f8274f6d2a9cdb725ebaa9cf68d37a1182800655808e8d56e139be0'}
+PARQUET_BASELINE = {
+    "output-1st/data/original/train.parquet": "a2bb8116d1138e3b916d14b289328a41ab44154486d14d7b82f3c908065b4d64",
+    "output-1st/data/revised/train.parquet": "1a48e17e010ed62f42243245cc19d632c90c76b51d3ac40fc88bf456464ddd2a",
+    "output-1st/data/taxonomy/train.parquet": "38cb16161889f7f37a09efa517ee292cfe4711bb1db53c87f09c56f3c6dad615",
+    "output-1st/data/topic_stats/train.parquet": "53ed4260c5061fe92b25ef52791f6ce05edb4f8eb3e3195cade898aa671bc44d",
+    "output-1st/data/topic_stats_full/train.parquet": "4d7e70ac6338971ac7d341766f834ff7fe2708194ae44f86e549bb1d77ffc76b",
+    "output-2nd/data/original/train.parquet": "2f406d0d000e47e44b6766e5271fca76beab0ac3a1443b7dab6ab421610c4d58",
+    "output-2nd/data/taxonomy/train.parquet": "38cb16161889f7f37a09efa517ee292cfe4711bb1db53c87f09c56f3c6dad615",
+    "output-2nd/data/topic_stats/train.parquet": "e97ff83b787d4c2d4840a54b2027d554ab6ead7cd9cd462f4a13a410097a6ea3",
+    "output-2nd/data/topic_stats_full/train.parquet": "a027f8a88f8274f6d2a9cdb725ebaa9cf68d37a1182800655808e8d56e139be0",
+}
 
 
 def test_frozen_parquet_bytes(output):
@@ -567,6 +942,7 @@ def test_frozen_parquet_bytes(output):
 @pytest.mark.parametrize("exam,folder", [(1, "output-1st"), (2, "output-2nd")])
 def test_reviewed_stats_and_card_links(output, exam, folder):
     from build_exam import STATS_SHA256, STATS_GENERATOR_SHA256, load_stats, STATS_ROOT
+
     dest = output / folder
     files = load_stats(STATS_ROOT, exam)
     assert set(p.name for p in (dest / "stats").iterdir()) == set(files)
@@ -580,7 +956,7 @@ def test_reviewed_stats_and_card_links(output, exam, folder):
             assert sha256(content).hexdigest() == STATS_SHA256[name]
     report = files["REPORT.md"].decode("utf-8")
     assert f"## {exam}차 시험" in report
-    assert f"## {3-exam}차 시험" not in report
+    assert f"## {3 - exam}차 시험" not in report
     assert "AGPL-3.0-only" in report and "does not predict" in report
     card = (dest / "README.md").read_text(encoding="utf-8")
     links = re.findall(r"\]\((stats/[^)#]+)(?:#[^)]*)?\)", card)
@@ -590,6 +966,7 @@ def test_reviewed_stats_and_card_links(output, exam, folder):
 
 def test_changed_reviewed_stats_fail_closed(tmp_path):
     from build_exam import STATS_ROOT, load_stats
+
     shutil.copytree(STATS_ROOT / "out", tmp_path / "out")
     for name in ("build_stats.py", "requirements.txt"):
         shutil.copyfile(STATS_ROOT / name, tmp_path / name)
@@ -619,7 +996,11 @@ def test_next_pr35_rejects_changed_tree(exam_repo, monkeypatch):
     real_git = release_compat.git
 
     def altered(repo, *args, **kwargs):
-        if args == ("rev-parse", "--verify", f"{view.commit}:second/appraisal_practice"):
+        if args == (
+            "rev-parse",
+            "--verify",
+            f"{view.commit}:second/appraisal_practice",
+        ):
             return b"07b352ab89c5548f12ae09c8badf088c72fd1a23"
         return real_git(repo, *args, **kwargs)
 
@@ -634,7 +1015,9 @@ def test_release_view_rejects_wrong_subtree(exam_repo, monkeypatch):
     trees = {**spec["trees"], "appraisal_theory": spec["trees"]["compensation_law"]}
     monkeypatch.setitem(release_compat.RELEASES, PINS[1], {**spec, "trees": trees})
     with pytest.raises(ValueError, match="appraisal_theory"):
-        ReleaseView(exam_repo.root, exam_repo.commit).snapshot(PINS[1], ("appraisal_theory",))
+        ReleaseView(exam_repo.root, exam_repo.commit).snapshot(
+            PINS[1], ("appraisal_theory",)
+        )
 
 
 def test_release_view_rejects_unproven_and_changed_paths(exam_repo):
@@ -642,12 +1025,16 @@ def test_release_view_rejects_unproven_and_changed_paths(exam_repo):
     with pytest.raises(ValueError, match="not covered"):
         view.snapshot(PINS[0], ("tools",))
     snap = view.snapshot(REVISED_PIN, ("revised",))
-    with pytest.raises(ValueError, match="no proven root"):  # README.md changed in kapa_exam (legacy-map)
+    with pytest.raises(
+        ValueError, match="no proven root"
+    ):  # README.md changed in kapa_exam (legacy-map)
         snap.read(["revised/README.md"])
     with pytest.raises(ValueError, match="legacy-map row does not prove"):
         view.check_blob(PINS[0], "civil_law/25/01.tex", b"0" * 40)
     assert len(snap.read(["revised/appraisal_law/37/13.yaml"])) == 1
-    assert view.proofs[f"{REVISED_PIN}:revised/appraisal_law"]["kind"] == "object"  # subtree proven on read
+    assert (
+        view.proofs[f"{REVISED_PIN}:revised/appraisal_law"]["kind"] == "object"
+    )  # subtree proven on read
 
 
 def test_release_view_rejects_other_legacy_source(exam_repo, monkeypatch):
@@ -664,9 +1051,15 @@ def test_public_tree_has_no_private_labels():
 
 def test_missing_private_inputs_fail_closed(exam_repo, tmp_path):
     run = run_build(exam_repo, tmp_path / "out")
-    assert run.returncode == 1 and "--private-labels" in run.stderr and "--public-only" in run.stderr
+    assert (
+        run.returncode == 1
+        and "--private-labels" in run.stderr
+        and "--public-only" in run.stderr
+    )
     assert not (tmp_path / "out").exists()
-    run = run_build(exam_repo, tmp_path / "out2", "--private-labels", tmp_path / "empty")
+    run = run_build(
+        exam_repo, tmp_path / "out2", "--private-labels", tmp_path / "empty"
+    )
     assert run.returncode == 1 and "missing 18" in run.stderr
     assert not (tmp_path / "out2").exists()
 
@@ -677,7 +1070,10 @@ def test_public_only_build_withholds_private_outputs(exam_repo, tmp_path, reques
     result = json.loads(run.stdout)
     assert result["withheld"] and "topic_stats_full" not in result["second_exam"]
     second = tmp_path / "out" / "output-2nd"
-    assert not (second / "data/topic_stats_full").exists() and not (second / "stats").exists()
+    assert (
+        not (second / "data/topic_stats_full").exists()
+        and not (second / "stats").exists()
+    )
     assert not (second / "provenance.json").exists()
     assert result["first_exam"] == CONFIG_COUNTS[0]
     if PRIVATE_DIR:  # every public-only file equals the full build's file
@@ -698,12 +1094,21 @@ def test_tampered_private_input_fails_closed(exam_repo, tmp_path):
     target = private / PRIVATE_LABELS[0]
     target.write_bytes(target.read_bytes().replace(b'"accepted"', b'"pending"', 1))
     run = run_build(exam_repo, tmp_path / "out", "--private-labels", private)
-    assert run.returncode == 1 and "SHA-256 mismatch 1" in run.stderr and PRIVATE_LABELS[0] in run.stderr
+    assert (
+        run.returncode == 1
+        and "SHA-256 mismatch 1" in run.stderr
+        and PRIVATE_LABELS[0] in run.stderr
+    )
     assert not (tmp_path / "out").exists()
 
 
 def test_private_label_in_public_tree_is_rejected(tmp_path):
-    shutil.copytree(TOPICS, tmp_path, dirs_exist_ok=True, ignore=shutil.ignore_patterns("__pycache__"))
+    shutil.copytree(
+        TOPICS,
+        tmp_path,
+        dirs_exist_ok=True,
+        ignore=shutil.ignore_patterns("__pycache__"),
+    )
     leaked = tmp_path / PRIVATE_LABELS[0]
     leaked.parent.mkdir(parents=True, exist_ok=True)
     leaked.write_text("{}", encoding="utf-8")
@@ -725,7 +1130,11 @@ def public_builds(exam_repo, tmp_path_factory):
 
 
 def file_digests(root):
-    return {p.relative_to(root).as_posix(): sha256(p.read_bytes()).hexdigest() for p in root.rglob("*") if p.is_file()}
+    return {
+        p.relative_to(root).as_posix(): sha256(p.read_bytes()).hexdigest()
+        for p in root.rglob("*")
+        if p.is_file()
+    }
 
 
 def published_record(release):
@@ -733,8 +1142,14 @@ def published_record(release):
 
 
 def published_digests(nickname, release):
-    files = published_record(release)["published"][f"kapanet-dev/kapa-exam-{nickname}"]["files"]
-    return {name: entry["sha256"] for name, entry in files.items() if name != ".gitattributes"}
+    files = published_record(release)["published"][f"kapanet-dev/kapa-exam-{nickname}"][
+        "files"
+    ]
+    return {
+        name: entry["sha256"]
+        for name, entry in files.items()
+        if name != ".gitattributes"
+    }
 
 
 @pytest.mark.parametrize("release", build_exam.FROZEN_RELEASES)
@@ -745,36 +1160,70 @@ def test_frozen_public_build_matches_published_release(public_builds, release):
         if exam == 1:
             assert produced == files
         else:  # public-only withholds topic_stats_full, stats/ and provenance.json
-            assert {"README.md", "data/original/train.parquet"} <= produced.keys() < files.keys()
+            assert (
+                {"README.md", "data/original/train.parquet"}
+                <= produced.keys()
+                < files.keys()
+            )
             assert all(files[name] == digest for name, digest in produced.items())
-    card = (public_builds[release] / "output-1st" / "README.md").read_text(encoding="utf-8")
+    card = (public_builds[release] / "output-1st" / "README.md").read_text(
+        encoding="utf-8"
+    )
     commit = build_exam.frozen(release)["commit"]
-    assert f"kapanet-dev/kapa_exam@{commit}" in card  # the published card is frozen as released
+    assert (
+        f"kapanet-dev/kapa_exam@{commit}" in card
+    )  # the published card is frozen as released
 
 
 @needs_private
 @pytest.mark.parametrize("release", build_exam.FROZEN_RELEASES)
-def test_frozen_full_build_reproduces_published_release(exam_repo, output, tmp_path, release):
+def test_frozen_full_build_reproduces_published_release(
+    exam_repo, output, tmp_path, release
+):
     commit = build_exam.frozen(release)["commit"]
     receipt = tmp_path / "receipt.json"
-    run = run_build(exam_repo, tmp_path / "out", "--receipt", receipt, "--private-labels", PRIVATE_DIR, release=release)
+    run = run_build(
+        exam_repo,
+        tmp_path / "out",
+        "--receipt",
+        receipt,
+        "--private-labels",
+        PRIVATE_DIR,
+        release=release,
+    )
     assert run.returncode == 0, run.stderr
     assert json.loads(receipt.read_bytes())["kapa_exam_commit"] == commit
     assert json.loads(receipt.read_bytes())["release"] == release
     for nickname in NICKNAMES.values():
         root = tmp_path / "out" / f"output-{nickname}"
-        assert file_digests(root) == published_digests(nickname, release)  # every uploaded file, byte for byte
+        assert file_digests(root) == published_digests(
+            nickname, release
+        )  # every uploaded file, byte for byte
         provenance = json.loads((root / "provenance.json").read_bytes())
         assert provenance["source_shas"] == {"kapa_exam": commit}
-        for path in (root / "data").rglob("*.parquet"):  # same data as the current next build
-            assert path.read_bytes() == (output / f"output-{nickname}" / path.relative_to(root)).read_bytes()
+        for path in (root / "data").rglob(
+            "*.parquet"
+        ):  # same data as the current next build
+            assert (
+                path.read_bytes()
+                == (output / f"output-{nickname}" / path.relative_to(root)).read_bytes()
+            )
 
 
 @pytest.mark.parametrize("release", build_exam.FROZEN_RELEASES)
 def test_frozen_release_rejects_another_exam_commit(exam_repo, tmp_path, release):
-    other = git(exam_repo.root, "rev-parse", f"{build_exam.frozen(release)['commit']}^").decode().strip()
-    run = run_build(exam_repo, tmp_path / "out", "--public-only", release=release, commit=other)
-    assert run.returncode == 1 and f"--release {release} reproduces kapa_exam" in run.stderr
+    other = (
+        git(exam_repo.root, "rev-parse", f"{build_exam.frozen(release)['commit']}^")
+        .decode()
+        .strip()
+    )
+    run = run_build(
+        exam_repo, tmp_path / "out", "--public-only", release=release, commit=other
+    )
+    assert (
+        run.returncode == 1
+        and f"--release {release} reproduces kapa_exam" in run.stderr
+    )
     assert not (tmp_path / "out").exists()
 
 
@@ -782,25 +1231,42 @@ def test_frozen_release_rejects_another_exam_commit(exam_repo, tmp_path, release
 def test_frozen_record_matches_pins_and_cards(release):
     pins = build_exam.frozen(release)
     raw = RELEASE_RECORDS[release].read_bytes()
-    assert sha256(raw).hexdigest() == pins["record_sha256"] and pins["record"] == RELEASE_RECORDS[release]
+    assert (
+        sha256(raw).hexdigest() == pins["record_sha256"]
+        and pins["record"] == RELEASE_RECORDS[release]
+    )
     record = json.loads(raw)
     assert record["release"] == release and record["kapa_exam_commit"] == pins["commit"]
-    assert record["card_templates"] == {f"publishing/hf-exam/release-{release}/dataset_card_{exam}.md": digest
-                                        for exam, digest in pins["card_sha256"].items()}
+    assert record["card_templates"] == {
+        f"publishing/hf-exam/release-{release}/dataset_card_{exam}.md": digest
+        for exam, digest in pins["card_sha256"].items()
+    }
     assert set(record["published"]) == set(build_exam.HF_REPOS.values())
     for exam in NICKNAMES:  # the frozen cards are the templates of the pinned commit
-        blob = git(EXAM_REPO, "cat-file", "blob", f"{pins['commit']}:publishing/hf-exam/dataset_card_{exam}.md")
+        blob = git(
+            EXAM_REPO,
+            "cat-file",
+            "blob",
+            f"{pins['commit']}:publishing/hf-exam/dataset_card_{exam}.md",
+        )
         assert (pins["cards"] / f"dataset_card_{exam}.md").read_bytes() == blob
         assert sha256(blob).hexdigest() == pins["card_sha256"][exam]
     for release_record in record["published"].values():
-        for entry in release_record["files"].values():  # each file was checked against the remote metadata
-            assert entry.get("lfs_sha256_matches") is True or entry.get("git_blob_oid_matches") is True
+        for entry in release_record[
+            "files"
+        ].values():  # each file was checked against the remote metadata
+            assert (
+                entry.get("lfs_sha256_matches") is True
+                or entry.get("git_blob_oid_matches") is True
+            )
 
 
 @pytest.mark.parametrize("release", build_exam.FROZEN_RELEASES)
 def test_frozen_stats_are_byte_copies_of_the_pinned_commit(release):
     root, generator, outputs = build_exam.stats_pins(release)
-    assert root == build_exam.STATS_ROOT / f"release-{release}"  # never the live out/ that next regenerates
+    assert (
+        root == build_exam.STATS_ROOT / f"release-{release}"
+    )  # never the live out/ that next regenerates
     commit = build_exam.frozen(release)["commit"] if release == "v3" else None
     for name, digest in generator.items():
         assert sha256((root / name).read_bytes()).hexdigest() == digest
@@ -808,7 +1274,12 @@ def test_frozen_stats_are_byte_copies_of_the_pinned_commit(release):
         data = (root / "out" / name).read_bytes()
         assert sha256(data).hexdigest() == digest
         if commit:
-            assert data == git(EXAM_REPO, "cat-file", "blob", f"{commit}:publishing/topic-stats/out/{name}")
+            assert data == git(
+                EXAM_REPO,
+                "cat-file",
+                "blob",
+                f"{commit}:publishing/topic-stats/out/{name}",
+            )
     assert {p.name for p in (root / "out").iterdir()} == set(outputs)
 
 
@@ -818,28 +1289,48 @@ def test_v2_record_continues_v1():
     assert set(record["published"]) == set(v1) == set(build_exam.HF_REPOS.values())
     for repo, release in record["published"].items():
         assert release["parent"] == v1[repo]["revision"]
-        changed = {name for name, entry in release["files"].items() if v1[repo]["files"][name]["sha256"] != entry["sha256"]}
-        assert release["files"].keys() == v1[repo]["files"].keys() and changed == {"README.md", "provenance.json"}
+        changed = {
+            name
+            for name, entry in release["files"].items()
+            if v1[repo]["files"][name]["sha256"] != entry["sha256"]
+        }
+        assert release["files"].keys() == v1[repo]["files"].keys() and changed == {
+            "README.md",
+            "provenance.json",
+        }
 
 
 def test_v3_record_continues_v2():
     record, v2 = published_record("v3"), published_record("v2")["published"]
-    assert record["supersedes"] == {"release": "v2", "record": "shared/provenance/release-v2.json",
-                                    "revisions": {repo: v2[repo]["revision"] for repo in v2}}
+    assert record["supersedes"] == {
+        "release": "v2",
+        "record": "shared/provenance/release-v2.json",
+        "revisions": {repo: v2[repo]["revision"] for repo in v2},
+    }
     for repo, release in record["published"].items():
         assert release["parent"] == v2[repo]["revision"]
         assert release["files"].keys() == v2[repo]["files"].keys()
-        changed = {name for name, entry in release["files"].items() if v2[repo]["files"][name]["sha256"] != entry["sha256"]}
+        changed = {
+            name
+            for name, entry in release["files"].items()
+            if v2[repo]["files"][name]["sha256"] != entry["sha256"]
+        }
         assert changed == set(release["changed_from_parent"])
         # Only the cards, provenance and the regenerated statistics changed; data/ and .gitattributes are the same bytes.
         assert {"README.md", "provenance.json"} <= changed
-        assert all(name in {"README.md", "provenance.json"} or name.startswith("stats/") for name in changed)
+        assert all(
+            name in {"README.md", "provenance.json"} or name.startswith("stats/")
+            for name in changed
+        )
     # The v3 statistics pins are the reviewed outputs that the published v3 provenance cites.
     for exam, nickname in NICKNAMES.items():
         files = record["published"][f"kapanet-dev/kapa-exam-{nickname}"]["files"]
         for name, entry in files.items():
             if name.startswith("stats/") and name != "stats/REPORT.md":
-                assert build_exam.STATS_V3_SHA256[name.removeprefix("stats/")] == entry["sha256"]
+                assert (
+                    build_exam.STATS_V3_SHA256[name.removeprefix("stats/")]
+                    == entry["sha256"]
+                )
 
 
 def test_next_release_cites_kapa_exam(exam_repo, public_builds):
@@ -849,48 +1340,88 @@ def test_next_release_cites_kapa_exam(exam_repo, public_builds):
         prefix = build_exam.EXAM_PREFIX[exam]
         card = (root / "README.md").read_text(encoding="utf-8")
         assert f"kapanet-dev/kapa_exam@{commit}" in card
-        assert f"github.com/kapanet-dev/kapa_exam/tree/{commit}/{prefix.rstrip('/')}" in card
-        assert f"github.com/kapanet-dev/kapa_exam/blob/{commit}/{prefix}docs/SOURCES.md" in card
+        assert (
+            f"github.com/kapanet-dev/kapa_exam/tree/{commit}/{prefix.rstrip('/')}"
+            in card
+        )
+        assert (
+            f"github.com/kapanet-dev/kapa_exam/blob/{commit}/{prefix}docs/SOURCES.md"
+            in card
+        )
         assert "github.com/kapanet-dev/kapa_edu" not in card and "{{" not in card
         assert PINS[exam - 1] not in card
         front = yaml.safe_load(card.split("---", maxsplit=2)[1])
-        assert front["size_categories"] == [("1K<n<10K", "n<1K")[exam - 1]]  # rendered from the original row count
-        assert front["tags"] == ["real-estate", "korea", "appraisal", "exam"] and "(비공식)" in front["pretty_name"]
-        assert "https://github.com/kapanet-dev/kapa_exam/issues" in card and "## 무결성 확인" in card
+        assert front["size_categories"] == [
+            ("1K<n<10K", "n<1K")[exam - 1]
+        ]  # rendered from the original row count
+        assert (
+            front["tags"] == ["real-estate", "korea", "appraisal", "exam"]
+            and "(비공식)" in front["pretty_name"]
+        )
+        assert (
+            "https://github.com/kapanet-dev/kapa_exam/issues" in card
+            and "## 무결성 확인" in card
+        )
         for release in build_exam.FROZEN_RELEASES:
             frozen = public_builds[release] / f"output-{nickname}"
-            for path in (root / "data").rglob("*.parquet"):  # same data, only the citation changes
-                assert path.read_bytes() == (frozen / path.relative_to(root)).read_bytes()
+            for path in (root / "data").rglob(
+                "*.parquet"
+            ):  # same data, only the citation changes
+                assert (
+                    path.read_bytes() == (frozen / path.relative_to(root)).read_bytes()
+                )
     root = public_builds["next"] / "output-1st"
     provenance = json.loads((root / "provenance.json").read_bytes())
     assert provenance["source_shas"] == {"kapa_exam": commit}
     assert provenance["source_paths"] == {"kapa_exam": "first/"}
     assert provenance["revised_source_sha"] == commit
-    assert provenance["legacy_source_shas"] == {"kapa_edu_1": PINS[0], "kapa_edu_1_revised": REVISED_PIN}
+    assert provenance["legacy_source_shas"] == {
+        "kapa_edu_1": PINS[0],
+        "kapa_edu_1_revised": REVISED_PIN,
+    }
     assert provenance["legacy_map"] == "shared/provenance/legacy-map.json"
-    assert provenance["file_sha256"] == {k: v for k, v in file_digests(root).items() if k != "provenance.json"}
+    assert provenance["file_sha256"] == {
+        k: v for k, v in file_digests(root).items() if k != "provenance.json"
+    }
 
 
 def test_next_and_frozen_source_records():
     for release in build_exam.FROZEN_RELEASES:
-        assert build_exam.source_record(release, 2, "c" * 40) == build_exam.source_record("next", 2, "c" * 40)
+        assert build_exam.source_record(
+            release, 2, "c" * 40
+        ) == build_exam.source_record("next", 2, "c" * 40)
     with pytest.raises(ValueError, match="Unknown release"):
         build_exam.source_record("v1", 2, "c" * 40)
     sha, record, revised = build_exam.source_record("next", 2, "c" * 40)
-    assert sha == revised == "c" * 40 and record["source_shas"] == {"kapa_exam": "c" * 40}
-    assert record["source_paths"] == {"kapa_exam": "second/"} and record["legacy_source_shas"] == {"kapa_edu_2": PINS[1]}
+    assert sha == revised == "c" * 40 and record["source_shas"] == {
+        "kapa_exam": "c" * 40
+    }
+    assert record["source_paths"] == {"kapa_exam": "second/"} and record[
+        "legacy_source_shas"
+    ] == {"kapa_edu_2": PINS[1]}
 
 
 @pytest.mark.parametrize("release", build_exam.FROZEN_RELEASES)
 def test_frozen_output_differing_from_published_fails_closed(tmp_path, release):
-    check = build_exam.check_published_v2 if release == "v2" else (
-        lambda *args: build_exam.check_published(*args, release=release))
+    check = (
+        build_exam.check_published_v2
+        if release == "v2"
+        else (lambda *args: build_exam.check_published(*args, release=release))
+    )
     (tmp_path / "README.md").write_text("changed", encoding="utf-8")
-    published = {"kapanet-dev/kapa-exam-1st": {"files": {".gitattributes": {"sha256": "0" * 64},
-                                                         "README.md": {"sha256": "1" * 64}}}}
+    published = {
+        "kapanet-dev/kapa-exam-1st": {
+            "files": {
+                ".gitattributes": {"sha256": "0" * 64},
+                "README.md": {"sha256": "1" * 64},
+            }
+        }
+    }
     with pytest.raises(ValueError, match=f"{release} output differs.*README.md"):
         check(tmp_path, 1, False, published)
-    published["kapanet-dev/kapa-exam-1st"]["files"]["README.md"]["sha256"] = sha256(b"changed").hexdigest()
+    published["kapanet-dev/kapa-exam-1st"]["files"]["README.md"]["sha256"] = sha256(
+        b"changed"
+    ).hexdigest()
     check(tmp_path, 1, False, published)
     (tmp_path / "extra.json").write_text("{}", encoding="utf-8")
     with pytest.raises(ValueError, match="extra.json"):
@@ -899,20 +1430,26 @@ def test_frozen_output_differing_from_published_fails_closed(tmp_path, release):
 
 def test_frozen_v3_check_uses_the_v3_record(tmp_path):
     (tmp_path / "README.md").write_bytes(b"x")
-    with pytest.raises(ValueError, match="v3 output differs from the published kapanet-dev/kapa-exam-1st"):
+    with pytest.raises(
+        ValueError,
+        match="v3 output differs from the published kapanet-dev/kapa-exam-1st",
+    ):
         build_exam.check_published(tmp_path, 1, False)
 
 
 def test_size_category_buckets():
-    assert [build_exam.size_category(n) for n in (0, 156, 999, 1000, 2520, 9999, 10_000)] == [
-        "n<1K", "n<1K", "n<1K", "1K<n<10K", "1K<n<10K", "1K<n<10K", "10K<n<100K"]
+    assert [
+        build_exam.size_category(n) for n in (0, 156, 999, 1000, 2520, 9999, 10_000)
+    ] == ["n<1K", "n<1K", "n<1K", "1K<n<10K", "1K<n<10K", "1K<n<10K", "10K<n<100K"]
 
 
 @pytest.mark.parametrize("release", build_exam.FROZEN_RELEASES)
 @pytest.mark.parametrize("exam", (1, 2))
 def test_frozen_card_is_pinned(tmp_path, monkeypatch, exam, release):
     tag, cards = release.upper(), build_exam.frozen(release)["cards"]
-    assert build_exam.card_template(release, exam) == (cards / f"dataset_card_{exam}.md").read_text(encoding="utf-8")
+    assert build_exam.card_template(release, exam) == (
+        cards / f"dataset_card_{exam}.md"
+    ).read_text(encoding="utf-8")
     shutil.copytree(cards, tmp_path / "cards")
     card = tmp_path / "cards" / f"dataset_card_{exam}.md"
     card.write_bytes(card.read_bytes().replace(b"kapa_exam", b"kapa_edu_1", 1))
@@ -924,19 +1461,25 @@ def test_frozen_card_is_pinned(tmp_path, monkeypatch, exam, release):
 @pytest.mark.parametrize("release", build_exam.FROZEN_RELEASES)
 def test_published_record_is_pinned(tmp_path, monkeypatch, release):
     tag, commit = release.upper(), build_exam.frozen(release)["commit"]
-    assert set(build_exam.published_release(release)) == set(build_exam.HF_REPOS.values())
+    assert set(build_exam.published_release(release)) == set(
+        build_exam.HF_REPOS.values()
+    )
     record = tmp_path / f"release-{release}.json"
     raw = RELEASE_RECORDS[release].read_bytes()
     for tampered in (raw + b" ", raw.replace(b'"sha256": "a', b'"sha256": "b', 1)):
         assert tampered != raw
         record.write_bytes(tampered)
         monkeypatch.setattr(build_exam, f"{tag}_PUBLISHED", record)
-        with pytest.raises(ValueError, match="Published-release record SHA-256 mismatch"):
+        with pytest.raises(
+            ValueError, match="Published-release record SHA-256 mismatch"
+        ):
             build_exam.published_release(release)
     # A record re-pinned for another commit is still rejected.
     other = raw.replace(commit.encode(), b"0" * 40)
     record.write_bytes(other)
-    monkeypatch.setattr(build_exam, f"{tag}_PUBLISHED_SHA256", sha256(other).hexdigest())
+    monkeypatch.setattr(
+        build_exam, f"{tag}_PUBLISHED_SHA256", sha256(other).hexdigest()
+    )
     with pytest.raises(ValueError, match=f"not {release} at"):
         build_exam.published_release(release)
 
