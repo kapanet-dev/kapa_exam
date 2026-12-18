@@ -8,7 +8,7 @@ from pathlib import Path
 import stat
 
 GENERATOR = "7f4b7c286bd712fe753cb3e84731458fc469e301"
-MANIFEST = "e90b917d3e0b81914278bce30b9e4234c3741c268f23e21e6589bd7c4eab6e35"
+MANIFEST = "85b9bccfc2987b7d90573cfaecf9e5b21aedf79187c545d0bd7e8f563efd062b"
 BASES = {
     "1st": ("491779036a96755e532bc79ce7b72263db93cf8d",
             "4483ba76865ed5fdcb5b4595b8f4f442aec992e9a61bd9910876526bfdce6790"),

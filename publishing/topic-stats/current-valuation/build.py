@@ -18,7 +18,7 @@ NAMES = dict(B="기초", P="목적별", A="유형별", C="보상평가", X="응�
 # Each entry: independent parent decision followed by one decision per demand.
 REVIEW = {
     P: """
-PP:재개발구역공유지 PPPPP:환매권상실손해 AAA:합병토지와설비 ABAA:수익률통계와임차권
+PP:재개발구역공유지 CCCCC:환매권상실손해 AAA:합병토지와설비 ABAA:수익률통계와임차권
 BAB:층별효용과시산조정 CCC:보상목적구분지상권 CCCC:토지와농업손실 PP:경매
 PBP:투자정보와가격산정 PPBA:투자수익과임대권 AAA:생산라인 CC:영업손실
 CCCC:미지급용지와도로 AAAA:오염토지 PPP:소송임료 BB:비교법
@@ -29,7 +29,7 @@ BBBBB:방식별시산과조정 PPPPB:소송임료와적산법 CC:토지보상 CC
 CCCCCC:토지지장물양봉보상 BBBBB:사례보정 AAAAB:장기임차권과복수평가 PP:명도소송권리금
 BBBBBBB:방식조정과최유효이용 PPPP:가로주택정비 PPP:개발시기 CC:도로개설보상
 CCCCC:수용토지와지장물 BBBB:평가액적정성과수익법 PPP:환지청산 AAA:영업권초과수익
-AAAP:공사중단부동산과투자지표 AAA:기업과영업권 PPP:환매권손해 PPP:분묘소재토지경매
+AAAP:공사중단부동산과투자지표 AAA:기업과영업권 CCC:환매권손해 PPP:분묘소재토지경매
 PPPBB:정비사업법원감정과방식비교 PPPB:오염피해액과성실의무 AAA:과수원과과수 PPP:환지예정지
 """,
     T: """

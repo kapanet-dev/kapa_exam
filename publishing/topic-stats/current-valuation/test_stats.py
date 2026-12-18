@@ -42,6 +42,13 @@ class Statistics(unittest.TestCase):
                 self.assertEqual(sum(x[5] for x in rows), Decimal(100))
                 self.assertEqual(rows[-1][-1], 10 if subject == build.P and r == 33 else 0)
 
+    def test_repurchase_right(self):
+        parents = {r[0]: r[2] for r in self.data["parents"][1]}
+        for key, count in (("appraisal_practice/25/02", 4), ("appraisal_practice/36/03", 2)):
+            self.assertEqual(parents[key], "보상평가")
+            self.assertEqual({r[0]: r[1] for r in self.data["leaves"][1] if r[0].startswith(key + "#")},
+                             {f"{key}#q{i}": "보상평가" for i in range(1, count + 1)})
+
     def test_decisions(self):
         parents = {x[0]: x[2] for x in self.data["parents"][1]}
         self.assertEqual(parents["appraisal_practice/35/01"], "보상평가")
