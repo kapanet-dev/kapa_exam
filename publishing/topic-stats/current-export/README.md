@@ -16,3 +16,5 @@ python -I -B -m unittest discover -s publishing/topic-stats/current-export
 - law.csv는 보상법규 제도별 대문항과 소문항 집계다. 스키마 2부터 current-law/points.csv의 25~37회 확인 배점 1,300점을 known_points에 담는다. 행정법 일반은 행정기본법과 구분하며 혼합미배분은 0점이다. 기타·대응 보류 행에는 빈도만 남긴다. 19~24회 배점은 제공하지 않는다. 대문항과 소문항은 합산하지 않는다.
 - 25~37회 2차 세 과목은 과목별 매회 100점이며 확인 3,890점과 미배분 10점을 합해 3,900점이다.
 - categories.csv는 대분류 또는 제도별 전체 기간 합계다. 1차는 major_id를 사용한다. totals.csv는 과목·회차별 합계다. 두 표 모두 지표별로 분리한다. 다섯 CSV의 원바이트 SHA-256을 비교한다.
+
+- admin_topics.csv는 UTF-8이며 첫 줄 SPDX 주석 다음에 law,category,topic,criterion 열이 온다. 세부주제 조회 전용이며 law.csv와 일대다 결합 후 합산하지 않는다.

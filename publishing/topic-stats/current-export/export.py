@@ -11,7 +11,7 @@ import runpy
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
-SOURCE = "ff598c4e5572dc88b5cf58d05d513121c67ef260"
+SOURCE = "005fa34fab14978e17cf74ddec294b952aecbf94"
 ROUNDS = range(19, 38)
 HEADER = "# SPDX-License-Identifier: AGPL-3.0-only\n"
 
@@ -136,6 +136,9 @@ def bundle():
                                       *[(*k, categories[k]) for k in sorted(categories)]])
     files["totals.csv"] = encode([["subject", "round", "metric", "total"],
                                   *[(*key, totals[key]) for key in sorted(totals)]])
+    # Reference taxonomy only. Never add topic rows to frequency counters.
+    topics = BASE / "current-law" / "admin_topics.csv"
+    files["admin_topics.csv"] = topics.read_text(encoding="utf8").encode()
     manifest = {"schema": 2, "source_commit": SOURCE,
                 "sha256": {k: hashlib.sha256(v).hexdigest() for k, v in files.items()}}
     files["manifest.json"] = (json.dumps(manifest, sort_keys=True, indent=2) + "\n").encode()

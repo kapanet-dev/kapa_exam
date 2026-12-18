@@ -7,8 +7,8 @@ import json
 from pathlib import Path
 import stat
 
-GENERATOR = "22b352c6c3007061156a96ba44a262435c06d3de"
-MANIFEST = "dcc7b4a78fdd8a2a5e1ea560ab7430efbc3a12af6b148a4127f2f4c23e82ead2"
+GENERATOR = "1387e7b1bebb5fc62ae6b214fa8fc27ff78aa0b3"
+MANIFEST = "d32ccd7c5bed1cff86e3b98d906e6ce57b6b312a4951c3ed7f83de8cf9b5ba0a"
 BASES = {
     "1st": ("491779036a96755e532bc79ce7b72263db93cf8d",
             "4483ba76865ed5fdcb5b4595b8f4f442aec992e9a61bd9910876526bfdce6790"),
@@ -103,6 +103,7 @@ def area_tables(common, exam):
 def card(original, exam, source, common):
     url = f"https://huggingface.co/datasets/kapanet-dev/kapa-exam-{exam}/resolve/main/stats/current"
     labels = {"first.csv": "1차 5과목", "valuation.csv": "2차 실무·이론",
+              "admin_topics.csv": "행정법 세부주제 대응표(빈도 제외)",
               "law.csv": "2차 보상법규", "categories.csv": "분류별 합계",
               "totals.csv": "회차별 합계", "manifest.json": "SHA-256 목록"}
     links = " · ".join(f"[{label}]({url}/{name})" for name, label in labels.items())
