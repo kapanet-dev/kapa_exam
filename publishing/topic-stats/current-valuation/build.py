@@ -2,12 +2,14 @@
 """Reviewed parent and leaf decisions, in frozen inventory order."""
 from collections import Counter
 import csv
+import runpy
 from decimal import Decimal
 import hashlib
 import json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+GROUP = runpy.run_path(str(HERE.parent / "group_points.py"))
 DATA = HERE.parents[1] / "exam-topics"
 ROOT = DATA.parents[1]
 P = "appraisal_practice"
@@ -152,7 +154,7 @@ def build():
             rows = json.loads((DATA / f"labels/final/{subject}/{r}.json").read_bytes())["rows"]
             check(Counter(x["primary"] for x in rows) == expected, (subject, r, "matrix"))
             main, sub, points = Counter(), Counter(), Counter()
-            total = missing = 0
+            total = 0
             for i, row in enumerate(rows, 1):
                 key = row["id"]
                 check(key == f"{subject}/{r}/{i:02}", key)
@@ -178,16 +180,19 @@ def build():
                         score = Decimal(n["points"])
                         points[code] += score
                         known += score
-                    else:
-                        missing += 1
                     leaves.append([n["id"], NAMES[code], n["points"], n["points_origin"],
                                    reason, json.dumps(n["demand_spans"])])
-                check(known == value or (key == "appraisal_practice/33/02" and value-known == 10), key)
+                areas = {n["id"]: code for n, code in zip(nodes, codes[1:], strict=True)}
+                for _, children, score, _ in GROUP["groups"](q, source.decode()):
+                    area = GROUP["common"](children, areas)
+                    if area is not None:
+                        points[area] += score
+                    known += score
+                check(known == value, key)
             check(total == 100 and main.total() == expected.total() == 4, r)
             for code in ("BPAC" if subject == P else "FVMDRPAX"):
                 rounds.append([subject, r, NAMES[code], main[code], sub[code], points[code]])
             rounds.append([subject, r, "미배분", 0, 0, total-points.total()])
-            check(missing == (2 if subject == P and r == 33 else 0), r)
     check(not theory, "unused theory decisions")
     return {
         "aggregate_only": (["subject","round","major","parents"], early),
