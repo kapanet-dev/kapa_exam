@@ -20,6 +20,28 @@ class CurrentStats(unittest.TestCase):
         lock = ROOT / "publishing/topic-stats/current-export/expected.txt"
         self.assertEqual(stats.digest(lock.read_bytes().split(b"\n", 1)[1]), stats.MANIFEST)
 
+    def test_pinned_revisions(self):
+        export = "publishing/topic-stats/current-export"
+        lock = (ROOT / export / "expected.txt").read_bytes().split(b"\n", 1)[1]
+        source = json.loads(lock)["source_commit"]
+        inputs = [f"publishing/topic-stats/{area}/*.csv" for area in
+                  ("current-first", "current-law", "current-valuation", "second-details", "out")]
+        inputs.extend(f"publishing/topic-stats/{area}/build.py" for area in
+                      ("current-first", "current-law", "current-valuation"))
+        for role, sha in (("source", source), ("generator", stats.GENERATOR)):
+            with self.subTest(role=role):
+                self.assertRegex(sha, r"^[0-9a-f]{40}\Z")
+                # Squashed PR commits may be absent even in a full checkout.
+                if os.getenv("GITHUB_ACTIONS") == "true":
+                    subprocess.run(["git", "fetch", "--no-tags",
+                                    "https://github.com/kapanet-dev/kapa_exam.git", sha],
+                                   cwd=ROOT, check=True)
+                paths = inputs.copy()
+                if role == "generator":
+                    paths.extend([f"{export}/export.py", f"{export}/expected.txt"])
+                subprocess.run(["git", "diff", "--exit-code", "--name-only", sha, "--", *paths],
+                               cwd=ROOT, check=True)
+
     def test_cards(self):
         export = ROOT / "publishing/topic-stats/current-export/export.py"
         with TemporaryDirectory() as tmp:
@@ -32,7 +54,7 @@ class CurrentStats(unittest.TestCase):
             for stale in ("구법", ".svg", "stats/REPORT", "주제 분류와 회차별 통계",
                           "Topic statistics", "0.1.1"):
                 self.assertNotIn(stale, text)
-            self.assertIn("/tree/7f4b7c286bd712fe753cb3e84731458fc469e301/publishing/topic-stats/current-export", text)
+            self.assertIn("/tree/6a7f52ae79a38eeaa6a6bb608ce1e8f9011eb1ba/publishing/topic-stats/current-export", text)
             self.assertIn("## 불러오기", text)
             self.assertIn("v3/README.md", text)
             self.assertEqual(text.count("| 영역 |"), 5 if number == 1 else 3)

@@ -64,6 +64,10 @@ jobs:
           python-version: '3.12'
       - name: Check SPDX headers
         run: python3 -I -B tools/validate.py
+      - name: Verify current statistics and both Git pins
+        run: |
+          python3 -I -B -m unittest discover -s publishing/topic-stats/current-export
+          python3 -I -B tools/test_current_stats.py
       - name: Check changelog fragments
         run: python3 -I -B tools/changelog_fragments.py --check
       # The legacy map is a frozen migration record (kapa_exam #3). release_compat.py proves the
