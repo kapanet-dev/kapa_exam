@@ -5,6 +5,7 @@ from decimal import Decimal
 from functools import lru_cache
 import importlib.util
 from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
@@ -16,6 +17,30 @@ SPEC.loader.exec_module(S)
 REPO = HERE.parents[2]
 P, T, L = 'appraisal_practice', 'appraisal_theory', 'compensation_law'
 PATH = f'{T}/30/01.tex'
+
+
+# The golden corpus predates #35. Keep testing the exact release bytes, including
+# the ten original PNGs, without enabling the HF-only tree exception.
+GOLDEN_COMMIT = '5fb36b2a5d57e4c53a2707e375357d93004d3dc4'
+
+
+def setUpModule():
+    global REPO
+    checkout = HERE.parents[2]
+    for root in S.SOURCE_ROOTS:
+        path = f'second/{root}'
+        expected = (b'07b352ab89c5548f12ae09c8badf088c72fd1a22' if root == P
+                    else S.git(checkout, 'rev-parse', f'{GOLDEN_COMMIT}:{path}').strip())
+        actual = S.git(checkout, 'rev-parse', f'HEAD:{path}').strip()
+        if actual != expected:
+            raise AssertionError(f'Unexpected source drift in {path}: {actual!r} != {expected!r}')
+
+    # A private HEAD lets both inventory passes exercise the real ReleaseView.
+    tmp = TemporaryDirectory()
+    unittest.addModuleCleanup(tmp.cleanup)
+    REPO = Path(tmp.name) / 'golden.git'
+    S.git(checkout, 'clone', '--bare', '--shared', '--quiet', '.', str(REPO))
+    S.git(REPO, 'update-ref', '--no-deref', 'HEAD', GOLDEN_COMMIT)
 
 
 @lru_cache(maxsize=None)
