@@ -40,8 +40,10 @@ class CurrentStats(unittest.TestCase):
                 self.assertNotIn("혼합미배분", text)
             else:
                 self.assertIn("| 기초 | 17 | 32 | 279 |  |", text)
-                self.assertIn("| 혼합미배분 |  |  |  | 25 |", text)
+                self.assertIn("| 혼합미배분 |  |  |  | 0 |", text)
                 self.assertIn("| 미배분 | 0 | 0 |  | 0 |", text)
+                self.assertIn("확인 3,890점과 미배분 10점", text)
+                self.assertIn("| 행정법 일반 | 0 | 1 | 15 |  |", text)
                 self.assertNotIn("재무회계", text)
 
     def test_closed_tree(self):
