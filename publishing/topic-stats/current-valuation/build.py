@@ -15,7 +15,57 @@ T = "appraisal_theory"
 NAMES = dict(B="기초", P="목적별", A="유형별", C="보상평가", X="응용",
              F="감정평가의 기초·기능", V="가치이론", M="시장·지역·개별분석",
              D="감정평가방식", R="감정평가절차·보고")
-# Each entry: independent parent decision followed by one decision per demand.
+THEORY = {
+    "가격공시제도·표준지 평가기준": "P",
+    "담보·보상·경매·정비·재무보고의 평가목적": "P",
+    "분양가상한제와 평가사의 역할": "P",
+    "손해액 평가이론": "P",
+    "재무보고와 공정가치 평가": "P",
+    "정비사업의 종전·종후자산 평가": "P",
+    "광평수 토지 평가": "A",
+    "기업가치 평가": "A",
+    "영업권·상가권리금 평가": "A",
+    "주식·유가증권 평가이론": "A",
+    "지식재산권 평가": "A",
+    "초과토지·잉여토지 평가": "A",
+    "택지 평가와 개발법": "A",
+    "토지·건물·복합부동산 평가논리": "A",
+    "토지·건물의 평가단위와 일단지": "A",
+    "환경오염 부동산 평가": "A",
+    "대량평가·회귀분석과 자동산정": "X",
+    "상담·자문 및 투자분석": "X",
+    "직업윤리·독립성·전문가 판단": "F",
+    "평가기준·국제기준과 평가조건": "F",
+    "평가의 의의·기능과 제도": "F",
+    "가치발생·형성요인과 가격원칙": "V",
+    "부동산 권리와 가치의 배분": "V",
+    "시장가치·시장가치 외 가치": "V",
+    "최유효이용과 용도전환": "V",
+    "부동산금융과 평가시장": "M",
+    "시장규제와 부동산시장의 반응": "M",
+    "시장변동·평가시차와 신뢰성": "M",
+    "시장분석·수급 및 시장성": "M",
+    "지역분석·인근지역과 동일수급권": "M",
+    "가치추계이론과 감정평가 3방식": "D",
+    "기타 방식(개발법·잔여법 등)": "D",
+    "비교방식·공시지가기준법": "D",
+    "수익방식과 환원율": "D",
+    "시산가액 조정·검증": "D",
+    "원가방식과 감가이론": "D",
+    "감정평가 절차와 대상물건 확인": "R",
+    "감정평가심사와 검토": "R",
+    "자료수집·확인과 자료의 적격성": "R",
+    "평가액 결정·보고서·심사": "R",
+}
+
+
+def theory_code(topic):
+    if topic not in THEORY:
+        raise ValueError(f"Unassigned theory topic: {topic}")
+    return THEORY[topic]
+
+
+# Practice retains independent decisions. Theory stores only context.
 REVIEW = {
     P: """
 PP:재개발구역공유지 CCCCC:환매권상실손해 AAA:합병토지와설비 ABAA:수익률통계와임차권
@@ -33,19 +83,19 @@ AAAP:공사중단부동산과투자지표 AAA:기업과영업권 CCC:환매권�
 PPPBB:정비사업법원감정과방식비교 PPPB:오염피해액과성실의무 AAA:과수원과과수 PPP:환지예정지
 """,
     T: """
-FFFF:평가조건과처리 DDD:시산조정 RR:평가검토 AA:상가권리금
-AAAPF:토지건물과경매및조건 PPP:목적별평가기준 VV:권리가치 MM:시장규제
-AAAA:기업가치배분 DPDD:재무보고기준가치와수익비교방식 AAA:오염부동산 MM:부동산금융
-VVVD:최유효이용과방식 DDDD:시산조정 PPP:정비사업 AA:영업권권리금
-VVVD:가격원리와방식 MMM:지역분석 VVV:가치개념 FF:윤리
-AAAA:조성택지 VVVD:가치비교 VV:시장가치 PP:가격공시
-FFF:평가필요성 PPP:보상액산정질의 PPP:재개발보상 FF:평가조건
-MMMM:시장영향 FRF:절차와윤리 AAA:광평수토지 RR:검토
-AAAA:지식재산권 DDD:환원과조정 PPP:손해액 AA:초과토지와잉여토지
-DDDD:현금흐름 PPR:택지비기준가치와심사 PFR:담보평가독립성과심사 RR:자료조사
-DDDD:감가 AAAA:개별일괄평가 XXX:자문 VV:가치형성
-AAVM:일단지와최유효이용및지가 PPP:재개발보상 MMM:금융위험 MM:시장규제
-MMP:지역분석과표준지공시 MMV:시차와시장가치 VVV:가치결정 RR:자료처리
+평가조건과처리 시산조정 평가검토 상가권리금
+토지건물과경매및조건 목적별평가기준 권리가치 시장규제
+기업가치배분 재무보고기준가치와수익비교방식 오염부동산 부동산금융
+최유효이용과방식 시산조정 정비사업 영업권권리금
+가격원리와방식 지역분석 가치개념 윤리
+조성택지 가치비교 시장가치 가격공시
+평가필요성 보상액산정질의 재개발보상 평가조건
+시장영향 절차와윤리 광평수토지 검토
+지식재산권 환원과조정 손해액 초과토지와잉여토지
+현금흐름 택지비기준가치와심사 담보평가독립성과심사 자료조사
+감가 개별일괄평가 자문 가치형성
+일단지와최유효이용및지가 재개발보상 금융위험 시장규제
+지역분석과표준지공시 시차와시장가치 가치결정 자료처리
 """
 }
 
@@ -55,15 +105,13 @@ def check(ok, key):
         raise ValueError(key)
 
 
-def historical_area(subject, topic):
+def historical_area(subject, topic, minor):
+    if subject == T:
+        return NAMES[theory_code(minor)]
     groups = {
         P: {"B": "comparison income investigation reconcile mass review",
             "A": "buildings factory forest damage", "C": "comp-land",
             "P": "auction development-charge disclosure investment renewal security"},
-        T: {"X": "advisory statistics", "A": "asset securities",
-            "D": "comparison income", "R": "data", "V": "formation highest types",
-            "M": "market-analysis market-finance",
-            "P": "disclosure presale-price-cap purpose-app"},
     }
     lookup = {topic: code for code, topics in groups[subject].items() for topic in topics.split()}
     return NAMES[lookup[topic]]
@@ -76,13 +124,19 @@ def historical(subject, matrix):
         for x in matrix:
             if int(x["round"]) == r and int(x["count"]):
                 topic = x["minor_id"].split("-", 2)[2]
-                counts[historical_area(subject, topic)] += int(x["count"])
+                counts[historical_area(subject, topic, x["minor"])] += int(x["count"])
         check(counts.total() == expected, (subject, r))
         for code in ("BPAC" if subject == P else "FVMDRPAX"):
             yield [subject, r, NAMES[code], counts[NAMES[code]]]
 
 
 def build():
+    theory = {}
+    with (HERE.parent / "second-details/appraisal_theory.csv").open(encoding="utf8") as f:
+        next(f)
+        for row in csv.DictReader(f):
+            check(row["id"] not in theory, row["id"])
+            theory[row["id"]] = theory_code(row["topic"])
     early = []
     questions = {q["question_id"]: q for q in
                  json.loads((DATA / "subq/inventory.json").read_bytes())["rows"]}
@@ -105,8 +159,13 @@ def build():
                 q = questions[key]
                 source = (ROOT / "second" / (key + ".tex")).read_bytes()
                 check(hashlib.sha256(source).hexdigest() == q["source_sha256"], key)
-                codes, reason = items[(r-25)*4+i-1].split(":")
                 nodes = [n for n in q["nodes"] if n["kind"] == "leaf"]
+                item = items[(r-25)*4+i-1]
+                if subject == T:
+                    reason = item
+                    codes = theory.pop(key) + "".join(theory.pop(n["id"]) for n in nodes)
+                else:
+                    codes, reason = item.split(":")
                 check(set(codes) <= set("BPAC" if subject == P else "PAXFVMDR"), key)
                 value = Decimal(q["question_points"])
                 total += value
@@ -129,6 +188,7 @@ def build():
                 rounds.append([subject, r, NAMES[code], main[code], sub[code], points[code]])
             rounds.append([subject, r, "미배분", 0, 0, total-points.total()])
             check(missing == (2 if subject == P and r == 33 else 0), r)
+    check(not theory, "unused theory decisions")
     return {
         "aggregate_only": (["subject","round","major","parents"], early),
         "parents": (["id","previous_primary","major","points","basis"], parents),
