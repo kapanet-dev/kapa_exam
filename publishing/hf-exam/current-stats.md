@@ -6,7 +6,7 @@ Python 3.12 이상에서 저장소 루트를 기준으로 실행한다. v3는 �
 - [1차](https://huggingface.co/datasets/kapanet-dev/kapa-exam-1st/tree/491779036a96755e532bc79ce7b72263db93cf8d)
 - [2차](https://huggingface.co/datasets/kapanet-dev/kapa-exam-2nd/tree/6bc2f1b5353e09b7096c30261b9db53a95cbad41)
 
-[공통 번들](../topic-stats/current-export/README.md)은 생성기 1387e7b1bebb5fc62ae6b214fa8fc27ff78aa0b3 기준이다. manifest의 source_commit은 입력 판본이다.
+[공통 번들](../topic-stats/current-export/README.md)은 생성기 d41e1be5daefcbb17357872d5182a9ceb6f3c75f 기준이다. manifest의 source_commit은 입력 판본이다.
 
 ```sh
 python -I -B publishing/topic-stats/current-export/export.py --verify ../current
