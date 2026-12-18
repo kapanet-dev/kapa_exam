@@ -39,3 +39,26 @@ class CurrentLaw(unittest.TestCase):
         with patch.object(build.Path, "read_text", return_value="24 forbidden"):
             with self.assertRaisesRegex(ValueError, "nonpublic review"):
                 build.build()
+
+
+class Points(unittest.TestCase):
+    def test_public_scores(self):
+        files = build.build()
+        rows = list(csv.reader(files["points.csv"].decode().splitlines()[1:]))
+        self.assertEqual(rows[0][1:-1], list(map(str, range(25, 38))))
+        self.assertEqual([int(row[-1]) for row in rows[1:]],
+                         [435, 85, 160, 15, 40, 480, 25, 35, 25, 1300, 1300])
+        audit = list(csv.DictReader(files["points-evidence.csv"].decode().splitlines()[1:]))
+        self.assertEqual(len(audit), 93)
+        self.assertTrue(all(25 <= int(r["leaf_id"].split("/")[1]) <= 37 for r in audit))
+        self.assertEqual([(r["leaf_id"], r["points"]) for r in audit if r["bucket"] == build.MIXED],
+                         [("compensation_law/27/02#q1", "10"), ("compensation_law/30/01#q3", "15")])
+
+    def test_no_inference(self):
+        for text in ("", "15점", "10점 10점"):
+            with self.assertRaises(ValueError):
+                build.printed(text, [0, len(text)], "10")
+        with self.assertRaises(ValueError):
+            build.leaf_points("10점", {"nodes": [1, 2]}, {"points_origin": "question_total"})
+        with self.assertRaises(ValueError):
+            build.points_table(build.Counter(), build.Counter({r: 100 for r in build.PUBLIC}))

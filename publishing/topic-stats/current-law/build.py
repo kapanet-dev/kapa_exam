@@ -3,6 +3,7 @@ import csv
 import hashlib
 import io
 import json
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -20,6 +21,41 @@ def render(rows):
     out.write("# SPDX-License-Identifier: AGPL-3.0-only\n")
     csv.writer(out, lineterminator="\n").writerows(rows)
     return out.getvalue().encode()
+
+
+PUBLIC = range(25, 38)
+MIXED = "혼합미배분"
+
+
+def printed(text, span, expected):
+    start, end = span
+    matches = list(re.finditer(r"(\d+)\s*점", text[start:end]))
+    if not 0 <= start < end <= len(text) or len(matches) != 1 or matches[0][1] != expected:
+        raise ValueError("printed points")
+    return int(expected), text.count("\n", 0, start + matches[0].start()) + 1
+
+
+def leaf_points(text, item, node):
+    origin = node["points_origin"]
+    if origin == "question_total" and len(item["nodes"]) == 1:
+        span = item["question_points_evidence"]
+    elif origin == "printed" and node["points_evidence"] in node["demand_spans"]:
+        span = node["points_evidence"]
+    else:
+        raise ValueError("unsupported attribution")
+    return printed(text, span, node["points"])
+
+
+def points_table(scores, totals):
+    rows = [["law", *PUBLIC, "total"]]
+    for law in [v for k, v in LAWS.items() if k != "외"] + [MIXED]:
+        values = [scores[r, law] for r in PUBLIC]
+        rows.append([law, *values, sum(values)])
+    after = list(map(sum, zip(*(row[1:] for row in rows[1:]))))
+    before = [totals[r] for r in PUBLIC]
+    if before != [100] * len(PUBLIC) or after != before + [sum(before)]:
+        raise ValueError("round points")
+    return render(rows + [["before", *before, sum(before)], ["after", *after]])
 
 
 def build():
@@ -56,6 +92,9 @@ def build():
                 counts[unit][number, code] = int(value)
     leaves = Counter()
     evidence = [["source", "question_law", "leaf_id", "leaf_law", "anchor", "lines", "question_issue"]]
+    scores, totals = Counter(), Counter()
+    audit = [["leaf_id", "source", "question_line", "question_points", "points_line",
+              "origin", "points", "bucket"]]
     seen = set()
     for item in items:
         key = item["question_id"] or ""
@@ -72,6 +111,9 @@ def build():
         text = (ROOT / path).read_text("utf8")
         if path != f"second/{key}.tex" or hashlib.sha256(text.encode()).hexdigest() != item["source_sha256"]:
             raise ValueError(path)
+        total, line = printed(text, item["question_points_evidence"], item["question_points"])
+        totals[number] += total
+        subtotal = 0
         counts["questions"][number, codes[0]] += 1
         for node, code, anchor in zip(item["nodes"], codes[1:], anchors.split(","), strict=True):
             if not node["id"].startswith(key + "#"):
@@ -86,9 +128,19 @@ def build():
                 raise ValueError((key, anchor))
             counts["subquestions"][number, code] += 1
             evidence.append([path, LAWS[codes[0]], node["id"], LAWS[code], anchor, "|".join(lines), issue])
+            points, point_line = leaf_points(text, item, node)
+            bucket = MIXED if code == "외" else LAWS[code]
+            scores[number, bucket] += points
+            subtotal += points
+            audit.append([node["id"], path, line, total, point_line,
+                          node["points_origin"], points, bucket])
+        if subtotal != total:
+            raise ValueError(key + " points")
     if review or set(before) != set(leaves) or set(before) != set(ROUNDS):
         raise ValueError("coverage")
     result = {"evidence.csv": render(evidence)}
+    result["points.csv"] = points_table(scores, totals)
+    result["points-evidence.csv"] = render(audit)
     for unit, baseline in (("questions", before), ("subquestions", leaves)):
         table = [["law", *ROUNDS, "total"]]
         for code, name in LAWS.items():
