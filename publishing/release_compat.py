@@ -34,6 +34,7 @@ kapa_exam commit and proves, before any byte is read, that the view is the old o
 Producers record ``receipt()`` (kapa_exam commit, roots, OIDs, legacy-map hash) outside
 the HF output, so the published files stay byte-identical (release-compatibility mode).
 """
+
 import argparse
 import hashlib
 import io
@@ -58,33 +59,47 @@ FIRST_TREES = {
 REVISED_LISTING = "4d25adcb695d2fa21d93e9d5ea2d0066f295070c735d81444f7d605dc1b8136b"
 RELEASES = {
     "b82ed982e5dc6f01a3bd65553846e4bd5516e329": dict(
-        exam=1, prefix="first/", legacy_repo="kapa_edu_1",
+        exam=1,
+        prefix="first/",
+        legacy_repo="kapa_edu_1",
         bridge="21b6e8fe310c6e997053eafcb4530469edaa7d62",
-        trees=FIRST_TREES, listed={"revised": REVISED_LISTING}),
+        trees=FIRST_TREES,
+        listed={"revised": REVISED_LISTING},
+    ),
     "21b6e8fe310c6e997053eafcb4530469edaa7d62": dict(
-        exam=1, prefix="first/", legacy_repo="kapa_edu_1",
+        exam=1,
+        prefix="first/",
+        legacy_repo="kapa_edu_1",
         bridge="21b6e8fe310c6e997053eafcb4530469edaa7d62",
-        trees={**FIRST_TREES,
-               "revised/accounting": "adc42769beee81ca7845753a682a9d6509e193af",
-               "revised/appraisal_law": "511b99268d6b31e0f7f4591d29ff5cd78b345c0e",
-               "revised/civil_law": "bcfbc2d89b473903c1029dc3edf57265672f2e98",
-               "revised/economics": "ab0f84812e97102381d7eda4f8f33b6b4819abf8",
-               "revised/real_estate": "65b035dd90daff6a5aa8866ed19487cd4d5cde00",
-               "revised/basis-hosts.json": "0e900c7b4ba41cafbb0192c0f2e9f5eba726f15e",
-               "revised/exam-dates.json": "ebe36f17dc3bf126481760f4158536aebf62d006",
-               "revised/exam-dates.schema.json": "fb9b376a39d9608c95210ada57dc42df4af2aa10",
-               "revised/ledger.schema.json": "7273f8c161e7c3a0042afd05a200a1a573fd61ea",
-               "revised/reviewers.json": "792d884e35292c3e5aaa5d8bdaad1bbe60e1384e",
-               "revised/subject-policy.json": "6bd4b791bc0ca2be0f1f4be951f3ede211dfaac8"},
-        listed={"revised": REVISED_LISTING}),
+        trees={
+            **FIRST_TREES,
+            "revised/accounting": "adc42769beee81ca7845753a682a9d6509e193af",
+            "revised/appraisal_law": "511b99268d6b31e0f7f4591d29ff5cd78b345c0e",
+            "revised/civil_law": "bcfbc2d89b473903c1029dc3edf57265672f2e98",
+            "revised/economics": "ab0f84812e97102381d7eda4f8f33b6b4819abf8",
+            "revised/real_estate": "65b035dd90daff6a5aa8866ed19487cd4d5cde00",
+            "revised/basis-hosts.json": "0e900c7b4ba41cafbb0192c0f2e9f5eba726f15e",
+            "revised/exam-dates.json": "ebe36f17dc3bf126481760f4158536aebf62d006",
+            "revised/exam-dates.schema.json": "fb9b376a39d9608c95210ada57dc42df4af2aa10",
+            "revised/ledger.schema.json": "7273f8c161e7c3a0042afd05a200a1a573fd61ea",
+            "revised/reviewers.json": "792d884e35292c3e5aaa5d8bdaad1bbe60e1384e",
+            "revised/subject-policy.json": "6bd4b791bc0ca2be0f1f4be951f3ede211dfaac8",
+        },
+        listed={"revised": REVISED_LISTING},
+    ),
     "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd": dict(
-        exam=2, prefix="second/", legacy_repo="kapa_edu_2",
+        exam=2,
+        prefix="second/",
+        legacy_repo="kapa_edu_2",
         bridge="994132808b383aa49bf025999a6955918c108722",
-        trees={"appraisal_practice": "c5e0bd49195dcf8d501c0d9c9fad7dc0234005e4",
-               "appraisal_theory": "c559e9a628ebad35976be906ec76e3667af5276d",
-               "compensation_law": "d1a20ccca6bc130258d2c6d9ce3268c8c79866e6",
-               "subjects.json": "5917efaa490c9c036937f14ec557507645e2e1e4"},
-        listed={}),
+        trees={
+            "appraisal_practice": "c5e0bd49195dcf8d501c0d9c9fad7dc0234005e4",
+            "appraisal_theory": "c559e9a628ebad35976be906ec76e3667af5276d",
+            "compensation_law": "d1a20ccca6bc130258d2c6d9ce3268c8c79866e6",
+            "subjects.json": "5917efaa490c9c036937f14ec557507645e2e1e4",
+        },
+        listed={},
+    ),
 }
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
@@ -96,8 +111,11 @@ def require(condition, message):
 
 def git(repo, *args, data=None):
     return subprocess.run(
-        ["git", "--no-replace-objects", "-C", str(repo), *args], input=data,
-        stdout=subprocess.PIPE, stderr=subprocess.PIPE, check=True,
+        ["git", "--no-replace-objects", "-C", str(repo), *args],
+        input=data,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        check=True,
         env={**os.environ, "GIT_NO_LAZY_FETCH": "1", "GIT_OPTIONAL_LOCKS": "0"},
     ).stdout
 
@@ -113,8 +131,10 @@ def under(path, root):
 # PR #35 (5a9b3ed3809b7a97a46f8c0501e16140a77794d4) recompressed ten PNGs.
 # Only HF next may use this exact replacement tree. Reads still require legacy blob equality.
 _NEXT_PNG_TREE = (
-    "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd", "second/appraisal_practice",
-    "c5e0bd49195dcf8d501c0d9c9fad7dc0234005e4", "07b352ab89c5548f12ae09c8badf088c72fd1a22",
+    "1cdd53d0fc4b5f3c7b8c156c1c54dcaf895ce5cd",
+    "second/appraisal_practice",
+    "c5e0bd49195dcf8d501c0d9c9fad7dc0234005e4",
+    "07b352ab89c5548f12ae09c8badf088c72fd1a22",
 )
 
 
@@ -124,7 +144,11 @@ class ReleaseView:
     def __init__(self, repo=REPO_ROOT, commit="HEAD", *, hf_next=False):
         self.hf_next = hf_next
         self.repo = Path(repo).resolve()
-        self.commit = git(self.repo, "rev-parse", "--verify", f"{commit}^{{commit}}").decode().strip()
+        self.commit = (
+            git(self.repo, "rev-parse", "--verify", f"{commit}^{{commit}}")
+            .decode()
+            .strip()
+        )
         raw = git(self.repo, "cat-file", "blob", f"{self.commit}:{LEGACY_MAP}")
         self.legacy_map_sha256 = hashlib.sha256(raw).hexdigest()
         legacy = json.loads(raw)
@@ -136,8 +160,10 @@ class ReleaseView:
     def spec(self, pin):
         require(pin in RELEASES, f"No release-compat record for pin {pin}")
         spec = RELEASES[pin]
-        require(self.sources.get(spec["legacy_repo"]) == spec["bridge"],
-                f"legacy-map source for {spec['legacy_repo']} is not the bridge commit {spec['bridge']}")
+        require(
+            self.sources.get(spec["legacy_repo"]) == spec["bridge"],
+            f"legacy-map source for {spec['legacy_repo']} is not the bridge commit {spec['bridge']}",
+        )
         return spec
 
     def prove(self, pin, root):
@@ -146,22 +172,44 @@ class ReleaseView:
         key = next((t for t in spec["trees"] if under(root, t)), None)
         if key is not None:
             target = f"{spec['prefix']}{key}"
-            actual = git(self.repo, "rev-parse", "--verify", f"{self.commit}:{target}").decode().strip()
+            actual = (
+                git(self.repo, "rev-parse", "--verify", f"{self.commit}:{target}")
+                .decode()
+                .strip()
+            )
             expected = spec["trees"][key]
             if self.hf_next and (pin, target, expected, actual) == _NEXT_PNG_TREE:
-                self.proofs[f"{pin}:{key}"] = dict(new_path=target, oid=actual, kind="hf-next-pr35",
-                                                   legacy_oid=expected)
+                self.proofs[f"{pin}:{key}"] = dict(
+                    new_path=target,
+                    oid=actual,
+                    kind="hf-next-pr35",
+                    legacy_oid=expected,
+                )
                 return True
-            require(actual == expected,
-                    f"{self.commit}:{target} is {actual}, release pin {pin}:{key} is {spec['trees'][key]}")
-            self.proofs[f"{pin}:{key}"] = dict(new_path=target, oid=actual, kind="object")
+            require(
+                actual == expected,
+                f"{self.commit}:{target} is {actual}, release pin {pin}:{key} is {spec['trees'][key]}",
+            )
+            self.proofs[f"{pin}:{key}"] = dict(
+                new_path=target, oid=actual, kind="object"
+            )
             return True
-        require(root in spec["listed"], f"Root {root!r} at {pin} is not covered by the release-compat record")
+        require(
+            root in spec["listed"],
+            f"Root {root!r} at {pin} is not covered by the release-compat record",
+        )
         names = self._ls(spec["prefix"], root)
         actual = listing_sha256(names)
-        require(actual == spec["listed"][root], f"{self.commit}:{spec['prefix']}{root} path list differs from {pin}")
-        self.proofs[f"{pin}:{root}"] = dict(new_path=f"{spec['prefix']}{root}", paths_sha256=actual,
-                                            paths=len(names), kind="listing")
+        require(
+            actual == spec["listed"][root],
+            f"{self.commit}:{spec['prefix']}{root} path list differs from {pin}",
+        )
+        self.proofs[f"{pin}:{root}"] = dict(
+            new_path=f"{spec['prefix']}{root}",
+            paths_sha256=actual,
+            paths=len(names),
+            kind="listing",
+        )
         return False
 
     def _ls(self, prefix, root, modes=False):
@@ -171,9 +219,11 @@ class ReleaseView:
             header, path = line.split(b"\t", 1)
             mode, kind, oid = header.split()
             path = path.decode("utf-8")
-            require(path.startswith(prefix), f"Unexpected path outside {prefix}: {path}")
+            require(
+                path.startswith(prefix), f"Unexpected path outside {prefix}: {path}"
+            )
             if kind == b"blob" and mode in (b"100644", b"100755"):
-                result[path[len(prefix):]] = oid
+                result[path[len(prefix) :]] = oid
         return result
 
     def snapshot(self, pin, roots):
@@ -183,23 +233,41 @@ class ReleaseView:
         spec = self.spec(pin)
         key = next((t for t in spec["trees"] if under(path, t)), None)
         require(key is not None, f"{pin}:{path} lies under no proven root")
-        if f"{pin}:{key}" not in self.proofs:  # e.g. revised/<subject> below a listing-only root
+        if (
+            f"{pin}:{key}" not in self.proofs
+        ):  # e.g. revised/<subject> below a listing-only root
             self.prove(pin, key)
         row = self.rows.get((spec["legacy_repo"], path))
-        require(row is not None, f"legacy-map has no row for {spec['legacy_repo']}:{path}")
-        require(row["new_path"] == spec["prefix"] + path and row["old_commit"] == spec["bridge"]
-                and "intentional_change" not in row
-                and row["old_blob_oid"] == row["new_blob_oid"] == oid.decode("ascii"),
-                f"legacy-map row does not prove {spec['legacy_repo']}:{path} == {spec['prefix']}{path} ({oid!r})")
+        require(
+            row is not None, f"legacy-map has no row for {spec['legacy_repo']}:{path}"
+        )
+        require(
+            row["new_path"] == spec["prefix"] + path
+            and row["old_commit"] == spec["bridge"]
+            and "intentional_change" not in row
+            and row["old_blob_oid"] == row["new_blob_oid"] == oid.decode("ascii"),
+            f"legacy-map row does not prove {spec['legacy_repo']}:{path} == {spec['prefix']}{path} ({oid!r})",
+        )
         self.checked_blobs += 1
 
     def receipt(self):
-        return dict(mode="release-compatibility", kapa_exam_commit=self.commit,
-                    legacy_map=dict(path=LEGACY_MAP, sha256=self.legacy_map_sha256,
-                                    sources=self.sources),
-                    release_pins={pin: dict(prefix=s["prefix"], legacy_repo=s["legacy_repo"],
-                                            legacy_map_commit=s["bridge"]) for pin, s in RELEASES.items()},
-                    proofs=dict(sorted(self.proofs.items())), legacy_map_checked_blobs=self.checked_blobs)
+        return dict(
+            mode="release-compatibility",
+            kapa_exam_commit=self.commit,
+            legacy_map=dict(
+                path=LEGACY_MAP, sha256=self.legacy_map_sha256, sources=self.sources
+            ),
+            release_pins={
+                pin: dict(
+                    prefix=s["prefix"],
+                    legacy_repo=s["legacy_repo"],
+                    legacy_map_commit=s["bridge"],
+                )
+                for pin, s in RELEASES.items()
+            },
+            proofs=dict(sorted(self.proofs.items())),
+            legacy_map_checked_blobs=self.checked_blobs,
+        )
 
 
 class ViewSnapshot:
@@ -218,14 +286,22 @@ class ViewSnapshot:
         oids = [self.blobs[path] for path in paths]
         for path, oid in zip(paths, oids, strict=True):
             self.view.check_blob(self.pin, path, oid)
-        stream = io.BytesIO(git(self.root, "cat-file", "--batch", data=b"\n".join(oids) + b"\n"))
+        stream = io.BytesIO(
+            git(self.root, "cat-file", "--batch", data=b"\n".join(oids) + b"\n")
+        )
         result = {}
         for path, oid in zip(paths, oids, strict=True):
             header = stream.readline().split()
-            require(len(header) == 3 and header[:2] == [oid, b"blob"], f"Invalid Git blob: {path}")
+            require(
+                len(header) == 3 and header[:2] == [oid, b"blob"],
+                f"Invalid Git blob: {path}",
+            )
             size = int(header[2])
             result[path] = stream.read(size)
-            require(len(result[path]) == size and stream.read(1) == b"\n", f"Truncated Git blob: {path}")
+            require(
+                len(result[path]) == size and stream.read(1) == b"\n",
+                f"Truncated Git blob: {path}",
+            )
         require(not stream.read(1), "Unexpected data after Git blobs")
         return result
 
@@ -237,23 +313,48 @@ def check_old(olds):
         repo = olds[spec["legacy_repo"]]
         for commit in (pin, spec["bridge"]):
             for root, expected in spec["trees"].items():
-                actual = git(repo, "rev-parse", "--verify", f"{commit}:{root}").decode().strip()
-                require(actual == expected, f"{spec['legacy_repo']} {commit}:{root} is {actual}, recorded {expected}")
+                actual = (
+                    git(repo, "rev-parse", "--verify", f"{commit}:{root}")
+                    .decode()
+                    .strip()
+                )
+                require(
+                    actual == expected,
+                    f"{spec['legacy_repo']} {commit}:{root} is {actual}, recorded {expected}",
+                )
             for root, expected in spec["listed"].items():
-                names = git(repo, "ls-tree", "-r", "--name-only", commit, "--", root).decode("utf-8").splitlines()
-                require(listing_sha256(names) == expected, f"{spec['legacy_repo']} {commit}:{root} listing differs")
-        report[pin] = dict(legacy_repo=spec["legacy_repo"], bridge=spec["bridge"],
-                           trees=len(spec["trees"]), listed=sorted(spec["listed"]))
+                names = (
+                    git(repo, "ls-tree", "-r", "--name-only", commit, "--", root)
+                    .decode("utf-8")
+                    .splitlines()
+                )
+                require(
+                    listing_sha256(names) == expected,
+                    f"{spec['legacy_repo']} {commit}:{root} listing differs",
+                )
+        report[pin] = dict(
+            legacy_repo=spec["legacy_repo"],
+            bridge=spec["bridge"],
+            trees=len(spec["trees"]),
+            listed=sorted(spec["listed"]),
+        )
     return report
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("--repo", type=Path, default=REPO_ROOT, help="kapa_exam checkout")
+    parser.add_argument(
+        "--repo", type=Path, default=REPO_ROOT, help="kapa_exam checkout"
+    )
     parser.add_argument("--commit", default="HEAD", help="kapa_exam commit to prove")
-    parser.add_argument("--old", action="append", default=[], metavar="NAME=PATH",
-                        help="optional offline audit: local full-history backup of a removed legacy "
-                             "repository (kapa_edu_1=PATH, kapa_edu_2=PATH) to re-derive the record")
+    parser.add_argument(
+        "--old",
+        action="append",
+        default=[],
+        metavar="NAME=PATH",
+        help="optional offline audit: local full-history backup of a removed legacy "
+        "repository (kapa_edu_1=PATH, kapa_edu_2=PATH) to re-derive the record",
+    )
     args = parser.parse_args()
     olds = {}
     for item in args.old:

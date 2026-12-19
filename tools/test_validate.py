@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 """SPDX header exemptions for changelog fragments."""
+
 from pathlib import Path
 import sys
 import unittest
@@ -14,8 +15,14 @@ class FragmentExemptionTest(unittest.TestCase):
             self.assertTrue(validate.exempt(Path(path)), path)
 
     def test_other_paths_still_need_headers(self):
-        for path in ("changes/README.md", "first/changes/sub/x.md", "first/docs/changes/x.md",
-                     "third/changes/x.md", "changes/x.txt", "first/x.md"):
+        for path in (
+            "changes/README.md",
+            "first/changes/sub/x.md",
+            "first/docs/changes/x.md",
+            "third/changes/x.md",
+            "changes/x.txt",
+            "first/x.md",
+        ):
             self.assertFalse(validate.exempt(Path(path)), path)
 
 
