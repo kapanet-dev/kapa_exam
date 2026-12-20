@@ -1,0 +1,2 @@
+- Windows에서 Bash가 PATH에 없을 때 1차 PR 선별 테스트가 Git for Windows에 포함된 Bash를 사용하도록 했습니다.
+- 검토 범위 테스트가 이후 Git 검사에 영향을 주지 않도록 CI 환경 변수를 복사본에서 설정합니다.
