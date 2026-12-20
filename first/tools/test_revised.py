@@ -246,9 +246,12 @@ class OverlayTests(unittest.TestCase):
         (self.root / "revised/base-only").touch()
         git("add", ".")
         git("commit", "-qm", "base advances")
-        with patch.dict(os.environ, CI_EVENT="", CI_BASE="", CI_PR_HEAD=""):
+        # patch.dict clears and repopulates the process environment on exit.
+        # On Windows that can drop empty Git config values for later tests.
+        env = dict(os.environ, CI_EVENT="", CI_BASE="", CI_PR_HEAD="")
+        with patch.object(os, "environ", env):
             self.assertFalse(v._review_diff_paths(self.root))
-            os.environ.update(CI_BASE=git("rev-parse", "HEAD"), CI_PR_HEAD=head)
+            env.update(CI_BASE=git("rev-parse", "HEAD"), CI_PR_HEAD=head)
             self.assertEqual(set(filter(None, v._review_diff_paths(self.root))), {path})
 
     def test_review_efyd_shape_and_scope(self):
@@ -2949,11 +2952,20 @@ class OverlayTests(unittest.TestCase):
             output = Path(directory) / "output"
             summary = Path(directory) / "summary"
 
+            env = os.environ.copy()
+            # Git for Windows often exposes only Git/cmd on PATH. The selector
+            # invokes bash for ci_base.sh. Keep this change local to the fixture.
+            if sys.platform == "win32" and not shutil.which("bash"):
+                git_dir = Path(shutil.which("git")).parent
+                git_bin = git_dir.parent / "bin"
+                if git_dir.name.lower() == "cmd" and (git_bin / "bash.exe").is_file():
+                    env["PATH"] = str(git_bin) + os.pathsep + env["PATH"]
+
             def select(pr_head):
                 return subprocess.run(
                     [sys.executable, "-I", "-B", str(tools / "ci_changes.py")],
                     cwd=self.root,
-                    env=os.environ
+                    env=env
                     | {
                         "CI_EVENT": "pull_request",
                         "CI_BASE": base,
