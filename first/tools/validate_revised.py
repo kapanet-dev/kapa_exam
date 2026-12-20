@@ -1767,7 +1767,12 @@ def main(argv=None):
         help="print context_sha256 from the original round",
     )
     parser.add_argument("--normalize-url", metavar="HTTPS_URL")
+    hashes.add_argument(
+        "--summary", action="store_true", help="only show totals and review rule counts"
+    )
     args = parser.parse_args(argv)
+    if args.summary and args.normalize_url is not None:
+        parser.error("--summary cannot normalize URLs")
     sys.stdout.reconfigure(encoding="utf-8")
     if args.normalize_url:
         try:
@@ -1818,10 +1823,24 @@ def main(argv=None):
         review_paths=paths,
         strict_obsolete=args.strict_obsolete,
     )
-    for error in errors:
-        print(f"ERROR {error}")
-    for warning in warnings:
-        print(f"WARN {warning}")
+    if args.summary:
+        for level, messages in (("ERROR", errors), ("WARN", warnings)):
+            counts = {}
+            for message in messages:
+                match = re.match(
+                    r"revised/[^:]+: (?:basis|pending_amendments|open_points)"
+                    r"\[\d+\](?:\.\w+)?: (RL\d{3}) ",
+                    message,
+                )
+                code = match[1] if match else "other"
+                counts[code] = counts.get(code, 0) + 1
+            for code in sorted(counts):
+                print(f"{level} {code}: {counts[code]}")
+    else:
+        for error in errors:
+            print(f"ERROR {error}")
+        for warning in warnings:
+            print(f"WARN {warning}")
     print(
         f"revised ledgers: {len(entries)}  errors: {len(errors)}  warnings: {len(warnings)}"
     )
