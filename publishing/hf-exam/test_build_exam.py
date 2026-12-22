@@ -1488,3 +1488,11 @@ def test_release_must_be_explicit(exam_repo, tmp_path):
     run = run_build(exam_repo, tmp_path / "out", "--public-only", release=None)
     assert run.returncode == 2 and "--release" in run.stderr
     assert not (tmp_path / "out").exists()
+
+
+@pytest.mark.parametrize("exam", (1, 2))
+def test_next_card_explains_subset_and_split(exam):
+    card = build_exam.card_template("next", exam)
+    assert "subset(config)" in card and "단일 split" in card
+    assert "같은 커밋" in card and "출제 예측값이 아닙니다" in card
+    assert ("- config_name: revised" in card) == (exam == 1)
