@@ -55,11 +55,11 @@ bash tools/smoke-ruff.sh
 ```
 
 첫 명령은 CI의 shared 작업과 같습니다. 임시 환경에 Ruff 0.14.10을 설치하고
-`git ls-files -z`로 모든 추적 .py와 .pyi를 찾습니다. 변경 이력과 무관하게 현재 파일을
+`git ls-files -z`로 모든 추적 .py, .pyi, .pyw를 찾습니다. 변경 이력과 무관하게 현재 파일을
 `ruff check`와 `ruff format --check`로 한 번씩 검사합니다. 두 명령 모두
 `--isolated --target-version py312 --no-cache`를 사용하며 파일을 수정하지 않습니다.
 두 번째 명령은 임시 저장소에서 원본·생성물·동결 자료 제외와 정상 파일 통과를 확인하고,
-변경이 없는 커밋에서도 원본을 편집한 파일의 F401과 새 하위 폴더의 .pyi 형식 오류를 검출합니다.
+변경이 없는 커밋에서도 편집한 원본과 공백이 있는 .pyw 파일의 F401과 새 하위 폴더의 .pyi 형식 오류를 검출합니다.
 
 다른 저장소에는 실행 스크립트와 tools/ruff_all.py를 함께 옮기고 아래 제외 기준을 조정합니다.
 
