@@ -8,6 +8,12 @@ import json
 from pathlib import Path
 import stat
 
+HF_SUBSET_GUIDE = """## HF에서 표 선택하기
+
+subset(config)은 자료 종류입니다. 문항은 `original`, 분류 체계는 `taxonomy`, 수록 문항의 회차별 집계는 `topic_stats`에서 확인하세요.
+각 표의 `train`은 해당 표 전체를 담은 단일 split입니다. 학습·평가용으로 나누지 않았습니다.
+문항 정정이나 분류 변경을 반영해 새 판을 발행할 때 집계가 달라질 수 있습니다. 비교할 때는 같은 커밋의 문항과 통계를 사용하세요. 과거 빈도는 출제 예측값이 아닙니다."""
+
 GENERATOR = "a333d898d0925c7bc23030f380022c252bdeef9b"
 MANIFEST = "5c61d0c6701336b04d570b3dca5e6b6a0d8348c9098a49d78c7cc5056dbe739c"
 BASES = {
@@ -177,7 +183,7 @@ Current tables use the CSV classification. Parquet topic labels remain frozen.
     start = text.index("## 주제 분류와 회차별 통계")
     resume = text.index("## 불러오기", start)
     end = text.index("## 주제별 출제 통계 / Topic statistics", resume)
-    text = (text[:start] + text[resume:end]).rstrip() + "\n"
+    text = (text[:start] + HF_SUBSET_GUIDE + "\n\n" + text[resume:end]).rstrip() + "\n"
     text = text.replace(
         "reviewed topic labels (taxonomy 0.1.1) and per-round topic statistics",
         "frozen Parquet topic labels and separate current CSV statistics",

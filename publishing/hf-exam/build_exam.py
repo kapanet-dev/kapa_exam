@@ -37,6 +37,7 @@ import json
 from pathlib import Path
 import posixpath
 import re
+import runpy
 import subprocess
 import sys
 
@@ -987,9 +988,14 @@ def card_template(release, exam):
             f"Frozen {release} card SHA-256 mismatch: {path}",
         )
         return raw.decode("utf-8")
-    return (
+    # Isolated (-I) builds load the sibling by path, without changing sys.path.
+    guide = runpy.run_path(str(Path(__file__).with_name("current_stats.py")))[
+        "HF_SUBSET_GUIDE"
+    ]
+    template = (
         Path(__file__).with_name(f"dataset_card_{exam}.md").read_text(encoding="utf-8")
     )
+    return template.replace("{{HF_SUBSET_GUIDE}}", guide)
 
 
 def size_category(rows):
