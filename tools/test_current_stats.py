@@ -108,6 +108,16 @@ class CurrentStats(unittest.TestCase):
             )
             self.assertIn("## 불러오기", text)
             self.assertIn("v3/README.md", text)
+            self.assertNotIn("## HF에서 표 선택하기".encode(), original)
+            self.assertEqual(text.count("## HF에서 표 선택하기"), 1)
+            self.assertIn(stats.HF_SUBSET_GUIDE + "\n\n## 불러오기", text)
+            for phrase in (
+                "subset(config)",
+                "단일 split",
+                "같은 커밋",
+                "출제 예측값이 아닙니다",
+            ):
+                self.assertIn(phrase, text)
             self.assertEqual(text.count("| 영역 |"), 5 if number == 1 else 3)
             if number == 1:
                 self.assertIn("| 국토의 계획 및 이용에 관한 법률 | 251 |", text)

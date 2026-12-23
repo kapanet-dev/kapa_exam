@@ -31,7 +31,9 @@ def originals():
 
 def sources():
     preserved = dict(originals())
-    listing = subprocess.check_output(["git", "ls-files", "-z", "--", "*.py", "*.pyi"])
+    listing = subprocess.check_output(
+        ["git", "ls-files", "-z", "--", "*.py", "*.pyi", "*.pyw"]
+    )
     for raw in listing.split(b"\0"):
         if not raw:
             continue
