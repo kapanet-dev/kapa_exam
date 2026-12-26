@@ -3,7 +3,10 @@
 
 import argparse
 import csv
+import hashlib
 import io
+import re
+import subprocess
 import tomllib
 import random
 import runpy
@@ -30,18 +33,32 @@ def rows():
         OUTPUT.with_name("feedback.toml").read_text(encoding="utf8")
     )
     result = []
-    for key, item in sorted(ledgers.items()):
+    paths = (
+        subprocess.check_output(["git", "ls-files", "-z", "--", "first"], cwd=ROOT)
+        .decode()
+        .split("\0")
+    )
+    keys = {
+        path[6:-4]
+        for path in paths
+        if re.fullmatch(
+            r"first/(accounting|appraisal_law|civil_law|economics|real_estate)/[0-9]+/(?!00)[0-9]{2}\.tex",
+            path,
+        )
+    }
+    for key in sorted(keys | ledgers.keys()):
+        item = ledgers.get(key, {"status": "unreviewed", "review_state": "unreviewed"})
+
         state = item["status"]
-        if item["review_state"] != "accepted" or state not in (
+        eligible = item["review_state"] == "accepted" and state in (
             "valid",
             "revised",
             "answer-changed",
-        ):
-            continue
+        )
         base = FIRST / "revised" if state == "revised" else FIRST
         text = (base / (key + ".tex")).read_text(encoding="utf8")
         ratings = [fn(key.split("/")[0], text) for fn in raters]
-        digest = item["content_sha256"]
+        digest = item.get("content_sha256") or hashlib.sha256(text.encode()).hexdigest()
         override = overrides.pop(key, None)
         value = median(ratings)
         if override:
@@ -54,13 +71,15 @@ def rows():
             dict(
                 id=key,
                 status=state,
-                as_of=item["as_of"],
-                revision=item["revision"],
+                as_of=item.get("as_of"),
+                revision=item.get("revision"),
                 hash=digest,
                 steps=ratings[0],
                 knowledge=ratings[1],
                 reading=ratings[2],
                 difficulty=value,
+                review_state=item["review_state"],
+                eligible=int(eligible),
             )
         )
     if overrides or not result:
@@ -69,6 +88,7 @@ def rows():
 
 
 def sample(pool, count, seed):
+    pool = [r for r in pool if r["eligible"] == 1]
     if not 0 < count <= len(pool):
         raise ValueError(f"Requested {count} of {len(pool)} eligible questions")
     rng = random.Random(seed)
