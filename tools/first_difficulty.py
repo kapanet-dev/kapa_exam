@@ -1,0 +1,120 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+"""Build private composition metadata without changing printed marks."""
+
+import argparse
+import csv
+import io
+import json
+import random
+import runpy
+from collections import Counter
+from pathlib import Path
+from statistics import median
+
+ROOT = Path(__file__).resolve().parents[1]
+FIRST = ROOT / "first"
+OUTPUT = ROOT / "difficulty" / "first.csv"
+
+
+def rows():
+    ledgers, errors = runpy.run_path(str(FIRST / "tools/validate_revised.py"))[
+        "load_overlay"
+    ]()
+    if errors:
+        raise ValueError(errors[:3])
+    raters = [
+        runpy.run_path(str(ROOT / "tools" / f"difficulty_rater{i}.py"))["score"]
+        for i in (1, 2, 3)
+    ]
+    overrides = json.loads(OUTPUT.with_name("feedback.json").read_text(encoding="utf8"))
+    result = []
+    for key, item in sorted(ledgers.items()):
+        state = item["status"]
+        if item["review_state"] != "accepted" or state not in (
+            "valid",
+            "revised",
+            "answer-changed",
+        ):
+            continue
+        base = FIRST / "revised" if state == "revised" else FIRST
+        text = (base / (key + ".tex")).read_text(encoding="utf8")
+        ratings = [fn(key.split("/")[0], text) for fn in raters]
+        digest = item["content_sha256"]
+        override = overrides.pop(key, None)
+        value = median(ratings)
+        if override:
+            if override["hash"] != digest or not override["reason"].strip():
+                raise ValueError(key)
+            value = override["difficulty"]
+        if any(type(v) is not int or v not in range(1, 5) for v in [*ratings, value]):
+            raise ValueError(key)
+        result.append(
+            dict(
+                id=key,
+                status=state,
+                as_of=item["as_of"],
+                revision=item["revision"],
+                hash=digest,
+                steps=ratings[0],
+                knowledge=ratings[1],
+                reading=ratings[2],
+                difficulty=value,
+            )
+        )
+    if overrides or not result:
+        raise ValueError("Check obsolete feedback or missing ledgers")
+    return result
+
+
+def sample(pool, count, seed):
+    if not 0 < count <= len(pool):
+        raise ValueError(f"Requested {count} of {len(pool)} eligible questions")
+    rng = random.Random(seed)
+    groups = {i: [] for i in range(1, 5)}
+    for row in pool:
+        groups[row["difficulty"]].append(row)
+    for g in groups.values():
+        rng.shuffle(g)
+    selected = []
+    counts = Counter()
+    for _ in range(count):
+        level = min(
+            (i for i in (2, 3, 1, 4) if groups[i]),
+            key=lambda i: (counts[i] + 1) / (2 if i in (2, 3) else 1),
+        )
+        selected.append(groups[level].pop())
+        counts[level] += 1
+    rng.shuffle(selected)
+    return selected
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--write", action="store_true")
+    mode.add_argument("--sample", metavar="SUBJECT")
+    parser.add_argument("--count", type=int, default=40)
+    parser.add_argument("--seed", type=int, default=0)
+    args = parser.parse_args()
+    result = rows()
+    out = io.StringIO()
+    writer = csv.DictWriter(out, fieldnames=list(result[0]), lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(result)
+    if args.write:
+        OUTPUT.write_bytes(out.getvalue().encode())
+    elif OUTPUT.read_text(encoding="utf8") != out.getvalue():
+        raise SystemExit("Refresh difficulty/first.csv with --write")
+    if args.sample:
+        for row in sample(
+            [r for r in result if r["id"].split("/")[0] == args.sample],
+            args.count,
+            args.seed,
+        ):
+            print(row["id"])
+    else:
+        print(len(result), Counter(r["difficulty"] for r in result))
+
+
+if __name__ == "__main__":
+    main()
