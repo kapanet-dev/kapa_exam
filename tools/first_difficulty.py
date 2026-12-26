@@ -4,7 +4,7 @@
 import argparse
 import csv
 import io
-import json
+import tomllib
 import random
 import runpy
 from collections import Counter
@@ -26,7 +26,9 @@ def rows():
         runpy.run_path(str(ROOT / "tools" / f"difficulty_rater{i}.py"))["score"]
         for i in (1, 2, 3)
     ]
-    overrides = json.loads(OUTPUT.with_name("feedback.json").read_text(encoding="utf8"))
+    overrides = tomllib.loads(
+        OUTPUT.with_name("feedback.toml").read_text(encoding="utf8")
+    )
     result = []
     for key, item in sorted(ledgers.items()):
         state = item["status"]
@@ -99,6 +101,7 @@ def main():
     result = rows()
     out = io.StringIO()
     writer = csv.DictWriter(out, fieldnames=list(result[0]), lineterminator="\n")
+    out.write("# SPDX-License-Identifier: AGPL-3.0-only\n")
     writer.writeheader()
     writer.writerows(result)
     if args.write:
