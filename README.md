@@ -10,9 +10,17 @@
 
 ## 최신 분류 통계 다운로드
 
-[1차 HF](https://huggingface.co/datasets/kapanet-dev/kapa-exam-1st) 또는 [2차 HF](https://huggingface.co/datasets/kapanet-dev/kapa-exam-2nd)의 카드에서 **최신 분류 통계 다운로드**를 확인하세요. 두 곳의 `stats/current/`는 동일한 CSV 5개와 검증용 manifest입니다. 해당 안내가 아직 없으면 [고정판 생성 방법](publishing/topic-stats/current-export/README.md)을 이용하세요. 기존 Parquet·보고서·그림은 v3 분류표 0.1.1 기준입니다.
+[허브에서 시험 통계 보기](https://kapanet.dev/exams/) · [1차 통계 파일](https://huggingface.co/datasets/kapanet-dev/kapa-exam-1st/tree/main/stats/current) · [2차 통계 파일](https://huggingface.co/datasets/kapanet-dev/kapa-exam-2nd/tree/main/stats/current)
 
-[HF 카드와 전체 배포 후보 검증](publishing/hf-exam/current-stats.md)
+두 시험의 `stats/current/`에는 동일한 CSV 9개와 `manifest.json`이 있습니다. 한 곳에서만 내려받으세요. 1차 출제 빈도는 `first.csv`, 2차 소문항별 분류는 `second_items.csv`, 회차별 주제 집계는 `second_topics.csv`, 여러 소문항이 공유하는 배점은 `group_points.csv`에서 확인할 수 있습니다. 기존 Parquet 주제 통계와 그림은 v3 분류 기준이므로 현행 CSV와 합산하지 마세요.
+
+[통계 파일과 열 설명](publishing/topic-stats/current-export/README.md) · [통계 배포 후보 검증](publishing/hf-exam/current-stats.md)
+
+## 1차 문항의 난이도와 개정 이력
+
+[문항과 조판 후보 선정 기준](difficulty/README.md)을 먼저 확인하세요. 난이도 1~4는 모의고사 구성을 위한 추정치이며 표시 배점은 문항당 2.5점입니다.
+
+[새 빌드](publishing/hf-exam/BUILD.md)의 `original.difficulty`는 출제 당시 문안, `revised.difficulty`는 현재 선택한 문안의 평가입니다. 같은 문항은 `source_path`로 연결하세요. `evaluation_history`에서 각 판의 평가 근거와 조판 가능 여부를 확인할 수 있습니다. 공개 데이터셋에서 이 기능을 쓰려면 해당 판본의 카드에 `evaluation_history`가 있는지 먼저 확인하세요.
 
 ## 현재 상태
 
