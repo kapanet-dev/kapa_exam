@@ -31,6 +31,7 @@ and withholds those three.
 import argparse
 from collections import Counter, defaultdict
 import csv
+import tomllib
 from hashlib import sha256
 import io
 import json
@@ -596,8 +597,8 @@ def topic_stats(items, leaves):
     return pa.Table.from_pylist(rows, schema=TOPIC_STATS_SCHEMA)
 
 
-def grid(exam):
-    for round_no in ROUNDS:
+def grid(exam, rounds=ROUNDS):
+    for round_no in rounds:
         for subject in SUBJECTS[exam - 1]:
             if subject != "real_estate" or round_no >= 27:
                 for seq in range(1, 41 if exam == 1 else 5):
@@ -623,7 +624,7 @@ def answer_set(value):
     return choices
 
 
-def official_answers(blob, subjects):
+def official_answers(blob, subjects, rounds=ROUNDS):
     aliases = {
         re.sub(r"\s", "", alias): info["folder"]
         for info in subjects
@@ -632,11 +633,12 @@ def official_answers(blob, subjects):
     groups = defaultdict(list)
     for row in csv.DictReader(io.StringIO(blob.decode("utf-8-sig"), newline="")):
         round_no = int(row["round"])
-        if round_no in ROUNDS:
+        if round_no in rounds:
             # CSV order within each round/period/subject, not its printed number,
             # is authoritative (some early answer sheets restart at 1 by subject).
             subject = aliases[re.sub(r"\s", "", row["subject"])]
-            groups[round_no, subject].append(row)
+            if subject != ENGLISH:
+                groups[round_no, subject].append(row)
     result = {}
     for (round_no, subject), rows in groups.items():
         require(
@@ -654,7 +656,8 @@ def official_answers(blob, subjects):
             )
             result[round_no, subject, seq] = row
     require(
-        result.keys() == set(grid(1)), "Official answer grid does not match first exam"
+        result.keys() == set(grid(1, rounds)),
+        "Official answer grid does not match first exam",
     )
     return result
 
@@ -795,6 +798,345 @@ def figure_info(path, text, instructions, available_paths):
     return bool(paths or INLINE_FIGURE.search(latex)), paths
 
 
+FIRST_SCORES = "090b2a3071f481695762ca06f2d8f01f24a0f552"
+SCORE_FIELDS = "id status as_of revision hash steps knowledge reading difficulty review_state eligible".split()
+EVALUATION = pa.struct(
+    [
+        ("commit", S),
+        ("evaluation_source", S),
+        ("kind", S),
+        ("revision", INT32),
+        ("hash", S),
+        ("as_of", S),
+        ("status", S),
+        ("review_state", S),
+        ("eligible", B),
+        ("eligible_at_evaluation", B),
+        ("steps", INT32),
+        ("knowledge", INT32),
+        ("reading", INT32),
+        ("difficulty", INT32),
+        ("reason", S),
+        ("ledger_json", S),
+        ("latex", S),
+    ]
+)
+HISTORY = pa.schema(
+    [
+        ("id", S),
+        ("source_path", S),
+        ("original_sha256", S),
+        ("difficulty", INT32),
+        ("evaluations", pa.list_(EVALUATION)),
+    ]
+)
+
+
+def score_entry(row, ledger, original, overlay, feedback, commit):
+    key = row["id"]
+    revision = ledger["revision"] if ledger else None
+    status = ledger["status"] if ledger else "unreviewed"
+    state = ledger["review_state"] if ledger else "unreviewed"
+    eligible = state == "accepted" and status in ("valid", "revised", "answer-changed")
+    digest = (
+        ledger["content_sha256"]
+        if ledger
+        else sha256(original.replace(b"\r\n", b"\n")).hexdigest()
+    )
+    date = ledger["as_of"] if ledger else None
+    require(
+        not ledger or (type(revision) is int and revision > 0 and state == "accepted"),
+        key,
+    )
+    require((status == "revised") == (overlay is not None), key)
+    expected = [
+        status,
+        date or "",
+        str(revision or ""),
+        digest,
+        state,
+        str(int(eligible)),
+    ]
+    if commit == FIRST_SCORES:
+        require(eligible, key)
+        row.update(review_state=state, eligible="1")
+    require(
+        [
+            row[k]
+            for k in ("status", "as_of", "revision", "hash", "review_state", "eligible")
+        ]
+        == expected,
+        f"Evaluation version mismatch: {key}",
+    )
+    scores = {}
+    for field in SCORE_FIELDS[5:9]:
+        require(row[field] in ("1", "2", "3", "4"), f"Invalid {field}: {key}")
+        scores[field] = int(row[field])
+    value = sorted([scores[k] for k in SCORE_FIELDS[5:8]])[1]
+    reason = None
+    if feedback is not None:
+        reason = feedback["reason"]
+        value = feedback["difficulty"]
+        require(
+            type(value) is int and feedback["hash"] == digest and reason.strip(), key
+        )
+    require(scores["difficulty"] == value, f"Evaluation score mismatch: {key}")
+    return dict(
+        evaluation_source="difficulty/first.csv",
+        kind="revision" if ledger else "original",
+        revision=revision,
+        hash=digest,
+        as_of=date,
+        status=status,
+        review_state=state,
+        eligible=eligible,
+        ledger_json=json.dumps(ledger, ensure_ascii=False, sort_keys=True)
+        if ledger
+        else None,
+        latex=(overlay if overlay is not None else original).decode(),
+        reason=reason,
+        **scores,
+    )
+
+
+def score_snapshot(repo, commit, content_hash):
+    paths = (
+        git(repo, "ls-tree", "-r", "--name-only", commit, "--", "first", "difficulty")
+        .decode()
+        .splitlines()
+    )
+    pattern = r"(?:" + "|".join(SUBJECTS[0]) + r")/[0-9]+/(?!00)[0-9]{2}"
+    keys = {p[6:-4] for p in paths if re.fullmatch("first/" + pattern + r"\.tex", p)}
+    names = [
+        p
+        for p in paths
+        if (p.startswith("first/") and p.endswith((".tex", ".yaml")))
+        or p in ("difficulty/first.csv", "difficulty/feedback.toml")
+    ]
+    stream = io.BytesIO(
+        git(
+            repo,
+            "cat-file",
+            "--batch",
+            data="".join(f"{commit}:{p}\n" for p in names).encode(),
+        )
+    )
+    blobs = {}
+    for name in names:
+        _, kind, size = stream.readline().split()
+        require(kind == b"blob", name)
+        blobs[name] = stream.read(int(size))
+        require(stream.read(1) == b"\n", name)
+    reviews = {
+        p[14:-5]
+        for p in names
+        if p.startswith("first/revised/") and p.endswith(".yaml")
+    }
+    require(reviews <= keys, "Orphan ledger")
+    feedback = tomllib.loads(blobs["difficulty/feedback.toml"].decode())
+    reader = csv.DictReader(
+        io.StringIO(blobs["difficulty/first.csv"].decode().split("\n", 1)[1]),
+        strict=True,
+    )
+    require(
+        reader.fieldnames
+        == (SCORE_FIELDS[:-2] if commit == FIRST_SCORES else SCORE_FIELDS),
+        "Evaluation header",
+    )
+    seen = set()
+    for row in reader:
+        key = row["id"]
+        require(
+            None not in row and key in keys and key not in seen,
+            f"Unexpected evaluation: {key}",
+        )
+        seen.add(key)
+        original = blobs[f"first/{key}.tex"]
+        base = "first/revised/" + key
+        overlay = blobs.get(base + ".tex")
+        ledger = None
+        if key in reviews:
+            context = blobs.get("first/" + key.rsplit("/", 1)[0] + "/00.tex", b"")
+            ledger = accepted_ledger(blobs[base + ".yaml"], key, original, context)
+            require(
+                ledger and content_hash(ledger, overlay) == ledger["content_sha256"],
+                f"Ledger mismatch: {key}",
+            )
+        yield (
+            key,
+            sha256(original).hexdigest(),
+            score_entry(
+                row, ledger, original, overlay, feedback.pop(key, None), commit
+            ),
+        )
+    require(
+        not feedback and seen == (reviews if commit == FIRST_SCORES else keys),
+        "Incomplete evaluations",
+    )
+
+
+def evaluation_history(view, first, revised):
+    repo = view.repo
+    require(
+        git(repo, "rev-parse", "--is-shallow-repository").strip() == b"false",
+        "Full history required",
+    )
+    commits = (
+        git(
+            repo,
+            "log",
+            "--first-parent",
+            "--reverse",
+            "--format=%H",
+            view.commit,
+            "--",
+            "difficulty/first.csv",
+            "difficulty/feedback.toml",
+            "first/revised",
+        )
+        .decode()
+        .splitlines()
+    )
+    require(FIRST_SCORES in commits, "Missing evaluation baseline")
+    commits = commits[commits.index(FIRST_SCORES) :]
+    content_hash = runpy.run_path(str(REPO_ROOT / "first/tools/validate_revised.py"))[
+        "content_sha256"
+    ]
+    original_scores = runpy.run_path(str(REPO_ROOT / "tools/first_difficulty.py"))[
+        "original_scores"
+    ]
+    history = defaultdict(list)
+    archive = (
+        Path(__file__)
+        .with_name("legacy-revisions.jsonl")
+        .read_bytes()
+        .replace(b"\r\n", b"\n")
+    )
+    require(
+        sha256(archive).hexdigest()
+        == "4142c60da1c30eda96659fdc2f25d46544ad9cd23952685a6d585dd9e2f55c24",
+        "Legacy history mismatch",
+    )
+    for line in archive.splitlines():
+        item = json.loads(line)
+        key, ledger = item["id"], item["ledger"]
+        require(
+            ledger["revision"] == len(history[key]) + 1
+            and ledger["content_sha256"] == content_hash(ledger)
+            and ledger["status"] == "valid",
+            key,
+        )
+        history[key].append(
+            dict(
+                commit=item["commit"],
+                kind="revision",
+                revision=ledger["revision"],
+                hash=ledger["content_sha256"],
+                as_of=ledger["as_of"],
+                status=ledger["status"],
+                review_state=ledger["review_state"],
+                eligible=None,
+                ledger_json=json.dumps(ledger, ensure_ascii=False, sort_keys=True),
+            )
+        )
+    current = {}
+    for commit in dict.fromkeys([*commits, view.commit]):
+        current = {}
+        for key, digest, entry in score_snapshot(repo, commit, content_hash):
+            versions = history[key]
+            if versions and versions[-1]["revision"] is not None:
+                previous = versions[-1]
+                require(
+                    entry["revision"]
+                    in (previous["revision"], previous["revision"] + 1)
+                    and (
+                        (entry["revision"] == previous["revision"])
+                        == (entry["hash"] == previous["hash"])
+                    ),
+                    f"Broken revision sequence: {key}",
+                )
+            elif entry["revision"] is not None:
+                require(entry["revision"] == 1, key)
+            if not versions or entry != {
+                k: v for k, v in versions[-1].items() if k != "commit"
+            }:
+                versions.append(dict(commit=commit, **entry))
+            current[key] = dict(
+                id=key,
+                source_path=key + ".tex",
+                original_sha256=digest,
+                difficulty=entry["difficulty"],
+                evaluations=versions,
+            )
+    require(
+        history.keys() == current.keys() and len(current) == 3480,
+        "Incomplete evaluation history",
+    )
+    for source, selected in zip(first, revised, strict=True):
+        key = source["source_path"][:-4]
+        record = current[key]
+        latest = record["evaluations"][-1]
+        require(
+            record["original_sha256"]
+            == sha256(source["question_latex"].encode()).hexdigest()
+            and latest["revision"] == selected.get("ledger_revision")
+            and (
+                latest["revision"] is None
+                or latest["hash"] == selected["content_sha256"]
+            )
+            and latest["latex"] == selected["revised_latex"],
+            key,
+        )
+        selected["difficulty"] = latest["difficulty"]
+        for prior in record["evaluations"][:-1]:
+            if "eligible" in prior:
+                prior["eligible_at_evaluation"] = prior["eligible"]
+                prior["eligible"] = False
+        latest["eligible_at_evaluation"] = latest["eligible"]
+        scores = original_scores(source["question_latex"])
+        require(
+            set(scores) == set(SCORE_FIELDS[5:9])
+            and all(type(v) is int and 1 <= v <= 4 for v in scores.values()),
+            key,
+        )
+        source["difficulty"] = scores["difficulty"]
+        versions = record["evaluations"]
+        for old in versions:
+            if "latex" not in old:
+                require(
+                    json.loads(old["ledger_json"])["original_sha256"]
+                    == record["original_sha256"],
+                    key,
+                )
+                old.update(
+                    latex=source["question_latex"],
+                    evaluation_source="retrospective",
+                    eligible=False,
+                    **scores,
+                )
+        if (
+            versions[0]["kind"] != "original"
+            or any(versions[0][k] != v for k, v in scores.items())
+            or versions[0].get("reason")
+        ):
+            versions.insert(
+                0,
+                dict(
+                    commit=view.commit,
+                    evaluation_source="original_scores",
+                    kind="original",
+                    hash=record["original_sha256"],
+                    status="unreviewed",
+                    review_state="unreviewed",
+                    eligible=False,
+                    latex=source["question_latex"],
+                    **scores,
+                ),
+            )
+    scoped = sorted(row["source_path"].removesuffix(".tex") for row in first)
+    return pa.Table.from_pylist([current[k] for k in scoped], schema=HISTORY)
+
+
 def verify_topic_source(source, revised_source, keys):
     """Require identical raw original TeX, including its printed number metadata."""
     paths = list(map(question_path, keys))
@@ -812,7 +1154,7 @@ def verify_topic_source(source, revised_source, keys):
     )
 
 
-def collect(exam, view, leaves, assignments):
+def collect(exam, view, leaves, assignments, *, local_only=False):
     pin = PINS[f"kapa_edu_{exam}"]
     extras = (
         ("subjects.json", "answers/answers.csv", "revised")
@@ -823,7 +1165,8 @@ def collect(exam, view, leaves, assignments):
     revised_source = (
         view.snapshot(REVISED_PIN, (*SUBJECTS[0], "revised")) if exam == 1 else source
     )
-    keys = list(grid(exam))
+    rounds = range(19, 38) if exam == 1 and local_only else ROUNDS
+    keys = list(grid(exam, rounds))
     if exam == 1:
         verify_topic_source(source, revised_source, keys)
     observed, commons, ledgers, overlays = set(), {}, {}, {}
@@ -831,13 +1174,13 @@ def collect(exam, view, leaves, assignments):
         if match := LEDGER_PATH.fullmatch(path):
             subject, round_no, seq, extension = match.groups()
             key = int(round_no), subject, int(seq)
-            if key[0] in ROUNDS:
+            if key[0] in rounds:
                 require(key in keys, f"Overlay without an in-scope question: {path}")
                 (ledgers if extension == "yaml" else overlays)[key] = path
     for path in source.blobs:
         if match := TEX_PATH.fullmatch(path):
             round_no, subject, seq = key = key_from_path(match)
-            if round_no not in ROUNDS:
+            if round_no not in rounds:
                 continue
             if seq == 0:
                 commons[round_no, subject] = path
@@ -855,7 +1198,9 @@ def collect(exam, view, leaves, assignments):
     blobs = source.read(inputs)
     subjects = json.loads(blobs["subjects.json"])["subjects"]
     official = (
-        official_answers(blobs["answers/answers.csv"], subjects) if exam == 1 else {}
+        official_answers(blobs["answers/answers.csv"], subjects, rounds)
+        if exam == 1
+        else {}
     )
     shared = {key: blobs[path].decode("utf-8") for key, path in commons.items()}
 
@@ -911,6 +1256,8 @@ def collect(exam, view, leaves, assignments):
             **RIGHTS,
         )
         if exam == 1:
+            if round_no < 25:
+                row["source_license"] = "Redistribution unconfirmed (local review only)"
             answer = official[key]
             require(
                 answer["period"] == meta["period"]
@@ -1078,13 +1425,25 @@ def check_published_v2(out, exam, withhold, published=None):
 
 
 def write_dataset(
-    out, exam, tables, stats=None, withhold=False, release="next", commit=None
+    out,
+    exam,
+    tables,
+    stats=None,
+    withhold=False,
+    release="next",
+    commit=None,
+    local_only=False,
 ):
     """``withhold``: public-only 2nd exam; no stats files and no provenance (incomplete release)."""
     stats_root, stats_generator, stats_outputs = stats_pins(release)
     stats_files = {} if withhold else load_stats(stats_root, exam, release)
     counts = {name: table.num_rows for name, table in tables.items()}
-    expected = QUESTION_COUNTS[exam - 1]
+    n = 3480 if local_only else 2520
+    expected = (
+        {"original": n, "revised": n, "evaluation_history": n}
+        if exam == 1 and release == "next"
+        else QUESTION_COUNTS[exam - 1]
+    )
     require(
         all(counts[name] == count for name, count in expected.items()),
         f"Unexpected exam {exam} row counts: {counts}",
@@ -1111,6 +1470,23 @@ def write_dataset(
         .replace("{{source_sha}}", source_sha)
         .replace("{{size_category}}", size_category(counts["original"]))
     )
+    if exam == 1 and release == "next":
+        card = (
+            card.replace(
+                "{{scope_ko}}",
+                "제19–37회(2008–2026) 3,480문항을 구성별로 수록합니다. 제19–26회는 4과목, 제27–37회는 5과목이며 과목당 40문항입니다. A형(유형 구분이 없는 회차는 해당 문제지 그대로)을 수록합니다. 제19–24회(2008–2013)는 Q-Net 개방 공지 범위 밖이며 재배포 허락이 확인되지 않아 로컬 검토용으로만 포함합니다. 이 판본을 공개 배포하지 마세요. `train`은 전체 데이터의 저장 분할명입니다."
+                if local_only
+                else "제25–37회(2014–2026) 2,520문항을 구성별로 수록합니다. 제25–26회는 4과목, 제27–37회는 5과목이며 과목당 40문항입니다. A형(유형 구분이 없는 회차는 해당 문제지 그대로)을 수록합니다. 제19–24회(2008–2013)는 Q-Net 개방 공지 범위 밖이며 재배포 허락이 확인되지 않아 개별 문항과 이력을 제외했습니다. `train`은 전체 데이터의 저장 분할명입니다.",
+            )
+            .replace("{{question_count}}", f"{n:,}")
+            .replace("{{accepted_count}}", str(stats["accepted"]))
+            .replace(
+                "{{round_scope}}",
+                "19–37 (2008–2026), local review only for rounds 19–24"
+                if local_only
+                else "25–37 (2014–2026)",
+            )
+        )
     (out / "README.md").write_bytes(card.encode("utf-8"))
     files["README.md"] = sha256((out / "README.md").read_bytes()).hexdigest()
     if withhold:
@@ -1133,6 +1509,8 @@ def write_dataset(
         "reviewed_source_sha256": stats_outputs,
         "generator_sha256": stats_generator,
     }
+    if local_only:
+        provenance["local_only"] = True
     if stats is not None:
         provenance["revised_source_sha"] = revised_sha
         provenance["revision_counts"] = stats
@@ -1151,6 +1529,7 @@ def build(
     private_labels=None,
     public_only=False,
     release="next",
+    local_only=False,
 ):
     """``exam_commit`` None: HEAD for ``next``, the pinned commit for a frozen release (which accepts no other)."""
     require(
@@ -1193,6 +1572,7 @@ def build(
         "release, or --public-only to build without "
         + ", ".join(WITHHELD_WITHOUT_PRIVATE),
     )
+    require(not local_only or release == "next", "--local-only requires --release next")
     pinned = frozen(release)["commit"] if release in FROZEN_RELEASES else None
     if exam_commit is None:
         exam_commit = pinned or "HEAD"
@@ -1211,7 +1591,7 @@ def build(
         else None
     )
     leaves, assignments = load_reviewed_topics(TOPICS_ROOT, private, private_pins)
-    first, revised = collect(1, view, leaves, assignments)
+    first, revised = collect(1, view, leaves, assignments, local_only=local_only)
     second, _ = collect(2, view, leaves, assignments)
     stats = {
         "accepted": sum(row["has_accepted_revision"] for row in revised),
@@ -1232,7 +1612,7 @@ def build(
                 (
                     (r["subject"], r["round"], r["topic_primary_id"])
                     for r in questions
-                    if r["topic_primary_id"] is not None
+                    if r["round"] in ROUNDS and r["topic_primary_id"] is not None
                 ),
                 leaves,
             ),
@@ -1249,17 +1629,25 @@ def build(
             del tables["topic_stats_full"]
         return tables
 
+    extra = {}
+    original_schema, revised_schema = FIRST_ORIGINAL_SCHEMA, REVISED_SCHEMA
+    if release == "next":
+        extra["evaluation_history"] = evaluation_history(view, first, revised)
+        original_schema = original_schema.append(pa.field("difficulty", INT32))
+        revised_schema = revised_schema.append(pa.field("difficulty", INT32))
     first_counts = write_dataset(
         out_1st,
         1,
         {
-            "original": pa.Table.from_pylist(first, schema=FIRST_ORIGINAL_SCHEMA),
-            "revised": pa.Table.from_pylist(revised, schema=REVISED_SCHEMA),
+            "original": pa.Table.from_pylist(first, schema=original_schema),
+            "revised": pa.Table.from_pylist(revised, schema=revised_schema),
+            **extra,
             **topic_tables(1, first),
         },
         stats,
         release=release,
         commit=view.commit,
+        local_only=local_only,
     )
     second_counts = write_dataset(
         out_2nd,
@@ -1353,6 +1741,11 @@ def main():
         help="build without private inputs; withhold "
         + ", ".join(WITHHELD_WITHOUT_PRIVATE),
     )
+    parser.add_argument(
+        "--local-only",
+        action="store_true",
+        help="Include first-exam rounds 19-24 for local use only (next)",
+    )
     for arg in ("out-1st", "out-2nd"):
         parser.add_argument(f"--{arg}", type=Path, required=True)
     args = parser.parse_args()
@@ -1368,6 +1761,7 @@ def main():
             args.private_labels,
             args.public_only,
             args.release,
+            args.local_only,
         )
     except (ValueError, OSError, subprocess.CalledProcessError, KeyError) as exc:
         parser.exit(1, f"Build failed: {exc}\n")

@@ -1,4 +1,5 @@
 ---
+# SPDX-License-Identifier: AGPL-3.0-only
 language:
 - ko
 license: agpl-3.0
@@ -22,6 +23,10 @@ configs:
   data_files:
   - split: train
     path: data/revised/train.parquet
+- config_name: evaluation_history
+  data_files:
+  - split: train
+    path: data/evaluation_history/train.parquet
 - config_name: taxonomy
   data_files:
   - split: train
@@ -54,13 +59,13 @@ configs:
 
 ## English summary
 
-Unofficial dataset by KAPANET-DEV of the Korean Certified Appraiser exam (1st exam: 2,520 multiple-choice questions with official answers and a separate `revised` view following accepted revision ledgers), rounds 25–37 (2014–2026), transcribed in LaTeX with reviewed topic labels (taxonomy 0.1.1) and per-round topic statistics. Exam text and official answers come from HRDK (Q-Net) under KOGL Type 1 and require the attribution "출처: 한국산업인력공단(Q-Net)"; KAPANET-DEV's transcription, structure and card are AGPL-3.0-only. Originals keep the wording at exam time and may differ from current law. Not official answers, not legal verification, no personal data. Verify files with `provenance.json` hashes and pin a dataset commit (`revision`) for reproducibility.
+Unofficial dataset by KAPANET-DEV of the Korean Certified Appraiser exam (1st exam: {{question_count}} multiple-choice questions with official answers and a separate `revised` view following accepted revision ledgers), rounds {{round_scope}}, transcribed in LaTeX with reviewed topic labels (taxonomy 0.1.1) and per-round topic statistics. For rounds 25–37, exam text and official answers come from HRDK (Q-Net) under KOGL Type 1 and require the attribution "출처: 한국산업인력공단(Q-Net)"; KAPANET-DEV's transcription, structure and card are AGPL-3.0-only. Originals keep the wording at exam time and may differ from current law. Not official answers, not legal verification, no personal data. Verify files with `provenance.json` hashes and pin a dataset commit (`revision`) for reproducibility.
 
 ## 범위와 이용 조건
 
-제25–37회(2014–2026) 2,520문항을 구성별로 수록합니다. 제25–26회는 4과목, 제27–37회는 5과목이며 과목당 40문항입니다. A형(유형 구분이 없는 회차는 해당 문제지 그대로)을 수록합니다. 제19–24회(2008–2013)는 Q-Net 개방 공지 범위 밖이며 재배포 허락이 확인되지 않아 제외했습니다. `train`은 전체 데이터의 저장 분할명입니다.
+{{scope_ko}}
 
-KAPANET-DEV의 편집·편성, 데이터 구조, LaTeX 전사·마크업 및 카드는 **AGPL-3.0-only**입니다. 시험 원문과 공식 정답은 [공공누리 제1유형](https://www.kogl.or.kr/info/licenseType1.do)을 유지하며 AGPL로 재라이선스되지 않습니다. 이용·재배포 시 **출처: 한국산업인력공단(Q-Net)** 을 표시하세요. 별도 제3자 권리표시는 텍스트 검색으로 신뢰성 있게 확인할 수 없어, 권리 확인 전까지 PNG 파일은 제외합니다. TikZ/`picture` 코드는 보존하지만 그림 내용에 별도 권리를 부여하지 않습니다.
+KAPANET-DEV의 편집·편성, 데이터 구조, LaTeX 전사·마크업 및 카드는 **AGPL-3.0-only**입니다. 제25–37회 시험 원문과 공식 정답은 [공공누리 제1유형](https://www.kogl.or.kr/info/licenseType1.do)을 유지하며 AGPL로 재라이선스되지 않습니다. 이용·재배포 시 **출처: 한국산업인력공단(Q-Net)** 을 표시하세요. 별도 제3자 권리표시는 텍스트 검색으로 신뢰성 있게 확인할 수 없어, 권리 확인 전까지 PNG 파일은 제외합니다. TikZ/`picture` 코드는 보존하지만 그림 내용에 별도 권리를 부여하지 않습니다.
 
 ## 원본과 개정판
 
@@ -68,8 +73,10 @@ KAPANET-DEV의 편집·편성, 데이터 구조, LaTeX 전사·마크업 및 카
 >
 > *Original questions keep the wording and official answer as set at the exam and may differ from current law and standards. Revised questions follow the latest law, precedents and standards as of their revision date (`as_of`); later changes may not be reflected.*
 
+- **`evaluation_history`**는 문항별 1행입니다. `id`는 `source_path`에서 .tex를 뺀 값입니다. `evaluations`의 원문(original)과 대장판(revision)을 판번호·해시·커밋으로 구별합니다. `ledger_json`은 해당 판의 정답·변경·판단 근거·이슈 이력을 보존합니다. `latex`는 평가 문안입니다. 검토 상태는 review_state, 판단은 status, 당시 조판 가능 여부는 eligible_at_evaluation(기록 없으면 null), 현재 후보 여부는 eligible입니다.
+- **난이도**는 nullable int32입니다. `original.difficulty`는 원문 자체를 평가해 전 행 1~4로 채웁니다. `revised`와 이력 표의 최상위 값은 현재 선택판의 평가입니다. 풀이 단계(steps), 전문 지식(knowledge), 독해(reading)의 중앙값을 사용하며 피드백 조정 사유는 reason에 기록합니다. 1은 기초, 2는 보통, 3은 심화, 4는 고난도입니다. 실제 정답률과 다를 수 있습니다. evaluation_source가 retrospective인 과거 판본은 당시 점수 기록이 없어 같은 문안을 현 규칙으로 다시 평가했습니다. 과거 판은 현재 조판에서 제외합니다.
 - **`original` (기본)**: 당시 시험지의 LaTeX와 공식 정답을 보존합니다. 공식 CSV의 `3`, `1|4`, `1|2|3|4|5`는 각각 단일, 복수, 전원 정답입니다. 정답표와 문제지의 인쇄 번호가 다를 수 있어 회차·교시·과목과 과목 내 순번으로 연결합니다.
-- **`revised`**: 원본 문항과 1:1로 대응하는 조판용 뷰입니다. 원문·주제 분류·개정 대장의 기준은 `kapanet-dev/kapa_exam` 커밋 `{{source_sha}}`입니다(원문 `first/`, 개정 대장 `first/revised/`). 공개 범위 2,520문항 중 수락된 대장은 779건입니다. 수락된 대장(`review_state: accepted`)에서 `status: revised`이면 `revised/<과목>/<회차>/NN.tex`를 선택합니다. `valid` 및 `answer-changed`는 문안은 원본, 답은 대장 값을 사용합니다. 수락된 대장이 없거나 `unreviewed`이면 원문·원정답과 미검토 안내를 제공합니다. 초안과 제안은 반영하지 않습니다. `has_accepted_revision`은 대장 수락 여부이며, 문안이 바뀌었다는 뜻은 아닙니다.
+- **`revised`**: 원본 문항과 1:1로 대응하는 조판용 뷰입니다. 원문·주제 분류·개정 대장의 기준은 `kapanet-dev/kapa_exam` 커밋 `{{source_sha}}`입니다(원문 `first/`, 개정 대장 `first/revised/`). {{question_count}}문항 중 수락된 대장은 {{accepted_count}}건입니다. 수락된 대장(`review_state: accepted`)에서 `status: revised`이면 `revised/<과목>/<회차>/NN.tex`를 선택합니다. `valid` 및 `answer-changed`는 문안은 원본, 답은 대장 값을 사용합니다. 수락된 대장이 없거나 `unreviewed`이면 원문·원정답과 미검토 안내를 제공합니다. 초안과 제안은 반영하지 않습니다. `has_accepted_revision`은 대장 수락 여부이며, 문안이 바뀌었다는 뜻은 아닙니다.
 
 ### 개정판 조판과 업데이트
 
@@ -102,8 +109,8 @@ KAPANET-DEV의 편집·편성, 데이터 구조, LaTeX 전사·마크업 및 카
 제안 라벨 → 별도 모델의 블라인드 독립 분류 → 불일치 시 제3 모델 판정 → 이해충돌 시 제4 모델 검토를 거쳤습니다. 제안과 블라인드 분류의 과목별 대표 주제 일치율은 91–98%였습니다. 주제 라벨은 검색·학습용 분류이며, 법률적 검증이나 정답 검증을 뜻하지 않습니다. `provenance.json`에 분류표·승인 기록·라벨 묶음·보정본의 SHA-256을 기록합니다.
 
 - **`taxonomy`**: 두 시험에서 공유하는 0.1.1의 활성 말단 전체. `id`, `subject`, `area`(영역 ID), `label_ko`, `path_ko`, `scope_kind`(`current`/`applied`/`historical`), `historical`(역사 범위 여부)을 제공합니다.
-- **`topic_stats`**: 수록 원본(25–37회)의 대표 주제만 집계합니다. `subject`, `round`, `area`, `leaf`, `count`, `share`를 제공하며, `leaf`가 null이면 영역 합계, 값이 있으면 말단 합계입니다. `share`는 해당 과목·회차 문항 중 비율(0–1)입니다. 두 수준은 별도로 집계하세요. 0건 항목은 생략합니다.
-- **`topic_stats_full`**: 같은 형식의 19–37회 검토 라벨 전수 집계입니다. `original`/`revised`에 없는 19–24회의 집계도 포함하며, 그 회차 문항의 원문·개별 라벨은 제공하지 않습니다.
+- **`topic_stats`**: 기존 통계 범위(25–37회)의 대표 주제만 집계합니다. `subject`, `round`, `area`, `leaf`, `count`, `share`를 제공하며, `leaf`가 null이면 영역 합계, 값이 있으면 말단 합계입니다. `share`는 해당 과목·회차 문항 중 비율(0–1)입니다. 두 수준은 별도로 집계하세요. 0건 항목은 생략합니다.
+- **`topic_stats_full`**: 같은 형식의 19–37회 검토 라벨 전수 집계입니다. 19–24회 960문항을 포함합니다.
 
 {{HF_SUBSET_GUIDE}}
 
@@ -171,7 +178,7 @@ for info in infos:
 - [kapanet-dev/kapa-market-data](https://huggingface.co/datasets/kapanet-dev/kapa-market-data): 공공데이터 기반 부동산 실거래 관측 자료.
 - [kapanet-dev/rone-stats](https://huggingface.co/datasets/kapanet-dev/rone-stats): 한국부동산원 R-ONE 주간 아파트 가격지수·월간 지가변동률.
 - GitHub: [kapanet-dev/kapa_exam](https://github.com/kapanet-dev/kapa_exam)(시험 원문·이 데이터셋의 빌드 도구) · [kapanet-dev/kapa_skills](https://github.com/kapanet-dev/kapa_skills)(감정평가 작업 절차·비교 자료) · [kapanet-dev/kapa_knowledge](https://github.com/kapanet-dev/kapa_knowledge)(법령·기준 등 근거 자료 저장소) · [kapanet-dev/kapa_mcp](https://github.com/kapanet-dev/kapa_mcp)(기출·근거 검색용 MCP 서버)
-- 이용 안내 허브: [kapanet-dev.github.io](https://kapanet-dev.github.io/) — 수험·실무·AI 도구 사용 등 역할별 시작점. AI 도구에서 이 기출을 검색하려면 기본 로컬 MCP `kapa`를 [kapa_mcp 안내](https://kapanet-dev.github.io/kapa_mcp/)대로 설치합니다. 거래 조회 MCP `kapa-data`는 선택이며 `kapa`와 별도로 등록하고, 없어도 `kapa`는 그대로 동작합니다.
+- 이용 안내 허브: [kapanet.dev](https://kapanet.dev/) — 수험·실무·AI 도구 사용 등 역할별 시작점. AI 도구에서 이 기출을 검색하려면 기본 로컬 MCP `kapa`를 [kapa_mcp 안내](https://kapanet.dev/kapa_mcp/)대로 설치합니다. 거래 조회 MCP `kapa-data`는 선택이며 `kapa`와 별도로 등록하고, 없어도 `kapa`는 그대로 동작합니다.
 
 ## 문의·오류 신고
 

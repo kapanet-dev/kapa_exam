@@ -11,6 +11,7 @@ import tomllib
 import random
 import runpy
 from collections import Counter
+from functools import cache
 from pathlib import Path
 from statistics import median
 
@@ -19,16 +20,39 @@ FIRST = ROOT / "first"
 OUTPUT = ROOT / "difficulty" / "first.csv"
 
 
+@cache
+def _raters():
+    return tuple(
+        runpy.run_path(str(ROOT / "tools" / f"difficulty_rater{i}.py"))["score"]
+        for i in (1, 2, 3)
+    )
+
+
+def original_scores(text: str) -> dict[str, int]:
+    """Score original question TeX using its kapa header, without revision feedback."""
+    header = text.partition("\n")[0]
+    match = re.match(r"%% kapa:\s+.*?\bsubject=(\S+)", header)
+    if not match:
+        raise ValueError("Missing subject in kapa header")
+    subject = match.group(1)
+    ratings = [score(subject, text) for score in _raters()]
+    if any(type(v) is not int or v not in range(1, 5) for v in ratings):
+        raise ValueError(f"Invalid original ratings: {ratings}")
+    return {
+        "steps": ratings[0],
+        "knowledge": ratings[1],
+        "reading": ratings[2],
+        "difficulty": median(ratings),
+    }
+
+
 def rows():
     ledgers, errors = runpy.run_path(str(FIRST / "tools/validate_revised.py"))[
         "load_overlay"
     ]()
     if errors:
         raise ValueError(errors[:3])
-    raters = [
-        runpy.run_path(str(ROOT / "tools" / f"difficulty_rater{i}.py"))["score"]
-        for i in (1, 2, 3)
-    ]
+    raters = _raters()
     overrides = tomllib.loads(
         OUTPUT.with_name("feedback.toml").read_text(encoding="utf8")
     )

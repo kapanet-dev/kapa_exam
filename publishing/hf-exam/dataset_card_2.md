@@ -142,7 +142,7 @@ for info in infos:
 - [kapanet-dev/kapa-market-data](https://huggingface.co/datasets/kapanet-dev/kapa-market-data): 공공데이터 기반 부동산 실거래 관측 자료.
 - [kapanet-dev/rone-stats](https://huggingface.co/datasets/kapanet-dev/rone-stats): 한국부동산원 R-ONE 주간 아파트 가격지수·월간 지가변동률.
 - GitHub: [kapanet-dev/kapa_exam](https://github.com/kapanet-dev/kapa_exam)(시험 원문·이 데이터셋의 빌드 도구) · [kapanet-dev/kapa_skills](https://github.com/kapanet-dev/kapa_skills)(감정평가 작업 절차·비교 자료) · [kapanet-dev/kapa_knowledge](https://github.com/kapanet-dev/kapa_knowledge)(법령·기준 등 근거 자료 저장소) · [kapanet-dev/kapa_mcp](https://github.com/kapanet-dev/kapa_mcp)(기출·근거 검색용 MCP 서버)
-- 이용 안내 허브: [kapanet-dev.github.io](https://kapanet-dev.github.io/) — 수험·실무·AI 도구 사용 등 역할별 시작점. AI 도구에서 이 기출을 검색하려면 기본 로컬 MCP `kapa`를 [kapa_mcp 안내](https://kapanet-dev.github.io/kapa_mcp/)대로 설치합니다. 거래 조회 MCP `kapa-data`는 선택이며 `kapa`와 별도로 등록하고, 없어도 `kapa`는 그대로 동작합니다.
+- 이용 안내 허브: [kapanet.dev](https://kapanet.dev/) — 수험·실무·AI 도구 사용 등 역할별 시작점. AI 도구에서 이 기출을 검색하려면 기본 로컬 MCP `kapa`를 [kapa_mcp 안내](https://kapanet.dev/kapa_mcp/)대로 설치합니다. 거래 조회 MCP `kapa-data`는 선택이며 `kapa`와 별도로 등록하고, 없어도 `kapa`는 그대로 동작합니다.
 
 ## 문의·오류 신고
 
