@@ -12,7 +12,7 @@
 
 [허브에서 시험 통계 보기](https://kapanet.dev/exams/) · [1차 통계 파일](https://huggingface.co/datasets/kapanet-dev/kapa-exam-1st/tree/main/stats/current) · [2차 통계 파일](https://huggingface.co/datasets/kapanet-dev/kapa-exam-2nd/tree/main/stats/current)
 
-두 시험의 `stats/current/`에는 동일한 CSV 9개와 `manifest.json`이 있습니다. 한 곳에서만 내려받으세요. 1차 출제 빈도는 `first.csv`, 2차 소문항별 주제는 `second_topics.csv`, 여러 소문항이 공유하는 배점은 `group_points.csv`에서 확인할 수 있습니다. 기존 Parquet 주제 통계와 그림은 v3 분류 기준이므로 현행 CSV와 합산하지 마세요.
+두 시험의 `stats/current/`에는 동일한 CSV 9개와 `manifest.json`이 있습니다. 한 곳에서만 내려받으세요. 1차 출제 빈도는 `first.csv`, 2차 소문항별 분류는 `second_items.csv`, 회차별 주제 집계는 `second_topics.csv`, 여러 소문항이 공유하는 배점은 `group_points.csv`에서 확인할 수 있습니다. 기존 Parquet 주제 통계와 그림은 v3 분류 기준이므로 현행 CSV와 합산하지 마세요.
 
 [통계 파일과 열 설명](publishing/topic-stats/current-export/README.md) · [통계 배포 후보 검증](publishing/hf-exam/current-stats.md)
 
