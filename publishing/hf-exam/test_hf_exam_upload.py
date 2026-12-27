@@ -381,3 +381,11 @@ def test_response_loss(setup, monkeypatch, capsys, stage, advance):
         assert "already landed: commit " + landed in capsys.readouterr().out
     assert hub.commit_calls == 1
     assert hub.downloads and all(rev == landed for rev, _ in hub.downloads)
+
+
+def test_local_only_rejected_before_upload(tmp_path):
+    (tmp_path / "provenance.json").write_text(
+        json.dumps({"local_only": True, "file_sha256": {}})
+    )
+    with pytest.raises(SystemExit, match="Local-only"):
+        hf_exam_upload.local_files(tmp_path)
