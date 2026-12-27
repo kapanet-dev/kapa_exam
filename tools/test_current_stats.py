@@ -22,6 +22,15 @@ class CurrentStats(unittest.TestCase):
             stats.digest(lock.read_bytes().split(b"\n", 1)[1]), stats.MANIFEST
         )
 
+    def test_readme_inventory(self):
+        lock = ROOT / "publishing/topic-stats/current-export/expected.txt"
+        files = json.loads(lock.read_bytes().split(b"\n", 1)[1])["sha256"]
+        doc = (ROOT / "README.md").read_text(encoding="utf8")
+        self.assertIn(f"CSV {len(files)}개와 `manifest.json`", doc)
+        for name in ("first.csv", "second_topics.csv", "group_points.csv"):
+            self.assertIn(name, files)
+            self.assertIn(f"`{name}`", doc)
+
     def test_pinned_revisions(self):
         export = "publishing/topic-stats/current-export"
         lock = (ROOT / export / "expected.txt").read_bytes().split(b"\n", 1)[1]
