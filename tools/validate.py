@@ -19,6 +19,7 @@ BINARY = {".png", ".jpg", ".pdf"}
 # file must be added here explicitly.
 NO_COMMENT = {
     "shared/manifest.json",
+    "publishing/hf-exam/legacy-revisions.jsonl",  # hash-pinned JSON records
     "shared/provenance/legacy-map.json",
     "shared/provenance/gate1-full.json",
     "shared/provenance/publishing-origin.json",

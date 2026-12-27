@@ -44,9 +44,10 @@ def blob_oid(p):
 def local_files(base):
     files = sorted(p for p in base.rglob("*") if p.is_file())
     local = {p.relative_to(base).as_posix(): sha(p) for p in files}
-    recorded = json.loads((base / "provenance.json").read_text(encoding="utf-8"))[
-        "file_sha256"
-    ]
+    manifest = json.loads((base / "provenance.json").read_text(encoding="utf-8"))
+    if manifest.get("local_only") or manifest.get("counts", {}).get("original") == 3480:
+        raise SystemExit("Local-only first exam material cannot be uploaded")
+    recorded = manifest["file_sha256"]
     unrecorded = sorted(set(local) - set(recorded) - {"provenance.json"})
     differ = sorted(k for k, h in recorded.items() if local.get(k) != h)
     if unrecorded or differ:

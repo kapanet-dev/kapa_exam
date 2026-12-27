@@ -66,6 +66,7 @@ CONFIG_COUNTS = (
     {
         "original": 2520,
         "revised": 2520,
+        "evaluation_history": 2520,
         "taxonomy": 405,
         "topic_stats": 2211,
         "topic_stats_full": 2935,
@@ -233,7 +234,7 @@ def test_question_grid_and_order(rows, exam):
         (r, s): 40 if exam == 1 else 4
         for r in range(25, 38)
         for s in SUBJECTS[exam - 1]
-        if (r, s) not in ((25, "real_estate"), (26, "real_estate"))
+        if s != "real_estate" or r >= 27
     }
     assert Counter((row["round"], row["subject"]) for row in data) == expected
     assert [row_key(row) for row in data] == [
@@ -284,7 +285,7 @@ def test_official_answers_match_csv(repos, rows):
     expected = {}
     for row in csv.DictReader(io.StringIO(files[paths[0]].decode("utf-8"))):
         r = int(row["round"])
-        if 25 <= r <= 37:
+        if 25 <= r <= 37 and subjects[row["subject"]] != "english":
             pair = r, subjects[row["subject"]]
             ordinals[pair] += 1
             expected[(*pair, ordinals[pair])] = row
@@ -621,6 +622,8 @@ def test_schema_rights_and_compression(output, rows):
                 for name, dtype in fields + topics + [(k, s) for k in rights]
             ]
         )
+        if config != "second_exam":
+            expected = expected.append(pa.field("difficulty", pa.int32()))
         pf = pq.ParquetFile(parquet(output, config))
         assert pf.schema_arrow.equals(expected) and pf.schema_arrow.metadata is None
         for group in range(pf.num_row_groups):
@@ -628,7 +631,16 @@ def test_schema_rights_and_compression(output, rows):
                 pf.metadata.row_group(group).column(c).compression
                 for c in range(pf.metadata.num_columns)
             } == {"ZSTD"}
-        assert all(row[k] == v for row in rows[config] for k, v in rights.items())
+        assert all(
+            row[k]
+            == (
+                "Redistribution unconfirmed (local review only)"
+                if row["round"] < 25 and k == "source_license"
+                else v
+            )
+            for row in rows[config]
+            for k, v in rights.items()
+        )
 
 
 @pytest.mark.parametrize("exam,nickname", ((1, "1st"), (2, "2nd")))
@@ -805,6 +817,7 @@ def test_stats_counts_areas_and_shares(
         entries = [
             (r["subject"], r["round"], r["topic_primary_id"])
             for r in rows[CONFIGS[exam - 1]]
+            if r["round"] >= 25
         ]
     else:
         entries = [
@@ -1076,6 +1089,16 @@ def test_public_only_build_withholds_private_outputs(exam_repo, tmp_path, reques
     )
     assert not (second / "provenance.json").exists()
     assert result["first_exam"] == CONFIG_COUNTS[0]
+    root = tmp_path / "out" / "output-1st"
+    for name in ("original", "revised", "evaluation_history"):
+        data = pq.read_table(root / "data" / name / "train.parquet")
+        assert data.num_rows == 2520 and data.schema.field("difficulty") == pa.field(
+            "difficulty", pa.int32()
+        )
+        assert all(
+            int(r["source_path"].split("/")[1]) >= 25 and r["difficulty"] in range(1, 5)
+            for r in data.to_pylist()
+        )
     if PRIVATE_DIR:  # every public-only file equals the full build's file
         full = request.getfixturevalue("output")
         for root in (tmp_path / "out" / "output-1st", second):
@@ -1201,9 +1224,9 @@ def test_frozen_full_build_reproduces_published_release(
         )  # every uploaded file, byte for byte
         provenance = json.loads((root / "provenance.json").read_bytes())
         assert provenance["source_shas"] == {"kapa_exam": commit}
-        for path in (root / "data").rglob(
-            "*.parquet"
-        ):  # same data as the current next build
+        for path in (root / "data").rglob("*.parquet"):
+            if nickname == "1st" and path.parent.name in ("original", "revised"):
+                continue
             assert (
                 path.read_bytes()
                 == (output / f"output-{nickname}" / path.relative_to(root)).read_bytes()
@@ -1364,9 +1387,13 @@ def test_next_release_cites_kapa_exam(exam_repo, public_builds):
         )
         for release in build_exam.FROZEN_RELEASES:
             frozen = public_builds[release] / f"output-{nickname}"
-            for path in (root / "data").rglob(
-                "*.parquet"
-            ):  # same data, only the citation changes
+            for path in (root / "data").rglob("*.parquet"):
+                if exam == 1 and path.parent.name in (
+                    "original",
+                    "revised",
+                    "evaluation_history",
+                ):
+                    continue
                 assert (
                     path.read_bytes() == (frozen / path.relative_to(root)).read_bytes()
                 )
@@ -1496,3 +1523,71 @@ def test_next_card_explains_subset_and_split(exam):
     assert "subset(config)" in card and "단일 split" in card
     assert "같은 커밋" in card and "출제 예측값이 아닙니다" in card
     assert ("- config_name: revised" in card) == (exam == 1)
+
+
+@pytest.mark.parametrize(
+    "field,value",
+    [
+        ("difficulty", "0"),
+        ("difficulty", "5"),
+        ("difficulty", "1.0"),
+        ("steps", "01"),
+        ("reading", ""),
+        ("knowledge", "-1"),
+        ("revision", "1"),
+        ("as_of", "2026-01-01"),
+        ("hash", "a" * 64),
+        ("eligible", "1"),
+        ("status", "valid"),
+        ("review_state", "accepted"),
+    ],
+)
+def test_score_requires_exact_version(field, value):
+    raw = b"original\r\n"
+    row = dict(
+        id="civil_law/25/01",
+        status="unreviewed",
+        as_of="",
+        revision="",
+        hash=sha256(b"original\n").hexdigest(),
+        steps="1",
+        knowledge="2",
+        reading="4",
+        difficulty="2",
+        review_state="unreviewed",
+        eligible="0",
+    )
+    assert build_exam.score_entry(row, None, raw, None, None, "new")["difficulty"] == 2
+    with pytest.raises(ValueError):
+        build_exam.score_entry({**row, field: value}, None, raw, None, None, "new")
+
+
+def test_local_only_history_and_public_boundary(exam_repo, tmp_path):
+    run = run_build(exam_repo, tmp_path / "local", "--public-only", "--local-only")
+    assert run.returncode == 0, run.stderr
+    root = tmp_path / "local" / "output-1st"
+    assert json.loads((root / "provenance.json").read_bytes())["local_only"]
+    original, revised, history = [
+        pq.read_table(root / "data" / name / "train.parquet").to_pylist()
+        for name in ("original", "revised", "evaluation_history")
+    ]
+    assert len(original) == len(revised) == len(history) == 3480
+    assert sum(r["round"] < 25 for r in original) == 960
+    assert sum(len(r["evaluations"]) for r in history) == 3480 + 1167
+    by_id = {r["source_path"]: r for r in history}
+    assert len(by_id) == 3480
+    for a, b in zip(original, revised, strict=True):
+        events = by_id[a["source_path"]]["evaluations"]
+        assert events[0]["kind"] == "original"
+        assert events[0]["difficulty"] == a["difficulty"] in range(1, 5)
+        assert events[-1]["difficulty"] == b["difficulty"] in range(1, 5)
+        assert not any(e["eligible"] for e in events[:-1])
+        assert events[-1]["revision"] == b["ledger_revision"]
+        assert [e["revision"] for e in events[1:]] == list(
+            range(1, (b["ledger_revision"] or 0) + 1)
+        )
+        for e in events[1:]:
+            ledger = json.loads(e["ledger_json"])
+            assert ledger["content_sha256"] == e["hash"]
+            assert ledger["revision"] == e["revision"]
+            assert ledger["basis"] is not None
