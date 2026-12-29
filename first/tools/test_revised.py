@@ -178,6 +178,30 @@ class OverlayTests(unittest.TestCase):
         self.assertEqual(len(errors), 1, errors)
         self.assertRegex(errors[0], r"^revised/exam-dates\.json: .*" + pattern)
 
+    def test_summary_by_round(self):
+        capture = io.StringIO()
+
+        def overlay(*args, warnings, **kwargs):
+            detail = ": basis[1].source_url: RL001 private"
+            warnings.extend(["revised/civil_law/20/01" + detail] * 2)
+            warnings.append("revised/civil_law/20/02" + detail)
+            warnings.append("revised/civil_law/21/01" + detail)
+            return {}, ["private"]
+
+        with (
+            patch.object(v, "load_overlay", overlay),
+            patch.object(capture, "reconfigure", create=True),
+            redirect_stdout(capture),
+        ):
+            self.assertEqual(v.main(["--summary-by-round"]), 1)
+        self.assertEqual(
+            capture.getvalue(),
+            "ERROR unknown other: 1\n"
+            "WARN civil_law/20 RL001: 3 (questions: 2)\n"
+            "WARN civil_law/21 RL001: 1 (questions: 1)\n"
+            "revised ledgers: 0  errors: 1  warnings: 4\n",
+        )
+
     def test_review_summary(self):
         capture = io.StringIO()
         finding = "revised/private: basis[1].source_url: RL001 detail"

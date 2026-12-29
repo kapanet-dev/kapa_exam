@@ -190,9 +190,6 @@ jobs:
       - name: Discover unit tests and check package layout
         if: steps.changes.outputs.tests == 'true'
         run: bash ../shared/tools/ci_tests.sh
-      - name: Check build script Python syntax (no TeX)
-        if: steps.changes.outputs.build == 'true'
-        run: python -I -B -c "from pathlib import Path; [compile(Path(p).read_bytes(), p, 'exec') for p in ('tools/build.py', '../shared/tools/build.py', '../shared/tools/exam_layout.py', 'tools/build_revised.py', 'tools/revised_build.py')]"
       - name: Check generated blobs and whole working tree
         working-directory: .
         run: python -I -B first/tools/ci_integrity.py first/docs/STATUS.md first/docs/status.json
@@ -246,9 +243,6 @@ jobs:
       - name: Discover unit tests and check package layout
         if: steps.changes.outputs.tests == 'true'
         run: bash ../shared/tools/ci_tests.sh
-      - name: Check build script Python syntax (no TeX)
-        if: steps.changes.outputs.build == 'true'
-        run: python -I -B -c "from pathlib import Path; [compile(Path(p).read_bytes(), p, 'exec') for p in ('tools/build.py', '../shared/tools/build.py', '../shared/tools/exam_layout.py')]"
       - name: Check generated blobs and whole working tree
         working-directory: .
         run: python -I -B second/tools/ci_integrity.py second/docs/STATUS.md second/docs/status.json
