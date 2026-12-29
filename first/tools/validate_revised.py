@@ -1770,7 +1770,14 @@ def main(argv=None):
     hashes.add_argument(
         "--summary", action="store_true", help="only show totals and review rule counts"
     )
+    hashes.add_argument(
+        "--summary-by-round",
+        action="store_true",
+        help="group findings by subject, round and rule, counting distinct questions",
+    )
     args = parser.parse_args(argv)
+    if args.summary_by_round and args.normalize_url is not None:
+        parser.error("--summary-by-round cannot normalize URLs")
     if args.summary and args.normalize_url is not None:
         parser.error("--summary cannot normalize URLs")
     sys.stdout.reconfigure(encoding="utf-8")
@@ -1823,9 +1830,10 @@ def main(argv=None):
         review_paths=paths,
         strict_obsolete=args.strict_obsolete,
     )
-    if args.summary:
+    if args.summary or args.summary_by_round:
         for level, messages in (("ERROR", errors), ("WARN", warnings)):
             counts = {}
+            questions = {}
             for message in messages:
                 match = re.match(
                     r"revised/[^:]+: (?:basis|pending_amendments|open_points)"
@@ -1833,9 +1841,22 @@ def main(argv=None):
                     message,
                 )
                 code = match[1] if match else "other"
+                if args.summary_by_round:
+                    item = re.match(
+                        r"revised/(([a-z_]+/[1-9][0-9]*)/(?:0[1-9]|[1-3][0-9]|40)): ",
+                        message,
+                    )
+                    if item:
+                        code = f"{item[2]} {code}"
+                        questions.setdefault(code, set()).add(item[1])
+                    else:
+                        code = f"unknown {code}"
                 counts[code] = counts.get(code, 0) + 1
             for code in sorted(counts):
-                print(f"{level} {code}: {counts[code]}")
+                suffix = (
+                    f" (questions: {len(questions[code])})" if code in questions else ""
+                )
+                print(f"{level} {code}: {counts[code]}{suffix}")
     else:
         for error in errors:
             print(f"ERROR {error}")
