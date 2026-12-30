@@ -2,6 +2,7 @@
 """Offline checks for the statistics copied into both exam datasets."""
 
 from fnmatch import fnmatchcase
+from importlib.metadata import version
 import json
 import re
 from pathlib import Path
@@ -9,15 +10,19 @@ import sys
 import tempfile
 import unittest
 
-import pyarrow as pa
-import yaml
-
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from install_stats_ci import ci_pins, stats_pins  # noqa: E402
+
+# Reject a stale environment before importing any native reader or writer.
+for pin in ci_pins():
+    package, expected = pin.split("==")
+    if version(package) != expected:
+        raise RuntimeError(f"Statistics CI requires {pin}")
+
+import pyarrow as pa  # noqa: E402
+import yaml  # noqa: E402
 import build_exam as builder  # noqa: E402
-
-
-from install_stats_ci import stats_pins  # noqa: E402
 
 
 def check_pip_scope(updates):
@@ -159,16 +164,34 @@ class StatsPins(unittest.TestCase):
                 check_pip_scope([hf, {**hf, "allow": rule}])
 
     def test_ci_pins(self):
-        valid = "PyYAML==1.2.3\nother==3.4\npyarrow==4.5.6\n"
-        self.assertEqual(stats_pins(valid), ["pyarrow==4.5.6", "pyyaml==1.2.3"])
+        current = "# current reader\nPyArrow==26.0.1\n"
+        hf = "PyYAML==1.2.3\nother==3.4\npyarrow==4.5.6\n"
+        self.assertEqual(stats_pins(current, hf), ["pyarrow==26.0.1", "pyyaml==1.2.3"])
         for bad in (
             "",
-            "pyarrow==1.0",
-            valid + "PyArrow==2.0",
-            valid + "--extra-index-url x",
-            valid.replace("4.5.6", "4.*"),
-            valid.replace("4.5.6", "4.5.6; echo x"),
-            valid.replace("==", ">="),
+            current + "pyarrow==27.0.0",
+            current + "--extra-index-url x",
+            current.replace("26.0.1", "26.*"),
+            current.replace("26.0.1", "26.0.1; echo x"),
+            current.replace("==", ">="),
         ):
             with self.subTest(bad=bad), self.assertRaises(ValueError):
-                stats_pins(bad)
+                stats_pins(bad, hf)
+        for bad in (
+            "",
+            "pyarrow==26.0.1",
+            hf + "pyYAML==2.0",
+            hf + "--no-index",
+            hf.replace("==", ">="),
+        ):
+            with self.subTest(hf=bad), self.assertRaises(ValueError):
+                stats_pins(current + "pyyaml==9.9.9", bad)
+
+    def test_reader_floor(self):
+        hf = "pyarrow==27.0.0\npyyaml==1.2.3"
+        for release in ("24.0.0", "25.99.99", "26.0.0", "26.0", "26.0.1rc1"):
+            with self.subTest(release=release), self.assertRaises(ValueError):
+                stats_pins(f"pyarrow=={release}", hf)
+        for release in ("26.0.1", "26.0.10", "26.1.0", "27.0.0"):
+            pin = f"pyarrow=={release}"
+            self.assertEqual(stats_pins(pin, hf)[0], pin)

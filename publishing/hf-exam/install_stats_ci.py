@@ -1,15 +1,16 @@
 # SPDX-License-Identifier: AGPL-3.0-only
-"""Install only the two HF dependencies needed by the offline stats checks."""
+"""Install only the current statistics reader and HF YAML parser needed by the offline stats checks."""
 
 from pathlib import Path
 import re
 import subprocess
 import sys
 
-PACKAGES = ("pyarrow", "pyyaml")
+HF = Path(__file__).resolve().parent
+MIN_PYARROW = (26, 0, 1)
 
 
-def stats_pins(text):
+def exact_pins(text):
     pins = {}
     for line in text.splitlines():
         if not line.strip() or line.lstrip().startswith("#"):
@@ -21,17 +22,34 @@ def stats_pins(text):
             raise ValueError("Expected one exact numeric package pin per line")
         name, version = match.groups()
         name = name.lower()
-        if name in PACKAGES:
+        if name in ("pyarrow", "pyyaml"):
             if name in pins:
                 raise ValueError(f"Duplicate pin for {name}")
-            pins[name] = f"{name}=={version}"
-    if set(pins) != set(PACKAGES):
-        raise ValueError("Missing PyArrow or PyYAML pin")
-    return [pins[name] for name in PACKAGES]
+            pins[name] = version
+    return pins
+
+
+def stats_pins(current, hf):
+    reader = exact_pins(current).get("pyarrow")
+    parser = exact_pins(hf).get("pyyaml")
+    if not reader or not parser:
+        raise ValueError("Require current topic-stats PyArrow and HF PyYAML pins")
+    if (
+        not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", reader)
+        or tuple(map(int, reader.split("."))) < MIN_PYARROW
+    ):
+        raise ValueError("PyArrow below the security floor or invalid release version")
+    return [f"pyarrow=={reader}", f"pyyaml=={parser}"]
+
+
+def ci_pins():
+    return stats_pins(
+        (HF.parent / "topic-stats" / "requirements.txt").read_text(encoding="utf-8"),
+        (HF / "requirements.txt").read_text(encoding="utf-8"),
+    )
 
 
 if __name__ == "__main__":
-    requirements = Path(__file__).with_name("requirements.txt")
     subprocess.run(
         [
             sys.executable,
@@ -44,7 +62,7 @@ if __name__ == "__main__":
             "--no-deps",
             "--index-url",
             "https://pypi.org/simple",
-            *stats_pins(requirements.read_text(encoding="utf-8")),
+            *ci_pins(),
         ],
         check=True,
     )
