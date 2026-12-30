@@ -149,6 +149,30 @@ class BuildShimTests(unittest.TestCase):
                         REPO / exam,
                     )
 
+    def test_build_help_exposes_documented_options(self):
+        for exam in exam_layout.EXAMS:
+            with self.subTest(exam=exam):
+                result = subprocess.run(
+                    [sys.executable, "-I", "-B", "tools/build.py", "--help"],
+                    cwd=REPO / exam,
+                    check=True,
+                    capture_output=True,
+                    text=True,
+                    encoding="utf-8",
+                    timeout=10,
+                )
+                for option in ("--noanswers", "--single", "--skip-preflight"):
+                    self.assertIn(option, result.stdout)
+
+    def test_past_exam_skill_links_to_shared_pipeline(self):
+        skill = REPO / "skills" / "kapa-past-exam" / "SKILL.md"
+        text = skill.read_text(encoding="utf-8")
+        for tool in ("qnet_fetch.py", "rhwp_pages.py", "text_crosscheck.py"):
+            with self.subTest(tool=tool):
+                target = f"../../shared/tools/pipeline/{tool}"
+                self.assertIn(f"]({target})", text)
+                self.assertTrue((skill.parent / target).is_file())
+
     def test_build_exam_rejects_unavailable_tool(self):
         with contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
             build_exam.main(["--exam", "second", "--tool", "build_revised"])

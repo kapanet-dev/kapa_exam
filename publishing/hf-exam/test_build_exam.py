@@ -22,6 +22,7 @@ import runpy
 import shutil
 import subprocess
 import sys
+from types import SimpleNamespace
 
 import pyarrow as pa
 import pyarrow.parquet as pq
@@ -199,6 +200,8 @@ def output(exam_repo, tmp_path_factory):
         and proof["mode"] == "release-compatibility"
     )
     assert proof["release"] == "next"
+    assert proof["revised_source_sha"] == exam_repo.commit
+    assert proof["legacy_revised_source_sha"] == REVISED_PIN
     assert proof["legacy_map_checked_blobs"] > 0 and proof["release_source_shas"] == {
         "kapa_edu_1": PINS[0],
         "kapa_edu_2": PINS[1],
@@ -1023,6 +1026,77 @@ def test_next_pr35_rejects_changed_tree(exam_repo, monkeypatch):
     assert not view.proofs
 
 
+PR89_COMMIT = "b6906e5299c270ecb5529cea4c04dcbee689c9c4"
+PR89_ROOT = "revised/civil_law"
+PR89_PATH = f"{PR89_ROOT}/20/26.yaml"
+
+
+def test_next_pr89_exact_scope_and_blob_guard(exam_repo):
+    parent = ReleaseView(exam_repo.root, PR89_COMMIT + "^")
+    old = parent.snapshot(REVISED_PIN, (PR89_ROOT,))
+    strict = ReleaseView(exam_repo.root, PR89_COMMIT)
+    with pytest.raises(ValueError, match=PR89_ROOT):
+        strict.prove(REVISED_PIN, PR89_ROOT)
+    assert not strict.proofs
+
+    view = ReleaseView(exam_repo.root, PR89_COMMIT, hf_next=True)
+    current = view.snapshot(REVISED_PIN, ("revised",))
+    assert current.read([PR89_PATH]) == source_blobs(
+        ExamCommit(exam_repo.root, PR89_COMMIT), REVISED_PIN, [PR89_PATH]
+    )
+    assert json.loads(old.read([PR89_PATH])[PR89_PATH])["revision"] == 1
+    assert json.loads(current.read([PR89_PATH])[PR89_PATH])["revision"] == 2
+    assert view.receipt()["proofs"][f"{REVISED_PIN}:{PR89_ROOT}"] == {
+        "new_path": f"first/{PR89_ROOT}",
+        "kind": "hf-next-pr89",
+        "legacy_oid": "bcfbc2d89b473903c1029dc3edf57265672f2e98",
+        "oid": "9e168887aa8549dab238005f35ee7981ac67c56d",
+        "replacement": {
+            "new_path": f"first/{PR89_PATH}",
+            "legacy_blob_oid": old.blobs[PR89_PATH].decode("ascii"),
+            "blob_oid": current.blobs[PR89_PATH].decode("ascii"),
+        },
+    }
+    with pytest.raises(ValueError, match="proven #89 replacement"):
+        view.check_blob(REVISED_PIN, PR89_PATH, old.blobs[PR89_PATH])
+    sibling = f"{PR89_ROOT}/20/27.yaml"
+    assert current.read([sibling]) == old.read([sibling])
+    with pytest.raises(ValueError, match="legacy-map row does not prove"):
+        view.check_blob(REVISED_PIN, sibling, current.blobs[PR89_PATH])
+
+
+@pytest.mark.parametrize(
+    ("tamper", "message"),
+    [
+        ("tree", "release pin"),
+        ("diff", "Unexpected #89 tree changes"),
+        ("legacy", "legacy-map row does not prove the #89 base ledger"),
+    ],
+)
+def test_next_pr89_rejects_unproven_change(exam_repo, monkeypatch, tamper, message):
+    view = ReleaseView(exam_repo.root, PR89_COMMIT, hf_next=True)
+    real_git = release_compat.git
+
+    def altered(repo, *args, **kwargs):
+        result = real_git(repo, *args, **kwargs)
+        if tamper == "tree" and args == (
+            "rev-parse",
+            "--verify",
+            f"{view.commit}:first/{PR89_ROOT}",
+        ):
+            return git(repo, "rev-parse", f"{view.commit}:first/revised/accounting")
+        if tamper == "diff" and args[0] == "diff-tree":
+            return result + result.replace(b"20/26.yaml", b"20/27.yaml")
+        return result
+
+    monkeypatch.setattr(release_compat, "git", altered)
+    if tamper == "legacy":
+        view.rows[("kapa_edu_1", PR89_PATH)]["intentional_change"] = "unproven"
+    with pytest.raises(ValueError, match=message):
+        view.prove(REVISED_PIN, PR89_ROOT)
+    assert not view.proofs
+
+
 def test_release_view_rejects_wrong_subtree(exam_repo, monkeypatch):
     spec = release_compat.RELEASES[PINS[1]]
     trees = {**spec["trees"], "appraisal_theory": spec["trees"]["compensation_law"]}
@@ -1562,6 +1636,48 @@ def test_score_requires_exact_version(field, value):
         build_exam.score_entry({**row, field: value}, None, raw, None, None, "new")
 
 
+def test_next_build_rejects_swapped_revised_source_paths(tmp_path, monkeypatch):
+    originals = [
+        dict(
+            round=37,
+            subject="civil_law",
+            question_no=n,
+            source_path=f"civil_law/37/{n:02}.tex",
+        )
+        for n in (1, 2)
+    ]
+    revised = [
+        dict(row, has_accepted_revision=False, ledger_status=None) for row in originals
+    ]
+    revised[0]["source_path"], revised[1]["source_path"] = (
+        revised[1]["source_path"],
+        revised[0]["source_path"],
+    )
+    assert {r["source_path"] for r in revised} == {r["source_path"] for r in originals}
+
+    monkeypatch.setattr(
+        build_exam,
+        "ReleaseView",
+        lambda *_args, **_kwargs: SimpleNamespace(repo=tmp_path, commit="mock"),
+    )
+    monkeypatch.setattr(build_exam, "git", lambda *_args: b"")
+    monkeypatch.setattr(private_inputs, "pins", lambda _manifest: {})
+    monkeypatch.setattr(build_exam, "load_reviewed_topics", lambda *_args: ({}, {}))
+    monkeypatch.setattr(
+        build_exam,
+        "collect",
+        lambda exam, *_args, **_kwargs: (originals, revised) if exam == 1 else ([], []),
+    )
+    first_out, second_out = tmp_path / "first", tmp_path / "second"
+    with pytest.raises(
+        ValueError, match="revised: source_path disagrees with question identity"
+    ):
+        build_exam.build(
+            tmp_path / "repo", None, first_out, second_out, public_only=True
+        )
+    assert not first_out.exists() and not second_out.exists()
+
+
 def test_local_only_history_and_public_boundary(exam_repo, tmp_path):
     run = run_build(exam_repo, tmp_path / "local", "--public-only", "--local-only")
     assert run.returncode == 0, run.stderr
@@ -1573,11 +1689,20 @@ def test_local_only_history_and_public_boundary(exam_repo, tmp_path):
     ]
     assert len(original) == len(revised) == len(history) == 3480
     assert sum(r["round"] < 25 for r in original) == 960
-    assert sum(len(r["evaluations"]) for r in history) == 3480 + 1167
+    ledger = json.loads(source_blobs(exam_repo, REVISED_PIN, [PR89_PATH])[PR89_PATH])
+    assert (
+        sum(len(r["evaluations"]) for r in history) == 3480 + 1166 + ledger["revision"]
+    )
     by_id = {r["source_path"]: r for r in history}
     assert len(by_id) == 3480
+    civil = by_id["civil_law/20/26.tex"]["evaluations"]
+    assert civil[-1]["revision"] == ledger["revision"]
+    assert civil[-1]["hash"] == ledger["content_sha256"]
+    build_exam.verify_question_join(original, revised)
     for a, b in zip(original, revised, strict=True):
-        events = by_id[a["source_path"]]["evaluations"]
+        record = by_id[a["source_path"]]
+        assert record["id"] + ".tex" == a["source_path"]
+        events = record["evaluations"]
         assert events[0]["kind"] == "original"
         assert events[0]["difficulty"] == a["difficulty"] in range(1, 5)
         assert events[-1]["difficulty"] == b["difficulty"] in range(1, 5)

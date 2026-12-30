@@ -18,11 +18,15 @@ kapa_exam commit and proves, before any byte is read, that the view is the old o
    HF next alone also accepts the exact #35 tree below (ten unused PNGs,
    see second/changes/lossless-figures.md). Its receipt records both OIDs.
    This does not authorize reading any changed blob.
+   HF next also accepts the exact #89 civil law subtree after proving its
+   single ledger replacement. The receipt records the old and new objects.
 2. legacy-map cross-check. Every blob that is read must have a row in
    ``shared/provenance/legacy-map.json`` of the same kapa_exam commit with
    ``old_repo``/``old_path`` = the release view path, ``new_path`` = prefix + path,
    ``old_commit`` = the map's source commit for that repository (the bridge below),
    no ``intentional_change``, and ``old_blob_oid == new_blob_oid ==`` the blob read.
+   For the #89 ledger only, the row must prove the old blob, and the
+   replacement proof must establish the new blob's identity.
 3. Bridge. The recorded OIDs hold at both the release pin and the legacy-map source
    commit. This was verified once from the old repositories at migration gate 3
    (shared/provenance/GATE3.md); the recorded constants below are the result, so the proof
@@ -137,6 +141,26 @@ _NEXT_PNG_TREE = (
     "07b352ab89c5548f12ae09c8badf088c72fd1a22",
 )
 
+# PR #89 (b6906e5) corrected a citation in a round 20 ledger outside the public rows.
+_NEXT_CIVIL_TREE = (
+    "21b6e8fe310c6e997053eafcb4530469edaa7d62",
+    "first/revised/civil_law",
+    "bcfbc2d89b473903c1029dc3edf57265672f2e98",
+    "9e168887aa8549dab238005f35ee7981ac67c56d",
+)
+_CIVIL_LEDGER = "revised/civil_law/20/26.yaml"
+_CIVIL_OLD_BLOB = "12d1bcf3f508c685a1c545bc930115e34027fae4"
+_CIVIL_NEW_BLOB = "59898e7907bfbc8254d06c57d8ec822304c632b6"
+
+
+def legacy_blob_matches(row, spec, path, oid):
+    return (
+        row["new_path"] == spec["prefix"] + path
+        and row["old_commit"] == spec["bridge"]
+        and "intentional_change" not in row
+        and row["old_blob_oid"] == row["new_blob_oid"] == oid
+    )
+
 
 class ReleaseView:
     """Serve release-pin views from one kapa_exam commit (see module docstring)."""
@@ -184,6 +208,44 @@ class ReleaseView:
                     oid=actual,
                     kind="hf-next-pr35",
                     legacy_oid=expected,
+                )
+                return True
+            if self.hf_next and (pin, target, expected, actual) == _NEXT_CIVIL_TREE:
+                delta = git(
+                    self.repo,
+                    "diff-tree",
+                    "-r",
+                    "--raw",
+                    "-z",
+                    "--no-abbrev",
+                    "--no-renames",
+                    expected,
+                    actual,
+                )
+                require(
+                    delta
+                    == (
+                        f":100644 100644 {_CIVIL_OLD_BLOB} {_CIVIL_NEW_BLOB} M\0"
+                        f"{_CIVIL_LEDGER.removeprefix(key + '/')}\0"
+                    ).encode("ascii"),
+                    f"Unexpected #89 tree changes in {target}",
+                )
+                row = self.rows.get((spec["legacy_repo"], _CIVIL_LEDGER))
+                require(
+                    row is not None
+                    and legacy_blob_matches(row, spec, _CIVIL_LEDGER, _CIVIL_OLD_BLOB),
+                    f"legacy-map row does not prove the #89 base ledger: {_CIVIL_LEDGER}",
+                )
+                self.proofs[f"{pin}:{key}"] = dict(
+                    new_path=target,
+                    oid=actual,
+                    kind="hf-next-pr89",
+                    legacy_oid=expected,
+                    replacement=dict(
+                        new_path=spec["prefix"] + _CIVIL_LEDGER,
+                        legacy_blob_oid=_CIVIL_OLD_BLOB,
+                        blob_oid=_CIVIL_NEW_BLOB,
+                    ),
                 )
                 return True
             require(
@@ -237,15 +299,19 @@ class ReleaseView:
             f"{pin}:{key}" not in self.proofs
         ):  # e.g. revised/<subject> below a listing-only root
             self.prove(pin, key)
+        proof = self.proofs[f"{pin}:{key}"]
+        if self.hf_next and proof["kind"] == "hf-next-pr89" and path == _CIVIL_LEDGER:
+            require(
+                oid == _CIVIL_NEW_BLOB.encode("ascii"),
+                f"Blob does not match the proven #89 replacement: {path} ({oid!r})",
+            )
+            return
         row = self.rows.get((spec["legacy_repo"], path))
         require(
             row is not None, f"legacy-map has no row for {spec['legacy_repo']}:{path}"
         )
         require(
-            row["new_path"] == spec["prefix"] + path
-            and row["old_commit"] == spec["bridge"]
-            and "intentional_change" not in row
-            and row["old_blob_oid"] == row["new_blob_oid"] == oid.decode("ascii"),
+            legacy_blob_matches(row, spec, path, oid.decode("ascii")),
             f"legacy-map row does not prove {spec['legacy_repo']}:{path} == {spec['prefix']}{path} ({oid!r})",
         )
         self.checked_blobs += 1
