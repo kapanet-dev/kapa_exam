@@ -22,6 +22,7 @@ import runpy
 import shutil
 import subprocess
 import sys
+from types import SimpleNamespace
 
 import pyarrow as pa
 import pyarrow.parquet as pq
@@ -1635,6 +1636,48 @@ def test_score_requires_exact_version(field, value):
         build_exam.score_entry({**row, field: value}, None, raw, None, None, "new")
 
 
+def test_next_build_rejects_swapped_revised_source_paths(tmp_path, monkeypatch):
+    originals = [
+        dict(
+            round=37,
+            subject="civil_law",
+            question_no=n,
+            source_path=f"civil_law/37/{n:02}.tex",
+        )
+        for n in (1, 2)
+    ]
+    revised = [
+        dict(row, has_accepted_revision=False, ledger_status=None) for row in originals
+    ]
+    revised[0]["source_path"], revised[1]["source_path"] = (
+        revised[1]["source_path"],
+        revised[0]["source_path"],
+    )
+    assert {r["source_path"] for r in revised} == {r["source_path"] for r in originals}
+
+    monkeypatch.setattr(
+        build_exam,
+        "ReleaseView",
+        lambda *_args, **_kwargs: SimpleNamespace(repo=tmp_path, commit="mock"),
+    )
+    monkeypatch.setattr(build_exam, "git", lambda *_args: b"")
+    monkeypatch.setattr(private_inputs, "pins", lambda _manifest: {})
+    monkeypatch.setattr(build_exam, "load_reviewed_topics", lambda *_args: ({}, {}))
+    monkeypatch.setattr(
+        build_exam,
+        "collect",
+        lambda exam, *_args, **_kwargs: (originals, revised) if exam == 1 else ([], []),
+    )
+    first_out, second_out = tmp_path / "first", tmp_path / "second"
+    with pytest.raises(
+        ValueError, match="revised: source_path disagrees with question identity"
+    ):
+        build_exam.build(
+            tmp_path / "repo", None, first_out, second_out, public_only=True
+        )
+    assert not first_out.exists() and not second_out.exists()
+
+
 def test_local_only_history_and_public_boundary(exam_repo, tmp_path):
     run = run_build(exam_repo, tmp_path / "local", "--public-only", "--local-only")
     assert run.returncode == 0, run.stderr
@@ -1655,8 +1698,11 @@ def test_local_only_history_and_public_boundary(exam_repo, tmp_path):
     civil = by_id["civil_law/20/26.tex"]["evaluations"]
     assert civil[-1]["revision"] == ledger["revision"]
     assert civil[-1]["hash"] == ledger["content_sha256"]
+    build_exam.verify_question_join(original, revised)
     for a, b in zip(original, revised, strict=True):
-        events = by_id[a["source_path"]]["evaluations"]
+        record = by_id[a["source_path"]]
+        assert record["id"] + ".tex" == a["source_path"]
+        events = record["evaluations"]
         assert events[0]["kind"] == "original"
         assert events[0]["difficulty"] == a["difficulty"] in range(1, 5)
         assert events[-1]["difficulty"] == b["difficulty"] in range(1, 5)
