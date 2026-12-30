@@ -20,7 +20,7 @@ description: 감정평가사(1차·2차) 기출문제와 최종 정답을 Q-Net 
    - `docs/STATUS.md`, 관련 이슈를 읽고 중복 작업을 피한다.
    - 원본 문항은 출제 당시의 문구·공식 정답을 보존하고 현행 기준에 맞춰 고치지 않는다. 현행화는 개정 대장(`revised/`)에서 기준일 `as_of` 현재의 최신 기준으로만 한다([기준 시점](../revised/README.md#원본과-개정-문항의-기준-시점)).
    - 저장소는 한글·공백 없는 경로에 둔다(KTUG 권장). `tools/build.py` 의 한글 LaTeX 사전 검사로 글꼴·kotex 를 확인하며, 필요할 때만 `--skip-preflight` 로 생략한다(README 환경 안내 참고).
-2. **수집** (`tools/pipeline/qnet_fetch.py <작업폴더>`)
+2. **수집** ([공용 수집기](../../shared/tools/pipeline/qnet_fetch.py), `python -I ../shared/tools/pipeline/qnet_fetch.py <작업폴더>`)
    - 기출 `code=1008`, 정답 `code=1206` 목록 → 상세(POST cst00302) → 첨부(cst00302s01).
    - 각 파일 SHA-256 을 기록하고 `docs/SOURCES.md` 에 추가. ZIP 은 별도 빈 폴더에 풀고 CP949 파일명 처리.
    - 다운로드 실패·형식 문제는 기록하고 가능한 범위의 작업을 계속한다.
@@ -33,7 +33,7 @@ description: 감정평가사(1차·2차) 기출문제와 최종 정답을 Q-Net 
      불일치 칸은 원본을 확대해 확정. 결과를 `answers/answers.csv` 에 `verification` 과 함께 기록.
    - 최종 정답 우선. 복수 정답·전원 정답·정정은 정답표 원문 그대로 보존. 확인 못 하면 `?`(→ `\answerunknown`).
    - `python tools/apply_answers.py` 로 문항 파일에 반영.
-5. **원본 대조 교정** — AGENTS.md §3 규칙. 페이지 PNG(PDF 는 PyMuPDF, HWP 는 rhwp `tools/pipeline/rhwp_pages.py`)를 보며 문두·선택지·표·그림·공통 지문 확인,
+5. **원본 대조 교정** — AGENTS.md §3 규칙. 페이지 PNG(PDF 는 PyMuPDF, HWP 는 rhwp [`../shared/tools/pipeline/rhwp_pages.py`](../../shared/tools/pipeline/rhwp_pages.py))를 보며 문두·선택지·표·그림·공통 지문 확인,
    `review=proofread-<검토자>` 로 갱신. 판단 불가 항목은 `\reviewflag{}`.
    그림은 TikZ/pgfplots 재현을 우선하고(빌드 PDF 를 원본과 나란히 비교), 불가능한 것만 PNG + `tools/optimize_figures.py`.
 6. **검증**
