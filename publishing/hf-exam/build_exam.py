@@ -975,6 +975,26 @@ def score_snapshot(repo, commit, content_hash):
     )
 
 
+def verify_question_join(first, revised):
+    """Check the ordered join before history is projected from the original rows."""
+    require(len(first) == len(revised), "Original and revised row counts differ")
+    seen = set()
+    for original, selected in zip(first, revised, strict=True):
+        for name, row in (("original", original), ("revised", selected)):
+            expected = question_path((row["round"], row["subject"], row["question_no"]))
+            require(
+                row["source_path"] == expected,
+                f"{name}: source_path disagrees with question identity: "
+                f"{row['source_path']!r} != {expected!r}",
+            )
+        path = original["source_path"]
+        require(
+            selected["source_path"] == path, f"Revised question out of order: {path}"
+        )
+        require(path not in seen, f"Duplicate first-exam question: {path}")
+        seen.add(path)
+
+
 def evaluation_history(view, first, revised):
     repo = view.repo
     require(
@@ -1632,6 +1652,7 @@ def build(
     extra = {}
     original_schema, revised_schema = FIRST_ORIGINAL_SCHEMA, REVISED_SCHEMA
     if release == "next":
+        verify_question_join(first, revised)
         extra["evaluation_history"] = evaluation_history(view, first, revised)
         original_schema = original_schema.append(pa.field("difficulty", INT32))
         revised_schema = revised_schema.append(pa.field("difficulty", INT32))
