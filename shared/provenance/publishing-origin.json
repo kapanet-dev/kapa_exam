@@ -7691,8 +7691,9 @@
    "origin_bytes_sha256": "0f53f66c64af2a3eafd35c242e7ab9798f81025eaa1071b05fac61000c8edcb5",
    "origin_size": 16,
    "new_path": "publishing/topic-stats/requirements.txt",
-   "new_blob_oid": "7ea374024e18c906bf7ef15bdb04ed0f4da8498f",
-   "new_bytes_sha256": "0f53f66c64af2a3eafd35c242e7ab9798f81025eaa1071b05fac61000c8edcb5"
+   "new_blob_oid": "9e2a3eb48fb4f1414b88f73d2056ba30f4120ad6",
+   "new_bytes_sha256": "e4d9b7aaa374e8d154ffee51ac12d373e2f6d230e13f594333ee43b72cffa705",
+   "intentional_change": "현재 통계 생성 환경을 PyArrow 26.0.1로 변경하고 SPDX 헤더 추가. v2·v3 동결본은 원본 유지."
   },
   {
    "origin_path": "_orchestrator/topic-stats/test_build_stats.py",

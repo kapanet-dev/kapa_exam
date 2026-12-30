@@ -67,6 +67,12 @@ jobs:
         run: bash tools/ruff-all.sh
       - name: Check SPDX headers
         run: python3 -I -B tools/validate.py
+      - name: Verify HF statistics pins and dependency scope
+        run: |
+          python3 -I -m venv "$RUNNER_TEMP/stats-pins"
+          py="$RUNNER_TEMP/stats-pins/bin/python"
+          "$py" -I -B publishing/hf-exam/install_stats_ci.py
+          "$py" -I -B -m unittest discover -s publishing/hf-exam -p test_stats_pins.py
       - name: Verify current statistics and both Git pins
         run: |
           python3 -I -B -m unittest discover -s publishing/topic-stats/current-first

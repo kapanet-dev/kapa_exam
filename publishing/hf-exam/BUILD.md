@@ -5,6 +5,8 @@
 >
 > *Unofficial project — not affiliated with or endorsed by HRDK (Q-Net), the Ministry of Land, Infrastructure and Transport (MOLIT), or the Korea Association of Property Appraisers.*
 
+> **Security hold on the historical writer environment.** The commands below document the pinned build. Do not install the old writer or frozen v2/v3 environments for CI or routine processing. Use the [statistics checks](../topic-stats/README.md) with PyArrow 26.0.1 or later. A separate writer migration must compare the Parquet schemas, values, bytes, cards and provenance of both exams against reviewed references before publishing. Preserve historical hashes and record any approved byte changes in a new release.
+
 Run from the root of a `kapa_exam` checkout in PowerShell with Git and Python 3.14 available. The builder reads the exam sources from `first/` and `second/` of one kapa_exam commit (`--exam-commit`, default `HEAD`) as Git objects, never from the working tree, and never fetches. The commands below build two fresh copies in a new scratch directory outside the checkout.
 
 ```powershell
