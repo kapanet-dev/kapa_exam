@@ -14,7 +14,7 @@
 - 기출문제 게시판: `cst00309`, 정답 게시판: `cst00310` (README 의 URL).
   목록은 `cst003.do?id=cst00301s01&gSite=L&gId=60&page=N&boardId=Q004&code=1008`(기출) / `code=1206`(정답) 으로 조회되고,
   상세는 `cst00302` 에 POST(artlSeq, boardId=Q004, code, menuType), 첨부는 `cst00302s01`(filePath, fileName, fileSeq, artlSeq) 로 받습니다.
-  스크립트: `tools/pipeline/qnet_fetch.py` (목록·상세·첨부 일괄 다운로드, SHA-256 기록).
+  스크립트: [`../shared/tools/pipeline/qnet_fetch.py`](../shared/tools/pipeline/qnet_fetch.py) (목록·상세·첨부 일괄 다운로드, SHA-256 기록).
 - 내려받은 파일은 저장소 밖의 빈 작업 폴더에 둡니다(신뢰할 수 없는 입력). ZIP 내부 파일명은 CP949 일 수 있습니다.
 - 새 회차가 올라오면 `docs/SOURCES.md` 에 게시글 번호·파일명·SHA-256 을 추가합니다.
 
@@ -34,7 +34,7 @@ HWP 는 두 도구를 함께 씁니다: **kordoc**(본문·수식 추출, 수식
 - 생성 직후 반드시 `python tools/apply_answers.py`, `python tools/validate.py`, `python tools/build.py <과목>/<회차>` 를 실행합니다.
 
 ## 3. 교정(원본 대조) 절차
-1. 원본 페이지를 PNG 로 렌더링(130 dpi 이상)합니다. PDF 는 PyMuPDF, **HWP 는 rhwp**(`tools/pipeline/rhwp_pages.py`,
+1. 원본 페이지를 PNG 로 렌더링(130 dpi 이상)합니다. PDF 는 PyMuPDF, **HWP 는 rhwp**([`../shared/tools/pipeline/rhwp_pages.py`](../shared/tools/pipeline/rhwp_pages.py),
    <https://github.com/edwardkim/rhwp> v0.8.7, 릴리스 바이너리를 SHA256SUMS 로 검증 후 사용)로 렌더링합니다.
    rhwp 렌더링은 글꼴 차이로 쪽·단 배치가 원본과 다르고 꼬리말이 끝 줄과 겹칠 수 있으나 내용은 원본 그대로입니다.
 2. 문항마다 확인: 번호 · 문두 · 선택지 5개(순서) · 지문/보기 상자 · 표(모든 칸) · 수식 · 그림 · 공통 지문.
@@ -52,7 +52,7 @@ HWP 는 두 도구를 함께 씁니다: **kordoc**(본문·수식 추출, 수식
 4. 교정을 마친 파일은 `%% conversion:` 줄의 `review=pending` 을 `review=proofread-<검토자>` 로 바꾸고
    `flags=` 는 남은 확인 사항만(없으면 `none`) 적습니다. `%% kapa:` · `%% source:` 줄은 바꾸지 않습니다.
 5. 과목·회차 단위로 `python tools/build.py <과목>/<회차>` 컴파일, `python tools/validate.py` 통과 확인.
-6. 원문 대조(자동): `python -I tools/pipeline/text_crosscheck.py . <원본텍스트폴더>` — 문항 파일의 한글 낱말이 원본 텍스트층(텍스트 PDF 는 PyMuPDF, HWP 는 rhwp `export-text`)에 실제로 있는지 확인합니다. 원본에 없는 낱말은 '원문 변경' 의심이므로 이미지로 확인합니다(TikZ 그림 라벨처럼 원래 텍스트층에 없는 글자는 정상). 원문 오탈자를 '교정'하지 않았는지 확인하는 데 씁니다.
+6. 원문 대조(자동): `python -I ../shared/tools/pipeline/text_crosscheck.py . <원본텍스트폴더>` — 문항 파일의 한글 낱말이 원본 텍스트층(텍스트 PDF 는 PyMuPDF, HWP 는 rhwp `export-text`)에 실제로 있는지 확인합니다. 원본에 없는 낱말은 '원문 변경' 의심이므로 이미지로 확인합니다(TikZ 그림 라벨처럼 원래 텍스트층에 없는 글자는 정상). 원문 오탈자를 '교정'하지 않았는지 확인하는 데 씁니다.
 7. HWP 회차는 rhwp 렌더링이 일부 글자(여는 따옴표 ‘ “ 등)를 빠뜨리거나 줄을 겹쳐 그리는 일이 있습니다. **렌더링에만 없는 글자는 원문 근거가 아닙니다** — 글자는 HWP 텍스트(rhwp `export-text`)로, 구조(상자·표·배치)는 이미지로 확인합니다.
 
 ## 4. 기여(PR) 절차
