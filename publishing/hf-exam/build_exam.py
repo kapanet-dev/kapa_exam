@@ -1670,6 +1670,12 @@ def build(
             for name, out in (("output-1st", out_1st), ("output-2nd", out_2nd))
             if (out / "provenance.json").exists()
         }
+        revised_source = {"revised_source_sha": REVISED_PIN}
+        if release == "next":
+            revised_source = {
+                "revised_source_sha": view.commit,
+                "legacy_revised_source_sha": REVISED_PIN,
+            }
         receipt.write_bytes(
             (
                 json.dumps(
@@ -1677,7 +1683,7 @@ def build(
                         **view.receipt(),
                         "release": release,
                         "release_source_shas": PINS,
-                        "revised_source_sha": REVISED_PIN,
+                        **revised_source,
                         "output_file_sha256": files,
                         "private_labels": {
                             "supplied": private is not None,
