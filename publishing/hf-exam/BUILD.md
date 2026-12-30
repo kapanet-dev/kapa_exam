@@ -5,37 +5,50 @@
 >
 > *Unofficial project — not affiliated with or endorsed by HRDK (Q-Net), the Ministry of Land, Infrastructure and Transport (MOLIT), or the Korea Association of Property Appraisers.*
 
-> **Security hold on the historical writer environment.** The commands below document the pinned build. Do not install the old writer or frozen v2/v3 environments for CI or routine processing. Use the [statistics checks](../topic-stats/README.md) with PyArrow 26.0.1 or later. A separate writer migration must compare the Parquet schemas, values, bytes, cards and provenance of both exams against reviewed references before publishing. Preserve historical hashes and record any approved byte changes in a new release.
+> **Security hold on historical environments.** Do not install the legacy HF
+> writer requirements or the frozen v2/v3 statistics locks. The statistics
+> installer reads only the PyYAML pin from the HF writer file.
+> For statistics use the [statistics checks](../topic-stats/README.md).
+> For a local public build use the [next writer check](#local-next-writer-check).
 
-Run from the root of a `kapa_exam` checkout in PowerShell with Git and Python 3.14 available. The builder reads the exam sources from `first/` and `second/` of one kapa_exam commit (`--exam-commit`, default `HEAD`) as Git objects, never from the working tree, and never fetches. The commands below build two fresh copies in a new scratch directory outside the checkout.
+## Local next writer check
+
+Use PowerShell, Git and Python 3.14 from the repository root. This isolated environment only runs
+the public build. It does not install the historical writer, load private labels,
+run the dataset verifier or authorize an upload.
 
 ```powershell
-$ErrorActionPreference = 'Stop'
 $src = 'publishing/hf-exam'
-$private = '<private exam-topics directory>'  # 2nd-exam round 19-24 labels; never inside the checkout
-$scratch = Join-Path ([IO.Path]::GetTempPath()) ('exam-' + [guid]::NewGuid().ToString('N').Substring(0,8))
-python -I -m venv "$scratch/venv"
+$tmp = Join-Path ([IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString('N'))
+python -I -m venv "$tmp/venv"
 if ($LASTEXITCODE) { throw 'venv creation failed' }
-$python = "$scratch/venv/Scripts/python.exe"
-$env:PIP_CONFIG_FILE = 'nul'
-& $python -I -m pip --isolated install --disable-pip-version-check --no-cache-dir --index-url https://pypi.org/simple -r "$src/requirements.txt"
-if ($LASTEXITCODE) { throw 'Dependency installation failed' }
-$release = 'v3'  # v3: reproduce the last published release; v2: the previous release; next: the next release citing kapa_exam
-& $python -I -B "$src/build_exam.py" --release $release --private-labels $private --receipt "$scratch/receipt.json" --out-1st "$scratch/output/output-1st" --out-2nd "$scratch/output/output-2nd"
-if ($LASTEXITCODE) { throw 'First build failed' }
-& $python -I -B "$src/build_exam.py" --release $release --private-labels $private --out-1st "$scratch/repeat/output-1st" --out-2nd "$scratch/repeat/output-2nd"
-if ($LASTEXITCODE) { throw 'Repeat build failed' }
-$env:HF_HOME = "$scratch/hf"
-$env:HF_HUB_OFFLINE = '1'
-$env:HF_DATASETS_OFFLINE = '1'
-& $python -I -B "$src/verify_exam.py" --release $release "$scratch/output" "$scratch/repeat"
-if ($LASTEXITCODE) { throw 'Reproducibility or load check failed' }
-$env:KAPA_EXAM_PRIVATE_LABELS = $private
-& $python -I -B -m pytest -q -p no:cacheprovider --basetemp "$scratch/pytest" "$src/test_build_exam.py"
-if ($LASTEXITCODE) { throw 'Tests failed' }
+$py = "$tmp/venv/Scripts/python.exe"
+& $py -I -m pip --isolated install --only-binary=:all: -r "$src/requirements-next.txt"
+if ($LASTEXITCODE) { throw 'Writer installation failed' }
+& $py -I -B "$src/build_exam.py" --release next --public-only --out-1st "$tmp/output-1st" --out-2nd "$tmp/output-2nd"
+if ($LASTEXITCODE) { throw 'Public build failed' }
 ```
 
-`--release` is required. `v3` and `v2` must reproduce their published files byte for byte and fail otherwise (see below); each always reads its pinned kapa_exam commit (`fdbc173` and `d055672`), so the checkout needs those commits in its history (full clone, not shallow). `next` builds the next release, whose cards and `provenance.json` cite `kapanet-dev/kapa_exam` at `--exam-commit` (default `HEAD`). Use new or empty directories for `--out-1st` and `--out-2nd`. The tests build `next` at `KAPA_EXAM_COMMIT` (default `HEAD`) and `v3` and `v2` at their pinned commits; to test another commit, set `KAPA_EXAM_COMMIT` before running pytest and pass the same value as `--exam-commit` with `--release next`. After checking or saving the results, remove this run's scratch directory with `Remove-Item -LiteralPath $scratch -Recurse -Force -Confirm:$false`. No command uploads data. Matching SHA-256s are expected for repeated builds on the same platform with the pinned PyArrow wheel.
+PyArrow 26.0.1 changes Parquet bytes. Keep the historical HF requirements and
+the SHA-256-pinned v2/v3 statistics inputs intact. Do not install those locks.
+The frozen release checks must still reject changed files. Before a new release,
+compare schemas, values, bytes, cards and provenance for both exams with reviewed
+references, including the withheld second-exam outputs in an authorized environment.
+Record approved differences separately. Never replace published hashes.
+
+## Historical reproduction requirements
+
+The builder reads committed Git objects without fetching. A full checkout must
+contain the pinned v3 and v2 commits (`fdbc173` and `d055672`). Each release
+must reproduce the published files byte for byte, including public-only checks.
+The current `next` build reads `--exam-commit` (default `HEAD`) and requires
+fresh output directories. Its public output omits the private-label products.
+
+Full release validation remains on hold. It requires two independent builds
+with the approved private labels, a receipt, offline load and reproducibility
+checks with `verify_exam.py`, and the full `test_build_exam.py` suite with
+`KAPA_EXAM_COMMIT` matching the input commit. The public check above cannot
+establish release compatibility or authorize publication.
 
 ## Upload and resume
 
@@ -47,7 +60,7 @@ Stopping and rerunning loses nothing. Rerun the same command with the same `--pa
 - Stopped after the commit landed (for example during verification): the rerun finds the head moved and reports `already landed` without committing again, but only if the head is exactly this upload: its parent is `--parent`, its title is `--message` with no description, its only author is the token's account, its file list is the parent's plus the uploaded files, each uploaded file matches the local size and SHA-256 (LFS/Xet metadata) or Git blob OID (non-LFS), and every other file is unchanged from the parent. This check reads file metadata only. The normal verification then runs against that head.
 - Any other head (a foreign commit, another message or author, a later commit, a differing file) stops with `nothing uploaded`; inspect the dataset before choosing a new `--parent`.
 
-`test_hf_exam_upload.py` covers these cases offline with a fake `HfApi`: `& $python -I -B -m pytest -q -p no:cacheprovider --basetemp "$scratch/pytest-upload" "$src/test_hf_exam_upload.py"`.
+The offline upload tests in `test_hf_exam_upload.py` use a fake `HfApi`.
 
 ## Private inputs (2nd-exam rounds 19–24)
 
