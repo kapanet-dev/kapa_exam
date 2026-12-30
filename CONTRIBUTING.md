@@ -10,10 +10,10 @@
    python -I -B tools/changelog_fragments.py --check
    ```
 
-4. 검토 지적을 수정하거나 근거를 답하고, 해결된 스레드만 닫은 뒤 PR에서 `@codex review`로 재검토를 요청합니다. 현재 PR head의 필수 CI, `codex-review` 상태, Codex 코드·보안 검토 완료, 미해결 스레드가 없음을 확인한 뒤 squash 병합합니다.
+4. 검토 지적을 수정하거나 근거를 답하고, 해결된 스레드만 닫은 뒤 PR에서 `@codex review`로 재검토를 요청합니다. 현재 PR head의 필수 CI, CodeQL, `codex-review` 상태, Codex 일반 코드 리뷰 완료, 미해결 지적과 스레드가 없음을 확인한 뒤 squash 병합합니다.
 
 자세한 절차는 [공통 작업 규칙](https://github.com/kapanet-dev/.github/blob/main/CONVENTIONS.md)을 참고하세요.
 
 ## English summary
 
-Document the reason, scope, and checks for the PR. Add a fragment for user-visible changes. Merge only after CI and Codex code and security reviews pass on the current PR head and all review threads are resolved.
+Document the reason, scope, and checks for the PR. Add a fragment for user-visible changes. Merge only after required CI, CodeQL and the `codex-review` status pass on the current PR head, the standard Codex code review is complete, and all findings and review threads are resolved.
