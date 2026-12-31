@@ -1507,6 +1507,11 @@ def write_dataset(
                 else "25–37 (2014–2026)",
             )
         )
+    if release == "next":
+        guide = runpy.run_path(str(Path(__file__).with_name("current_stats.py")))[
+            "table_guide"
+        ]
+        card = guide(card, "1st" if exam == 1 else "2nd", counts)
     (out / "README.md").write_bytes(card.encode("utf-8"))
     files["README.md"] = sha256((out / "README.md").read_bytes()).hexdigest()
     if withhold:
