@@ -1,4 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-only
+import csv
+import io
 import importlib.util
 import json
 import os
@@ -99,6 +101,25 @@ class CurrentStats(unittest.TestCase):
                 SCRIPT.parent / f"release-v3/dataset_card_{number}.md"
             ).read_bytes()
             text = stats.card(original, exam, "source", common).decode()
+            counts = {"original": 1234, "taxonomy": 2, "topic_stats": 3}
+            if number == 1:
+                counts.update(revised=1234, evaluation_history=1234)
+            guided = stats.table_guide(original.decode(), exam, counts)
+            merged = stats.card(guided.encode(), exam, "source", common).decode()
+            self.assertEqual(merged.count("train 행 수"), 1)
+            for key, count in counts.items():
+                self.assertEqual(merged.count(f"| {key} | {count:,} |"), 1)
+            self.assertNotIn("| topic_stats_full |", merged)
+            if number == 2:
+                self.assertNotIn("| evaluation_history |", merged)
+            self.assertIn("@<HF_COMMIT_SHA>/data/original/", merged)
+            self.assertIn(f"/resolve/{stats.EXAMPLE_REVISIONS[exam]}/", merged)
+            for name, data in common.items():
+                if name.endswith(".csv"):
+                    rows = list(csv.reader(io.StringIO(data.decode("utf-8-sig"))))
+                    self.assertEqual(merged.count(f"| {name} | {len(rows) - 2:,} |"), 1)
+            with self.assertRaises(ValueError):
+                stats.table_guide(original.decode(), exam, {"unknown": 1})
             for line_no, line in enumerate(text.splitlines(), 1):
                 self.assertNotIn("~", line, f"{exam}:{line_no} {line}")
             for span in (
