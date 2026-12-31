@@ -153,7 +153,7 @@ STATS_SHA256 = {
 }
 STATS_GENERATOR_SHA256 = {
     "build_stats.py": "73dd84733ba998cdff99c3b1755091041bb1e7002fc62ad39d78042e07962e61",
-    "requirements.txt": "0f53f66c64af2a3eafd35c242e7ab9798f81025eaa1071b05fac61000c8edcb5",
+    "requirements.txt": "e4d9b7aaa374e8d154ffee51ac12d373e2f6d230e13f594333ee43b72cffa705",
 }
 # v3 is frozen like v2: byte copies of topic-stats/out (including the reviewed .csv matrices, which the published
 # provenance pins cite but the HF repos do not carry), build_stats.py and requirements.txt at kapa_exam fdbc173.
