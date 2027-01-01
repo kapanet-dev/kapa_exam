@@ -4,6 +4,7 @@
 import argparse
 import csv
 import hashlib
+import io
 import json
 from pathlib import Path
 import stat
@@ -135,6 +136,94 @@ def area_tables(common, exam):
     return "\n".join(lines)
 
 
+# Historical published statistics examples, never release parents.
+EXAMPLE_REVISIONS = {
+    "1st": "2299123060e95f77ac6f9c98b15b236b7abcb0f8",
+    "2nd": "d5ee9b6d699c3a26ab7b6f4c90889ee929151882",
+}
+
+
+def table_guide(text, exam, counts):
+    meanings = {
+        "original": "객관식 원문 한 문항" if exam == "1st" else "서술형 원문 한 대문항",
+        "revised": "원문에 대응하는 조판용 문안과 답",
+        "evaluation_history": "한 문항의 판본별 평가 목록(평가 건수와 다름)",
+        "taxonomy": "동결판 분류 항목",
+        "topic_stats": "수록 원문 범위의 주제별 집계",
+        "topic_stats_full": "제19–37회 주제별 집계(원문 미수록 회차 포함)",
+    }
+    check(text.count("## 대상과 용도") == 1, "missing or duplicate card anchor")
+    check(set(counts) <= meanings.keys(), "unknown table")
+    rows = "\n".join(
+        f"| {key} | {counts[key]:,} | {label} |"
+        for key, label in meanings.items()
+        if key in counts
+    )
+    guide = f"""## 표별 수록 범위
+
+| 구성 | train 행 수 | 한 행의 의미 |
+|---|---:|---|
+{rows}
+
+각 표는 `data/<구성>/train.parquet` 한 파일입니다. 같은 문항을 여러 표에서 중복 집계하지 마세요.
+통계에만 있는 회차는 원문 미수록이며 미출제를 뜻하지 않습니다.
+문항 조회 시 아래 `<HF_COMMIT_SHA>`를 이 카드와 같은 HF 데이터셋의 40자리 커밋으로 바꾸세요.
+
+"""
+    return (
+        text.replace("## 대상과 용도", guide + "## 대상과 용도")
+        .replace(
+            '"original", split="train"',
+            '"original", revision="<HF_COMMIT_SHA>", split="train"',
+        )
+        .replace(
+            f"kapa-exam-{exam}/data/original/",
+            f"kapa-exam-{exam}@<HF_COMMIT_SHA>/data/original/",
+        )
+    )
+
+
+def csv_guide(common, labels, exam):
+    lines = ["| stats/current 파일 | 데이터 행 수 | 내용 |", "|---|---:|---|"]
+    for name, label in labels.items():
+        if name.endswith(".csv"):
+            with io.StringIO(common[name].decode("utf-8-sig"), newline="") as stream:
+                check(stream.readline().startswith("#"), name)
+                count = sum(1 for _ in csv.DictReader(stream, strict=True))
+            lines.append(f"| {name} | {count:,} | {label} |")
+    revision = EXAMPLE_REVISIONS[exam]
+    return (
+        "\n".join(lines)
+        + f"""
+
+CSV는 첫 주석과 열 이름을 제외한 행 수이며 별도 split이 없습니다.
+`totals.csv`는 과목·회차·지표별 합계입니다. 문항 수, 소문항 수와 배점(점)을 구분하며 누락은 0이 아닙니다.
+
+### 고정판 조회 예시
+
+과거 공개 HF 통계판에서 제37회 두 시험의 과목별 문항 수를 확인합니다.
+아래 SHA는 예시 전용입니다. 이 카드의 문항과 대조할 때는 같은 데이터셋의 같은 판을 사용하세요.
+[시험·출제 통계 컬렉션](https://huggingface.co/collections/kapanet-dev/kapanet-dev-exams-6b24f6bf3ea1198517ae199a)
+
+```python
+import csv
+import io
+from urllib.request import urlopen
+
+base = "https://huggingface.co/datasets/kapanet-dev/kapa-exam-{exam}/resolve/{revision}/"
+with urlopen(base + "stats/current/totals.csv", timeout=30) as response:
+    stream = io.StringIO(response.read().decode("utf-8-sig"))
+next(stream)  # 첫 줄은 라이선스 주석
+rows = list(csv.DictReader(stream))
+assert len(rows) == 267
+for row in rows:
+    if row["round"] == "37" and row["metric"] == "questions":
+        print(row["subject"], row["total"])
+```
+"""
+    )
+
+
 def card(original, exam, source, common):
     url = f"https://huggingface.co/datasets/kapanet-dev/kapa-exam-{exam}/resolve/main/stats/current"
     labels = {
@@ -153,6 +242,8 @@ def card(original, exam, source, common):
     intro = f"""## 최신 분류 통계 다운로드 (스키마 4)
 
 {links}
+
+{csv_guide(common, labels, exam)}
 
 두 시험 저장소의 `stats/current/`는 같은 집계입니다. 한 곳에서 한 번만 받으세요.
 1차는 문항 수를 집계합니다. 민법의 민사특별법 영역은 집합건물법·부동산실명법·가등기담보법을 구분합니다. 관계법규의 도시정비법/소규모주택정비법은 한 영역에서 법률별 세부 주제를 보여 줍니다.
@@ -203,7 +294,8 @@ def assemble(base, current):
         provenance = json.loads(original)
         files["v3/provenance.json"] = original
         files["v3/README.md"] = files["README.md"]
-        files["README.md"] = card(files["README.md"], exam, source, common)
+        base_card = table_guide(files["README.md"].decode(), exam, provenance["counts"])
+        files["README.md"] = card(base_card.encode(), exam, source, common)
         files.update({"stats/current/" + k: v for k, v in common.items()})
         provenance["current_stats"] = dict(
             generator_commit=GENERATOR,
